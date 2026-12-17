@@ -1,0 +1,50 @@
+{
+  "task_id": "PG21",
+  "worker_id": "pg09_8515",
+  "account": "phiet.gemini@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "style_contract_version": "2.0.0",
+  "completed_at_utc": "2026-12-17T06:08:00Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/environment/env_bamboo_groves.glb",
+      "drive_file_id": "1LfQS3AeiCBJQ02bYqKTGzkPpso9ZuuD-",
+      "view_url": "https://drive.google.com/file/d/1LfQS3AeiCBJQ02bYqKTGzkPpso9ZuuD-/view?usp=drivesdk",
+      "size_bytes": 533376,
+      "sha256": "975c9e2b1770a60872c87250cb9d251a766477e181c8fb541b326a10f6db18da"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG21_bamboo_qa.jpg",
+      "drive_file_id": "1Wf7AYAqk81t3-e9aSJedC8pdx05Fe5iJ",
+      "view_url": "https://drive.google.com/file/d/1Wf7AYAqk81t3-e9aSJedC8pdx05Fe5iJ/view?usp=drivesdk",
+      "size_bytes": 450420,
+      "sha256": "577de53bb58d2b0162f17222c18a1015d234fb1085fb6a2dcc6d8e9d9197c7e8"
+    }
+  ],
+  "qa_checks": {
+    "gltf_magic_valid": true,
+    "nan_inf_count": 0,
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot_bottom_center_verified": true,
+    "min_y_all_nodes": 0.0,
+    "total_tris": 1482,
+    "poly_budget": "150-1500",
+    "total_verts": 1063,
+    "draw_calls": 3,
+    "draw_call_limit": 3,
+    "materials": 1,
+    "embedded_pbr_textures": [
+      "tex_bamboo_albedo_512 (PNG 512x512 sRGB)",
+      "tex_bamboo_normal_512 (PNG 512x512 tangent-space)",
+      "tex_bamboo_orm_512 (PNG 512x512 R=AO G=Roughness B=Metallic)"
+    ],
+    "nodes": {
+      "Bamboo_Small": { "tris": 324, "verts": 231, "min_y": 0.0, "height_m": 4.55 },
+      "Bamboo_Dense": { "tris": 561, "verts": 399, "min_y": 0.0, "height_m": 6.42 },
+      "Bamboo_Border": { "tris": 597, "verts": 433, "min_y": 0.0, "width_m": 6.34, "height_m": 5.84 }
+    },
+    "qa_contact_sheet_jpg_q95_le_1600px": true
+  },
+  "notes": "Hoàn tất PG21 (Lũy tre làng 3 biến thể InstancedMesh: Bamboo_Small, Bamboo_Dense, Bamboo_Border) theo chuẩn Stylized PBR v2.0 (Age of Empires IV / Manor Lords): thân tre cong mềm có đốt nổi, tán lá tre rủ nhiều tầng, mô đất nện làng cổ và thanh giằng tre vàng trên Bamboo_Border, tích hợp sẵn 3 bản đồ PBR 512px (Albedo, Normal, ORM) trong .glb, đạt 100% tiêu chuẩn ngân sách đa giác (1482/1500 tris), 3/3 draw calls và 520.88 KB <= 1 MB."
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "chapter": "Chuong_01_Au_Lac_Co_Loa",
+  "art_direction": {
+    "style": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords inspired — smooth beveled geometry, PBR textures, NO flat paper-like shading)",
+    "shading": "Smooth normals with sharp creased bevels (angle <= 38 deg), tactile PBR albedo/normal/roughness maps (ironwood, terracotta roof tiles, rammed earth, aged Dong Son bronze)",
+    "lighting_day": "Warm golden morning sun, soft shadows, clean vibrant foliage",
+    "lighting_night": "Deep indigo battle dusk, glowing orange torchlights, luminous bronze arrow trails"
+  },
+  "color_palette": {
+    "earth_rammed_coloa": [
+      "#B99164",
+      "#8F6A43"
+    ],
+    "thatch_and_warm_wood": [
+      "#C89B54",
+      "#7D522D",
+      "#54361E"
+    ],
+    "dong_son_bronze": [
+      "#C79A3B",
+      "#8C6824",
+      "#4A7C6F"
+    ],
+    "bamboo_and_rice": [
+      "#5E8C3E",
+      "#85AD4E",
+      "#DFB94C"
+    ],
+    "water_moat_hoang_giang": [
+      "#3B7A8C",
+      "#5EA2B0"
+    ],
+    "aulac_lacquer_red_gold": [
+      "#B33228",
+      "#D9A738",
+      "#F0E2C8"
+    ],
+    "enemy_qin_iron_crimson": [
+      "#2C303A",
+      "#5C2A35",
+      "#8E95A3"
+    ]
+  },
+  "glb_geometry_rules": {
+    "format": "glTF 2.0 binary (.glb)",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meter (1 unit = 1m)",
+    "pivot": "Bottom center (0.0, min_y=0.0, 0.0)",
+    "zero_nan_inf": true,
+    "poly_budgets": {
+      "buildings": {
+        "tris_min": 400,
+        "tris_max": 3500,
+        "max_draw_calls": 4,
+        "max_mb": 1.5
+      },
+      "units_and_heroes": {
+        "tris_min": 250,
+        "tris_max": 1200,
+        "max_draw_calls": 3,
+        "max_mb": 0.6
+      },
+      "environment_and_vfx": {
+        "tris_min": 150,
+        "tris_max": 1500,
+        "max_draw_calls": 3,
+        "max_mb": 1.0
+      }
+    },
+    "qa_preview_requirement": "Multi-angle contact sheet .jpg (JPEG Q95, <= 1600px) saved in 04_QA_BUILDS/contact_sheets AND attached/displayed directly in chat response after every upgrade turn",
+    "materials_and_shading": "Smooth-shaded beveled meshes + packed PBR textures (<= 512px) or rich metallic/roughness PBR setup; avoid blocky flat-shaded paper-craft boxes"
+  },
+  "mandatory_visual_attachment_per_upgrade": true
+}

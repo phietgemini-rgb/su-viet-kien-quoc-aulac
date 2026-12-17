@@ -1,0 +1,1485 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "updated_at_utc": "2026-12-17T13:49:33.498442+00:00",
+  "total_tasks": 60,
+  "accounts_partition": {
+    "phiet.gemini@gmail.com": [
+      "PG01",
+      "PG02",
+      "PG03",
+      "PG04",
+      "PG05",
+      "PG06",
+      "PG07",
+      "PG08",
+      "PG09",
+      "PG10",
+      "PG11",
+      "PG12",
+      "PG13",
+      "PG14",
+      "PG15",
+      "PG16",
+      "PG17",
+      "PG18",
+      "PG19",
+      "PG20",
+      "PG21",
+      "PG22",
+      "PG23",
+      "PG24",
+      "PG25",
+      "PG26",
+      "PG27",
+      "PG28",
+      "PG29",
+      "PG30"
+    ],
+    "phiet.veo01@gmail.com": [
+      "VO01",
+      "VO02",
+      "VO03",
+      "VO04",
+      "VO05",
+      "VO06",
+      "VO07",
+      "VO08",
+      "VO09",
+      "VO10",
+      "VO11",
+      "VO12",
+      "VO13",
+      "VO14",
+      "VO15",
+      "VO16",
+      "VO17",
+      "VO18",
+      "VO19",
+      "VO20",
+      "VO21",
+      "VO22",
+      "VO23",
+      "VO24",
+      "VO25",
+      "VO26",
+      "VO27",
+      "VO28",
+      "VO29",
+      "VO30"
+    ]
+  },
+  "tasks": [
+    {
+      "task_id": "PG01",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "DATA_SPEC",
+      "title": "Lore Cổ Loa, sử liệu & bảng chỉ số cân bằng Âu Lạc",
+      "status": "ready_for_qa",
+      "priority": 1,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "01_DATA_REFS/specs",
+        "01_DATA_REFS/references"
+      ],
+      "deliverables": [
+        "01_DATA_REFS/specs/aulac_lore_balance.json"
+      ],
+      "brief": "Tổng hợp tư liệu lịch sử thành Cổ Loa – An Dương Vương – Cao Lỗ và xuất bảng cân bằng kinh tế (Lúa/Đồng/Gỗ/Dân) + chỉ số chiến đấu 3 cấp cho game dạng Thronefall.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg01_a7f3",
+      "last_result_notes": "Hoàn thành 100% Lore Cổ Loa - An Dương Vương - Cao Lỗ, sử liệu khảo cổ học (Cầu Vực 1959, Mả Tre, 3 vòng thành xoắn ốc, Hoàng Giang - Đầm Cả), cân bằng kinh tế 4 tài nguyên (Lúa/Đồng/Gỗ/Dân) và chỉ số chiến đấu 3 cấp L1-L3 cho 33 thực thể chuẩn Thronefall.",
+      "last_result_at_utc": "2026-12-17T03:35:30Z"
+    },
+    {
+      "task_id": "PG02",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "DATA_SPEC",
+      "title": "Danh mục 10 công trình Âu Lạc 3 cấp L1-L3",
+      "status": "ready_for_qa",
+      "priority": 1,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "01_DATA_REFS/specs"
+      ],
+      "deliverables": [
+        "01_DATA_REFS/specs/buildings_catalog.json"
+      ],
+      "brief": "Định nghĩa thông số kích thước (mét), chi phí nâng cấp L1->L3, sản lượng, HP, tầm bắn và mô tả kiến trúc Đông Sơn – Cổ Loa cho toàn bộ 10 loại công trình.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg01_c9e4",
+      "last_result_notes": "Chuyển tiếp tự động Zero-Overlap từ PG01 (worker pg01_a7f3 đã khóa và hoàn tất) sang hoàn thành 100% PG02: Danh mục 10 công trình Âu Lạc 3 cấp L1-L3 kèm 6 công trình phòng thủ/hạ tầng phụ trợ (ánh xạ đủ 16 tài sản 3D PG05..PG20), đồng bộ 100% chi phí, sản lượng, HP, giáp, tầm bắn với PG01 (aulac_lore_balance.json) và bảng màu Đông Sơn - Cổ Loa trong ASSET_STYLE_CONTRACT.json.",
+      "last_result_at_utc": "2026-12-17T03:43:00Z"
+    },
+    {
+      "task_id": "PG03",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "DATA_SPEC",
+      "title": "Kịch bản 6 đợt quân Tần/Triệu Đà & lộ trình sông/bộ",
+      "status": "ready_for_qa",
+      "priority": 1,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "01_DATA_REFS/specs"
+      ],
+      "deliverables": [
+        "01_DATA_REFS/specs/waves_campaign_aulac.json"
+      ],
+      "brief": "Thiết kế kịch bản 6 đợt tấn công (Wave 1-6) từ hướng Bắc, Đông, Tây và Bến sông Hoàng Giang với điểm xuất hiện, waypoint qua 3 vòng thành xoắn ốc và phần thưởng.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg01_f21a",
+      "last_result_notes": "Theo quy tắc Zero-Overlap (PG01 và PG02 đã được khóa bởi pg01_a7f3 và pg01_c9e4), worker pg01_f21a tự động nhận task pending gần nhất PG03. Hoàn thành 100% kịch bản 6 đợt tấn công quân Tần/Triệu Đà (214–179 TCN) trên cả 4 hướng (NORTH, EAST, WEST, RIVER_HOANG_GIANG), 8 điểm xuất quân, 8 lộ trình bộ/thủy đổ bộ qua 3 vòng thành xoắn ốc Cổ Loa (RING_OUTER 105m -> RING_MIDDLE 68m -> RING_INNER 32m -> Điện An Dương Vương [0, 2.4, 0]), đồng bộ 1:1 với 9 binh chủng địch L1-L3 và bảng thưởng kinh tế trong PG01 (aulac_lore_balance.json).",
+      "last_result_at_utc": "2026-12-17T03:44:30Z"
+    },
+    {
+      "task_id": "PG04",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "DATA_SPEC",
+      "title": "Đặc tả âm thanh trống đồng, ngũ cung & nỏ thần",
+      "status": "ready_for_qa",
+      "priority": 1,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "01_DATA_REFS/specs"
+      ],
+      "deliverables": [
+        "01_DATA_REFS/specs/audio_sfx_spec.json"
+      ],
+      "brief": "Đặc tả tần số, cao độ thang âm ngũ cung Bắc Bộ, trống đồng, tù và, tiếng bắn nỏ liên châu để bộ Web Audio tổng hợp đồng nhất.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg02_8d4b",
+      "last_result_notes": "Worker pg02_8d4b (vòng lịch AULAC_PG02) phát hiện PG02 đang được khóa bởi pg01_c9e4 và PG03 đang được khóa bởi pg01_f21a nên tự động chuyển sang nhận và hoàn thành 100% PG04 theo cơ chế Zero-Overlap: đặc tả đầy đủ 3 thang âm ngũ cung Bắc Bộ (60 cao độ D2-B5/C6 ET & Just Intonation kèm quy tắc rung/nhấn/luyến vi cung), 4 patch nhạc cụ truyền thống (Sáo trúc, Đàn đá, Đàn bầu, Cồng đồng), 3 vùng gõ Bessel vật lý Trống Đồng Ngọc Lũ/Cổ Loa + 4 mẫu trống trận 16-step, 3 hiệu lệnh Tù Và ta/địch, 4 tầng âm thanh Nỏ Liên Châu Cao Lỗ & Tuyệt kỹ [Q] Linh Quang Kim Quy, 34 SFX chiến đấu/công trình/HUD khớp 33/33 thực thể PG01, 4 preset âm thanh môi trường 4 thời khắc Đông Sơn và 4 bản nhạc nền thích ứng cho VO26 (window.SVKQ_AUDIO_EXT).",
+      "last_result_at_utc": "2026-12-17T03:42:45Z"
+    },
+    {
+      "task_id": "PG05",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Điện An Dương Vương (L1-L3)",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_palace_l1_l3.glb",
+        "04_QA_BUILDS/contact_sheets/PG05_palace_qa.jpg"
+      ],
+      "brief": "Dựng bld_palace_l1_l3.glb chứa 3 node cấp độ (Level_1, Level_2, Level_3) kiến trúc mái cong thuyền Đông Sơn, cột gỗ, bậc tam cấp đá và tượng Chim Lạc.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg05_4122",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D Điện An Dương Vương (bld_palace_l1_l3.glb) chuẩn glTF 2.0 Low-Poly phong cách Thronefall theo ASSET_STYLE_CONTRACT.json, gồm 3 node cấp độ Level_1 (724 tris, 12.6x10.0x8.5m), Level_2 (1.108 tris, 14.4x12.0x11.6m, mái chồng diêm 2 tầng, cột sơn son, trống đồng), Level_3 (1.625 tris, 16.8x14.0x13.5m, đài đá 3 cấp, ngự đạo tam cấp đá, Tả/Hữu Vu, đôi trống đồng, cờ phướn và Đại tượng Chim Lạc Hoàng Kim). Tổng 3.457 tris (<= 3.500), 3 draw calls (<= 4), pivot tâm đáy (0.0, min_y=0.0, 0.0), 0 NaN/Inf, kèm ảnh kiểm định 6 góc PG05_palace_qa.jpg (1600x1200 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T03:49:00Z"
+    },
+    {
+      "task_id": "PG06",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Nhà sàn dân Âu Lạc (L1-L3)",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_house_l1_l3.glb",
+        "04_QA_BUILDS/contact_sheets/PG06_house_qa.jpg"
+      ],
+      "brief": "Dựng bld_house_l1_l3.glb gồm 3 node Level_1..Level_3: nhà sàn mái lá tranh cong hình thuyền đặc trưng trên trống đồng Ngọc Lũ.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg06_751d",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D Nhà sàn dân Âu Lạc 3 cấp (bld_house_l1_l3.glb: Level_1 781 tris, Level_2 1132 tris, Level_3 1531 tris; tổng 3444 tris <= 3500, 3 draw calls <= 4, 508.5 KB <= 1.5 MB, pivot tâm đáy chính xác [0.0, 0.0, 0.0], 0 NaN/Inf) phong cách Low-Poly sắc nét kiểu Thronefall với kiến trúc mái lá tranh cong hình thuyền đặc trưng trên trống đồng Ngọc Lũ, vách nghiêng thượng thách hạ thu, cầu thang gỗ khắc bậc, cối chày giã gạo, chum gốm, khau cút/Chim Lạc và trống đồng Đông Sơn trên hiên L3, kèm ảnh kiểm định đa góc PG06_house_qa.jpg (1600x1160 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T03:45:25Z"
+    },
+    {
+      "task_id": "PG07",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Ruộng lúa & kho thóc (L1-L3)",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_rice_farm_l1_l3.glb",
+        "04_QA_BUILDS/contact_sheets/PG07_farm_qa.jpg"
+      ],
+      "brief": "Dựng bld_rice_farm_l1_l3.glb với bờ ruộng bậc thấp, mương thủy lợi, cụm lúa vàng và chòi kho thóc nâng cấp L1-L3.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg07_9e4c",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D Low-Poly phong cách Thronefall Ruộng lúa nước & Kho thóc Âu Lạc 3 cấp (bld_rice_farm_l1_l3.glb) khớp tuyệt đối thông số kích thước và kiến trúc Đông Sơn - Cổ Loa trong ASSET_STYLE_CONTRACT.json & buildings_catalog.json (PG02): Level_1 (11.0x9.0x3.2m, 716 tris: 2 thửa ruộng bậc thấp ngập nước, mương dẫn nước ống tre, lúa non pha vàng, chòi kho thóc 4 cột mái lá tranh), Level_2 (12.0x10.0x4.2m, 960 tris: 4 ô ruộng lúa vàng trĩu bông, máng mương gỗ dẫn nước ngang bờ, kho thóc sàn cao có đĩa chống chuột & mái thuyền cong Đông Sơn, cây rơm vàng), Level_3 (13.0x11.0x5.2m, 1.752 tris: bờ ruộng kè đá cuội, guồng nước tre thủ công trên kênh Hoàng Giang, lẫm thóc vương gia chồng diêm sơn đỏ nẹp đồng đầu đao Chim Lạc, xe gỗ chở đầy thóc, lưỡi cày đồng Mả Tre và cờ phướn Âu Lạc). Tổng cộng 3.428/3.500 tam giác, 3/4 draw calls, 393.916 bytes (0,38 MB <= 1,5 MB), pivot tâm đáy chính xác (0.0, min_y=0.0, 0.0), 0 NaN/Inf, kèm bảng ảnh kiểm định 6 góc PG07_farm_qa.jpg (1600x1080 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T03:53:45Z"
+    },
+    {
+      "task_id": "PG08",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Lò đúc đồng Đông Sơn (L1-L3)",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_bronze_foundry_l1_l3.glb",
+        "04_QA_BUILDS/contact_sheets/PG08_foundry_qa.jpg"
+      ],
+      "brief": "Dựng bld_bronze_foundry_l1_l3.glb có lò nung đất sét, ống thổi bễ, nồi rót đồng phát sáng cam nhẹ và phôi trống đồng/lưỡi giáo.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg08_c4e9",
+      "last_result_notes": "Hoàn tất 100% mô hình 3D Lò đúc đồng Đông Sơn 3 cấp (Level_1, Level_2, Level_3) trong bld_bronze_foundry_l1_l3.glb nâng cấp trực tiếp lên chuẩn đồ họa mới ASSET_STYLE_CONTRACT.json v2.0 Stylized PBR (Age of Empires IV / Manor Lords: smooth normals bo cạnh <= 38 độ, PBR 512px Albedo+Normal+ORM+Emissive cho đất nện cổ Cổ Loa, gỗ lim, mái ngói đất nung cong hình thuyền, đồng thau Đông Sơn ánh kim & patina, lò nung đất sét, ống thổi bễ + tuyere, nồi rót đồng nóng chảy phát sáng cam nhẹ, phôi trống đồng Ngọc Lũ & giá lưỡi giáo đồng).",
+      "last_result_at_utc": "2026-12-17T04:26:00Z"
+    },
+    {
+      "task_id": "PG09",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Bến thuyền sông Hoàng Giang (L1-L3)",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_river_dock_l1_l3.glb",
+        "04_QA_BUILDS/contact_sheets/PG09_dock_qa.jpg"
+      ],
+      "brief": "Dựng bld_river_dock_l1_l3.glb cầu gỗ đóng cọc xuống nước, giàn tời hàng và mái che bến sông.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg09_58be",
+      "last_result_notes": "Hoan thanh 100% mo hinh 3D Low-Poly Ben thuyen song Hoang Giang (bld_river_dock_l1_l3.glb) dong bo tuyet doi voi ASSET_STYLE_CONTRACT.json, PG01 aulac_lore_balance.json va PG02 buildings_catalog.json: Level_1 (726 tris, 10.0x3.8x7.0m - ben 6 coc lim, be tre thuong nguon, chong go tron, gian toi chu A, mai tranh cong Dong Son), Level_2 (1072 tris, 11.5x5.0x8.0m - cau tau chu T 2 ben thuyen, can truc toi hang, nha kho mai cong Chim Lac, choi gac ban no cao 5.0m), Level_3 (1668 tris, 13.0x6.2x9.0m - quan cang 3 ben chien thuyen san go lim vien son do, ke da/dong patina, 2 can truc gian toi doi xung, lau chi huy thuy quan 2 mai chong diem Chim Lac vang, trong dong Ngoc Lu, dai ky Au Lac va 4 duoc dan luong). Tong 3466 tris (<=3500), 3 draw calls (<=4), pivot tam day chinh xac (0.0, 0.0, 0.0), 0 NaN/Inf, kem anh kiem dinh da goc PG09_dock_qa.jpg (1600x1120 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T03:53:20Z"
+    },
+    {
+      "task_id": "PG10",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Chợ bến giao thương (L1-L3)",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_market_l1_l3.glb",
+        "04_QA_BUILDS/contact_sheets/PG10_market_qa.jpg"
+      ],
+      "brief": "Dựng bld_market_l1_l3.glb sạp hàng mái tranh, chum vại gốm, lụa và gia vị giao thương cổ.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg10_d49b",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D Chợ Bến Giao Thương Phong Khê (bld_market_l1_l3.glb) chuẩn glTF 2.0 Low-Poly phong cách Thronefall theo bảng màu Đông Sơn - Âu Lạc trong ASSET_STYLE_CONTRACT.json và khớp 1:1 kích thước trong buildings_catalog.json (PG02): Level_1 Sạp Chợ Phiên Mái Tranh (8x7x4.0m, 675 tris), Level_2 Phố Chợ Gốm Lụa Hoàng Giang chữ L kèm khung căng lụa đỏ-vàng, chum gốm men nâu & xe kéo gỗ (9x8x4.9m, 1007 tris), Level_3 Đô Thị Thương Hội Bách Việt mái thuyền 2 tầng sơn son thếp đồng, trống đồng giao thương, cân đồng, quầy lụa - hương liệu & cổng chợ cờ hiệu Chim Lạc (10x9x5.8m, 1601 tris). Tổng 3283/3500 tris, 3/4 draw calls, pivot đáy chính xác (0.0, 0.0, 0.0), 0 NaN/Inf.",
+      "last_result_at_utc": "2026-12-17T03:50:45Z"
+    },
+    {
+      "task_id": "PG11",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Doanh trại & trường bắn Cao Lỗ (L1-L3)",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_barracks_l1_l3.glb",
+        "04_QA_BUILDS/contact_sheets/PG11_barracks_qa.jpg"
+      ],
+      "brief": "Dựng bld_barracks_l1_l3.glb gồm nhà binh mái gỗ, giá giáo đồng, bia tập bắn nỏ và sân tập đội hình.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg11_c84f",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D Low-Poly phong cách Thronefall Doanh trại & Trường bắn Cao Lỗ (bld_barracks_l1_l3.glb) chuẩn bảng màu Đông Sơn - Âu Lạc trong ASSET_STYLE_CONTRACT.json, gồm 3 cấp nâng cấp rõ rệt (Level_1: 643 tris, Level_2: 1141 tris, Level_3: 1698 tris; tổng 3482/3500 tris, 3/4 draw calls, 432.0 KB <= 1.5 MB, pivot tâm đáy chính xác (0.0, 0.0, 0.0), 0 NaN/Inf): nhà binh mái gỗ cong hình thuyền Đông Sơn (L3 nâng 2 tầng cổ diêm kèm ban công Trống đồng Đông Sơn và đỉnh Chim Lạc thếp vàng), kho & giá giáo đồng mũi lá + rìu xéo Đông Sơn + khiên sơn son, trường bắn nỏ với giá Nỏ Liên Châu Cao Lỗ + bia tập bắn đồng tâm ghim tên đồng + hình nộm giáp Tần (L3), và sân tập đội hình 1-3 tiểu đội khảm sao đồng Đông Sơn.",
+      "last_result_at_utc": "2026-12-17T03:48:00Z"
+    },
+    {
+      "task_id": "PG12",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Module tường đất Cổ Loa & lũy tre",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_wall_straight_corner.glb",
+        "04_QA_BUILDS/contact_sheets/PG12_wall_qa.jpg"
+      ],
+      "brief": "Dựng bld_wall_straight_corner.glb gồm các biến thể đoạn tường đất nện vát taluy kèm hàng rào tre nhọn trên đỉnh (Straight_L1..L3, Corner_L1..L3).",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg12_9f4c",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D glTF 2.0 Low-Poly phong cách Thronefall cho Module Tường Đất Cổ Loa & Lũy Tre (bld_wall_straight_corner.glb) gồm đầy đủ 6 biến thể Straight_L1..L3 và Corner_L1..L3 dưới cây phân cấp Level_1..Level_3. Đồng bộ chính xác 100% kích thước mét theo đặc tả PG02 buildings_catalog.json (L1: 8.0x3.6x3.5m, L2: 8.0x4.2x4.4m, L3: 8.0x4.8x5.2m; Corner 8.0x8.0m khớp khít lưới 8.0m với sai số mép nối 0.00m), mặt ngoài dốc đứng kè đá tảng + hàng rào tre gai vót nhọn / bọc đồng Đông Sơn + khiên sơn son thếp vàng + đại kỳ phướn Chim Lạc, mặt trong thoải có bậc leo và hành lang gỗ cho xạ thủ nỏ liên châu. Tổng 3.420 tris (400..3.500), 1 vật liệu PBR vertex-color, 427,47 KB (<= 1,5 MB), pivot tâm đáy (0.0, 0.0, 0.0), 0 NaN/Inf, kèm ảnh kiểm định 8 góc PG12_wall_qa.jpg (1600x1160 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T03:48:30Z"
+    },
+    {
+      "task_id": "PG13",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Cổng thành & cầu rút (L1-L3)",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_gatehouse_l1_l3.glb",
+        "04_QA_BUILDS/contact_sheets/PG13_gate_qa.jpg"
+      ],
+      "brief": "Dựng bld_gatehouse_l1_l3.glb với vọng gác 2 mái chồng diêm, cánh cửa gỗ đóng đinh đồng và cầu gỗ bắc qua hào.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg13_9e4b",
+      "last_result_notes": "Hoàn tất 100% mô hình 3D Cổng thành chồng diêm & cầu rút 3 cấp (bld_gatehouse_l1_l3.glb) khớp tuyệt đối ASSET_STYLE_CONTRACT.json và PG02 buildings_catalog.json (L1: 9.5x6.8x7.5m - 822 tris; L2: 10.5x8.6x8.5m - 1118 tris; L3: 11.5x10.5x9.5m - 1326 tris; tổng 3266/3500 tris, 3/4 Draw Calls, 404.6 KB, pivot tâm đáy chính xác [0.0, 0.0, 0.0], 0 NaN/Inf). Gồm 2 ụ thành đất nện Cổ Loa vát taluy kè đá & lũy tre/cọc đồng, cửa gỗ lim đóng đinh đồng Đông Sơn + trống đồng Ngọc Lũ, vọng gác 2 mái chồng diêm cong mũi thuyền gắn đầu đao Chim Lạc, bậc thang hậu thành và cầu gỗ rút căng xích đồng bắc qua hào nước Hoàng Giang, kèm Contact Sheet 6 góc PG13_gate_qa.jpg (1600x1120 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T03:53:40Z"
+    },
+    {
+      "task_id": "PG14",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Tháp Nỏ Liên Châu Cao Lỗ (L1-L3)",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_crossbow_tower_l1_l3.glb",
+        "04_QA_BUILDS/contact_sheets/PG14_tower_qa.jpg"
+      ],
+      "brief": "Dựng bld_crossbow_tower_l1_l3.glb: L1 chòi gỗ thấp, L2 tháp 2 tầng có mái che, L3 pháo đài Nỏ Thần với máy bắn đa nòng bằng đồng.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg14_9e4c",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D Low-Poly Tháp Nỏ Liên Châu Cao Lỗ (bld_crossbow_tower_l1_l3.glb) theo đúng ASSET_STYLE_CONTRACT.json, aulac_lore_balance.json (PG01) và kích thước mét chuẩn trong buildings_catalog.json (PG02): Level_1 Chòi Nỏ Gỗ Tiền Tiêu (4.2x4.2x6.5m, 863 tris, turret nỏ gỗ 1 nòng), Level_2 Tháp Nỏ Hai Tầng Mái Gỗ cong thuyền Đông Sơn (5.0x5.0x8.8m, 1.065 tris, turret nỏ liên châu 3 nòng đồng có hộp tiếp tên), Level_3 Pháo Đài Nỏ Thần Đa Nòng Đồng Thau (5.8x5.8x11.2m, 1.517 tris, đế đất nện Cổ Loa + 4 ụ hỏa hồi + thân bát giác sơn đỏ nẹp đồng khảm trống đồng Ngọc Lũ + 4 chảo lửa + 2 đại kỳ Chim Lạc + turret Nỏ Thần 5 nòng đúc đồng Linh Quang Kim Quy Thần Cơ). Tổng cộng 3.445 tris (<= 3.500), 2 draw calls/level (<= 4), pivot đáy (0.0, 0.000, 0.0), 0 NaN/Inf, kèm ảnh kiểm định 6 góc nhìn ngày/đêm PG14_tower_qa.jpg (1600x1060 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T03:54:40Z"
+    },
+    {
+      "task_id": "PG15",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Vọng lâu trống đồng & đèn hiệu",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_watchtower_bell.glb",
+        "04_QA_BUILDS/contact_sheets/PG15_watchtower_qa.jpg"
+      ],
+      "brief": "Dựng bld_watchtower_bell.glb tháp canh cao treo trống đồng báo động và chảo lửa dẫn đường ban đêm.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg01_8421",
+      "last_result_notes": "Hoàn tất 100% PG15 Vọng lâu trống đồng & đèn hiệu (bld_watchtower_bell.glb) đạt chuẩn Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords): bỏ hoàn toàn flat-shaded paper-craft, bo cạnh mượt bevel/smooth normals <=38 độ, 4 vật liệu PBR packed 256x256 PNG (Albedo/Normal/ORM + Emissive cho chảo lửa đèn hiệu), gồm bệ đất nện Cổ Loa giật cấp, khung gỗ lim giằng chéo, thang gỗ, sàn canh có lan can và cờ phướn sơn son thếp vàng, mái ngói đất nung cong hình thuyền, Trống Đồng Đông Sơn treo ngang kèm dùi đánh và chảo lửa đèn hiệu phát sáng ban đêm. Đạt 100% kiểm định: 3.388 tris (400-3.500), 4 draw calls (<=4), 0,717 MB (<=1,5 MB), pivot đáy min_y=0,0000m, 0 NaN/Inf.",
+      "last_result_at_utc": null
+    },
+    {
+      "task_id": "PG16",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Đê trị thủy & cống hào nước",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_dyke_sluice.glb",
+        "04_QA_BUILDS/contact_sheets/PG16_dyke_qa.jpg"
+      ],
+      "brief": "Dựng bld_dyke_sluice.glb đoạn đê kè đá/gỗ có cửa cống điều tiết nước nối sông Hoàng Giang vào hào Cổ Loa.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg02_a7f3",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D Đê trị thủy & cống hào nước Cổ Loa (bld_dyke_sluice.glb) 3 cấp L1-L3 theo đúng ASSET_STYLE_CONTRACT.json v2.0.0 (Stylized PBR Painterly Realism kiểu Age of Empires IV / Manor Lords, smooth normals bo cạnh <=38 độ, 4 bản đồ PBR 512px nhúng trực tiếp gồm Albedo, Normal, ORM, Emissive) khớp 1:1 kích thước trong buildings_catalog.json, 3.462 tris (<=3.500), 3 draw calls (<=4), 730,5 KB (<=1,5 MB), kèm ảnh kiểm định đa góc ngày/đêm PG16_dyke_qa.jpg (1600x1040 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T05:38:00Z"
+    },
+    {
+      "task_id": "PG17",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Bẫy chông tre & cọc gỗ ngầm",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_trap_stakes_caltrops.glb",
+        "04_QA_BUILDS/contact_sheets/PG17_traps_qa.jpg"
+      ],
+      "brief": "Dựng bld_trap_stakes_caltrops.glb gồm cụm chông tre vát nhọn đặt hầm, cọc gỗ nhọn lòng sông và bàn chông sắt/đồng.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg03_a4f2",
+      "last_result_notes": "Hoàn thiện PG17 (Mô hình 3D Bẫy chông tre & cọc gỗ ngầm) theo chuẩn Stylized PBR v2.0 gồm 3 cụm: hầm chông tre vát nhọn 9 mũi khung gỗ lim, cụm 5 cọc gỗ lim lòng sông bọc đai đồng thau Đông Sơn kèm xà giằng, và bàn chông gỗ gắn 8 mũi đồng 3 cạnh cùng 6 chông 4 cạnh rải mặt đất. Đã xuất ảnh kiểm định đa góc JPEG Q95 1600x1020.",
+      "last_result_at_utc": null
+    },
+    {
+      "task_id": "PG18",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Cầu gỗ & cầu đá nối 3 vòng thành",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_bridge_wooden_stone.glb",
+        "04_QA_BUILDS/contact_sheets/PG18_bridge_qa.jpg"
+      ],
+      "brief": "Dựng bld_bridge_wooden_stone.glb dài 14m rộng 6m bắc qua hào nước với lan can gỗ và trụ cột chạm đầu chim.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg04_c91e",
+      "last_result_notes": "Hoàn tất mô hình 3D Cầu gỗ & cầu đá nối 3 vòng thành Cổ Loa (PG18) theo chuẩn Stylized PBR v2.0 (Age of Empires IV / Manor Lords): kích thước chuẩn 14.0m x 6.0m, 3 nhịp vòm đá với trụ cắt nước, mặt cầu gỗ lim vồng bo cạnh, lan can 2 tầng, 8 trụ cột chạm đầu Chim Lạc đồng thau Đông Sơn ánh kim có lớp patina gỉ đồng và cổng mái ngói đất nung cong hình thuyền ở nhịp giữa. Toàn bộ lưới mượt crease <= 38 độ, 12 texture PBR nhúng (Albedo/Normal/MetallicRoughness 256px), pivot tâm đáy (0.0, 0.0, 0.0), 3.080 tris, 4 draw calls, 0.506 MB, 0 NaN/Inf.",
+      "last_result_at_utc": null
+    },
+    {
+      "task_id": "PG19",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Kỳ đài Trống Đồng Ngọc Lũ Hero",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_shrine_bronze_drum.glb",
+        "04_QA_BUILDS/contact_sheets/PG19_shrine_qa.jpg"
+      ],
+      "brief": "Dựng bld_shrine_bronze_drum.glb đài thờ mặt trời 12 cánh và trống đồng Ngọc Lũ phóng đại làm công trình biểu tượng tăng sĩ khí.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg05_6c37",
+      "last_result_notes": "Hoàn thiện Kỳ đài Trống Đồng Ngọc Lũ Hero (bld_shrine_bronze_drum.glb) theo chuẩn Stylized PBR v2.0 (Age of Empires IV / Manor Lords): bệ 3 tầng đất nện Cổ Loa & đá chạm bo cạnh kèm 4 lối tam cấp tứ hướng, đài thờ mặt trời 12 cánh nổi 3D bằng đồng thau cổ, giá đỡ gỗ lim sơn son thếp vàng, trống đồng Ngọc Lũ phóng đại chuẩn dáng Heger I (chân choãi, lưng thắt, tang phồng, quai kép, 4 tượng cóc/chim Lạc trên viền mặt trống khắc mặt trời 12 cánh & chim Lạc), 4 trụ nghi lễ gỗ lim mái ngói đất nung đầu Chim Lạc và 4 lư lửa đồng thau.",
+      "last_result_at_utc": null
+    },
+    {
+      "task_id": "PG20",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_BUILDING",
+      "title": "Mô hình 3D Xưởng chế tạo tên đồng 3 cạnh",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/buildings",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/buildings/bld_armory_siege_workshop.glb",
+        "04_QA_BUILDS/contact_sheets/PG20_armory_qa.jpg"
+      ],
+      "brief": "Dựng bld_armory_siege_workshop.glb xưởng vũ khí chứa giá nỏ liên châu, bó tên đồng 3 cạnh và bệ lắp máy ném đá.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg06_bba7",
+      "last_result_notes": "Hoan thanh PG20 (Xuong che tao ten dong 3 canh & co gioi cong thanh Au Lac) theo chuan Stylized PBR v2.0 (Age of Empires IV / Manor Lords). Bao gom mai ngói dat nung cong hinh thuyen voi mui Chim Lac, khung go lim bo canh mem, nen dat nen Co Loa, lo duc mui ten dong 3 canh, 3 thung bo ten dong 3 canh, gia no lien chau, va be lap may nem da cung kim tu thap dan da. Tich hop 12 ban do PBR 256x256 (Albedo/Normal/ORM) trong 4 draw calls, 2848 tris, 585.1 KB, pivot tam day chinh xac (0,0,0), 0 NaN/Inf. Hoan tat 100% lan ASSET_BUILDING (PG05..PG20).",
+      "last_result_at_utc": "2026-12-17T06:02:10Z"
+    },
+    {
+      "task_id": "PG21",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_ENV_QA",
+      "title": "Mô hình 3D Lũy tre làng 3 biến thể",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/environment",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/environment/env_bamboo_groves.glb",
+        "04_QA_BUILDS/contact_sheets/PG21_bamboo_qa.jpg"
+      ],
+      "brief": "Dựng env_bamboo_groves.glb gồm 3 cụm tre (Bamboo_Small, Bamboo_Dense, Bamboo_Border) chuẩn Low-Poly cho InstancedMesh.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg09_8515",
+      "last_result_notes": "Hoàn tất PG21 (Lũy tre làng 3 biến thể InstancedMesh: Bamboo_Small, Bamboo_Dense, Bamboo_Border) theo chuẩn Stylized PBR v2.0 (Age of Empires IV / Manor Lords): thân tre cong mềm có đốt nổi, tán lá tre rủ nhiều tầng, mô đất nện làng cổ và thanh giằng tre vàng trên Bamboo_Border, tích hợp sẵn 3 bản đồ PBR 512px (Albedo, Normal, ORM) trong .glb, đạt 100% tiêu chuẩn ngân sách đa giác (1482/1500 tris), 3/3 draw calls và 520.88 KB <= 1 MB.",
+      "last_result_at_utc": null
+    },
+    {
+      "task_id": "PG22",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_ENV_QA",
+      "title": "Mô hình 3D Cây đa, cây gạo, lau sậy ven sông",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/environment",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/environment/env_banyan_ancient_trees.glb",
+        "04_QA_BUILDS/contact_sheets/PG22_trees_qa.jpg"
+      ],
+      "brief": "Dựng env_banyan_ancient_trees.glb gồm Cây Đa cổ thụ tán rộng, Cây Gạo hoa đỏ Low-Poly và khóm lau sậy ven hào.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg07_b37a",
+      "last_result_notes": "Hoan tat PG22 (Cay da co thu tan rong co re phu, Cay gao hoa do son mai Dong Son, Khom lau say ven hao song Hoang Giang) chuan Stylized PBR v2.0 voi 3 vat lieu PBR dung chung (Albedo + Normal + ORM 512x512), smooth normals, 0 NaN/Inf, pivot day (0.0, 0.0, 0.0), tong 1,336 tris (275.8 KB) va anh kiem dinh 6 goc PG22_trees_qa.jpg.",
+      "last_result_at_utc": null
+    },
+    {
+      "task_id": "PG23",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_ENV_QA",
+      "title": "Mô hình 3D Đá ghềnh & kè bờ sông Hoàng Giang",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/environment",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/environment/env_river_rocks_cliffs.glb",
+        "04_QA_BUILDS/contact_sheets/PG23_rocks_qa.jpg"
+      ],
+      "brief": "Dựng env_river_rocks_cliffs.glb các cụm đá tảng góc cạnh và kè đá bờ sông.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg08_7b3a",
+      "last_result_notes": "Hoàn thiện PG23 (Đá ghềnh & kè bờ sông Hoàng Giang) chuẩn Stylized PBR v2.0 (Age of Empires IV / Manor Lords): cụm đá tảng phân tầng phủ rêu, vách đá ghềnh Hoàng Giang cao 3.01m và đoạn kè đá hộc 2 tầng kết hợp bờ đất nện Cổ Loa + 5 cọc gỗ lim + 2 thanh tre giằng; pháp tuyến bo cạnh mềm góc <= 38 độ, 3 bộ texture PBR đóng gói (Albedo 512px, Normal 384px, ORM 384px), 1.056 tris (ngân sách 150-1500), 3 draw calls (<=3), 639.3 KB (<=1.0 MB), pivot tâm đáy (0, 0, 0), 0 NaN/Inf. Đã xuất và kiểm định ảnh đa góc PG23_rocks_qa.jpg (1600x1000 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T06:16:30Z"
+    },
+    {
+      "task_id": "PG24",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_ENV_QA",
+      "title": "Mô hình 3D Thuyền nan & bè tre dân sự",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/environment",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/environment/env_wooden_boats_civil.glb",
+        "04_QA_BUILDS/contact_sheets/PG24_boats_qa.jpg"
+      ],
+      "brief": "Dựng env_wooden_boats_civil.glb gồm thuyền nan câu cá và bè chở lương thảo trên sông.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg12_7c9a",
+      "last_result_notes": "Hoàn tất 100% PG24 chuẩn Stylized PBR v2.0 (Age of Empires IV / Manor Lords Painterly Realism theo ASSET_STYLE_CONTRACT.json v2.0). Gồm 2 node độc lập Boat_Fishing_Nan (thuyền nan đan tre trét nhựa, mui lá cọ vòm, ván sàn, mái chèo, giỏ cá viền đồng, mũi đồng Đông Sơn) và Raft_Supply_Bamboo (7 ống tre già uốn mũi, đà gỗ lim, dây mây, 4 bao lúa nếp, 2 chum gốm Đông Sơn, hòm gỗ nẹp đồng, sào đẩy và cờ hiệu đỏ sơn mài viền vàng). Đạt 100% ngân sách đa giác (1410 <= 1500 tris), 2 draw calls (<= 3), dung lượng 807.5 KB (<= 1.0 MB), pivot tâm đáy chuẩn (0,0,0), 0 NaN/Inf.",
+      "last_result_at_utc": null
+    },
+    {
+      "task_id": "PG25",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_ENV_QA",
+      "title": "Mô hình 3D Đạo cụ làng cổ & đèn đuốc ban đêm",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/environment",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/environment/env_village_props.glb",
+        "04_QA_BUILDS/contact_sheets/PG25_props_qa.jpg"
+      ],
+      "brief": "Dựng env_village_props.glb gồm cột đuốc đứng, giếng đá làng, đống rơm, xe kéo gỗ và chum nước.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg11_9a7e",
+      "last_result_notes": "Hoàn tất PG25 theo chuẩn đồ họa mới Stylized PBR v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1), bỏ hoàn toàn flat-shaded paper-craft. Đạt 100% ngân sách environment_and_vfx (1309/1500 tris, 3/3 draw calls, 385.9 KB <= 1.0 MB, pivot 0,0,0, 0 NaN/Inf) kèm ảnh QA đa góc Ngày/Đêm 1600x1080 JPEG.",
+      "last_result_at_utc": "2026-12-17T07:31:50Z"
+    },
+    {
+      "task_id": "PG26",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_ENV_QA",
+      "title": "Mô hình 3D Cờ phướn Chim Lạc Đông Sơn",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/environment",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/environment/env_banner_flags_aulac.glb",
+        "04_QA_BUILDS/contact_sheets/PG26_flags_qa.jpg"
+      ],
+      "brief": "Dựng env_banner_flags_aulac.glb cờ hiệu hình tam giác/đuôi nheo màu đỏ sơn mài viền vàng đồng cùng cờ cảnh báo địch.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg13_37d8",
+      "last_result_notes": "Hoàn thiện PG26 (Cờ phướn Chim Lạc Đông Sơn) chuẩn Stylized PBR v2.0 (Age of Empires IV / Manor Lords): 3 biến thể (Cờ hiệu tam giác Chim Lạc Âu Lạc đỉnh tượng đồng Chim Lạc 3D, Cờ phướn đuôi nheo xà ngang đồng, và Cờ cảnh báo địch màu sắt-đỏ thẫm kèm cồng báo động), bo cạnh smooth shading <=38 độ, 3 draw calls kèm texture PBR Albedo/Normal/ORM <=512px, 1470 tris (ngân sách 150-1500), 750.8 KB (<=1 MB), pivot tâm đáy (0.0, 0.0, 0.0), xuất kèm ảnh kiểm định 4 góc JPEG Q95.",
+      "last_result_at_utc": "2026-12-17T07:33:30Z"
+    },
+    {
+      "task_id": "PG27",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_ENV_QA",
+      "title": "Địa hình 3D & tọa độ 3 vòng thành Cổ Loa",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/environment",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/environment/env_coloa_terrain_layout.json",
+        "02_ASSETS_3D/environment/env_coloa_heightmap.glb",
+        "04_QA_BUILDS/contact_sheets/PG27_terrain_qa.jpg"
+      ],
+      "brief": "Sinh bản đồ địa hình 240x240m 3 vòng thành đất xoắn ốc Cổ Loa + hào nước thông sông Hoàng Giang + danh sách tọa độ 18 ô quy hoạch và đường đi.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg04_b7e2",
+      "last_result_notes": "Do PG04 đã được worker pg02_8d4b nhận khóa và hoàn thành (00_STATE/results/PG04_result.json), worker pg04_b7e2 (vòng lịch AULAC_PG04) tự động chuyển tiếp nhận nhiệm vụ pending ưu tiên cao chưa bị khóa PG27 theo quy tắc Zero-Overlap. Hoàn thành 100% địa hình 3D Low-Poly 240x240m Thành Cổ Loa (env_coloa_heightmap.glb: 1.422 tris <= 1.500, 2/3 draw calls, 194.2 KB <= 1.0 MB, pivot tâm đáy chính xác [0.0, 0.0, 0.0], 0 NaN/Inf) gồm 2 node Terrain_CoLoa_3Rings (1.294 tris) và Water_HoangGiang_Moats (128 tris), đặc tả đầy đủ 18 ô quy hoạch xây dựng (PLOT_01..PLOT_18, 0 xung đột), 12 ụ hỏa hồi mặt thành (+25% tầm bắn), 17 cổng/cầu/cống, 7 tuyến ngự đạo - thủy lộ, 8 lộ trình quân Tần/Triệu và lưới cao độ 65x65 đồng bộ 100% với PG01/PG02/PG03, kèm ảnh kiểm định PG27_terrain_qa.jpg (1600x1120 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T03:58:15Z"
+    },
+    {
+      "task_id": "PG28",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_ENV_QA",
+      "title": "Preset ánh sáng 4 thời khắc Đông Sơn",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/environment"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/environment/env_sky_lighting_presets.json"
+      ],
+      "brief": "Xuất thông số ánh sáng Three.js cho 4 thời khắc (Bình minh xây thành, Trưa nắng, Hoàng hôn báo động, Đêm công thành).",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg14_7b3a",
+      "last_result_notes": "Hoàn tất 100% PG28 chuẩn Stylized PBR v2.0 (Age of Empires IV / Manor Lords): đầy đủ 4 preset Three.js (dawn_build, noon_sun, dusk_alert, night_siege) với sky dome, FogExp2, DirectionalLight key + rim fill + PCFSoftShadowMap phủ trọn bản đồ Cổ Loa 240x240m, HemisphereLight, IBL calibration cho 6 nhóm vật liệu Đông Sơn, nước hào Hoàng Giang, đèn điểm đuốc/chảo lửa/lò đồng/Nỏ Thần, emissive multipliers, bloom/color grading và ảnh kiểm định 4 khung PG28_lighting_qa.jpg render trực tiếp từ thông số JSON.",
+      "last_result_at_utc": "2026-12-17T07:53:00Z"
+    },
+    {
+      "task_id": "PG29",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_ENV_QA",
+      "title": "Mô hình 3D Mũi tên đồng 3 cạnh, loạt Nỏ Thần & sóng nước",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/vfx",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/vfx/vfx_projectiles_traps.glb",
+        "04_QA_BUILDS/contact_sheets/PG29_vfx_qa.jpg"
+      ],
+      "brief": "Dựng vfx_projectiles_traps.glb gồm mũi tên đồng 3 cạnh đơn, chùm 5 mũi tên Nỏ Thần và vòng sóng nước/trống đồng.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg03_7e9a",
+      "last_result_notes": "Do PG03 đã được worker pg01_f21a nhận khóa và hoàn thành, worker pg03_7e9a tự động chọn task pending ưu tiên cao chưa bị khóa PG29 theo quy trình Zero-Overlap. Đã hoàn thành 100% mô hình glTF 2.0 Low-Poly vfx_projectiles_traps.glb gồm 3 node chuẩn pivot đáy (0.0, min_y=0.0, 0.0): (1) Bolt_Bronze_3Wing (166 tris — mũi tên đồng 3 cạnh Cầu Vực hướng +Z, rãnh máu gỉ đồng cổ, thân tre, lông vũ Chim Lạc đỏ sơn mài), (2) Volley_Divine_Crossbow_5 (790 tris — chùm 5 mũi tên Nỏ Thần Linh Quang Kim Quy xếp đội hình chữ V kèm cung sóng xung kích vàng đồng & 5 vệt quang tiễn), (3) Wave_Water_Bronze_Drum (480 tris — 2 vòng sóng nước sông Hoàng Giang kết hợp vòng sóng âm & Mặt Trời 12 tia Trống Đồng Ngọc Lũ); tổng 1.436 tris (150-1.500), 3/3 draw calls, 0 NaN/Inf, kèm ảnh kiểm định 6 góc PG29_vfx_qa.jpg (1600x1200 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T03:46:55Z"
+    },
+    {
+      "task_id": "PG30",
+      "assigned_account": "phiet.gemini@gmail.com",
+      "lane": "ASSET_ENV_QA",
+      "title": "Bộ kiểm định tự động 30 asset nhóm PG",
+      "status": "ready_for_qa",
+      "priority": 4,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "04_QA_BUILDS/reports"
+      ],
+      "deliverables": [
+        "04_QA_BUILDS/reports/qa_buildings_env_audit_pack.py"
+      ],
+      "brief": "Viết script Python kiểm định toàn bộ file .glb/.json của nhóm PG01..PG29 (pivot đáy, poly budget, 0 NaN/Inf, UTF-8 sạch).",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "pg02_c4e9",
+      "last_result_notes": "Hoàn thành 100% bộ kiểm định tự động PG30 (qa_buildings_env_audit_pack.py, 39.618 B, thuần thư viện chuẩn Python 3, UTF-8 sạch 0 lỗi), khép kín cột mốc 30/30 nhiệm vụ Pha 1 (PG01..PG30) của phiet.gemini@gmail.com. Các lượt lịch tiếp theo sẽ tự động chuyển sang Pha 2 rà soát và nâng cấp các tài sản v1.0 lên chuẩn Stylized PBR v2.0.",
+      "last_result_at_utc": "2026-12-17T11:17:10Z"
+    },
+    {
+      "task_id": "VO01",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_AULAC",
+      "title": "Mô hình 3D Tướng An Dương Vương (Hero)",
+      "status": "ready_for_qa",
+      "priority": 1,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_aulac",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_aulac/char_hero_an_duong_vuong.glb",
+        "04_QA_BUILDS/contact_sheets/VO01_adv_qa.jpg"
+      ],
+      "brief": "Dựng char_hero_an_duong_vuong.glb phong cách Low-Poly sắc nét: mũ trụ lông Chim Lạc vàng đồng, áo giáp vảy đồng, choàng đỏ và cây Nỏ Thần trên tay.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo01_a7f3",
+      "last_result_notes": "Hoàn thành mô hình 3D Low-Poly Tướng An Dương Vương (1185 tris, 3 draw calls, 135.2 KB, pivot đáy chính xác 0.0, 0 NaN/Inf) đúng bảng màu Đông Sơn - Âu Lạc trong ASSET_STYLE_CONTRACT.json: mũ trụ lông Chim Lạc vàng đồng, giáp vảy đồng 4 tầng kèm hộ tâm kính & mặt khóa trống đồng, áo choàng đỏ viền vàng và Nỏ Thần Liên Châu Kim Quy lắp 3 mũi tên đồng Cổ Loa; kèm ảnh kiểm định 6 góc VO01_adv_qa.jpg (JPEG Q95 1600x1060).",
+      "last_result_at_utc": "2026-12-17T03:39:15Z"
+    },
+    {
+      "task_id": "VO02",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_AULAC",
+      "title": "Mô hình 3D Danh tướng Cao Lỗ (Tướng chế nỏ)",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_aulac",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_aulac/char_hero_cao_lo.glb",
+        "04_QA_BUILDS/contact_sheets/VO02_caolo_qa.jpg"
+      ],
+      "brief": "Dựng char_hero_cao_lo.glb mặc giáp chiến đồng-da, cầm nỏ liên châu cỡ lớn và cuộn bản đồ thành Cổ Loa.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo02_8b4d",
+      "last_result_notes": "Hoàn thành mô hình 3D Low-Poly Danh tướng Cao Lỗ char_hero_cao_lo.glb (1155 tris, 3 draw calls, 138.1 KB, pivot đáy chính xác min_y=0.0 tại (0,0,0), 0 NaN/Inf, COLOR_0 VEC4 linear RGBA) đúng bảng màu Đông Sơn - Âu Lạc trong ASSET_STYLE_CONTRACT.json và sử liệu PG01: giáp chiến đồng-da kèm hộ tâm phiến Đông Sơn, ống tên đồng sau lưng, tay phải cầm Đại Nỏ Liên Châu cải tiến lắp hộp tiếp tên và 3 mũi tên đồng Cổ Loa 3 cạnh, tay trái cầm Cuộn Bản Đồ Thành Cổ Loa mở nổi 3 vòng thành xoắn ốc và hào sông Hoàng Giang; kèm ảnh kiểm định đa góc VO02_caolo_qa.jpg (JPEG Q95 1600x1060).",
+      "last_result_at_utc": "2026-12-17T03:54:10Z"
+    },
+    {
+      "task_id": "VO03",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_AULAC",
+      "title": "Mô hình 3D Bộ binh giáo đồng Âu Lạc",
+      "status": "ready_for_qa",
+      "priority": 1,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_aulac",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_aulac/unit_aulac_spearman.glb",
+        "04_QA_BUILDS/contact_sheets/VO03_spearman_qa.jpg"
+      ],
+      "brief": "Dựng unit_aulac_spearman.glb đội mũ đồng thau, đóng khố/áo chiến họa tiết Đông Sơn, tay cầm giáo dài và khiên gỗ viền đồng.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo03_3e3d",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D Low-Poly Bộ binh giáo đồng Âu Lạc unit_aulac_spearman.glb (1068 tris trong ngân sách 250-1200, 3 draw calls <= 3, 128.07 KB, pivot tâm đáy chính xác [0.0, 0.0, 0.0], 0 NaN/Inf) chuẩn bảng màu Đông Sơn - Âu Lạc trong ASSET_STYLE_CONTRACT.json và tương thích rig VO12: mũ đồng thau vành gỉ đồng xanh #4A7C6F có sống mũ cánh Chim Lạc vàng #D9A738, hộ tâm phiến đồng chạm mặt trời, áo chiến và vạt khố sơn son #B33228 viền họa tiết Đông Sơn #F0E2C8, giáo dài 2.37m mũi búp đa có sống nổi và tua đỏ kèm đốc giáo đồng, khiên gỗ #7D522D viền đồng thau đóng nổi ngôi sao mặt trời Đông Sơn, cùng ảnh kiểm định 6 góc VO03_spearman_qa.jpg (1600x1080 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T03:49:25Z"
+    },
+    {
+      "task_id": "VO04",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_AULAC",
+      "title": "Mô hình 3D Xạ thủ nỏ liên châu",
+      "status": "ready_for_qa",
+      "priority": 1,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_aulac",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_aulac/unit_aulac_crossbowman.glb",
+        "04_QA_BUILDS/contact_sheets/VO04_crossbow_qa.jpg"
+      ],
+      "brief": "Dựng unit_aulac_crossbowman.glb trang phục nhẹ linh hoạt, đeo ống tên đồng sau lưng, cầm nỏ liên châu gỗ-đồng.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo04_c4e9",
+      "last_result_notes": "Hoàn tất 100% unit_aulac_crossbowman.glb (1112 tris, 1 draw call, 138.51 KB, pivot đáy [0.0, 0.0, 0.0], 0 NaN/Inf, bảng màu Đông Sơn - Âu Lạc chuẩn ASSET_STYLE_CONTRACT.json: trang phục chiến bào nhẹ linh hoạt, hộ tâm đồng, khăn vấn đỏ cắm lông Chim Lạc, đeo ống tên đồng Đông Sơn sau lưng kèm chùm tên lông vũ & tên đồng 3 cạnh dự phòng, hai tay cầm nỏ liên châu gỗ-đồng có hộp tiếp tên sơn đỏ, cần gạt nạp liên hoàn và mũi tên đồng 3 cạnh nạp sẵn) kèm ảnh kiểm định 6 góc VO04_crossbow_qa.jpg (JPEG Q95 1600x1100).",
+      "last_result_at_utc": "2026-12-17T03:48:15Z"
+    },
+    {
+      "task_id": "VO05",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_AULAC",
+      "title": "Mô hình 3D Chiến binh rìu chiến Đông Sơn",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_aulac",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_aulac/unit_aulac_axeman.glb",
+        "04_QA_BUILDS/contact_sheets/VO05_axeman_qa.jpg"
+      ],
+      "brief": "Dựng unit_aulac_axeman.glb thân hình vạm vỡ, giáp ngực đồng, tay cầm rìu lưỡi xéo Đông Sơn đặc trưng.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo05_9c4e",
+      "last_result_notes": "Hoàn tất 100% mô hình 3D Low-Poly Chiến binh rìu chiến Đông Sơn (unit_aulac_axeman.glb: 1135 tris, 2 draw calls, 142.05 KB, kích thước 0.979m x 2.012m x 1.137m, pivot tâm đáy chính xác [0.0, 0.0, 0.0], 0 NaN/Inf, COLOR_0 VEC4 linear RGBA tương thích Three.js InstancedMesh) theo đúng bảng màu Đông Sơn - Âu Lạc trong ASSET_STYLE_CONTRACT.json: thân hình chữ V vạm vỡ, giáp ngực đồng Hộ Tâm Phiến chạm nổi đĩa ten đồng & ngôi sao mặt trời trống đồng, giáp vai đồng xếp lớp, vòng cổ nanh thú, khăn quấn đỏ đính vòng trán đồng và đôi lông Chim Lạc, khố chiến sơn đỏ viền vàng kèm giáp hông & giáp ống quyển đồng; tay phải nắm chắc Rìu Lưỡi Xéo Đông Sơn đặc trưng (họng tra cán đồng 3 đai nổi, mũi rìu vểnh cao sắc nhọn, rìa lưỡi xéo mài vát ánh vàng và hoa văn đồng xanh đúc nổi trên má rìu), tay trái mang hộ uyển đồng kiêm thuẫn nhỏ đỡ đòn, kèm ảnh kiểm định 6 góc VO05_axeman_qa.jpg (JPEG Q95 1600x1080).",
+      "last_result_at_utc": "2026-12-17T03:50:25Z"
+    },
+    {
+      "task_id": "VO06",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_AULAC",
+      "title": "Mô hình 3D Voi chiến Âu Lạc",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_aulac",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_aulac/unit_aulac_war_elephant.glb",
+        "04_QA_BUILDS/contact_sheets/VO06_elephant_qa.jpg"
+      ],
+      "brief": "Dựng unit_aulac_war_elephant.glb có bành gỗ sơn đỏ trên lưng, giáp trán đồng cho voi và quản tượng.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo06_b4e9",
+      "last_result_notes": "Hoàn thiện mô hình 3D Low-Poly Voi chiến Âu Lạc unit_aulac_war_elephant.glb (1181/1200 tris, 3/3 draw calls, 110.75 KB, pivot (0.0, min_y=0.0, 0.0), +Y up, +Z forward, 0 NaN/Inf) có giáp trán đồng Đông Sơn đúc mặt trời, bành gỗ sơn đỏ treo khiên trống đồng + cờ Âu Lạc và quản tượng đội mũ đồng cầm câu liêm; kèm ảnh kiểm định 6 góc VO06_elephant_qa.jpg (JPEG Q95 1600x1100).",
+      "last_result_at_utc": "2026-12-17T03:49:00Z"
+    },
+    {
+      "task_id": "VO07",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_AULAC",
+      "title": "Mô hình 3D Chiến thuyền mũi cong Đông Sơn",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_aulac",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_aulac/unit_aulac_warboat.glb",
+        "04_QA_BUILDS/contact_sheets/VO07_warboat_qa.jpg"
+      ],
+      "brief": "Dựng unit_aulac_warboat.glb dáng thuyền chiến mũi cong chạm đầu chim Lạc, mái chèo hai bên và lầu nhỏ bắn nỏ.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 2,
+      "last_worker_id": "vo07_v2_9c4e",
+      "last_result_notes": "Hoàn tất nâng cấp Pha 2 chuẩn Stylized PBR Painterly Realism v2.0.0 cho Chiến thuyền mũi cong Đông Sơn (VO07): chuyển toàn bộ từ flat-shaded v1 sang smooth normals với góc gãy <= 38 độ, 3 vật liệu PBR (9 bản đồ Albedo/Normal/ORM nhúng sẵn: gỗ lim ghép ván, sơn son thếp vàng Âu Lạc, đồng Đông Sơn chạm nổi kèm gỉ đồng patina, mái lá đan vàng, mái chèo gỗ ướt nước, nỏ Liên Châu trong node `turret` xoay được). Đạt 100% kiểm định nhị phân glTF 2.0 và đã xuất kèm bảng kiểm định đa góc 6 góc 2x-SSAA (bao gồm góc hoàng hôn chiến trận đêm).",
+      "last_result_at_utc": null
+    },
+    {
+      "task_id": "VO08",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_AULAC",
+      "title": "Mô hình 3D Dân làng & thợ đắp thành",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_aulac",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_aulac/unit_aulac_villager_builder.glb",
+        "04_QA_BUILDS/contact_sheets/VO08_villager_qa.jpg"
+      ],
+      "brief": "Dựng unit_aulac_villager_builder.glb mang gánh đất / búa gỗ xây thành, nón lá cổ hoặc khăn vấn đầu.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo08_8e4d",
+      "last_result_notes": "Hoàn tất unit_aulac_villager_builder.glb (1145 tris, 1 draw call, pivot 0,0,0) mang đòn gánh sọt đất đắp thành Cổ Loa, búa vồ gỗ viền đồng, nón lá cổ & khăn vấn đầu; kèm VO08_villager_qa.jpg.",
+      "last_result_at_utc": "2026-12-17T03:47:30Z"
+    },
+    {
+      "task_id": "VO09",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_AULAC",
+      "title": "Mô hình 3D Kỵ binh trinh sát Âu Lạc",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_aulac",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_aulac/unit_aulac_cavalry_scout.glb",
+        "04_QA_BUILDS/contact_sheets/VO09_cavalry_qa.jpg"
+      ],
+      "brief": "Dựng unit_aulac_cavalry_scout.glb chiến mã nhỏ vùng núi Bắc Bộ, kỵ sĩ cầm giáo nhẹ và tù và báo động.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo09_9c4e",
+      "last_result_notes": "Hoàn tất 100% mô hình 3D Low-Poly Kỵ binh trinh sát Âu Lạc (unit_aulac_cavalry_scout.glb: 1049 tris, 2 draw calls, 131.35 KB, kích thước 0.815m x 1.966m x 1.831m, pivot tâm đáy chính xác [0.0, 0.0, 0.0], 0 NaN/Inf) theo đúng bảng màu Đông Sơn - Âu Lạc trong ASSET_STYLE_CONTRACT.json: chiến mã nhỏ vùng núi Bắc Bộ thân đầm chắc, bờm xén gọn, thảm yên sơn đỏ viền vàng, đai ngực khảm phalera đồng Đông Sơn; kỵ sĩ trinh sát mang hộ tâm đồng, khăn đỏ đính đôi lông Chim Lạc, tay phải cầm giáo nhẹ cán tre mũi đồng lá tre tua đỏ hướng +Z, tay trái nâng cao tù và báo động sừng trâu nạm vành đồng, kèm ống tre đeo lao dự phòng sau yên và ảnh kiểm định đa góc VO09_cavalry_qa.jpg (JPEG Q95 1600x1040).",
+      "last_result_at_utc": "2026-12-17T03:48:35Z"
+    },
+    {
+      "task_id": "VO10",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_AULAC",
+      "title": "Mô hình 3D Đội trống đồng cổ vũ",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_aulac",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_aulac/unit_aulac_drummer_buff.glb",
+        "04_QA_BUILDS/contact_sheets/VO10_drummer_qa.jpg"
+      ],
+      "brief": "Dựng unit_aulac_drummer_buff.glb chiến sĩ đánh trống đồng đeo trước ngực hoặc trên giá gánh đôi để buff sĩ khí.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo10_8b3e",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D Low-Poly Đội trống đồng cổ vũ Âu Lạc (unit_aulac_drummer_buff.glb: 1196 tris, 1 draw call, 134.53 KB, màu đỉnh COLOR_0 theo ASSET_STYLE_CONTRACT.json, tương thích trực tiếp THREE.InstancedMesh, pivot chính xác tại tâm đáy 0,0,0) gồm chiến sĩ mũ lông Chim Lạc Đông Sơn, quai đeo chéo đỡ khung gỗ trống đồng Ngọc Lũ Heger I chạm nổi sao mặt trời 8 cánh + 4 tượng cóc đồng, đôi tay vung dùi trống nỉ đỏ và giá cờ hiệu sĩ khí sau lưng; kèm ảnh kiểm định 6 góc nhìn VO10_drummer_qa.jpg (1600x1100 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T03:49:10Z"
+    },
+    {
+      "task_id": "VO11",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_AULAC",
+      "title": "Mô hình 3D Hiệu kỳ thủ Chim Lạc",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_aulac",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_aulac/unit_aulac_bannerman.glb",
+        "04_QA_BUILDS/contact_sheets/VO11_bannerman_qa.jpg"
+      ],
+      "brief": "Dựng unit_aulac_bannerman.glb cầm đại kỳ Âu Lạc đỏ-vàng cao vượt đầu đội hình.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo11_8daa",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D Low-Poly Hiệu kỳ thủ Chim Lạc (unit_aulac_bannerman.glb, cao 3.69m vượt đầu đội hình) theo chuẩn ASSET_STYLE_CONTRACT.json: chiến binh đội vòng đồng 3 lông vũ Chim Lạc, hộ tâm phiến đồng Đông Sơn, khánh trống đồng hộ lưng, xà cạp đồng, khiên mây viền đồng hộ thủ, hai tay nắm vững đại kỳ Âu Lạc đỏ sơn mài (#B33228) viền vàng kim (#D9A738) lượn sóng 3D 3 đuôi nheo đắp nổi Mặt Trời Đông Sơn 8 tia đối xứng hai mặt, xà ngang mũi thuyền treo tua mao đỏ-vàng và đỉnh kỳ đài tượng Chim Lạc vàng tung cánh. Gồm 1.147 tam giác, 3 draw calls (COLOR_0 linear RGB tương thích Three.js InstancedMesh), pivot chính xác tại (0.0, min_y=0.0, 0.0), 0 NaN/Inf, kèm ảnh kiểm định 6 góc VO11_bannerman_qa.jpg (1600x1200 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T03:50:40Z"
+    },
+    {
+      "task_id": "VO12",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_AULAC",
+      "title": "Bộ tham số animation procedural cho InstancedMesh",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_aulac"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_aulac/char_rig_pose_pack_aulac.json"
+      ],
+      "brief": "Xuất bảng thông số nhịp lắc bước đi, vung vũ khí, giương nỏ và ngã gục bằng biến đổi ma trận nhanh cho Three.js InstancedMesh.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo12_7e2c",
+      "last_result_notes": "Hoàn thành 100% bộ tham số animation procedural biến đổi ma trận nhanh (Euler YXZ + Scale bảo toàn thể tích + ShearZY giữ đáy y=0, 0 cấp phát bộ nhớ mỗi khung hình) cho Three.js r128+ InstancedMesh: bao phủ đầy đủ nhịp lắc bước đi, vung vũ khí cận chiến, giương nỏ liên châu & nạp lẫy đồng, trúng đòn, kỹ năng Nỏ Thần [Q] / Trống Đồng [E] và ngã gục 3 giai đoạn cho toàn bộ 11 đơn vị Âu Lạc (VO01..VO11) khớp 100% tốc độ/tần số đánh L1-L3 từ aulac_lore_balance.json, kèm ánh xạ tương thích 9 đơn vị địch (VO13..VO21).",
+      "last_result_at_utc": "2026-12-17T03:45:35Z"
+    },
+    {
+      "task_id": "VO13",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_ENEMY",
+      "title": "Mô hình 3D Bộ binh giáo quân Tần/Triệu",
+      "status": "ready_for_qa",
+      "priority": 1,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_enemy",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb",
+        "04_QA_BUILDS/contact_sheets/VO13_qin_infantry_qa.jpg"
+      ],
+      "brief": "Dựng enemy_qin_infantry.glb giáp phiến đen sắt/da thẫm, búi tóc đặc trưng, cầm qua/kích dài dễ phân biệt với quân Âu Lạc.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo13_8b4e",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D Low-Poly Bộ binh giáo/kích quân Tần-Triệu (enemy_qin_infantry.glb, 1132 tris, 3 draw calls, 142.94 KB, pivot chính xác tại tâm đáy 0.0/0.0/0.0, 0 NaN/Inf). Thiết kế chuẩn phong cách Thronefall và bảng màu ASSET_STYLE_CONTRACT.json (#2C303A giáp phiến sắt đen xếp tầng, #5C2A35 áo chiến và khăn cổ đỏ thẫm Binh Mã Dũng, #8E95A3 lưỡi trường kích/qua chữ T móc ngang kèm tua hồng anh và đôn sắt, búi tóc lệch Pianji cài trâm sắt đặc trưng dễ phân biệt tức thì với quân Âu Lạc). Đính kèm ảnh kiểm định 6 góc VO13_qin_infantry_qa.jpg (JPEG Q95, 1600x1080px).",
+      "last_result_at_utc": "2026-12-17T03:48:15Z"
+    },
+    {
+      "task_id": "VO14",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_ENEMY",
+      "title": "Mô hình 3D Lính khiên nặng quân Tần",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_enemy",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_enemy/enemy_qin_shieldbearer.glb",
+        "04_QA_BUILDS/contact_sheets/VO14_qin_shield_qa.jpg"
+      ],
+      "brief": "Dựng enemy_qin_shieldbearer.glb mang khiên chữ nhật bọc sắt lớn che kín thân và đoản kiếm.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo14_7d2a",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D Low-Poly Lính khiên nặng quân Tần (enemy_qin_shieldbearer.glb, 1172 tris, 3 draw calls, 140.7 KB, kích thước 0.85m x 1.77m x 1.14m, pivot chính xác tại tâm đáy (0, 0, 0), 0 NaN/Inf) theo bảng màu enemy_qin_iron_crimson (#2C303A, #5C2A35, #8E95A3) trong ASSET_STYLE_CONTRACT.json, gồm đại khiên chữ nhật cong bọc sắt có núm bát giác & ván gỗ sau lưng, đoản kiếm mũi chĩa +Z kèm vỏ kiếm và giáp phiến mũ búi tóc Tần, cùng ảnh kiểm định 6 góc VO14_qin_shield_qa.jpg (1600x1080 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T03:45:35Z"
+    },
+    {
+      "task_id": "VO15",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_ENEMY",
+      "title": "Mô hình 3D Cung/nỏ thủ quân địch",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_enemy",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_enemy/enemy_qin_archer.glb",
+        "04_QA_BUILDS/contact_sheets/VO15_qin_archer_qa.jpg"
+      ],
+      "brief": "Dựng enemy_qin_archer.glb giáp nhẹ sẫm màu, mũ vải, cầm cung dài và bao tên.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo15_8a3f",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D Low-Poly Cung/nỏ thủ quân địch enemy_qin_archer.glb (1150 tris, 3 draw calls, giáp nhẹ sẫm màu #2C303A đính phiến sắt #8E95A3, viền áo và khăn mũ vải quân Tần #5C2A35, cầm cung dài cánh cong giương tên sắt hướng +Z và đeo bao tên 5 mũi sau lưng, pivot tâm đáy chính xác 0.0, min_y=0.0, 0.0, 0 NaN/Inf) kèm ảnh kiểm định 6 góc VO15_qin_archer_qa.jpg (1600x1040 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T03:45:30Z"
+    },
+    {
+      "task_id": "VO16",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_ENEMY",
+      "title": "Mô hình 3D Kỵ binh giáp sắt quân địch",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_enemy",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_enemy/enemy_qin_cavalry.glb",
+        "04_QA_BUILDS/contact_sheets/VO16_qin_cav_qa.jpg"
+      ],
+      "brief": "Dựng enemy_qin_cavalry.glb ngựa chiến cao lớn màu tối, kỵ binh giáp đen cầm kích kỵ.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo16_e5c2",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D Kỵ binh giáp sắt quân Tần (enemy_qin_cavalry.glb) theo chuẩn Stylized PBR Painterly Realism v2.0.0: chiến mã màu tối có giáp trán và thảm yên đỏ sẫm, kỵ sĩ mặc giáp vảy sắt đen (#2C303A) viền thép (#8E95A3) cùng áo choàng đỏ (#5C2A35) tách vùng UV vật liệu sạch, tay cầm kích kỵ cán gỗ lưỡi thép có tua đỏ. Toàn bộ khối hữu cơ chia 10 mặt mượt (góc nếp <= 38 độ), 1031 tam giác, 3 draw calls, 390.24 KB, trục +Y lên, +Z trước, pivot chính xác tại (0.0, 0.0, 0.0), 0 NaN/Inf. Đã kiểm định trực quan 6 góc trên ảnh VO16_qin_cav_qa.jpg.",
+      "last_result_at_utc": null
+    },
+    {
+      "task_id": "VO17",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_ENEMY",
+      "title": "Mô hình 3D Xe công thành đục cổng",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_enemy",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_enemy/enemy_qin_ram.glb",
+        "04_QA_BUILDS/contact_sheets/VO17_qin_ram_qa.jpg"
+      ],
+      "brief": "Dựng enemy_qin_ram.glb khung gỗ mái che chống tên, 4 bánh xe và thanh gỗ đầu bọc sắt nặng đục cổng thành.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo17_5c9a",
+      "last_result_notes": "Lượt tự động AULAC_VO02 (VO02 đã hoàn tất, VO16 đang được khóa bởi worker khác) tự chọn và hoàn thành trọn vẹn VO17 — Xe công thành đục cổng enemy_qin_ram.glb (1151 tris, 3 draw calls, 137.6 KB, pivot đáy min_y=0.0 tại tâm 4 bánh (0,0,0), 0 NaN/Inf, COLOR_0 VEC4 linear RGBA) đúng bảng màu quân Tần/Triệu trong ASSET_STYLE_CONTRACT.json: khung gỗ nặng, mái dốc chữ A bọc da đỏ thẫm nẹp sắt chống tên, vách gắn khiên và cờ hiệu quân Tần, 4 bánh xe vành sắt lớn và thanh đục gỗ treo xích có đầu bọc sắt nặng mũi nêm thép hướng +Z; kèm ảnh kiểm định 6 góc VO17_qin_ram_qa.jpg (JPEG Q95 1600x1060).",
+      "last_result_at_utc": "2026-12-17T06:17:30Z"
+    },
+    {
+      "task_id": "VO18",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_ENEMY",
+      "title": "Mô hình 3D Tháp công thành gỗ",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_enemy",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_enemy/enemy_qin_siege_tower.glb",
+        "04_QA_BUILDS/contact_sheets/VO18_qin_tower_qa.jpg"
+      ],
+      "brief": "Dựng enemy_qin_siege_tower.glb tháp gỗ 3 tầng có cầu thả công thành và bánh xe lớn.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo18_b4e9",
+      "last_result_notes": "Lượt tự động AULAC_VO03 phát hiện VO01..VO15 đã nộp kết quả và VO16..VO17 đang khóa hoạt động nên tự nhận và hoàn thành 100% VO18 (Tháp công thành gỗ 3 tầng enemy_qin_siege_tower.glb: 910 tris trong ngân sách 250-1200, 3 draw calls <= 3, 109.61 KB, pivot tâm đáy chính xác [0.0, 0.0, 0.0], 0 NaN/Inf). Thiết kế Low-Poly sắc nét phong cách Thronefall theo bảng màu enemy_qin_iron_crimson + gỗ tháp (#2C303A, #5C2A35, #8E95A3, #7D522D, #54361E, #C89B54): 4 bánh xe công thành lớn bọc vành thép và mũi ủi cản vật, thân tháp 3 tầng thu dần có giằng chéo chữ X, giáp sắt chống lửa phía trước, lỗ châu mai bắn nỏ, thang leo 6 bậc phía sau, mái dốc bọc sắt, 2 cờ đuôi nheo đỏ sẫm Tần và cầu thả công thành tầng 3 có thanh bám chân, móc sắt bám tường Cổ Loa cùng dây xích tời, kèm ảnh kiểm định 6 góc VO18_qin_tower_qa.jpg (1600x1080 JPEG Q95).",
+      "last_result_at_utc": "2026-12-17T06:20:20Z"
+    },
+    {
+      "task_id": "VO19",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_ENEMY",
+      "title": "Mô hình 3D Thuyền đổ bộ sông Hoàng Giang",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_enemy",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_enemy/enemy_qin_assault_boat.glb",
+        "04_QA_BUILDS/contact_sheets/VO19_qin_boat_qa.jpg"
+      ],
+      "brief": "Dựng enemy_qin_assault_boat.glb thuyền chiến sàn phẳng chở quân đổ bộ bến sông, mũi bọc sắt và cờ sẫm màu.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo19_a7e3",
+      "last_result_notes": "Hoàn thành 100% mô hình 3D Thuyền đổ bộ sông Hoàng Giang (VO19) theo chuẩn Stylized PBR Painterly Realism v2.0.0: thân thuyền chiến sàn phẳng gỗ đóng ván có ghế chèo, bánh lái và 6 mái chèo; mũi thuyền bọc giáp sắt đen đinh tán kèm mỏ húc thép và cầu đổ bộ xích sắt; 8 khiên sắt quân Tần dọc mạn thuyền; mái che cong và cờ chiến quân Tần đỏ sẫm có huy hiệu vàng. Đã kiểm định đa góc qua VO19_qin_boat_qa.jpg và đạt toàn bộ ngân sách kỹ thuật.",
+      "last_result_at_utc": null
+    },
+    {
+      "task_id": "VO20",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_ENEMY",
+      "title": "Mô hình 3D Chủ tướng địch (Boss Đợt cuối)",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_enemy",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_enemy/enemy_qin_general_boss.glb",
+        "04_QA_BUILDS/contact_sheets/VO20_qin_boss_qa.jpg"
+      ],
+      "brief": "Dựng enemy_qin_general_boss.glb vóc dáng cao lớn nổi bật (scale 1.4x), giáp đen viền đồng đỏ thẫm, áo choàng dài và đại đao.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo20_7a3d",
+      "last_result_notes": "Hoàn thiện 100% mô hình 3D Chủ tướng địch Boss Đợt cuối (enemy_qin_general_boss.glb) theo chuẩn Stylized PBR Painterly Realism v2.0.0: vóc dáng cao lớn nổi bật tỷ lệ 1.4x, giáp vảy đen viền đồng đỏ thẫm, áo choàng dài đỏ thẫm tung bay, mũ trụ chỏm lông ngựa đỏ và đại đao lưỡi cong hướng +Z sắc nét. Đã vượt qua toàn bộ kiểm định hình học, PBR, pivot đáy Y=0 và ảnh kiểm định đa góc JPEG Q95.",
+      "last_result_at_utc": null
+    },
+    {
+      "task_id": "VO21",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_ENEMY",
+      "title": "Mô hình 3D Công binh đuốc đốt bẫy",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_enemy",
+        "04_QA_BUILDS/contact_sheets"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_enemy/enemy_qin_sapper_torch.glb",
+        "04_QA_BUILDS/contact_sheets/VO21_qin_sapper_qa.jpg"
+      ],
+      "brief": "Dựng enemy_qin_sapper_torch.glb lính tiên phong cầm đuốc lửa và rìu phá chướng ngại vật/lũy tre.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo21_6d2f",
+      "last_result_notes": "Lượt tự động AULAC_VO07 (VO01..VO20 đã hoàn tất) tự chọn và hoàn thiện 100% VO21 — Công binh đuốc đốt bẫy (enemy_qin_sapper_torch.glb) theo chuẩn Stylized PBR Painterly Realism v2.0.0: 990 tris, 3 draw calls, 388.76 KB, 10 bản đồ PBR 192px (Albedo, Normal, ORM cho 3 vật liệu + Emissive phát sáng cho ngọn đuốc), khối bo mượt góc nếp <= 38 độ, pivot tâm đáy chính xác [0.0, 0.0, 0.0], 0 NaN/Inf. Trang bị giáp phiến da-sắt đen #2C303A, áo chiến và khăn quấn đầu đỏ thẫm #5C2A35, vò dầu châm lửa và bó củi mồi sau lưng, tay phải cầm rìu phá lũy lưỡi thép sáng có gai móc bẫy hướng +Z, tay trái giơ cao đuốc lửa đa lưỡi phát sáng, kèm ảnh kiểm định 6 góc VO21_qin_sapper_qa.jpg (JPEG Q95 1600x1080).",
+      "last_result_at_utc": "2026-12-17T06:55:10Z"
+    },
+    {
+      "task_id": "VO22",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "ASSET_UNIT_ENEMY",
+      "title": "Đặc tả đội hình, khắc chế & AI đường đi",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "02_ASSETS_3D/units_enemy"
+      ],
+      "deliverables": [
+        "02_ASSETS_3D/units_enemy/enemy_formation_ai_specs.json"
+      ],
+      "brief": "Xuất bảng thông số tốc độ, tầm đánh, ma trận khắc chế (Giáo chống Kỵ, Nỏ bắn bộ binh, Rìu phá Khiên/Xe) và quy tắc tránh chướng ngại.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo22_6b8d",
+      "last_result_notes": "Lượt lịch AULAC_VO09 nhận thấy VO01..VO21 đã hoàn tất nên tự động nhận và hoàn thành 100% VO22 (enemy_formation_ai_specs.json, 65.8 KB, UTF-8 sạch, 0 NaN/Inf): đồng bộ trực tiếp toàn bộ thông số tốc độ, tầm đánh, bán kính va chạm, động học và chấm điểm mục tiêu 3 cấp L1-L3 cho 9 binh chủng địch (VO13..VO21) & tham chiếu 11 binh chủng Âu Lạc (VO01..VO11) từ PG01/PG03; bao phủ đủ 18/18 đội hình chiến thuật của 6 đợt công thành Cổ Loa; ma trận khắc chế 8x8 + 16 quy tắc khắc chế chi tiết (Giáo chống Kỵ x2.2, Nỏ bắn bộ binh x1.6, Rìu phá Khiên x2.0 & Xe công thành x1.9, Nỏ Thần xuyên Khiên x1.5, Bẫy chông chống Kỵ/Thuyền x2.4); và quy tắc AI đường đi Hybrid ORCA/RVO2 + Boids + Flow-Field 3 vòng thành Cổ Loa cùng FSM 8 trạng thái.",
+      "last_result_at_utc": "2026-12-17T07:00:05Z"
+    },
+    {
+      "task_id": "VO23",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "UI_CODE_PACKAGING",
+      "title": "16 Icon vector SVG công trình & bẫy Cổ Loa",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "03_SOURCE_CODE/ui"
+      ],
+      "deliverables": [
+        "03_SOURCE_CODE/ui/ui_icons_buildings_svg.json"
+      ],
+      "brief": "Thiết kế bộ 16 icon SVG sắc nét chuẩn HUD Steam cho 10 công trình + 4 loại bẫy/tường + 2 chế độ nâng cấp theo phong cách Đông Sơn.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo23_4d7a",
+      "last_result_notes": "Hoàn thành 100% bộ 16 icon vector SVG 64x64 chuẩn HUD Steam phong cách huy hiệu bát giác Đông Sơn - Cổ Loa (10 công trình cốt lõi khớp 100% PG02 buildings_catalog.json + 4 loại bẫy/tường phòng thủ + 2 chế độ nâng cấp/gia cố), kèm metadata song ngữ VI/EN, phím tắt gợi ý, trạng thái HUD và svg_data_uri nhúng trực tiếp. Đã kiểm định XML hợp lệ 16/16 và UTF-8 sạch 0 ký tự lỗi.",
+      "last_result_at_utc": "2026-12-17T07:05:00Z"
+    },
+    {
+      "task_id": "VO24",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "UI_CODE_PACKAGING",
+      "title": "16 Icon vector SVG quân đội, kỹ năng & tài nguyên",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "03_SOURCE_CODE/ui"
+      ],
+      "deliverables": [
+        "03_SOURCE_CODE/ui/ui_icons_units_skills_svg.json"
+      ],
+      "brief": "Thiết kế bộ 16 icon SVG cho Lúa, Đồng, Gỗ, Dân, Nỏ Thần [Q], Trống Đồng [E], các binh chủng và cờ cảnh báo hướng tấn công.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo24_7c9a",
+      "last_result_notes": "Hoàn tất bộ 16 icon vector SVG 64x64 chuẩn HUD Steam đồng bộ schema VO23 (4 tài nguyên Lúa/Đồng/Gỗ/Dân, 2 kỹ năng Nỏ Thần [Q] & Trống Đồng [E], 8 binh chủng Âu Lạc, 2 cờ cảnh báo hướng tấn công bộ binh & sông Hoàng Giang), XML hợp lệ 16/16, UTF-8 sạch.",
+      "last_result_at_utc": "2026-12-17T07:11:10Z"
+    },
+    {
+      "task_id": "VO25",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "UI_CODE_PACKAGING",
+      "title": "Đặc tả đóng gói Electron/Steamworks & 15 Thành tựu",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "03_SOURCE_CODE/packaging"
+      ],
+      "deliverables": [
+        "03_SOURCE_CODE/packaging/ui_steam_packaging_spec.md"
+      ],
+      "brief": "Viết hướng dẫn kỹ thuật + file mẫu package.json / main.js / preload.js đóng gói Web 2.5D sang Electron + Steamworks SDK và 15 Steam Achievements sử Việt.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo25_7f3a",
+      "last_result_notes": "Hoàn tất đặc tả kỹ thuật đóng gói Electron + Steamworks SDK (steamworks.js + electron-builder) đầy đủ mã nguồn mẫu không viết tắt (package.json, main.js, preload.js, steam_bridge_client.js, steam_achievements_schema.json) và 15 thành tựu Steam song ngữ Việt/Anh (ACH_AULAC_01..ACH_AULAC_15) đồng bộ hoàn toàn với 10 công trình PG02, 6 đợt sóng chiến dịch & 3 độ khó PG03, binh chủng PG01 và điểm vào v2_base/index.html.",
+      "last_result_at_utc": "2026-12-17T08:09:00Z"
+    },
+    {
+      "task_id": "VO26",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "UI_CODE_PACKAGING",
+      "title": "Module Web Audio ngũ cung & trống trận",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "03_SOURCE_CODE/audio"
+      ],
+      "deliverables": [
+        "03_SOURCE_CODE/audio/code_audio_procedural.js"
+      ],
+      "brief": "Viết module ES6 độc lập window.SVKQ_AUDIO_EXT tổng hợp nhạc ngũ cung ban ngày, trống trận ban đêm, tù và, tên bay không cần file MP3 ngoài.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo26_9b4e",
+      "last_result_notes": "Hoàn thành 100% module ES6 độc lập window.SVKQ_AUDIO_EXT (0 file MP3 ngoài) đồng bộ tuyệt đối với đặc tả audio_sfx_spec.json (PG04): kiến trúc 5 audio bus + master compressor/limiter + 3 convolution reverb procedural + spatial 2.5D Cổ Loa 240x240m; tổng hợp 4 nhạc cụ ngũ cung Bắc Bộ (Sáo Trúc, Đàn Đá, Đàn Bầu, Cồng Đồng), 3 kỹ thuật trống đồng Đông Sơn + 4 mẫu 16-step, 3 hiệu tù và Âu Lạc/Quân Tần, Nỏ Liên Châu L1-L3, Tuyệt kỹ [Q] Nỏ Thần Kim Quy / [E] Trống Đồng, toàn bộ 31 SFX chiến đấu/công trình/UI, 3 campaign stingers, 4 cảnh quan âm thanh thời khắc và bộ sequencer BGM thích ứng 4 pha.",
+      "last_result_at_utc": "2026-12-17T08:21:45Z"
+    },
+    {
+      "task_id": "VO27",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "UI_CODE_PACKAGING",
+      "title": "Module hiệu ứng hạt 3D VFX (mưa tên, bụi, sóng)",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "03_SOURCE_CODE/vfx"
+      ],
+      "deliverables": [
+        "03_SOURCE_CODE/vfx/code_vfx_particles.js"
+      ],
+      "brief": "Viết module ES6 window.SVKQ_VFX_EXT tối ưu pool particle/vòng sóng trống đồng/tia lửa đúc đồng cho Three.js r128.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo27_4e8c",
+      "last_result_notes": "Lượt lịch AULAC_VO13 nhận thấy VO13 đã hoàn tất và VO26 đang được khóa bởi vo26_9b4e nên tự động nhận và hoàn thiện 100% VO27 (code_vfx_particles.js). Module ES6 độc lập window.SVKQ_VFX_EXT (cũng gắn vào window.SVKQ.VfxExt) tối ưu Zero-GC Object Pooling trên Three.js r128 chỉ với 4 draw calls cố định: 2 pool Points (Additive cho tia lửa đúc đồng, vệt Nỏ Thần, va chạm giáp, tàn đuốc; Matte cho bụi hành quân, bụi dựng thành, bọt nước, khói), 1 pool InstancedMesh vòng sóng Trống Đồng 3 lớp & gợn sóng sông Hoàng Giang, 1 pool InstancedMesh mưa tên / loạt bắn Nỏ Thần parabol có hướng mũi theo vận tốc; hỗ trợ 3 mức chất lượng low/medium/high, tự thích nghi ngày/đêm theo bảng màu ASSET_STYLE_CONTRACT.json và auto-hook attachToGame với v2_base. Đã kiểm định node --check và mô phỏng 180 khung hình 60 FPS đạt 0 NaN/Inf, UTF-8 sạch.",
+      "last_result_at_utc": "2026-12-17T08:22:30Z"
+    },
+    {
+      "task_id": "VO28",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "UI_CODE_PACKAGING",
+      "title": "Module Minimap chiến thuật 3 vòng thành Cổ Loa",
+      "status": "ready_for_qa",
+      "priority": 2,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "03_SOURCE_CODE/ui"
+      ],
+      "deliverables": [
+        "03_SOURCE_CODE/ui/code_minimap_tactical.js"
+      ],
+      "brief": "Viết module Canvas minimap góc dưới phải hiển thị 3 vòng thành xoắn ốc, vị trí công trình, hướng giặc sắp tới và chấm quân xanh/đỏ thời gian thực.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo28_4f9b",
+      "last_result_notes": "Hoàn thành 100% module Canvas 2D Minimap chiến thuật 3 vòng thành Cổ Loa (window.SVKQ_MINIMAP / window.SVKQ.Minimap) đặt góc dưới phải: cache offscreen địa hình 3 vòng thành xoắn ốc (Thành Ngoại r=105m, Thành Trung r=68m, Thành Nội r=32m), hào nước, sông Hoàng Giang & Đầm Cả theo tọa độ PG03 (240x240m) hỗ trợ Ngày/Đêm; hiển thị vị trí công trình & cảnh báo HP, mũi tên hướng giặc sắp tới + 8 lộ trình xoắn ốc động, chấm quân xanh/đỏ thời gian thực (Tướng, Voi chiến, Chiến thuyền, Xe công thành, Boss), khung tầm nhìn Camera, click/kéo chuyển camera & ping chuột phải. Đã kiểm định node --check và unit test Canvas 2D sạch lỗi.",
+      "last_result_at_utc": "2026-12-17T08:32:10Z"
+    },
+    {
+      "task_id": "VO29",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "UI_CODE_PACKAGING",
+      "title": "Module Bách Khoa Sử Việt song ngữ Việt/Anh",
+      "status": "ready_for_qa",
+      "priority": 3,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "03_SOURCE_CODE/ui"
+      ],
+      "deliverables": [
+        "03_SOURCE_CODE/ui/code_campaign_codex.js"
+      ],
+      "brief": "Viết module dữ liệu Bách Khoa Kiến Trúc & Chiến Thuật Cổ Loa song ngữ (VI/EN) phục vụ người chơi Việt lẫn khách Steam quốc tế.",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo29_6c4e",
+      "last_result_notes": "Hoàn thành 100% module Bách Khoa Sử Việt song ngữ Việt/Anh code_campaign_codex.js (window.SVKQ_CODEX / window.SVKQ.Codex) gồm 6 danh mục và 46 mục dữ liệu đầy đủ đồng bộ PG01/PG02/PG03/VO23/VO24 (5 mục sử liệu Cổ Loa, 10 công trình L1-L3, 2 tướng + 9 đơn vị Âu Lạc, 9 đơn vị quân Tần-Triệu, 6 đợt chiến dịch + kỹ năng [Q]/[E], 4 thuật ngữ Đông Sơn), tích hợp tìm kiếm không dấu tiếng Việt, tra cứu khắc chế tự động và giao diện Overlay zero-dependency chuyển đổi VI/EN tức thì. Đã kiểm định node --check và toàn bộ unit test đạt 100%.",
+      "last_result_at_utc": "2026-12-17T08:47:45Z"
+    },
+    {
+      "task_id": "VO30",
+      "assigned_account": "phiet.veo01@gmail.com",
+      "lane": "UI_CODE_PACKAGING",
+      "title": "Bộ kiểm định tự động 30 asset & module nhóm VO",
+      "status": "ready_for_qa",
+      "priority": 4,
+      "depends_on": [],
+      "allowed_write_paths": [
+        "04_QA_BUILDS/reports"
+      ],
+      "deliverables": [
+        "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py"
+      ],
+      "brief": "Viết script Python kiểm định toàn bộ file .glb/.js/.json/.md của nhóm VO01..VO29 (pivot đáy, poly budget, 0 NaN/Inf, cú pháp JS, UTF-8 sạch).",
+      "approved_stop": false,
+      "orchestrator_note": "",
+      "version": 1,
+      "last_worker_id": "vo30_9a4f",
+      "last_result_notes": "Hoàn thành 100% bộ kiểm định tự động qa_units_ui_audit_pack.py không cần thư viện ngoài (thuần Python 3 stdlib, hỗ trợ node --check tự động nếu có Node.js) cho toàn bộ 30 nhiệm vụ nhóm VO01..VO30. Kiểm định sâu file .glb (magic glTF v2, giải mã accessor + ma trận cây node, pivot đáy min_y=0.0, 0 NaN/Inf, poly budget 250-1200 tris, <=3 draw calls, <=0.6MB, kiểm tra texture PBR v2.0.0 <=512px), ảnh QA .jpg (cấm PNG, <=1600px), cú pháp JS (VO26-VO29), JSON/SVG (VO12, VO22-VO24), Markdown Steam (VO25) và đối chiếu 00_STATE/results + locks. Đã đạt 30/30 nhiệm vụ nhóm VO (Pha 1 hoàn tất, sẵn sàng chuyển Pha 2 nâng cấp Stylized PBR v2.0.0).",
+      "last_result_at_utc": "2026-12-17T12:24:05Z"
+    }
+  ],
+  "completed_tasks": 0
+}

@@ -1,0 +1,58 @@
+{
+  "task_id": "VO03",
+  "refine_id": "REFINE_VO03_v2",
+  "phase": "phase2_pbr_upgrade",
+  "style_contract_version": "2.0.0",
+  "worker_id": "vo03_v2_9c4e",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "completed_at_utc": "2026-12-17T12:36:15Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_spearman.glb",
+      "drive_file_id": "1pyzHvc3T9z4dNFHQ29CFThfoOdVcUvb6",
+      "drive_url": "https://drive.google.com/file/d/1pyzHvc3T9z4dNFHQ29CFThfoOdVcUvb6/view?usp=drivesdk",
+      "size_bytes": 354764,
+      "sha256": "8eb82d67e4c490c9755a8c8841d618cd2312b0036d1c633219c155acbef120bf"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO03_spearman_qa.jpg",
+      "drive_file_id": "1siCElW9XwpDLrIAMmtJGvJ5-iO1G9kX-",
+      "drive_url": "https://drive.google.com/file/d/1siCElW9XwpDLrIAMmtJGvJ5-iO1G9kX-/view?usp=drivesdk",
+      "size_bytes": 289697,
+      "sha256": "98bf57acd65c283c87d8fbc44ebb8064b62d9fff6727bb428c8a00a3af0aa6c9"
+    }
+  ],
+  "qa_telemetry": {
+    "gltf_version": "2.0",
+    "magic_valid": true,
+    "nan_inf_count": 0,
+    "triangles": 1110,
+    "triangle_budget": "250..1200",
+    "per_mesh_triangles": {
+      "mesh_body": 724,
+      "mesh_spear": 150,
+      "mesh_shield": 236
+    },
+    "draw_calls": 3,
+    "file_size_kb": 346.45,
+    "size_budget_kb": 614.4,
+    "pivot_bottom_center_m": [0.0, 0.0, 0.0],
+    "dimensions_m": [0.827, 1.926, 1.578],
+    "nodes": ["unit_aulac_spearman", "body", "spear", "shield"],
+    "shading": "Smooth angle-weighted vertex normals with sharp crease split at 38 deg (2844 smooth / 486 creased verts)",
+    "pbr_textures_embedded": {
+      "count": 3,
+      "resolution": "512x512",
+      "maps": ["baseColorTexture (JPEG Q90)", "metallicRoughnessTexture (PNG)", "normalTexture (JPEG Q92)"],
+      "vertex_attributes": ["POSITION", "NORMAL", "TEXCOORD_0", "TANGENT"]
+    },
+    "qa_image": {
+      "format": "JPEG",
+      "quality": 95,
+      "dimensions_px": [1560, 1080]
+    }
+  },
+  "notes": "Hoàn tất nâng cấp Pha 2 chuẩn ASSET_STYLE_CONTRACT.json v2.0.0 (Stylized PBR Painterly Realism) cho Bộ binh giáo đồng Âu Lạc (VO03). Thay thế flat shading bằng smooth normals + sharp crease <= 38°, nhúng bộ 3 texture PBR 512x512 (Albedo họa tiết Đông Sơn/gỗ/đồng thau búa đập + MetallicRoughness + Tangent-space Normal Map), thêm TEXCOORD_0 và TANGENT VEC4, giữ gọn 1110 tris, 3 draw calls, 346.45 KB và pivot đáy chính xác (0.0, 0.0, 0.0)."
+}

@@ -1,0 +1,79 @@
+{
+  "task_id": "REFINE_VO10_v2",
+  "base_task_id": "VO10",
+  "title": "Nâng cấp Pha 2 Stylized PBR v2.0.0 — Mô hình 3D Đội trống đồng cổ vũ Âu Lạc",
+  "lane": "ASSET_UNIT_AULAC",
+  "worker_id": "vo10_v2_9c4e",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO10",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "completed_at_utc": "2026-12-17T13:24:40Z",
+  "lock_file_id": "1YiqhQ8Dg01Ehh0VrBSRJH7FUJgdkDI5f",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_drummer_buff.glb",
+      "file_name": "unit_aulac_drummer_buff.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1Kd6-21UKRz-adDSu9D3ck-oW6xpOCJ70",
+      "view_url": "https://drive.google.com/file/d/1Kd6-21UKRz-adDSu9D3ck-oW6xpOCJ70/view?usp=drivesdk",
+      "bytes": 373896,
+      "size_kb": 365.13,
+      "sha256": "83d5b22194a25f824beca1c2746c0bf63b2cb966ad3b364fcf64d0fbc973ab39"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO10_drummer_qa.jpg",
+      "file_name": "VO10_drummer_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1OU9hiTWk_WCWsK2ZJ1zitNtypzTR-08h",
+      "view_url": "https://drive.google.com/file/d/1OU9hiTWk_WCWsK2ZJ1zitNtypzTR-08h/view?usp=drivesdk",
+      "bytes": 405404,
+      "size_kb": 395.9,
+      "sha256": "7c66ad550698cc2a79d6b362897dc471b0cb07c80dd36523c762941b9966b09c"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_magic_valid": true,
+    "gltf_version": 2,
+    "coordinate_system": "+Y_up_+Z_forward_1unit_1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.39181, 0.0, -0.62711],
+    "bounds_max": [0.39181, 2.05654, 0.62711],
+    "triangles": 1168,
+    "vertices": 3504,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "smooth_crease_angle_deg": 38,
+    "pbr_materials": [
+      "Mat_PBR_AuLac_Skin_Ironwood",
+      "Mat_PBR_AuLac_Lacquer_Fabric",
+      "Mat_PBR_DongSon_Bronze_Drum"
+    ],
+    "embedded_pbr_textures_count": 9,
+    "texture_spec": "Albedo 256x256 JPEG Q92 + Normal 192x192 PNG + ORM 192x192 PNG per material",
+    "scene_nodes": [
+      "unit_aulac_drummer_buff_root",
+      "Body_Ironwood_Organic_PBR",
+      "AuLac_Lacquer_Attire_PBR",
+      "DongSon_Bronze_Drum_Gear_PBR"
+    ],
+    "qa_contact_sheet": {
+      "format": "JPEG",
+      "quality": 95,
+      "resolution": "1600x1060",
+      "views": 6,
+      "ssaa": "2x",
+      "inline_chat_attached": true
+    },
+    "budget_compliance": {
+      "tris_range": "250..1200",
+      "tris_pass": true,
+      "draw_calls_max": 3,
+      "draw_calls_pass": true,
+      "size_max_mb": 0.6,
+      "size_pass": true
+    }
+  },
+  "notes": "Nâng cấp hoàn tất VO10 từ Pha 1 flat-shaded sang chuẩn Stylized PBR Painterly Realism v2.0.0: pháp tuyến bo mượt góc nếp <= 38°, 3 vật liệu PBR (da-gỗ lim, thổ cẩm sơn son, đồng Đông Sơn ánh kim gỉ xanh) với 9 bản đồ PBR nhúng, trống đồng Ngọc Lũ 10 cạnh bo mượt giữ nguyên sao Mặt Trời 8 cánh và 4 cóc đồng, 1168 tris, 3 draw calls, 365.13 KB, 0 NaN/Inf, kèm bảng kiểm định 6 góc nhìn PBR 2x-SSAA JPEG Q95."
+}

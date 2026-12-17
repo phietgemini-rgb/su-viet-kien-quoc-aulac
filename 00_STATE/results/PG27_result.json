@@ -1,0 +1,54 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "PG27",
+  "worker_id": "pg04_b7e2",
+  "account": "phiet.gemini@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/environment/env_coloa_terrain_layout.json",
+      "drive_file_id": "1leJdlcSb3DITLsgVwijgcpOdLWVKL9Iv",
+      "folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "mime_type": "application/json",
+      "size_bytes": 108153,
+      "sha256": "2a167eee99da2aacfca176716b5c34e902b01d342a3af8cc2b1d7b42e1ede2cd"
+    },
+    {
+      "path": "02_ASSETS_3D/environment/env_coloa_heightmap.glb",
+      "drive_file_id": "1lmKfD67MnGJiEB9saYVffTr5R7sOTXvi",
+      "folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 198860,
+      "sha256": "196b9e311dcc0f064deaa6268b8d215a2c0356496e247c3d61f4b3691f8a78e5"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG27_terrain_qa.jpg",
+      "drive_file_id": "1cFQTcMbNffcoXj5gmtJrBX7IYKXTh31Y",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "size_bytes": 678361,
+      "sha256": "1b29a134e4a7d89067aa40588b310b991c3a670742f1c136a79f3e3baaa040d3"
+    }
+  ],
+  "qa_checks": {
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "gltf_version": "2.0",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "bounds_glb_m": [[-120.0, 0.0, -120.0], [120.0, 8.0, 120.0]],
+    "total_triangles": 1422,
+    "poly_budget_range": [150, 1500],
+    "draw_calls": 2,
+    "max_draw_calls": 3,
+    "building_plots_count": 18,
+    "plot_overlaps": 0,
+    "qa_image_format": "JPEG_Q95_1600x1120"
+  },
+  "notes": "Do PG04 đã được worker pg02_8d4b nhận khóa và hoàn thành (00_STATE/results/PG04_result.json), worker pg04_b7e2 (vòng lịch AULAC_PG04) tự động chuyển tiếp nhận nhiệm vụ pending ưu tiên cao chưa bị khóa PG27 theo quy tắc Zero-Overlap. Hoàn thành 100% địa hình 3D Low-Poly 240x240m Thành Cổ Loa (env_coloa_heightmap.glb: 1.422 tris <= 1.500, 2/3 draw calls, 194.2 KB <= 1.0 MB, pivot tâm đáy chính xác [0.0, 0.0, 0.0], 0 NaN/Inf) gồm 2 node Terrain_CoLoa_3Rings (1.294 tris) và Water_HoangGiang_Moats (128 tris), đặc tả đầy đủ 18 ô quy hoạch xây dựng (PLOT_01..PLOT_18, 0 xung đột), 12 ụ hỏa hồi mặt thành (+25% tầm bắn), 17 cổng/cầu/cống, 7 tuyến ngự đạo - thủy lộ, 8 lộ trình quân Tần/Triệu và lưới cao độ 65x65 đồng bộ 100% với PG01/PG02/PG03, kèm ảnh kiểm định PG27_terrain_qa.jpg (1600x1120 JPEG Q95).",
+  "finished_at_utc": "2026-12-17T03:58:15Z"
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO28",
+  "worker_id": "vo28_4f9b",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "deliverables": [
+    {
+      "path": "03_SOURCE_CODE/ui/code_minimap_tactical.js",
+      "drive_file_id": "1cP-dFHTwiqcSd_4HzzTyZprmMRLI3w2i",
+      "folder_id": "17Nh9EEXqIBkOC_JZsVKcE9m0gpqFtIMx",
+      "mime_type": "application/javascript",
+      "size_bytes": 60779,
+      "sha256": "5488f9f54ebe9d8308f0164c1541155e788bff4db9607bdb1afbeab1254fc5b0"
+    }
+  ],
+  "qa_checks": {
+    "utf8_clean": true,
+    "js_syntax_valid": true,
+    "zero_truncation_tokens": true,
+    "canvas_2d_unit_test_passed": true,
+    "pg03_topology_aligned": true,
+    "rings_count": 3,
+    "spawn_points_count": 8,
+    "routes_count": 8
+  },
+  "notes": "Hoàn thành 100% module Canvas 2D Minimap chiến thuật 3 vòng thành Cổ Loa (window.SVKQ_MINIMAP / window.SVKQ.Minimap) đặt góc dưới phải: cache offscreen địa hình 3 vòng thành xoắn ốc (Thành Ngoại r=105m, Thành Trung r=68m, Thành Nội r=32m), hào nước, sông Hoàng Giang & Đầm Cả theo tọa độ PG03 (240x240m) hỗ trợ Ngày/Đêm; hiển thị vị trí công trình & cảnh báo HP, mũi tên hướng giặc sắp tới + 8 lộ trình xoắn ốc động, chấm quân xanh/đỏ thời gian thực (Tướng, Voi chiến, Chiến thuyền, Xe công thành, Boss), khung tầm nhìn Camera, click/kéo chuyển camera & ping chuột phải. Đã kiểm định node --check và unit test Canvas 2D sạch lỗi.",
+  "finished_at_utc": "2026-12-17T08:32:10Z"
+}

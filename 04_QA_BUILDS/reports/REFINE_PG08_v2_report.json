@@ -1,0 +1,53 @@
+{
+  "job_id": "REFINE_PG08_v2",
+  "base_task_id": "PG08",
+  "phase": 2,
+  "version": 2,
+  "worker_id": "pg09_d4a9",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract_version": "2.0.0",
+  "status": "completed_ready_for_qa",
+  "finished_at_utc": "2026-12-17T12:08:30Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_bronze_foundry_l1_l3.glb",
+      "drive_file_id": "1cNXggqao9fKu42ARa_blbF_wSqUbGrCf",
+      "view_url": "https://drive.google.com/file/d/1cNXggqao9fKu42ARa_blbF_wSqUbGrCf/view?usp=drivesdk",
+      "size_bytes": 530220,
+      "sha256": "925f09ca786f90e51396b85d1998639602f8f0260035305d36d54e5b2251e15c"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG08_foundry_qa.jpg",
+      "drive_file_id": "1lhAaMGIteGm8Om7Ov2l1VSHUf4aGL1aH",
+      "view_url": "https://drive.google.com/file/d/1lhAaMGIteGm8Om7Ov2l1VSHUf4aGL1aH/view?usp=drivesdk",
+      "size_bytes": 401709,
+      "sha256": "e352806760ba6c1fd999fcd62cd915bd63c44a2ec45e952e196099b595763b25"
+    }
+  ],
+  "qa_checks": {
+    "gltf_magic_valid": true,
+    "nan_inf_count": 0,
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot_bottom_center_verified": true,
+    "min_y_all_nodes": 0.0,
+    "total_tris": 2612,
+    "poly_budget": "400-3500",
+    "total_verts": 2060,
+    "draw_calls": 3,
+    "draw_call_limit": 4,
+    "materials": 1,
+    "embedded_pbr_textures": [
+      "tex_foundry_albedo_512 (PNG 512x512 sRGB)",
+      "tex_foundry_normal_512 (PNG 512x512 tangent-space)",
+      "tex_foundry_orm_512 (PNG 512x512 R=AO G=Roughness B=Metallic)",
+      "tex_foundry_emissive_512 (PNG 512x512 molten bronze & kiln hearth glow)"
+    ],
+    "nodes": {
+      "Level_1": { "tris": 552, "verts": 414, "min_y": 0.0, "height_m": 2.95 },
+      "Level_2": { "tris": 770, "verts": 609, "min_y": 0.0, "height_m": 3.90 },
+      "Level_3": { "tris": 1290, "verts": 1037, "min_y": 0.0, "height_m": 5.54 }
+    },
+    "qa_contact_sheet_jpg_q95_le_1600px": true
+  },
+  "upgrade_summary": "Chuyển đổi triệt để PG08 (Lò đúc đồng Đông Sơn L1-L3) từ v1 khối phẳng gấp giấy sang Stylized PBR v2.0 (Age of Empires IV / Manor Lords): nền đất nện Cổ Loa bo vát mềm kèm bậc tam cấp, mái ngói đất nung cong hình thuyền (1 tầng L1-L2, 2 tầng chồng diêm kèm sừng mái Chim Lạc bằng đồng ở L3), lò nung đất sét nặn cong kèm đai đồng & ống thổi bễ, nồi rót đồng phát sáng cam (emissive map) đổ dòng đồng nóng chảy vào khuôn, cùng Trống Đồng Ngọc Lũ ánh kim và giá giáo đồng Đông Sơn."
+}

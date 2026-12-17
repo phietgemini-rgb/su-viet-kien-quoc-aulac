@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "PG13",
+  "worker_id": "pg13_9e4b",
+  "account": "phiet.gemini@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_gatehouse_l1_l3.glb",
+      "drive_file_id": "1mGfvZayT5IZwtn3dm3R5Cftqz2lEYI71",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 414320,
+      "sha256": "c42ca25681714716840b9cb5194d783a8e38de055320b25728f7dcf8fa746bd3"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG13_gate_qa.jpg",
+      "drive_file_id": "1YAFEiEJTMFwgVN47sVd55pMFyssBFIuI",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "size_bytes": 542307,
+      "sha256": "8766687c7cd996708bbfb2c3274496536fa2ee5a3077e127bbbfee53a14a6bdc"
+    }
+  ],
+  "qa_checks": {
+    "gltf_binary_v2_magic_valid": true,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_meter": 1.0,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "zero_nan_inf": true,
+    "utf8_clean": true,
+    "required_nodes": ["Level_1", "Level_2", "Level_3"],
+    "level_metrics": {
+      "Level_1": {"tris": 822, "verts": 2466, "dimensions_m": [9.5, 6.8, 7.5]},
+      "Level_2": {"tris": 1118, "verts": 3354, "dimensions_m": [10.5, 8.6, 8.5]},
+      "Level_3": {"tris": 1326, "verts": 3978, "dimensions_m": [11.5, 10.5, 9.5]}
+    },
+    "total_tris": 3266,
+    "poly_budget_max": 3500,
+    "draw_calls": 3,
+    "max_draw_calls": 4,
+    "qa_jpeg_q95_max_dim_px": 1600
+  },
+  "notes": "Hoàn tất 100% mô hình 3D Cổng thành chồng diêm & cầu rút 3 cấp (bld_gatehouse_l1_l3.glb) khớp tuyệt đối ASSET_STYLE_CONTRACT.json và PG02 buildings_catalog.json (L1: 9.5x6.8x7.5m - 822 tris; L2: 10.5x8.6x8.5m - 1118 tris; L3: 11.5x10.5x9.5m - 1326 tris; tổng 3266/3500 tris, 3/4 Draw Calls, 404.6 KB, pivot tâm đáy chính xác [0.0, 0.0, 0.0], 0 NaN/Inf). Gồm 2 ụ thành đất nện Cổ Loa vát taluy kè đá & lũy tre/cọc đồng, cửa gỗ lim đóng đinh đồng Đông Sơn + trống đồng Ngọc Lũ, vọng gác 2 mái chồng diêm cong mũi thuyền gắn đầu đao Chim Lạc, bậc thang hậu thành và cầu gỗ rút căng xích đồng bắc qua hào nước Hoàng Giang, kèm Contact Sheet 6 góc PG13_gate_qa.jpg (1600x1120 JPEG Q95).",
+  "finished_at_utc": "2026-12-17T03:53:40Z"
+}

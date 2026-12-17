@@ -1,0 +1,51 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "PG14",
+  "worker_id": "pg14_9e4c",
+  "account": "phiet.gemini@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_crossbow_tower_l1_l3.glb",
+      "drive_file_id": "15d5ufSDdkOf0jQTXmVppJRrq3mug25tp",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 298648,
+      "sha256": "3ec918db72f4a949535ed4f32ec80c4a10480d7b8121eb8c894ac8913672c7c1"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG14_tower_qa.jpg",
+      "drive_file_id": "1-yZYQAjQqhLaq0Um0Fbalw6mHeTYrc9O",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "size_bytes": 536150,
+      "sha256": "8b6408dfb12652eac2159fbc9bcd1435438f51c627767095e0384eb87bd2898e"
+    }
+  ],
+  "qa_checks": {
+    "magic_gltf_valid": true,
+    "gltf_version": 2,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "zero_nan_inf": true,
+    "zero_coplanar_z_fighting": true,
+    "required_nodes_present": ["Level_1", "Level_2", "Level_3"],
+    "turret_nodes_per_level": 3,
+    "total_tris": 3445,
+    "total_verts": 7553,
+    "level_metrics": {
+      "Level_1": {"tris": 863, "verts": 1871, "draw_calls": 2, "dimensions_m": [4.2, 6.5, 4.2], "turret_y_m": 4.86},
+      "Level_2": {"tris": 1065, "verts": 2285, "draw_calls": 2, "dimensions_m": [5.0, 8.8, 5.0], "turret_y_m": 5.20},
+      "Level_3": {"tris": 1517, "verts": 3397, "draw_calls": 2, "dimensions_m": [5.8, 11.2, 5.8], "turret_y_m": 7.46}
+    },
+    "max_draw_calls_per_active_level": 2,
+    "synced_with_buildings_catalog_pg02": true,
+    "qa_contact_sheet_jpeg_q95": "1600x1060"
+  },
+  "notes": "Hoàn thành 100% mô hình 3D Low-Poly Tháp Nỏ Liên Châu Cao Lỗ (bld_crossbow_tower_l1_l3.glb) theo đúng ASSET_STYLE_CONTRACT.json, aulac_lore_balance.json (PG01) và kích thước mét chuẩn trong buildings_catalog.json (PG02): Level_1 Chòi Nỏ Gỗ Tiền Tiêu (4.2x4.2x6.5m, 863 tris, turret nỏ gỗ 1 nòng), Level_2 Tháp Nỏ Hai Tầng Mái Gỗ cong thuyền Đông Sơn (5.0x5.0x8.8m, 1.065 tris, turret nỏ liên châu 3 nòng đồng có hộp tiếp tên), Level_3 Pháo Đài Nỏ Thần Đa Nòng Đồng Thau (5.8x5.8x11.2m, 1.517 tris, đế đất nện Cổ Loa + 4 ụ hỏa hồi + thân bát giác sơn đỏ nẹp đồng khảm trống đồng Ngọc Lũ + 4 chảo lửa + 2 đại kỳ Chim Lạc + turret Nỏ Thần 5 nòng đúc đồng Linh Quang Kim Quy Thần Cơ). Tổng cộng 3.445 tris (<= 3.500), 2 draw calls/level (<= 4), pivot đáy (0.0, 0.000, 0.0), 0 NaN/Inf, kèm ảnh kiểm định 6 góc nhìn ngày/đêm PG14_tower_qa.jpg (1600x1060 JPEG Q95).",
+  "finished_at_utc": "2026-12-17T03:54:40Z"
+}

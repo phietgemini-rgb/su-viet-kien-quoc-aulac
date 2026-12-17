@@ -1,0 +1,30 @@
+{
+  "task_id": "VO30",
+  "title": "Bộ kiểm định tự động 30 asset & module nhóm VO",
+  "lane": "UI_CODE_PACKAGING",
+  "worker_id": "vo30_9a4f",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "style_contract_version": "2.0.0",
+  "finished_at_utc": "2026-12-17T12:24:05Z",
+  "deliverables": [
+    {
+      "path": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+      "file_id": "1Q1wOPg6-6Jqi3Qww7wlIgC4xowdQPcUA",
+      "view_url": "https://drive.google.com/file/d/1Q1wOPg6-6Jqi3Qww7wlIgC4xowdQPcUA/view?usp=drivesdk",
+      "bytes": 61428,
+      "lines": 1585,
+      "sha256": "fdfb833203c35302d0d8d22935cd3f25cd8d7d3cdc016b5d0835dab1591825c8"
+    }
+  ],
+  "qa_metrics": {
+    "py_compile_ok": true,
+    "utf8_clean_zero_ufffd": true,
+    "external_dependencies": 0,
+    "self_test_passed": "7/7 (GLB valid, GLB pivot/tris/NaN fail, JPEG valid, PNG-as-JPG reject, JS valid, JS syntax error fail, JSON 16-SVG valid)",
+    "live_cli_check_vo16_vo30": "EXIT 0 | PASS 3/3 | WARN 0 | FAIL 0 | GLB PBR v2: 1/1",
+    "covered_tasks": "VO01..VO30 (30/30 tasks, .glb/.jpg/.js/.json/.md/.py + 00_STATE results/locks)"
+  },
+  "notes": "Hoàn thành 100% bộ kiểm định tự động qa_units_ui_audit_pack.py không cần thư viện ngoài (thuần Python 3 stdlib, hỗ trợ node --check tự động nếu có Node.js) cho toàn bộ 30 nhiệm vụ nhóm VO01..VO30. Kiểm định sâu file .glb (magic glTF v2, giải mã accessor + ma trận cây node, pivot đáy min_y=0.0, 0 NaN/Inf, poly budget 250-1200 tris, <=3 draw calls, <=0.6MB, kiểm tra texture PBR v2.0.0 <=512px), ảnh QA .jpg (cấm PNG, <=1600px), cú pháp JS (VO26-VO29), JSON/SVG (VO12, VO22-VO24), Markdown Steam (VO25) và đối chiếu 00_STATE/results + locks. Đã đạt 30/30 nhiệm vụ nhóm VO (Pha 1 hoàn tất, sẵn sàng chuyển Pha 2 nâng cấp Stylized PBR v2.0.0)."
+}

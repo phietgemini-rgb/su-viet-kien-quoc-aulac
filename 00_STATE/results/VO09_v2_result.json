@@ -1,0 +1,77 @@
+{
+  "task_id": "REFINE_VO09_v2",
+  "base_task_id": "VO09",
+  "title": "Nâng cấp Pha 2 Stylized PBR v2.0.0 — Mô hình 3D Kỵ binh trinh sát Âu Lạc",
+  "lane": "ASSET_UNIT_AULAC",
+  "worker_id": "vo09_v2_7b3e",
+  "schedule_name": "AULAC_VO09",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "submitted_at_utc": "2026-12-17T13:12:00Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_cavalry_scout.glb",
+      "file_name": "unit_aulac_cavalry_scout.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "13Zu98fG_8spFvEIfVQF-O8Bj34BdR4w4",
+      "view_url": "https://drive.google.com/file/d/13Zu98fG_8spFvEIfVQF-O8Bj34BdR4w4/view?usp=drivesdk",
+      "bytes": 267900,
+      "size_kb": 261.62,
+      "sha256": "3004030235ead2549cdacc36d3780bff252c91c4a6004f80f61819e5d1e279f2"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO09_cavalry_qa.jpg",
+      "file_name": "VO09_cavalry_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1D_pceKaagowAwP1ogiyBSfY-ro2Ny9Dd",
+      "view_url": "https://drive.google.com/file/d/1D_pceKaagowAwP1ogiyBSfY-ro2Ny9Dd/view?usp=drivesdk",
+      "bytes": 309153,
+      "size_kb": 301.91,
+      "resolution": "1600x1060",
+      "jpeg_quality": 95,
+      "sha256": "80be38a5617dc1eb5456a0fc2499da42bebf4c53aeccea5c3b05e0906644f99b"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "binary_magic_valid": true,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.4084, 0.0, -0.9338],
+    "bounds_max": [0.4084, 1.9955, 0.9338],
+    "dimensions_m": {
+      "width_x": 0.817,
+      "height_y": 1.995,
+      "depth_z": 1.868
+    },
+    "triangles": 1093,
+    "vertices": 3279,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "smooth_crease_angle_deg": 38,
+    "pbr_materials": [
+      "Mat_PBR_Pony_Hide_Organic",
+      "Mat_PBR_AuLac_Lacquer_Attire",
+      "Mat_PBR_DongSon_Bronze_Gear"
+    ],
+    "embedded_pbr_textures_count": 9,
+    "texture_spec": "3 materials x (Albedo 256px JPEG Q92 + Normal 192px PNG + MetallicRoughness 192px PNG)",
+    "scene_nodes": [
+      "unit_aulac_cavalry_scout_root",
+      "Mount_Pony_Organic_PBR",
+      "AuLac_Lacquer_Attire_PBR",
+      "DongSon_Bronze_Weapons_PBR"
+    ],
+    "budget_compliance": {
+      "triangles_ok": true,
+      "draw_calls_ok": true,
+      "file_size_ok": true,
+      "qa_image_ok": true
+    }
+  },
+  "notes": "Pha 2 v2.0.0: Đã nâng cấp toàn diện VO09 (unit_aulac_cavalry_scout.glb) từ bản flat-shaded Pha 1 sang chuẩn Stylized PBR Painterly Realism (AoE IV / Manor Lords): 3 vật liệu PBR với 9 bản đồ Albedo/Normal/ORM nhúng trực tiếp, pháp tuyến bo mượt (không còn hộp phẳng), chiến mã nhỏ vùng núi Bắc Bộ 8 cạnh thân mượt phủ thảm yên sơn đỏ viền vàng uốn ôm lưng, đai ngực gắn phalera đồng Đông Sơn, kỵ sĩ đeo Hộ Tâm Phiến chạm mặt trời & patina, khăn trán đỏ đôi lông Chim Lạc, tay phải cầm giáo nhẹ cán tre mũi đồng lá tre tua đỏ hướng +Z, tay trái nâng cao tù và báo động sừng trâu nạm đồng, ống tre đeo lao dự phòng. Đạt chuẩn 1,093 tris (<=1200), 3 draw calls, 261.62 KB (<=0.6 MB), pivot chuẩn (0,0,0), 0 NaN/Inf, đã kiểm định trực quan 6 góc qua VO09_cavalry_qa.jpg (JPEG Q95 1600x1060)."
+}

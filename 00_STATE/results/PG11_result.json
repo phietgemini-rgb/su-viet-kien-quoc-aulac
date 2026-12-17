@@ -1,0 +1,47 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "PG11",
+  "worker_id": "pg11_c84f",
+  "account": "phiet.gemini@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_barracks_l1_l3.glb",
+      "drive_file_id": "13f_A5o1LzY79dAr4DeqECWc5JNEeAE5O",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 442416,
+      "sha256": "2f0b27192716e0d74fbb973a9463e44735ef548dcb13c67dd5ac7ff8c6bec570"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG11_barracks_qa.jpg",
+      "drive_file_id": "1lRRL04j7t7JPV65iCyEM1pTuDLEtlr6Q",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "size_bytes": 540619,
+      "sha256": "53381089c84fb47fd8ab2239ce2437618b19d84f2061c7e2e507773fc10c88ca"
+    }
+  ],
+  "qa_checks": {
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "gltf_v2_magic_valid": true,
+    "axes_and_units": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "nodes_hierarchy": ["bld_barracks_root", "Level_1", "Level_2", "Level_3"],
+    "tris_by_level": {
+      "Level_1": 643,
+      "Level_2": 1141,
+      "Level_3": 1698,
+      "total": 3482,
+      "budget_range": [400, 3500]
+    },
+    "draw_calls": 3,
+    "max_draw_calls": 4,
+    "qa_contact_sheet_jpeg_q95": "1600x1120 JPEG (no PNG)"
+  },
+  "notes": "Hoàn thành 100% mô hình 3D Low-Poly phong cách Thronefall Doanh trại & Trường bắn Cao Lỗ (bld_barracks_l1_l3.glb) chuẩn bảng màu Đông Sơn - Âu Lạc trong ASSET_STYLE_CONTRACT.json, gồm 3 cấp nâng cấp rõ rệt (Level_1: 643 tris, Level_2: 1141 tris, Level_3: 1698 tris; tổng 3482/3500 tris, 3/4 draw calls, 432.0 KB <= 1.5 MB, pivot tâm đáy chính xác (0.0, 0.0, 0.0), 0 NaN/Inf): nhà binh mái gỗ cong hình thuyền Đông Sơn (L3 nâng 2 tầng cổ diêm kèm ban công Trống đồng Đông Sơn và đỉnh Chim Lạc thếp vàng), kho & giá giáo đồng mũi lá + rìu xéo Đông Sơn + khiên sơn son, trường bắn nỏ với giá Nỏ Liên Châu Cao Lỗ + bia tập bắn đồng tâm ghim tên đồng + hình nộm giáp Tần (L3), và sân tập đội hình 1-3 tiểu đội khảm sao đồng Đông Sơn.",
+  "finished_at_utc": "2026-12-17T03:48:00Z"
+}

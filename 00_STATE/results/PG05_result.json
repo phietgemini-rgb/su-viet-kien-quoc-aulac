@@ -1,0 +1,50 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "PG05",
+  "worker_id": "pg05_4122",
+  "account": "phiet.gemini@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_palace_l1_l3.glb",
+      "drive_file_id": "1HF2tJEaELeBLwLMjb3g3Oe_CmaUx8x0E",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 438720,
+      "sha256": "889eb65eff14964b6d26d88ca78e6ab57750ec9d8c191e0190d56774cd73d7e9"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG05_palace_qa.jpg",
+      "drive_file_id": "1vnOfriZJaJfpk6wiKwgDeemQ0xKP9cm4",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "size_bytes": 520038,
+      "sha256": "b44b215b604ddd49deeb77f008a223887da2ac0f524c94b4874383796c1eaca0"
+    }
+  ],
+  "qa_checks": {
+    "utf8_clean": true,
+    "glb_magic_gltf_v2": true,
+    "zero_nan_inf": true,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meter (1 unit = 1.0m)",
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "nodes_verified": ["Level_1", "Level_2", "Level_3"],
+    "tris_per_level": {
+      "Level_1": 724,
+      "Level_2": 1108,
+      "Level_3": 1625
+    },
+    "total_tris": 3457,
+    "poly_budget_400_3500_pass": true,
+    "draw_calls_total": 3,
+    "max_draw_calls_4_pass": true,
+    "size_mb": 0.4184,
+    "qa_jpeg_q95_max_1600px_pass": true
+  },
+  "notes": "Hoàn thành 100% mô hình 3D Điện An Dương Vương (bld_palace_l1_l3.glb) chuẩn glTF 2.0 Low-Poly phong cách Thronefall theo ASSET_STYLE_CONTRACT.json, gồm 3 node cấp độ Level_1 (724 tris, 12.6x10.0x8.5m), Level_2 (1.108 tris, 14.4x12.0x11.6m, mái chồng diêm 2 tầng, cột sơn son, trống đồng), Level_3 (1.625 tris, 16.8x14.0x13.5m, đài đá 3 cấp, ngự đạo tam cấp đá, Tả/Hữu Vu, đôi trống đồng, cờ phướn và Đại tượng Chim Lạc Hoàng Kim). Tổng 3.457 tris (<= 3.500), 3 draw calls (<= 4), pivot tâm đáy (0.0, min_y=0.0, 0.0), 0 NaN/Inf, kèm ảnh kiểm định 6 góc PG05_palace_qa.jpg (1600x1200 JPEG Q95).",
+  "finished_at_utc": "2026-12-17T03:49:00Z"
+}

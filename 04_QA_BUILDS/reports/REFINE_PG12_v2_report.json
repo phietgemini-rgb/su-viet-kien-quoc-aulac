@@ -1,0 +1,59 @@
+{
+  "job_id": "REFINE_PG12_v2",
+  "base_task_id": "PG12",
+  "title": "Nâng cấp Stylized PBR v2.0 — Module tường đất Cổ Loa & lũy tre (Straight_L1..L3, Corner_L1..L3)",
+  "worker_id": "pg10_4a9f",
+  "account": "phiet.gemini@gmail.com",
+  "phase": "PHASE_2_STYLIZED_PBR_UPGRADE",
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "status": "ready_for_qa",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_wall_straight_corner.glb",
+      "drive_file_id": "1aB7fsoJBtmKRIUg9Av0Kuj1-08U2NYAq",
+      "view_url": "https://drive.google.com/file/d/1aB7fsoJBtmKRIUg9Av0Kuj1-08U2NYAq/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 544972,
+      "sha256": "6613e7c130c76da77d1a5a476601c636889cd50ecd53525a502c35f95009234f"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG12_wall_qa_v2.jpg",
+      "drive_file_id": "1-sh2caDBd4W1cIAUDipftTjWEE10BQMb",
+      "view_url": "https://drive.google.com/file/d/1-sh2caDBd4W1cIAUDipftTjWEE10BQMb/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "size_bytes": 589206,
+      "sha256": "326f747cc6dc4d3247408e6e6a927ca03061c492b9c94190ba2d4ede60469c6e"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": 2,
+    "binary_magic_valid": true,
+    "total_triangles": 1396,
+    "poly_budget_range": "400..3500",
+    "per_node_triangles": {
+      "Straight_L1": 197,
+      "Straight_L2": 197,
+      "Straight_L3": 267,
+      "Corner_L1": 199,
+      "Corner_L2": 244,
+      "Corner_L3": 292
+    },
+    "nodes": ["Straight_L1", "Straight_L2", "Straight_L3", "Corner_L1", "Corner_L2", "Corner_L3"],
+    "draw_calls_per_modular_node": 1,
+    "shared_materials": ["Mat_ColoaWall_PBR_v2"],
+    "pbr_atlas_px": 512,
+    "pbr_maps": ["tex_coloa_wall_albedo", "tex_coloa_wall_normal", "tex_coloa_wall_orm"],
+    "file_size_kb": 532.2,
+    "pivot_local_per_node": [0.0, 0.0, 0.0],
+    "min_y": 0.0,
+    "axis_convention": "+Y up, +Z forward, 1 unit = 1m",
+    "nan_inf_count": 0,
+    "smooth_beveled_normals_and_vec4_tangents": true,
+    "no_flat_papercraft_shading": true,
+    "qa_contact_sheet_jpg_q95": "1600x1040 JPEG Q95",
+    "qa_verdict": "PASS"
+  },
+  "upgrade_notes": "Bỏ hoàn toàn kiểu khối phẳng gấp giấy (flat-shaded paper-craft) của bản v1, nâng cấp toàn diện 6 module tường thành Cổ Loa (Straight_L1..L3, Corner_L1..L3) lên Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords): thân tường đất nện vát taluy bo vai mềm phân tầng có rêu và chân kè đá tảng khép kín mặt đầu, cọc tre vát nhọn buộc thanh giằng gỗ lim (L1), sàn tuần tra gỗ lim & tường chắn lỗ châu mai (L2), hành lang mái ngói đất nung cong hình thuyền Đông Sơn kèm chòi góc có chóp đồng và khiên tròn đồng thau ánh kim họa tiết mặt trời 12 cánh (L3). Nhúng trọn bộ atlas PBR 512x512 (Albedo + Normal + ORM Metallic), tổng 1.396 tris, 532,2 KB, 1 draw call mỗi module, pivot đáy (0,0,0), 0 NaN/Inf.",
+  "finished_at_utc": "2026-12-17T12:26:00Z"
+}

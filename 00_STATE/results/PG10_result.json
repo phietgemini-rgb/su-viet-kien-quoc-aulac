@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "PG10",
+  "worker_id": "pg10_d49b",
+  "account": "phiet.gemini@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_market_l1_l3.glb",
+      "drive_file_id": "1w_7BdQ5ay9hH1U3Smrg4_Pc8qmkINDS4",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 495836,
+      "sha256": "7d3b60b8f1f72243c4a8eb620160fbc42b11d66d43b2f8c95394d116128aeba6"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG10_market_qa.jpg",
+      "drive_file_id": "1X-K3aj-MS9qiQV9IoERQTFfy7zHYK9j8",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "size_bytes": 532365,
+      "sha256": "2e9f3aa9ec304cd1782b5207b82c9463f4746f77b9e76969ad88f2b78b21bae9"
+    }
+  ],
+  "qa_checks": {
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "gltf_magic_v2_valid": true,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "required_nodes": ["Level_1", "Level_2", "Level_3"],
+    "tris_by_level": {
+      "Level_1": 675,
+      "Level_2": 1007,
+      "Level_3": 1601
+    },
+    "total_tris": 3283,
+    "draw_calls": 3,
+    "dimensions_m_by_level": {
+      "Level_1": [8.0, 4.0, 7.0],
+      "Level_2": [9.0, 4.9, 8.0],
+      "Level_3": [10.0, 5.8, 9.0]
+    },
+    "qa_jpeg_q95_max_1600px": [1600, 1160]
+  },
+  "notes": "Hoàn thành 100% mô hình 3D Chợ Bến Giao Thương Phong Khê (bld_market_l1_l3.glb) chuẩn glTF 2.0 Low-Poly phong cách Thronefall theo bảng màu Đông Sơn - Âu Lạc trong ASSET_STYLE_CONTRACT.json và khớp 1:1 kích thước trong buildings_catalog.json (PG02): Level_1 Sạp Chợ Phiên Mái Tranh (8x7x4.0m, 675 tris), Level_2 Phố Chợ Gốm Lụa Hoàng Giang chữ L kèm khung căng lụa đỏ-vàng, chum gốm men nâu & xe kéo gỗ (9x8x4.9m, 1007 tris), Level_3 Đô Thị Thương Hội Bách Việt mái thuyền 2 tầng sơn son thếp đồng, trống đồng giao thương, cân đồng, quầy lụa - hương liệu & cổng chợ cờ hiệu Chim Lạc (10x9x5.8m, 1601 tris). Tổng 3283/3500 tris, 3/4 draw calls, pivot đáy chính xác (0.0, 0.0, 0.0), 0 NaN/Inf.",
+  "finished_at_utc": "2026-12-17T03:50:45Z"
+}

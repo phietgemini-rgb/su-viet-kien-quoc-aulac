@@ -1,0 +1,40 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO22",
+  "worker_id": "vo22_6b8d",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_ENEMY",
+  "title": "Đặc tả đội hình, khắc chế & AI đường đi",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "finished_at_utc": "2026-12-17T07:00:05Z",
+  "deliverables": [
+    "02_ASSETS_3D/units_enemy/enemy_formation_ai_specs.json"
+  ],
+  "deliverables_detail": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_formation_ai_specs.json",
+      "drive_file_id": "1VoAIBHKuRUjU0bKS_HV7YLnYwpHl5fOt",
+      "folder_id": "1jX0SnJSgQJTvTMYsOemsngJ6Leov96jj",
+      "mime_type": "application/json",
+      "bytes": 65824,
+      "sha256": "3756a4ee8dc47bb1f327c9a512b331d30a424d22fa98e9d5b975dc03f19ac8c9",
+      "view_url": "https://drive.google.com/file/d/1VoAIBHKuRUjU0bKS_HV7YLnYwpHl5fOt/view?usp=drivesdk"
+    }
+  ],
+  "qa_checks": {
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "zero_truncation_tokens": true,
+    "enemy_units_covered": 9,
+    "aulac_units_referenced": 11,
+    "formations_defined": 18,
+    "pg03_formations_100pct_matched": true,
+    "counter_matrix_classes": 8,
+    "unit_specific_counter_rules": 16,
+    "coloa_routes_supported": 8,
+    "fsm_states_defined": 8
+  },
+  "notes": "Lượt lịch AULAC_VO09 nhận thấy VO01..VO21 đã hoàn tất nên tự động nhận và hoàn thành 100% VO22 (enemy_formation_ai_specs.json, 65.8 KB, UTF-8 sạch, 0 NaN/Inf): đồng bộ trực tiếp toàn bộ thông số tốc độ, tầm đánh, bán kính va chạm, động học và chấm điểm mục tiêu 3 cấp L1-L3 cho 9 binh chủng địch (VO13..VO21) & tham chiếu 11 binh chủng Âu Lạc (VO01..VO11) từ PG01/PG03; bao phủ đủ 18/18 đội hình chiến thuật của 6 đợt công thành Cổ Loa; ma trận khắc chế 8x8 + 16 quy tắc khắc chế chi tiết (Giáo chống Kỵ x2.2, Nỏ bắn bộ binh x1.6, Rìu phá Khiên x2.0 & Xe công thành x1.9, Nỏ Thần xuyên Khiên x1.5, Bẫy chông chống Kỵ/Thuyền x2.4); và quy tắc AI đường đi Hybrid ORCA/RVO2 + Boids + Flow-Field 3 vòng thành Cổ Loa cùng FSM 8 trạng thái."
+}

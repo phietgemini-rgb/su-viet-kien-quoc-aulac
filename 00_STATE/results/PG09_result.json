@@ -1,0 +1,56 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "PG09",
+  "worker_id": "pg09_58be",
+  "account": "phiet.gemini@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_river_dock_l1_l3.glb",
+      "drive_file_id": "1aoNkmI86XeVn8wmn595YpIbo8PtdQGCG",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 398192,
+      "sha256": "dcc6f6c7abffafacbc858be587a2412faad338940b1c4cd1aaa3528278038663"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG09_dock_qa.jpg",
+      "drive_file_id": "1ByeVR8iWFqgspcf6dStiUfo9LZZE6Lbw",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "size_bytes": 515306,
+      "sha256": "d12625f7fe016f4f8102ac3d991563337a59b7ff08c2c30ab2f6eb50fb30b4bc"
+    }
+  ],
+  "qa_checks": {
+    "gltf_magic": "0x46546C67",
+    "gltf_version": 2,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meter",
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "zero_nan_inf": true,
+    "utf8_clean": true,
+    "nodes_verified": ["bld_river_dock_root", "Level_1", "Level_2", "Level_3"],
+    "tris_by_level": {
+      "Level_1": 726,
+      "Level_2": 1072,
+      "Level_3": 1668
+    },
+    "tris_total": 3466,
+    "poly_budget_range": [400, 3500],
+    "draw_calls_total": 3,
+    "max_draw_calls": 4,
+    "dimensions_m_by_level": {
+      "Level_1": [10.0, 3.8, 7.0],
+      "Level_2": [11.5, 5.0, 8.0],
+      "Level_3": [13.0, 6.2, 9.0]
+    },
+    "qa_contact_sheet_px": [1600, 1120],
+    "qa_contact_sheet_format": "JPEG Q95"
+  },
+  "notes": "Hoan thanh 100% mo hinh 3D Low-Poly Ben thuyen song Hoang Giang (bld_river_dock_l1_l3.glb) dong bo tuyet doi voi ASSET_STYLE_CONTRACT.json, PG01 aulac_lore_balance.json va PG02 buildings_catalog.json: Level_1 (726 tris, 10.0x3.8x7.0m - ben 6 coc lim, be tre thuong nguon, chong go tron, gian toi chu A, mai tranh cong Dong Son), Level_2 (1072 tris, 11.5x5.0x8.0m - cau tau chu T 2 ben thuyen, can truc toi hang, nha kho mai cong Chim Lac, choi gac ban no cao 5.0m), Level_3 (1668 tris, 13.0x6.2x9.0m - quan cang 3 ben chien thuyen san go lim vien son do, ke da/dong patina, 2 can truc gian toi doi xung, lau chi huy thuy quan 2 mai chong diem Chim Lac vang, trong dong Ngoc Lu, dai ky Au Lac va 4 duoc dan luong). Tong 3466 tris (<=3500), 3 draw calls (<=4), pivot tam day chinh xac (0.0, 0.0, 0.0), 0 NaN/Inf, kem anh kiem dinh da goc PG09_dock_qa.jpg (1600x1120 JPEG Q95).",
+  "finished_at_utc": "2026-12-17T03:53:20Z"
+}

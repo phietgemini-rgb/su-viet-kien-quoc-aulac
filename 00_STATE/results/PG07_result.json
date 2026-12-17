@@ -1,0 +1,66 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "PG07",
+  "worker_id": "pg07_9e4c",
+  "account": "phiet.gemini@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_rice_farm_l1_l3.glb",
+      "drive_file_id": "1xLT43awqGudYx1SLON4FLmG4FaKGxYSc",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 393916,
+      "sha256": "ef81cbb9265671f63810a77d87ae5e30edd7c3589423d21f23d77e563598ab1e"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG07_farm_qa.jpg",
+      "drive_file_id": "1CSOJ9HIJdgmycnGBtWIdvc8AKnXDDhXy",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "size_bytes": 643875,
+      "sha256": "883d47264c05418fd602cc464cc496abb1d32f57eaa979c88a10f220dbbbc550"
+    }
+  ],
+  "qa_checks": {
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "gltf_binary_v2_magic_valid": true,
+    "pivot_bottom_center_0_0_0": true,
+    "required_nodes": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "total_triangles": 3428,
+    "level_triangles": {
+      "Level_1": 716,
+      "Level_2": 960,
+      "Level_3": 1752
+    },
+    "level_dimensions_m": {
+      "Level_1": [
+        11.0,
+        3.199,
+        9.0
+      ],
+      "Level_2": [
+        12.0,
+        4.205,
+        10.0
+      ],
+      "Level_3": [
+        13.0,
+        5.2,
+        11.0
+      ]
+    },
+    "draw_calls": 3,
+    "qa_jpeg_q95_max_1600px": true,
+    "synchronized_with_pg02_buildings_catalog": true
+  },
+  "notes": "Hoàn thành 100% mô hình 3D Low-Poly phong cách Thronefall Ruộng lúa nước & Kho thóc Âu Lạc 3 cấp (bld_rice_farm_l1_l3.glb) khớp tuyệt đối thông số kích thước và kiến trúc Đông Sơn - Cổ Loa trong ASSET_STYLE_CONTRACT.json & buildings_catalog.json (PG02): Level_1 (11.0x9.0x3.2m, 716 tris: 2 thửa ruộng bậc thấp ngập nước, mương dẫn nước ống tre, lúa non pha vàng, chòi kho thóc 4 cột mái lá tranh), Level_2 (12.0x10.0x4.2m, 960 tris: 4 ô ruộng lúa vàng trĩu bông, máng mương gỗ dẫn nước ngang bờ, kho thóc sàn cao có đĩa chống chuột & mái thuyền cong Đông Sơn, cây rơm vàng), Level_3 (13.0x11.0x5.2m, 1.752 tris: bờ ruộng kè đá cuội, guồng nước tre thủ công trên kênh Hoàng Giang, lẫm thóc vương gia chồng diêm sơn đỏ nẹp đồng đầu đao Chim Lạc, xe gỗ chở đầy thóc, lưỡi cày đồng Mả Tre và cờ phướn Âu Lạc). Tổng cộng 3.428/3.500 tam giác, 3/4 draw calls, 393.916 bytes (0,38 MB <= 1,5 MB), pivot tâm đáy chính xác (0.0, min_y=0.0, 0.0), 0 NaN/Inf, kèm bảng ảnh kiểm định 6 góc PG07_farm_qa.jpg (1600x1080 JPEG Q95).",
+  "finished_at_utc": "2026-12-17T03:53:45Z"
+}

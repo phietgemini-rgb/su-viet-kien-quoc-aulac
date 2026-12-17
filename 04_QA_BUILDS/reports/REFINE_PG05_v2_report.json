@@ -1,0 +1,53 @@
+{
+  "job_id": "REFINE_PG05_v2",
+  "source_task_id": "PG05",
+  "phase": 2,
+  "worker_id": "pg01_e3e9",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed_ready_for_qa",
+  "version": 2,
+  "completed_at_utc": "2026-12-17T11:19:20Z",
+  "style_contract_version": "2.0.0",
+  "before_v1_audit": {
+    "source_file": "02_ASSETS_3D/buildings/bld_palace_l1_l3.glb",
+    "drive_file_id": "1HF2tJEaELeBLwLMjb3g3Oe_CmaUx8x0E",
+    "size_bytes": 438720,
+    "triangles": 3457,
+    "textures_count": 0,
+    "shading": "Flat-shaded low-poly vertex-color paper-craft (0 textures)"
+  },
+  "after_v2_deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_palace_l1_l3_v2.glb",
+      "drive_file_id": "1THgE6FeMF9MmNnkBAf0bva7EZyQFHXIx",
+      "drive_url": "https://drive.google.com/file/d/1THgE6FeMF9MmNnkBAf0bva7EZyQFHXIx/view?usp=drivesdk",
+      "size_bytes": 747536,
+      "sha256": "7dab9ed0da051bfa7ab5da547058cd6dc680eca5669ac03945db5efe48482282",
+      "metrics": {
+        "triangles_total": 3202,
+        "vertices_total": 4782,
+        "draw_calls_total": 3,
+        "draw_calls_per_active_level": 1,
+        "per_level": {
+          "Level_1": {"tris": 608, "verts": 949, "min_y": 0.0, "max_y": 8.1903},
+          "Level_2": {"tris": 990, "verts": 1491, "min_y": 0.0, "max_y": 11.2747},
+          "Level_3": {"tris": 1604, "verts": 2342, "min_y": 0.0, "max_y": 13.0734}
+        },
+        "packed_pbr_atlas_512px": ["Albedo", "Normal", "ORM", "Emissive"],
+        "crease_angle_deg": 38.0,
+        "pivot_min_y": 0.0,
+        "zero_nan_inf": true
+      }
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG05_palace_v2_qa.jpg",
+      "drive_file_id": "1Sc3EYgHxWsxo9gRQHbVeEsQwoeCLy6iw",
+      "drive_url": "https://drive.google.com/file/d/1Sc3EYgHxWsxo9gRQHbVeEsQwoeCLy6iw/view?usp=drivesdk",
+      "size_bytes": 490721,
+      "dimensions": "1600x1040",
+      "format": "JPEG Q95",
+      "sha256": "efc36cc6b14a4cc260c5cf8594b4b4ad1f2f3df0cf0908a57f8f21c8200aaf7e"
+    }
+  ],
+  "notes": "Pha 2 nâng cấp triệt để PG05 Điện An Dương Vương (L1-L3) từ bản v1.0 flat-shaded 0-texture sang chuẩn Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords): giữ nguyên cấu trúc 3 node bld_palace_l1_l3_root -> Level_1, Level_2, Level_3; bo cạnh mềm smooth normals <=38 độ; tích hợp Atlas PBR 512x512 đóng gói sẵn (Albedo, Normal, ORM, Emissive) với 4 chất liệu đặc trưng (đất nện Cổ Loa & bậc tam cấp đá xanh, cột gỗ lim, ngói đất nung cong hình thuyền & sơn son thếp vàng, đồng thau Đông Sơn cho tượng Chim Lạc/trống đồng và chảo lửa phát sáng ban đêm). Đạt 100% kiểm định QA: 3.202 tris (400-3.500), 1 draw call/cấp độ (3 tổng <=4), 0,713 MB (<=1,5 MB), pivot min_y=0,0000m cả 3 cấp, 0 NaN/Inf."
+}

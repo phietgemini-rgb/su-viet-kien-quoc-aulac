@@ -1,0 +1,60 @@
+{
+  "job_id": "REFINE_PG29_v2",
+  "base_task_id": "PG29",
+  "phase": 2,
+  "version": 2,
+  "worker_id": "pg14_e6d2",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_ENV_QA",
+  "title": "Nâng cấp Stylized PBR v2.0 — Mũi tên đồng 3 cạnh, loạt Nỏ Thần & sóng nước (PG29)",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "status": "completed_ready_for_qa",
+  "finished_at_utc": "2026-12-17T13:42:30Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/vfx/vfx_projectiles_traps.glb",
+      "drive_file_id": "1Yt_gk85Dh_3V0qhySMoXo__JkYV7ZgDO",
+      "size_bytes": 275140,
+      "sha256": "6e1de3bd16fda15e50145d36a7451fc9bd26a64f6e837ed2a2de6084fd0854f7",
+      "mime_type": "model/gltf-binary"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG29_vfx_v2_qa.jpg",
+      "drive_file_id": "1sxXC8cvBsphA5pjVxc0Bfh1mQRVu72FA",
+      "size_bytes": 257346,
+      "sha256": "68e41e4f0d3792e33e11bef7ca6e2e2213d17bb9f1f015900b4354c9556c813f",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1020"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "zero_nan_inf": true,
+    "utf8_clean": true,
+    "total_triangles": 1478,
+    "poly_budget_range": [150, 1500],
+    "total_vertices": 1770,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "embedded_pbr_textures": 8,
+    "texture_resolution": "512x512",
+    "file_size_mb": 0.2624,
+    "max_file_size_mb": 1.0,
+    "smooth_bevel_crease_deg": 38.0,
+    "nodes": {
+      "Bolt_Bronze_3Wing": {"tris": 152, "verts": 220, "pivot": [0.0, 0.0, 0.0]},
+      "Volley_Divine_Crossbow_5": {"tris": 798, "verts": 1152, "pivot": [0.0, 0.0, 0.0]},
+      "Wave_Water_Bronze_Drum": {"tris": 528, "verts": 398, "pivot": [0.0, 0.0, 0.0]}
+    }
+  },
+  "upgrades_from_v1": [
+    "Loại bỏ hoàn toàn bề mặt flat-shaded gấp giấy; tính pháp tuyến mượt góc gãy <= 38 độ cho mũi tên đồng 3 cạnh, cung xung kích và vòng sóng nước.",
+    "Tích hợp 8 bản đồ PBR 512x512 nhúng trong .glb (2x Albedo, 2x MetallicRoughness, 2x Normal, 2x Emissive) thể hiện đồng thau Đông Sơn gỉ xanh, cán gỗ/tre có thớ, lông Chim Lạc sơn mài đỏ viền vàng, nước sông Hoàng Giang bọt sóng và Mặt Trời 12 tia Trống Đồng Ngọc Lũ phát sáng.",
+    "Giữ nguyên cấu trúc 3 node chuẩn Three.js (Bolt_Bronze_3Wing, Volley_Divine_Crossbow_5, Wave_Water_Bronze_Drum), đúng ngân sách 1.478/1.500 tris, 3/3 draw calls, 0,262 MB <= 1,0 MB."
+  ]
+}

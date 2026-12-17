@@ -1,0 +1,16 @@
+<!doctype html><html lang="vi"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cổ Loa · V2 và Dot V3</title><style>body{margin:0;background:#171d1a;color:#efdda8;font:16px system-ui;text-align:center}
+header{padding:12px 8px;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+button,select{font:inherit;color:inherit;background:#2f2c22;border:1px solid #9d805b;border-radius:4px;padding:6px 10px}
+button[aria-pressed=true]{background:#7d5134;color:#fff4cc} img{display:block;margin:auto;width:100%;height:calc(100dvh - 104px);object-fit:contain}
+p{margin:6px}</style><header><select id="v" aria-label="Chọn góc"></select><button id="b">V2 · Trước</button><button id="a">Dot V3 · Sau</button></header>
+<img id="p" alt="Ảnh trong game Cổ Loa"><p>← → đổi phiên bản · ↑ ↓ đổi góc</p><script>
+const files=["01_Man_Hinh_Chinh_Co_Loa", "02_Toan_Canh_Kien_Quoc_Ngay", "03_Can_Canh_Dien_Nha_Thap_L3", "04_Cum_Kinh_Te_Ruong_Lo_Trai", "05_Cua_Ai_Cong_Thanh_Bay_Chong", "06_Ben_Thuyen_Song_Hoang_Giang", "07_Giu_Thanh_Ban_Dem_Pha_II", "08_Chieu_No_Than_Trong_Dong_QE"];
+const labels=['Màn hình chính','Toàn cảnh ban ngày','Điện, nhà sàn và tháp cấp 3','Cụm kinh tế và quân sự','Cổng thành và phòng thủ','Bến thuyền Hoàng Giang','Toàn cảnh giữ thành ban đêm','Hiệu ứng Q/E'];
+const v=document.querySelector('#v'),p=document.querySelector('#p'),b=document.querySelector('#b'),a=document.querySelector('#a'); let after=true;
+labels.forEach((n,i)=>v.add(new Option(n,i)));
+function show(f){after=f;p.src=files[v.selectedIndex]+(after?'_2_AFTER.jpg':'_1_BEFORE.jpg');b.setAttribute('aria-pressed',!after);a.setAttribute('aria-pressed',after);}
+a.onclick=()=>show(true);b.onclick=()=>show(false);p.onclick=()=>show(!after);v.onchange=()=>show(after);
+addEventListener('keydown',e=>{if(e.target===v||!e.key.startsWith('Arrow'))return;e.preventDefault();if(e.key==='ArrowLeft'||e.key==='ArrowRight')show(e.key==='ArrowRight');else{v.selectedIndex=(v.selectedIndex+(e.key==='ArrowDown'?1:7))%8;show(after);}});
+show(true);
+</script>

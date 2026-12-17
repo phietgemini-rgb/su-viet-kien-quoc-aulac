@@ -1,0 +1,64 @@
+{
+  "job_id": "REFINE_PG13_v2",
+  "base_task_id": "PG13",
+  "title": "Nâng cấp Stylized PBR v2.0 — Cổng thành & cầu rút Cổ Loa (L1-L3)",
+  "worker_id": "pg11_4c8b",
+  "account": "phiet.gemini@gmail.com",
+  "phase": "PHASE_2_STYLIZED_PBR_UPGRADE",
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "status": "ready_for_qa",
+  "started_at_utc": "2026-12-17T13:05:35Z",
+  "finished_at_utc": "2026-12-17T13:09:20Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_gatehouse_l1_l3.glb",
+      "drive_file_id": "17CeN8goQflU6oFWlDEgZ6nfLSoOkZwWW",
+      "view_url": "https://drive.google.com/file/d/17CeN8goQflU6oFWlDEgZ6nfLSoOkZwWW/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 715520,
+      "sha256": "d2baeb6f8c0436439edd8177b0f1247d5fc9e1a25f2a0c0be7f9d8aa955b907a"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG13_gate_qa_v2.jpg",
+      "drive_file_id": "1WaZp2sg7gYIkzxl8syfhD1bxaKicACDq",
+      "view_url": "https://drive.google.com/file/d/1WaZp2sg7gYIkzxl8syfhD1bxaKicACDq/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "size_bytes": 441140,
+      "sha256": "c5b4430eff08287891d890199f7f7223a59077be8715abfaa3b0f47493264182"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": 2,
+    "binary_magic_valid": true,
+    "total_triangles": 2560,
+    "poly_budget_range": "400..3500",
+    "per_node_metrics": {
+      "Level_1": {"tris": 678, "verts": 2034, "dimensions_m": [9.5, 6.76, 8.043]},
+      "Level_2": {"tris": 844, "verts": 2532, "dimensions_m": [10.4, 9.657, 8.953]},
+      "Level_3": {"tris": 1038, "verts": 3114, "dimensions_m": [11.35, 11.595, 9.761]}
+    },
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "draw_calls": 3,
+    "max_draw_calls": 4,
+    "shared_materials": [
+      "Mat_Gatehouse_Architecture_PBR",
+      "Mat_Gatehouse_DongSon_Bronze_PBR",
+      "Mat_Gatehouse_Torch_Emissive_PBR"
+    ],
+    "pbr_atlas_px": 512,
+    "pbr_maps": ["tex_gatehouse_albedo", "tex_gatehouse_normal", "tex_gatehouse_orm"],
+    "file_size_kb": 698.8,
+    "file_size_budget_mb": 1.5,
+    "pivot_local_per_node": [0.0, 0.0, 0.0],
+    "min_y": 0.0,
+    "axis_convention": "+Y up, +Z forward, 1 unit = 1m",
+    "nan_inf_count": 0,
+    "smooth_beveled_normals_and_vec4_tangents": true,
+    "no_flat_papercraft_shading": true,
+    "qa_contact_sheet_jpg_q95": "1600x1080 JPEG Q95",
+    "qa_verdict": "PASS"
+  },
+  "upgrade_notes": "Bỏ hoàn toàn kiểu khối phẳng gấp giấy (flat-shaded paper-craft) của bản v1, nâng cấp toàn diện Cổng thành & cầu rút Cổ Loa 3 cấp (Level_1, Level_2, Level_3) lên Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords): 2 ụ thành đất nện Cổ Loa vát taluy phân tầng có chân kè đá tảng và vai bo cạnh mềm (<= 38 deg), cánh cửa gỗ lim đóng thanh đồng & huy hiệu Trống Đồng Đông Sơn, vọng gác mái tranh cong hình thuyền (L1) nâng cấp lên vọng gác 2 mái chồng diêm ngói đất nung cong mũi thuyền (L2) và pháo đài hoàng gia sơn son thếp vàng kèm cặp khiên tròn đồng thau mặt trời 12 cánh, cờ Chim Lạc, cặp chảo đuốc ban đêm phát sáng emissive và cầu gỗ rút căng xích đồng bắc qua hào nước Hoàng Giang (L3). Nhúng trọn bộ atlas PBR 512x512 (Albedo + Normal + ORM), 2.560/3.500 tris, 3/4 draw calls, 698,8 KB <= 1,5 MB, pivot tâm đáy (0,0,0) trên cả 3 node, 0 NaN/Inf."
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO27",
+  "worker_id": "vo27_4e8c",
+  "schedule_name": "AULAC_VO13",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "UI_CODE_PACKAGING",
+  "title": "Module hiệu ứng hạt 3D VFX (mưa tên, bụi, sóng)",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "deliverables": [
+    {
+      "path": "03_SOURCE_CODE/vfx/code_vfx_particles.js",
+      "drive_file_id": "1Z_-gA6PAEWjRa7YZNhgiK0Sh0mEfZxPy",
+      "folder_id": "1jpJHFtPaugYG5TyszvSq3JUT1ptIZucW",
+      "mime_type": "application/javascript",
+      "size_bytes": 53376,
+      "sha256": "bb18c5cf9d0fdd2dd5783d0d8f4ab43fd76b927fbad2e7ffc727ee6934e26a94",
+      "view_url": "https://drive.google.com/file/d/1Z_-gA6PAEWjRa7YZNhgiK0Sh0mEfZxPy/view?usp=drivesdk"
+    }
+  ],
+  "qa_checks": {
+    "utf8_clean": true,
+    "zero_replacement_chars": true,
+    "zero_todo_or_truncation": true,
+    "node_syntax_check_pass": true,
+    "runtime_180_frames_test_pass": true,
+    "zero_nan_inf": true,
+    "three_r128_compatible": true,
+    "global_api": "window.SVKQ_VFX_EXT",
+    "draw_calls_total": 4
+  },
+  "notes": "Lượt lịch AULAC_VO13 nhận thấy VO13 đã hoàn tất và VO26 đang được khóa bởi vo26_9b4e nên tự động nhận và hoàn thiện 100% VO27 (code_vfx_particles.js). Module ES6 độc lập window.SVKQ_VFX_EXT (cũng gắn vào window.SVKQ.VfxExt) tối ưu Zero-GC Object Pooling trên Three.js r128 chỉ với 4 draw calls cố định: 2 pool Points (Additive cho tia lửa đúc đồng, vệt Nỏ Thần, va chạm giáp, tàn đuốc; Matte cho bụi hành quân, bụi dựng thành, bọt nước, khói), 1 pool InstancedMesh vòng sóng Trống Đồng 3 lớp & gợn sóng sông Hoàng Giang, 1 pool InstancedMesh mưa tên / loạt bắn Nỏ Thần parabol có hướng mũi theo vận tốc; hỗ trợ 3 mức chất lượng low/medium/high, tự thích nghi ngày/đêm theo bảng màu ASSET_STYLE_CONTRACT.json và auto-hook attachToGame với v2_base. Đã kiểm định node --check và mô phỏng 180 khung hình 60 FPS đạt 0 NaN/Inf, UTF-8 sạch.",
+  "finished_at_utc": "2026-12-17T08:22:30Z"
+}

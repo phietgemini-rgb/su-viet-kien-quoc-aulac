@@ -1,0 +1,51 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "PG12",
+  "worker_id": "pg12_9f4c",
+  "account": "phiet.gemini@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_wall_straight_corner.glb",
+      "drive_file_id": "1YoYU2hUi0tqJRqTqUlv62wDe0mTgmleo",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 437728,
+      "sha256": "571844f1ed1b73754093b936af7b9c39c6146b70efdd304be86766bcaa7bcc5b"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG12_wall_qa.jpg",
+      "drive_file_id": "13LRjG9dLIcBzlHGX4jvGkHgPSGcjPbQ9",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "size_bytes": 584300,
+      "sha256": "d258ab16b790300a1e0ceab42622fe637ba03b24114b10b7532d6bfc1ce48c1b"
+    }
+  ],
+  "qa_checks": {
+    "gltf_binary_magic_v2": true,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot_bottom_center_exact": [0.0, 0.0, 0.0],
+    "zero_nan_inf": true,
+    "utf8_clean": true,
+    "total_tris": 3420,
+    "total_verts": 10260,
+    "materials_count": 1,
+    "synchronized_with_pg02_buildings_catalog": true,
+    "variants": {
+      "Straight_L1": {"tris": 430, "size_m": [8.0, 3.5, 3.6], "pivot": [0.0, 0.0, 0.0]},
+      "Corner_L1": {"tris": 488, "size_m": [8.0, 3.5, 8.0], "pivot": [0.0, 0.0, 0.0]},
+      "Straight_L2": {"tris": 575, "size_m": [8.0, 4.4, 4.2], "pivot": [0.0, 0.0, 0.0]},
+      "Corner_L2": {"tris": 545, "size_m": [8.0, 4.4, 8.0], "pivot": [0.0, 0.0, 0.0]},
+      "Straight_L3": {"tris": 683, "size_m": [8.0, 5.2, 4.8], "pivot": [0.0, 0.0, 0.0]},
+      "Corner_L3": {"tris": 699, "size_m": [8.0, 5.2, 8.0], "pivot": [0.0, 0.0, 0.0]}
+    },
+    "qa_contact_sheet_jpeg_q95_max1600": [1600, 1160]
+  },
+  "notes": "Hoàn thành 100% mô hình 3D glTF 2.0 Low-Poly phong cách Thronefall cho Module Tường Đất Cổ Loa & Lũy Tre (bld_wall_straight_corner.glb) gồm đầy đủ 6 biến thể Straight_L1..L3 và Corner_L1..L3 dưới cây phân cấp Level_1..Level_3. Đồng bộ chính xác 100% kích thước mét theo đặc tả PG02 buildings_catalog.json (L1: 8.0x3.6x3.5m, L2: 8.0x4.2x4.4m, L3: 8.0x4.8x5.2m; Corner 8.0x8.0m khớp khít lưới 8.0m với sai số mép nối 0.00m), mặt ngoài dốc đứng kè đá tảng + hàng rào tre gai vót nhọn / bọc đồng Đông Sơn + khiên sơn son thếp vàng + đại kỳ phướn Chim Lạc, mặt trong thoải có bậc leo và hành lang gỗ cho xạ thủ nỏ liên châu. Tổng 3.420 tris (400..3.500), 1 vật liệu PBR vertex-color, 427,47 KB (<= 1,5 MB), pivot tâm đáy (0.0, 0.0, 0.0), 0 NaN/Inf, kèm ảnh kiểm định 8 góc PG12_wall_qa.jpg (1600x1160 JPEG Q95).",
+  "finished_at_utc": "2026-12-17T03:48:30Z"
+}

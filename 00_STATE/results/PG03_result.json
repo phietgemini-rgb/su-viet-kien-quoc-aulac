@@ -1,0 +1,31 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "PG03",
+  "worker_id": "pg01_f21a",
+  "account": "phiet.gemini@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "deliverables": [
+    {
+      "path": "01_DATA_REFS/specs/waves_campaign_aulac.json",
+      "drive_file_id": "1IrhvYuSx1HTxRHjpynhd1K15AKSq45FX",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "mime_type": "application/json",
+      "size_bytes": 116508,
+      "sha256": "ac1f3c6a3ddc4a1e3362b77b1de73395c9b9922d1331cbfc203746b615819fae"
+    }
+  ],
+  "qa_checks": {
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "zero_truncation_tokens": true,
+    "cross_spec_pg01_aligned": true,
+    "total_waves": 6,
+    "total_spiral_routes": 8,
+    "total_spawn_points": 8,
+    "total_combatants": 340
+  },
+  "notes": "Theo quy tắc Zero-Overlap (PG01 và PG02 đã được khóa bởi pg01_a7f3 và pg01_c9e4), worker pg01_f21a tự động nhận task pending gần nhất PG03. Hoàn thành 100% kịch bản 6 đợt tấn công quân Tần/Triệu Đà (214–179 TCN) trên cả 4 hướng (NORTH, EAST, WEST, RIVER_HOANG_GIANG), 8 điểm xuất quân, 8 lộ trình bộ/thủy đổ bộ qua 3 vòng thành xoắn ốc Cổ Loa (RING_OUTER 105m -> RING_MIDDLE 68m -> RING_INNER 32m -> Điện An Dương Vương [0, 2.4, 0]), đồng bộ 1:1 với 9 binh chủng địch L1-L3 và bảng thưởng kinh tế trong PG01 (aulac_lore_balance.json).",
+  "finished_at_utc": "2026-12-17T03:44:30Z"
+}

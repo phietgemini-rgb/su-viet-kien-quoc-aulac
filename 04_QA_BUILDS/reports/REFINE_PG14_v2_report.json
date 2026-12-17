@@ -1,0 +1,45 @@
+{
+  "job_id": "REFINE_PG14_v2",
+  "base_task_id": "PG14",
+  "worker_id": "pg13_9a4f",
+  "account": "phiet.gemini@gmail.com",
+  "phase": "PHASE_2_STYLIZED_PBR_UPGRADE",
+  "version": 2,
+  "proposed_status": "ready_for_qa",
+  "style_contract_version": "2.0",
+  "style_mode": "stylized_pbr_painterly_realism",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_crossbow_tower_l1_l3.glb",
+      "drive_file_id": "1l_k-KH5xau5cLcrNNBFOy0UGiZ1LagUr",
+      "size_bytes": 349256,
+      "sha256": "3f81274ee4d047b414225c42672d02ea76c2d7a9ccadb4e25ccaad63820f30bd"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG14_tower_qa.jpg",
+      "drive_file_id": "1j7acRG4ZkWDsM2UZ_oE2tAnvwVJmiOdN",
+      "size_bytes": 289420,
+      "sha256": "7d3a66540ae81f33e8d2ad7e8264cc84358bcc2c90d1d2fc18d4ce59cd0292d5"
+    }
+  ],
+  "metrics": {
+    "triangles": 1926,
+    "vertices": 2586,
+    "per_node_triangles": {
+      "Level_1": 450,
+      "Level_2": 438,
+      "Level_3": 686,
+      "turret": 352
+    },
+    "draw_calls": 4,
+    "materials": ["Mat_Aulac_CrossbowTower_PBR"],
+    "nodes": ["bld_crossbow_tower_l1_l3", "Level_1", "Level_2", "Level_3", "turret"],
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y": 0.0,
+    "l3_max_y": 8.23,
+    "nan_inf_count": 0,
+    "gltf_version": 2
+  },
+  "notes": "Nâng cấp toàn diện PG14 (Tháp Nỏ Liên Châu Cao Lỗ L1-L3) từ bản flat-shaded v1 lên chuẩn Stylized PBR v2.0 (Age of Empires IV / Manor Lords): bỏ hoàn toàn khối phẳng gấp giấy, tái cấu trúc kiến trúc 3 cấp (Level_1 chòi gỗ lim chân đá có giằng chéo & nỏ xoay, Level_2 tháp 2 tầng bệ đất nện kèm mái ngói đất nung cong hình thuyền Đông Sơn & khiên đồng, Level_3 pháo đài Nỏ Thần vát taluy 4 trụ ốp góc, mái chồng diêm ngói đất nung đầu đao đồng & thành châu đồng) cùng node con xoay độc lập `turret` (máy bắn Nỏ Thần Liên Châu 5 nòng mũi tên đồng 3 cạnh, cánh cung đồng kép, hộp tiếp đạn & tay quay lên dây). Nhúng trọn bộ PBR Atlas 4 vùng (Gỗ lim / Đá đất nện Cổ Loa / Ngói đất nung / Đồng thau Đông Sơn ánh kim gỉ xanh) gồm Albedo 512px + Normal 256px + ORM 256px; 1.926 tris (ngân sách 400-3500), 4/4 draw calls, 341,1 KB (<= 1,5 MB), pivot tâm đáy (0.0, 0.0, 0.0), xuất kèm ảnh kiểm định 4 góc JPEG Q95.",
+  "finished_at_utc": "2026-12-17T13:32:30Z"
+}

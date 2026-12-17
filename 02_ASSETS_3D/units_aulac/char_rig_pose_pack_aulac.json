@@ -1,0 +1,5470 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "chapter_id": "Chuong_01_Au_Lac_Co_Loa",
+  "task_id": "VO12",
+  "lane": "ASSET_UNIT_AULAC",
+  "title": "Bộ tham số animation procedural biến đổi ma trận nhanh cho Three.js InstancedMesh — Quân đội & Anh hùng Âu Lạc",
+  "created_at_utc": "2026-12-17T03:39:00Z",
+  "target_runtime": {
+    "engine": "Three.js r128+",
+    "mesh_api": "THREE.InstancedMesh (instanceMatrix Float32Array[N * 16], DynamicDrawUsage = 35048)",
+    "design_style": "Thronefall-inspired crisp Low-Poly tactile pawn & unit motion",
+    "coordinate_system": {
+      "up_axis": "+Y",
+      "forward_axis": "+Z",
+      "right_axis": "+X",
+      "handedness": "right_handed",
+      "unit": "meter",
+      "unit_scale": 1.0,
+      "pivot_origin": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "pivot_rule": "Bottom center (0.0, min_y=0.0, 0.0)",
+      "euler_rotation_order": "YXZ"
+    },
+    "performance_budget": {
+      "target_fps": 60,
+      "max_active_instances_tested": 2048,
+      "heap_allocations_per_frame": 0,
+      "trig_lut_size": 256,
+      "matrix_floats_per_instance": 16
+    }
+  },
+  "fast_matrix4_pipeline": {
+    "description": "Biến đổi trực tiếp 16 phần tử cột (column-major) vào InstancedMesh.instanceMatrix.array[offset..offset+15] không cấp phát Object3D/Quaternion trung gian. Thứ tự quay Euler YXZ: quay hướng mặt thế giới (world_heading_yaw + local_yaw) quanh trục +Y trước, sau đó nghiêng trước/sau (pitch_x) quanh trục +X cục bộ, cuối cùng lắc ngang (roll_z) quanh trục +Z cục bộ, nhân tỷ lệ bảo toàn thể tích (sx, sy, sz) kèm độ nghiêng trượt thân (shear_zy) giữ chặt đế chân tại y = 0.",
+    "phase_desync_formula": "phase_offset_rad = fract(sin(instance_id * 12.9898 + squad_id * 78.233) * 43758.5453) * 6.283185307",
+    "drum_morale_sync_rule": {
+      "description": "Khi đơn vị nằm trong bán kính hào quang Đội trống đồng cổ vũ (VO10, 14-20m) hoặc kỹ năng E Hào Khí Trống Đồng Ngọc Lũ (18-28m), pha bước đi đồng bộ dần về nhịp trống trận 112 BPM (1.8667 Hz) với hệ số hòa trộn 0.55 tạo hiệu ứng đội hình duyệt binh hùng tráng.",
+      "drum_cadence_bpm": 112.0,
+      "drum_cadence_hz": 1.8667,
+      "phase_sync_lerp_factor": 0.55,
+      "attack_cadence_multiplier_from_buff": "1.0 + (ally_attack_speed_bonus_pct / 100.0)"
+    },
+    "column_major_16_formula": {
+      "inputs": [
+        "world_x",
+        "world_y",
+        "world_z",
+        "world_heading_yaw_rad",
+        "base_scale",
+        "pitch_x",
+        "yaw_y",
+        "roll_z",
+        "local_dx",
+        "local_dy",
+        "local_dz",
+        "sx",
+        "sy",
+        "sz",
+        "shear_zy"
+      ],
+      "precompute_trig": {
+        "total_yaw": "world_heading_yaw_rad + yaw_y",
+        "cy": "cos(total_yaw)",
+        "sy_sin": "sin(total_yaw)",
+        "cx": "cos(pitch_x)",
+        "sx_sin": "sin(pitch_x)",
+        "cz": "cos(roll_z)",
+        "sz_sin": "sin(roll_z)",
+        "ce": "cy * cz",
+        "cf": "cy * sz_sin",
+        "de": "sy_sin * cz",
+        "df": "sy_sin * sz_sin"
+      },
+      "rotation_basis_yxz": {
+        "r00": "ce + df * sx_sin",
+        "r10": "cx * sz_sin",
+        "r20": "-de + cf * sx_sin",
+        "r01": "de * sx_sin - cf",
+        "r11": "cx * cz",
+        "r21": "df + ce * sx_sin",
+        "r02": "sy_sin * cx",
+        "r12": "-sx_sin",
+        "r22": "cy * cx"
+      },
+      "local_offset_to_world": {
+        "tx": "world_x + base_scale * (cy * local_dx + sy_sin * local_dz)",
+        "ty": "world_y + base_scale * local_dy",
+        "tz": "world_z + base_scale * (-sy_sin * local_dx + cy * local_dz)"
+      },
+      "elements_te_0_to_15": [
+        "r00 * (base_scale * sx)",
+        "r10 * (base_scale * sx)",
+        "r20 * (base_scale * sx)",
+        "0.0",
+        "(r01 + shear_zy * r02) * (base_scale * sy)",
+        "(r11 + shear_zy * r12) * (base_scale * sy)",
+        "(r21 + shear_zy * r22) * (base_scale * sy)",
+        "0.0",
+        "r02 * (base_scale * sz)",
+        "r12 * (base_scale * sz)",
+        "r22 * (base_scale * sz)",
+        "0.0",
+        "tx",
+        "ty",
+        "tz",
+        "1.0"
+      ]
+    },
+    "state_blending_rules": {
+      "locomotion_to_combat_blend_sec": 0.08,
+      "combat_to_locomotion_blend_sec": 0.11,
+      "hit_flinch_layer_mode": "additive_damped_impulse",
+      "death_override_priority": 100,
+      "cull_dead_slot_matrix": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1000.0,
+        0.0,
+        1.0
+      ]
+    },
+    "reference_js_kernel": "function writeFastInstanceMatrix(arr, idx16, wx, wy, wz, headingYaw, baseScale, pitchX, localYaw, rollZ, dx, dy, dz, sx, sy, sz, shearZY) { const yaw = headingYaw + localYaw; const cy = Math.cos(yaw), syS = Math.sin(yaw); const cx = Math.cos(pitchX), sxS = Math.sin(pitchX); const cz = Math.cos(rollZ), szS = Math.sin(rollZ); const ce = cy * cz, cf = cy * szS, de = syS * cz, df = syS * szS; const r00 = ce + df * sxS, r10 = cx * szS, r20 = -de + cf * sxS; const r01 = de * sxS - cf, r11 = cx * cz, r21 = df + ce * sxS; const r02 = syS * cx, r12 = -sxS, r22 = cy * cx; const kX = baseScale * sx, kY = baseScale * sy, kZ = baseScale * sz; arr[idx16] = r00 * kX; arr[idx16 + 1] = r10 * kX; arr[idx16 + 2] = r20 * kX; arr[idx16 + 3] = 0; arr[idx16 + 4] = (r01 + shearZY * r02) * kY; arr[idx16 + 5] = (r11 + shearZY * r12) * kY; arr[idx16 + 6] = (r21 + shearZY * r22) * kY; arr[idx16 + 7] = 0; arr[idx16 + 8] = r02 * kZ; arr[idx16 + 9] = r12 * kZ; arr[idx16 + 10] = r22 * kZ; arr[idx16 + 11] = 0; arr[idx16 + 12] = wx + baseScale * (cy * dx + syS * dz); arr[idx16 + 13] = wy + baseScale * dy; arr[idx16 + 14] = wz + baseScale * (-syS * dx + cy * dz); arr[idx16 + 15] = 1;}"
+  },
+  "procedural_motion_equations": {
+    "IDLE_BREATH": {
+      "summary": "Nhịp thở canh gác nhẹ nhàng giữ nguyên đế chân min_y = 0, bảo toàn thể tích sx*sz = 1/sqrt(sy).",
+      "phase_rad": "t_sec * 6.2831853 * breath_freq_hz + phase_offset_rad",
+      "sy": "1.0 + breath_scale_amp * sin(phase_rad)",
+      "sx": "1.0 - 0.5 * breath_scale_amp * sin(phase_rad)",
+      "sz": "1.0 - 0.5 * breath_scale_amp * sin(phase_rad)",
+      "yaw_y": "scan_yaw_amp_rad * sin(0.5 * phase_rad)",
+      "roll_z": "idle_sway_roll_rad * cos(phase_rad)",
+      "dy": "0.0"
+    },
+    "WALK_MARCH": {
+      "summary": "Nhịp lắc bước đi phong cách quân cờ Low-Poly sắc nét: mỗi chu kỳ 2 bước chân (trái 0..pi, phải pi..2pi), độ nảy dy = |sin(phase)| * hop_amp_m >= 0 tuyệt đối không xuyên đất, lắc ngang roll_z đổi chiều trái-phải theo chân trụ, chồm người về trước bằng forward_lean_pitch_rad + shear_zy.",
+      "cycle_freq_hz": "(current_speed_mps / stride_length_m)",
+      "phase_rad": "walk_distance_m * (3.14159265 / stride_length_m) + phase_offset_rad",
+      "dy": "abs(sin(phase_rad)) * hop_amp_m",
+      "roll_z": "sin(phase_rad) * waddle_roll_rad",
+      "pitch_x": "forward_lean_pitch_rad + cos(2.0 * phase_rad) * stride_nod_pitch_rad",
+      "yaw_y": "-sin(phase_rad) * hip_counter_yaw_rad",
+      "dx": "sin(phase_rad) * lateral_sway_m",
+      "dz": "sin(2.0 * phase_rad) * surge_micro_m",
+      "sy": "1.0 + squash_stretch_amp * (2.0 * abs(sin(phase_rad)) - 1.0)",
+      "sx": "1.0 - 0.5 * squash_stretch_amp * (2.0 * abs(sin(phase_rad)) - 1.0)",
+      "sz": "1.0 - 0.5 * squash_stretch_amp * (2.0 * abs(sin(phase_rad)) - 1.0)",
+      "footstep_dust_triggers_rad": [
+        0.0,
+        3.14159265
+      ]
+    },
+    "MELEE_SWING": {
+      "summary": "Chu trình vung vũ khí cận chiến chuẩn hóa t_norm = elapsed / attack_interval_sec thuộc [0, 1]: (1) Windup lấy đà vặn hông nén cơ, (2) Strike lao vọt về trước +Z tung đòn sắc gọn, (3) Hitstop giữ lực va chạm tạo cảm giác đầm tay, (4) Recovery đàn hồi mượt về thế thủ.",
+      "sub_phases": [
+        {
+          "name": "windup",
+          "range_norm": [
+            0.0,
+            0.3
+          ],
+          "easing": "easeOutQuad"
+        },
+        {
+          "name": "strike_lunge",
+          "range_norm": [
+            0.3,
+            0.48
+          ],
+          "easing": "easeInCubic"
+        },
+        {
+          "name": "impact_hitstop",
+          "range_norm": [
+            0.48,
+            0.6
+          ],
+          "easing": "holdWithMicroVibration"
+        },
+        {
+          "name": "recovery_return",
+          "range_norm": [
+            0.6,
+            1.0
+          ],
+          "easing": "easeOutBackDamped"
+        }
+      ]
+    },
+    "CROSSBOW_AIM_FIRE": {
+      "summary": "Chu trình giương nỏ & bắn loạt tên đồng Cổ Loa chuẩn hóa t_norm = elapsed / attack_interval_sec thuộc [0, 1]: (1) Brace & Draw hạ thấp trọng tâm nâng thân nỏ, (2) Aim Lock ghìm thước ngắm ổn định, (3) Volley Recoil giật lùi mạnh theo từng mũi tên đồng 3 cạnh bắn ra, (4) Reload Cocking cúi gập người đạp bàn đạp kéo dây cài lẫy đồng.",
+      "sub_phases": [
+        {
+          "name": "brace_and_draw",
+          "range_norm": [
+            0.0,
+            0.34
+          ],
+          "easing": "easeOutCubic"
+        },
+        {
+          "name": "steady_aim_lock",
+          "range_norm": [
+            0.34,
+            0.48
+          ],
+          "easing": "linearMicroTremor"
+        },
+        {
+          "name": "volley_recoil",
+          "range_norm": [
+            0.48,
+            0.72
+          ],
+          "easing": "impulseDecayPerBolt"
+        },
+        {
+          "name": "reload_cocking",
+          "range_norm": [
+            0.72,
+            1.0
+          ],
+          "easing": "smoothstep"
+        }
+      ]
+    },
+    "HIT_FLINCH_ADDITIVE": {
+      "summary": "Xung lực cộng dồn khi trúng sát thương mà không làm kẹt state machine chính.",
+      "duration_sec": 0.24,
+      "envelope": "exp(-14.0 * t_hit_sec) * sin(26.0 * t_hit_sec)",
+      "delta_pitch_x_rad": "-0.19 * envelope * hit_weight",
+      "delta_dz_local_m": "-0.14 * exp(-12.0 * t_hit_sec) * hit_weight",
+      "delta_sy": "-0.08 * exp(-16.0 * t_hit_sec) * hit_weight",
+      "delta_sx_sz": "+0.045 * exp(-16.0 * t_hit_sec) * hit_weight"
+    },
+    "DEATH_COLLAPSE": {
+      "summary": "Chu trình ngã gục & chìm tiêu biến 3 giai đoạn bằng Matrix4 thuần túy (0 ragdoll CPU): (1) Fatal Jolt bật nảy giật lùi khi cạn HP, (2) Topple & Ground Bounce đổ gục 87-90 độ theo gia tốc trọng trường kèm 1 nhịp nảy chạm đất tại ground_rest_y_m để thân không lún sớm, (3) Battlefield Hold & Sink nằm lại chiến trường rồi chìm xuống y = -1.2m và thu scale về 0 để giải phóng slot InstancedMesh.",
+      "variant_selection_rule": "variant_idx = (instance_id + killer_hit_dir_hash) % 2 (0: ngã sấp về trước / nghiêng phải, 1: ngã ngửa giật lùi / nghiêng trái)",
+      "sub_phases": [
+        {
+          "name": "fatal_jolt",
+          "range_norm": [
+            0.0,
+            0.2
+          ],
+          "easing": "easeOutQuad"
+        },
+        {
+          "name": "gravity_topple_and_thud",
+          "range_norm": [
+            0.2,
+            0.58
+          ],
+          "easing": "easeOutBounceSingle"
+        },
+        {
+          "name": "corpse_hold",
+          "range_norm": [
+            0.58,
+            0.8
+          ],
+          "easing": "hold"
+        },
+        {
+          "name": "ground_sink_despawn",
+          "range_norm": [
+            0.8,
+            1.0
+          ],
+          "easing": "easeInQuad"
+        }
+      ]
+    }
+  },
+  "archetype_pose_templates": {
+    "HERO_DIVINE_CROSSBOW": {
+      "label_vi": "Anh hùng Thần Nỏ (An Dương Vương / Cao Lỗ)",
+      "locomotion_mode": "heroic_biped_stride",
+      "idle_breath": {
+        "breath_freq_hz": 0.65,
+        "breath_scale_amp": 0.022,
+        "scan_yaw_amp_rad": 0.055,
+        "idle_sway_roll_rad": 0.015
+      },
+      "walk_march": {
+        "stride_length_m": 1.45,
+        "hop_amp_m": 0.115,
+        "waddle_roll_rad": 0.095,
+        "forward_lean_pitch_rad": 0.085,
+        "stride_nod_pitch_rad": 0.038,
+        "hip_counter_yaw_rad": 0.065,
+        "lateral_sway_m": 0.035,
+        "surge_micro_m": 0.025,
+        "squash_stretch_amp": 0.045,
+        "shear_zy": 0.055,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.123,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0225,
+              0.955,
+              1.0225
+            ],
+            "event_tag": "foot_plant_left"
+          },
+          {
+            "t_norm": 0.25,
+            "rot_yxz_rad": [
+              0.047,
+              -0.065,
+              0.095
+            ],
+            "pos_local_m": [
+              0.035,
+              0.115,
+              0.0
+            ],
+            "scale_xyz": [
+              0.9775,
+              1.045,
+              0.9775
+            ],
+            "event_tag": "stride_apex_left"
+          },
+          {
+            "t_norm": 0.5,
+            "rot_yxz_rad": [
+              0.123,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0225,
+              0.955,
+              1.0225
+            ],
+            "event_tag": "foot_plant_right"
+          },
+          {
+            "t_norm": 0.75,
+            "rot_yxz_rad": [
+              0.047,
+              0.065,
+              -0.095
+            ],
+            "pos_local_m": [
+              -0.035,
+              0.115,
+              0.0
+            ],
+            "scale_xyz": [
+              0.9775,
+              1.045,
+              0.9775
+            ],
+            "event_tag": "stride_apex_right"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.123,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0225,
+              0.955,
+              1.0225
+            ],
+            "event_tag": "cycle_wrap"
+          }
+        ]
+      },
+      "crossbow_aim_fire": {
+        "aim_stance_pitch_rad": -0.135,
+        "aim_brace_yaw_rad": -0.11,
+        "recoil_pitch_kick_rad": -0.265,
+        "recoil_dz_m": -0.185,
+        "cocking_bend_pitch_rad": 0.295,
+        "muzzle_local_offset_m": [
+          0.06,
+          1.28,
+          0.68
+        ],
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "ready_neutral"
+          },
+          {
+            "t_norm": 0.32,
+            "rot_yxz_rad": [
+              -0.135,
+              -0.11,
+              0.025
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              -0.04
+            ],
+            "scale_xyz": [
+              1.035,
+              0.935,
+              1.035
+            ],
+            "event_tag": "crossbow_raised_braced"
+          },
+          {
+            "t_norm": 0.46,
+            "rot_yxz_rad": [
+              -0.145,
+              -0.115,
+              0.02
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              -0.045
+            ],
+            "scale_xyz": [
+              1.04,
+              0.925,
+              1.04
+            ],
+            "event_tag": "aim_locked"
+          },
+          {
+            "t_norm": 0.5,
+            "rot_yxz_rad": [
+              -0.265,
+              -0.085,
+              0.035
+            ],
+            "pos_local_m": [
+              0.0,
+              0.035,
+              -0.185
+            ],
+            "scale_xyz": [
+              1.055,
+              0.915,
+              0.985
+            ],
+            "event_tag": "fire_bolt_salvo_1"
+          },
+          {
+            "t_norm": 0.58,
+            "rot_yxz_rad": [
+              -0.235,
+              -0.095,
+              -0.025
+            ],
+            "pos_local_m": [
+              0.0,
+              0.02,
+              -0.15
+            ],
+            "scale_xyz": [
+              1.04,
+              0.93,
+              0.99
+            ],
+            "event_tag": "fire_bolt_salvo_2"
+          },
+          {
+            "t_norm": 0.66,
+            "rot_yxz_rad": [
+              -0.25,
+              -0.09,
+              0.02
+            ],
+            "pos_local_m": [
+              0.0,
+              0.025,
+              -0.17
+            ],
+            "scale_xyz": [
+              1.045,
+              0.925,
+              0.985
+            ],
+            "event_tag": "fire_bolt_salvo_3"
+          },
+          {
+            "t_norm": 0.84,
+            "rot_yxz_rad": [
+              0.295,
+              0.045,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.065
+            ],
+            "scale_xyz": [
+              1.03,
+              0.94,
+              1.03
+            ],
+            "event_tag": "trigger_cocking_span"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "ready_reset"
+          }
+        ]
+      },
+      "melee_swing": {
+        "description": "Đòn quật báng Đại Nỏ / kiếm đồng cận vệ khi địch áp sát",
+        "hit_frame_norm": 0.42,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          },
+          {
+            "t_norm": 0.28,
+            "rot_yxz_rad": [
+              -0.18,
+              -0.34,
+              -0.08
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              -0.09
+            ],
+            "scale_xyz": [
+              1.04,
+              0.93,
+              1.04
+            ],
+            "event_tag": "windup_peak"
+          },
+          {
+            "t_norm": 0.42,
+            "rot_yxz_rad": [
+              0.31,
+              0.38,
+              0.11
+            ],
+            "pos_local_m": [
+              0.02,
+              0.04,
+              0.26
+            ],
+            "scale_xyz": [
+              0.96,
+              1.03,
+              1.06
+            ],
+            "event_tag": "melee_hit_impact"
+          },
+          {
+            "t_norm": 0.55,
+            "rot_yxz_rad": [
+              0.29,
+              0.35,
+              0.095
+            ],
+            "pos_local_m": [
+              0.015,
+              0.015,
+              0.22
+            ],
+            "scale_xyz": [
+              0.98,
+              1.01,
+              1.03
+            ],
+            "event_tag": "hitstop_hold"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ]
+          }
+        ]
+      },
+      "death_collapse": {
+        "total_duration_sec": 1.65,
+        "ground_rest_y_m": 0.22,
+        "variants": {
+          "kneel_and_fall_back": [
+            {
+              "t_norm": 0.0,
+              "rot_yxz_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "fatal_hit"
+            },
+            {
+              "t_norm": 0.18,
+              "rot_yxz_rad": [
+                -0.32,
+                0.12,
+                -0.14
+              ],
+              "pos_local_m": [
+                -0.04,
+                0.14,
+                -0.22
+              ],
+              "scale_xyz": [
+                1.05,
+                0.91,
+                1.05
+              ],
+              "event_tag": "stagger_kneel"
+            },
+            {
+              "t_norm": 0.52,
+              "rot_yxz_rad": [
+                -1.51,
+                0.24,
+                -0.32
+              ],
+              "pos_local_m": [
+                -0.11,
+                0.22,
+                -0.58
+              ],
+              "scale_xyz": [
+                1.04,
+                0.94,
+                1.02
+              ],
+              "event_tag": "ground_thud"
+            },
+            {
+              "t_norm": 0.62,
+              "rot_yxz_rad": [
+                -1.44,
+                0.24,
+                -0.29
+              ],
+              "pos_local_m": [
+                -0.11,
+                0.26,
+                -0.59
+              ],
+              "scale_xyz": [
+                1.02,
+                0.97,
+                1.01
+              ],
+              "event_tag": "micro_bounce"
+            },
+            {
+              "t_norm": 0.8,
+              "rot_yxz_rad": [
+                -1.53,
+                0.25,
+                -0.33
+              ],
+              "pos_local_m": [
+                -0.11,
+                0.21,
+                -0.6
+              ],
+              "scale_xyz": [
+                1.03,
+                0.95,
+                1.02
+              ],
+              "event_tag": "hero_down_hold"
+            },
+            {
+              "t_norm": 1.0,
+              "rot_yxz_rad": [
+                -1.53,
+                0.25,
+                -0.33
+              ],
+              "pos_local_m": [
+                -0.11,
+                -1.15,
+                -0.6
+              ],
+              "scale_xyz": [
+                0.01,
+                0.01,
+                0.01
+              ],
+              "event_tag": "despawn_or_revive_beacon"
+            }
+          ]
+        }
+      }
+    },
+    "HUMANOID_SPEAR_SHIELD": {
+      "label_vi": "Bộ binh giáo đồng & khiên gỗ Đông Sơn",
+      "locomotion_mode": "biped_shield_march",
+      "idle_breath": {
+        "breath_freq_hz": 0.72,
+        "breath_scale_amp": 0.02,
+        "scan_yaw_amp_rad": 0.045,
+        "idle_sway_roll_rad": 0.018
+      },
+      "walk_march": {
+        "stride_length_m": 1.18,
+        "hop_amp_m": 0.105,
+        "waddle_roll_rad": 0.115,
+        "forward_lean_pitch_rad": 0.095,
+        "stride_nod_pitch_rad": 0.042,
+        "hip_counter_yaw_rad": 0.07,
+        "lateral_sway_m": 0.04,
+        "surge_micro_m": 0.022,
+        "squash_stretch_amp": 0.052,
+        "shear_zy": 0.065,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.137,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.026,
+              0.948,
+              1.026
+            ],
+            "event_tag": "foot_plant_left"
+          },
+          {
+            "t_norm": 0.25,
+            "rot_yxz_rad": [
+              0.053,
+              -0.07,
+              0.115
+            ],
+            "pos_local_m": [
+              0.04,
+              0.105,
+              0.0
+            ],
+            "scale_xyz": [
+              0.974,
+              1.052,
+              0.974
+            ],
+            "event_tag": "stride_apex_left"
+          },
+          {
+            "t_norm": 0.5,
+            "rot_yxz_rad": [
+              0.137,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.026,
+              0.948,
+              1.026
+            ],
+            "event_tag": "foot_plant_right"
+          },
+          {
+            "t_norm": 0.75,
+            "rot_yxz_rad": [
+              0.053,
+              0.07,
+              -0.115
+            ],
+            "pos_local_m": [
+              -0.04,
+              0.105,
+              0.0
+            ],
+            "scale_xyz": [
+              0.974,
+              1.052,
+              0.974
+            ],
+            "event_tag": "stride_apex_right"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.137,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.026,
+              0.948,
+              1.026
+            ],
+            "event_tag": "cycle_wrap"
+          }
+        ]
+      },
+      "melee_swing": {
+        "description": "Đâm giáo đồng tầm 2.2-2.4m: kéo giáo lùi sâu bên hông phải, khóa khiên trái, đâm thốc thẳng trục +Z xuyên giáp kỵ binh.",
+        "hit_frame_norm": 0.4,
+        "lunge_distance_m": 0.34,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.05,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "stance_guard"
+          },
+          {
+            "t_norm": 0.26,
+            "rot_yxz_rad": [
+              -0.165,
+              -0.285,
+              -0.075
+            ],
+            "pos_local_m": [
+              -0.025,
+              0.0,
+              -0.145
+            ],
+            "scale_xyz": [
+              1.045,
+              0.925,
+              1.035
+            ],
+            "event_tag": "spear_coil_back"
+          },
+          {
+            "t_norm": 0.4,
+            "rot_yxz_rad": [
+              0.345,
+              0.195,
+              0.065
+            ],
+            "pos_local_m": [
+              0.02,
+              0.035,
+              0.34
+            ],
+            "scale_xyz": [
+              0.945,
+              1.015,
+              1.085
+            ],
+            "event_tag": "spear_thrust_hit"
+          },
+          {
+            "t_norm": 0.52,
+            "rot_yxz_rad": [
+              0.32,
+              0.18,
+              0.055
+            ],
+            "pos_local_m": [
+              0.015,
+              0.01,
+              0.295
+            ],
+            "scale_xyz": [
+              0.965,
+              1.005,
+              1.055
+            ],
+            "event_tag": "impale_hitstop"
+          },
+          {
+            "t_norm": 0.76,
+            "rot_yxz_rad": [
+              0.09,
+              -0.05,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.04
+            ],
+            "scale_xyz": [
+              1.015,
+              0.975,
+              1.01
+            ],
+            "event_tag": "withdraw_guard"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.05,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "stance_reset"
+          }
+        ]
+      },
+      "special_pose": {
+        "pose_id": "SHIELD_WALL_BRACE",
+        "description": "Kết khiên giữ Cổng thành / Cầu gỗ Cổ Loa (-25% sát thương nhận vào, x2.2 khắc chế Kỵ binh)",
+        "static_transform": {
+          "rot_yxz_rad": [
+            0.165,
+            -0.14,
+            0.035
+          ],
+          "pos_local_m": [
+            0.0,
+            0.0,
+            -0.05
+          ],
+          "scale_xyz": [
+            1.055,
+            0.905,
+            1.045
+          ],
+          "shear_zy": 0.095,
+          "brace_tremor_hz": 5.5,
+          "brace_tremor_pitch_rad": 0.012
+        }
+      },
+      "death_collapse": {
+        "total_duration_sec": 1.35,
+        "ground_rest_y_m": 0.18,
+        "variants": {
+          "forward_faceplant": [
+            {
+              "t_norm": 0.0,
+              "rot_yxz_rad": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "fatal_hit"
+            },
+            {
+              "t_norm": 0.18,
+              "rot_yxz_rad": [
+                -0.24,
+                0.11,
+                0.13
+              ],
+              "pos_local_m": [
+                0.03,
+                0.15,
+                -0.14
+              ],
+              "scale_xyz": [
+                1.05,
+                0.91,
+                1.05
+              ],
+              "event_tag": "fatal_jolt"
+            },
+            {
+              "t_norm": 0.54,
+              "rot_yxz_rad": [
+                1.535,
+                0.18,
+                0.285
+              ],
+              "pos_local_m": [
+                0.09,
+                0.18,
+                0.48
+              ],
+              "scale_xyz": [
+                1.04,
+                0.94,
+                1.02
+              ],
+              "event_tag": "ground_thud"
+            },
+            {
+              "t_norm": 0.63,
+              "rot_yxz_rad": [
+                1.46,
+                0.18,
+                0.25
+              ],
+              "pos_local_m": [
+                0.09,
+                0.225,
+                0.49
+              ],
+              "scale_xyz": [
+                1.015,
+                0.975,
+                1.01
+              ],
+              "event_tag": "bounce_settle"
+            },
+            {
+              "t_norm": 0.8,
+              "rot_yxz_rad": [
+                1.545,
+                0.185,
+                0.295
+              ],
+              "pos_local_m": [
+                0.09,
+                0.175,
+                0.5
+              ],
+              "scale_xyz": [
+                1.035,
+                0.95,
+                1.02
+              ],
+              "event_tag": "corpse_hold"
+            },
+            {
+              "t_norm": 1.0,
+              "rot_yxz_rad": [
+                1.545,
+                0.185,
+                0.295
+              ],
+              "pos_local_m": [
+                0.09,
+                -1.1,
+                0.5
+              ],
+              "scale_xyz": [
+                0.001,
+                0.001,
+                0.001
+              ],
+              "event_tag": "sink_cull"
+            }
+          ],
+          "backward_knockdown": [
+            {
+              "t_norm": 0.0,
+              "rot_yxz_rad": [
+                0.05,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "fatal_hit"
+            },
+            {
+              "t_norm": 0.2,
+              "rot_yxz_rad": [
+                -0.42,
+                -0.15,
+                -0.18
+              ],
+              "pos_local_m": [
+                -0.05,
+                0.18,
+                -0.26
+              ],
+              "scale_xyz": [
+                1.06,
+                0.9,
+                1.06
+              ],
+              "event_tag": "knockback_pop"
+            },
+            {
+              "t_norm": 0.56,
+              "rot_yxz_rad": [
+                -1.525,
+                -0.26,
+                -0.36
+              ],
+              "pos_local_m": [
+                -0.13,
+                0.18,
+                -0.56
+              ],
+              "scale_xyz": [
+                1.045,
+                0.935,
+                1.025
+              ],
+              "event_tag": "ground_thud"
+            },
+            {
+              "t_norm": 0.65,
+              "rot_yxz_rad": [
+                -1.45,
+                -0.26,
+                -0.33
+              ],
+              "pos_local_m": [
+                -0.13,
+                0.22,
+                -0.57
+              ],
+              "scale_xyz": [
+                1.02,
+                0.97,
+                1.01
+              ],
+              "event_tag": "bounce_settle"
+            },
+            {
+              "t_norm": 0.8,
+              "rot_yxz_rad": [
+                -1.54,
+                -0.265,
+                -0.37
+              ],
+              "pos_local_m": [
+                -0.13,
+                0.175,
+                -0.58
+              ],
+              "scale_xyz": [
+                1.035,
+                0.95,
+                1.02
+              ],
+              "event_tag": "corpse_hold"
+            },
+            {
+              "t_norm": 1.0,
+              "rot_yxz_rad": [
+                -1.54,
+                -0.265,
+                -0.37
+              ],
+              "pos_local_m": [
+                -0.13,
+                -1.1,
+                -0.58
+              ],
+              "scale_xyz": [
+                0.001,
+                0.001,
+                0.001
+              ],
+              "event_tag": "sink_cull"
+            }
+          ]
+        }
+      }
+    },
+    "HUMANOID_CROSSBOW_ARCHER": {
+      "label_vi": "Xạ thủ nỏ liên châu Âu Lạc",
+      "locomotion_mode": "agile_skirmisher_trot",
+      "idle_breath": {
+        "breath_freq_hz": 0.78,
+        "breath_scale_amp": 0.021,
+        "scan_yaw_amp_rad": 0.075,
+        "idle_sway_roll_rad": 0.016
+      },
+      "walk_march": {
+        "stride_length_m": 1.22,
+        "hop_amp_m": 0.118,
+        "waddle_roll_rad": 0.11,
+        "forward_lean_pitch_rad": 0.11,
+        "stride_nod_pitch_rad": 0.045,
+        "hip_counter_yaw_rad": 0.075,
+        "lateral_sway_m": 0.038,
+        "surge_micro_m": 0.026,
+        "squash_stretch_amp": 0.055,
+        "shear_zy": 0.075,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.155,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0275,
+              0.945,
+              1.0275
+            ],
+            "event_tag": "foot_plant_left"
+          },
+          {
+            "t_norm": 0.25,
+            "rot_yxz_rad": [
+              0.065,
+              -0.075,
+              0.11
+            ],
+            "pos_local_m": [
+              0.038,
+              0.118,
+              0.0
+            ],
+            "scale_xyz": [
+              0.9725,
+              1.055,
+              0.9725
+            ],
+            "event_tag": "stride_apex_left"
+          },
+          {
+            "t_norm": 0.5,
+            "rot_yxz_rad": [
+              0.155,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0275,
+              0.945,
+              1.0275
+            ],
+            "event_tag": "foot_plant_right"
+          },
+          {
+            "t_norm": 0.75,
+            "rot_yxz_rad": [
+              0.065,
+              0.075,
+              -0.11
+            ],
+            "pos_local_m": [
+              -0.038,
+              0.118,
+              0.0
+            ],
+            "scale_xyz": [
+              0.9725,
+              1.055,
+              0.9725
+            ],
+            "event_tag": "stride_apex_right"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.155,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0275,
+              0.945,
+              1.0275
+            ],
+            "event_tag": "cycle_wrap"
+          }
+        ]
+      },
+      "crossbow_aim_fire": {
+        "aim_stance_pitch_rad": -0.125,
+        "aim_brace_yaw_rad": -0.125,
+        "recoil_pitch_kick_rad": -0.24,
+        "recoil_dz_m": -0.155,
+        "cocking_bend_pitch_rad": 0.34,
+        "muzzle_local_offset_m": [
+          0.05,
+          1.18,
+          0.58
+        ],
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.03,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "skirmish_ready"
+          },
+          {
+            "t_norm": 0.3,
+            "rot_yxz_rad": [
+              -0.125,
+              -0.125,
+              0.03
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              -0.035
+            ],
+            "scale_xyz": [
+              1.04,
+              0.925,
+              1.04
+            ],
+            "event_tag": "raise_crossbow"
+          },
+          {
+            "t_norm": 0.46,
+            "rot_yxz_rad": [
+              -0.135,
+              -0.13,
+              0.025
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              -0.04
+            ],
+            "scale_xyz": [
+              1.045,
+              0.918,
+              1.045
+            ],
+            "event_tag": "sight_lock"
+          },
+          {
+            "t_norm": 0.5,
+            "rot_yxz_rad": [
+              -0.24,
+              -0.1,
+              0.04
+            ],
+            "pos_local_m": [
+              0.0,
+              0.03,
+              -0.155
+            ],
+            "scale_xyz": [
+              1.055,
+              0.91,
+              0.98
+            ],
+            "event_tag": "fire_burst_bolt_1"
+          },
+          {
+            "t_norm": 0.6,
+            "rot_yxz_rad": [
+              -0.225,
+              -0.105,
+              -0.02
+            ],
+            "pos_local_m": [
+              0.0,
+              0.022,
+              -0.14
+            ],
+            "scale_xyz": [
+              1.045,
+              0.92,
+              0.985
+            ],
+            "event_tag": "fire_burst_bolt_2"
+          },
+          {
+            "t_norm": 0.68,
+            "rot_yxz_rad": [
+              -0.235,
+              -0.1,
+              0.025
+            ],
+            "pos_local_m": [
+              0.0,
+              0.025,
+              -0.15
+            ],
+            "scale_xyz": [
+              1.05,
+              0.915,
+              0.982
+            ],
+            "event_tag": "fire_burst_bolt_3_l3"
+          },
+          {
+            "t_norm": 0.85,
+            "rot_yxz_rad": [
+              0.34,
+              0.06,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.075
+            ],
+            "scale_xyz": [
+              1.04,
+              0.915,
+              1.045
+            ],
+            "event_tag": "foot_stirrup_cocking"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.03,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "reload_complete"
+          }
+        ]
+      },
+      "death_collapse": {
+        "total_duration_sec": 1.25,
+        "ground_rest_y_m": 0.17,
+        "variants": {
+          "spin_side_collapse": [
+            {
+              "t_norm": 0.0,
+              "rot_yxz_rad": [
+                0.03,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "fatal_hit"
+            },
+            {
+              "t_norm": 0.2,
+              "rot_yxz_rad": [
+                -0.35,
+                0.38,
+                0.24
+              ],
+              "pos_local_m": [
+                0.06,
+                0.17,
+                -0.21
+              ],
+              "scale_xyz": [
+                1.055,
+                0.905,
+                1.055
+              ],
+              "event_tag": "spin_jolt"
+            },
+            {
+              "t_norm": 0.55,
+              "rot_yxz_rad": [
+                -1.49,
+                0.62,
+                0.48
+              ],
+              "pos_local_m": [
+                0.15,
+                0.17,
+                -0.49
+              ],
+              "scale_xyz": [
+                1.04,
+                0.94,
+                1.02
+              ],
+              "event_tag": "ground_thud"
+            },
+            {
+              "t_norm": 0.64,
+              "rot_yxz_rad": [
+                -1.42,
+                0.62,
+                0.44
+              ],
+              "pos_local_m": [
+                0.15,
+                0.21,
+                -0.5
+              ],
+              "scale_xyz": [
+                1.015,
+                0.975,
+                1.01
+              ],
+              "event_tag": "bounce_settle"
+            },
+            {
+              "t_norm": 0.8,
+              "rot_yxz_rad": [
+                -1.52,
+                0.63,
+                0.5
+              ],
+              "pos_local_m": [
+                0.15,
+                0.165,
+                -0.51
+              ],
+              "scale_xyz": [
+                1.035,
+                0.95,
+                1.02
+              ],
+              "event_tag": "corpse_hold"
+            },
+            {
+              "t_norm": 1.0,
+              "rot_yxz_rad": [
+                -1.52,
+                0.63,
+                0.5
+              ],
+              "pos_local_m": [
+                0.15,
+                -1.05,
+                -0.51
+              ],
+              "scale_xyz": [
+                0.001,
+                0.001,
+                0.001
+              ],
+              "event_tag": "sink_cull"
+            }
+          ]
+        }
+      }
+    },
+    "HUMANOID_HEAVY_CLEAVE": {
+      "label_vi": "Chiến binh rìu xéo Đông Sơn phá giáp",
+      "locomotion_mode": "muscular_assault_charge",
+      "idle_breath": {
+        "breath_freq_hz": 0.8,
+        "breath_scale_amp": 0.026,
+        "scan_yaw_amp_rad": 0.06,
+        "idle_sway_roll_rad": 0.022
+      },
+      "walk_march": {
+        "stride_length_m": 1.26,
+        "hop_amp_m": 0.125,
+        "waddle_roll_rad": 0.135,
+        "forward_lean_pitch_rad": 0.13,
+        "stride_nod_pitch_rad": 0.052,
+        "hip_counter_yaw_rad": 0.095,
+        "lateral_sway_m": 0.048,
+        "surge_micro_m": 0.03,
+        "squash_stretch_amp": 0.062,
+        "shear_zy": 0.085,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.182,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.031,
+              0.938,
+              1.031
+            ],
+            "event_tag": "heavy_step_left"
+          },
+          {
+            "t_norm": 0.25,
+            "rot_yxz_rad": [
+              0.078,
+              -0.095,
+              0.135
+            ],
+            "pos_local_m": [
+              0.048,
+              0.125,
+              0.0
+            ],
+            "scale_xyz": [
+              0.969,
+              1.062,
+              0.969
+            ],
+            "event_tag": "bound_apex_left"
+          },
+          {
+            "t_norm": 0.5,
+            "rot_yxz_rad": [
+              0.182,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.031,
+              0.938,
+              1.031
+            ],
+            "event_tag": "heavy_step_right"
+          },
+          {
+            "t_norm": 0.75,
+            "rot_yxz_rad": [
+              0.078,
+              0.095,
+              -0.135
+            ],
+            "pos_local_m": [
+              -0.048,
+              0.125,
+              0.0
+            ],
+            "scale_xyz": [
+              0.969,
+              1.062,
+              0.969
+            ],
+            "event_tag": "bound_apex_right"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.182,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.031,
+              0.938,
+              1.031
+            ],
+            "event_tag": "cycle_wrap"
+          }
+        ]
+      },
+      "melee_swing": {
+        "description": "Bổ rìu đồng lưỡi xéo Đông Sơn chéo từ trên cao xuống phá khiên sắt & xe công thành: ngửa người vặn vai sâu (-0.34 rad pitch, -0.48 rad yaw), bật nhảy nhẹ rồi bổ sập xuống (+0.44 rad pitch, +0.46 rad yaw) kèm rung chấn hitstop mạnh.",
+        "hit_frame_norm": 0.44,
+        "lunge_distance_m": 0.31,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.06,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "brawler_ready"
+          },
+          {
+            "t_norm": 0.3,
+            "rot_yxz_rad": [
+              -0.34,
+              -0.48,
+              -0.165
+            ],
+            "pos_local_m": [
+              -0.04,
+              0.065,
+              -0.13
+            ],
+            "scale_xyz": [
+              0.965,
+              1.075,
+              0.965
+            ],
+            "event_tag": "overhead_axe_raise"
+          },
+          {
+            "t_norm": 0.44,
+            "rot_yxz_rad": [
+              0.44,
+              0.46,
+              0.195
+            ],
+            "pos_local_m": [
+              0.035,
+              0.0,
+              0.31
+            ],
+            "scale_xyz": [
+              1.075,
+              0.875,
+              1.065
+            ],
+            "event_tag": "axe_cleave_impact"
+          },
+          {
+            "t_norm": 0.58,
+            "rot_yxz_rad": [
+              0.415,
+              0.435,
+              0.175
+            ],
+            "pos_local_m": [
+              0.03,
+              0.0,
+              0.285
+            ],
+            "scale_xyz": [
+              1.055,
+              0.905,
+              1.045
+            ],
+            "event_tag": "armor_shatter_hitstop"
+          },
+          {
+            "t_norm": 0.8,
+            "rot_yxz_rad": [
+              0.12,
+              0.08,
+              0.03
+            ],
+            "pos_local_m": [
+              0.01,
+              0.0,
+              0.07
+            ],
+            "scale_xyz": [
+              1.015,
+              0.975,
+              1.01
+            ],
+            "event_tag": "heave_recover"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.06,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "brawler_reset"
+          }
+        ]
+      },
+      "death_collapse": {
+        "total_duration_sec": 1.4,
+        "ground_rest_y_m": 0.2,
+        "variants": {
+          "heavy_forward_slam": [
+            {
+              "t_norm": 0.0,
+              "rot_yxz_rad": [
+                0.06,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "fatal_hit"
+            },
+            {
+              "t_norm": 0.2,
+              "rot_yxz_rad": [
+                -0.22,
+                -0.14,
+                -0.16
+              ],
+              "pos_local_m": [
+                0.02,
+                0.13,
+                -0.12
+              ],
+              "scale_xyz": [
+                1.05,
+                0.91,
+                1.05
+              ],
+              "event_tag": "chest_impact"
+            },
+            {
+              "t_norm": 0.55,
+              "rot_yxz_rad": [
+                1.55,
+                -0.21,
+                -0.31
+              ],
+              "pos_local_m": [
+                0.08,
+                0.2,
+                0.52
+              ],
+              "scale_xyz": [
+                1.055,
+                0.92,
+                1.03
+              ],
+              "event_tag": "heavy_thud"
+            },
+            {
+              "t_norm": 0.64,
+              "rot_yxz_rad": [
+                1.475,
+                -0.21,
+                -0.275
+              ],
+              "pos_local_m": [
+                0.08,
+                0.245,
+                0.53
+              ],
+              "scale_xyz": [
+                1.02,
+                0.965,
+                1.015
+              ],
+              "event_tag": "bounce_settle"
+            },
+            {
+              "t_norm": 0.8,
+              "rot_yxz_rad": [
+                1.555,
+                -0.215,
+                -0.32
+              ],
+              "pos_local_m": [
+                0.08,
+                0.195,
+                0.54
+              ],
+              "scale_xyz": [
+                1.045,
+                0.935,
+                1.025
+              ],
+              "event_tag": "corpse_hold"
+            },
+            {
+              "t_norm": 1.0,
+              "rot_yxz_rad": [
+                1.555,
+                -0.215,
+                -0.32
+              ],
+              "pos_local_m": [
+                0.08,
+                -1.15,
+                0.54
+              ],
+              "scale_xyz": [
+                0.001,
+                0.001,
+                0.001
+              ],
+              "event_tag": "sink_cull"
+            }
+          ]
+        }
+      }
+    },
+    "ELEPHANT_HEAVY_TRAMPLE": {
+      "label_vi": "Voi chiến Âu Lạc bành gỗ sơn đỏ & quản tượng",
+      "locomotion_mode": "quadruped_pachyderm_lumber",
+      "idle_breath": {
+        "breath_freq_hz": 0.42,
+        "breath_scale_amp": 0.018,
+        "scan_yaw_amp_rad": 0.04,
+        "idle_sway_roll_rad": 0.028
+      },
+      "walk_march": {
+        "stride_length_m": 2.35,
+        "hop_amp_m": 0.075,
+        "waddle_roll_rad": 0.078,
+        "forward_lean_pitch_rad": 0.035,
+        "stride_nod_pitch_rad": 0.048,
+        "hip_counter_yaw_rad": 0.038,
+        "lateral_sway_m": 0.065,
+        "surge_micro_m": 0.04,
+        "squash_stretch_amp": 0.042,
+        "shear_zy": 0.03,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.083,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.021,
+              0.958,
+              1.021
+            ],
+            "event_tag": "stomp_left_seismic"
+          },
+          {
+            "t_norm": 0.25,
+            "rot_yxz_rad": [
+              -0.013,
+              -0.038,
+              0.078
+            ],
+            "pos_local_m": [
+              0.065,
+              0.075,
+              0.0
+            ],
+            "scale_xyz": [
+              0.979,
+              1.042,
+              0.979
+            ],
+            "event_tag": "lumber_heave_left"
+          },
+          {
+            "t_norm": 0.5,
+            "rot_yxz_rad": [
+              0.083,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.021,
+              0.958,
+              1.021
+            ],
+            "event_tag": "stomp_right_seismic"
+          },
+          {
+            "t_norm": 0.75,
+            "rot_yxz_rad": [
+              -0.013,
+              0.038,
+              -0.078
+            ],
+            "pos_local_m": [
+              -0.065,
+              0.075,
+              0.0
+            ],
+            "scale_xyz": [
+              0.979,
+              1.042,
+              0.979
+            ],
+            "event_tag": "lumber_heave_right"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.083,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.021,
+              0.958,
+              1.021
+            ],
+            "event_tag": "cycle_wrap"
+          }
+        ]
+      },
+      "melee_swing": {
+        "description": "Voi chiến rống vang bốc hai chân trước (-0.38 rad pitch, nâng thân +0.28m) rồi dậm sập xuống đất (+0.26 rad pitch) tạo xung kích lan bán kính 3.5-4.6m và quật ngà hất tung xe công thành.",
+        "hit_frame_norm": 0.48,
+        "lunge_distance_m": 0.42,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.02,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "elephant_stance"
+          },
+          {
+            "t_norm": 0.32,
+            "rot_yxz_rad": [
+              -0.385,
+              0.045,
+              0.03
+            ],
+            "pos_local_m": [
+              0.0,
+              0.28,
+              -0.18
+            ],
+            "scale_xyz": [
+              0.965,
+              1.075,
+              0.97
+            ],
+            "event_tag": "rear_up_trumpet"
+          },
+          {
+            "t_norm": 0.48,
+            "rot_yxz_rad": [
+              0.265,
+              -0.06,
+              -0.045
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.42
+            ],
+            "scale_xyz": [
+              1.075,
+              0.875,
+              1.065
+            ],
+            "event_tag": "trample_aoe_slam"
+          },
+          {
+            "t_norm": 0.62,
+            "rot_yxz_rad": [
+              0.195,
+              0.165,
+              0.06
+            ],
+            "pos_local_m": [
+              0.04,
+              0.0,
+              0.35
+            ],
+            "scale_xyz": [
+              1.045,
+              0.925,
+              1.035
+            ],
+            "event_tag": "tusk_sweep_follow"
+          },
+          {
+            "t_norm": 0.84,
+            "rot_yxz_rad": [
+              0.06,
+              0.03,
+              0.015
+            ],
+            "pos_local_m": [
+              0.01,
+              0.0,
+              0.11
+            ],
+            "scale_xyz": [
+              1.015,
+              0.975,
+              1.01
+            ],
+            "event_tag": "heavy_recover"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.02,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "elephant_reset"
+          }
+        ]
+      },
+      "death_collapse": {
+        "total_duration_sec": 1.95,
+        "ground_rest_y_m": 0.52,
+        "variants": {
+          "buckle_and_roll_sideways": [
+            {
+              "t_norm": 0.0,
+              "rot_yxz_rad": [
+                0.02,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "fatal_hit"
+            },
+            {
+              "t_norm": 0.24,
+              "rot_yxz_rad": [
+                0.24,
+                0.08,
+                0.22
+              ],
+              "pos_local_m": [
+                0.08,
+                0.0,
+                0.14
+              ],
+              "scale_xyz": [
+                1.05,
+                0.86,
+                1.04
+              ],
+              "event_tag": "front_knees_buckle"
+            },
+            {
+              "t_norm": 0.58,
+              "rot_yxz_rad": [
+                0.18,
+                0.16,
+                1.48
+              ],
+              "pos_local_m": [
+                0.62,
+                0.52,
+                0.18
+              ],
+              "scale_xyz": [
+                1.045,
+                0.935,
+                1.025
+              ],
+              "event_tag": "massive_side_thud"
+            },
+            {
+              "t_norm": 0.66,
+              "rot_yxz_rad": [
+                0.17,
+                0.16,
+                1.41
+              ],
+              "pos_local_m": [
+                0.62,
+                0.58,
+                0.18
+              ],
+              "scale_xyz": [
+                1.015,
+                0.975,
+                1.01
+              ],
+              "event_tag": "seismic_bounce"
+            },
+            {
+              "t_norm": 0.82,
+              "rot_yxz_rad": [
+                0.185,
+                0.165,
+                1.51
+              ],
+              "pos_local_m": [
+                0.64,
+                0.5,
+                0.18
+              ],
+              "scale_xyz": [
+                1.035,
+                0.95,
+                1.02
+              ],
+              "event_tag": "corpse_hold"
+            },
+            {
+              "t_norm": 1.0,
+              "rot_yxz_rad": [
+                0.185,
+                0.165,
+                1.51
+              ],
+              "pos_local_m": [
+                0.64,
+                -1.85,
+                0.18
+              ],
+              "scale_xyz": [
+                0.001,
+                0.001,
+                0.001
+              ],
+              "event_tag": "sink_cull"
+            }
+          ]
+        }
+      }
+    },
+    "NAVAL_WARBOAT_BUOYANCY": {
+      "label_vi": "Chiến thuyền mũi cong Đông Sơn tuần tiễu hào Hoàng Giang",
+      "locomotion_mode": "hydrodynamic_oar_surge",
+      "idle_breath": {
+        "description": "Bồng bềnh mặt nước hào Cổ Loa (buoyancy heave + wave pitch + wake roll)",
+        "breath_freq_hz": 0.48,
+        "heave_amp_m": 0.065,
+        "wave_pitch_amp_rad": 0.032,
+        "wake_roll_amp_rad": 0.042,
+        "breath_scale_amp": 0.006,
+        "scan_yaw_amp_rad": 0.02,
+        "idle_sway_roll_rad": 0.042
+      },
+      "walk_march": {
+        "description": "Nhịp chèo mái đôi Đông Sơn: thân thuyền vọt tiến theo chu kỳ quạt chèo, mũi chim Lạc ngẩng nhẹ khi rẽ sóng (+Z), tuyệt đối không bật nhảy như bộ binh.",
+        "stride_length_m": 3.4,
+        "hop_amp_m": 0.075,
+        "waddle_roll_rad": 0.052,
+        "forward_lean_pitch_rad": -0.038,
+        "stride_nod_pitch_rad": 0.044,
+        "hip_counter_yaw_rad": 0.022,
+        "lateral_sway_m": 0.045,
+        "surge_micro_m": 0.14,
+        "squash_stretch_amp": 0.015,
+        "shear_zy": -0.018,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              -0.01,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.02,
+              -0.08
+            ],
+            "scale_xyz": [
+              1.005,
+              0.992,
+              1.005
+            ],
+            "event_tag": "oar_catch_water"
+          },
+          {
+            "t_norm": 0.3,
+            "rot_yxz_rad": [
+              -0.078,
+              -0.022,
+              0.052
+            ],
+            "pos_local_m": [
+              0.045,
+              0.085,
+              0.14
+            ],
+            "scale_xyz": [
+              0.992,
+              1.008,
+              1.015
+            ],
+            "event_tag": "oar_power_surge"
+          },
+          {
+            "t_norm": 0.55,
+            "rot_yxz_rad": [
+              -0.025,
+              0.0,
+              0.01
+            ],
+            "pos_local_m": [
+              0.01,
+              0.045,
+              0.06
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "oar_feather_glide"
+          },
+          {
+            "t_norm": 0.8,
+            "rot_yxz_rad": [
+              0.015,
+              0.022,
+              -0.052
+            ],
+            "pos_local_m": [
+              -0.045,
+              0.01,
+              -0.05
+            ],
+            "scale_xyz": [
+              1.004,
+              0.994,
+              0.996
+            ],
+            "event_tag": "oar_recovery"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              -0.01,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.02,
+              -0.08
+            ],
+            "scale_xyz": [
+              1.005,
+              0.992,
+              1.005
+            ],
+            "event_tag": "cycle_wrap"
+          }
+        ]
+      },
+      "crossbow_aim_fire": {
+        "description": "Lầu nỏ trên sàn thuyền khai hỏa loạt 2-4 mũi tên đồng, tạo độ giật mạn thuyền và dập dềnh sóng phản lực.",
+        "aim_stance_pitch_rad": -0.03,
+        "aim_brace_yaw_rad": 0.0,
+        "recoil_pitch_kick_rad": -0.095,
+        "recoil_dz_m": -0.14,
+        "cocking_bend_pitch_rad": 0.045,
+        "muzzle_local_offset_m": [
+          0.0,
+          1.55,
+          1.35
+        ],
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              -0.02,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.03,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "deck_turret_ready"
+          },
+          {
+            "t_norm": 0.35,
+            "rot_yxz_rad": [
+              -0.035,
+              0.0,
+              0.018
+            ],
+            "pos_local_m": [
+              0.0,
+              0.035,
+              -0.02
+            ],
+            "scale_xyz": [
+              1.005,
+              0.992,
+              1.005
+            ],
+            "event_tag": "turret_aim_lock"
+          },
+          {
+            "t_norm": 0.5,
+            "rot_yxz_rad": [
+              -0.095,
+              0.0,
+              0.068
+            ],
+            "pos_local_m": [
+              0.0,
+              0.01,
+              -0.14
+            ],
+            "scale_xyz": [
+              1.015,
+              0.98,
+              0.99
+            ],
+            "event_tag": "salvo_volley_fire"
+          },
+          {
+            "t_norm": 0.65,
+            "rot_yxz_rad": [
+              0.055,
+              0.0,
+              -0.055
+            ],
+            "pos_local_m": [
+              0.0,
+              0.06,
+              -0.07
+            ],
+            "scale_xyz": [
+              0.995,
+              1.01,
+              1.0
+            ],
+            "event_tag": "hull_wave_rebound"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              -0.02,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.03,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "deck_turret_reset"
+          }
+        ]
+      },
+      "death_collapse": {
+        "total_duration_sec": 2.1,
+        "ground_rest_y_m": -0.35,
+        "variants": {
+          "capsize_and_sink": [
+            {
+              "t_norm": 0.0,
+              "rot_yxz_rad": [
+                -0.02,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.03,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "hull_breach"
+            },
+            {
+              "t_norm": 0.25,
+              "rot_yxz_rad": [
+                0.14,
+                0.08,
+                0.38
+              ],
+              "pos_local_m": [
+                0.08,
+                -0.12,
+                -0.1
+              ],
+              "scale_xyz": [
+                1.01,
+                0.985,
+                1.005
+              ],
+              "event_tag": "list_starboard"
+            },
+            {
+              "t_norm": 0.6,
+              "rot_yxz_rad": [
+                0.39,
+                0.19,
+                1.12
+              ],
+              "pos_local_m": [
+                0.22,
+                -0.58,
+                -0.24
+              ],
+              "scale_xyz": [
+                1.0,
+                0.98,
+                1.0
+              ],
+              "event_tag": "bow_submerge"
+            },
+            {
+              "t_norm": 0.82,
+              "rot_yxz_rad": [
+                0.48,
+                0.24,
+                1.34
+              ],
+              "pos_local_m": [
+                0.28,
+                -1.15,
+                -0.3
+              ],
+              "scale_xyz": [
+                0.96,
+                0.94,
+                0.96
+              ],
+              "event_tag": "sinking_deep"
+            },
+            {
+              "t_norm": 1.0,
+              "rot_yxz_rad": [
+                0.52,
+                0.26,
+                1.42
+              ],
+              "pos_local_m": [
+                0.3,
+                -2.4,
+                -0.32
+              ],
+              "scale_xyz": [
+                0.001,
+                0.001,
+                0.001
+              ],
+              "event_tag": "sunk_cull"
+            }
+          ]
+        }
+      }
+    },
+    "HUMANOID_BUILDER_CARRIER": {
+      "label_vi": "Dân làng & thợ đắp thành Cổ Loa (gánh đất / búa gỗ)",
+      "locomotion_mode": "carrying_pole_elastic_trot",
+      "idle_breath": {
+        "breath_freq_hz": 0.82,
+        "breath_scale_amp": 0.024,
+        "scan_yaw_amp_rad": 0.065,
+        "idle_sway_roll_rad": 0.022
+      },
+      "walk_march": {
+        "description": "Bước chạy lon ton gánh đất đắp lũy xoắn ốc: nhịp nhún đôi đàn hồi như đòn gánh tre trên vai.",
+        "stride_length_m": 1.05,
+        "hop_amp_m": 0.095,
+        "waddle_roll_rad": 0.125,
+        "forward_lean_pitch_rad": 0.14,
+        "stride_nod_pitch_rad": 0.055,
+        "hip_counter_yaw_rad": 0.085,
+        "lateral_sway_m": 0.042,
+        "surge_micro_m": 0.02,
+        "squash_stretch_amp": 0.065,
+        "shear_zy": 0.08,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.195,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0325,
+              0.935,
+              1.0325
+            ],
+            "event_tag": "pole_flex_down_left"
+          },
+          {
+            "t_norm": 0.25,
+            "rot_yxz_rad": [
+              0.085,
+              -0.085,
+              0.125
+            ],
+            "pos_local_m": [
+              0.042,
+              0.095,
+              0.0
+            ],
+            "scale_xyz": [
+              0.9675,
+              1.065,
+              0.9675
+            ],
+            "event_tag": "pole_rebound_up_left"
+          },
+          {
+            "t_norm": 0.5,
+            "rot_yxz_rad": [
+              0.195,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0325,
+              0.935,
+              1.0325
+            ],
+            "event_tag": "pole_flex_down_right"
+          },
+          {
+            "t_norm": 0.75,
+            "rot_yxz_rad": [
+              0.085,
+              0.085,
+              -0.125
+            ],
+            "pos_local_m": [
+              -0.042,
+              0.095,
+              0.0
+            ],
+            "scale_xyz": [
+              0.9675,
+              1.065,
+              0.9675
+            ],
+            "event_tag": "pole_rebound_up_right"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.195,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0325,
+              0.935,
+              1.0325
+            ],
+            "event_tag": "cycle_wrap"
+          }
+        ]
+      },
+      "melee_swing": {
+        "description": "Gõ búa gỗ đắp đất đầm thành / sửa chữa Cổng & Tháp Nỏ (18-48 HP/s) hoặc tự vệ",
+        "hit_frame_norm": 0.45,
+        "lunge_distance_m": 0.18,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.08,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "work_ready"
+          },
+          {
+            "t_norm": 0.28,
+            "rot_yxz_rad": [
+              -0.26,
+              -0.16,
+              0.04
+            ],
+            "pos_local_m": [
+              0.0,
+              0.04,
+              -0.07
+            ],
+            "scale_xyz": [
+              0.97,
+              1.06,
+              0.97
+            ],
+            "event_tag": "mallet_lift"
+          },
+          {
+            "t_norm": 0.45,
+            "rot_yxz_rad": [
+              0.39,
+              0.14,
+              0.06
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.18
+            ],
+            "scale_xyz": [
+              1.06,
+              0.89,
+              1.05
+            ],
+            "event_tag": "tamp_earth_hit"
+          },
+          {
+            "t_norm": 0.56,
+            "rot_yxz_rad": [
+              0.36,
+              0.12,
+              0.05
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.16
+            ],
+            "scale_xyz": [
+              1.04,
+              0.92,
+              1.03
+            ],
+            "event_tag": "tamp_rebound"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.08,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "work_reset"
+          }
+        ]
+      },
+      "death_collapse": {
+        "total_duration_sec": 1.15,
+        "ground_rest_y_m": 0.16,
+        "variants": {
+          "tumble_forward": [
+            {
+              "t_norm": 0.0,
+              "rot_yxz_rad": [
+                0.08,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "fatal_hit"
+            },
+            {
+              "t_norm": 0.18,
+              "rot_yxz_rad": [
+                -0.2,
+                0.16,
+                0.18
+              ],
+              "pos_local_m": [
+                0.04,
+                0.14,
+                -0.11
+              ],
+              "scale_xyz": [
+                1.05,
+                0.91,
+                1.05
+              ],
+              "event_tag": "drop_load"
+            },
+            {
+              "t_norm": 0.54,
+              "rot_yxz_rad": [
+                1.54,
+                0.25,
+                0.34
+              ],
+              "pos_local_m": [
+                0.1,
+                0.16,
+                0.44
+              ],
+              "scale_xyz": [
+                1.035,
+                0.945,
+                1.02
+              ],
+              "event_tag": "ground_thud"
+            },
+            {
+              "t_norm": 0.8,
+              "rot_yxz_rad": [
+                1.55,
+                0.25,
+                0.35
+              ],
+              "pos_local_m": [
+                0.1,
+                0.155,
+                0.45
+              ],
+              "scale_xyz": [
+                1.03,
+                0.95,
+                1.02
+              ],
+              "event_tag": "corpse_hold"
+            },
+            {
+              "t_norm": 1.0,
+              "rot_yxz_rad": [
+                1.55,
+                0.25,
+                0.35
+              ],
+              "pos_local_m": [
+                0.1,
+                -1.0,
+                0.45
+              ],
+              "scale_xyz": [
+                0.001,
+                0.001,
+                0.001
+              ],
+              "event_tag": "sink_cull"
+            }
+          ]
+        }
+      }
+    },
+    "CAVALRY_GALLOP_LANCE": {
+      "label_vi": "Kỵ binh trinh sát Âu Lạc (chiến mã Bắc Bộ phi nước đại)",
+      "locomotion_mode": "equine_canter_gallop_rock",
+      "idle_breath": {
+        "breath_freq_hz": 0.76,
+        "breath_scale_amp": 0.02,
+        "scan_yaw_amp_rad": 0.085,
+        "idle_sway_roll_rad": 0.02
+      },
+      "walk_march": {
+        "description": "Phi nước đại 7.2-8.0 m/s: chuyển động bập bênh trước-sau đặc trưng của ngựa chiến (chân sau đạp vọt ngẩng đầu ngựa pitch < 0 -> bay lơ lửng dy = 0.21m -> chân trước tiếp đất chúc mũi pitch > 0).",
+        "stride_length_m": 2.45,
+        "hop_amp_m": 0.21,
+        "waddle_roll_rad": 0.062,
+        "forward_lean_pitch_rad": 0.045,
+        "stride_nod_pitch_rad": 0.185,
+        "hip_counter_yaw_rad": 0.035,
+        "lateral_sway_m": 0.028,
+        "surge_micro_m": 0.115,
+        "squash_stretch_amp": 0.058,
+        "shear_zy": 0.095,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.175,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              -0.06
+            ],
+            "scale_xyz": [
+              1.03,
+              0.94,
+              1.03
+            ],
+            "event_tag": "hind_hooves_push"
+          },
+          {
+            "t_norm": 0.28,
+            "rot_yxz_rad": [
+              -0.165,
+              -0.035,
+              0.062
+            ],
+            "pos_local_m": [
+              0.028,
+              0.195,
+              0.085
+            ],
+            "scale_xyz": [
+              0.965,
+              1.045,
+              1.045
+            ],
+            "event_tag": "gallop_airborne_up"
+          },
+          {
+            "t_norm": 0.52,
+            "rot_yxz_rad": [
+              0.04,
+              0.0,
+              0.015
+            ],
+            "pos_local_m": [
+              0.0,
+              0.21,
+              0.115
+            ],
+            "scale_xyz": [
+              0.96,
+              1.03,
+              1.06
+            ],
+            "event_tag": "suspension_apex"
+          },
+          {
+            "t_norm": 0.78,
+            "rot_yxz_rad": [
+              0.22,
+              0.035,
+              -0.062
+            ],
+            "pos_local_m": [
+              -0.028,
+              0.035,
+              0.02
+            ],
+            "scale_xyz": [
+              1.025,
+              0.95,
+              1.025
+            ],
+            "event_tag": "fore_hooves_strike"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.175,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              -0.06
+            ],
+            "scale_xyz": [
+              1.03,
+              0.94,
+              1.03
+            ],
+            "event_tag": "cycle_wrap"
+          }
+        ]
+      },
+      "melee_swing": {
+        "description": "Kỵ sĩ kẹp giáo nhẹ lao đâm tốc độ cao truy sát Cung thủ & Công binh đuốc địch",
+        "hit_frame_norm": 0.38,
+        "lunge_distance_m": 0.48,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.045,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "saddle_ready"
+          },
+          {
+            "t_norm": 0.24,
+            "rot_yxz_rad": [
+              -0.21,
+              -0.22,
+              -0.06
+            ],
+            "pos_local_m": [
+              0.0,
+              0.12,
+              -0.14
+            ],
+            "scale_xyz": [
+              0.975,
+              1.045,
+              0.98
+            ],
+            "event_tag": "mount_coil_rear"
+          },
+          {
+            "t_norm": 0.38,
+            "rot_yxz_rad": [
+              0.285,
+              0.185,
+              0.085
+            ],
+            "pos_local_m": [
+              0.03,
+              0.06,
+              0.48
+            ],
+            "scale_xyz": [
+              0.94,
+              1.01,
+              1.1
+            ],
+            "event_tag": "couched_spear_strike"
+          },
+          {
+            "t_norm": 0.52,
+            "rot_yxz_rad": [
+              0.24,
+              0.16,
+              0.065
+            ],
+            "pos_local_m": [
+              0.02,
+              0.02,
+              0.39
+            ],
+            "scale_xyz": [
+              0.965,
+              1.0,
+              1.06
+            ],
+            "event_tag": "charge_followthrough"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.045,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "saddle_recover"
+          }
+        ]
+      },
+      "death_collapse": {
+        "total_duration_sec": 1.5,
+        "ground_rest_y_m": 0.28,
+        "variants": {
+          "horse_trip_side_fall": [
+            {
+              "t_norm": 0.0,
+              "rot_yxz_rad": [
+                0.045,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "fatal_hit"
+            },
+            {
+              "t_norm": 0.2,
+              "rot_yxz_rad": [
+                0.38,
+                0.18,
+                -0.34
+              ],
+              "pos_local_m": [
+                -0.12,
+                0.16,
+                0.28
+              ],
+              "scale_xyz": [
+                1.04,
+                0.92,
+                1.04
+              ],
+              "event_tag": "stumble_forward"
+            },
+            {
+              "t_norm": 0.56,
+              "rot_yxz_rad": [
+                0.42,
+                0.35,
+                -1.49
+              ],
+              "pos_local_m": [
+                -0.42,
+                0.28,
+                0.62
+              ],
+              "scale_xyz": [
+                1.045,
+                0.935,
+                1.025
+              ],
+              "event_tag": "side_crash_thud"
+            },
+            {
+              "t_norm": 0.65,
+              "rot_yxz_rad": [
+                0.39,
+                0.35,
+                -1.42
+              ],
+              "pos_local_m": [
+                -0.42,
+                0.33,
+                0.64
+              ],
+              "scale_xyz": [
+                1.015,
+                0.975,
+                1.01
+              ],
+              "event_tag": "bounce_settle"
+            },
+            {
+              "t_norm": 0.8,
+              "rot_yxz_rad": [
+                0.43,
+                0.36,
+                -1.52
+              ],
+              "pos_local_m": [
+                -0.43,
+                0.27,
+                0.65
+              ],
+              "scale_xyz": [
+                1.035,
+                0.95,
+                1.02
+              ],
+              "event_tag": "corpse_hold"
+            },
+            {
+              "t_norm": 1.0,
+              "rot_yxz_rad": [
+                0.43,
+                0.36,
+                -1.52
+              ],
+              "pos_local_m": [
+                -0.43,
+                -1.3,
+                0.65
+              ],
+              "scale_xyz": [
+                0.001,
+                0.001,
+                0.001
+              ],
+              "event_tag": "sink_cull"
+            }
+          ]
+        }
+      }
+    },
+    "HUMANOID_DRUM_AURA": {
+      "label_vi": "Đội trống đồng cổ vũ Đông Sơn (Hào quang sĩ khí)",
+      "locomotion_mode": "ceremonial_cadence_march",
+      "idle_breath": {
+        "description": "Đứng gõ nhịp trống cầm canh 112 BPM giữ hào quang tốc đánh & giáp",
+        "breath_freq_hz": 1.8667,
+        "breath_scale_amp": 0.036,
+        "scan_yaw_amp_rad": 0.05,
+        "idle_sway_roll_rad": 0.045
+      },
+      "walk_march": {
+        "stride_length_m": 1.15,
+        "hop_amp_m": 0.112,
+        "waddle_roll_rad": 0.12,
+        "forward_lean_pitch_rad": 0.065,
+        "stride_nod_pitch_rad": 0.06,
+        "hip_counter_yaw_rad": 0.06,
+        "lateral_sway_m": 0.04,
+        "surge_micro_m": 0.02,
+        "squash_stretch_amp": 0.058,
+        "shear_zy": 0.045,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.125,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.029,
+              0.942,
+              1.029
+            ],
+            "event_tag": "drum_march_left"
+          },
+          {
+            "t_norm": 0.25,
+            "rot_yxz_rad": [
+              0.005,
+              -0.06,
+              0.12
+            ],
+            "pos_local_m": [
+              0.04,
+              0.112,
+              0.0
+            ],
+            "scale_xyz": [
+              0.971,
+              1.058,
+              0.971
+            ],
+            "event_tag": "drum_bounce_left"
+          },
+          {
+            "t_norm": 0.5,
+            "rot_yxz_rad": [
+              0.125,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.029,
+              0.942,
+              1.029
+            ],
+            "event_tag": "drum_march_right"
+          },
+          {
+            "t_norm": 0.75,
+            "rot_yxz_rad": [
+              0.005,
+              0.06,
+              -0.12
+            ],
+            "pos_local_m": [
+              -0.04,
+              0.112,
+              0.0
+            ],
+            "scale_xyz": [
+              0.971,
+              1.058,
+              0.971
+            ],
+            "event_tag": "drum_bounce_right"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.125,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.029,
+              0.942,
+              1.029
+            ],
+            "event_tag": "cycle_wrap"
+          }
+        ]
+      },
+      "melee_swing": {
+        "description": "Gõ dùi trống đồng đại lực phát vòng sóng âm vàng đồng (trigger VFX shockwave tại t_norm = 0.40)",
+        "hit_frame_norm": 0.4,
+        "lunge_distance_m": 0.12,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.02,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "drum_stance"
+          },
+          {
+            "t_norm": 0.26,
+            "rot_yxz_rad": [
+              -0.22,
+              -0.12,
+              -0.08
+            ],
+            "pos_local_m": [
+              0.0,
+              0.055,
+              -0.06
+            ],
+            "scale_xyz": [
+              0.96,
+              1.075,
+              0.96
+            ],
+            "event_tag": "mallet_windup_high"
+          },
+          {
+            "t_norm": 0.4,
+            "rot_yxz_rad": [
+              0.25,
+              0.09,
+              0.07
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.12
+            ],
+            "scale_xyz": [
+              1.085,
+              0.865,
+              1.085
+            ],
+            "event_tag": "bronze_drum_boom_vfx"
+          },
+          {
+            "t_norm": 0.54,
+            "rot_yxz_rad": [
+              0.18,
+              -0.08,
+              -0.06
+            ],
+            "pos_local_m": [
+              0.0,
+              0.025,
+              0.08
+            ],
+            "scale_xyz": [
+              1.05,
+              0.92,
+              1.05
+            ],
+            "event_tag": "double_beat_echo"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.02,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "drum_reset"
+          }
+        ]
+      },
+      "death_collapse": {
+        "total_duration_sec": 1.35,
+        "ground_rest_y_m": 0.21,
+        "variants": {
+          "backward_drum_roll": [
+            {
+              "t_norm": 0.0,
+              "rot_yxz_rad": [
+                0.02,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "fatal_hit"
+            },
+            {
+              "t_norm": 0.2,
+              "rot_yxz_rad": [
+                -0.36,
+                0.14,
+                -0.16
+              ],
+              "pos_local_m": [
+                -0.04,
+                0.15,
+                -0.2
+              ],
+              "scale_xyz": [
+                1.05,
+                0.91,
+                1.05
+              ],
+              "event_tag": "drum_jolt"
+            },
+            {
+              "t_norm": 0.56,
+              "rot_yxz_rad": [
+                -1.51,
+                0.22,
+                -0.31
+              ],
+              "pos_local_m": [
+                -0.1,
+                0.21,
+                -0.54
+              ],
+              "scale_xyz": [
+                1.04,
+                0.94,
+                1.02
+              ],
+              "event_tag": "resonant_thud"
+            },
+            {
+              "t_norm": 0.8,
+              "rot_yxz_rad": [
+                -1.53,
+                0.225,
+                -0.32
+              ],
+              "pos_local_m": [
+                -0.1,
+                0.205,
+                -0.55
+              ],
+              "scale_xyz": [
+                1.035,
+                0.95,
+                1.02
+              ],
+              "event_tag": "corpse_hold"
+            },
+            {
+              "t_norm": 1.0,
+              "rot_yxz_rad": [
+                -1.53,
+                0.225,
+                -0.32
+              ],
+              "pos_local_m": [
+                -0.1,
+                -1.1,
+                -0.55
+              ],
+              "scale_xyz": [
+                0.001,
+                0.001,
+                0.001
+              ],
+              "event_tag": "sink_cull"
+            }
+          ]
+        }
+      }
+    },
+    "HUMANOID_BANNER_BEARER": {
+      "label_vi": "Hiệu kỳ thủ đại kỳ Chim Lạc (Hào quang hồi phục & tốc chạy)",
+      "locomotion_mode": "proud_standard_bearer_march",
+      "idle_breath": {
+        "description": "Cờ đại kỳ bay lượn hình số 8 (Lissajous roll + pitch) theo gió sông Hoàng Giang",
+        "breath_freq_hz": 0.68,
+        "breath_scale_amp": 0.02,
+        "scan_yaw_amp_rad": 0.065,
+        "idle_sway_roll_rad": 0.062
+      },
+      "walk_march": {
+        "stride_length_m": 1.22,
+        "hop_amp_m": 0.108,
+        "waddle_roll_rad": 0.105,
+        "forward_lean_pitch_rad": 0.055,
+        "stride_nod_pitch_rad": 0.04,
+        "hip_counter_yaw_rad": 0.06,
+        "lateral_sway_m": 0.036,
+        "surge_micro_m": 0.022,
+        "squash_stretch_amp": 0.048,
+        "shear_zy": 0.05,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.095,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.024,
+              0.952,
+              1.024
+            ],
+            "event_tag": "banner_step_left"
+          },
+          {
+            "t_norm": 0.25,
+            "rot_yxz_rad": [
+              0.015,
+              -0.06,
+              0.105
+            ],
+            "pos_local_m": [
+              0.036,
+              0.108,
+              0.0
+            ],
+            "scale_xyz": [
+              0.976,
+              1.048,
+              0.976
+            ],
+            "event_tag": "banner_loft_left"
+          },
+          {
+            "t_norm": 0.5,
+            "rot_yxz_rad": [
+              0.095,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.024,
+              0.952,
+              1.024
+            ],
+            "event_tag": "banner_step_right"
+          },
+          {
+            "t_norm": 0.75,
+            "rot_yxz_rad": [
+              0.015,
+              0.06,
+              -0.105
+            ],
+            "pos_local_m": [
+              -0.036,
+              0.108,
+              0.0
+            ],
+            "scale_xyz": [
+              0.976,
+              1.048,
+              0.976
+            ],
+            "event_tag": "banner_loft_right"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.095,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.024,
+              0.952,
+              1.024
+            ],
+            "event_tag": "cycle_wrap"
+          }
+        ]
+      },
+      "melee_swing": {
+        "description": "Phất rộng đại kỳ Chim Lạc kích hoạt xung hồi máu & đẩy lùi kẻ địch áp sát bằng cán cờ đồng",
+        "hit_frame_norm": 0.42,
+        "lunge_distance_m": 0.25,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.03,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "banner_guard"
+          },
+          {
+            "t_norm": 0.28,
+            "rot_yxz_rad": [
+              -0.195,
+              -0.36,
+              -0.18
+            ],
+            "pos_local_m": [
+              0.0,
+              0.045,
+              -0.08
+            ],
+            "scale_xyz": [
+              0.97,
+              1.06,
+              0.97
+            ],
+            "event_tag": "banner_sweep_windup"
+          },
+          {
+            "t_norm": 0.42,
+            "rot_yxz_rad": [
+              0.275,
+              0.39,
+              0.21
+            ],
+            "pos_local_m": [
+              0.025,
+              0.03,
+              0.25
+            ],
+            "scale_xyz": [
+              0.96,
+              1.035,
+              1.05
+            ],
+            "event_tag": "banner_rally_strike"
+          },
+          {
+            "t_norm": 0.58,
+            "rot_yxz_rad": [
+              0.22,
+              0.31,
+              0.15
+            ],
+            "pos_local_m": [
+              0.015,
+              0.01,
+              0.19
+            ],
+            "scale_xyz": [
+              0.985,
+              1.015,
+              1.025
+            ],
+            "event_tag": "rally_hold"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.03,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "banner_reset"
+          }
+        ]
+      },
+      "death_collapse": {
+        "total_duration_sec": 1.45,
+        "ground_rest_y_m": 0.19,
+        "variants": {
+          "dramatic_flag_fall": [
+            {
+              "t_norm": 0.0,
+              "rot_yxz_rad": [
+                0.03,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "fatal_hit"
+            },
+            {
+              "t_norm": 0.22,
+              "rot_yxz_rad": [
+                -0.28,
+                0.15,
+                0.22
+              ],
+              "pos_local_m": [
+                0.05,
+                0.15,
+                -0.14
+              ],
+              "scale_xyz": [
+                1.045,
+                0.915,
+                1.045
+              ],
+              "event_tag": "flag_tilt"
+            },
+            {
+              "t_norm": 0.58,
+              "rot_yxz_rad": [
+                1.545,
+                0.28,
+                0.41
+              ],
+              "pos_local_m": [
+                0.14,
+                0.19,
+                0.56
+              ],
+              "scale_xyz": [
+                1.035,
+                0.945,
+                1.02
+              ],
+              "event_tag": "flag_slam_ground"
+            },
+            {
+              "t_norm": 0.82,
+              "rot_yxz_rad": [
+                1.555,
+                0.285,
+                0.42
+              ],
+              "pos_local_m": [
+                0.14,
+                0.185,
+                0.57
+              ],
+              "scale_xyz": [
+                1.03,
+                0.95,
+                1.02
+              ],
+              "event_tag": "corpse_hold"
+            },
+            {
+              "t_norm": 1.0,
+              "rot_yxz_rad": [
+                1.555,
+                0.285,
+                0.42
+              ],
+              "pos_local_m": [
+                0.14,
+                -1.2,
+                0.57
+              ],
+              "scale_xyz": [
+                0.001,
+                0.001,
+                0.001
+              ],
+              "event_tag": "sink_cull"
+            }
+          ]
+        }
+      }
+    },
+    "WHEELED_SIEGE_ENGINE": {
+      "label_vi": "Khung xe / Tháp công thành bánh gỗ nặng (tương thích chung InstancedMesh)",
+      "locomotion_mode": "heavy_wheel_rumble",
+      "idle_breath": {
+        "breath_freq_hz": 1.2,
+        "breath_scale_amp": 0.005,
+        "scan_yaw_amp_rad": 0.004,
+        "idle_sway_roll_rad": 0.008
+      },
+      "walk_march": {
+        "stride_length_m": 1.6,
+        "hop_amp_m": 0.022,
+        "waddle_roll_rad": 0.024,
+        "forward_lean_pitch_rad": 0.015,
+        "stride_nod_pitch_rad": 0.018,
+        "hip_counter_yaw_rad": 0.008,
+        "lateral_sway_m": 0.015,
+        "surge_micro_m": 0.035,
+        "squash_stretch_amp": 0.012,
+        "shear_zy": 0.015,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.033,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.006,
+              0.988,
+              1.006
+            ],
+            "event_tag": "wheel_rut_left"
+          },
+          {
+            "t_norm": 0.25,
+            "rot_yxz_rad": [
+              0.0,
+              0.008,
+              0.024
+            ],
+            "pos_local_m": [
+              0.015,
+              0.022,
+              0.035
+            ],
+            "scale_xyz": [
+              0.994,
+              1.012,
+              0.994
+            ],
+            "event_tag": "axle_creak_up"
+          },
+          {
+            "t_norm": 0.5,
+            "rot_yxz_rad": [
+              0.033,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.006,
+              0.988,
+              1.006
+            ],
+            "event_tag": "wheel_rut_right"
+          },
+          {
+            "t_norm": 0.75,
+            "rot_yxz_rad": [
+              0.0,
+              -0.008,
+              -0.024
+            ],
+            "pos_local_m": [
+              -0.015,
+              0.022,
+              -0.035
+            ],
+            "scale_xyz": [
+              0.994,
+              1.012,
+              0.994
+            ],
+            "event_tag": "axle_creak_down"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.033,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.006,
+              0.988,
+              1.006
+            ],
+            "event_tag": "cycle_wrap"
+          }
+        ]
+      },
+      "melee_swing": {
+        "description": "Kéo lùi thanh gỗ bọc sắt / hạ cầu công thành và lao đâm sầm vào Cổng Cổ Loa",
+        "hit_frame_norm": 0.46,
+        "lunge_distance_m": 0.45,
+        "keyframes_norm": [
+          {
+            "t_norm": 0.0,
+            "rot_yxz_rad": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "siege_brace"
+          },
+          {
+            "t_norm": 0.34,
+            "rot_yxz_rad": [
+              -0.065,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.015,
+              -0.28
+            ],
+            "scale_xyz": [
+              1.015,
+              0.98,
+              0.975
+            ],
+            "event_tag": "ram_draw_back"
+          },
+          {
+            "t_norm": 0.46,
+            "rot_yxz_rad": [
+              0.095,
+              0.0,
+              0.025
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.45
+            ],
+            "scale_xyz": [
+              1.025,
+              0.96,
+              1.04
+            ],
+            "event_tag": "gate_ram_impact"
+          },
+          {
+            "t_norm": 0.6,
+            "rot_yxz_rad": [
+              -0.03,
+              0.0,
+              -0.02
+            ],
+            "pos_local_m": [
+              0.0,
+              0.02,
+              0.12
+            ],
+            "scale_xyz": [
+              1.01,
+              0.985,
+              1.005
+            ],
+            "event_tag": "recoil_shudder"
+          },
+          {
+            "t_norm": 1.0,
+            "rot_yxz_rad": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "pos_local_m": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "scale_xyz": [
+              1.0,
+              1.0,
+              1.0
+            ],
+            "event_tag": "siege_reset"
+          }
+        ]
+      },
+      "death_collapse": {
+        "total_duration_sec": 1.8,
+        "ground_rest_y_m": 0.1,
+        "variants": {
+          "axle_snap_structural_collapse": [
+            {
+              "t_norm": 0.0,
+              "rot_yxz_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "frame_shatter"
+            },
+            {
+              "t_norm": 0.28,
+              "rot_yxz_rad": [
+                0.22,
+                0.09,
+                0.34
+              ],
+              "pos_local_m": [
+                0.12,
+                -0.18,
+                0.1
+              ],
+              "scale_xyz": [
+                1.12,
+                0.72,
+                1.08
+              ],
+              "event_tag": "axle_collapse"
+            },
+            {
+              "t_norm": 0.6,
+              "rot_yxz_rad": [
+                0.38,
+                0.16,
+                0.62
+              ],
+              "pos_local_m": [
+                0.24,
+                -0.35,
+                0.18
+              ],
+              "scale_xyz": [
+                1.22,
+                0.45,
+                1.15
+              ],
+              "event_tag": "wreckage_pancake"
+            },
+            {
+              "t_norm": 0.82,
+              "rot_yxz_rad": [
+                0.4,
+                0.17,
+                0.65
+              ],
+              "pos_local_m": [
+                0.25,
+                -0.38,
+                0.18
+              ],
+              "scale_xyz": [
+                1.22,
+                0.42,
+                1.15
+              ],
+              "event_tag": "wreck_hold"
+            },
+            {
+              "t_norm": 1.0,
+              "rot_yxz_rad": [
+                0.4,
+                0.17,
+                0.65
+              ],
+              "pos_local_m": [
+                0.25,
+                -1.9,
+                0.18
+              ],
+              "scale_xyz": [
+                0.001,
+                0.001,
+                0.001
+              ],
+              "event_tag": "sink_cull"
+            }
+          ]
+        }
+      }
+    }
+  },
+  "unit_profiles_aulac": {
+    "char_hero_an_duong_vuong": {
+      "unit_id": "char_hero_an_duong_vuong",
+      "task_ref": "VO01",
+      "name_vi": "Đức Vua An Dương Vương",
+      "role": "HERO_COMMANDER",
+      "glb_asset_path": "02_ASSETS_3D/units_aulac/char_hero_an_duong_vuong.glb",
+      "archetype_template": "HERO_DIVINE_CROSSBOW",
+      "primary_attack_state": "CROSSBOW_AIM_FIRE",
+      "secondary_state": "MELEE_SWING",
+      "base_scale": 1.18,
+      "visual_height_m": 2.05,
+      "pivot_bottom_center_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "level_kinematics_l1_l3": {
+        "L1": {
+          "move_speed_mps": 5.4,
+          "walk_cycle_freq_hz": 3.7241,
+          "step_cadence_steps_per_sec": 7.4483,
+          "attack_interval_sec": 1.2,
+          "attack_anim_rate_hz": 0.8333,
+          "projectiles_or_hits_per_cycle": 3,
+          "visual_tier_scale_mult": 1.0
+        },
+        "L2": {
+          "move_speed_mps": 5.7,
+          "walk_cycle_freq_hz": 3.931,
+          "step_cadence_steps_per_sec": 7.8621,
+          "attack_interval_sec": 1.1,
+          "attack_anim_rate_hz": 0.9091,
+          "projectiles_or_hits_per_cycle": 4,
+          "visual_tier_scale_mult": 1.03
+        },
+        "L3": {
+          "move_speed_mps": 6.0,
+          "walk_cycle_freq_hz": 4.1379,
+          "step_cadence_steps_per_sec": 8.2759,
+          "attack_interval_sec": 1.0,
+          "attack_anim_rate_hz": 1.0,
+          "projectiles_or_hits_per_cycle": 5,
+          "visual_tier_scale_mult": 1.06
+        }
+      },
+      "sub_part_mounts": {
+        "weapon_right_hand": {
+          "node_hint": "Divine_Crossbow",
+          "local_pivot_m": [
+            0.18,
+            1.18,
+            0.36
+          ],
+          "recoil_z_mult": 1.35
+        },
+        "cape_back": {
+          "node_hint": "Royal_Cape",
+          "local_pivot_m": [
+            0.0,
+            1.48,
+            -0.16
+          ],
+          "flutter_pitch_mult": 1.65
+        },
+        "crest_head": {
+          "node_hint": "Lac_Bird_Crest",
+          "local_pivot_m": [
+            0.0,
+            1.88,
+            0.02
+          ],
+          "nod_lag_rad": 0.08
+        }
+      },
+      "custom_skill_animations": {
+        "Q_DIVINE_CROSSBOW": {
+          "duration_sec": 0.92,
+          "cone_angle_deg": 38.0,
+          "bolts_by_level": [
+            9,
+            13,
+            19
+          ],
+          "projectile_spawn_norm_window": [
+            0.42,
+            0.64
+          ],
+          "keyframes_norm": [
+            {
+              "t_norm": 0.0,
+              "rot_yxz_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "skill_q_cast_start"
+            },
+            {
+              "t_norm": 0.35,
+              "rot_yxz_rad": [
+                -0.22,
+                -0.08,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.085,
+                -0.09
+              ],
+              "scale_xyz": [
+                0.955,
+                1.085,
+                0.955
+              ],
+              "event_tag": "golden_turtle_charge_glow"
+            },
+            {
+              "t_norm": 0.45,
+              "rot_yxz_rad": [
+                -0.34,
+                0.0,
+                0.03
+              ],
+              "pos_local_m": [
+                0.0,
+                0.06,
+                -0.28
+              ],
+              "scale_xyz": [
+                1.08,
+                0.895,
+                0.96
+              ],
+              "event_tag": "divine_fan_volley_burst"
+            },
+            {
+              "t_norm": 0.64,
+              "rot_yxz_rad": [
+                -0.28,
+                0.0,
+                -0.02
+              ],
+              "pos_local_m": [
+                0.0,
+                0.02,
+                -0.22
+              ],
+              "scale_xyz": [
+                1.045,
+                0.935,
+                0.985
+              ],
+              "event_tag": "recoil_shockwave_hold"
+            },
+            {
+              "t_norm": 1.0,
+              "rot_yxz_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "skill_q_end"
+            }
+          ]
+        },
+        "E_BRONZE_DRUM_ROAR": {
+          "duration_sec": 0.85,
+          "aoe_radius_by_level_m": [
+            18.0,
+            22.0,
+            28.0
+          ],
+          "shockwave_trigger_norm": 0.44,
+          "keyframes_norm": [
+            {
+              "t_norm": 0.0,
+              "rot_yxz_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "skill_e_cast_start"
+            },
+            {
+              "t_norm": 0.32,
+              "rot_yxz_rad": [
+                -0.29,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.16,
+                0.0
+              ],
+              "scale_xyz": [
+                0.94,
+                1.115,
+                0.94
+              ],
+              "event_tag": "royal_command_leap"
+            },
+            {
+              "t_norm": 0.44,
+              "rot_yxz_rad": [
+                0.21,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.08
+              ],
+              "scale_xyz": [
+                1.115,
+                0.84,
+                1.115
+              ],
+              "event_tag": "ngoc_lu_drum_roar_pulse"
+            },
+            {
+              "t_norm": 1.0,
+              "rot_yxz_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ],
+              "event_tag": "skill_e_end"
+            }
+          ]
+        }
+      }
+    },
+    "char_hero_cao_lo": {
+      "unit_id": "char_hero_cao_lo",
+      "task_ref": "VO02",
+      "name_vi": "Tả Tướng Quân Cao Lỗ",
+      "role": "HERO_ENGINEER_TACTICIAN",
+      "glb_asset_path": "02_ASSETS_3D/units_aulac/char_hero_cao_lo.glb",
+      "archetype_template": "HERO_DIVINE_CROSSBOW",
+      "primary_attack_state": "CROSSBOW_AIM_FIRE",
+      "secondary_state": "MELEE_SWING",
+      "base_scale": 1.12,
+      "visual_height_m": 1.92,
+      "pivot_bottom_center_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "level_kinematics_l1_l3": {
+        "L1": {
+          "move_speed_mps": 5.2,
+          "walk_cycle_freq_hz": 3.5862,
+          "step_cadence_steps_per_sec": 7.1724,
+          "attack_interval_sec": 1.15,
+          "attack_anim_rate_hz": 0.8696,
+          "projectiles_or_hits_per_cycle": 3,
+          "visual_tier_scale_mult": 1.0
+        },
+        "L2": {
+          "move_speed_mps": 5.5,
+          "walk_cycle_freq_hz": 3.7931,
+          "step_cadence_steps_per_sec": 7.5862,
+          "attack_interval_sec": 1.05,
+          "attack_anim_rate_hz": 0.9524,
+          "projectiles_or_hits_per_cycle": 4,
+          "visual_tier_scale_mult": 1.03
+        },
+        "L3": {
+          "move_speed_mps": 5.8,
+          "walk_cycle_freq_hz": 4.0,
+          "step_cadence_steps_per_sec": 8.0,
+          "attack_interval_sec": 0.95,
+          "attack_anim_rate_hz": 1.0526,
+          "projectiles_or_hits_per_cycle": 5,
+          "visual_tier_scale_mult": 1.06
+        }
+      },
+      "sub_part_mounts": {
+        "weapon_right_hand": {
+          "node_hint": "Repeating_Great_Crossbow",
+          "local_pivot_m": [
+            0.17,
+            1.14,
+            0.38
+          ],
+          "recoil_z_mult": 1.25
+        },
+        "scroll_left_hip": {
+          "node_hint": "CoLoa_Blueprint_Scroll",
+          "local_pivot_m": [
+            -0.22,
+            0.92,
+            0.06
+          ],
+          "bob_amp_m": 0.025
+        }
+      },
+      "custom_skill_animations": {
+        "PASSIVE_TOWER_CALIBRATION_GESTURE": {
+          "duration_sec": 1.0,
+          "aura_fire_rate_bonus_pct_l1_l3": [
+            15,
+            25,
+            35
+          ],
+          "keyframes_norm": [
+            {
+              "t_norm": 0.0,
+              "rot_yxz_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ]
+            },
+            {
+              "t_norm": 0.4,
+              "rot_yxz_rad": [
+                -0.16,
+                0.22,
+                0.05
+              ],
+              "pos_local_m": [
+                0.0,
+                0.045,
+                0.04
+              ],
+              "scale_xyz": [
+                0.98,
+                1.045,
+                0.98
+              ],
+              "event_tag": "raise_scroll_signal_towers"
+            },
+            {
+              "t_norm": 1.0,
+              "rot_yxz_rad": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "pos_local_m": [
+                0.0,
+                0.0,
+                0.0
+              ],
+              "scale_xyz": [
+                1.0,
+                1.0,
+                1.0
+              ]
+            }
+          ]
+        }
+      }
+    },
+    "unit_aulac_spearman": {
+      "unit_id": "unit_aulac_spearman",
+      "task_ref": "VO03",
+      "name_vi": "Bộ binh giáo đồng Âu Lạc",
+      "role": "MELEE_ANTI_CAVALRY_FRONTLINE",
+      "glb_asset_path": "02_ASSETS_3D/units_aulac/unit_aulac_spearman.glb",
+      "archetype_template": "HUMANOID_SPEAR_SHIELD",
+      "primary_attack_state": "MELEE_SWING",
+      "secondary_state": "SHIELD_WALL_BRACE",
+      "base_scale": 1.0,
+      "visual_height_m": 1.75,
+      "pivot_bottom_center_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "level_kinematics_l1_l3": {
+        "L1": {
+          "move_speed_mps": 4.2,
+          "walk_cycle_freq_hz": 3.5593,
+          "step_cadence_steps_per_sec": 7.1186,
+          "attack_interval_sec": 1.15,
+          "attack_anim_rate_hz": 0.8696,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.0
+        },
+        "L2": {
+          "move_speed_mps": 4.4,
+          "walk_cycle_freq_hz": 3.7288,
+          "step_cadence_steps_per_sec": 7.4576,
+          "attack_interval_sec": 1.1,
+          "attack_anim_rate_hz": 0.9091,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.03
+        },
+        "L3": {
+          "move_speed_mps": 4.6,
+          "walk_cycle_freq_hz": 3.8983,
+          "step_cadence_steps_per_sec": 7.7966,
+          "attack_interval_sec": 1.05,
+          "attack_anim_rate_hz": 0.9524,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.06
+        }
+      },
+      "sub_part_mounts": {
+        "spear_right": {
+          "node_hint": "Bronze_Spear",
+          "local_pivot_m": [
+            0.24,
+            0.96,
+            0.18
+          ],
+          "thrust_z_extra_m": 0.32
+        },
+        "shield_left": {
+          "node_hint": "DongSon_WoodBronze_Shield",
+          "local_pivot_m": [
+            -0.26,
+            0.98,
+            0.22
+          ],
+          "guard_yaw_rad": 0.24
+        }
+      }
+    },
+    "unit_aulac_crossbowman": {
+      "unit_id": "unit_aulac_crossbowman",
+      "task_ref": "VO04",
+      "name_vi": "Xạ thủ nỏ liên châu",
+      "role": "RANGED_BURST_DPS",
+      "glb_asset_path": "02_ASSETS_3D/units_aulac/unit_aulac_crossbowman.glb",
+      "archetype_template": "HUMANOID_CROSSBOW_ARCHER",
+      "primary_attack_state": "CROSSBOW_AIM_FIRE",
+      "secondary_state": "MELEE_SWING",
+      "base_scale": 0.98,
+      "visual_height_m": 1.7,
+      "pivot_bottom_center_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "level_kinematics_l1_l3": {
+        "L1": {
+          "move_speed_mps": 4.3,
+          "walk_cycle_freq_hz": 3.5246,
+          "step_cadence_steps_per_sec": 7.0492,
+          "attack_interval_sec": 1.6,
+          "attack_anim_rate_hz": 0.625,
+          "projectiles_or_hits_per_cycle": 2,
+          "visual_tier_scale_mult": 1.0
+        },
+        "L2": {
+          "move_speed_mps": 4.5,
+          "walk_cycle_freq_hz": 3.6885,
+          "step_cadence_steps_per_sec": 7.377,
+          "attack_interval_sec": 1.45,
+          "attack_anim_rate_hz": 0.6897,
+          "projectiles_or_hits_per_cycle": 2,
+          "visual_tier_scale_mult": 1.03
+        },
+        "L3": {
+          "move_speed_mps": 4.7,
+          "walk_cycle_freq_hz": 3.8525,
+          "step_cadence_steps_per_sec": 7.7049,
+          "attack_interval_sec": 1.4,
+          "attack_anim_rate_hz": 0.7143,
+          "projectiles_or_hits_per_cycle": 3,
+          "visual_tier_scale_mult": 1.06
+        }
+      },
+      "sub_part_mounts": {
+        "crossbow_front": {
+          "node_hint": "LienChau_Crossbow",
+          "local_pivot_m": [
+            0.12,
+            1.12,
+            0.34
+          ],
+          "recoil_z_mult": 1.2
+        },
+        "quiver_back": {
+          "node_hint": "Bronze_Bolt_Quiver",
+          "local_pivot_m": [
+            -0.1,
+            1.22,
+            -0.18
+          ],
+          "shake_roll_rad": 0.06
+        }
+      }
+    },
+    "unit_aulac_axeman": {
+      "unit_id": "unit_aulac_axeman",
+      "task_ref": "VO05",
+      "name_vi": "Chiến binh rìu chiến Đông Sơn",
+      "role": "MELEE_ARMOR_BREAKER",
+      "glb_asset_path": "02_ASSETS_3D/units_aulac/unit_aulac_axeman.glb",
+      "archetype_template": "HUMANOID_HEAVY_CLEAVE",
+      "primary_attack_state": "MELEE_SWING",
+      "secondary_state": "IDLE_BREATH",
+      "base_scale": 1.06,
+      "visual_height_m": 1.82,
+      "pivot_bottom_center_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "level_kinematics_l1_l3": {
+        "L1": {
+          "move_speed_mps": 4.5,
+          "walk_cycle_freq_hz": 3.5714,
+          "step_cadence_steps_per_sec": 7.1429,
+          "attack_interval_sec": 1.25,
+          "attack_anim_rate_hz": 0.8,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.0
+        },
+        "L2": {
+          "move_speed_mps": 4.7,
+          "walk_cycle_freq_hz": 3.7302,
+          "step_cadence_steps_per_sec": 7.4603,
+          "attack_interval_sec": 1.2,
+          "attack_anim_rate_hz": 0.8333,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.03
+        },
+        "L3": {
+          "move_speed_mps": 4.9,
+          "walk_cycle_freq_hz": 3.8889,
+          "step_cadence_steps_per_sec": 7.7778,
+          "attack_interval_sec": 1.15,
+          "attack_anim_rate_hz": 0.8696,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.06
+        }
+      },
+      "sub_part_mounts": {
+        "pediform_axe_right": {
+          "node_hint": "DongSon_Pediform_Axe",
+          "local_pivot_m": [
+            0.28,
+            1.05,
+            0.2
+          ],
+          "cleave_pitch_mult": 1.45
+        }
+      }
+    },
+    "unit_aulac_war_elephant": {
+      "unit_id": "unit_aulac_war_elephant",
+      "task_ref": "VO06",
+      "name_vi": "Voi chiến Âu Lạc",
+      "role": "HEAVY_SIEGE_BREAKER_TANK",
+      "glb_asset_path": "02_ASSETS_3D/units_aulac/unit_aulac_war_elephant.glb",
+      "archetype_template": "ELEPHANT_HEAVY_TRAMPLE",
+      "primary_attack_state": "MELEE_SWING",
+      "secondary_state": "IDLE_BREATH",
+      "base_scale": 1.0,
+      "visual_height_m": 3.65,
+      "pivot_bottom_center_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "level_kinematics_l1_l3": {
+        "L1": {
+          "move_speed_mps": 3.8,
+          "walk_cycle_freq_hz": 1.617,
+          "step_cadence_steps_per_sec": 3.234,
+          "attack_interval_sec": 1.8,
+          "attack_anim_rate_hz": 0.5556,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.0
+        },
+        "L2": {
+          "move_speed_mps": 4.0,
+          "walk_cycle_freq_hz": 1.7021,
+          "step_cadence_steps_per_sec": 3.4043,
+          "attack_interval_sec": 1.7,
+          "attack_anim_rate_hz": 0.5882,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.03
+        },
+        "L3": {
+          "move_speed_mps": 4.2,
+          "walk_cycle_freq_hz": 1.7872,
+          "step_cadence_steps_per_sec": 3.5745,
+          "attack_interval_sec": 1.6,
+          "attack_anim_rate_hz": 0.625,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.06
+        }
+      },
+      "sub_part_mounts": {
+        "howdah_turret": {
+          "node_hint": "Red_Lacquer_Howdah",
+          "local_pivot_m": [
+            0.0,
+            2.55,
+            -0.1
+          ],
+          "secondary_roll_lag_rad": 0.055
+        },
+        "head_tusks": {
+          "node_hint": "Bronze_Armored_Head_Tusks",
+          "local_pivot_m": [
+            0.0,
+            1.95,
+            1.45
+          ],
+          "sweep_pitch_mult": 1.35
+        }
+      }
+    },
+    "unit_aulac_warboat": {
+      "unit_id": "unit_aulac_warboat",
+      "task_ref": "VO07",
+      "name_vi": "Chiến thuyền mũi cong Đông Sơn",
+      "role": "NAVAL_MOAT_PATROL_DPS",
+      "glb_asset_path": "02_ASSETS_3D/units_aulac/unit_aulac_warboat.glb",
+      "archetype_template": "NAVAL_WARBOAT_BUOYANCY",
+      "primary_attack_state": "CROSSBOW_AIM_FIRE",
+      "secondary_state": "WALK_MARCH",
+      "base_scale": 1.0,
+      "visual_height_m": 2.4,
+      "pivot_bottom_center_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "level_kinematics_l1_l3": {
+        "L1": {
+          "move_speed_mps": 5.5,
+          "walk_cycle_freq_hz": 1.6176,
+          "step_cadence_steps_per_sec": 3.2353,
+          "attack_interval_sec": 1.5,
+          "attack_anim_rate_hz": 0.6667,
+          "projectiles_or_hits_per_cycle": 2,
+          "visual_tier_scale_mult": 1.0
+        },
+        "L2": {
+          "move_speed_mps": 6.0,
+          "walk_cycle_freq_hz": 1.7647,
+          "step_cadence_steps_per_sec": 3.5294,
+          "attack_interval_sec": 1.4,
+          "attack_anim_rate_hz": 0.7143,
+          "projectiles_or_hits_per_cycle": 3,
+          "visual_tier_scale_mult": 1.03
+        },
+        "L3": {
+          "move_speed_mps": 6.5,
+          "walk_cycle_freq_hz": 1.9118,
+          "step_cadence_steps_per_sec": 3.8235,
+          "attack_interval_sec": 1.3,
+          "attack_anim_rate_hz": 0.7692,
+          "projectiles_or_hits_per_cycle": 4,
+          "visual_tier_scale_mult": 1.06
+        }
+      },
+      "sub_part_mounts": {
+        "oars_port_starboard": {
+          "node_hint": "Oar_Banks_LeftRight",
+          "local_pivot_m": [
+            0.0,
+            0.55,
+            0.0
+          ],
+          "oar_sweep_yaw_amp_rad": 0.52
+        },
+        "bow_crossbow_tower": {
+          "node_hint": "Deck_Crossbow_Turret",
+          "local_pivot_m": [
+            0.0,
+            1.42,
+            0.65
+          ],
+          "independent_aim_yaw": true
+        }
+      }
+    },
+    "unit_aulac_villager_builder": {
+      "unit_id": "unit_aulac_villager_builder",
+      "task_ref": "VO08",
+      "name_vi": "Dân làng & thợ đắp thành",
+      "role": "BUILDER_REPAIR_GATHERER",
+      "glb_asset_path": "02_ASSETS_3D/units_aulac/unit_aulac_villager_builder.glb",
+      "archetype_template": "HUMANOID_BUILDER_CARRIER",
+      "primary_attack_state": "MELEE_SWING",
+      "secondary_state": "WALK_MARCH",
+      "base_scale": 0.95,
+      "visual_height_m": 1.65,
+      "pivot_bottom_center_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "level_kinematics_l1_l3": {
+        "L1": {
+          "move_speed_mps": 4.6,
+          "walk_cycle_freq_hz": 4.381,
+          "step_cadence_steps_per_sec": 8.7619,
+          "attack_interval_sec": 1.4,
+          "attack_anim_rate_hz": 0.7143,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.0
+        },
+        "L2": {
+          "move_speed_mps": 4.9,
+          "walk_cycle_freq_hz": 4.6667,
+          "step_cadence_steps_per_sec": 9.3333,
+          "attack_interval_sec": 1.35,
+          "attack_anim_rate_hz": 0.7407,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.03
+        },
+        "L3": {
+          "move_speed_mps": 5.2,
+          "walk_cycle_freq_hz": 4.9524,
+          "step_cadence_steps_per_sec": 9.9048,
+          "attack_interval_sec": 1.3,
+          "attack_anim_rate_hz": 0.7692,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.06
+        }
+      },
+      "sub_part_mounts": {
+        "carrying_pole_or_mallet": {
+          "node_hint": "Earth_Baskets_And_Mallet",
+          "local_pivot_m": [
+            0.0,
+            1.28,
+            0.05
+          ],
+          "spring_bounce_mult": 1.5
+        }
+      }
+    },
+    "unit_aulac_cavalry_scout": {
+      "unit_id": "unit_aulac_cavalry_scout",
+      "task_ref": "VO09",
+      "name_vi": "Kỵ binh trinh sát Âu Lạc",
+      "role": "FAST_FLANKER_ANTI_RANGED",
+      "glb_asset_path": "02_ASSETS_3D/units_aulac/unit_aulac_cavalry_scout.glb",
+      "archetype_template": "CAVALRY_GALLOP_LANCE",
+      "primary_attack_state": "MELEE_SWING",
+      "secondary_state": "WALK_MARCH",
+      "base_scale": 1.0,
+      "visual_height_m": 2.35,
+      "pivot_bottom_center_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "level_kinematics_l1_l3": {
+        "L1": {
+          "move_speed_mps": 7.2,
+          "walk_cycle_freq_hz": 2.9388,
+          "step_cadence_steps_per_sec": 5.8776,
+          "attack_interval_sec": 1.15,
+          "attack_anim_rate_hz": 0.8696,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.0
+        },
+        "L2": {
+          "move_speed_mps": 7.6,
+          "walk_cycle_freq_hz": 3.102,
+          "step_cadence_steps_per_sec": 6.2041,
+          "attack_interval_sec": 1.1,
+          "attack_anim_rate_hz": 0.9091,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.03
+        },
+        "L3": {
+          "move_speed_mps": 8.0,
+          "walk_cycle_freq_hz": 3.2653,
+          "step_cadence_steps_per_sec": 6.5306,
+          "attack_interval_sec": 1.05,
+          "attack_anim_rate_hz": 0.9524,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.06
+        }
+      },
+      "sub_part_mounts": {
+        "rider_upper": {
+          "node_hint": "Scout_Rider",
+          "local_pivot_m": [
+            0.0,
+            1.25,
+            -0.05
+          ],
+          "counter_pitch_damp": 0.45
+        },
+        "horn_and_lance": {
+          "node_hint": "Light_Spear_And_Horn",
+          "local_pivot_m": [
+            0.26,
+            1.42,
+            0.28
+          ],
+          "thrust_z_extra_m": 0.38
+        }
+      }
+    },
+    "unit_aulac_drummer_buff": {
+      "unit_id": "unit_aulac_drummer_buff",
+      "task_ref": "VO10",
+      "name_vi": "Đội trống đồng cổ vũ",
+      "role": "AURA_SUPPORT_MORALE",
+      "glb_asset_path": "02_ASSETS_3D/units_aulac/unit_aulac_drummer_buff.glb",
+      "archetype_template": "HUMANOID_DRUM_AURA",
+      "primary_attack_state": "MELEE_SWING",
+      "secondary_state": "IDLE_BREATH",
+      "base_scale": 1.02,
+      "visual_height_m": 1.76,
+      "pivot_bottom_center_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "level_kinematics_l1_l3": {
+        "L1": {
+          "move_speed_mps": 4.3,
+          "walk_cycle_freq_hz": 3.7391,
+          "step_cadence_steps_per_sec": 7.4783,
+          "attack_interval_sec": 1.5,
+          "attack_anim_rate_hz": 0.6667,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.0
+        },
+        "L2": {
+          "move_speed_mps": 4.5,
+          "walk_cycle_freq_hz": 3.913,
+          "step_cadence_steps_per_sec": 7.8261,
+          "attack_interval_sec": 1.45,
+          "attack_anim_rate_hz": 0.6897,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.03
+        },
+        "L3": {
+          "move_speed_mps": 4.7,
+          "walk_cycle_freq_hz": 4.087,
+          "step_cadence_steps_per_sec": 8.1739,
+          "attack_interval_sec": 1.4,
+          "attack_anim_rate_hz": 0.7143,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.06
+        }
+      },
+      "sub_part_mounts": {
+        "dong_son_drum": {
+          "node_hint": "Carried_Bronze_Drum",
+          "local_pivot_m": [
+            0.0,
+            0.95,
+            0.36
+          ],
+          "resonance_scale_pulse": 0.065
+        }
+      }
+    },
+    "unit_aulac_bannerman": {
+      "unit_id": "unit_aulac_bannerman",
+      "task_ref": "VO11",
+      "name_vi": "Hiệu kỳ thủ Chim Lạc",
+      "role": "AURA_SUPPORT_REGEN_SPEED",
+      "glb_asset_path": "02_ASSETS_3D/units_aulac/unit_aulac_bannerman.glb",
+      "archetype_template": "HUMANOID_BANNER_BEARER",
+      "primary_attack_state": "MELEE_SWING",
+      "secondary_state": "IDLE_BREATH",
+      "base_scale": 1.02,
+      "visual_height_m": 2.95,
+      "pivot_bottom_center_m": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "level_kinematics_l1_l3": {
+        "L1": {
+          "move_speed_mps": 4.5,
+          "walk_cycle_freq_hz": 3.6885,
+          "step_cadence_steps_per_sec": 7.377,
+          "attack_interval_sec": 1.3,
+          "attack_anim_rate_hz": 0.7692,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.0
+        },
+        "L2": {
+          "move_speed_mps": 4.7,
+          "walk_cycle_freq_hz": 3.8525,
+          "step_cadence_steps_per_sec": 7.7049,
+          "attack_interval_sec": 1.25,
+          "attack_anim_rate_hz": 0.8,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.03
+        },
+        "L3": {
+          "move_speed_mps": 4.9,
+          "walk_cycle_freq_hz": 4.0164,
+          "step_cadence_steps_per_sec": 8.0328,
+          "attack_interval_sec": 1.2,
+          "attack_anim_rate_hz": 0.8333,
+          "projectiles_or_hits_per_cycle": 1,
+          "visual_tier_scale_mult": 1.06
+        }
+      },
+      "sub_part_mounts": {
+        "great_lac_banner": {
+          "node_hint": "Great_LacBird_Banner",
+          "local_pivot_m": [
+            0.16,
+            1.1,
+            0.14
+          ],
+          "wind_flutter_freq_hz": 2.4,
+          "wind_flutter_roll_rad": 0.12
+        }
+      }
+    }
+  },
+  "enemy_unit_archetype_mapping": {
+    "enemy_qin_infantry": {
+      "task_ref": "VO13",
+      "archetype_template": "HUMANOID_SPEAR_SHIELD",
+      "primary_attack_state": "MELEE_SWING",
+      "base_scale": 1.0,
+      "name_vi": "Bộ binh giáo/kích quân Tần-Triệu",
+      "l1_move_speed_mps": 4.1,
+      "l1_walk_cycle_freq_hz": 3.4746,
+      "l1_attack_interval_sec": 1.25
+    },
+    "enemy_qin_shieldbearer": {
+      "task_ref": "VO14",
+      "archetype_template": "HUMANOID_SPEAR_SHIELD",
+      "primary_attack_state": "MELEE_SWING",
+      "base_scale": 1.05,
+      "name_vi": "Lính khiên nặng quân Tần",
+      "l1_move_speed_mps": 3.3,
+      "l1_walk_cycle_freq_hz": 2.7966,
+      "l1_attack_interval_sec": 1.35
+    },
+    "enemy_qin_archer": {
+      "task_ref": "VO15",
+      "archetype_template": "HUMANOID_CROSSBOW_ARCHER",
+      "primary_attack_state": "CROSSBOW_AIM_FIRE",
+      "base_scale": 0.98,
+      "name_vi": "Cung/nỏ thủ quân địch",
+      "l1_move_speed_mps": 4.0,
+      "l1_walk_cycle_freq_hz": 3.2787,
+      "l1_attack_interval_sec": 1.65
+    },
+    "enemy_qin_cavalry": {
+      "task_ref": "VO16",
+      "archetype_template": "CAVALRY_GALLOP_LANCE",
+      "primary_attack_state": "MELEE_SWING",
+      "base_scale": 1.08,
+      "name_vi": "Kỵ binh giáp sắt quân địch",
+      "l1_move_speed_mps": 6.8,
+      "l1_walk_cycle_freq_hz": 2.7755,
+      "l1_attack_interval_sec": 1.25
+    },
+    "enemy_qin_ram": {
+      "task_ref": "VO17",
+      "archetype_template": "WHEELED_SIEGE_ENGINE",
+      "primary_attack_state": "MELEE_SWING",
+      "base_scale": 1.0,
+      "name_vi": "Xe công thành đục cổng",
+      "l1_move_speed_mps": 2.2,
+      "l1_walk_cycle_freq_hz": 1.375,
+      "l1_attack_interval_sec": 2.5
+    },
+    "enemy_qin_siege_tower": {
+      "task_ref": "VO18",
+      "archetype_template": "WHEELED_SIEGE_ENGINE",
+      "primary_attack_state": "CROSSBOW_AIM_FIRE",
+      "base_scale": 1.0,
+      "name_vi": "Tháp công thành gỗ 3 tầng",
+      "l1_move_speed_mps": 1.9,
+      "l1_walk_cycle_freq_hz": 1.1875,
+      "l1_attack_interval_sec": 2.0
+    },
+    "enemy_qin_assault_boat": {
+      "task_ref": "VO19",
+      "archetype_template": "NAVAL_WARBOAT_BUOYANCY",
+      "primary_attack_state": "CROSSBOW_AIM_FIRE",
+      "base_scale": 1.0,
+      "name_vi": "Thuyền đổ bộ sông Hoàng Giang",
+      "l1_move_speed_mps": 4.8,
+      "l1_walk_cycle_freq_hz": 1.4118,
+      "l1_attack_interval_sec": 1.7
+    },
+    "enemy_qin_general_boss": {
+      "task_ref": "VO20",
+      "archetype_template": "HUMANOID_HEAVY_CLEAVE",
+      "primary_attack_state": "MELEE_SWING",
+      "base_scale": 1.4,
+      "name_vi": "Chủ Tướng Quân Xâm Lược (Boss Đợt 6)",
+      "l1_move_speed_mps": 4.2,
+      "l1_walk_cycle_freq_hz": 3.3333,
+      "l1_attack_interval_sec": 1.5
+    },
+    "enemy_qin_sapper_torch": {
+      "task_ref": "VO21",
+      "archetype_template": "HUMANOID_BUILDER_CARRIER",
+      "primary_attack_state": "MELEE_SWING",
+      "base_scale": 0.98,
+      "name_vi": "Công binh đuốc đốt bẫy",
+      "l1_move_speed_mps": 5.3,
+      "l1_walk_cycle_freq_hz": 5.0476,
+      "l1_attack_interval_sec": 1.1
+    }
+  }
+}

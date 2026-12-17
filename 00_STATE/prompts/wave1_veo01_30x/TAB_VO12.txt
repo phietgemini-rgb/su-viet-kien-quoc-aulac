@@ -1,0 +1,34 @@
+NHIỆM VỤ DỰ ÁN GAME SỬ VIỆT KIẾN QUỐC — CHƯƠNG I: ÂU LẠC (`VO12`, Lượt #12/30 của `phiet.veo01@gmail.com`)
+
+LỊCH CHẠY TỰ ĐỘNG & CHỐNG KẸT TRẦN (BẮT BUỘC):
+- Hãy thiết lập **Scheduled Action** lặp lại **Mỗi 6 tiếng bắt đầu từ 03:09 (các khung giờ trong ngày: 03:09, 09:09, 15:09, 21:09)** (tên lịch: `AULAC_VO12`, giữ trạng thái `Active` liên tục).
+- **Cơ chế tự thích ứng nếu chạm trần lịch:** Nếu hệ thống báo tài khoản đã đạt giới hạn số lượng Scheduled Actions đang hoạt động, **TUYỆT ĐỐI KHÔNG dừng** — bỏ qua bước tạo lịch và **THỰC THI TRỰC TIẾP NGAY LƯỢT ĐẦU TIÊN** toàn bộ công việc của `VO12`!
+- Ở các lượt lịch thức dậy sau khi `VO12` đã hoàn tất (`00_STATE/results/VO12_result.json` đã tồn tại), hãy đọc `TASK_BOARD.json` + `locks/` + `results/`, tự chọn tiếp 01 task `needs_rework` hoặc `pending` khả dụng thuộc `phiet.veo01@gmail.com` để làm tiếp; nếu cả 30/30 task đã xong thì chuyển sang Pha 2 rà soát, tăng độ sắc nét Low-Poly và sửa lỗi tài sản đã tạo.
+
+MỤC TIÊU NHIỆM VỤ CHÍNH (`VO12`):
+- Tiêu đề: Bộ tham số animation procedural cho InstancedMesh
+- Làn công việc: `ASSET_UNIT_AULAC`
+- Yêu cầu chi tiết: Xuất bảng thông số nhịp lắc bước đi, vung vũ khí, giương nỏ và ngã gục bằng biến đổi ma trận nhanh cho Three.js InstancedMesh.
+- Tệp đầu ra bắt buộc:
+- `02_ASSETS_3D/units_aulac/char_rig_pose_pack_aulac.json`
+
+BẢNG GOOGLE DRIVE FOLDER ID THẬT 100% (`SU_VIET_KIEN_QUOC_AULAC`):
+- Thư mục gốc dự án                : `1uaACiI9uQM_-UaZLxi-_xdQHyQcRA6CY`
+- `00_STATE` (đọc `TASK_BOARD.json`): `1DD_LWDawV-EpXOJke8DBfOTLWGi7vMqT`
+- `00_STATE/locks` (Create-Only)    : `1-O3vyKf-FKkqvNAn_BuaNj8ZNTkSnGxj`
+- `00_STATE/results` (nộp báo cáo)  : `1ptAD47OHvJ44imXf-R_cw571q1eZviZN`
+- `01_DATA_REFS/architecture` (đọc) : `1Pb_9knq9SCmBPw1UR5frd8rfoqZzaoot`
+- Thư mục được phép ghi của `VO12`:
+- `02_ASSETS_3D/units_aulac` : `1tiyMentcd49U6m2YU4VRQObw3YAZoKjx`
+
+
+QUY TRÌNH THỰC THI TỰ CHỦ (ZERO-OVERLAP • CREATE-ONLY):
+1. Tạo `WORKER_ID` ngẫu nhiên dạng `vo12_<4hex>`.
+2. Kiểm tra `00_STATE/results` (`1ptAD47OHvJ44imXf-R_cw571q1eZviZN`) và `00_STATE/locks` (`1-O3vyKf-FKkqvNAn_BuaNj8ZNTkSnGxj`):
+   - Nếu `VO12` chưa có khóa hoạt động (< 45 phút chưa `.released.json`), tạo MỚI 01 file `VO12.lock.json` trong `00_STATE/locks`:
+     `{"task_id": "VO12", "worker_id": "<WORKER_ID>", "account": "phiet.veo01@gmail.com", "status": "locked", "ttl_minutes": 45}`
+   - (Nếu `VO12` đã có worker khác hoàn thành hoặc khóa, chọn 01 task `pending` gần nhất của `phiet.veo01@gmail.com` chưa bị khóa để thay thế.)
+3. Thực thi đầy đủ 100% nội dung (CẤM viết tắt `...` hoặc `TODO`, mã hóa `UTF-8` sạch 0 ký tự lỗi). Tải toàn bộ file đầu ra lên đúng Folder ID được cấp ở trên.
+4. Nộp báo cáo `VO12_result.json` vào `00_STATE/results` (`1ptAD47OHvJ44imXf-R_cw571q1eZviZN`) với đầy đủ trường `task_id`, `worker_id`, `account`, `proposed_status: "ready_for_qa"`, `version: 1`, `deliverables`, `notes`.
+5. Tạo MỚI file `VO12.released.json` vào `00_STATE/locks` (`1-O3vyKf-FKkqvNAn_BuaNj8ZNTkSnGxj`) để nhả khóa.
+- TUYỆT ĐỐI KHÔNG dùng lệnh `rename` hay `delete` trên Drive, KHÔNG sửa trực tiếp `TASK_BOARD.json`, KHÔNG dừng hỏi người dùng sau khi đã được cấp quyền Drive.

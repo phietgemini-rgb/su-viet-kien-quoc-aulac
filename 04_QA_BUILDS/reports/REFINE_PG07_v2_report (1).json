@@ -1,0 +1,62 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "PHASE_2_STYLIZED_PBR_UPGRADE",
+  "job_id": "REFINE_PG07_v2",
+  "base_task_id": "PG07",
+  "worker_id": "pg06_d4f2",
+  "account": "phiet.gemini@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "style_standard": "Stylized PBR Painterly Realism (ASSET_STYLE_CONTRACT v2.0 / PROJECT_CONFIG v2.1)",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_rice_farm_l1_l3_v2.glb",
+      "drive_file_id": "1euQJ5aEzBqe71rs8y-XxFlVZn3jfBB08",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 1047164,
+      "sha256": "8f367f3ef2c4ee79b0f77010ad0303b5d25e1c1e1e0b1eaa1bfe18dc0d36614f"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG07_farm_v2_qa.jpg",
+      "drive_file_id": "1v1Oy_xTFL5wuji9s-8a0EVLvI6c4fZdM",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "size_bytes": 430704,
+      "sha256": "312ed43089d59a92afe9b252e2dcf9d9b862b42b33d27d6887164b37ed36d4ef"
+    }
+  ],
+  "qa_checks": {
+    "gltf_magic_valid": true,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "units": "meters",
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "nan_or_inf_count": 0,
+    "total_triangles": 2581,
+    "total_vertices": 4966,
+    "draw_calls_per_level": 4,
+    "poly_budget_pass": true,
+    "draw_call_budget_pass": true,
+    "file_size_budget_pass": true,
+    "smooth_normals_crease_deg": 38,
+    "embedded_pbr_maps": 12,
+    "pbr_map_resolution_px": 256,
+    "nodes": {
+      "Level_1": {"triangles": 513, "vertices": 998, "dimensions_m": [7.2, 3.89, 7.2], "bbox_min": [-3.6, 0.0, -3.6], "bbox_max": [3.6, 3.89, 3.6]},
+      "Level_2": {"triangles": 862, "vertices": 1682, "dimensions_m": [8.2, 4.81, 8.2], "bbox_min": [-4.1, 0.0, -4.1], "bbox_max": [4.1, 4.81, 4.1]},
+      "Level_3": {"triangles": 1206, "vertices": 2286, "dimensions_m": [9.0, 6.92, 9.0], "bbox_min": [-4.5, 0.0, -4.5], "bbox_max": [4.5, 6.92, 4.5]}
+    },
+    "materials": [
+      "Mat_Paddy_Earth_Water",
+      "Mat_Golden_Rice_Crop",
+      "Mat_Ironwood_Granary",
+      "Mat_Terracotta_Thatch_Roof"
+    ],
+    "qa_image_format": "JPEG Q95",
+    "qa_image_dimensions_px": [1600, 1120]
+  },
+  "notes": "Nang cap Pha 2 PG07 (Ruong lua & kho thoc Au Lac L1-L3) tu chuan phang v1.0 len Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords). Bao gom 3 node Level_1..Level_3 co pivot tam day chinh xac (0,0,0), bo canh mem + smooth normals <= 38 deg, 12 ban do PBR 256px (Albedo/Normal/ORM) trong 4 draw calls cho dat nen bo ruong Co Loa, nuoc muong thuy loi Hoang Giang, cum lua chin vang 3D, guong nuoc go, khung go lim, mai tranh cong hinh thuyen (L1-L2) va dai kho thoc 2 tang mai ngoi dat nung mui Chim Lac dong thau (L3).",
+  "finished_at_utc": "2026-12-17T11:42:30Z"
+}

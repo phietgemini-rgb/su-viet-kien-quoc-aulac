@@ -1,0 +1,49 @@
+{
+  "task_id": "VO07",
+  "phase": "phase_2_refine_v2",
+  "title": "Nâng cấp Stylized PBR v2.0.0 — Chiến thuyền mũi cong Đông Sơn",
+  "lane": "ASSET_UNIT_AULAC",
+  "worker_id": "vo07_v2_9c4e",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "completed_at": "2026-12-17T13:11:30Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_warboat.glb",
+      "drive_file_id": "1YHvR5ARjDQbtayG35ZMttlqVYFqztb5e",
+      "drive_url": "https://drive.google.com/file/d/1YHvR5ARjDQbtayG35ZMttlqVYFqztb5e/view?usp=drivesdk",
+      "size_bytes": 332372,
+      "size_kb": 324.58,
+      "sha256": "41d8022acf8f96d160c5baed6ad2f0d2aaf72b01f13e34c4694ca8ec398363ab"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO07_warboat_qa.jpg",
+      "drive_file_id": "1E0UADJZASO169ZWPVOxetxzWR9k1Ma0o",
+      "drive_url": "https://drive.google.com/file/d/1E0UADJZASO169ZWPVOxetxzWR9k1Ma0o/view?usp=drivesdk",
+      "size_bytes": 330934,
+      "size_kb": 323.18,
+      "sha256": "594b3ff73ac903d602816d04b1c6f4ba8662464906c34c92ff7c0fd806bb8383"
+    }
+  ],
+  "audit_metrics": {
+    "format": "glTF 2.0 binary (.glb)",
+    "valid_gltf2": true,
+    "shading": "Smooth normals with sharp creased bevels (crease_angle_deg <= 38.0)",
+    "triangles": 1107,
+    "triangle_budget": "250..1200",
+    "draw_calls": 3,
+    "draw_call_budget": "<= 3",
+    "materials": 3,
+    "pbr_textures_embedded": 9,
+    "texture_maps": "Albedo + Sobel Normal + ORM (AO/Roughness/Metallic) PNG <= 192px",
+    "size_kb": 324.58,
+    "size_budget_kb": 614.4,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "dimensions_m": [3.624, 2.64, 7.96],
+    "nan_inf_count": 0,
+    "nodes": ["warboat_hull_pavilion", "warboat_oars", "turret", "unit_aulac_warboat"]
+  },
+  "notes": "Hoàn tất nâng cấp Pha 2 chuẩn Stylized PBR Painterly Realism v2.0.0 cho Chiến thuyền mũi cong Đông Sơn (VO07): chuyển toàn bộ từ flat-shaded v1 sang smooth normals với góc gãy <= 38 độ, 3 vật liệu PBR (9 bản đồ Albedo/Normal/ORM nhúng sẵn: gỗ lim ghép ván, sơn son thếp vàng Âu Lạc, đồng Đông Sơn chạm nổi kèm gỉ đồng patina, mái lá đan vàng, mái chèo gỗ ướt nước, nỏ Liên Châu trong node `turret` xoay được). Đạt 100% kiểm định nhị phân glTF 2.0 và đã xuất kèm bảng kiểm định đa góc 6 góc 2x-SSAA (bao gồm góc hoàng hôn chiến trận đêm)."
+}

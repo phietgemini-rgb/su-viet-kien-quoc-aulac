@@ -1,0 +1,61 @@
+{
+  "task_id": "REFINE_VO06_v2",
+  "base_task_id": "VO06",
+  "phase": 2,
+  "style_contract_version": "2.0.0",
+  "style_target": "Stylized PBR Painterly Realism (AoE IV / Manor Lords inspired)",
+  "worker_id": "vo06_v2_9f3c",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "completed_at_utc": "2026-12-17T13:02:30Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_war_elephant.glb",
+      "drive_file_id": "165WAQsCTwI44Y9azeD5rQkcFK1jdQ8rr",
+      "drive_url": "https://drive.google.com/file/d/165WAQsCTwI44Y9azeD5rQkcFK1jdQ8rr/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 495396,
+      "sha256": "a16b7badc9cb8f9e0e07bb14a02189813181d58caad5c842b7f5a157c7f690d7"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO06_elephant_qa.jpg",
+      "drive_file_id": "1q0E86bdbE2jHiBzAUCxFeJNKZ_uPsQIM",
+      "drive_url": "https://drive.google.com/file/d/1q0E86bdbE2jHiBzAUCxFeJNKZ_uPsQIM/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "dimensions": "1600x1100",
+      "size_bytes": 508286,
+      "sha256": "69a0a4563f95f65f52f3f3cccbb615f02ee0f8007587820cf71ae3f0198f3686"
+    }
+  ],
+  "technical_verification": {
+    "format": "glTF 2.0 binary (.glb)",
+    "magic_header_valid": true,
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min_m": [-1.038, 0.0, -2.2748],
+    "bounds_max_m": [1.038, 4.3, 2.2748],
+    "dimensions_m": [2.08, 4.3, 4.55],
+    "triangle_count": 1186,
+    "triangle_budget": [250, 1200],
+    "vertex_count": 2249,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "embedded_pbr_maps": 9,
+    "pbr_map_resolution_px": 192,
+    "materials": [
+      "Mat_Elephant_Hide_PBR",
+      "Mat_AuLac_Lacquer_Wood_PBR",
+      "Mat_DongSon_Bronze_Gold_PBR"
+    ],
+    "smooth_crease_angle_deg": 38.0,
+    "nan_or_inf_count": 0,
+    "nodes": [
+      "Unit_AuLac_WarElephant",
+      "Elephant_Body_PBR",
+      "Howdah_And_Mahout_PBR",
+      "DongSon_Bronze_Armor_PBR"
+    ]
+  },
+  "notes": "Pha 2 v2.0.0: Nâng cấp hoàn chỉnh Voi chiến Âu Lạc từ bản Low-Poly phẳng sang Stylized PBR Painterly Realism với 3 PBR materials (9 bản đồ Albedo/Normal/MetallicRoughness nhúng 192px), smooth normals (góc nếp <= 38°), thân voi 10 cạnh mượt, giáp trán đồng Đông Sơn có gỉ đồng, bành gỗ sơn đỏ thếp vàng kèm cờ Âu Lạc và quản tượng đội mũ đồng cầm câu liêm. Đạt chuẩn 1186 tris (<=1200), 3 draw calls, 483.8 KB (<=0.6 MB), pivot chuẩn (0,0,0), đã kiểm định trực quan 6 góc trực tiếp từ .glb giải mã."
+}

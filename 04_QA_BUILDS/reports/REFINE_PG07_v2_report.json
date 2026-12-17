@@ -1,0 +1,49 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "job_id": "REFINE_PG07_v2",
+  "base_task_id": "PG07",
+  "phase": 2,
+  "version": 2,
+  "worker_id": "pg03_c8e1",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T11:41:20Z",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "upgrade_summary": "Nâng cấp PG07 (Mô hình 3D Ruộng lúa & kho thóc L1-L3) từ bản v1 Low-Poly flat-shaded Thronefall lên chuẩn Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords): bo cạnh bevel kết hợp smooth normals tách nếp <= 38°, tích hợp Packed PBR Texture Atlas 512x512 (albedo + tangent-space normal + metallicRoughness) cho 8 vật liệu (đất nện cổ, nước kênh Hoàng Giang bóng gương, gỗ lim, rơm tranh, lúa xanh-vàng, ngói đất nung cong hình thuyền, sơn son thếp vàng và đồng thau Đông Sơn ánh kim).",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_rice_farm_l1_l3.glb",
+      "drive_file_id": "1BrJZmTNHghGXQ15k5JDaal1pAUkaFt4Q",
+      "view_url": "https://drive.google.com/file/d/1BrJZmTNHghGXQ15k5JDaal1pAUkaFt4Q/view?usp=drivesdk",
+      "bytes": 712772,
+      "sha256": "1e8d6128c8c5ef913262f39e09a7354afde5e44dceb0cfdd30dc5d4b23b9f8f3"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG07_farm_v2_qa.jpg",
+      "drive_file_id": "1dOzdl0eHUD_ojRIhVQWGS8iPk0bLOuFd",
+      "view_url": "https://drive.google.com/file/d/1dOzdl0eHUD_ojRIhVQWGS8iPk0bLOuFd/view?usp=drivesdk",
+      "bytes": 446708
+    }
+  ],
+  "qa_metrics": {
+    "format": "glTF 2.0 binary (.glb)",
+    "required_nodes": ["Level_1", "Level_2", "Level_3"],
+    "total_triangles": 2042,
+    "level_triangles": {"Level_1": 346, "Level_2": 682, "Level_3": 1014},
+    "level_dimensions_m": {
+      "Level_1": [11.0, 3.54, 9.0],
+      "Level_2": [12.0, 4.701, 10.0],
+      "Level_3": [13.0, 5.857, 11.0]
+    },
+    "vertices": 3429,
+    "draw_calls_total": 3,
+    "draw_calls_per_active_level": 1,
+    "size_kb": 696.07,
+    "pbr_textures": "512x512 Packed PNG Atlas (BaseColor + Normal + MetallicRoughness)",
+    "pivot": [0.0, 0.0, 0.0],
+    "zero_nan_inf": true,
+    "qa_verdict": "PASS"
+  }
+}

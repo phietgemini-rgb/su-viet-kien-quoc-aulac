@@ -1,0 +1,50 @@
+{
+  "job_id": "REFINE_PG11_v2",
+  "base_task_id": "PG11",
+  "title": "Nâng cấp Stylized PBR v2.0 — Doanh trại & trường bắn Cao Lỗ (L1-L3)",
+  "worker_id": "pg08_c4d9",
+  "account": "phiet.gemini@gmail.com",
+  "phase": "PHASE_2_STYLIZED_PBR_UPGRADE",
+  "version": 2,
+  "style_contract_version": "2.0",
+  "status": "ready_for_qa",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_barracks_l1_l3.glb",
+      "drive_file_id": "1zjHwKzP9XA35n-YDkyOHUdRUJU29wHGW",
+      "size_bytes": 471840,
+      "sha256": "5922ad01ffe124978979adaf8a539883a423d0b2166b0361d4441dd414525b0b"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG11_barracks_qa_v2.jpg",
+      "drive_file_id": "1rqsvIyfbj07vCkg6-XtxDLgyniPtiBpI",
+      "size_bytes": 363885,
+      "sha256": "de34ab9442c4cb477efe3085e21524768efc4ca72654b94b4aa03a92b04fe3a9"
+    }
+  ],
+  "qa_metrics": {
+    "total_triangles": 2374,
+    "per_level_triangles": {
+      "Level_1": 478,
+      "Level_2": 712,
+      "Level_3": 1184
+    },
+    "total_vertices": 3818,
+    "draw_calls": 3,
+    "file_size_kb": 460.78,
+    "nan_inf_count": 0,
+    "gltf_version": 2,
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "pivot": [0.0, 0.0, 0.0],
+    "creased_smooth_normals_deg": 38.0,
+    "pbr_atlas_px": 512,
+    "bboxes": {
+      "Level_1": {"min": [-2.725, 0.0, -2.4067], "max": [2.725, 3.71, 2.4067]},
+      "Level_2": {"min": [-3.2525, 0.0, -2.8752], "max": [3.2525, 4.4329, 2.8752]},
+      "Level_3": {"min": [-3.8275, 0.0, -3.2048], "max": [3.8275, 5.7587, 3.2048]}
+    },
+    "qa_verdict": "PASS"
+  },
+  "upgrade_notes": "Bỏ hoàn toàn kiểu khối phẳng gấp giấy (flat-shaded paper-craft) của bản v1, nâng cấp toàn diện lên Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords): mái cong hình thuyền Đông Sơn (1 tầng mái ván gỗ L1, mái ngói đất nung đầu hồi đồng L2, mái 2 tầng chồng diêm gắn tượng Chim Lạc đồng thau L3), kết cấu gỗ lim bo cạnh mềm góc <= 38 độ, bia tập bắn nỏ rơm vòng tâm, giá giáo đồng, bệ thử Nỏ Liên Châu, trống đồng hiệu lệnh và cờ phướn sơn mài đỏ viền vàng đồng. Tích hợp 1 Unified 512x512 Packed PBR Atlas (Albedo + Normal + ORM Metallic) cho toàn bộ 3 cấp (3 draw calls <= 4, 2.374 tris trong ngân sách 400-3.500, 460.8 KB <= 1.5 MB, pivot tâm đáy (0,0,0), 0 NaN/Inf).",
+  "finished_at_utc": "2026-12-17T12:13:45Z"
+}

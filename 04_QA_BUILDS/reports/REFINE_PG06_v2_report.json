@@ -1,0 +1,53 @@
+{
+  "job_id": "REFINE_PG06_v2",
+  "source_task_id": "PG06",
+  "phase": 2,
+  "worker_id": "pg04_f42a",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "AULAC_PG04",
+  "status": "completed_ready_for_qa",
+  "version": 2,
+  "completed_at_utc": "2026-12-17T11:40:05Z",
+  "style_contract_version": "2.0.0",
+  "before_v1_audit": {
+    "source_file": "02_ASSETS_3D/buildings/bld_house_l1_l3.glb",
+    "drive_file_id": "1DyglX8ksBjbpKqnIw2860KYnAP25I-oa",
+    "size_bytes": 520720,
+    "shading": "Flat-shaded low-poly paper-craft v1.0 (pre-v2.0 contract)"
+  },
+  "after_v2_deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_house_l1_l3_v2.glb",
+      "drive_file_id": "1s621nTvMLqJf4H9PXM-4Fci-6MRi25a8",
+      "drive_url": "https://drive.google.com/file/d/1s621nTvMLqJf4H9PXM-4Fci-6MRi25a8/view?usp=drivesdk",
+      "size_bytes": 578800,
+      "sha256": "ba299625f377f9467df4e730c39feed745f4052831a4cc018a5c80a004ed3be9",
+      "metrics": {
+        "triangles_total": 2800,
+        "vertices_total": 5260,
+        "draw_calls_total": 3,
+        "draw_calls_per_active_level": 1,
+        "size_mb": 0.552,
+        "per_level": {
+          "Level_1": {"tris": 488, "verts": 874, "min_y": 0.0, "max_y": 5.26, "dims": [6.24, 5.26, 4.84]},
+          "Level_2": {"tris": 896, "verts": 1700, "min_y": 0.0, "max_y": 6.115, "dims": [7.56, 6.11, 5.56]},
+          "Level_3": {"tris": 1416, "verts": 2686, "min_y": 0.0, "max_y": 6.8298, "dims": [8.48, 6.83, 6.13]}
+        },
+        "packed_pbr_atlas_512px": ["Albedo", "Normal", "ORM", "Emissive"],
+        "crease_angle_deg": 38.0,
+        "pivot_min_y": 0.0,
+        "zero_nan_inf": true
+      }
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG06_house_v2_qa.jpg",
+      "drive_file_id": "1NZow3IlGXILQumCiHkNfprALScYL4FDE",
+      "drive_url": "https://drive.google.com/file/d/1NZow3IlGXILQumCiHkNfprALScYL4FDE/view?usp=drivesdk",
+      "size_bytes": 297716,
+      "dimensions": "1600x1020",
+      "format": "JPEG Q95",
+      "sha256": "c896deee53f5c655f818946ecec8e4fb15237f09f61cd3c8258f2c4ef57617d0"
+    }
+  ],
+  "notes": "Pha 2 nâng cấp toàn diện PG06 Nhà Sàn Dân Âu Lạc (L1-L3) từ bản v1.0 flat-shaded sang chuẩn Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords): giữ nguyên cấu trúc 3 node bld_house_l1_l3_root -> Level_1, Level_2, Level_3; bo cạnh mềm smooth normals <= 38 độ; tích hợp Packed 512x512 PBR Atlas (Albedo, Normal, ORM, Emissive) với 8 vùng vật liệu (đất nện Cổ Loa, vách phên tre đan, cột & sàn gỗ lim, mái lá tranh võng lưng thuyền Ngọc Lũ, ngói đất nung cong hình thuyền & viền sơn son thếp vàng, đồng thau Đông Sơn ánh kim cho đầu Chim Lạc/trống đồng nhỏ, chum vại gốm dưới gầm sàn và đèn đuốc phát sáng ban đêm). Đạt 100% kiểm định QA: 2.800 tris (400-3.500), 1 draw call/cấp độ (3 tổng <= 4), 0,552 MB (<= 1,5 MB), pivot min_y = 0,0000m cả 3 cấp, 0 NaN/Inf."
+}

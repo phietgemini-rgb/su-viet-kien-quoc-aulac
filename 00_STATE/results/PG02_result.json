@@ -1,0 +1,29 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "PG02",
+  "worker_id": "pg01_c9e4",
+  "account": "phiet.gemini@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "deliverables": [
+    {
+      "path": "01_DATA_REFS/specs/buildings_catalog.json",
+      "drive_file_id": "1sChNm0VWzDhae_ukmQ3c5Sx69HUpV3ex",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "mime_type": "application/json",
+      "size_bytes": 75527,
+      "sha256": "080eebc97990e15a28198f33174eb8d731c8ccf617281db866776a8907f3c9fa"
+    }
+  ],
+  "qa_checks": {
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "zero_truncation_tokens": true,
+    "core_buildings_l1_l3": 10,
+    "companion_fortifications_l1_l3": 6,
+    "synchronized_with_pg01": true
+  },
+  "notes": "Chuyển tiếp tự động Zero-Overlap từ PG01 (worker pg01_a7f3 đã khóa và hoàn tất) sang hoàn thành 100% PG02: Danh mục 10 công trình Âu Lạc 3 cấp L1-L3 kèm 6 công trình phòng thủ/hạ tầng phụ trợ (ánh xạ đủ 16 tài sản 3D PG05..PG20), đồng bộ 100% chi phí, sản lượng, HP, giáp, tầm bắn với PG01 (aulac_lore_balance.json) và bảng màu Đông Sơn - Cổ Loa trong ASSET_STYLE_CONTRACT.json.",
+  "finished_at_utc": "2026-12-17T03:43:00Z"
+}

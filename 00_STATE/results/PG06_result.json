@@ -1,0 +1,48 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "PG06",
+  "worker_id": "pg06_751d",
+  "account": "phiet.gemini@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_house_l1_l3.glb",
+      "drive_file_id": "1DyglX8ksBjbpKqnIw2860KYnAP25I-oa",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 520720,
+      "sha256": "b583b1a5e7f2156a34f8feb20234331c7564bd1a110127efdc5366ce4afbbdaa"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG06_house_qa.jpg",
+      "drive_file_id": "1AtY2wKyZzb5RwKsWn2cQbQ0K4JpiS7t7",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "size_bytes": 529946,
+      "sha256": "e17fbcfbcdc0ff753ec3bea5fc7603c5af1ebf0ec39d827c44a179de56b103bf"
+    }
+  ],
+  "qa_checks": {
+    "utf8_clean": true,
+    "glb_magic_v2": true,
+    "zero_nan_inf": true,
+    "zero_degenerate_tris": true,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "triangles_by_level": {
+      "Level_1": 781,
+      "Level_2": 1132,
+      "Level_3": 1531
+    },
+    "total_triangles": 3444,
+    "total_draw_calls": 3,
+    "qa_jpeg_max_dim_px": 1600
+  },
+  "notes": "Hoàn thành 100% mô hình 3D Nhà sàn dân Âu Lạc 3 cấp (bld_house_l1_l3.glb: Level_1 781 tris, Level_2 1132 tris, Level_3 1531 tris; tổng 3444 tris <= 3500, 3 draw calls <= 4, 508.5 KB <= 1.5 MB, pivot tâm đáy chính xác [0.0, 0.0, 0.0], 0 NaN/Inf) phong cách Low-Poly sắc nét kiểu Thronefall với kiến trúc mái lá tranh cong hình thuyền đặc trưng trên trống đồng Ngọc Lũ, vách nghiêng thượng thách hạ thu, cầu thang gỗ khắc bậc, cối chày giã gạo, chum gốm, khau cút/Chim Lạc và trống đồng Đông Sơn trên hiên L3, kèm ảnh kiểm định đa góc PG06_house_qa.jpg (1600x1160 JPEG Q95).",
+  "finished_at_utc": "2026-12-17T03:45:25Z"
+}

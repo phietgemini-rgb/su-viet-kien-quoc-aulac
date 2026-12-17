@@ -1,0 +1,56 @@
+{
+  "task_id": "PG21",
+  "title": "Mô hình 3D Lũy tre làng 3 biến thể",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg10_7e2c",
+  "account": "phiet.gemini@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 1,
+  "style_contract_version": "2.0.0",
+  "style_profile": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords inspired)",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/environment/env_bamboo_groves.glb",
+      "drive_file_id": "1mnvpMQ3vJ7Oa78QMU6USJuLLFDmdx985",
+      "view_url": "https://drive.google.com/file/d/1mnvpMQ3vJ7Oa78QMU6USJuLLFDmdx985/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 606064,
+      "sha256": "dfeb691c7c77d13d028ef8eb18a0d809343c4091e88cf06c5b02a29adff150c7"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG21_bamboo_qa.jpg",
+      "drive_file_id": "1JoUvP7XoNAKo2MP1w3lVUHvF57FejWwS",
+      "view_url": "https://drive.google.com/file/d/1JoUvP7XoNAKo2MP1w3lVUHvF57FejWwS/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "size_bytes": 552281,
+      "sha256": "e7dd6d62f3baf549f26094ab118a9242e15e987b789d8c72e46f6fe6f28e7b60"
+    }
+  ],
+  "qa_checks": {
+    "gltf_version": "2.0",
+    "binary_magic_valid": true,
+    "axis_convention": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "min_y": 0.0,
+    "nan_inf_count": 0,
+    "total_triangles": 1421,
+    "poly_budget_range": "150..1500",
+    "variant_triangles": {
+      "Bamboo_Small": 359,
+      "Bamboo_Dense": 541,
+      "Bamboo_Border": 521
+    },
+    "child_nodes": ["Bamboo_Small", "Bamboo_Dense", "Bamboo_Border"],
+    "draw_calls": 3,
+    "pbr_textures_embedded": [
+      "tex_bamboo_albedo (512x512 PNG sRGB)",
+      "tex_bamboo_normal (512x512 PNG Tangent-Space)",
+      "tex_bamboo_orm (512x512 PNG AO/Roughness/Metallic)"
+    ],
+    "smooth_normals_and_vec4_tangents": true,
+    "no_flat_papercraft_shading": true,
+    "qa_contact_sheet_jpg_q95": "1600x1040 JPEG Q95"
+  },
+  "notes": "Hoàn tất 100% PG21 theo chuẩn ASSET_STYLE_CONTRACT.json v2.0.0 Stylized PBR (Age of Empires IV / Manor Lords). Gồm 3 node độc lập sẵn sàng cho InstancedMesh: Bamboo_Small (359 tris, H=4.13m, cụm tre sân làng + măng tre), Bamboo_Dense (541 tris, H=5.68m, bụi tre rậm nhiều tầng tán rủ), Bamboo_Border (521 tris, H=5.03m, lũy tre phòng thủ viền làng có bờ đất đắp, thanh giằng tre buộc dây mây và 3 chông tre vát hướng +Z). Đã nhúng trọn bộ PBR 512x512 Albedo/Normal/ORM, tổng 1.421 tris, 3 draw calls, 591.9 KB, 0 NaN/Inf, kèm ảnh kiểm định đa góc PG21_bamboo_qa.jpg.",
+  "finished_at_utc": "2026-12-17T06:11:00Z"
+}

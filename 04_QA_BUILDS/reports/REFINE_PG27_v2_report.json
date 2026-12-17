@@ -1,0 +1,58 @@
+{
+  "job_id": "REFINE_PG27_v2",
+  "source_task_id": "PG27",
+  "phase": "PHASE_2_STYLIZED_PBR_V2",
+  "version": 2,
+  "worker_id": "pg12_9f3b",
+  "account": "phiet.gemini@gmail.com",
+  "art_style_version": "2.0_stylized_pbr",
+  "status": "completed_ready_for_qa",
+  "finished_at_utc": "2026-12-17T13:36:30Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/environment/env_coloa_heightmap.glb",
+      "drive_file_id": "1r1kyx9CUGQuXJRNiYkBiwNtHR7npuzpq",
+      "size_bytes": 891628,
+      "sha256": "a8aaa27877b12c8f992f87b5ab9aba101293412b102673b2e78c51ca168c6d77"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG27_terrain_qa_v2.jpg",
+      "drive_file_id": "14zXhRr5MVp66FaWsyuTr1JPaIFFsdvZM",
+      "size_bytes": 421833,
+      "sha256": "5a91492b2b7cefc3f051bda68f81a9d68b7235564c137ba1d7954dc1979a450a"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "magic_header_valid": true,
+    "nodes": [
+      "Env_CoLoa_Heightmap_Root",
+      "Terrain_CoLoa_3Rings",
+      "Water_HoangGiang_Moats"
+    ],
+    "triangles_total": 1378,
+    "triangles_breakdown": {
+      "Terrain_CoLoa_3Rings": 1250,
+      "Water_HoangGiang_Moats": 128
+    },
+    "vertices_total": 757,
+    "draw_calls": 2,
+    "poly_budget_pass": true,
+    "size_budget_pass": true,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "bbox_min_m": [-120.0, 0.0, -120.0],
+    "bbox_max_m": [120.0, 8.0, 120.0],
+    "nan_inf_count": 0,
+    "pbr_textures": {
+      "terrain_albedo_512": "PNG 512x512 (Co Loa rammed earth strata, Red River delta rice terraces, royal roads, alluvial banks)",
+      "terrain_normal_512": "PNG 512x512 lossless tangent-space normal map",
+      "terrain_orm_512": "PNG 512x512 AO/Roughness/Metallic",
+      "water_albedo_256": "PNG 256x256 Hoang Giang teal-jade water & current ripples",
+      "water_normal_256": "PNG 256x256 lossless wave normal map",
+      "water_orm_256": "PNG 256x256 low-roughness glossy water PBR"
+    },
+    "smooth_normals": true,
+    "qa_contact_sheet_jpeg_q95": "1600x1080 JPEG Q95"
+  },
+  "upgrade_summary": "Nâng cấp toàn diện địa hình 3D 240x240m 3 vòng thành Cổ Loa PG27 từ bản flat-shaded v1 (198 KB, không texture PBR) lên chuẩn Stylized PBR v2.0 (Age of Empires IV / Manor Lords Painterly Realism theo ASSET_STYLE_CONTRACT.json v2.0). Tích hợp smooth normals mượt mà, 6 bản đồ PBR nhúng (Terrain 512px + Water 256px Albedo/Normal/ORM), giữ nguyên 100% tên node (Terrain_CoLoa_3Rings, Water_HoangGiang_Moats), kích thước chuẩn 240x240x8m, pivot tâm đáy (0,0,0), 1.378 tris (<= 1.500), 2 draw calls (<= 3), 870,7 KB (<= 1,0 MB) và 0 NaN/Inf."
+}

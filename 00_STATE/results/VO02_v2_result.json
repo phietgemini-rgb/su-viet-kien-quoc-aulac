@@ -1,0 +1,67 @@
+{
+  "task_id": "REFINE_VO02_v2",
+  "base_task_id": "VO02",
+  "title": "Nâng cấp Pha 2 Stylized PBR v2.0.0 — Danh tướng Cao Lỗ (Tướng chế nỏ)",
+  "lane": "ASSET_UNIT_AULAC",
+  "worker_id": "vo02p2_7a3f",
+  "schedule_name": "AULAC_VO02",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "submitted_at_utc": "2026-12-17T12:38:15Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_hero_cao_lo.glb",
+      "file_name": "char_hero_cao_lo.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1z0uWs_7HJUn_p4s2ROYQzHcLBSMugpB6",
+      "view_url": "https://drive.google.com/file/d/1z0uWs_7HJUn_p4s2ROYQzHcLBSMugpB6/view?usp=drivesdk",
+      "bytes": 315172,
+      "size_kb": 307.79,
+      "sha256": "789d8afc00cc40dcef66fcacda4185b53ce32dbaf201d0306d80144d716e04c4"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO02_caolo_qa.jpg",
+      "file_name": "VO02_caolo_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1gabiu07u5_1kcEXaBdY1tRrwvCQsX6Mt",
+      "view_url": "https://drive.google.com/file/d/1gabiu07u5_1kcEXaBdY1tRrwvCQsX6Mt/view?usp=drivesdk",
+      "bytes": 272394,
+      "resolution": "1600x1060",
+      "jpeg_quality": 95,
+      "sha256": "fb45622d8563b308832b4268f5f629e181f7ae5a68b35af3b29e0f34a86b541e"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": 2,
+    "magic_valid": true,
+    "triangles": 1074,
+    "triangle_budget": "250..1200",
+    "vertices": 3222,
+    "draw_calls": 3,
+    "draw_call_budget": "<= 3",
+    "size_kb": 307.79,
+    "size_budget_kb": 614.4,
+    "nan_or_inf_count": 0,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.6236, 0.0, -0.3487],
+    "bounds_max": [0.5829, 2.0199, 0.9865],
+    "dimensions_m": {
+      "width": 1.206,
+      "height": 2.02,
+      "length": 1.335
+    },
+    "pbr_textures": "9x 192x192 PNG (Albedo, Normal, ORM x 3 materials: Mat_CaoLo_BronzeLeather_Armor, Mat_DaiNo_Ironwood_Bronze, Mat_BanDo_CoLoa_Scroll)",
+    "normal_crease_angle_deg": 38,
+    "scene_nodes": [
+      "char_hero_cao_lo",
+      "Body_BronzeLeather_Armor",
+      "Weapon_DaiNo_LienChau",
+      "Prop_BanDo_CoLoa"
+    ]
+  },
+  "notes": "Pha 2 nâng cấp toàn diện VO02 (char_hero_cao_lo.glb) lên chuẩn Stylized PBR Painterly Realism v2.0.0: nhúng 9 bản đồ PBR 192x192 PNG (Albedo/Normal/ORM) cho 3 vật liệu, làm mượt pháp tuyến theo góc nếp <= 38 độ, tái điêu khắc hình khối thân giáp 8 cạnh mượt với hộ tâm phiến Đông Sơn đúc nổi mặt trời + patina, giáp da thuộc khâu chỉ đinh tán đồng, áo choàng đỏ sơn son viền vàng, ống tên đồng sau lưng, Đại Nỏ Liên Châu gỗ thiết mộc - cánh cung đồng - lẫy vàng Kim Quy - 3 mũi tên Cổ Loa ba cạnh, và cuộn bản đồ 3 vòng thành xoắn ốc Cổ Loa kèm sông Hoàng Giang in nổi PBR. Đã kiểm tra trực quan 4 góc + 9 bản đồ PBR qua VO02_caolo_qa.jpg và đạt 100% ngân sách kỹ thuật."
+}
