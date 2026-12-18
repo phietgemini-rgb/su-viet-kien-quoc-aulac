@@ -1,0 +1,67 @@
+{
+  "task_id": "VO13",
+  "phase": "phase_6_release_candidate_v6",
+  "schema_version": "6.0.0",
+  "release_tier": "rc-steam-1.0",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo13_v6_5d1c",
+  "lock_file_id": "1ab2KIl7mm5nkQ8yvJxZwvWZC7FXk0Zn9",
+  "completed_at_utc": "2026-12-17T18:47:25Z",
+  "proposed_status": "ready_for_qa",
+  "title": "Mô hình 3D Bộ binh giáo quân Tần/Triệu (Release Candidate v6.0.0 / rc-steam-1.0)",
+  "workstream": "ASSET_UNIT_ENEMY",
+  "deliverables": {
+    "glb": {
+      "file_name": "enemy_qin_infantry.glb",
+      "drive_file_id": "1SVkFQL3-wIlZvhTVS8beitbTP2fB0nlW",
+      "drive_url": "https://drive.google.com/file/d/1SVkFQL3-wIlZvhTVS8beitbTP2fB0nlW/view?usp=drivesdk",
+      "folder_id": "1jX0SnJSgQJTvTMYsOemsngJ6Leov96jj",
+      "bytes": 533316,
+      "size_kb": 520.82,
+      "sha256": "b79f3b3d29594ea4d9655b9b63452bef60da8fa193721aff0019ae6fa08ca015"
+    },
+    "qa_contact_sheet": {
+      "file_name": "VO13_qin_infantry_qa.jpg",
+      "drive_file_id": "1wNA88kHTa3Y_5pB5c-GCMh2IWSF9Z8FE",
+      "drive_url": "https://drive.google.com/file/d/1wNA88kHTa3Y_5pB5c-GCMh2IWSF9Z8FE/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1180",
+      "format": "JPEG_Q95",
+      "bytes": 496840,
+      "size_kb": 485.2,
+      "sha256": "d1022d01a7d9be55fd67ab54b09364e1acbde1659752676ffcce2855dc57d48a"
+    }
+  },
+  "metrics": {
+    "triangles": 1184,
+    "vertices_indexed": 1923,
+    "indexed_primitives": 3,
+    "unindexed_primitives": 0,
+    "draw_calls": 3,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "max_normal_unit_error": 8.25e-08,
+    "max_tangent_dot_normal": 3.52e-08,
+    "packed_textures_total": 10,
+    "texture_breakdown": "4x 512x512 HD (3x Albedo JPEG Q91 + 1x Steel-Glint Emissive PNG) + 6x 256x256 Lossless PNG (3x Normal + 3x ORM)",
+    "emissive_factor": [0.18, 0.16, 0.21],
+    "socket_count": 10,
+    "dual_gltf_asset_extras": true,
+    "steam_deck_60fps_ready": true,
+    "bounds_min": [-0.42188, 0.0, -0.34094],
+    "bounds_max": [0.53476, 2.01218, 0.58104],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "v6_upgrades": [
+    "Added sculpted beveled dark-iron kneepads (hộ tất) on L_knee & R_knee (+24 tris) and iron neck gorget collar rim (hộ hạng, +24 tris) for crisp RC silhouette (1,184 tris <= 1,200 limit).",
+    "Embedded dual Release Candidate v6.0.0 metadata on both top-level gltf.extras and asset.extras (plus root node) with schema_version 6.0.0, phase_6_release_candidate_v6, release_tier rc-steam-1.0, steam_deck_60fps_ready: true, and VO12/VO22/VO26..VO29 cross-module hooks.",
+    "Preserved 4x 512px HD Albedo/Emissive + 6x 256px Lossless PNG Normal/ORM (10 maps), double-pass Gram-Schmidt TANGENT VEC4 (|T.N| <= 3.52e-08), 3/3 indexed UINT16 primitives, and 10 precision Socket_* anchors within 520.82 KB (<= 600 KB)."
+  ],
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v6.0.0 (1QVbSTGcV1Agd3MOxcCwjWrPiN-NnCuMW)",
+    "command_flags": "--tasks VO13 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all --no-write",
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1",
+    "visual_inspection_passed": true
+  }
+}

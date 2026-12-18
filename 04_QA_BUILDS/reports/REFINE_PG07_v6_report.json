@@ -1,0 +1,85 @@
+{
+  "report_id": "REFINE_PG07_v6",
+  "task_id": "PG07",
+  "phase": "phase_2_stylized_pbr_v6",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg07_e8a4",
+  "owner_slot": "PG07",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG07",
+  "status": "completed_qa_verified",
+  "version": 6,
+  "completed_at_utc": "2026-12-17T18:47:50Z",
+  "asset_title": "Mô hình 3D Ruộng lúa & kho thóc Cổ Loa (L1–L3) — Stylized PBR Painterly Realism v6.0",
+  "lane": "ASSET_BUILDING",
+  "outputs": {
+    "glb": {
+      "filename": "bld_rice_farm_l1_l3_v6.glb",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_file_id": "1S47n8Zwk3T6PNpOGqJ7FtwxEGVVYmQ_m",
+      "view_url": "https://drive.google.com/file/d/1S47n8Zwk3T6PNpOGqJ7FtwxEGVVYmQ_m/view?usp=drivesdk",
+      "size_bytes": 1165044,
+      "sha256": "e5bcc7504df19538b4505c251349924a80815cc88db2b81682fdaa1c72affb60"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG07_farm_v6_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1JgUpYOyiG2jBFE_27owmC9SOccpga6SX",
+      "view_url": "https://drive.google.com/file/d/1JgUpYOyiG2jBFE_27owmC9SOccpga6SX/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "size_bytes": 498996,
+      "sha256": "6b47ce33ece2f778ec509442de8ebc8a2c6146b7a59698ef428383c114ffcb42"
+    }
+  },
+  "metrics": {
+    "format": "glTF 2.0 binary (.glb)",
+    "coordinate_system": "+Y up / +Z forward, 1 unit = 1m",
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "triangles_total": 1968,
+    "triangles_budget": "400..3500",
+    "vertices_total": 5250,
+    "materials_count": 4,
+    "draw_calls_per_level_max": 4,
+    "embedded_textures_count": 13,
+    "texture_resolution_px": 512,
+    "hierarchy": "bld_rice_farm_l1_l3_Root -> [Level_1, Level_2, Level_3]",
+    "levels": {
+      "Level_1": {
+        "tris": 400,
+        "verts": 1046,
+        "draw_calls": 4,
+        "bbox_min": [-2.7, 0.0, -2.65],
+        "bbox_max": [2.7, 3.17, 2.6],
+        "dimensions_m": [5.4, 3.17, 5.25]
+      },
+      "Level_2": {
+        "tris": 596,
+        "verts": 1568,
+        "draw_calls": 4,
+        "bbox_min": [-2.807, 0.0, -2.874],
+        "bbox_max": [2.7, 4.62, 2.6],
+        "dimensions_m": [5.507, 4.62, 5.474]
+      },
+      "Level_3": {
+        "tris": 972,
+        "verts": 2636,
+        "draw_calls": 4,
+        "bbox_min": [-3.066, 0.0, -2.968],
+        "bbox_max": [2.7, 5.918, 2.6],
+        "dimensions_m": [5.766, 5.918, 5.568]
+      }
+    }
+  },
+  "v5_to_v6_upgrades": {
+    "baseline_v5_report_id": "1863MJLuDVAEASq-XQ_7dwMY2i1ppbF5f",
+    "baseline_v5_glb_id": "1RngsYe-lGV057Tv38n8m-J2VHhUNqY6j",
+    "key_improvements": [
+      "Tối ưu hình học sắc nét và gọn hơn 24,4% tam giác (2.602 -> 1.968 tris) trong khi bổ sung thêm guồng nước thủy lợi gỗ lim ven mương, cửa đồng họa tiết mặt trời Đông Sơn và cặp tượng Chim Lạc vươn cao trên bờ nóc đồng ở L3.",
+      "Tái cấu trúc 4 bộ vật liệu Stylized PBR 512x512 độc lập (13 bản đồ nhúng): Mat_BundEarthWater (đá ong/đất nện + nước mương roughness thấp), Mat_RiceCropThatch (mạ non, lúa chín vàng, mái tranh đan lớp), Mat_IronwoodTerracotta (gỗ lim & ngói đất nung cong hình thuyền), Mat_DongSonBronzeGlow (đồng Đông Sơn & đèn lồng/áp mái Emissive đêm).",
+      "Kiểm chứng trực quan 6 góc PG07_farm_v6_qa.jpg (1600x1080 JPEG Q95) cho thấy lộ trình tiến hóa L1 -> L2 -> L3 mạch lạc, mặt mái ngói bắt sáng đều đúng pháp tuyến và ánh sáng Night Siege ấm áp."
+    ]
+  },
+  "qa_verdict": "PASS"
+}

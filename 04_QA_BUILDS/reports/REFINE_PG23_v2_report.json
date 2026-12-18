@@ -1,0 +1,58 @@
+{
+  "task_id": "REFINE_PG23_v2",
+  "base_task_id": "PG23",
+  "title": "Nâng cấp Stylized PBR v2.0 — Đá ghềnh & kè bờ sông Hoàng Giang",
+  "worker_id": "pg14_9f4b",
+  "account": "phiet.gemini@gmail.com",
+  "phase": "PHASE_2_STYLIZED_PBR_V2",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1",
+  "qa_verdict": "PASS",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/environment/env_river_rocks_cliffs.glb",
+      "drive_file_id": "1F8hTB0p4sUfqOsLVMuKkn_gj477b3xi_",
+      "size_bytes": 411872,
+      "file_size_kb": 402.22,
+      "sha256": "0c03995b5637ff8bdae095a2ff4c379f1041d72f628d95769e90d1f117d8e746"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG23_rocks_v2_qa.jpg",
+      "drive_file_id": "1kbkJXSVjUL5hhhzgAoywbOtFiKx-gfwY",
+      "size_bytes": 407029,
+      "sha256": "21fa0c2b3be80c5f92cbf1a81a75574ccb5f64f9ff886b1adf463d5a931cc660"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": 2,
+    "triangles": 1454,
+    "triangles_budget": [150, 1500],
+    "vertices": 2015,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "file_size_kb": 402.22,
+    "max_file_size_kb": 1024.0,
+    "nan_inf_count": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-3.2267, 0.0, -2.128],
+    "bbox_max": [3.2267, 3.0063, 2.128],
+    "nodes": [
+      "Rocks_Cliffs_And_Riprap",
+      "Riverbank_Rammed_Earth",
+      "Embankment_Ironwood_Bamboo"
+    ],
+    "creased_smooth_normals_deg": 38.0,
+    "packed_pbr_textures": 9,
+    "pbr_textures_resolution": {
+      "albedo_px": 512,
+      "normal_px": 384,
+      "orm_px": 384
+    }
+  },
+  "upgrade_highlights": [
+    "Nâng cấp hình khối vách đá vôi Hoàng Giang bậc thang phủ rêu, cụm đá tảng bờ sông và tường kè đá hộc 2 tầng bo cạnh mềm (smooth-creased <= 38 độ), loại bỏ hoàn toàn kiểu khối phẳng gấp giấy.",
+    "Tái tạo 3 bộ vật liệu Stylized PBR đóng gói (Albedo 512px, Normal 384px, ORM 384px): đá vôi rêu ẩm mép nước Hoàng Giang, bờ đất nện Cổ Loa nhiều lớp và bộ 6 cọc gỗ lim + 3 thanh giằng tre + đai buộc đồng Đông Sơn ánh kim.",
+    "Giữ nguyên 100% tên 3 node gốc (Rocks_Cliffs_And_Riprap, Riverbank_Rammed_Earth, Embankment_Ironwood_Bamboo), tâm pivot đáy (0,0,0), 1.454 tris (đạt chuẩn 150-1500), 3/3 draw calls, 402,22 KB (<=1.024 KB), 0 NaN/Inf."
+  ],
+  "finished_at_utc": "2026-12-17T14:42:30Z"
+}

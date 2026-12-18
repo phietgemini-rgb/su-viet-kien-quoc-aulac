@@ -1,0 +1,80 @@
+{
+  "schema_version": "5.0.0",
+  "phase": "phase_5_gold_master_v5",
+  "version": "5.0.0",
+  "task_id": "VO18",
+  "title": "Mô hình 3D Tháp công thành gỗ (Gold Master v5.0.0)",
+  "lane": "ASSET_UNIT_ENEMY",
+  "owner_email": "phiet.veo01@gmail.com",
+  "worker_id": "vo21_v5_8b4e",
+  "scheduled_action": "AULAC_VO21",
+  "lock_file_id": "1ggYs_QfrhorLaJ_x7SuTrDmd97pdBiE-",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T18:08:35Z",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_siege_tower.glb",
+      "drive_file_id": "1StScScSXK3_2StwQydq0hrFcibpgWYdZ",
+      "view_url": "https://drive.google.com/file/d/1StScScSXK3_2StwQydq0hrFcibpgWYdZ/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 392600,
+      "size_kb": 383.4,
+      "sha256": "7a6195864d47cc20f9b11eb58181b744fa4da2ef7e637792f929cfa48e995905"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO18_qin_tower_qa.jpg",
+      "drive_file_id": "10nH9BrRip5KA-TZ6HUGWY0s5MqexduHF",
+      "view_url": "https://drive.google.com/file/d/10nH9BrRip5KA-TZ6HUGWY0s5MqexduHF/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1200",
+      "quality": 95,
+      "size_bytes": 369281,
+      "size_kb": 360.63,
+      "sha256": "c20067f54844e103810489681635cd85dc2238bead4581616fde35e89d757ddc"
+    }
+  ],
+  "metrics": {
+    "triangles": 1026,
+    "triangle_budget": "250..1200",
+    "vertices_indexed": 1972,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "size_budget_kb": 600,
+    "crease_angle_deg": 36.0,
+    "max_normal_unit_error": 1e-07,
+    "max_tangent_dot_normal": 0.0,
+    "nan_inf_count": 0,
+    "axes": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-1.61, 0.0, -2.69],
+    "bounds_max": [1.61, 7.82, 2.69],
+    "embedded_pbr_maps": 10,
+    "pbr_map_tier": "4x 512x512 HD (3 Albedo JPEG Q91 + 1 Brazier Emissive PNG lossless) + 6x 256x256 PNG lossless (3 Normal re-normalized + 3 ORM)",
+    "socket_count": 10,
+    "sockets": [
+      "Socket_Bridge_Pivot",
+      "Socket_Bridge_Landing",
+      "Socket_Wheel_FL",
+      "Socket_Wheel_FR",
+      "Socket_Deck_Archer_L",
+      "Socket_Deck_Archer_R",
+      "Socket_Brazier_Top",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ]
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v4.0.0",
+    "auditor_drive_file_id": "1KWRcvQHvxDtKWv15YJ1-B2FnJ4pUBYk_",
+    "flags": "--tasks VO18 --strict-pbr --strict-v3 --strict-v4 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1"
+  },
+  "upgrades_over_v4": [
+    "Nâng cấp 4 bản đồ PBR trọng yếu (tex_wood_albedo, tex_iron_albedo, tex_banner_albedo JPEG Q91 và tex_iron_emissive PNG lossless) lên 512x512px HD có tăng cường vân gỗ, vết rèn sắt và thớ vải, đồng thời tái chuẩn hóa đơn vị 6 bản đồ Normal & ORM 256x256px PNG lossless trong tổng dung lượng 383.40 KB (<= 600 KB).",
+    "Tái trực chuẩn Gram-Schmidt TANGENT VEC4 (max |T.N| = 0.0 < 1e-4) và pháp tuyến đơn vị (sai số <= 1e-7, 0 NaN/Inf) trên toàn bộ 1.972 đỉnh hàn.",
+    "Mở rộng từ 8 lên 10 điểm neo Socket_* (bổ sung Socket_Unit_Audio và Socket_Unit_Ground) cùng metadata gltf.extras Gold Master v5.0.0 liên thông VO22..VO29.",
+    "Xuất mới bảng kiểm định QA 1600x1200 JPEG Q95 gồm 6 góc nhìn PBR (có chế độ Night Siege Emissive), lớp phủ 10 Socket_* và dải 10 bản đồ PBR kèm nhãn độ phân giải 512 HD / 256 PNG."
+  ]
+}

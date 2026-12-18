@@ -1,0 +1,83 @@
+{
+  "job_id": "REFINE_PG07_v11",
+  "base_task_id": "PG07",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "owner_slot": "AULAC_PG07",
+  "worker_id": "pg07_e5d4",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "version": "v11.0",
+  "status": "PASSED",
+  "completed_at_utc": "2026-12-17T23:44:00Z",
+  "asset_name": "Mô hình 3D Ruộng lúa & kho thóc Cổ Loa L1–L3 (Stylized PBR Painterly Realism v11.0)",
+  "hierarchy": {
+    "root": "bld_rice_farm_l1_l3_Root",
+    "levels": ["Level_1", "Level_2", "Level_3"]
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_rice_farm_l1_l3_v11.glb",
+      "drive_file_id": "1OmzgOmnTwUy9xiHx1gSFmQc1I7YAetX7",
+      "view_url": "https://drive.google.com/file/d/1OmzgOmnTwUy9xiHx1gSFmQc1I7YAetX7/view?usp=drivesdk",
+      "size_bytes": 654884,
+      "sha256": "d172b9af094a2a3b6ea614d6ad72953705ebcfbbd8c2f77c758054bcfee6e61e"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG07_farm_v11_qa.jpg",
+      "drive_file_id": "1cZExBNBzgxN9RzxrDKr23gJHt6DG3rYl",
+      "view_url": "https://drive.google.com/file/d/1cZExBNBzgxN9RzxrDKr23gJHt6DG3rYl/view?usp=drivesdk",
+      "size_bytes": 572224,
+      "sha256": "d0ad272b10a2b8d249e6216defc9d7dc50d174123bccb183917899325c5dba5f",
+      "visual_qa_verified": true
+    }
+  },
+  "previous_baseline": {
+    "job_id": "REFINE_PG07_v10",
+    "glb_file_id": "1SOn8D18ix3NAzc42MxDsBzY0FIFHh-pg",
+    "glb_view_url": "https://drive.google.com/file/d/1SOn8D18ix3NAzc42MxDsBzY0FIFHh-pg/view?usp=drivesdk",
+    "report_file_id": "1go2yhzdpUZU1jRPg9UoDVQ7Px2D5RvFL",
+    "size_bytes": 1466696,
+    "total_tris": 3494
+  },
+  "metrics": {
+    "total_tris": 2860,
+    "total_verts": 8580,
+    "materials": 4,
+    "embedded_textures": 13,
+    "texture_resolution": "512x512",
+    "max_draw_calls_per_level": 4,
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "budget_checks": {
+      "tris_400_to_3500": true,
+      "draw_calls_lte_4_per_level": true,
+      "glb_size_lte_1_5mb": true,
+      "textures_lte_512px": true
+    },
+    "per_level": {
+      "Level_1": {
+        "tris": 482,
+        "verts": 1446,
+        "draw_calls": 4,
+        "dimensions_m": [5.6, 3.176, 5.52]
+      },
+      "Level_2": {
+        "tris": 788,
+        "verts": 2364,
+        "draw_calls": 4,
+        "dimensions_m": [5.6, 4.512, 5.75]
+      },
+      "Level_3": {
+        "tris": 1590,
+        "verts": 4770,
+        "draw_calls": 4,
+        "dimensions_m": [5.66, 6.26, 5.9]
+      }
+    }
+  },
+  "v11_upgrades": [
+    "Remaster toàn bộ 4 bộ vật liệu Stylized PBR v11.0 (512x512, 13 bản đồ nhúng gồm Albedo/Normal/ORM + Emissive): bờ đá ong rêu phong, mặt nước mương xanh ngọc phản chiếu (roughness 0.13), ngói âm dương đất nung Normal Map sắc nét (strength 4.6), đồng Đông Sơn ánh kim patinated (metallic 0.84) và đèn lồng/đuốc đêm Night Siege Emissive.",
+    "Bổ sung chóp sen đồng Đông Sơn thuôn 4 tam giác (đỉnh y=6.26m) vương miện trên quả cầu mái chính tầng 3.",
+    "Lược bỏ toàn bộ mặt đáy bị che khuất (backface/bottom-face culling) giúp giảm hơn 55% dung lượng GLB (từ 1,466,696 B xuống 654,884 B) và tối ưu từ 3,494 xuống 2,860 tam giác mà vẫn giữ nguyên 100% chi tiết kiến trúc, thủy lợi và đạo cụ L1–L3."
+  ]
+}

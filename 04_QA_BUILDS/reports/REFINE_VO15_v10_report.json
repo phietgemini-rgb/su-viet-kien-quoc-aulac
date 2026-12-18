@@ -1,0 +1,80 @@
+{
+  "report_id": "REFINE_VO15_v10_report",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO15",
+  "refine_task_id": "REFINE_VO15_v10",
+  "asset_name": "enemy_qin_archer.glb",
+  "schema_version": "10.0.0",
+  "phase": "phase_10_day_one_master_v10",
+  "release_tier": "rc-steam-1.0-v10",
+  "day_one_master_tier": "day-one-master-v10",
+  "target_platforms": ["SteamDeck_OLED_60FPS", "Desktop_4K_Ready"],
+  "deterministic_seed": 20261219,
+  "worker_id": "vo28_c3e8",
+  "schedule_name": "AULAC_VO28",
+  "account": "phiet.veo01@gmail.com",
+  "generated_utc": "2026-12-17T23:12:10Z",
+  "qa_status": "PASS",
+  "auditor": {
+    "tool": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "version": "VO30 v9.0.0",
+    "auditor_drive_id": "1YFu_nE4Ml1hXpH7RC7zDu2NUDr3N63S9",
+    "flags": ["--tasks", "VO15", "--strict-pbr", "--strict-v3", "--strict-v4", "--strict-v5", "--strict-v6", "--strict-v7", "--strict-v8", "--strict-v9", "--require-all", "--no-write"],
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1 | v7: 1/1 | v8: 1/1 | v9: 1/1"
+  },
+  "v10_day_one_master_upgrades": [
+    "Mở rộng hệ điểm neo từ 14 lên đầy đủ 16 nút Socket_* (20 scene nodes, đồng bộ 16-socket VO12 v10): bổ sung Socket_Foot_R_Step và Socket_Foot_L_Step cho VFX bụi/nước và âm thanh Foley bước chân.",
+    "Nâng cấp 3 bản đồ Albedo 512x512 với lớp vi tương phản OLED/HDR + Cavity-AO cục bộ nén JPEG Q93, giữ nguyên 6 bản đồ Normal/ORM 256px PNG và 1 Emissive 512px PNG trong ngân sách 596,95 KB (<= 600 KB).",
+    "Nhúng metadata 3 tầng chuẩn Pha 10 Day-One Master v10.0.0 (gltf.extras + gltf.asset.extras + root node) gồm rc-steam-1.0-v10, day-one-master-v10, song nền tảng SteamDeck_OLED_60FPS + Desktop_4K_Ready, rig_profile VO12_Humanoid_Qin_Archer_v10_DayOneMaster và tương thích ngược toàn phần v2..v9.",
+    "Đạt PASS 100% trên VO30 v9.0.0 (--strict-pbr --strict-v3..--strict-v9 --require-all): PASS 2/2, 0 WARN, 0 FAIL."
+  ],
+  "metrics": {
+    "file_size_bytes": 611272,
+    "file_size_kb": 596.95,
+    "budget_kb_max": 600.0,
+    "sha256": "df1a2bc6021076f5aa6986b83d217bf1b541bc755b1840e37767b6e7f1547cdd",
+    "triangles": 858,
+    "vertices_indexed": 1458,
+    "draw_calls": 3,
+    "scene_nodes_total": 20,
+    "socket_nodes_count": 16,
+    "socket_nodes": [
+      "Socket_Bow_Grip",
+      "Socket_Bow_Tip_Top",
+      "Socket_Bow_Tip_Bot",
+      "Socket_Arrow_Nock",
+      "Socket_Arrow_Muzzle",
+      "Socket_Quiver_Back",
+      "Socket_Unit_Head",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground",
+      "Socket_Torso_ChestImpact",
+      "Socket_Formation_VolleyAnchor",
+      "Socket_Bow_StringDraw",
+      "Socket_Quiver_FeatherTrail",
+      "Socket_Foot_R_Step",
+      "Socket_Foot_L_Step"
+    ],
+    "embedded_textures": 10,
+    "albedo_jpeg_quality": 93,
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "artifacts": {
+    "glb": {
+      "file_id": "1uZmQ-s5yYzWsf34y_AoKDQJXbQfxncMQ",
+      "url": "https://drive.google.com/file/d/1uZmQ-s5yYzWsf34y_AoKDQJXbQfxncMQ/view?usp=drivesdk",
+      "bytes": 611272,
+      "sha256": "df1a2bc6021076f5aa6986b83d217bf1b541bc755b1840e37767b6e7f1547cdd"
+    },
+    "qa_contact_sheet": {
+      "file_id": "1BDWUb5xHQB16njGCOf4tTr4ZxNgF-9tD",
+      "url": "https://drive.google.com/file/d/1BDWUb5xHQB16njGCOf4tTr4ZxNgF-9tD/view?usp=drivesdk",
+      "resolution": "1600x1200",
+      "bytes": 325508,
+      "sha256": "c7ddf6d8928ebdbb7f2508dcc0eb42b7150b58d61a953737054e2f23a6a186b1"
+    }
+  }
+}

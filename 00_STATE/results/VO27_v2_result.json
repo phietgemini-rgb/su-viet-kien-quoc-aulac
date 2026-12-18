@@ -1,0 +1,78 @@
+{
+  "task_id": "REFINE_VO27_v2",
+  "base_task_id": "VO27",
+  "title": "Nâng cấp Pha 2 Stylized PBR v2.0.0 — Module hiệu ứng hạt 3D VFX (mưa tên, bụi, sóng)",
+  "lane": "UI_CODE_PACKAGING",
+  "worker_id": "vo27_v2_8f3a",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO13",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "completed_at_utc": "2026-12-17T14:26:10Z",
+  "lock_file_id": "1h0oQ8fQJEYcIGwQocTmdmP7Q1ZypQM7L",
+  "deliverables": [
+    {
+      "path": "03_SOURCE_CODE/vfx/code_vfx_particles.js",
+      "file_name": "code_vfx_particles.js",
+      "mime_type": "application/javascript",
+      "drive_file_id": "1THu0Nqw14USUfMlBX0dp_dWM9InmvnYE",
+      "view_url": "https://drive.google.com/file/d/1THu0Nqw14USUfMlBX0dp_dWM9InmvnYE/view?usp=drivesdk",
+      "bytes": 77706,
+      "size_kb": 75.88,
+      "lines": 2247,
+      "sha256": "950bad41edbf201e37aaded857322b75ed55d70848af1e3ae1aedb40339a57a2"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO27_vfx_particles_qa.jpg",
+      "file_name": "VO27_vfx_particles_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1WAcrrAaaGlbDmVjL9or399DuHpT_kjwI",
+      "view_url": "https://drive.google.com/file/d/1WAcrrAaaGlbDmVjL9or399DuHpT_kjwI/view?usp=drivesdk",
+      "bytes": 431345,
+      "size_kb": 421.24,
+      "sha256": "374901e5e6ce6173ceb98f9d4db4a44862584cbfd11d7e5a737f05b2ef19e5d2"
+    }
+  ],
+  "qa_metrics": {
+    "node_syntax_check_pass": true,
+    "vo30_strict_pbr_audit_pass": true,
+    "utf8_clean": true,
+    "zero_truncation_tokens": true,
+    "zero_nan_inf": true,
+    "simulated_frames_60fps": 240,
+    "draw_calls_fixed": 4,
+    "bolt_geometry": {
+      "type": "CoLoa_3Wing_Bronze_Bolt_BufferGeometry",
+      "forward_axis": "+Z",
+      "triangles_per_instance": 181,
+      "smooth_crease_angle_deg": 38
+    },
+    "ring_geometry": {
+      "type": "DongSon_NgocLu_TexturedRingDisc",
+      "up_axis": "+Y",
+      "triangles_per_instance": 72
+    },
+    "embedded_procedural_pbr_textures": {
+      "count": 7,
+      "max_size_px": 256,
+      "maps": [
+        "boltAlbedoMap (256x256 DataTexture RGBA)",
+        "boltNormalMap (256x256 DataTexture RGBA)",
+        "boltRoughnessMap (256x256 DataTexture RGBA)",
+        "boltMetalnessMap (256x256 DataTexture RGBA)",
+        "dongSonRingTexture (256x256 DataTexture RGBA)",
+        "starGlowSpriteTexture (128x128 DataTexture RGBA)",
+        "painterlyCloudSpriteTexture (128x128 DataTexture RGBA)"
+      ]
+    },
+    "qa_contact_sheet": {
+      "format": "JPEG",
+      "quality": 95,
+      "resolution": "1600x1060",
+      "panels": 6,
+      "inline_chat_attached": true
+    }
+  },
+  "notes": "Nâng cấp hoàn tất VO27 (window.SVKQ_VFX_EXT) từ Pha 1 lên chuẩn Stylized PBR Painterly Realism v2.0.0: thay thế hình học trụ đơn giản bằng mô hình 3D Mũi tên đồng Cổ Loa 3 cạnh có khâu đồng vát mượt (góc gãy pháp tuyến <= 38 độ, 181 tris/instance) sử dụng MeshStandardMaterial với 4 bản đồ PBR nội sinh 256x256 (Albedo đồng Đông Sơn - gỗ lim - lông vũ sơn son, Tangent Normal, Roughness, Metalness), bổ sung bản đồ hoa văn Trống Đồng Ngọc Lũ 256x256 cho vòng sóng 3 lớp [E] và sprite đám mây Painterly đa thùy 128x128 cho bụi/khói/bọt nước. Giữ vững Zero-GC SoA và đúng 4 GPU Draw Calls cố định, đạt 100% kiểm thử 240 khung hình 60 FPS (0 NaN/Inf) và bộ kiểm định VO30 --strict-pbr, kèm bảng kiểm định 6 khung VO27_vfx_particles_qa.jpg JPEG Q95."
+}

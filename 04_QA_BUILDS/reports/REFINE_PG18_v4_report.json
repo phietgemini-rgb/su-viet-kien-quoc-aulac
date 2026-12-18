@@ -1,0 +1,57 @@
+{
+  "job_id": "REFINE_PG18_v4",
+  "task_id": "PG18",
+  "version": "v4",
+  "worker_id": "pg12_8a4c",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG12",
+  "completed_at_utc": "2026-12-17T16:39:20Z",
+  "status": "passed",
+  "style_contract": "ASSET_STYLE_CONTRACT_v2.0_Stylized_PBR_Painterly_Realism",
+  "asset": {
+    "path": "02_ASSETS_3D/buildings/bld_bridge_wooden_stone.glb",
+    "drive_file_id": "1GFvRrB_9vuWaGdQ8AWAPxItph_219OXK",
+    "view_url": "https://drive.google.com/file/d/1GFvRrB_9vuWaGdQ8AWAPxItph_219OXK/view?usp=drivesdk",
+    "size_bytes": 756716,
+    "size_kb": 739.0,
+    "sha256": "e7b559398290545dadda02810f5e06da6c1ddad6787ed54dfa6b2d2330b998e6"
+  },
+  "contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/PG18_bridge_qa_v4.jpg",
+    "drive_file_id": "1_xOApsPvDR8LLfjhZZIVQXmsHksB4Trg",
+    "view_url": "https://drive.google.com/file/d/1_xOApsPvDR8LLfjhZZIVQXmsHksB4Trg/view?usp=drivesdk",
+    "size_bytes": 392076,
+    "format": "JPEG_Q95_1560x1020"
+  },
+  "geometry_qa": {
+    "total_triangles": 3254,
+    "budget_max_triangles": 3500,
+    "total_vertices": 9762,
+    "draw_calls": 2,
+    "budget_max_draw_calls": 4,
+    "materials": ["mat_coloa_bridge_pbr", "mat_coloa_bridge_emissive"],
+    "nodes": ["Bridge_Wooden", "Bridge_Stone"],
+    "variant_triangles": {
+      "Bridge_Wooden": 1790,
+      "Bridge_Stone": 1464
+    },
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-8.3975, 0.0, -7.07],
+    "bbox_max": [8.3975, 4.7766, 7.07],
+    "span_meters": "14m x 6m each variant",
+    "crease_smooth_normals_deg": 38.0,
+    "watertight_outward_normals": true,
+    "zero_uv_atlas_bleed": true,
+    "nan_inf_count": 0
+  },
+  "pbr_textures": {
+    "resolution": "512x512",
+    "maps": ["Albedo (256c MedianCut PNG)", "Normal (Lossless PNG)", "ORM AO/Roughness/Metallic (256c PNG)", "Emissive Lanterns (256c PNG)"],
+    "upgrades_v4": [
+      "Dual 14m x 6m modular Co Loa bridges: Bridge_Wooden (ironwood arched deck, X-braced timber piers, stone bank abutments) and Bridge_Stone (triple-span masonry arch, triangular cutwater piers, flagstone deck)",
+      "Carved Dong Son bronze Lac-bird (Chim Lac) finial posts, central bronze 12-ray sun medallion, and 8 glowing bridgehead terracotta-roofed lanterns",
+      "Optimized mesh from 3,534 down to 3,254 triangles (<=3,500 budget) with 2 draw calls, 739.0 KB, and exact bottom-center pivot"
+    ]
+  }
+}

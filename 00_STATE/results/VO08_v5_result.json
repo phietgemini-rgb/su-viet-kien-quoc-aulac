@@ -1,0 +1,76 @@
+{
+  "schema_version": "5.0.0",
+  "phase": "phase_5_gold_master",
+  "task_id": "VO08",
+  "refinement_id": "REFINE_VO08_v5",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo08_v5_6c9f",
+  "schedule_name": "AULAC_VO08",
+  "completed_at_utc": "2026-12-17T18:11:45Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Dân làng & thợ đắp thành Âu Lạc (Âu Lạc Villager Builder — Gold Master v5.0.0)",
+  "lock_file_id": "1kaNTmfzCS5HYte-f8AZin0zmtQG9O8XX",
+  "deliverables": [
+    {
+      "file_name": "unit_aulac_villager_builder.glb",
+      "rel_path": "02_ASSETS_3D/units_aulac/unit_aulac_villager_builder.glb",
+      "drive_file_id": "1OJUkkehNYxPHI2APn2cxQROWuzIAkoVv",
+      "view_url": "https://drive.google.com/file/d/1OJUkkehNYxPHI2APn2cxQROWuzIAkoVv/view?usp=drivesdk",
+      "size_bytes": 530884,
+      "size_kb": 518.44,
+      "sha256": "2e2bd2909e62ca0141ad880204748a0f6b728fb7fa8a98c80faef4d8ad73bf09"
+    },
+    {
+      "file_name": "VO08_villager_qa.jpg",
+      "rel_path": "04_QA_BUILDS/contact_sheets/VO08_villager_qa.jpg",
+      "drive_file_id": "1PLkmvBMIiJjhvxr4ox2hGfWM_yK-O_SL",
+      "view_url": "https://drive.google.com/file/d/1PLkmvBMIiJjhvxr4ox2hGfWM_yK-O_SL/view?usp=drivesdk",
+      "size_bytes": 489135,
+      "size_kb": 477.67,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "sha256": "a8f0a48047a14d5802d0431bf54e59e6e8b573d147b10ba132959ce450f86502"
+    }
+  ],
+  "v5_upgrades": [
+    "Upgraded 3 PBR Albedo atlases to 512x512 HD (JPEG Q84) and added 512x512 lossless PNG Emissive Dong Son bronze mallet-band glint (emissiveFactor [0.18, 0.12, 0.03]) paired with 6x 256x256 lossless PNG Normal + ORM/AO maps (10 embedded textures total, 518.44 KB <= 600 KB).",
+    "Expanded tactical rigging to 10 Socket_* glTF nodes (Socket_Mallet_Hit, Socket_Mallet_Grip, Socket_Yoke_Shoulder, Socket_Yoke_Load_Left, Socket_Yoke_Load_Right, Socket_NonLa_Crown, Socket_Torso_Chest, Socket_Ground_Step_L, Socket_Ground_Step_R, Socket_Unit_HUD) plus dual-level Gold Master v5.0.0 extras.",
+    "Preserved smooth crease <= 36 deg welded indexed geometry (1,193 tris, 2,270 verts -36.6%, 3 draw calls), Gram-Schmidt orthonormal TANGENT VEC4 (0 invalid), pivot (0, 0, 0), and 0 NaN/Inf.",
+    "Re-rendered 6-view PBR QA contact sheet with 10-map 512px/256px strip (1600x1200 JPEG Q95) and verified visually with zero clipping or overlap."
+  ],
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v4.0.0",
+    "auditor_drive_file_id": "1KWRcvQHvxDtKWv15YJ1-B2FnJ4pUBYk_",
+    "flags": "--tasks VO08 --strict-pbr --strict-v3 --strict-v4 --require-all",
+    "summary": {
+      "tasks": 1,
+      "files": 2,
+      "passed": 2,
+      "warnings": 0,
+      "failed": 0,
+      "missing": 0,
+      "glb_pbr_v2_ready": true,
+      "glb_pbr_v3_ready": true,
+      "glb_pbr_v4_ready": true
+    },
+    "glb_metrics": {
+      "gltf_version": 2,
+      "triangles": 1193,
+      "vertices": 2270,
+      "draw_calls": 3,
+      "indexed_primitives": 3,
+      "unindexed_primitives": 0,
+      "nan_inf_count": 0,
+      "has_tangents": true,
+      "zero_tangent_count": 0,
+      "invalid_tangent_w_count": 0,
+      "dimensions_m": [1.527, 1.792, 0.842],
+      "pivot": [0.0, 0.0, 0.0],
+      "embedded_textures": 10,
+      "min_texture_px": 256,
+      "max_texture_px": 512,
+      "texture_tier": "v4_hd",
+      "socket_nodes_count": 10
+    }
+  }
+}

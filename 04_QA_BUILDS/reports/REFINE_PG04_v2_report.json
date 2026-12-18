@@ -1,0 +1,58 @@
+{
+  "job_id": "REFINE_PG04_v2",
+  "task_id": "PG04",
+  "phase": "phase_2_stylized_pbr_v2",
+  "target_version": "2.0",
+  "schema_version": "2.1.0",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg17_4f8b",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "Chạy tự động AULAC PG17",
+  "lane": "DATA_SPEC",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T15:02:10Z",
+  "selection_reason": "Wave 1 hoan tat 30/30; REFINE_PG01_v2 va REFINE_PG05..PG30_v2 da hoan thanh; REFINE_PG02_v2 va REFINE_PG03_v2 dang bi khoa -> PG04 (audio_sfx_spec.json) la tac vu PG duy nhat con trong va chua bi khoa.",
+  "deliverables": {
+    "spec_json": {
+      "path": "01_DATA_REFS/specs/audio_sfx_spec.json",
+      "drive_file_id": "16yU-Bq5nYfGsq882pOWbvL6YpWmNmoqZ",
+      "drive_url": "https://drive.google.com/file/d/16yU-Bq5nYfGsq882pOWbvL6YpWmNmoqZ/view?usp=drivesdk",
+      "size_bytes": 103263,
+      "sha256_prefix": "65d1292399bd110d"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG04_audio_sfx_v2_qa.jpg",
+      "drive_file_id": "1UgYQVwWm98_SHjbYxZMhkQkhwdptcFcP",
+      "drive_url": "https://drive.google.com/file/d/1UgYQVwWm98_SHjbYxZMhkQkhwdptcFcP/view?usp=drivesdk",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 336803,
+      "sha256_prefix": "8120329095c07c9b"
+    }
+  },
+  "qa_checks": {
+    "v1_backward_compatibility_100pct": true,
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "zero_truncation_tokens": true,
+    "pentatonic_scales_count": 3,
+    "pentatonic_pitch_entries_count": 60,
+    "pentatonic_monotonic_pitch_pass": true,
+    "bronze_drum_articulations_count": 3,
+    "bronze_drum_bessel_partials_count": 17,
+    "war_horn_cues_count": 3,
+    "crossbow_and_divine_skill_cues_count": 4,
+    "combat_building_ui_sfx_cues_count": 34,
+    "pbr_material_acoustic_groups_count": 7,
+    "pg28_4_time_of_day_synced": true,
+    "v2_asset_audio_hooks_count": 5,
+    "visual_qa_board_verified_pass": true
+  },
+  "upgrade_highlights": [
+    "Nang cap schema_version tu 1.0.0 len 2.1.0, giu nguyen 100% khoa tuong thich nguoc v1 cho code_audio_procedural.js (window.SVKQ_AUDIO_EXT).",
+    "Bo sung ma tran am hoc 7 nhom vat lieu PBR (stylized_pbr_v2_material_acoustics) khop tron bo ASSET_STYLE_CONTRACT.json v2.0 (earth_rammed_coloa, thatch_and_warm_wood, dong_son_bronze, bamboo_and_rice, water_moat_hoang_giang, aulac_lacquer_red_gold, enemy_qin_iron_crimson).",
+    "Dong bo 1-1 4 thoi khac PG28 v2.0 (dawn_build, noon_sun, dusk_alert, night_siege) voi thong so RT60 reverb, loc suy hao khong khi (air_absorption_lowpass_hz) va am luong lua duoc.",
+    "Bo sung 5 lien ket am thanh truc tiep cho tai san 3D PBR v2.0 (PG17 bay chong tre/coc go/ban chong dong, PG19 ky dai trong dong Ngoc Lu, PG14 thap no lien chau Cao Lo, PG29 loat mui ten than Kim Quy, PG13 cong thanh cau rut) va xuat bang QA 4 bieu do 1600x1080 JPEG Q95."
+  ]
+}

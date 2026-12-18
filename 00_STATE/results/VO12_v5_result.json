@@ -1,0 +1,49 @@
+{
+  "schema_version": "5.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO12",
+  "lock_id": "REFINE_VO12_v5",
+  "phase": "phase_5_gold_master_v5",
+  "version": 5,
+  "worker_id": "vo18_v5_9c4e",
+  "schedule_name": "AULAC_VO18",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_AULAC",
+  "title": "Bộ tham số animation procedural cho InstancedMesh — Gold Master v5.0.0",
+  "proposed_status": "ready_for_qa",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "lock_file_id": "17dRemteIgPqLVxI1L_yJdPm7WBqXz4ho",
+  "finished_at_utc": "2026-12-17T18:15:15Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_rig_pose_pack_aulac.json",
+      "drive_file_id": "1do7DZZKHS-rpJwB0rcLKvcZ6XVfiRW3i",
+      "folder_id": "1tiyMentcd49U6m2YU4VRQObw3YAZoKjx",
+      "view_url": "https://drive.google.com/file/d/1do7DZZKHS-rpJwB0rcLKvcZ6XVfiRW3i/view?usp=drivesdk",
+      "bytes": 205898,
+      "sha256": "d1ad2031c4e28053ad87fb56e5750cf6a88bbd1f798be1d84d2f5b00a28d14a6"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO12_pose_pack_v5_qa.jpg",
+      "drive_file_id": "1gpqFgb149h1p-t-N6Ot17s9VqxC4kXU9",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/1gpqFgb149h1p-t-N6Ot17s9VqxC4kXU9/view?usp=drivesdk",
+      "bytes": 336469,
+      "resolution": "1600x1040",
+      "jpeg_quality": 95,
+      "sha256": "52847ef3eae62d0f5bd89c35b7a6a06d701a0a3adadff783ff281288b99294d0"
+    }
+  ],
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v4.0.0 (--tasks VO12 --strict-pbr --strict-v3 --strict-v4 --require-all --no-write)",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0",
+    "visual_inspection": "PASS — 4 bảng kiểm định trực quan Gold Master v5.0.0 sắc nét (1600x1040 JPEG Q95), 0 đè chữ, 0 cắt nhãn."
+  },
+  "v5_upgrades": [
+    "Bổ sung 2 trạng thái chiến thuật Gold Master v5.0.0 (royal_victory_salute_v5 và siege_collapse_v5) với 40 ma trận affine 4x4 dựng sẵn, nâng tổng số ma trận đã kiểm định lên 440 (400 procedural + 40 pre-baked, 0 NaN/Inf, định thức 0.9899..1.0300).",
+    "Bổ sung v5_gold_master_animation_certification: hợp đồng fixed-timestep 60Hz Mulberry32 không lệch khung (zero-desync replay) đồng bộ với VO22, 3 hệ số nhịp độ độ khó chiến dịch (STORY_HISTORICAL, STANDARD_COLOA, LEGENDARY_AN_DUONG_VUONG) và bảng khóa khung ra đòn/bắn đạn cho 20/20 đơn vị (VO01..VO11, VO13..VO21).",
+    "Bổ sung v5_gold_master_socket_and_pbr_v5_sync (124 socket trên 20/20 đơn vị, 5 đường cong điều biến emissive nằm trong [0..1], trần VRAM 168.4 MB <= 256 MB) và 8 kích hoạt thành tựu Steam (VO25) gắn trực tiếp vào trạng thái animation.",
+    "Đo đạc ngân sách khung hình Steam Deck / Electron cho 800 đơn vị (20 draw calls): 12.84 ms / 16.67 ms (dư 3.83 ms, ~77.9 FPS) và PASS 100% kiểm định VO30 v4.0.0 với 0 lỗi, 0 cảnh báo."
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "task_id": "VO02",
+  "refine_task_id": "REFINE_VO02_v11",
+  "title": "Tướng quân Cao Lỗ — Đại Nỏ Liên Châu & Bản đồ Cổ Loa (Phase 11 Post-Launch v11.0.0)",
+  "phase": "phase_11_post_launch_v11",
+  "schema_version": "11.0.0",
+  "release_candidate": "rc-steam-1.1-v11",
+  "release_tier": "post-launch-v11",
+  "day_one_v10_compat": "rc-steam-1.0-v10",
+  "target_platforms": [
+    "SteamDeck_OLED_90Hz",
+    "SteamDeck_OLED_60FPS",
+    "Desktop_4K_Ready",
+    "Ultrawide_21_9_HDR"
+  ],
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo05loop_vo02_v11_a4f9",
+  "proposed_status": "ready_for_qa",
+  "previous_result_id": "1duoZFJQPUdvaqmPwFyFN0X4xz8xgurOu",
+  "lock_file_id": "1PXpqn-OFGFyBTDATPfJ5nnGiYQLBY0__",
+  "completed_at": "2026-12-18T00:30:20Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_hero_cao_lo.glb",
+      "file_id": "1W95wwiC1JyAFZKRSfxj8VTNQ1QNWJ5nS",
+      "view_url": "https://drive.google.com/file/d/1W95wwiC1JyAFZKRSfxj8VTNQ1QNWJ5nS/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 538968,
+      "size_kb": 526.34,
+      "sha256": "316f11619cd40679d9e9656dddf6ff11ecdd38871fcf1b79ad2cc7214cd15655"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO02_caolo_qa.jpg",
+      "file_id": "174OvA_b7Xm0cF9L_4FwMmRwD8Y6mHx0g",
+      "view_url": "https://drive.google.com/file/d/174OvA_b7Xm0cF9L_4FwMmRwD8Y6mHx0g/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "size_bytes": 431765,
+      "size_kb": 421.65,
+      "sha256": "bf1be9e4e0175aa8de310af27ff3b283f8d95a936318efd8f79f1ca5d3bd7a8d"
+    }
+  ],
+  "geometry_and_pbr_metrics": {
+    "triangles": 1152,
+    "vertices_indexed": 2163,
+    "draw_calls": 3,
+    "embedded_textures": 10,
+    "texture_layout": "4x512px (3 Albedo Q94 subsampling=0 Cavity-AO Ultrawide HDR + 1 Bronze Crossbow Emissive PNG) + 6x256px (Normal/ORM PNG)",
+    "emissive_factor": [0.30, 0.22, 0.055],
+    "socket_count": 18,
+    "scene_node_count": 22,
+    "new_v11_sockets": [
+      "Socket_PostLaunch_Anchor",
+      "Socket_Camera_KillCam",
+      "Socket_Armor_BackCloak",
+      "Socket_Footstep_Dust_Left"
+    ],
+    "dimensions_m": [1.219, 2.024, 1.34],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0,
+    "photo_mode_freeze_ready": true,
+    "replay_scrub_compatible": true,
+    "rig_profile": "VO12_Hero_CaoLo_v11_PostLaunch"
+  },
+  "qa_audit": {
+    "auditor": "qa_units_ui_audit_pack.py v11.0.0",
+    "auditor_file_id": "1iLtiFz1Hh3_A-Xv55saF3gLQw91Bb7xZ",
+    "self_test": "52/52 PASS",
+    "flags": "--tasks VO02 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --require-all --no-write",
+    "exit_code": 0,
+    "pass": 2,
+    "warn": 0,
+    "fail": 0,
+    "glb_pbr_v2_to_v11": "1/1",
+    "visual_inspection": "PASS (6-view 2x-SSAA, 10-map strip, zero clipping/overlap)"
+  }
+}

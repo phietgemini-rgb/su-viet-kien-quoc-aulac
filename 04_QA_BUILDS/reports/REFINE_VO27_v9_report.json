@@ -1,0 +1,78 @@
+{
+  "task_id": "VO27",
+  "refinement_task_id": "REFINE_VO27_v9",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "phase_9_launch_polish_v9",
+  "version": "9.0.0",
+  "release_channel": "rc-steam-1.0-v9",
+  "release_tier": "launch-polish-v9",
+  "target_platforms": ["SteamDeck_OLED_60FPS", "Desktop_4K_Ready"],
+  "worker_id": "vo27_9f4b",
+  "account": "phiet.veo01@gmail.com",
+  "audited_at_utc": "2026-12-17T22:00:00Z",
+  "deliverables": {
+    "source_js": {
+      "path": "03_SOURCE_CODE/vfx/code_vfx_particles.js",
+      "file_id": "1KA9yCdI-HouW39vlEHcFPtjexbxEgtSY",
+      "bytes": 163558,
+      "lines": 4473,
+      "sha256": "d7dd47152b353e182d8c1ca6156207b7387242142d39bf9953abd838ccd1b461"
+    },
+    "contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/VO27_vfx_particles_qa_v9.jpg",
+      "file_id": "1Y6Qa6gHRCOt8MrIhbNheJkX3Lu5o1zM2",
+      "dimensions": "1600x1080",
+      "bytes": 350594,
+      "sha256": "dd65e8f09d56409ab90d051284e45207aa465f41bd4ea4148dbb838bec54ae11"
+    }
+  },
+  "verification": {
+    "node_syntax_check": "PASS (exit 0)",
+    "utf8_clean": true,
+    "placeholder_count": 0,
+    "self_check_v9": {
+      "passed": true,
+      "passed_count": 20,
+      "total_count": 20,
+      "v9_signature": "84057b76",
+      "v8_signature": "c7ea6814",
+      "v7_signature": "fa6f3387",
+      "v6_signature": "287e864e",
+      "cloud_schema": "svkq.vfx.v9",
+      "cloud_bytes": 199,
+      "cloud_v8_migration_ok": true,
+      "colorblind_modes_verified": 5,
+      "context_recovery_ok": true
+    },
+    "dual_platform_600f_5wave_benchmark": {
+      "deterministic_seed": 20261219,
+      "waves_tested": 5,
+      "unit_range": "44..250 + Boss_TrieuDa",
+      "total_units_simulated": 747,
+      "steam_deck_oled": {
+        "peak_frame_ms": 14.42,
+        "p95_frame_ms": 14.33,
+        "peak_particles": 482
+      },
+      "desktop_4k": {
+        "peak_frame_ms": 9.89,
+        "p95_frame_ms": 9.82,
+        "peak_particles": 635
+      },
+      "fixed_draw_calls": 4,
+      "nan_inf_count": 0,
+      "dispose_zero_leak": true
+    },
+    "vo30_audit_pack_v8": {
+      "script_version": "8.0.0",
+      "script_file_id": "1x1FAnzvamjCplqUJG_iM6UnV9OyH6hVf",
+      "flags": "--tasks VO27 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --require-all --no-write",
+      "exit_code": 0,
+      "pass": 1,
+      "warn": 0,
+      "fail": 0,
+      "missing": 0
+    }
+  },
+  "verdict": "PASS"
+}

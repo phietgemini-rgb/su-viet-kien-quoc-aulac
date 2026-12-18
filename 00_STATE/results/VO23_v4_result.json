@@ -1,0 +1,57 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO23",
+  "lock_id": "REFINE_VO23_v4",
+  "phase": "phase_4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo23_4d8f",
+  "schedule_name": "AULAC_VO23",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "UI_CODE_PACKAGING",
+  "title": "16 Icon vector SVG công trình & bẫy Cổ Loa — Masterwork Integration v4.0.0",
+  "proposed_status": "ready_for_qa",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "lock_file_id": "1vUG_klsWN7XeOrxsVsvCq-pJNLyttDKQ",
+  "finished_at_utc": "2026-12-17T16:45:30Z",
+  "deliverables": [
+    {
+      "path": "03_SOURCE_CODE/ui/ui_icons_buildings_svg.json",
+      "drive_file_id": "1VTr9xrSd_2FlWO510LcGftzhyW-xAU-m",
+      "folder_id": "17Nh9EEXqIBkOC_JZsVKcE9m0gpqFtIMx",
+      "view_url": "https://drive.google.com/file/d/1VTr9xrSd_2FlWO510LcGftzhyW-xAU-m/view?usp=drivesdk",
+      "bytes": 334655,
+      "icon_count": 16,
+      "sha256": "65de12446e5c70fd7ed762f0319de56f049ab9b41f34384837da3f8869231229"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO23_icons_buildings_qa_v4.jpg",
+      "drive_file_id": "1ciyUdB3Tx2DtqnAwzVnTcSomk5PS8aBP",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/1ciyUdB3Tx2DtqnAwzVnTcSomk5PS8aBP/view?usp=drivesdk",
+      "bytes": 560342,
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "sha256": "9cbf6e62495b47d17aba2ca4dd7b98d14f5077765cbf5fe1bae4e887217bb2a0"
+    },
+    {
+      "path": "04_QA_BUILDS/reports/REFINE_VO23_v4_report.json",
+      "drive_file_id": "17NdJ8Q-LbdyMcJbnREFlzCMPZSuqKOnZ",
+      "folder_id": "1v_AIDtexnY-Vej-ryKzjgV15-RIr5oZP",
+      "view_url": "https://drive.google.com/file/d/17NdJ8Q-LbdyMcJbnREFlzCMPZSuqKOnZ/view?usp=drivesdk",
+      "bytes": 1153
+    }
+  ],
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--tasks VO23 --strict-pbr --strict-v3 --require-all --no-write)",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0",
+    "visual_inspection": "PASS — Contact sheet 1600x1080 JPEG Q95 (PyCairo 4x-SSAA True-SVG, font DejaVu Sans, 0 chồng chữ) hiển thị đủ 16/16 icon ở Hero 96px, 48/32/24px, Hover/Disabled và thông số thực đo PG02 v3.0.0."
+  },
+  "v4_upgrades": [
+    "Đồng bộ thực đo 100% từ PG02 buildings_catalog_v3.json cho toàn bộ 14 công trình/tường/bẫy (allowed_rings, max_instances, glb_asset_path, Level 1..3 dimensions_m, upgrade_cost Lúa/Đồng/Gỗ, combat_stats HP, dawn_production) cùng 2 chế độ HUD nâng cấp/gia cố vào v4_pg02_gameplay_telemetry.",
+    "Bổ sung thuộc tính ràng buộc vòng thành trực tiếp trên thẻ <svg> gốc (data-allowed-rings, data-max-instances, data-version=4.0.0) kết hợp 4 lớp DOM ngữ nghĩa và mã hóa RFC 3986 svg_data_uri 100%.",
+    "Bổ sung v4_hud_performance_and_render_budget (60 FPS Steam Deck 800p -> 4K 2160p, <= 2 HUD draw calls, lazy GPU texture cache 256px, tooltip latency <= 4ms).",
+    "Vượt qua 100% kiểm định CLI trực tiếp trên VO30 qa_units_ui_audit_pack.py v3.0.0 (--tasks VO23 --strict-pbr --strict-v3 --require-all --no-write) với EXIT 0, PASS 1/1, 0 WARN, 0 FAIL."
+  ]
+}

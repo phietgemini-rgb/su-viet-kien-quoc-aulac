@@ -1,0 +1,56 @@
+{
+  "job_id": "REFINE_PG01_v5",
+  "task_id": "PG01",
+  "phase": "phase2_stylized_pbr_v5",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "worker_id": "pg29_f61b",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "Chạy tự động AULAC PG29",
+  "lane": "DATA_SPEC",
+  "status": "passed",
+  "completed_at_utc": "2026-12-17T18:05:35Z",
+  "previous_version_drive_id": "1vji75Oefq15XzTXp2RZMcvAl8HmjY-8Q",
+  "deliverables": {
+    "upgraded_spec_json": {
+      "path": "01_DATA_REFS/specs/aulac_lore_balance_v5.json",
+      "drive_file_id": "1erTtNE7PRZcHxUwI3tilE_CNTPxXLuMi",
+      "view_url": "https://drive.google.com/file/d/1erTtNE7PRZcHxUwI3tilE_CNTPxXLuMi/view?usp=drivesdk",
+      "schema_version": "5.0.0",
+      "file_size_bytes": 121577,
+      "sha256": "2a2ffacc02e68b3a6eb23b51d39481727eedca8b634313e5aded6267079f21d4"
+    },
+    "qa_contact_sheet_jpg": {
+      "path": "04_QA_BUILDS/contact_sheets/PG01_lore_balance_v5_qa.jpg",
+      "drive_file_id": "1yTyxN-_TbdyfyI8YrBPBgHeK2nXoSAeJ",
+      "view_url": "https://drive.google.com/file/d/1yTyxN-_TbdyfyI8YrBPBgHeK2nXoSAeJ/view?usp=drivesdk",
+      "resolution": "1600x1050",
+      "format": "JPEG Q95",
+      "file_size_bytes": 504337,
+      "sha256": "fd5b83493ba5a97785c4b79d5245341e5a55908c901510923771abd90d6507b4"
+    }
+  },
+  "qa_checks": {
+    "schema_version": "5.0.0",
+    "backward_compatible_v1_to_v4": true,
+    "verified_entities_total": 33,
+    "all_entities_monotonic_l1_l2_l3_pass": true,
+    "waves_verified": 6,
+    "survival_margins_per_wave": [1.21, 1.12, 1.14, 1.08, 1.08, 1.08],
+    "no_than_l3_unlock_wave": 5,
+    "vfx_l1_l2_l3_dps_monotonic": true,
+    "pg03_v4_synced": true,
+    "pg29_v5_synced": true,
+    "pg28_v5_synced": true,
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "qa_verdict": "PASS"
+  },
+  "upgrades_from_v4": [
+    "Upgraded aulac_lore_balance to Schema v5.0.0 with 100% backward compatibility (v1.0, v2.1, v3.0, v4.0).",
+    "Added v5_stylized_pbr_cross_spec_sync linking PG03 v4.0 (waves_campaign_aulac.json, 340 combatants, 8 routes), PG29 v5.0 (vfx_projectiles_traps_v5.glb, 675.4 KB, 1,398 tris, VEC4 TANGENT, renormalized unit Normal PNG <= 0.004485), and PG28 v5.0 lighting presets.",
+    "Added v5_divine_crossbow_and_vfx_combat_matrix mapping exact L1/L2/L3 DPS (20.7 -> 81.6 -> 209.1), armor-piercing % (25% -> 40% -> 60%), volley count (1 -> 3 -> 5), and Ngoc Lu 14-ray Bronze Drum AoE aura directly to the 3 VFX GLB nodes.",
+    "Added v5_quantitative_economy_combat_audit verifying 33/33 monotonic entities, 6-wave survival margins (1.08x-1.21x), and 0 NaN/Inf.",
+    "Rendered and visually verified 1600x1050 JPEG Q95 executive QA dashboard."
+  ]
+}

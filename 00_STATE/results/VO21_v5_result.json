@@ -1,0 +1,79 @@
+{
+  "schema_version": "5.0.0",
+  "phase": "phase_5_gold_master_v5",
+  "version": "5.0.0",
+  "task_id": "VO21",
+  "title": "Mô hình 3D Công binh đuốc đốt bẫy (Gold Master v5.0.0)",
+  "lane": "ASSET_UNIT_ENEMY",
+  "owner_email": "phiet.veo01@gmail.com",
+  "worker_id": "vo21_v5_d41e",
+  "lock_file_id": "1QR5WdpzefZQbyBTNuBGzbmEXW2VYH9-w",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T17:23:10Z",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_sapper_torch.glb",
+      "drive_file_id": "11Iajutrb-zm8C4_uqgwcArOpNhtFGisK",
+      "view_url": "https://drive.google.com/file/d/11Iajutrb-zm8C4_uqgwcArOpNhtFGisK/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 501292,
+      "size_kb": 489.54,
+      "sha256": "0b6a5ee2b50b92b304b9079441384ab2bb0a292ed60ad9c4772e40df85ef18bd"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO21_qin_sapper_qa.jpg",
+      "drive_file_id": "1fnD4frOY-JggV9nroWHytTgHxWDSV2SU",
+      "view_url": "https://drive.google.com/file/d/1fnD4frOY-JggV9nroWHytTgHxWDSV2SU/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1200",
+      "quality": 95,
+      "size_bytes": 310572,
+      "size_kb": 303.29,
+      "sha256": "1d60e5564136ef599b073be9bd0df37932db1dd86ffc66bb8d1af09b2cb5750a"
+    }
+  ],
+  "metrics": {
+    "triangles": 1139,
+    "triangle_budget": "250..1200",
+    "vertices_indexed": 1715,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "size_budget_kb": 600,
+    "crease_angle_deg": 36.0,
+    "max_normal_unit_error": 1e-07,
+    "max_tangent_dot_normal": 1e-07,
+    "nan_inf_count": 0,
+    "axes": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.4416, 0.0, -0.3679],
+    "bounds_max": [0.4515, 2.2649, 0.7947],
+    "embedded_pbr_maps": 10,
+    "pbr_map_tier": "4x 512x512 HD (3 Albedo JPEG Q91 + 1 Torch Emissive PNG lossless) + 6x 256x256 PNG lossless (3 Normal + 3 ORM)",
+    "socket_count": 10,
+    "sockets": [
+      "Socket_Torch_Flame",
+      "Socket_Torch_Embers",
+      "Socket_Axe_Impact",
+      "Socket_Oil_Jar",
+      "Socket_Back_OilStrap",
+      "Socket_Hand_L_Grip",
+      "Socket_Hand_R_Grip",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ]
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v4.0.0",
+    "auditor_drive_file_id": "1KWRcvQHvxDtKWv15YJ1-B2FnJ4pUBYk_",
+    "flags": "--tasks VO21 --strict-pbr --strict-v3 --strict-v4 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1"
+  },
+  "upgrades_over_v4": [
+    "Nâng cấp 4 bản đồ PBR trọng yếu (Mat0/1/2 Albedo + Mat2_Torch_Emissive) lên độ phân giải 512x512px HD (Emissive giữ nguyên PNG lossless), giữ 6 bản đồ Normal & ORM 256x256px PNG lossless trong tổng dung lượng 489.54 KB (<= 600 KB).",
+    "Bổ sung điểm neo thứ 10 Socket_Back_OilStrap ([-0.02, 1.24, -0.14]) đồng bộ với VFX VO27 và cập nhật gltf.extras lên schema_version 5.0.0 Gold Master.",
+    "Xác minh toán học trực giao Gram-Schmidt TANGENT VEC4 (max |T.N| = 1.0e-7 < 1e-4) và pháp tuyến đơn vị mượt (góc gãy <= 36.0 độ, 0 NaN/Inf).",
+    "Xuất mới bảng kiểm định QA 1600x1200 JPEG Q95 hiển thị 6 góc PBR, lớp phủ 10 Socket_* và dải 10 bản đồ PBR kèm nhãn độ phân giải 512 HD / 256 PNG."
+  ]
+}

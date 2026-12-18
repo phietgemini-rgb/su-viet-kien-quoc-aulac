@@ -1,0 +1,76 @@
+{
+  "task_id": "REFINE_PG16_v12",
+  "base_task_id": "PG16",
+  "asset_name": "Đê Trị Thủy & Cống Hào Nước Cổ Loa",
+  "version": "v12",
+  "schedule_id": "AULAC_PG05",
+  "worker_id": "pg05_e41c",
+  "status": "COMPLETED_14_14_PASS",
+  "completed_at_utc": "2026-12-18T01:46:15Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "deliverables": {
+    "glb_file": {
+      "filename": "bld_dyke_sluice_v12.glb",
+      "drive_id": "1wXQRdTFhPOfKhJW-MWGRvhNB7NMDo8S4",
+      "view_url": "https://drive.google.com/file/d/1wXQRdTFhPOfKhJW-MWGRvhNB7NMDo8S4/view?usp=drivesdk",
+      "size_bytes": 907584,
+      "size_kb": 886.31
+    },
+    "qa_contact_sheet": {
+      "filename": "PG16_dyke_v12_qa.jpg",
+      "drive_id": "1_3H-RH6a-VkL-KiTmr2AgcgHHk-waZ12",
+      "view_url": "https://drive.google.com/file/d/1_3H-RH6a-VkL-KiTmr2AgcgHHk-waZ12/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "size_bytes": 577450
+    }
+  },
+  "baseline_v11_comparison": {
+    "v11_report_id": "119Cpa00yQDR8M79ymGaZu-CXI-N8tR_R",
+    "v11_glb_id": "1sStjsMJXlzQGbgE1c9gRiHn_mSZQPznr",
+    "v11_size_kb": 721.69,
+    "v12_size_kb": 886.31,
+    "v11_textures": "1x JPEG Q93 Albedo + 3x PNG",
+    "v12_textures": "4/4 Pure Lossless 512x512 PNG (0 JPEG)",
+    "v11_gates": "10/10 PASS",
+    "v12_gates": "14/14 PASS (adds G11 Emissive Iso, G12 UV Bounds, G13 0.00% Crease >38 deg, G14 Painterly Albedo Range)",
+    "v11_tris": 2482,
+    "v12_tris": 3208
+  },
+  "geometry_metrics": {
+    "total_triangles": 3208,
+    "budget_triangles": 3500,
+    "total_vertices": 7822,
+    "total_draw_calls": 3,
+    "draw_calls_per_active_level": 1,
+    "level_triangles": {
+      "Dyke_Earthen_Sluice_L1": 682,
+      "Dyke_Stone_Cutwater_L2": 896,
+      "Dyke_Citadel_Pavilion_L3": 1630
+    },
+    "canonical_hierarchy": [
+      "DykeSluice_Root/Level_1/Dyke_Earthen_Sluice_L1",
+      "DykeSluice_Root/Level_2/Dyke_Stone_Cutwater_L2",
+      "DykeSluice_Root/Level_3/Dyke_Citadel_Pavilion_L3"
+    ],
+    "bbox_min": [-5.25, 0.0, -2.95],
+    "bbox_max": [5.25, 7.571, 2.95]
+  },
+  "audit_14_gates": {
+    "passed": 14,
+    "total": 14,
+    "G1_GLB_Valid_Size": "PASS (886.31 KB <= 1536 KB)",
+    "G2_Tris_DrawCalls": "PASS (3208/3500 tris, 3 DC)",
+    "G3_Canonical_Nodes": "PASS (3/3 exact paths)",
+    "G4_Pivot_Grounding": "PASS (min_y=0.0000)",
+    "G5_Index_Integrity": "PASS (UINT16, 0 OOB/degen/NaN)",
+    "G6_Unit_Normals": "PASS (max_dev=0.000000)",
+    "G7_MikkTSpace_Tan": "PASS (ortho=2.98e-08)",
+    "G8_4x_512_PNG": "PASS (4/4 512x512 Pure Lossless PNG)",
+    "G9_NormalMap_Unit": "PASS (max_dev=0.00541, mean_B=254.1)",
+    "G10_ORM_Encoding": "PASS (Bronze Metallic=0.87, Stone=0.00)",
+    "G11_Emissive_Iso": "PASS (bleed=0px, lit=21828px, emissiveFactor=[1.0,0.78,0.38])",
+    "G12_UV_Bounds": "PASS (oob=0)",
+    "G13_Crease_Smooth": "PASS (sharp>38deg=0.00%, 0/950 welded edges)",
+    "G14_Albedo_Range": "PASS (luma_std=35.2, p95-p05=124.1)"
+  }
+}

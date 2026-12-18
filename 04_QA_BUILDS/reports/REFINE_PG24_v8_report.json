@@ -1,0 +1,94 @@
+{
+  "task_id": "REFINE_PG24_v8",
+  "base_task_id": "PG24",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_slot": "AULAC_PG06",
+  "worker_id": "pg06_5c1f",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "visual_tier": "Stylized PBR Painterly Realism v8.0",
+  "status": "QA_PASS",
+  "completed_at_utc": "2026-12-17T20:47:30Z",
+  "deliverables": {
+    "glb": {
+      "filename": "env_wooden_boats_civil_v8.glb",
+      "drive_folder": "02_ASSETS_3D/environment",
+      "file_id": "1WYCxDr8Qlvs3rHlR-Gh2WJEP5nzEhfcj",
+      "url": "https://drive.google.com/file/d/1WYCxDr8Qlvs3rHlR-Gh2WJEP5nzEhfcj/view?usp=drivesdk",
+      "size_bytes": 640280,
+      "size_mb": 0.611,
+      "sha256": "f75765b365602df7cdd63aa49a4506fa7c529c667ba3d72b26c2509e7e585a7b"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG24_boats_v8_qa.jpg",
+      "drive_folder": "04_QA_BUILDS/contact_sheets",
+      "file_id": "1lypUw6vNBag1FQlh8hXVzN6bv2svIdQu",
+      "url": "https://drive.google.com/file/d/1lypUw6vNBag1FQlh8hXVzN6bv2svIdQu/view?usp=drivesdk",
+      "resolution": "1600x1040",
+      "size_bytes": 298284
+    },
+    "lock_file": {
+      "filename": "REFINE_PG24_v8.lock.json",
+      "file_id": "1NrhVhcmdamMUqJg6bqzOh-qTh05XWa-h",
+      "url": "https://drive.google.com/file/d/1NrhVhcmdamMUqJg6bqzOh-qTh05XWa-h/view?usp=drivesdk"
+    }
+  },
+  "geometry_metrics": {
+    "total_triangles": 938,
+    "triangle_budget": "400-1500",
+    "total_vertices": 2034,
+    "draw_calls": 3,
+    "draw_call_budget": "<=3",
+    "unified_pbr_materials": 1,
+    "has_vec4_tangents": true,
+    "tangent_method": "Gram-Schmidt orthonormalized",
+    "min_y_m": 0.0,
+    "nan_inf_count": 0,
+    "nodes": [
+      {
+        "name": "Boat_Sampan_Fishing",
+        "triangles": 310,
+        "vertices": 650,
+        "description": "Thuyền nan đánh cá mui cót đan, chèo gỗ, giỏ cá & đèn lồng mũi"
+      },
+      {
+        "name": "Raft_Bamboo_Grain",
+        "triangles": 354,
+        "vertices": 814,
+        "description": "Bè tre chở lúa Âu Lạc với bó rơm, chum đất nung, cờ hiệu đỏ & đèn lồng"
+      },
+      {
+        "name": "Boat_Cargo_Skiff",
+        "triangles": 274,
+        "vertices": 570,
+        "description": "Thuyền gỗ chở hàng & trống đồng/hòm sơn mài kèm đèn lái"
+      }
+    ]
+  },
+  "pbr_textures": {
+    "atlas_resolution": "512x512",
+    "tiles": 8,
+    "maps": ["Albedo (sRGB)", "Normal (Tangent-Space)", "ORM (Occlusion/Roughness/Metallic)", "Emissive (Night Siege Lanterns)"]
+  },
+  "comparison_vs_v7": {
+    "v7_report_id": "1gsHB0dvDqDf5W08od9-CujCUj3u0FMU9",
+    "v7_size_bytes": 658992,
+    "v8_size_bytes": 640280,
+    "size_delta_pct": -2.84,
+    "v7_triangles": 1492,
+    "v8_triangles": 938,
+    "triangle_reduction_pct": -37.13,
+    "upgrades": [
+      "Tối ưu lưới giảm 37.1% số tam giác (1,492 -> 938 tris) nhưng giữ rõ hình khối 3 loại thuyền sông Hoàng Giang",
+      "Chuẩn hóa 1 vật liệu PBR hợp nhất (3 draw calls toàn bộ đội thuyền) với 4 bản đồ 512x512 (Albedo, Normal, ORM, Emissive)",
+      "Bổ sung VEC4 Tangent chuẩn Gram-Schmidt và điểm tựa mặt nước min_y = 0.000m, 0 lỗi NaN/Inf",
+      "Nâng cấp hiệu ứng đèn lồng Emissive cho chế độ Đêm Công Thành (Night Siege)"
+    ]
+  },
+  "qa_checks": {
+    "visual_inspection": "PASS",
+    "budget_compliance": "PASS",
+    "pbr_contract_compliance": "PASS",
+    "night_siege_emissive_check": "PASS"
+  }
+}

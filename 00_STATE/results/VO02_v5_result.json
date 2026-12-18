@@ -1,0 +1,90 @@
+{
+  "schema_version": "5.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO02",
+  "refine_task_id": "REFINE_VO02_v5",
+  "lane": "ASSET_UNIT_AULAC",
+  "phase": "phase_5_gold_master_v5",
+  "version": "5.0.0",
+  "title": "Mô hình 3D Danh tướng Cao Lỗ (Tướng chế nỏ) — Gold Master PBR v5.0.0",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo02p5_7f3c",
+  "lock_file_id": "1ti4rel-J5jU-7OS0A-J2y3xtiRyCDLTJ",
+  "completed_at_utc": "2026-12-17T17:27:00Z",
+  "proposed_status": "ready_for_qa",
+  "outputs": [
+    {
+      "name": "char_hero_cao_lo.glb",
+      "drive_folder": "02_ASSETS_3D/units_aulac",
+      "drive_file_id": "1xPqgXuVy9He2faNv7rdLTNweYWV_lTp0",
+      "drive_url": "https://drive.google.com/file/d/1xPqgXuVy9He2faNv7rdLTNweYWV_lTp0/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "bytes": 444092,
+      "size_kb": 433.68,
+      "sha256": "193c91d2e88d455d004f801e0ff84a61c409a7ba9080849e0aada4d23dab9735"
+    },
+    {
+      "name": "VO02_caolo_qa.jpg",
+      "drive_folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1F-uEUgWuhrJzw-T6EVOm2ngVg-gdHMCq",
+      "drive_url": "https://drive.google.com/file/d/1F-uEUgWuhrJzw-T6EVOm2ngVg-gdHMCq/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "bytes": 336261,
+      "resolution": "1600x1060",
+      "sha256": "53b2326df074749d326b69c8f551056a944557e0613abb0c494888d6602c58a0"
+    }
+  ],
+  "metrics": {
+    "triangles": 1152,
+    "triangle_budget": 1200,
+    "vertices_indexed": 2163,
+    "indexed_primitives": 3,
+    "unindexed_primitives": 0,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "glb_size_kb": 433.68,
+    "glb_size_budget_kb": 600,
+    "crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "texture_tier": "v4_hd",
+    "embedded_textures": 10,
+    "texture_breakdown": "3x 512x512 Albedo JPEG Q88 + 1x 512x512 Kim Quy Emissive PNG + 6x 256x256 Normal/ORM PNG",
+    "emissive_factor": [0.26, 0.19, 0.04],
+    "scene_nodes_total": 13,
+    "socket_nodes_count": 9,
+    "socket_nodes": [
+      "Socket_Crossbow_Muzzle",
+      "Socket_Crossbow_Trigger",
+      "Socket_Scroll_Center",
+      "Socket_Head_Helm",
+      "Socket_Back_Quiver",
+      "Socket_Unit_HUD",
+      "Socket_Command_AuraRing",
+      "Socket_Hero_Ground",
+      "Socket_RightHand_Grip"
+    ],
+    "bounds_min": [-0.6346, 0.0, -0.3487],
+    "bounds_max": [0.5848, 2.0238, 0.9915],
+    "dimensions_m": {
+      "width": 1.219,
+      "height": 2.024,
+      "length": 1.34
+    },
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_verification": {
+    "auditor_script": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "auditor_version": "VO30 v4.0.0",
+    "auditor_drive_id": "1KWRcvQHvxDtKWv15YJ1-B2FnJ4pUBYk_",
+    "flags": "--tasks VO02 --strict-pbr --strict-v3 --strict-v4 --require-all",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1",
+    "visual_inspection": "PASS (6-view 2x-SSAA + 9 PBR atlas strip verified via view_file, zero overlapping labels, clean silhouettes)"
+  },
+  "v5_gold_master_upgrades": [
+    "Deduplicated UINT16 indexed geometry (3 indexed primitives, 0 unindexed; 3,456 raw vertices reduced to 2,163 indexed vertices) passing VO30 v4.0.0 --strict-v4.",
+    "Upgraded 4x 512x512 HD textures (3x Albedo JPEG Q88 + 1x Kim Quy Emissive PNG) + 6x 256x256 Normal/ORM PNG within 433.68 KB / 600 KB budget.",
+    "Full TANGENT VEC4 basis, 38-degree crease shading, gltf.extras metadata, and 9 gameplay Socket_* nodes."
+  ]
+}

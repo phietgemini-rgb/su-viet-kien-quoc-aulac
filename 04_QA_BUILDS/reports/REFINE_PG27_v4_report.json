@@ -1,0 +1,69 @@
+{
+  "job_id": "REFINE_PG27_v4",
+  "source_task_id": "PG27",
+  "phase": "PHASE_4_STYLIZED_PBR_V4",
+  "version": 4,
+  "worker_id": "pg27_a3f1",
+  "account": "phiet.gemini@gmail.com",
+  "art_style_version": "4.0_stylized_pbr_painterly_realism",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "status": "completed_ready_for_qa",
+  "finished_at_utc": "2026-12-17T16:44:35Z",
+  "selection_reason": "Wave 1 30/30, Pha 2 v2 30/30 & Pha 3 v3 30/30 da hoan tat; quet uu tien chon PG27 (env_coloa_heightmap.glb + env_coloa_terrain_layout.json) nang cap len Stylized PBR v4.0.",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/environment/env_coloa_heightmap.glb",
+      "drive_file_id": "1HwYE4xy42pqFdzrRtzk1NueEZFn-WNqf",
+      "drive_url": "https://drive.google.com/file/d/1HwYE4xy42pqFdzrRtzk1NueEZFn-WNqf/view?usp=drivesdk",
+      "size_bytes": 862856,
+      "sha256": "19771673c340b54443ba0daf348c96576e6d88dd48885e937ce4b1c4ce5a5f84"
+    },
+    {
+      "path": "02_ASSETS_3D/environment/env_coloa_terrain_layout.json",
+      "drive_file_id": "1C9sQzcy4nVEI9IcvkJ4kw8zO3k_gGVqJ",
+      "drive_url": "https://drive.google.com/file/d/1C9sQzcy4nVEI9IcvkJ4kw8zO3k_gGVqJ/view?usp=drivesdk",
+      "size_bytes": 113881,
+      "sha256": "34086c88369b665bf8a54aba8eb3b40037c12cbf1d0e85bdda81a30b12f32034"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG27_terrain_qa_v4.jpg",
+      "drive_file_id": "1THCji8vBzPWQELPUQHgcRVzsvmyOlB2G",
+      "drive_url": "https://drive.google.com/file/d/1THCji8vBzPWQELPUQHgcRVzsvmyOlB2G/view?usp=drivesdk",
+      "dimensions": "1600x1040",
+      "format": "JPEG Q95",
+      "size_bytes": 470467,
+      "sha256": "cb0252209057afd4ba278a4245e1d312e5ce01e915a5597d980974ab32214e8b"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "magic_header_valid": true,
+    "nodes": [
+      "Env_CoLoa_Heightmap_Root",
+      "Terrain_CoLoa_3Rings",
+      "Water_HoangGiang_Moats"
+    ],
+    "triangles_total": 1490,
+    "triangles_breakdown": {
+      "Terrain_CoLoa_3Rings": 1458,
+      "Water_HoangGiang_Moats": 32
+    },
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "poly_budget_pass": true,
+    "size_budget_pass": true,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "bbox_min_glb_m": [-120.0, 0.0, -120.0],
+    "bbox_max_glb_m": [120.0, 7.517, 120.0],
+    "water_surface_glb_y_m": 0.6,
+    "shoreline_foam_and_wet_roughness": true,
+    "emissive_map_included": "CoLoa_Terrain_Emissive_256",
+    "emissive_torch_anchors_count": 10,
+    "normal_map_max_unit_dev": 0.00639,
+    "embedded_textures_count": 7,
+    "nan_inf_count": 0,
+    "qa_contact_sheet_jpeg_q95": "1600x1040 JPEG Q95"
+  },
+  "upgrade_summary": "Nâng cấp toàn diện PG27 Địa hình 3D & tọa độ 3 vòng thành Cổ Loa (env_coloa_heightmap.glb + env_coloa_terrain_layout.json) lên chuẩn Stylized PBR Painterly Realism v4.0: (1) Bổ sung viền bọt nước & độ bóng bờ ẩm tại đúng cao độ chuẩn Y=0.600m GLB (0.000m World); (2) Nhúng bản đồ Emissive 256px PNG 24-bit Lossless với 10 điểm ánh đuốc/lò than (4 góc sân Chính Điện, 5 cổng thành, 1 bến sông Hoàng Giang) phục vụ pha Đêm Công Thành PG28; (3) Duy trì trọn bộ 7 ảnh PNG 24-bit không suy hao (max_dev=0,00639 < 0,01), 1.490/1.500 tris, 809 đỉnh, 2 draw calls, 842,6 KB (<=1,0 MB), 0 NaN/Inf và nâng cấp env_coloa_terrain_layout.json lên schema v4.0.0 tương thích ngược 100%."
+}

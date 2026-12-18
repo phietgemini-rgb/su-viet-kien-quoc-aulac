@@ -1,0 +1,89 @@
+{
+  "job_id": "REFINE_PG19_v10",
+  "task_id": "PG19",
+  "phase": "phase_2_refine_v10",
+  "version": "v10.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg05_4d8b",
+  "schedule_name": "AULAC_PG05",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T22:41:15Z",
+  "asset_title": "Mô hình 3D Kỳ đài Trống Đồng Ngọc Lũ Hero (Stylized PBR v10.0 — 14-Ray Sunburst)",
+  "style_contract": {
+    "name": "ASSET_STYLE_CONTRACT.json",
+    "version": "2.0.0",
+    "style_target": "Stylized PBR Painterly Realism v10.0 (Age of Empires IV / Manor Lords)"
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_shrine_bronze_drum.glb",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_file_id": "1Z7OZkAVORRRSeBdit9Pfz_PgfSMaJM_x",
+      "view_url": "https://drive.google.com/file/d/1Z7OZkAVORRRSeBdit9Pfz_PgfSMaJM_x/view?usp=drivesdk",
+      "size_bytes": 651760,
+      "size_kb": 636.48,
+      "sha256": "ec296417f9cd2cd172b6d8ec5b241ff80dea60e42c449dbac5ccca2045cda5c9"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG19_shrine_v10_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1YtjT-mIDz0DRP5P5UCfL5XKcDSyv_BZc",
+      "view_url": "https://drive.google.com/file/d/1YtjT-mIDz0DRP5P5UCfL5XKcDSyv_BZc/view?usp=drivesdk",
+      "resolution": "1600x1160",
+      "format": "JPEG Q95",
+      "size_bytes": 967447
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "triangles": 2958,
+    "poly_budget_building": "400-3500",
+    "vertices": 4421,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "materials": 1,
+    "textures_count": 4,
+    "atlas_resolution": "512x512",
+    "normal_encoding": "PNG lossless",
+    "orm_encoding": "PNG lossless",
+    "normal_max_dev": 0.0,
+    "tangent_vec4_present": true,
+    "tangent_max_dev": 0.0,
+    "tangent_bad_w": 0,
+    "file_size_kb": 636.48,
+    "max_file_size_kb": 1536.0,
+    "crease_angle_deg": 38.0,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-4.97, 0.0, -4.9472],
+    "bbox_max": [4.97, 5.66, 4.9472],
+    "dimensions_m": [9.94, 5.66, 9.8944],
+    "nan_inf_count": 0,
+    "oob_indices": 0,
+    "degenerate_tris": 0,
+    "gates_passed": "8/8",
+    "nodes_preserved": [
+      {"name": "Shrine_Sun_Plinth", "triangles": 780, "vertices": 1166, "material": "mat_ngoclu_shrine_unified_pbr_v10"},
+      {"name": "Hero_NgocLu_Bronze_Drum", "triangles": 706, "vertices": 899, "material": "mat_ngoclu_shrine_unified_pbr_v10"},
+      {"name": "Ceremonial_Pavilion_Pillars", "triangles": 816, "vertices": 1276, "material": "mat_ngoclu_shrine_unified_pbr_v10"},
+      {"name": "Sacred_Braziers_Emissive", "triangles": 656, "vertices": 1080, "material": "mat_ngoclu_shrine_unified_pbr_v10"}
+    ],
+    "qa_verdict": "PASS"
+  },
+  "v9_to_v10_upgrades": {
+    "baseline_report_drive_id": "1DN6DRcI95J183iLSBXGpxjGa8GzMnH_5",
+    "baseline_size_kb": 1105.56,
+    "new_size_kb": 636.48,
+    "size_reduction_pct": 42.43,
+    "summary": [
+      "Upgraded Q0 bronze drum tympanum to authentic 14-ray Ngoc Lu sunburst with sharper concentric Lac bird & sawtooth relief rings and deeper verdigris cavity occlusion.",
+      "Added curved terracotta boat-tile roof strips atop the 4 tie-beams/eave brackets and 4 vermilion-gold Au Lac banner pennants inside Ceremonial_Pavilion_Pillars (816 tris).",
+      "Optimized GLB size by 42.43% vs v9 (1,105.56 KB -> 636.48 KB) while retaining lossless PNG Tangent-Space Normal, lossless PNG ORM, and 24-bit Albedo/Emissive under 1 unified material (mat_ngoclu_shrine_unified_pbr_v10).",
+      "Verified TANGENT VEC4 (max_dev=0.0, w in {-1,+1}), 38-deg crease welding (4,421 verts), exact bottom-center pivot (0,0,0), 2,958 tris <= 3,500, 4/4 draw calls, and 8/8 Hard Gates PASS."
+    ]
+  },
+  "lock_file_id": "1oNNxQYgFyxq3lBuWsHhLdtXCSEKYUzVm"
+}

@@ -1,0 +1,58 @@
+{
+  "job_id": "REFINE_PG27_v5",
+  "task_id": "PG27",
+  "worker_id": "pg27_4d8b",
+  "account": "phiet.gemini@gmail.com",
+  "status": "passed",
+  "version": "5.0.0",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "completed_at_utc": "2026-12-17T18:03:35Z",
+  "deliverables": {
+    "env_coloa_heightmap_glb": {
+      "file_id": "1s8LBVyoXVVTq2SKn1f7vNldzdYjRpZkw",
+      "url": "https://drive.google.com/file/d/1s8LBVyoXVVTq2SKn1f7vNldzdYjRpZkw/view?usp=drivesdk",
+      "size_bytes": 964424,
+      "sha256": "51534e3405868b13f3d574abf92e797beac3ad7752a71a4390f191e3d992676a"
+    },
+    "env_coloa_terrain_layout_json": {
+      "file_id": "1AEeAPYirJXceJ4RLQ8M97Wv4PpFbnsk8",
+      "url": "https://drive.google.com/file/d/1AEeAPYirJXceJ4RLQ8M97Wv4PpFbnsk8/view?usp=drivesdk",
+      "size_bytes": 117710,
+      "sha256": "bf9e3189cea9e33a1c270148a4045ad21053346ea5a459c17b1163bd1751faa1",
+      "schema_version": "5.0.0"
+    },
+    "qa_contact_sheet_jpg": {
+      "file_id": "1uTHFofu2cfw1BucH9dKxMPxLRGKhCJ_K",
+      "url": "https://drive.google.com/file/d/1uTHFofu2cfw1BucH9dKxMPxLRGKhCJ_K/view?usp=drivesdk",
+      "filename": "PG27_terrain_qa_v5.jpg",
+      "resolution": "1600x1040",
+      "size_bytes": 497085
+    }
+  },
+  "qa_metrics": {
+    "triangles_total": 1490,
+    "triangles_budget": 1500,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "draw_calls_budget": 3,
+    "glb_size_kb": 941.8,
+    "glb_budget_kb": 1024.0,
+    "embedded_textures": 7,
+    "all_textures_pure_24bit_png": true,
+    "normal_map_max_unit_dev": 0.00554,
+    "water_surface_glb_y_m": 0.6,
+    "water_surface_world_y_m": 0.0,
+    "bbox_glb_min_m": [-120.0, 0.0, -120.0],
+    "bbox_glb_max_m": [120.0, 7.121, 120.0],
+    "nan_inf_count": 0,
+    "utf8_todo_errors": 0
+  },
+  "upgrades_v5": [
+    "Ring-adaptive 28x28 terrain grid (1,458 tris) + 5x5 water (32 tris) with analytical smooth normals and VEC4 tangents",
+    "Inlaid 12-ray Dong Son bronze sun-ray mosaic in Inner Citadel Royal Plaza (R < 15m, metallic 0.78, roughness 0.34)",
+    "Synced 12 Rampart Tower Socket stone foundation pads and upgraded Hoàng Giang water with directional river-current foam streaks",
+    "Expanded Night Siege Emissive 256px map from 10 to 14 torch/brazier anchors (Palace + 6 Gates + 2 Watchtowers + 2 River Dock/Sluice)",
+    "Improved unit-normal precision to max_dev=0.00554 (< 0.01) across 7/7 pure 24-bit Lossless PNGs"
+  ]
+}

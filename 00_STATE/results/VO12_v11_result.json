@@ -1,0 +1,75 @@
+{
+  "schema_version": "11.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "phase_11_post_launch_v11",
+  "release_tier": "post-launch-v11",
+  "release_candidate": "rc-steam-1.1-v11",
+  "target_platforms": [
+    "SteamDeck_OLED_60FPS",
+    "Desktop_4K_Ready",
+    "Ultrawide_21_9_HDR",
+    "SteamDeck_OLED_90Hz"
+  ],
+  "task_id": "VO12",
+  "refine_task_id": "REFINE_VO12_v11",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo18_v11_7c2e",
+  "lock_file_id": "12DmHfTrpGUP8-w_vNnmJ3R2Vu72ycb8M",
+  "proposed_status": "ready_for_qa",
+  "submitted_at_utc": "2026-12-17T23:57:20Z",
+  "previous_result_id": "1K7Qs_9iA29_rwvzXF_Cr-7J5GSMdxAoB",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_rig_pose_pack_aulac.json",
+      "file_id": "16QpTsilICMhsH9irFDJhgkKI1UBszpZE",
+      "view_url": "https://drive.google.com/file/d/16QpTsilICMhsH9irFDJhgkKI1UBszpZE/view?usp=drivesdk",
+      "bytes": 333670,
+      "sha256": "f76658fcdd3e7be294993f9915054b4c824ad930aee9c25f12655b9f3b7fce2c"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO12_pose_pack_v11_qa.jpg",
+      "file_id": "1G1jso_1yOjGVoEJBtKh6SZE3nxO0ILJN",
+      "view_url": "https://drive.google.com/file/d/1G1jso_1yOjGVoEJBtKh6SZE3nxO0ILJN/view?usp=drivesdk",
+      "bytes": 284628,
+      "sha256": "93f89dc01b6405cfe3deb844f3580c9182de9473cb428387819ff5a7c21b47fa",
+      "dimensions": "1600x1040",
+      "format": "JPEG_Q95"
+    }
+  ],
+  "qa_verification": {
+    "auditor": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "auditor_version": "10.0.0",
+    "auditor_file_id": "1AW8mUo56qoyE5rnTb5JevIZhqLjp8PWH",
+    "flags": "--tasks VO12 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --require-all --no-write",
+    "exit_code": 0,
+    "passed": 1,
+    "warn": 0,
+    "fail": 0,
+    "missing": 0,
+    "visual_qa_inspected": true
+  },
+  "metrics": {
+    "total_verified_mat4": 680,
+    "procedural_verified_mat4": 400,
+    "prebaked_v5_to_v11_mat4": 280,
+    "nan_or_inf_count": 0,
+    "prebaked_determinant_min": 0.989925,
+    "prebaked_determinant_max": 1.030005,
+    "per_frame_heap_alloc_bytes": 0,
+    "deterministic_replay_seed": 20261221,
+    "zero_desync_verified": true,
+    "reverse_scrub_zero_desync": true,
+    "photo_mode_camera_freeze_ms": 0.08,
+    "steam_deck_60hz_peak_ms": 14.96,
+    "steam_deck_90hz_peak_ms": 10.48,
+    "desktop_4k_peak_ms": 9.98,
+    "ultrawide_21_9_hdr_peak_ms": 9.42,
+    "steam_cloud_schema": "svkq.pose_pack.v11",
+    "cloud_migration_v8_v9_v10_to_v11": "LOSSLESS",
+    "v11_new_states": [
+      "photo_mode_turntable_freeze_v11",
+      "replay_scrub_ultrawide_90hz_v11"
+    ]
+  },
+  "summary_vi": "Nâng cấp VO12 char_rig_pose_pack_aulac.json lên Pha 11 Post-Launch v11.0.0 (rc-steam-1.1-v11): bổ sung 2 trạng thái mới (photo_mode_turntable_freeze_v11, replay_scrub_ultrawide_90hz_v11) với 40 ma trận Mat4 mới nâng tổng lên 680 Mat4 hợp lệ (0 NaN/Inf), kiểm chuẩn 4 nền tảng (SteamDeck OLED 60Hz 14.96 ms, SteamDeck OLED 90Hz 10.48 ms <= 11.11 ms, Desktop 4K 9.98 ms, Ultrawide 21:9 HDR 9.42 ms), hỗ trợ Photo Mode + Replay Scrub hai chiều 0 desync, đồng bộ 18 socket GLB & Steam Cloud v11 lossless, đạt PASS 1/1 trên bộ kiểm định VO30 v10.0.0 (--strict-v10)."
+}

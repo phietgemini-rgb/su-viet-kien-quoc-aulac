@@ -1,0 +1,82 @@
+{
+  "job_id": "REFINE_PG11_v8",
+  "base_task_id": "PG11",
+  "title": "Nâng cấp Stylized PBR v8.0 — Doanh trại & Trường bắn Cao Lỗ (L1–L3)",
+  "phase": "PHASE_2_STYLIZED_PBR_UPGRADE",
+  "lane": "ASSET_BUILDING",
+  "version": 8,
+  "worker_id": "pg11_7157",
+  "schedule_id": "8b561aee-451c-4953-ab57-af9a4ce11db9",
+  "started_at_utc": "2026-12-17T20:29:45Z",
+  "completed_at_utc": "2026-12-17T20:30:55Z",
+  "status": "COMPLETED",
+  "qa_verdict": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "supersedes_report_id": "1v8RKjbOlphDkH3IYpicJWiYC9dAbzhAq",
+  "lock_file_id": "1HiTahjAryXxPEgaQpcFOt_UgcVkh27Tk",
+  "deliverables": {
+    "glb_asset": {
+      "filename": "bld_barracks_l1_l3.glb",
+      "drive_file_id": "1OLJEDbFD6U7RzTzy2Tr7CidmOkRvnb23",
+      "view_url": "https://drive.google.com/file/d/1OLJEDbFD6U7RzTzy2Tr7CidmOkRvnb23/view?usp=drivesdk",
+      "size_bytes": 867336,
+      "size_kb": 847.0,
+      "sha256": "560e0add0efa17bed6910239a01f5f2278f0d09ff7309cb9bcf98b79d09050f7"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG11_barracks_qa_v8.jpg",
+      "drive_file_id": "1Jr5c_wpxym4jh_NUFiOm8il9QETwizN_",
+      "view_url": "https://drive.google.com/file/d/1Jr5c_wpxym4jh_NUFiOm8il9QETwizN_/view?usp=drivesdk",
+      "size_bytes": 509176,
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95",
+      "sha256": "8412690a40a8f6e8b26d6307467b5ac7664fbeb709367306f168dac421883106"
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "gltf_magic_valid": true,
+    "axes": "+Y up, +Z forward, 1 unit = 1m",
+    "nodes": ["bld_barracks_l1_l3_root", "Level_1", "Level_2", "Level_3"],
+    "total_tris": 3295,
+    "budget_max_tris": 3500,
+    "total_verts": 9885,
+    "draw_calls": 3,
+    "budget_max_draw_calls": 4,
+    "materials": [
+      "Mat_Barracks_Architecture_PBR",
+      "Mat_Barracks_DongSon_Bronze_PBR",
+      "Mat_Barracks_Torch_Emissive_PBR"
+    ],
+    "pbr_atlas_resolution": "512x512",
+    "nan_inf_count": 0,
+    "levels": {
+      "Level_1": {
+        "tris": 685,
+        "verts": 2055,
+        "dims_m": [6.391, 3.76, 5.082],
+        "pivot_min_y": 0.0
+      },
+      "Level_2": {
+        "tris": 1140,
+        "verts": 3420,
+        "dims_m": [7.722, 4.52, 6.111],
+        "pivot_min_y": 0.0
+      },
+      "Level_3": {
+        "tris": 1470,
+        "verts": 4410,
+        "dims_m": [8.99, 6.46, 6.992],
+        "pivot_min_y": 0.0
+      }
+    }
+  },
+  "upgrade_notes": [
+    "Bổ sung bậc thềm đá cửa chính (+Z) bo cạnh mềm ở cả 3 cấp độ (L1–L3).",
+    "Bổ sung giá khiên gỗ lim trưng bày khiên tròn đồng thau Lạc Việt chạm nổi Đông Sơn ở sườn trước sân (L1–L3).",
+    "Bổ sung giá chiêng đồng hiệu lệnh thao trường (Archery Command Bronze Gong Frame) với 2 trụ gỗ lim, xà ngang và mặt chiêng đồng ánh kim (L2–L3).",
+    "Bổ sung đèn lồng đá đốt lửa ban đêm (Rear Range Night Brazier) ở cuối trường bắn Level 3 giúp ánh sáng đêm 3 điểm hài hòa hơn.",
+    "Tăng cường độ nổi PBR Normal Map từ 4.0 lên 4.1 trên bộ texture atlas 512x512 đóng gói."
+  ]
+}

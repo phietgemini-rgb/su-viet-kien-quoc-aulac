@@ -1,0 +1,106 @@
+{
+  "job_id": "REFINE_PG19_v7",
+  "task_id": "PG19",
+  "phase": "phase_2_refine_v7",
+  "version": "v7.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg13_c49a",
+  "schedule_name": "AULAC_PG13",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T19:48:40Z",
+  "asset_title": "Mô hình 3D Kỳ đài Trống Đồng Ngọc Lũ Hero",
+  "style_contract": {
+    "name": "ASSET_STYLE_CONTRACT.json",
+    "version": "2.0.0",
+    "style_target": "Stylized PBR Painterly Realism v7.0 (Age of Empires IV / Manor Lords)"
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_shrine_bronze_drum.glb",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_file_id": "14l1R5h7fuvV0nYpnYzsyp6EAys6syn17",
+      "view_url": "https://drive.google.com/file/d/14l1R5h7fuvV0nYpnYzsyp6EAys6syn17/view?usp=drivesdk",
+      "size_bytes": 625680,
+      "size_kb": 611.02,
+      "sha256": "353708d1f3658257bf16d75a88dfe68b034dfa15d539fe58060cca0da09ebcde"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG19_shrine_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1ADZ4-QVbvNJIvZBakbgnnq1BcWB27_ul",
+      "view_url": "https://drive.google.com/file/d/1ADZ4-QVbvNJIvZBakbgnnq1BcWB27_ul/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 505723
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "triangles": 2544,
+    "poly_budget_building": "400-3500",
+    "vertices": 7632,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "materials": 1,
+    "textures_count": 4,
+    "atlas_resolution": "512x512",
+    "normal_encoding": "PNG lossless",
+    "normal_max_dev": 0.00578,
+    "file_size_kb": 611.02,
+    "max_file_size_kb": 1536.0,
+    "crease_angle_deg": 38.0,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-4.79, 0.0, -4.79],
+    "bbox_max": [4.79, 5.66, 4.79],
+    "dimensions_m": [9.58, 5.66, 9.58],
+    "nan_inf_count": 0,
+    "nodes_preserved": [
+      {
+        "name": "Shrine_Sun_Plinth",
+        "triangles": 804,
+        "vertices": 2412,
+        "material": "mat_ngoclu_shrine_unified_pbr_v7"
+      },
+      {
+        "name": "Hero_NgocLu_Bronze_Drum",
+        "triangles": 468,
+        "vertices": 1404,
+        "material": "mat_ngoclu_shrine_unified_pbr_v7"
+      },
+      {
+        "name": "Ceremonial_Pavilion_Pillars",
+        "triangles": 744,
+        "vertices": 2232,
+        "material": "mat_ngoclu_shrine_unified_pbr_v7"
+      },
+      {
+        "name": "Sacred_Braziers_Emissive",
+        "triangles": 528,
+        "vertices": 1584,
+        "material": "mat_ngoclu_shrine_unified_pbr_v7"
+      }
+    ],
+    "qa_verdict": "PASS"
+  },
+  "v6_to_v7_upgrades": {
+    "baseline_report_drive_id": "1ru7dHZXn_gk2jw89IBlbad4nmGErWnB9",
+    "baseline_size_bytes": 795896,
+    "size_reduction_bytes": 170216,
+    "size_reduction_pct": 21.39,
+    "baseline_triangles": 2826,
+    "baseline_vertices": 8478,
+    "baseline_materials": 2,
+    "new_materials": 1,
+    "summary": [
+      "Upgraded from 256-color quantized PNGs (v6) to full 24-bit color 512x512 Albedo & ORM + Lossless PNG Tangent-Space Normal (max_dev=0.00578) + 512x512 Night-Siege Emissive under 1 single unified material (mat_ngoclu_shrine_unified_pbr_v7).",
+      "Reduced GLB file size from 777.24 KB to 611.02 KB (-21.39%) and vertex count from 8,478 to 7,632 (-10.0%) while preserving all 5 canonical hierarchy nodes (4/4 draw calls <= 4).",
+      "Refined authentic Heger I Ngoc Lu bronze drum profile (flared foot, slender waist, bulging shoulder, overhanging 12-ray sunburst tympanum, 4 twin loop handles, 4 rim bronze toad figurines) atop a 3-tier 12-sided carved laterite plinth with 4 cardinal staircases and bronze lotus finials.",
+      "Verified smooth crease normals (38 deg), exact bottom-center pivot (0,0,0), 2,544 tris (<= 3,500), and 0 NaN/Inf."
+    ]
+  },
+  "lock_file_id": "1SyMXH1dqB_9lrIqL5fdKHfmbcjU6yYn4"
+}

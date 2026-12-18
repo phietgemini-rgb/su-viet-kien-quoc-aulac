@@ -1,0 +1,51 @@
+{
+  "job_id": "REFINE_PG01_v9",
+  "task_id": "PG01",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg28_f41a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASS",
+  "schema_version": "9.0.0",
+  "supersedes_version": "8.0.0",
+  "completed_at_utc": "2026-12-17T22:04:05Z",
+  "deliverables": {
+    "asset_json": {
+      "filename": "aulac_lore_balance_v9.json",
+      "drive_file_id": "1jIvf0msT5G9vONEm07EnYtcL4Z_07-Id",
+      "view_url": "https://drive.google.com/file/d/1jIvf0msT5G9vONEm07EnYtcL4Z_07-Id/view?usp=drivesdk",
+      "bytes": 64673,
+      "sha256": "374a454d3c705841ad878c6c4dfefbf9a365b9fd58e8a0bcf6ef47d8d79f10ad"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG01_lore_balance_v9_qa.jpg",
+      "drive_file_id": "1ZAZFdeFXYlBTQQYg490h27SgC5NG5A4Z",
+      "view_url": "https://drive.google.com/file/d/1ZAZFdeFXYlBTQQYg490h27SgC5NG5A4Z/view?usp=drivesdk",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95",
+      "bytes": 480343,
+      "visually_inspected": true
+    },
+    "lock_file_id": "1BqnwBbZFoJ29ChNFTdIGGXGyf4bIEFsb"
+  },
+  "v9_upgrades": [
+    "v9_stylized_pbr_cross_spec_sync: synced with PG28 env_sky_lighting_presets.json v8.0.0 (AuLacLightingV8UBO 24 uniforms / 352 B, EV swing <= 1.20, BRDF energy cap <= 0.95)",
+    "v9_brdf_silhouette_readability_gameplay_matrix: 5 Đông Sơn / Âu Lạc BRDF material classes linked to tactical role and silhouette contrast bonuses (+12% to +22%)",
+    "v9_auto_exposure_and_dapple_combat_modifiers: 4 time-of-day presets tied to crossbow accuracy, bamboo ambush stealth, and economy gather rate",
+    "v9_endgame_wave_escalation_and_morale_balance: Bronze Drum morale cascade (24m radius, +14% atk speed, 10% dmg reduction) and 6-wave survival margin verification"
+  ],
+  "qa_audit": {
+    "total_3tier_entities": 33,
+    "monotonic_pass_count": 33,
+    "monotonic_pass_rate_pct": 100.0,
+    "wave_count": 6,
+    "survival_margins": [1.21, 1.12, 1.14, 1.08, 1.08, 1.08],
+    "survival_margins_in_band_1_05_to_1_25": true,
+    "brdf_classes_verified": 5,
+    "max_brdf_energy_sum": 0.95,
+    "max_ev_swing_span": 1.2,
+    "backward_compatible_v1_to_v8": true,
+    "nan_inf_count": 0,
+    "utf8_clean": true,
+    "overall_status": "PASS"
+  }
+}

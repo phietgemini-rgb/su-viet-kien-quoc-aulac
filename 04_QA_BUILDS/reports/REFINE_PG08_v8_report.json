@@ -1,0 +1,70 @@
+{
+  "report_id": "REFINE_PG08_v8_report",
+  "task_id": "REFINE_PG08_v8",
+  "base_task_id": "PG08",
+  "asset_name": "Lò đúc đồng Đông Sơn (L1-L3)",
+  "lane": "ASSET_BUILDING",
+  "category": "buildings",
+  "worker_id": "pg18_8b3f",
+  "owner_account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG18",
+  "style_contract_version": "2.0.0",
+  "completed_at_utc": "2026-12-17T21:03:55Z",
+  "status": "PASS",
+  "qa_score": 100,
+  "qa_errors": [],
+  "qa_warnings": [],
+  "deliverables": {
+    "glb": {
+      "file_name": "bld_bronze_foundry_l1_l3_v8.glb",
+      "drive_id": "1R8zHA0EK_N7CBJiBb-hCfoldkNLP3i1c",
+      "view_url": "https://drive.google.com/file/d/1R8zHA0EK_N7CBJiBb-hCfoldkNLP3i1c/view?usp=drivesdk",
+      "bytes": 260180,
+      "size_mb": 0.2481,
+      "sha256": "fcde303de8dd2e0465718ac8683d82512f2c07accb3a9f6b77ecdf5ddee8bd5a"
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG08_foundry_v8_qa.jpg",
+      "drive_id": "1AhthZkXmZ0OLTxib5VLWfCccI3KTAMOa",
+      "view_url": "https://drive.google.com/file/d/1AhthZkXmZ0OLTxib5VLWfCccI3KTAMOa/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "bytes": 408572,
+      "sha256": "5fcd4dc1f08dfcc12581f3033fe92035c2b24ab09ef502dd6ee6acd53ed219c0"
+    }
+  },
+  "metrics": {
+    "triangles": 1740,
+    "vertices": 2618,
+    "indices_type": "UINT16",
+    "draw_calls": 3,
+    "draw_calls_per_level": 1,
+    "materials_count": 1,
+    "textures_count": 4,
+    "max_texture_px": 512,
+    "pbr_channels": {
+      "baseColor": 1,
+      "normal": 1,
+      "metallicRoughness": 1,
+      "occlusion": 1,
+      "emissive": 1
+    },
+    "pbr_v2_score": 100,
+    "nan_inf_count": 0,
+    "pivot_min_y": 0.0,
+    "coordinate_system": "+Y up / +Z forward, 1 unit = 1m",
+    "node_names": ["bld_bronze_foundry_l1_l3", "Level_1", "Level_2", "Level_3"],
+    "tiers": {
+      "Level_1": {"tris": 320, "verts": 472, "draw_calls": 1, "height_m": 3.282, "bbox_min": [-2.5, 0.0, -2.3], "bbox_max": [2.5, 3.282, 2.3]},
+      "Level_2": {"tris": 458, "verts": 716, "draw_calls": 1, "height_m": 4.75, "bbox_min": [-2.7, 0.0, -2.5], "bbox_max": [2.7, 4.75, 2.5]},
+      "Level_3": {"tris": 962, "verts": 1430, "draw_calls": 1, "height_m": 6.4, "bbox_min": [-2.9, 0.0, -2.7], "bbox_max": [2.9, 6.4, 2.7]}
+    }
+  },
+  "v7_to_v8_upgrades": {
+    "baseline_v7_report_id": "1qiHY0JUm7i2lgfM9bWJJb15zXv9xjmGs",
+    "baseline_v7_glb_id": "1j6HlxIb-cGxZGUNCSuy_eLSaB_BmdcdK",
+    "key_improvements": [
+      "Tối ưu mạnh mẽ dung lượng GLB giảm 54,6% (từ 559,9 KB xuống 254,1 KB) và giảm 40,9% tam giác (2.942 -> 1.740 tris) với đúng 1 draw call/cấp độ (Master Atlas 512x512 đủ 5 kênh PBR + Emissive) và căn chuẩn pivot tâm đáy (0,0,0) riêng cho từng cấp L1/L2/L3.",
+      "Nâng cấp cốt truyện kiến trúc Đông Sơn ở L3: Đại Lò hai tầng mái ngói cong hình thuyền gắn cặp tượng Chim Lạc & đĩa mặt trời đồng, tháp ống khói bát giác cổ đồng, cần cẩu rót dòng đồng nóng chảy phát sáng vào khuôn đúc Trống Đồng Ngọc Lũ, hai trống đồng trưng bày và 4 hỏa lò Emissive rực sáng ở chế độ Night Siege PG28."
+    ]
+  }
+}

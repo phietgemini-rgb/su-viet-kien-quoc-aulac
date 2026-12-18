@@ -1,0 +1,49 @@
+{
+  "schema_version": "5.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO22",
+  "lock_id": "REFINE_VO22_v5",
+  "phase": "phase_5_gold_master_v5",
+  "version": 5,
+  "worker_id": "vo05loop_v5_6e2a",
+  "schedule_name": "AULAC_VO05",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_ENEMY",
+  "title": "Đặc tả đội hình, khắc chế & AI đường đi — Gold Master v5.0.0",
+  "proposed_status": "ready_for_qa",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "lock_file_id": "1U8qc1-Wg9AmMH22AGW8s0WU_q1_1RoYM",
+  "finished_at_utc": "2026-12-17T17:32:30Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_formation_ai_specs.json",
+      "drive_file_id": "1NLTPlpBl8VWXPP7BMnUx5tKJV4yt6644",
+      "folder_id": "1jX0SnJSgQJTvTMYsOemsngJ6Leov96jj",
+      "view_url": "https://drive.google.com/file/d/1NLTPlpBl8VWXPP7BMnUx5tKJV4yt6644/view?usp=drivesdk",
+      "bytes": 98656,
+      "sha256": "9403b2e8c570a4a315ce08923bc77b968a70e3d42a3baeed616b1d42b01ab976"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO22_formation_ai_qa_v5.jpg",
+      "drive_file_id": "1CCKELIBKrAqZOuPp40qCqVL2Ve9wFgUh",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/1CCKELIBKrAqZOuPp40qCqVL2Ve9wFgUh/view?usp=drivesdk",
+      "bytes": 310887,
+      "resolution": "1600x1040",
+      "jpeg_quality": 95,
+      "sha256": "5c045aaa58098a2b93c894c616fa0b4e77df57c2760a434e9725f2d174866996"
+    }
+  ],
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v4.0.0 (--tasks VO22 --strict-pbr --strict-v3 --strict-v4 --require-all --no-write)",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0",
+    "visual_inspection": "PASS — 4 bảng kiểm định trực quan Gold Master v5.0.0 sắc nét, 0 đè chữ, 0 cắt nhãn."
+  },
+  "v5_upgrades": [
+    "Bổ sung v5_gold_master_combat_balance_certification: kiểm toán định lượng DPS & Effective HP L1->L3 cho 9/9 binh chủng địch (VO13..VO21), hợp đồng PRNG tất định Mulberry32 (0 desync replay) và 3 mức độ khó chiến dịch (STORY_HISTORICAL, STANDARD_COLOA, LEGENDARY_AN_DUONG_VUONG).",
+    "Bổ sung v5_gold_master_socket_and_pbr_sync đồng bộ các tài sản Gold Master v5.0.0 (4x512 + 6x256 PBR+Emissive, 9-10 Socket_*, trần VRAM <= 256 MB cho 250 đơn vị @ 60 FPS trên Steam/Electron).",
+    "Bổ sung 6 v5_steam_achievement_combat_triggers liên kết trực tiếp dữ liệu chiến đấu với hệ thống thành tựu Steam VO25.",
+    "PASS 100% trên VO30 qa_units_ui_audit_pack.py v4.0.0 (--strict-pbr --strict-v3 --strict-v4 --require-all) với EXIT 0, 0 WARN, 0 FAIL."
+  ]
+}

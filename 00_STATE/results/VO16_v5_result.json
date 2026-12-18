@@ -1,0 +1,81 @@
+{
+  "schema_version": "5.0.0",
+  "phase": "phase_5_gold_master_v5",
+  "version": "5.0.0",
+  "task_id": "VO16",
+  "title": "Mô hình 3D Kỵ binh giáp sắt quân Tần (Gold Master v5.0.0)",
+  "lane": "ASSET_UNIT_ENEMY",
+  "owner_email": "phiet.veo01@gmail.com",
+  "worker_id": "vo01loop_v5_3a9f",
+  "schedule_name": "AULAC_VO01",
+  "lock_file_id": "1X0bgkGI6kA66scfcbwc83_cxcE2L_j1a",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T17:36:05Z",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_cavalry.glb",
+      "drive_file_id": "1PDUHS-Mss8kTKEiMp1DzrOOu-lB0fS8b",
+      "view_url": "https://drive.google.com/file/d/1PDUHS-Mss8kTKEiMp1DzrOOu-lB0fS8b/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 503380,
+      "size_kb": 491.58,
+      "sha256": "b7410d710efa90c91d77a07891960b8fcd003d32777e3b068ecbc4821aea55a4"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO16_qin_cav_qa_v5.jpg",
+      "drive_file_id": "1ZEhJ0sCQdtfqw9_K3Vs8PoToQytejgA2",
+      "view_url": "https://drive.google.com/file/d/1ZEhJ0sCQdtfqw9_K3Vs8PoToQytejgA2/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1210",
+      "quality": 95,
+      "size_bytes": 334932,
+      "size_kb": 327.08,
+      "sha256": "cb984111ef633d78dd0a35f6d93a8251979ae2ef299258be265712ba194aaab1"
+    }
+  ],
+  "metrics": {
+    "triangles": 1031,
+    "triangle_budget": "250..1200",
+    "vertices_indexed": 1917,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "size_budget_kb": 600,
+    "crease_angle_deg": 36.0,
+    "max_normal_unit_error": 1.19e-07,
+    "max_tangent_dot_normal": 8.2e-08,
+    "nan_inf_count": 0,
+    "axes": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.397, 0.0, -1.1966],
+    "bounds_max": [0.4105, 2.7109, 1.8981],
+    "embedded_pbr_maps": 10,
+    "pbr_map_tier": "4x 512x512 HD (3 Albedo JPEG Q91 + 1 Honed Halberd Blade Emissive PNG lossless) + 6x 256x256 PNG lossless (3 Normal + 3 ORM)",
+    "emissive_factor": [0.24, 0.14, 0.08],
+    "socket_count": 10,
+    "sockets": [
+      "Socket_Lance_Tip",
+      "Socket_Lance_Impact",
+      "Socket_Rider_Helm",
+      "Socket_Rider_Chest",
+      "Socket_Rider_Hand_R",
+      "Socket_Horse_Head",
+      "Socket_Horse_Hoof_Dust",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ]
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v4.0.0",
+    "auditor_drive_file_id": "1KWRcvQHvxDtKWv15YJ1-B2FnJ4pUBYk_",
+    "flags": "--tasks VO16 --strict-pbr --strict-v3 --strict-v4 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1"
+  },
+  "upgrades_over_v4": [
+    "Nâng cấp toàn bộ 10 bản đồ PBR lên tầng Gold Master v5.0.0: 4x 512x512px HD (3 Albedo JPEG Q91 + 1 bản đồ Emissive ánh thép kích kỵ PNG lossless) kết hợp 6x 256x256px PNG lossless (3 Normal + 3 ORM) trong tổng dung lượng gọn 491,58 KB (<= 600 KB).",
+    "Nén đỉnh chỉ mục (1.917 đỉnh cho 1.031 tris, 3/3 draw calls), siết góc nếp mượt crease <= 36° và tính toán trực giao Gram-Schmidt TANGENT VEC4 (max |T.N| = 8.20e-8, max normal err = 1.19e-7).",
+    "Gắn đủ 10 điểm neo Socket_* liên-module (VFX VO27, Audio VO26, Rig VO12, Formation AI VO22, HUD VO28, Portrait VO29) kèm gltf.extras schema_version 5.0.0 Gold Master.",
+    "Đạt PASS 100% (2/2, 0 WARN, 0 FAIL) với bộ kiểm định VO30 v4.0.0 --strict-pbr --strict-v3 --strict-v4 --require-all và đính kèm bảng ảnh QA 1600x1210 JPEG Q95."
+  ]
+}

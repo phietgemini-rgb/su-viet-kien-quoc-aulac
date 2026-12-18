@@ -1,0 +1,63 @@
+{
+  "job_id": "REFINE_PG30_v9",
+  "base_asset_id": "PG30",
+  "asset_name": "qa_buildings_env_audit_pack_v9.py",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG02",
+  "worker_id": "pg02_4d7b",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "status": "COMPLETED_PASS",
+  "qa_verdict": "PASS",
+  "qa_score": 100,
+  "started_at_utc": "2026-12-17T22:17:40Z",
+  "completed_at_utc": "2026-12-17T22:18:30Z",
+  "baseline_v8": {
+    "report_id": "1z8OuFtGDnHqOiq-4qdm4ddTFBzkmp6Lj",
+    "script_id": "11x8aQ7zwgYPMrQTIYVWKY3t8iQ5AN-Ll",
+    "hard_gates": "G1..G10",
+    "self_tests": "9/9"
+  },
+  "deliverables": {
+    "script": {
+      "file_name": "qa_buildings_env_audit_pack_v9.py",
+      "drive_file_id": "1vixUHHDOcT75rI0lVrKICSoyPijWViY1",
+      "view_url": "https://drive.google.com/file/d/1vixUHHDOcT75rI0lVrKICSoyPijWViY1/view?usp=drivesdk",
+      "size_bytes": 33266,
+      "line_count": 802,
+      "sha256": "bc20f2ca9e604744b0da37d0ef9ad4d9443783834bb7235a9bd82ec022e682c3",
+      "py_compile_ok": true
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG30_audit_v9_qa.jpg",
+      "drive_file_id": "17vLM9qxkba_0GkmVpREa_Z9w4HopMuqP",
+      "view_url": "https://drive.google.com/file/d/17vLM9qxkba_0GkmVpREa_Z9w4HopMuqP/view?usp=drivesdk",
+      "size_bytes": 487567,
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "sha256": "f729c8efe4f2841e3e5307a200051cd33dc2ea21d7214ad4bf909041506d42b5"
+    },
+    "lock_file_id": "1FJ3MIjInr0UBhVu5dcxeZ8obdnGgKnPU"
+  },
+  "v9_upgrades": [
+    "Multi-version resolver extended to v10 -> v9 -> v8 -> ... -> v1 with delimiter-safe regex",
+    "Hard Gate G11 (Lossless PNG Normal Map & Tangent-Space Unit-Length Integrity): rejects lossy JPEG normal maps, verifies unit-length tangent vectors (max_dev <= 0.035) and positive hemisphere (negZ <= 0.5%)",
+    "Hard Gate G12 (ORM Channel Calibration & Night-Siege Emissive Check): rejects flat-constant ORM textures, validates AO mean >= 0.55, roughness variance >= 0.025, metallic calibration, and emissiveTexture presence",
+    "Self-test suite expanded from 9/9 to 12/12 deterministic binary GLB unit fixtures (+case_10_fail_jpeg_normal_map, +case_11_fail_non_unit_normal_png, +case_12_fail_constant_orm_plastic)",
+    "Built-in 1600x1040 JPEG Q95 executive QA dashboard renderer"
+  ],
+  "verification": {
+    "hard_gates": "G1..G12",
+    "self_tests_passed": "12/12",
+    "golden_benchmark_score": 100.0,
+    "golden_benchmark_gates": "12/12",
+    "golden_normal_mime": "image/png",
+    "golden_normal_max_dev": 0.00882,
+    "golden_normal_neg_z_pct": 0.0,
+    "golden_orm_ao_mean": 0.798,
+    "golden_orm_rough_std": 0.179,
+    "golden_orm_metal_max": 0.88,
+    "resolver_all_ok": true
+  }
+}

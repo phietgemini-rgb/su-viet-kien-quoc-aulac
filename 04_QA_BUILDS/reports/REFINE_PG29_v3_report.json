@@ -1,0 +1,80 @@
+{
+  "job_id": "REFINE_PG29_v3",
+  "base_task_id": "PG29",
+  "phase": 2,
+  "version": 3,
+  "worker_id": "pg29_7f4a",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_ENV_QA",
+  "title": "Nâng cấp Stylized PBR Painterly Realism v3.0 — Mũi tên đồng 3 cạnh, loạt Nỏ Thần & sóng nước (PG29)",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "status": "completed_ready_for_qa",
+  "finished_at_utc": "2026-12-17T15:22:30Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/vfx/vfx_projectiles_traps.glb",
+      "drive_file_id": "1H0bnua2_i4x7uXGSg2LswZ6RDwZnA6he",
+      "size_bytes": 763580,
+      "sha256": "63b2a132934cb9cb9770dceb92ab66d6098229783c5be9113ed8af34f1ef5b49",
+      "mime_type": "model/gltf-binary"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG29_vfx_v3_qa.jpg",
+      "drive_file_id": "1U9n7OsztxuMkeOwCfD5iSl-3yEETw_Lx",
+      "size_bytes": 562552,
+      "sha256": "ed2ace36c8dd72774f0b47ff51d96f1ac3a1bbf9784840bae9f661d0c4b0cd7f",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1040"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "zero_nan_inf": true,
+    "utf8_clean": true,
+    "total_triangles": 1332,
+    "poly_budget_range": [150, 1500],
+    "total_vertices": 1825,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "embedded_pbr_textures": 8,
+    "texture_resolution": "512x512",
+    "normal_and_orm_format": "Lossless PNG (unit-normalized tangent normals + unified R=AO, G=Roughness, B=Metallic)",
+    "occlusion_texture_coverage": "3/3 materials",
+    "file_size_mb": 0.7282,
+    "max_file_size_mb": 1.0,
+    "smooth_bevel_crease_deg": 38.0,
+    "nodes": {
+      "Bolt_Bronze_3Wing": {
+        "tris": 176,
+        "verts": 248,
+        "pivot": [0.0, 0.0, 0.0],
+        "bbox_min": [-0.055, 0.0, -0.55],
+        "bbox_max": [0.055, 0.1005, 0.55]
+      },
+      "Volley_Divine_Crossbow_5": {
+        "tris": 736,
+        "verts": 1045,
+        "pivot": [0.0, 0.0, 0.0],
+        "bbox_min": [-0.6415, 0.0, -0.7704],
+        "bbox_max": [0.6415, 0.5805, 0.7704]
+      },
+      "Wave_Water_Bronze_Drum": {
+        "tris": 420,
+        "verts": 532,
+        "pivot": [0.0, 0.0, 0.0],
+        "bbox_min": [-1.8416, 0.0, -1.7306],
+        "bbox_max": [1.8416, 0.1566, 1.7306]
+      }
+    }
+  },
+  "upgrades_from_v2": [
+    "Chuyển toàn bộ Normal Map và Unified ORM Map (R=AO, G=Roughness, B=Metallic) từ JPEG nén suy hao sang Lossless PNG 512x512 tái chuẩn hóa pháp tuyến đơn vị, triệt tiêu hoàn toàn nhiễu khối trên đồng thau Đông Sơn và mặt sóng.",
+    "Bổ sung đầy đủ occlusionTexture cho cả 3/3 vật liệu (v2 trước đó 0/3 có occlusionTexture), tăng chiều sâu hốc gỉ đồng xanh verdigris, khấc tre và rãnh hoa văn Trống Đồng Ngọc Lũ.",
+    "Tái cấu trúc hình học 3 node chuẩn Three.js (Bolt_Bronze_3Wing 176 tris, Volley_Divine_Crossbow_5 736 tris với đội hình chữ V 3D phân tầng + cung xung kích bo vát, Wave_Water_Bronze_Drum 420 tris gợn sóng hữu cơ 12 nhịp Mặt Trời) đạt 1.332/1.500 tris, 3/3 draw calls, 0,728 MB <= 1,0 MB, pivot (0,0,0) chính xác."
+  ]
+}

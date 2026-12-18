@@ -1,0 +1,80 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO08",
+  "lock_id": "REFINE_VO08_v3",
+  "phase": "phase_3_masterwork_pbr_v3",
+  "worker_id": "vo08_v3_9d4b",
+  "schedule_name": "AULAC_VO08",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_AULAC",
+  "title": "Nâng cấp Pha 3 Masterwork Stylized PBR v3.0.0 — Dân làng & thợ đắp thành Âu Lạc",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "finished_at_utc": "2026-12-17T15:52:40Z",
+  "lock_file_id": "1TrfrHtz56X7GWtbbf4xFhHdWP8dxsY5a",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_villager_builder.glb",
+      "file_name": "unit_aulac_villager_builder.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1CSRZsmgG6iGuCjwjJglFQ6EM8H6rHDID",
+      "view_url": "https://drive.google.com/file/d/1CSRZsmgG6iGuCjwjJglFQ6EM8H6rHDID/view?usp=drivesdk",
+      "bytes": 476620,
+      "size_kb": 465.45,
+      "sha256": "f23900a60b141a4b8ff96d3c10c14dff65949515cf7cf1d2e8488ae653a6dfdd"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO08_villager_qa.jpg",
+      "file_name": "VO08_villager_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1O0Uh3aZ7ZaZBzxeHbGDTv7-p-KmfLXtJ",
+      "view_url": "https://drive.google.com/file/d/1O0Uh3aZ7ZaZBzxeHbGDTv7-p-KmfLXtJ/view?usp=drivesdk",
+      "bytes": 405771,
+      "size_kb": 396.26,
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "sha256": "3fa5050af50ed98971be6b9e1c5ea82564be6429d050b38e82fbe8bbe1a6e08d"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "gltf_magic_valid": true,
+    "coordinate_system": "+Y_up_+Z_forward_1unit_1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "dimensions_m": [1.527, 1.792, 0.842],
+    "triangles": 1193,
+    "vertices": 2227,
+    "raw_vertices_before_weld": 3579,
+    "vertex_weld_reduction_pct": 37.8,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "smooth_crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "zero_tangent_count": 0,
+    "invalid_tangent_w_count": 0,
+    "embedded_pbr_textures_count": 9,
+    "texture_tier": "v3_hd",
+    "texture_spec": "9x 256x256 (3 Albedo JPEG Q90 + 3 Normal PNG lossless + 3 ORM PNG lossless with full occlusionTexture on 3/3 materials)",
+    "materials": [
+      "Mat_PBR_Villager_Body_Attire",
+      "Mat_PBR_Villager_NonLa_EarthBaskets",
+      "Mat_PBR_Villager_Mallet_BronzeFittings"
+    ],
+    "scene_nodes": [
+      "unit_aulac_villager_builder_root",
+      "Villager_Body_Attire_PBR",
+      "Villager_NonLa_EarthBaskets_PBR",
+      "Villager_Mallet_BronzeFittings_PBR",
+      "Socket_Mallet_Hit",
+      "Socket_Yoke_Load",
+      "Socket_Ground_Step",
+      "Socket_Unit_HUD"
+    ],
+    "vo30_v3_strict_pbr_audit": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "qa_contact_sheet_visually_inspected": true
+  },
+  "notes": "Hoàn tất nâng cấp Pha 3 (Masterwork Stylized PBR v3.0.0) cho Dân làng & thợ đắp thành Âu Lạc (VO08): nâng toàn bộ 9 bản đồ PBR lên chuẩn HD 256x256 (3 Albedo JPEG Q90 + 3 Normal PNG + 3 ORM PNG đủ kênh occlusionTexture trên 3/3 vật liệu và emissiveFactor hợp lệ), hàn đỉnh indexed giảm 37,8% (3.579 xuống 2.227 đỉnh, 1.193 tris, 3 draw calls, 465,45 KB), xuất TANGENT VEC4 trực chuẩn Gram-Schmidt, gắn 4 node socket liên-module (Socket_Mallet_Hit, Socket_Yoke_Load, Socket_Ground_Step, Socket_Unit_HUD) kèm extras, vượt qua 100% kiểm định VO30 v3.0.0 --strict-pbr --strict-v3 (PASS 2/2, v3: 1/1, 0 WARN, 0 FAIL) và kiểm tra trực quan ảnh QA 6 góc 1600x1080 JPEG Q95."
+}

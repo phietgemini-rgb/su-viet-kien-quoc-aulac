@@ -1,0 +1,65 @@
+{
+  "job_id": "REFINE_PG19_v3",
+  "base_task_id": "PG19",
+  "worker_id": "pg05_9f3c",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_BUILDING",
+  "title": "Mô hình 3D Kỳ đài Trống Đồng Ngọc Lũ Hero (Stylized PBR v3.0)",
+  "status": "completed_qa_verified",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "completed_at_utc": "2026-12-17T15:40:30Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_shrine_bronze_drum.glb",
+      "drive_file_id": "1bGvQZWMHSbHCyV77_RQ6Fc7AkKlNuees",
+      "view_url": "https://drive.google.com/file/d/1bGvQZWMHSbHCyV77_RQ6Fc7AkKlNuees/view?usp=drivesdk",
+      "size_bytes": 542532,
+      "sha256": "71adc4d0dec2d839aa2d2976eab03644f9eca8f84e99df6e70ce3e547dc50c9c",
+      "mime_type": "model/gltf-binary"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG19_shrine_v3_qa.jpg",
+      "drive_file_id": "1nZ30j5M3xPnX8IjdV7N14hMLdoLSkikp",
+      "view_url": "https://drive.google.com/file/d/1nZ30j5M3xPnX8IjdV7N14hMLdoLSkikp/view?usp=drivesdk",
+      "size_bytes": 740020,
+      "sha256": "73a0c2f2024c0f7df2acfacb720fb6bd8e5215ccc21762282b26f1baa86412b9",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1160"
+    }
+  ],
+  "geometry_and_pbr_metrics": {
+    "total_tris": 3498,
+    "tris_budget_max": 3500,
+    "total_verts": 5286,
+    "draw_calls": 4,
+    "draw_calls_max": 4,
+    "embedded_textures_count": 14,
+    "texture_max_resolution_px": 512,
+    "smooth_crease_angle_deg": 38.0,
+    "bbox_min": [-4.77, 0.0, -4.77],
+    "bbox_max": [4.77, 4.48, 4.77],
+    "pivot_grounded_min_y_zero": true,
+    "zero_nan_inf": true,
+    "node_hierarchy": [
+      "Shrine_Bronze_Drum_Root",
+      "Stone_RammedEarth_Podium",
+      "Ironwood_Lacquer_Cradle_Pillars",
+      "DongSon_Bronze_Drum_SunAltar",
+      "Sacred_Brazier_Flames_SunEmissive"
+    ]
+  },
+  "v3_upgrades_summary": [
+    "Bổ sung vật liệu phát sáng thứ 4 chuyên biệt (Mat_Sacred_Flame_Emissive_PBR, 4/4 draw calls đạt đúng trần ngân sách) với 4 cụm ngọn lửa 3D điêu khắc trên 4 chảo đồng góc đài thờ.",
+    "Bổ sung bản đồ Emissive cho mặt trời 12 cánh Ngọc Lũ trên Mat_DongSon_Bronze_PBR (emissiveFactor [0.42, 0.30, 0.10]) đồng bộ trực tiếp với preset Hoàng hôn báo động & Đêm công thành (PG28).",
+    "Nâng độ tương phản nổi khối 14 texture PBR nhúng (Albedo/Normal/ORM/Emissive <= 512px): tăng độ bóng sơn son thếp vàng trên cột gỗ lim, sắc nét hơn mạch đá bậc tam cấp và gỉ đồng xanh ngọc trong rãnh hoa văn.",
+    "Xuất ảnh kiểm định 6 góc PG19_shrine_v3_qa.jpg (1600x1160 JPEG Q95) bao gồm góc Đêm công thành với bloom ánh lửa và góc cận cảnh kiểm tra vật liệu PBR."
+  ],
+  "verification": {
+    "gltf2_magic_valid": true,
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "qa_image_visually_verified": true
+  }
+}

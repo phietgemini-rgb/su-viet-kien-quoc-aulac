@@ -1,0 +1,8903 @@
+{
+  "schema_version": "12.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "chapter_id": "CH01_AULAC_COLOA",
+  "task_id": "PG27",
+  "title": "Bản đồ địa hình 3D 240x240m 3 vòng thành đất xoắn ốc Cổ Loa, thủy hệ Hoàng Giang – Đầm Cả & 18 ô quy hoạch",
+  "updated_at_utc": "2026-12-17T20:07:30Z",
+  "cross_spec_alignment": {
+    "lore_and_balance_ref": "01_DATA_REFS/specs/aulac_lore_balance.json",
+    "buildings_catalog_ref": "01_DATA_REFS/specs/buildings_catalog.json",
+    "waves_campaign_ref": "01_DATA_REFS/specs/waves_campaign_aulac.json",
+    "style_contract_ref": "01_DATA_REFS/architecture/ASSET_STYLE_CONTRACT.json",
+    "heightmap_glb_ref": "02_ASSETS_3D/environment/env_coloa_heightmap.glb"
+  },
+  "coordinate_and_datum_contract": {
+    "map_dimensions_m": [
+      240.0,
+      240.0
+    ],
+    "bounds_x_m": [
+      -120.0,
+      120.0
+    ],
+    "bounds_z_m": [
+      -120.0,
+      120.0
+    ],
+    "gltf_up_axis": "+Y",
+    "gltf_forward_axis": "+Z",
+    "compass_mapping": {
+      "NORTH": "-Z",
+      "SOUTH_HOANG_GIANG": "+Z",
+      "EAST": "+X",
+      "WEST": "-X"
+    },
+    "glb_pivot_bottom_center": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "glb_scene_placement_offset_world_m": [
+      0.0,
+      -0.6,
+      0.0
+    ],
+    "water_surface_world_y_m": 0.0,
+    "water_surface_glb_y_m": 0.6,
+    "deepest_moat_bed_world_y_m": -0.6,
+    "palace_core_world_pos_m": [
+      0.0,
+      2.4,
+      0.0
+    ]
+  },
+  "spiral_rings_and_hydrology": {
+    "rings": [
+      {
+        "ring_id": "RING_OUTER",
+        "name_vi": "Thành Ngoại (Chu vi lịch sử 8.000m -> bán kính bản đồ 105.0m)",
+        "gameplay_map_radius_m": 105.0,
+        "ground_elevation_m": 0.8,
+        "wall_crest_elevation_m": 4.5,
+        "moat_outer_radius_m": 112.0,
+        "moat_inner_radius_m": 104.0,
+        "chokepoints": [
+          {
+            "node_id": "GATE_OUTER_NORTH",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              0.0,
+              0.8,
+              -102.0
+            ],
+            "sector": "NORTH"
+          },
+          {
+            "node_id": "GATE_OUTER_EAST",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              102.0,
+              0.8,
+              -14.0
+            ],
+            "sector": "EAST"
+          },
+          {
+            "node_id": "GATE_OUTER_WEST",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              -102.0,
+              0.8,
+              12.0
+            ],
+            "sector": "WEST"
+          },
+          {
+            "node_id": "DOCK_HOANG_GIANG",
+            "building_ref": "bld_river_dock_l1_l3",
+            "pos": [
+              18.0,
+              0.2,
+              96.0
+            ],
+            "sector": "RIVER_HOANG_GIANG"
+          },
+          {
+            "node_id": "SLUICE_HOANG_GIANG",
+            "building_ref": "bld_dyke_sluice",
+            "pos": [
+              50.0,
+              0.2,
+              94.0
+            ],
+            "sector": "RIVER_HOANG_GIANG"
+          }
+        ]
+      },
+      {
+        "ring_id": "RING_MIDDLE",
+        "name_vi": "Thành Trung & Thủy môn Đầm Cả (Chu vi lịch sử 6.500m -> bán kính bản đồ 68.0m)",
+        "gameplay_map_radius_m": 68.0,
+        "ground_elevation_m": 1.4,
+        "wall_crest_elevation_m": 6.0,
+        "moat_outer_radius_m": 78.0,
+        "moat_inner_radius_m": 70.0,
+        "chokepoints": [
+          {
+            "node_id": "GATE_MIDDLE_EAST_WATERGATE",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              68.0,
+              1.4,
+              -8.0
+            ],
+            "sector": "EAST"
+          },
+          {
+            "node_id": "GATE_MIDDLE_NORTHWEST",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              -64.0,
+              1.4,
+              -22.0
+            ],
+            "sector": "NORTH"
+          },
+          {
+            "node_id": "GATE_MIDDLE_SOUTHWEST",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              -63.0,
+              1.4,
+              25.0
+            ],
+            "sector": "WEST"
+          },
+          {
+            "node_id": "GATE_MIDDLE_SOUTH",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              16.0,
+              1.4,
+              66.0
+            ],
+            "sector": "RIVER_HOANG_GIANG"
+          },
+          {
+            "node_id": "BASIN_DAM_CA_LAGOON",
+            "building_ref": "unit_aulac_warboat",
+            "pos": [
+              34.0,
+              0.5,
+              56.0
+            ],
+            "sector": "RIVER_HOANG_GIANG"
+          }
+        ]
+      },
+      {
+        "ring_id": "RING_INNER",
+        "name_vi": "Thành Nội — Ngự triều di quy & 18 ụ hỏa hồi (Chu vi lịch sử 1.650m -> bán kính bản đồ 32.0m)",
+        "gameplay_map_radius_m": 32.0,
+        "ground_elevation_m": 2.4,
+        "wall_crest_elevation_m": 7.4,
+        "moat_outer_radius_m": 40.0,
+        "moat_inner_radius_m": 33.0,
+        "chokepoints": [
+          {
+            "node_id": "GATE_INNER_SOUTH",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              8.0,
+              2.1,
+              32.0
+            ],
+            "sector": "SOUTH"
+          },
+          {
+            "node_id": "BASTION_INNER_NORTHWEST",
+            "building_ref": "bld_wall_straight_corner",
+            "pos": [
+              -23.0,
+              2.2,
+              -23.0
+            ],
+            "sector": "WEST"
+          },
+          {
+            "node_id": "CITADEL_PALACE_CORE",
+            "building_ref": "bld_palace_l1_l3",
+            "pos": [
+              0.0,
+              2.4,
+              0.0
+            ],
+            "sector": "CORE"
+          }
+        ]
+      }
+    ],
+    "water_bodies": [
+      {
+        "water_id": "RIVER_HOANG_GIANG",
+        "name_vi": "Sông Hoàng Giang",
+        "water_level_world_y_m": 0.0,
+        "bed_elevation_world_y_m": -0.6,
+        "channel_z_range_m": [
+          94.0,
+          120.0
+        ],
+        "navigable_by_warboats": true
+      },
+      {
+        "water_id": "LAGOON_DAM_CA",
+        "name_vi": "Quân cảng nội địa Đầm Cả (5 nhánh lạch thông Hào Trung & Hoàng Giang)",
+        "center_xz_m": [
+          38.0,
+          60.0
+        ],
+        "radius_xz_m": [
+          18.5,
+          22.0
+        ],
+        "water_level_world_y_m": 0.0,
+        "bed_elevation_world_y_m": -0.55,
+        "controlled_by_sluice": "SLUICE_HOANG_GIANG",
+        "navigable_by_warboats": true
+      },
+      {
+        "water_id": "MOAT_SPIRAL_TRIPLE",
+        "name_vi": "Hệ thống 3 vòng Hào Ngoại (r=108.5m), Hào Trung (r=74.0m) & Hào Nội (r=36.8m)",
+        "water_level_world_y_m": 0.0,
+        "wading_speed_multiplier": 0.55,
+        "wading_armor_penalty": -2
+      }
+    ]
+  },
+  "building_plots_count": 18,
+  "building_plots": [
+    {
+      "plot_id": "PLOT_01",
+      "slot_index": 1,
+      "name_vi": "Nền Chính Điện Ngự Triều Di Quy (Tâm Thành Nội)",
+      "ring_id": "RING_INNER",
+      "default_building_id": "bld_palace",
+      "allowed_building_ids": [
+        "bld_palace"
+      ],
+      "pre_built_at_start": true,
+      "initial_level": 1,
+      "position_world_m": [
+        0.0,
+        2.4,
+        0.0
+      ],
+      "position_glb_m": [
+        0.0,
+        3.0,
+        0.0
+      ],
+      "minimap_uv": [
+        0.5,
+        0.5
+      ],
+      "rotation_y_deg": 0.0,
+      "footprint_radius_m": 9.2,
+      "surface_biome": "royal_plaza",
+      "tactical_role": "Trái tim Vương đô Âu Lạc; điểm hồi sinh An Dương Vương & Cao Lỗ, kết nối trực tiếp Cửa Nam Thành Nội."
+    },
+    {
+      "plot_id": "PLOT_02",
+      "slot_index": 2,
+      "name_vi": "Đài Đông Nội Cung — Kỳ Đài Trống Đồng Ngọc Lũ",
+      "ring_id": "RING_INNER",
+      "default_building_id": "bld_shrine_bronze_drum",
+      "allowed_building_ids": [
+        "bld_shrine_bronze_drum",
+        "bld_house"
+      ],
+      "pre_built_at_start": false,
+      "initial_level": 0,
+      "position_world_m": [
+        16.5,
+        0.62,
+        -10.5
+      ],
+      "position_glb_m": [
+        16.5,
+        1.22,
+        -10.5
+      ],
+      "minimap_uv": [
+        0.5687,
+        0.4562
+      ],
+      "rotation_y_deg": 0.0,
+      "footprint_radius_m": 5.8,
+      "surface_biome": "grass_inner",
+      "tactical_role": "Đài biểu tượng Mặt Trời 12 tia phủ hào quang tăng sĩ khí toàn bộ Thành Nội và sườn Đông Thành Trung."
+    },
+    {
+      "plot_id": "PLOT_03",
+      "slot_index": 3,
+      "name_vi": "Khu Tây Bắc Nội Thành — Xưởng Tên Đồng Ba Cạnh",
+      "ring_id": "RING_INNER",
+      "default_building_id": "bld_armory_siege_workshop",
+      "allowed_building_ids": [
+        "bld_armory_siege_workshop",
+        "bld_bronze_foundry"
+      ],
+      "pre_built_at_start": false,
+      "initial_level": 0,
+      "position_world_m": [
+        -16.5,
+        0.62,
+        -10.0
+      ],
+      "position_glb_m": [
+        -16.5,
+        1.22,
+        -10.0
+      ],
+      "minimap_uv": [
+        0.4313,
+        0.4583
+      ],
+      "rotation_y_deg": 90.0,
+      "footprint_radius_m": 6.3,
+      "surface_biome": "grass_inner",
+      "tactical_role": "Xưởng quân giới chế tạo lẫy nỏ liên châu và tên đồng Cầu Vực sát tường Tây Bắc Thành Nội."
+    },
+    {
+      "plot_id": "PLOT_04",
+      "slot_index": 4,
+      "name_vi": "Khu Tây Nam Nội Thành — Lò Đúc Đồng Ngự Dụng",
+      "ring_id": "RING_INNER",
+      "default_building_id": "bld_bronze_foundry",
+      "allowed_building_ids": [
+        "bld_bronze_foundry",
+        "bld_house"
+      ],
+      "pre_built_at_start": false,
+      "initial_level": 0,
+      "position_world_m": [
+        -15.5,
+        0.62,
+        13.5
+      ],
+      "position_glb_m": [
+        -15.5,
+        1.22,
+        13.5
+      ],
+      "minimap_uv": [
+        0.4354,
+        0.5563
+      ],
+      "rotation_y_deg": 0.0,
+      "footprint_radius_m": 5.5,
+      "surface_biome": "grass_inner",
+      "tactical_role": "Nguồn cung Đồng Đông Sơn an toàn tuyệt đối trong vòng bảo vệ cuối cùng."
+    },
+    {
+      "plot_id": "PLOT_05",
+      "slot_index": 5,
+      "name_vi": "Trường Bắn Đông Bắc Thành Trung",
+      "ring_id": "RING_MIDDLE",
+      "default_building_id": "bld_barracks",
+      "allowed_building_ids": [
+        "bld_barracks",
+        "bld_armory_siege_workshop"
+      ],
+      "pre_built_at_start": false,
+      "initial_level": 0,
+      "position_world_m": [
+        16.0,
+        0.62,
+        -50.0
+      ],
+      "position_glb_m": [
+        16.0,
+        1.22,
+        -50.0
+      ],
+      "minimap_uv": [
+        0.5667,
+        0.2917
+      ],
+      "rotation_y_deg": 0.0,
+      "footprint_radius_m": 7.0,
+      "surface_biome": "grass_inner",
+      "tactical_role": "Xuất binh chặn đứng lộ trình xoắn ốc Đông Bắc và chi viện Thủy môn Đông."
+    },
+    {
+      "plot_id": "PLOT_06",
+      "slot_index": 6,
+      "name_vi": "Doanh Trại Phòng Tuyến Tây Thành Trung",
+      "ring_id": "RING_MIDDLE",
+      "default_building_id": "bld_barracks",
+      "allowed_building_ids": [
+        "bld_barracks",
+        "bld_house"
+      ],
+      "pre_built_at_start": false,
+      "initial_level": 0,
+      "position_world_m": [
+        -50.0,
+        0.62,
+        2.0
+      ],
+      "position_glb_m": [
+        -50.0,
+        1.22,
+        2.0
+      ],
+      "minimap_uv": [
+        0.2917,
+        0.5083
+      ],
+      "rotation_y_deg": 90.0,
+      "footprint_radius_m": 7.0,
+      "surface_biome": "grass_inner",
+      "tactical_role": "Chốt chặn trọng yếu ứng cứu đồng thời Cửa Tây Bắc [-64,-22] và Cửa Tây Nam [-63,25]."
+    },
+    {
+      "plot_id": "PLOT_07",
+      "slot_index": 7,
+      "name_vi": "Khu Luyện Đồng Mả Tre (Đông Thành Trung)",
+      "ring_id": "RING_MIDDLE",
+      "default_building_id": "bld_bronze_foundry",
+      "allowed_building_ids": [
+        "bld_bronze_foundry",
+        "bld_house"
+      ],
+      "pre_built_at_start": false,
+      "initial_level": 0,
+      "position_world_m": [
+        48.0,
+        0.62,
+        -26.0
+      ],
+      "position_glb_m": [
+        48.0,
+        1.22,
+        -26.0
+      ],
+      "minimap_uv": [
+        0.7,
+        0.3917
+      ],
+      "rotation_y_deg": -90.0,
+      "footprint_radius_m": 5.5,
+      "surface_biome": "grass_inner",
+      "tactical_role": "Lò đúc lưỡi cày đồng & mũi tên đồng dựa theo di chỉ khảo cổ Mả Tre Cổ Loa."
+    },
+    {
+      "plot_id": "PLOT_08",
+      "slot_index": 8,
+      "name_vi": "Xóm Nhà Sàn Bắc Nội Hào",
+      "ring_id": "RING_MIDDLE",
+      "default_building_id": "bld_house",
+      "allowed_building_ids": [
+        "bld_house",
+        "bld_bronze_foundry"
+      ],
+      "pre_built_at_start": true,
+      "initial_level": 1,
+      "position_world_m": [
+        -18.0,
+        0.62,
+        -50.0
+      ],
+      "position_glb_m": [
+        -18.0,
+        1.22,
+        -50.0
+      ],
+      "minimap_uv": [
+        0.425,
+        0.2917
+      ],
+      "rotation_y_deg": 0.0,
+      "footprint_radius_m": 4.5,
+      "surface_biome": "grass_inner",
+      "tactical_role": "Nhà sàn dân cư khởi đầu cung cấp nhân lực đắp thành và chiêu mộ binh sĩ."
+    },
+    {
+      "plot_id": "PLOT_09",
+      "slot_index": 9,
+      "name_vi": "Xóm Nhà Sàn Bờ Tây Đầm Cả",
+      "ring_id": "RING_MIDDLE",
+      "default_building_id": "bld_house",
+      "allowed_building_ids": [
+        "bld_house"
+      ],
+      "pre_built_at_start": false,
+      "initial_level": 0,
+      "position_world_m": [
+        25.0,
+        0.62,
+        14.0
+      ],
+      "position_glb_m": [
+        25.0,
+        1.22,
+        14.0
+      ],
+      "minimap_uv": [
+        0.6042,
+        0.5583
+      ],
+      "rotation_y_deg": 180.0,
+      "footprint_radius_m": 4.5,
+      "surface_biome": "grass_inner",
+      "tactical_role": "Khu dân cư ven vịnh nội thủy Đầm Cả, tăng giới hạn dân số bảo vệ Cửa Nam Thành Nội."
+    },
+    {
+      "plot_id": "PLOT_10",
+      "slot_index": 10,
+      "name_vi": "Cánh Đồng Trũng Nam Thành Trung",
+      "ring_id": "RING_MIDDLE",
+      "default_building_id": "bld_rice_farm",
+      "allowed_building_ids": [
+        "bld_rice_farm",
+        "bld_house"
+      ],
+      "pre_built_at_start": true,
+      "initial_level": 1,
+      "position_world_m": [
+        -18.0,
+        0.62,
+        52.0
+      ],
+      "position_glb_m": [
+        -18.0,
+        1.22,
+        52.0
+      ],
+      "minimap_uv": [
+        0.425,
+        0.7167
+      ],
+      "rotation_y_deg": 0.0,
+      "footprint_radius_m": 7.4,
+      "surface_biome": "grass_inner",
+      "tactical_role": "Ruộng lúa nước hai vụ khởi đầu được tưới tiêu trực tiếp từ hệ thống Hào Trung."
+    },
+    {
+      "plot_id": "PLOT_11",
+      "slot_index": 11,
+      "name_vi": "Chợ Bến Nội Thủy Đầm Cả",
+      "ring_id": "RING_MIDDLE",
+      "default_building_id": "bld_market",
+      "allowed_building_ids": [
+        "bld_market",
+        "bld_house"
+      ],
+      "pre_built_at_start": false,
+      "initial_level": 0,
+      "position_world_m": [
+        54.0,
+        0.62,
+        14.0
+      ],
+      "position_glb_m": [
+        54.0,
+        1.22,
+        14.0
+      ],
+      "minimap_uv": [
+        0.725,
+        0.5583
+      ],
+      "rotation_y_deg": -90.0,
+      "footprint_radius_m": 6.0,
+      "surface_biome": "grass_inner",
+      "tactical_role": "Trung tâm giao thương đường thủy kết nối Đầm Cả với Thủy môn Đông."
+    },
+    {
+      "plot_id": "PLOT_12",
+      "slot_index": 12,
+      "name_vi": "Ruộng Lúa Phù Sa Đông Bắc Thành Ngoại",
+      "ring_id": "RING_OUTER",
+      "default_building_id": "bld_rice_farm",
+      "allowed_building_ids": [
+        "bld_rice_farm"
+      ],
+      "pre_built_at_start": false,
+      "initial_level": 0,
+      "position_world_m": [
+        22.0,
+        0.62,
+        -88.0
+      ],
+      "position_glb_m": [
+        22.0,
+        1.22,
+        -88.0
+      ],
+      "minimap_uv": [
+        0.5917,
+        0.1333
+      ],
+      "rotation_y_deg": 0.0,
+      "footprint_radius_m": 7.4,
+      "surface_biome": "rice_alluvial",
+      "tactical_role": "Vựa lúa năng suất cao ở vành đai ngoài nhưng cần bảo vệ trước kỵ binh phương Bắc."
+    },
+    {
+      "plot_id": "PLOT_13",
+      "slot_index": 13,
+      "name_vi": "Ruộng Lúa Phù Sa Tây Bắc Thành Ngoại",
+      "ring_id": "RING_OUTER",
+      "default_building_id": "bld_rice_farm",
+      "allowed_building_ids": [
+        "bld_rice_farm"
+      ],
+      "pre_built_at_start": false,
+      "initial_level": 0,
+      "position_world_m": [
+        -24.0,
+        0.62,
+        -88.0
+      ],
+      "position_glb_m": [
+        -24.0,
+        1.22,
+        -88.0
+      ],
+      "minimap_uv": [
+        0.4,
+        0.1333
+      ],
+      "rotation_y_deg": 0.0,
+      "footprint_radius_m": 7.4,
+      "surface_biome": "rice_alluvial",
+      "tactical_role": "Vựa thóc cánh Tây Bắc đối xứng qua trục Cửa Bắc Thành Ngoại."
+    },
+    {
+      "plot_id": "PLOT_14",
+      "slot_index": 14,
+      "name_vi": "Bãi Lúa Ven Sông Tây Nam Hoàng Giang",
+      "ring_id": "RING_OUTER",
+      "default_building_id": "bld_rice_farm",
+      "allowed_building_ids": [
+        "bld_rice_farm",
+        "bld_market"
+      ],
+      "pre_built_at_start": false,
+      "initial_level": 0,
+      "position_world_m": [
+        -72.0,
+        0.62,
+        54.0
+      ],
+      "position_glb_m": [
+        -72.0,
+        1.22,
+        54.0
+      ],
+      "minimap_uv": [
+        0.2,
+        0.725
+      ],
+      "rotation_y_deg": 45.0,
+      "footprint_radius_m": 7.4,
+      "surface_biome": "rice_alluvial",
+      "tactical_role": "Khu canh tác phì nhiêu hưởng phù sa sông Hoàng Giang ở góc Tây Nam Thành Ngoại."
+    },
+    {
+      "plot_id": "PLOT_15",
+      "slot_index": 15,
+      "name_vi": "Làng Quân Đồn Trú Cửa Đông (Cầu Vực)",
+      "ring_id": "RING_OUTER",
+      "default_building_id": "bld_house",
+      "allowed_building_ids": [
+        "bld_house",
+        "bld_market"
+      ],
+      "pre_built_at_start": false,
+      "initial_level": 0,
+      "position_world_m": [
+        88.0,
+        0.62,
+        -34.0
+      ],
+      "position_glb_m": [
+        88.0,
+        1.22,
+        -34.0
+      ],
+      "minimap_uv": [
+        0.8667,
+        0.3583
+      ],
+      "rotation_y_deg": -90.0,
+      "footprint_radius_m": 4.8,
+      "surface_biome": "grass_outer",
+      "tactical_role": "Cụm nhà sàn tiền tiêu giữ sườn Bắc Cửa Đông Thành Ngoại."
+    },
+    {
+      "plot_id": "PLOT_16",
+      "slot_index": 16,
+      "name_vi": "Làng Quân Đồn Trú Cửa Tây (Phong Khê)",
+      "ring_id": "RING_OUTER",
+      "default_building_id": "bld_house",
+      "allowed_building_ids": [
+        "bld_house"
+      ],
+      "pre_built_at_start": false,
+      "initial_level": 0,
+      "position_world_m": [
+        -88.0,
+        0.62,
+        -34.0
+      ],
+      "position_glb_m": [
+        -88.0,
+        1.22,
+        -34.0
+      ],
+      "minimap_uv": [
+        0.1333,
+        0.3583
+      ],
+      "rotation_y_deg": 90.0,
+      "footprint_radius_m": 4.8,
+      "surface_biome": "grass_outer",
+      "tactical_role": "Cụm nhà sàn tiền tiêu giữ hành lang xoắn ốc phía Tây."
+    },
+    {
+      "plot_id": "PLOT_17",
+      "slot_index": 17,
+      "name_vi": "Doanh Trại Thủy Bộ Nam Thành Ngoại",
+      "ring_id": "RING_OUTER",
+      "default_building_id": "bld_barracks",
+      "allowed_building_ids": [
+        "bld_barracks",
+        "bld_market"
+      ],
+      "pre_built_at_start": false,
+      "initial_level": 0,
+      "position_world_m": [
+        -10.0,
+        0.62,
+        82.0
+      ],
+      "position_glb_m": [
+        -10.0,
+        1.22,
+        82.0
+      ],
+      "minimap_uv": [
+        0.4583,
+        0.8417
+      ],
+      "rotation_y_deg": 180.0,
+      "footprint_radius_m": 7.0,
+      "surface_biome": "rice_alluvial",
+      "tactical_role": "Trại quân chặn quân thủy Tần/Triệu đổ bộ lên Bến sông Hoàng Giang trước khi áp sát Cửa Nam."
+    },
+    {
+      "plot_id": "PLOT_18",
+      "slot_index": 18,
+      "name_vi": "Quân Cảng & Bến Thuyền Sông Hoàng Giang",
+      "ring_id": "RING_OUTER",
+      "default_building_id": "bld_river_dock",
+      "allowed_building_ids": [
+        "bld_river_dock"
+      ],
+      "pre_built_at_start": false,
+      "initial_level": 0,
+      "position_world_m": [
+        18.0,
+        0.2,
+        96.0
+      ],
+      "position_glb_m": [
+        18.0,
+        0.8,
+        96.0
+      ],
+      "minimap_uv": [
+        0.575,
+        0.9
+      ],
+      "rotation_y_deg": 180.0,
+      "footprint_radius_m": 7.1,
+      "surface_biome": "road_earth",
+      "tactical_role": "Bến đóng Chiến thuyền mũi cong Đông Sơn và giao thương thủy lộ Hoàng Giang – Đầm Cả (khớp 1:1 DOCK_HOANG_GIANG)."
+    }
+  ],
+  "rampart_tower_sockets": [
+    {
+      "socket_id": "TOWER_SLOT_01",
+      "ring_id": "RING_OUTER",
+      "allowed_buildings": [
+        "bld_crossbow_tower",
+        "bld_watchtower_bell"
+      ],
+      "position_world_m": [
+        -16.0,
+        3.83,
+        -101.0
+      ],
+      "high_ground_bonus_active": true,
+      "range_multiplier": 1.25,
+      "damage_multiplier": 1.2,
+      "tactical_note": "Hỏa hồi Tây Cửa Bắc Thành Ngoại"
+    },
+    {
+      "socket_id": "TOWER_SLOT_02",
+      "ring_id": "RING_OUTER",
+      "allowed_buildings": [
+        "bld_crossbow_tower",
+        "bld_watchtower_bell"
+      ],
+      "position_world_m": [
+        16.0,
+        2.96,
+        -101.0
+      ],
+      "high_ground_bonus_active": true,
+      "range_multiplier": 1.25,
+      "damage_multiplier": 1.2,
+      "tactical_note": "Hỏa hồi Đông Cửa Bắc Thành Ngoại"
+    },
+    {
+      "socket_id": "TOWER_SLOT_03",
+      "ring_id": "RING_OUTER",
+      "allowed_buildings": [
+        "bld_crossbow_tower",
+        "bld_watchtower_bell"
+      ],
+      "position_world_m": [
+        100.0,
+        4.5,
+        -28.0
+      ],
+      "high_ground_bonus_active": true,
+      "range_multiplier": 1.25,
+      "damage_multiplier": 1.2,
+      "tactical_note": "Ụ bắn tạt sườn Cửa Đông Thành Ngoại"
+    },
+    {
+      "socket_id": "TOWER_SLOT_04",
+      "ring_id": "RING_OUTER",
+      "allowed_buildings": [
+        "bld_crossbow_tower",
+        "bld_watchtower_bell"
+      ],
+      "position_world_m": [
+        -100.0,
+        -0.48,
+        26.0
+      ],
+      "high_ground_bonus_active": true,
+      "range_multiplier": 1.25,
+      "damage_multiplier": 1.2,
+      "tactical_note": "Ụ bắn tạt sườn Cửa Tây Thành Ngoại"
+    },
+    {
+      "socket_id": "TOWER_SLOT_05",
+      "ring_id": "RING_MIDDLE",
+      "allowed_buildings": [
+        "bld_crossbow_tower",
+        "bld_watchtower_bell"
+      ],
+      "position_world_m": [
+        38.0,
+        6.0,
+        -56.0
+      ],
+      "high_ground_bonus_active": true,
+      "range_multiplier": 1.25,
+      "damage_multiplier": 1.2,
+      "tactical_note": "Cao điểm bắn chéo hành lang xoắn ốc Đông Bắc"
+    },
+    {
+      "socket_id": "TOWER_SLOT_06",
+      "ring_id": "RING_MIDDLE",
+      "allowed_buildings": [
+        "bld_crossbow_tower",
+        "bld_watchtower_bell"
+      ],
+      "position_world_m": [
+        66.0,
+        6.0,
+        8.0
+      ],
+      "high_ground_bonus_active": true,
+      "range_multiplier": 1.25,
+      "damage_multiplier": 1.2,
+      "tactical_note": "Vọng lâu bảo vệ Thủy môn Đông & Đầm Cả"
+    },
+    {
+      "socket_id": "TOWER_SLOT_07",
+      "ring_id": "RING_MIDDLE",
+      "allowed_buildings": [
+        "bld_crossbow_tower",
+        "bld_watchtower_bell"
+      ],
+      "position_world_m": [
+        -58.0,
+        6.0,
+        -34.0
+      ],
+      "high_ground_bonus_active": true,
+      "range_multiplier": 1.25,
+      "damage_multiplier": 1.2,
+      "tactical_note": "Ụ hỏa hồi Cửa Tây Bắc Thành Trung"
+    },
+    {
+      "socket_id": "TOWER_SLOT_08",
+      "ring_id": "RING_MIDDLE",
+      "allowed_buildings": [
+        "bld_crossbow_tower",
+        "bld_watchtower_bell"
+      ],
+      "position_world_m": [
+        -58.0,
+        0.89,
+        36.0
+      ],
+      "high_ground_bonus_active": true,
+      "range_multiplier": 1.25,
+      "damage_multiplier": 1.2,
+      "tactical_note": "Ụ hỏa hồi Cửa Tây Nam Thành Trung"
+    },
+    {
+      "socket_id": "TOWER_SLOT_09",
+      "ring_id": "RING_MIDDLE",
+      "allowed_buildings": [
+        "bld_crossbow_tower",
+        "bld_watchtower_bell"
+      ],
+      "position_world_m": [
+        2.0,
+        6.0,
+        66.0
+      ],
+      "high_ground_bonus_active": true,
+      "range_multiplier": 1.25,
+      "damage_multiplier": 1.2,
+      "tactical_note": "Tháp nỏ trấn giữ Cửa Nam Thành Trung"
+    },
+    {
+      "socket_id": "TOWER_SLOT_10",
+      "ring_id": "RING_INNER",
+      "allowed_buildings": [
+        "bld_crossbow_tower",
+        "bld_watchtower_bell"
+      ],
+      "position_world_m": [
+        22.0,
+        0.62,
+        22.0
+      ],
+      "high_ground_bonus_active": true,
+      "range_multiplier": 1.25,
+      "damage_multiplier": 1.2,
+      "tactical_note": "Ụ hỏa hồi Đông Nam Thành Nội"
+    },
+    {
+      "socket_id": "TOWER_SLOT_11",
+      "ring_id": "RING_INNER",
+      "allowed_buildings": [
+        "bld_crossbow_tower",
+        "bld_watchtower_bell"
+      ],
+      "position_world_m": [
+        -8.0,
+        7.4,
+        31.0
+      ],
+      "high_ground_bonus_active": true,
+      "range_multiplier": 1.25,
+      "damage_multiplier": 1.2,
+      "tactical_note": "Ụ hỏa hồi Tây Cửa Nam Thành Nội"
+    },
+    {
+      "socket_id": "TOWER_SLOT_12",
+      "ring_id": "RING_INNER",
+      "allowed_buildings": [
+        "bld_crossbow_tower",
+        "bld_watchtower_bell"
+      ],
+      "position_world_m": [
+        -23.0,
+        3.77,
+        -23.0
+      ],
+      "high_ground_bonus_active": true,
+      "range_multiplier": 1.25,
+      "damage_multiplier": 1.2,
+      "tactical_note": "Ụ hỏa hồi Tây Bắc Thành Nội (chống Tháp công thành)"
+    }
+  ],
+  "gates_bridges_and_sluices": [
+    {
+      "id": "GATE_OUTER_NORTH",
+      "type": "gate",
+      "position_world_m": [
+        0.0,
+        0.85,
+        -102.0
+      ],
+      "clearance_radius_m": 7.5
+    },
+    {
+      "id": "BRIDGE_OUTER_NORTH",
+      "type": "bridge",
+      "position_world_m": [
+        0.0,
+        0.9,
+        -108.0
+      ],
+      "clearance_radius_m": 6.5
+    },
+    {
+      "id": "GATE_OUTER_EAST",
+      "type": "gate",
+      "position_world_m": [
+        102.0,
+        0.85,
+        -14.0
+      ],
+      "clearance_radius_m": 7.5
+    },
+    {
+      "id": "BRIDGE_OUTER_EAST",
+      "type": "bridge",
+      "position_world_m": [
+        108.0,
+        0.9,
+        -14.0
+      ],
+      "clearance_radius_m": 6.5
+    },
+    {
+      "id": "GATE_OUTER_WEST",
+      "type": "gate",
+      "position_world_m": [
+        -102.0,
+        0.85,
+        12.0
+      ],
+      "clearance_radius_m": 7.5
+    },
+    {
+      "id": "BRIDGE_OUTER_WEST",
+      "type": "bridge",
+      "position_world_m": [
+        -108.0,
+        0.9,
+        12.0
+      ],
+      "clearance_radius_m": 6.5
+    },
+    {
+      "id": "DOCK_HOANG_GIANG",
+      "type": "dock",
+      "position_world_m": [
+        18.0,
+        0.25,
+        96.0
+      ],
+      "clearance_radius_m": 8.5
+    },
+    {
+      "id": "SLUICE_HOANG_GIANG",
+      "type": "sluice",
+      "position_world_m": [
+        50.0,
+        -0.25,
+        94.0
+      ],
+      "clearance_radius_m": 7.0
+    },
+    {
+      "id": "GATE_MIDDLE_EAST_WATERGATE",
+      "type": "gate",
+      "position_world_m": [
+        68.0,
+        1.4,
+        -8.0
+      ],
+      "clearance_radius_m": 7.0
+    },
+    {
+      "id": "BRIDGE_MIDDLE_EAST",
+      "type": "bridge",
+      "position_world_m": [
+        76.0,
+        1.3,
+        -8.0
+      ],
+      "clearance_radius_m": 6.2
+    },
+    {
+      "id": "GATE_MIDDLE_NORTHWEST",
+      "type": "gate",
+      "position_world_m": [
+        -64.0,
+        1.4,
+        -22.0
+      ],
+      "clearance_radius_m": 7.0
+    },
+    {
+      "id": "BRIDGE_MIDDLE_NW",
+      "type": "bridge",
+      "position_world_m": [
+        -74.0,
+        1.25,
+        -32.0
+      ],
+      "clearance_radius_m": 6.5
+    },
+    {
+      "id": "GATE_MIDDLE_SOUTHWEST",
+      "type": "gate",
+      "position_world_m": [
+        -63.0,
+        1.4,
+        25.0
+      ],
+      "clearance_radius_m": 7.0
+    },
+    {
+      "id": "BRIDGE_MIDDLE_SW",
+      "type": "bridge",
+      "position_world_m": [
+        -72.0,
+        1.3,
+        22.0
+      ],
+      "clearance_radius_m": 6.5
+    },
+    {
+      "id": "GATE_MIDDLE_SOUTH",
+      "type": "gate",
+      "position_world_m": [
+        16.0,
+        1.4,
+        66.0
+      ],
+      "clearance_radius_m": 7.0
+    },
+    {
+      "id": "GATE_INNER_SOUTH",
+      "type": "gate",
+      "position_world_m": [
+        8.0,
+        2.15,
+        32.0
+      ],
+      "clearance_radius_m": 6.5
+    },
+    {
+      "id": "BRIDGE_INNER_SOUTH",
+      "type": "bridge",
+      "position_world_m": [
+        8.0,
+        1.95,
+        38.0
+      ],
+      "clearance_radius_m": 6.0
+    }
+  ],
+  "road_and_waterway_network": [
+    {
+      "road_id": "ROAD_ROYAL_AXIS_SOUTH",
+      "name_vi": "Ngự Đạo Nam Môn (Điện An Dương Vương -> Cửa Nam Thành Nội -> Cửa Nam Thành Trung -> Bến Hoàng Giang)",
+      "width_m": 6.0,
+      "surface": "stone_and_rammed_earth",
+      "points_world_m": [
+        [
+          0.0,
+          2.4,
+          0.0
+        ],
+        [
+          8.0,
+          2.15,
+          32.0
+        ],
+        [
+          8.0,
+          1.95,
+          38.0
+        ],
+        [
+          12.0,
+          1.65,
+          52.0
+        ],
+        [
+          16.0,
+          1.4,
+          66.0
+        ],
+        [
+          18.0,
+          0.85,
+          82.0
+        ],
+        [
+          18.0,
+          0.2,
+          96.0
+        ]
+      ]
+    },
+    {
+      "road_id": "ROAD_SPIRAL_NE_CORRIDOR",
+      "name_vi": "Hành Lang Xoắn Ốc Đông Bắc (Cửa Bắc Thành Ngoại -> Thủy Môn Đông Thành Trung)",
+      "width_m": 5.5,
+      "surface": "rammed_earth",
+      "points_world_m": [
+        [
+          0.0,
+          0.85,
+          -102.0
+        ],
+        [
+          46.0,
+          1.0,
+          -82.0
+        ],
+        [
+          78.0,
+          1.1,
+          -42.0
+        ],
+        [
+          76.0,
+          1.3,
+          -8.0
+        ],
+        [
+          68.0,
+          1.4,
+          -8.0
+        ]
+      ]
+    },
+    {
+      "road_id": "ROAD_SPIRAL_NW_CORRIDOR",
+      "name_vi": "Hành Lang Xoắn Ốc Tây Bắc (Cửa Bắc Thành Ngoại -> Cửa Tây Bắc Thành Trung)",
+      "width_m": 5.5,
+      "surface": "rammed_earth",
+      "points_world_m": [
+        [
+          0.0,
+          0.85,
+          -102.0
+        ],
+        [
+          -48.0,
+          1.0,
+          -78.0
+        ],
+        [
+          -74.0,
+          1.25,
+          -32.0
+        ],
+        [
+          -64.0,
+          1.4,
+          -22.0
+        ]
+      ]
+    },
+    {
+      "road_id": "ROAD_SPIRAL_WEST_TO_SOUTH",
+      "name_vi": "Đường Vành Đai Tây Nam (Cửa Tây Thành Ngoại -> Cửa Tây Nam Thành Trung -> Cầu Hào Nội)",
+      "width_m": 5.5,
+      "surface": "rammed_earth",
+      "points_world_m": [
+        [
+          -102.0,
+          0.85,
+          12.0
+        ],
+        [
+          -86.0,
+          1.0,
+          -14.0
+        ],
+        [
+          -72.0,
+          1.3,
+          22.0
+        ],
+        [
+          -63.0,
+          1.4,
+          25.0
+        ],
+        [
+          -34.0,
+          1.6,
+          38.0
+        ],
+        [
+          8.0,
+          1.95,
+          38.0
+        ]
+      ]
+    },
+    {
+      "road_id": "ROAD_DAM_CA_PORT_LINK",
+      "name_vi": "Đường Bến Thủy Quân Đầm Cả (Thủy Môn Đông -> Chợ Đầm Cả -> Cầu Hào Nội)",
+      "width_m": 5.0,
+      "surface": "rammed_earth",
+      "points_world_m": [
+        [
+          68.0,
+          1.4,
+          -8.0
+        ],
+        [
+          54.0,
+          1.4,
+          14.0
+        ],
+        [
+          44.0,
+          1.55,
+          34.0
+        ],
+        [
+          22.0,
+          1.65,
+          42.0
+        ],
+        [
+          8.0,
+          1.95,
+          38.0
+        ]
+      ]
+    },
+    {
+      "road_id": "WATERWAY_HOANG_GIANG_MAIN",
+      "name_vi": "Thủy Lộ Sông Hoàng Giang (Tây -> Quân Cảng -> Cống Đê Trị Thủy -> Đông)",
+      "width_m": 22.0,
+      "surface": "navigable_water",
+      "points_world_m": [
+        [
+          -116.0,
+          0.0,
+          112.0
+        ],
+        [
+          -48.0,
+          0.0,
+          115.0
+        ],
+        [
+          -10.0,
+          0.0,
+          106.0
+        ],
+        [
+          18.0,
+          0.0,
+          100.0
+        ],
+        [
+          50.0,
+          0.0,
+          98.0
+        ],
+        [
+          78.0,
+          0.0,
+          102.0
+        ],
+        [
+          114.0,
+          0.0,
+          108.0
+        ]
+      ]
+    },
+    {
+      "road_id": "WATERWAY_DAM_CA_CANAL",
+      "name_vi": "Hải Khẩu Cống Trị Thủy -> Hồ Nội Thủy Đầm Cả (5 nhánh lạch Thủy Quân Âu Lạc)",
+      "width_m": 12.0,
+      "surface": "navigable_water",
+      "points_world_m": [
+        [
+          50.0,
+          0.0,
+          98.0
+        ],
+        [
+          50.0,
+          0.0,
+          94.0
+        ],
+        [
+          44.0,
+          0.0,
+          72.0
+        ],
+        [
+          38.0,
+          0.0,
+          60.0
+        ],
+        [
+          34.0,
+          0.0,
+          56.0
+        ]
+      ]
+    }
+  ],
+  "synchronized_enemy_spawn_points": [
+    {
+      "spawn_id": "SPAWN_NORTH_MAIN",
+      "name_vi": "Đồi Bắc Trấn Vũ (Chính đạo phương Bắc)",
+      "direction": "NORTH",
+      "domain": "land",
+      "pos": [
+        0.0,
+        0.6,
+        -118.0
+      ],
+      "heading_deg": 180.0,
+      "warning_banner_pos": [
+        0.0,
+        3.2,
+        -110.0
+      ],
+      "minimap_uv": [
+        0.5,
+        0.0083
+      ],
+      "terrain_note": "Bãi bằng đất nện dẫn thẳng tới Cầu Hào Ngoại Bắc và Cửa Bắc Thành Ngoại (r=102m)."
+    },
+    {
+      "spawn_id": "SPAWN_NORTH_FLANK_NW",
+      "name_vi": "Gò Tây Bắc Tiên Du (Cánh bọc sườn Bắc)",
+      "direction": "NORTH",
+      "domain": "land",
+      "pos": [
+        -46.0,
+        0.7,
+        -116.0
+      ],
+      "heading_deg": 155.0,
+      "warning_banner_pos": [
+        -38.0,
+        3.2,
+        -108.0
+      ],
+      "minimap_uv": [
+        0.3083,
+        0.0167
+      ],
+      "terrain_note": "Đường mòn ven lũy tre Tây Bắc ép vào sườn Cửa Bắc Cổ Loa."
+    },
+    {
+      "spawn_id": "SPAWN_EAST_MAIN",
+      "name_vi": "Lộ Đông Gia Lâm (Chính đạo phương Đông)",
+      "direction": "EAST",
+      "domain": "land",
+      "pos": [
+        118.0,
+        0.6,
+        -14.0
+      ],
+      "heading_deg": 270.0,
+      "warning_banner_pos": [
+        110.0,
+        3.2,
+        -14.0
+      ],
+      "minimap_uv": [
+        0.9917,
+        0.4417
+      ],
+      "terrain_note": "Trục đường bộ rộng cho Thiết kỵ và Xe công thành tiến đánh Cửa Đông Thành Ngoại."
+    },
+    {
+      "spawn_id": "SPAWN_EAST_FLANK_NE",
+      "name_vi": "Bãi Đông Bắc Cầu Vực (Sườn Đông Bắc)",
+      "direction": "EAST",
+      "domain": "land",
+      "pos": [
+        114.0,
+        0.6,
+        -58.0
+      ],
+      "heading_deg": 240.0,
+      "warning_banner_pos": [
+        106.0,
+        3.2,
+        -50.0
+      ],
+      "minimap_uv": [
+        0.975,
+        0.2583
+      ],
+      "terrain_note": "Hướng phụ trợ hợp điểm trước Cầu Hào Ngoại Đông gần khu vực kho mũi tên Cầu Vực."
+    },
+    {
+      "spawn_id": "SPAWN_WEST_MAIN",
+      "name_vi": "Đồi Tây Phong Khê (Chính đạo phương Tây)",
+      "direction": "WEST",
+      "domain": "land",
+      "pos": [
+        -118.0,
+        0.6,
+        12.0
+      ],
+      "heading_deg": 90.0,
+      "warning_banner_pos": [
+        -110.0,
+        3.2,
+        12.0
+      ],
+      "minimap_uv": [
+        0.0083,
+        0.55
+      ],
+      "terrain_note": "Sườn đồi thoai thoải phía Tây thuận lợi đẩy Tháp công thành gỗ 3 tầng và Xe đục cổng."
+    },
+    {
+      "spawn_id": "SPAWN_WEST_FLANK_SW",
+      "name_vi": "Bãi Bồi Tây Nam Ven Sông (Sườn Tây Nam)",
+      "direction": "WEST",
+      "domain": "land",
+      "pos": [
+        -114.0,
+        0.4,
+        56.0
+      ],
+      "heading_deg": 65.0,
+      "warning_banner_pos": [
+        -105.0,
+        3.0,
+        48.0
+      ],
+      "minimap_uv": [
+        0.025,
+        0.7333
+      ],
+      "terrain_note": "Cánh quân bộ đi dọc bãi bồi tả ngạn sông Hoàng Giang đánh thốc lên Cửa Tây."
+    },
+    {
+      "spawn_id": "SPAWN_RIVER_HOANG_GIANG_EAST",
+      "name_vi": "Thượng nguồn Đông Nam Sông Hoàng Giang",
+      "direction": "RIVER_HOANG_GIANG",
+      "domain": "water",
+      "pos": [
+        114.0,
+        0.0,
+        108.0
+      ],
+      "heading_deg": 285.0,
+      "warning_banner_pos": [
+        88.0,
+        2.8,
+        100.0
+      ],
+      "minimap_uv": [
+        0.975,
+        0.95
+      ],
+      "terrain_note": "Luồng nước sâu dẫn thẳng tới Đê trị thủy & Cống hào nước thông vào Đầm Cả."
+    },
+    {
+      "spawn_id": "SPAWN_RIVER_HOANG_GIANG_WEST",
+      "name_vi": "Khúc uốn Nam Sông Hoàng Giang",
+      "direction": "RIVER_HOANG_GIANG",
+      "domain": "water",
+      "pos": [
+        -48.0,
+        0.0,
+        115.0
+      ],
+      "heading_deg": 68.0,
+      "warning_banner_pos": [
+        -20.0,
+        2.8,
+        104.0
+      ],
+      "minimap_uv": [
+        0.3,
+        0.9792
+      ],
+      "terrain_note": "Luồng sông chính phía Nam đưa thuyền đổ bộ áp sát Bến thuyền sông Hoàng Giang."
+    }
+  ],
+  "synchronized_enemy_spiral_routes": [
+    {
+      "route_id": "ROUTE_NORTH_SPIRAL_EAST",
+      "name_vi": "Lộ trình Bắc Đạo xoắn ốc Đông Bắc -> Cửa Bắc Thành Ngoại -> Thủy môn Đông Thành Trung -> Cửa Nam Thành Nội",
+      "domain": "land",
+      "primary_direction": "NORTH",
+      "waypoints_world_m": [
+        [
+          0.0,
+          0.6,
+          -118.0
+        ],
+        [
+          0.0,
+          0.9,
+          -108.0
+        ],
+        [
+          0.0,
+          0.8,
+          -102.0
+        ],
+        [
+          46.0,
+          1.0,
+          -82.0
+        ],
+        [
+          78.0,
+          1.1,
+          -42.0
+        ],
+        [
+          76.0,
+          1.3,
+          -8.0
+        ],
+        [
+          68.0,
+          1.4,
+          -8.0
+        ],
+        [
+          44.0,
+          1.6,
+          34.0
+        ],
+        [
+          8.0,
+          1.9,
+          38.0
+        ],
+        [
+          8.0,
+          2.1,
+          32.0
+        ],
+        [
+          0.0,
+          2.4,
+          0.0
+        ]
+      ]
+    },
+    {
+      "route_id": "ROUTE_NORTH_FLANK_WEST",
+      "name_vi": "Lộ trình Sườn Tây Bắc xoắn ngược -> Cửa Tây Bắc Thành Trung -> Thành Nội",
+      "domain": "land",
+      "primary_direction": "NORTH",
+      "waypoints_world_m": [
+        [
+          -46.0,
+          0.7,
+          -116.0
+        ],
+        [
+          -14.0,
+          0.7,
+          -109.0
+        ],
+        [
+          0.0,
+          0.8,
+          -102.0
+        ],
+        [
+          -48.0,
+          1.0,
+          -78.0
+        ],
+        [
+          -74.0,
+          1.2,
+          -32.0
+        ],
+        [
+          -64.0,
+          1.4,
+          -22.0
+        ],
+        [
+          -42.0,
+          1.6,
+          26.0
+        ],
+        [
+          8.0,
+          1.9,
+          38.0
+        ],
+        [
+          8.0,
+          2.1,
+          32.0
+        ],
+        [
+          0.0,
+          2.4,
+          0.0
+        ]
+      ]
+    },
+    {
+      "route_id": "ROUTE_EAST_SPIRAL_MAIN",
+      "name_vi": "Lộ trình Đông Đạo Gia Lâm -> Túi xoắn Đông Nam -> Cửa Đông Thành Trung -> Thành Nội",
+      "domain": "land",
+      "primary_direction": "EAST",
+      "waypoints_world_m": [
+        [
+          118.0,
+          0.6,
+          -14.0
+        ],
+        [
+          108.0,
+          0.9,
+          -14.0
+        ],
+        [
+          102.0,
+          0.8,
+          -14.0
+        ],
+        [
+          86.0,
+          1.0,
+          28.0
+        ],
+        [
+          76.0,
+          1.1,
+          10.0
+        ],
+        [
+          68.0,
+          1.4,
+          -8.0
+        ],
+        [
+          44.0,
+          1.6,
+          34.0
+        ],
+        [
+          8.0,
+          1.9,
+          38.0
+        ],
+        [
+          8.0,
+          2.1,
+          32.0
+        ],
+        [
+          0.0,
+          2.4,
+          0.0
+        ]
+      ]
+    },
+    {
+      "route_id": "ROUTE_EAST_FLANK_CONVERGE",
+      "name_vi": "Lộ trình Sườn Đông Bắc Cầu Vực -> Hợp kích Cửa Đông",
+      "domain": "land",
+      "primary_direction": "EAST",
+      "waypoints_world_m": [
+        [
+          114.0,
+          0.6,
+          -58.0
+        ],
+        [
+          109.0,
+          0.7,
+          -34.0
+        ],
+        [
+          108.0,
+          0.9,
+          -14.0
+        ],
+        [
+          102.0,
+          0.8,
+          -14.0
+        ],
+        [
+          82.0,
+          1.0,
+          6.0
+        ],
+        [
+          68.0,
+          1.4,
+          -8.0
+        ],
+        [
+          40.0,
+          1.6,
+          32.0
+        ],
+        [
+          8.0,
+          2.1,
+          32.0
+        ],
+        [
+          0.0,
+          2.4,
+          0.0
+        ]
+      ]
+    },
+    {
+      "route_id": "ROUTE_WEST_SPIRAL_MAIN",
+      "name_vi": "Lộ trình Tây Đạo Phong Khê -> Hành lang xoắn Tây Nam -> Cửa Tây Nam Thành Trung -> Thành Nội",
+      "domain": "land",
+      "primary_direction": "WEST",
+      "waypoints_world_m": [
+        [
+          -118.0,
+          0.6,
+          12.0
+        ],
+        [
+          -108.0,
+          0.9,
+          12.0
+        ],
+        [
+          -102.0,
+          0.8,
+          12.0
+        ],
+        [
+          -86.0,
+          1.0,
+          -14.0
+        ],
+        [
+          -72.0,
+          1.3,
+          22.0
+        ],
+        [
+          -63.0,
+          1.4,
+          25.0
+        ],
+        [
+          -34.0,
+          1.6,
+          38.0
+        ],
+        [
+          8.0,
+          1.9,
+          38.0
+        ],
+        [
+          8.0,
+          2.1,
+          32.0
+        ],
+        [
+          0.0,
+          2.4,
+          0.0
+        ]
+      ]
+    },
+    {
+      "route_id": "ROUTE_WEST_SIEGE_TOWER_ASSAULT",
+      "name_vi": "Lộ trình Tháp công thành Tây Đạo -> Bắc cầu vượt ụ hỏa hồi Tây Bắc Thành Nội",
+      "domain": "land",
+      "primary_direction": "WEST",
+      "waypoints_world_m": [
+        [
+          -114.0,
+          0.4,
+          56.0
+        ],
+        [
+          -108.0,
+          0.9,
+          12.0
+        ],
+        [
+          -102.0,
+          0.8,
+          12.0
+        ],
+        [
+          -64.0,
+          1.4,
+          -22.0
+        ],
+        [
+          -42.0,
+          1.6,
+          -24.0
+        ],
+        [
+          -23.0,
+          2.2,
+          -23.0
+        ],
+        [
+          0.0,
+          2.4,
+          0.0
+        ]
+      ]
+    },
+    {
+      "route_id": "ROUTE_RIVER_HOANG_GIANG_DOCK_LANDING",
+      "name_vi": "Thủy trình Sông Hoàng Giang -> Bến Thuyền -> Cửa Nam Thành Trung -> Thành Nội",
+      "domain": "amphibious_water_to_land",
+      "primary_direction": "RIVER_HOANG_GIANG",
+      "waypoints_world_m": [
+        [
+          -48.0,
+          0.0,
+          115.0
+        ],
+        [
+          -10.0,
+          0.0,
+          106.0
+        ],
+        [
+          18.0,
+          0.2,
+          96.0
+        ],
+        [
+          18.0,
+          0.8,
+          82.0
+        ],
+        [
+          16.0,
+          1.4,
+          66.0
+        ],
+        [
+          12.0,
+          1.7,
+          48.0
+        ],
+        [
+          8.0,
+          2.1,
+          32.0
+        ],
+        [
+          0.0,
+          2.4,
+          0.0
+        ]
+      ]
+    },
+    {
+      "route_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH",
+      "name_vi": "Thủy trình Thượng nguồn Hoàng Giang -> Phá Cống Đê Trị Thủy -> Thủy môn Đông Đầm Cả -> Thành Nội",
+      "domain": "amphibious_water_to_land",
+      "primary_direction": "RIVER_HOANG_GIANG",
+      "waypoints_world_m": [
+        [
+          114.0,
+          0.0,
+          108.0
+        ],
+        [
+          78.0,
+          0.0,
+          102.0
+        ],
+        [
+          50.0,
+          0.2,
+          94.0
+        ],
+        [
+          44.0,
+          0.0,
+          72.0
+        ],
+        [
+          34.0,
+          0.5,
+          56.0
+        ],
+        [
+          22.0,
+          1.6,
+          44.0
+        ],
+        [
+          8.0,
+          2.1,
+          32.0
+        ],
+        [
+          0.0,
+          2.4,
+          0.0
+        ]
+      ]
+    }
+  ],
+  "heightfield_lookup_65x65": {
+    "grid_resolution": [
+      65,
+      65
+    ],
+    "step_m": 3.75,
+    "origin_min_xz_m": [
+      -120.0,
+      -120.0
+    ],
+    "world_y_rows_z_min_to_max": [
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.501,
+        -0.055,
+        -0.446,
+        -0.478,
+        -0.478,
+        -0.466,
+        0.482,
+        0.762,
+        0.482,
+        -0.466,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.398,
+        0.066,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.442,
+        -0.354,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.448,
+        0.007,
+        0.946,
+        0.942,
+        0.969,
+        0.307,
+        -0.326,
+        -0.468,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.216,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.132,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        0.129,
+        2.494,
+        4.21,
+        4.5,
+        4.5,
+        2.877,
+        0.965,
+        0.83,
+        0.965,
+        2.877,
+        4.5,
+        4.5,
+        4.5,
+        4.001,
+        1.904,
+        -0.136,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.477,
+        0.348,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.228,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.057,
+        3.371,
+        4.5,
+        4.5,
+        4.5,
+        4.5,
+        3.932,
+        2.93,
+        1.374,
+        0.83,
+        0.83,
+        0.83,
+        1.206,
+        2.26,
+        3.146,
+        4.127,
+        4.5,
+        4.5,
+        4.5,
+        4.497,
+        2.466,
+        -0.363,
+        -0.478,
+        -0.478,
+        -0.478,
+        0.455,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.465,
+        -0.478,
+        -0.478,
+        0.311,
+        4.196,
+        4.5,
+        4.5,
+        4.121,
+        2.065,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.649,
+        0.753,
+        0.787,
+        0.753,
+        0.649,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.964,
+        2.52,
+        4.388,
+        4.5,
+        4.5,
+        3.723,
+        -0.158,
+        -0.478,
+        -0.478,
+        -0.324,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.16,
+        -0.478,
+        -0.478,
+        -0.296,
+        4.001,
+        4.5,
+        4.5,
+        2.923,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.665,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.037,
+        3.532,
+        4.5,
+        4.5,
+        3.368,
+        -0.454,
+        -0.478,
+        -0.478,
+        0.437,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.254,
+        -0.478,
+        -0.478,
+        1.931,
+        4.5,
+        4.5,
+        2.952,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        3.653,
+        4.5,
+        4.5,
+        0.755,
+        -0.478,
+        -0.478,
+        0.049,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.426,
+        -0.478,
+        -0.459,
+        3.964,
+        4.5,
+        4.171,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.365,
+        4.49,
+        4.5,
+        3.184,
+        -0.478,
+        -0.478,
+        -0.188,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.459,
+        -0.478,
+        -0.313,
+        4.477,
+        4.5,
+        2.722,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        3.585,
+        4.5,
+        4.047,
+        -0.473,
+        -0.478,
+        -0.251,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.425,
+        -0.478,
+        -0.125,
+        4.5,
+        4.5,
+        1.659,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.49,
+        0.052,
+        -0.284,
+        -0.431,
+        -0.466,
+        -0.459,
+        -0.39,
+        -0.17,
+        0.236,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        2.553,
+        4.5,
+        4.329,
+        -0.456,
+        -0.478,
+        -0.163,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.252,
+        -0.478,
+        -0.314,
+        4.5,
+        4.5,
+        1.244,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.314,
+        -0.437,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.202,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        2.051,
+        4.5,
+        4.309,
+        -0.477,
+        -0.478,
+        0.103,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.161,
+        -0.478,
+        -0.46,
+        4.475,
+        4.5,
+        1.245,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.123,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.381,
+        0.224,
+        2.904,
+        4.362,
+        5.211,
+        5.515,
+        5.441,
+        4.935,
+        3.815,
+        1.964,
+        -0.038,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.441,
+        0.538,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        2.092,
+        4.5,
+        3.959,
+        -0.478,
+        -0.478,
+        0.493,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        -0.478,
+        3.961,
+        4.5,
+        1.664,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.505,
+        -0.478,
+        -0.478,
+        -0.478,
+        0.186,
+        4.325,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        6.0,
+        5.773,
+        2.924,
+        -0.232,
+        -0.478,
+        -0.478,
+        -0.259,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        2.68,
+        4.5,
+        2.701,
+        -0.478,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.467,
+        -0.478,
+        1.943,
+        4.5,
+        2.723,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.002,
+        -0.478,
+        -0.478,
+        0.124,
+        5.072,
+        6.0,
+        6.0,
+        5.607,
+        3.132,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.981,
+        4.219,
+        6.0,
+        6.0,
+        6.0,
+        3.308,
+        -0.362,
+        -0.478,
+        -0.478,
+        0.549,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        3.759,
+        4.5,
+        0.472,
+        -0.478,
+        -0.24,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.208,
+        -0.478,
+        -0.202,
+        4.5,
+        4.162,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.289,
+        -0.478,
+        -0.461,
+        3.344,
+        6.0,
+        6.0,
+        4.424,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        2.185,
+        5.774,
+        6.0,
+        5.888,
+        1.007,
+        -0.478,
+        -0.478,
+        0.36,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        4.5,
+        4.5,
+        -0.476,
+        -0.478,
+        0.534,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        -0.478,
+        4.042,
+        4.5,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.335,
+        -0.478,
+        -0.269,
+        5.073,
+        6.0,
+        5.56,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        2.787,
+        6.0,
+        6.0,
+        2.739,
+        -0.478,
+        -0.478,
+        0.346,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.593,
+        4.5,
+        2.788,
+        -0.478,
+        -0.463,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.078,
+        -0.478,
+        0.413,
+        4.5,
+        2.878,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.181,
+        -0.478,
+        -0.212,
+        5.627,
+        6.0,
+        3.855,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        5.812,
+        6.0,
+        3.29,
+        -0.478,
+        -0.478,
+        0.521,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        3.927,
+        4.5,
+        -0.353,
+        -0.478,
+        0.453,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        -0.478,
+        4.282,
+        4.5,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.247,
+        -0.478,
+        -0.368,
+        5.462,
+        6.0,
+        3.019,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        5.46,
+        6.0,
+        2.866,
+        -0.478,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.001,
+        4.5,
+        3.408,
+        -0.478,
+        -0.449,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.356,
+        -0.478,
+        0.102,
+        4.5,
+        2.732,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        -0.478,
+        4.371,
+        6.0,
+        3.295,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        5.741,
+        6.0,
+        1.242,
+        -0.478,
+        -0.343,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        3.829,
+        4.5,
+        -0.43,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.428,
+        -0.478,
+        3.658,
+        4.5,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.351,
+        -0.478,
+        1.924,
+        6.0,
+        4.668,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        6.0,
+        5.982,
+        -0.272,
+        -0.478,
+        0.432,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.213,
+        4.5,
+        1.965,
+        -0.478,
+        -0.12,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        -0.475,
+        4.5,
+        3.848,
+        0.62,
+        0.62,
+        0.73,
+        0.926,
+        0.859,
+        0.558,
+        -0.478,
+        -0.303,
+        5.998,
+        6.0,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.174,
+        -0.217,
+        -0.412,
+        -0.454,
+        -0.454,
+        -0.454,
+        -0.412,
+        -0.217,
+        0.174,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        2.41,
+        6.0,
+        3.877,
+        -0.478,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        4.472,
+        4.452,
+        -0.478,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.331,
+        -0.478,
+        0.638,
+        4.5,
+        1.632,
+        0.62,
+        0.62,
+        0.985,
+        1.093,
+        1.092,
+        0.325,
+        -0.478,
+        3.22,
+        6.0,
+        2.423,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.174,
+        -0.44,
+        -0.454,
+        -0.454,
+        -0.454,
+        -0.454,
+        -0.386,
+        -0.249,
+        -0.192,
+        -0.249,
+        -0.386,
+        -0.454,
+        -0.454,
+        -0.454,
+        -0.454,
+        -0.44,
+        0.174,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        5.395,
+        6.0,
+        -0.034,
+        -0.478,
+        0.435,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        2.762,
+        4.5,
+        -0.306,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.288,
+        -0.478,
+        3.508,
+        4.5,
+        0.62,
+        0.62,
+        0.62,
+        0.975,
+        1.093,
+        1.092,
+        0.244,
+        0.034,
+        5.771,
+        5.887,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.454,
+        -0.454,
+        -0.447,
+        1.65,
+        6.065,
+        7.4,
+        7.4,
+        7.4,
+        7.4,
+        7.4,
+        7.4,
+        7.4,
+        7.4,
+        7.4,
+        6.065,
+        1.65,
+        -0.447,
+        -0.454,
+        -0.454,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.684,
+        6.0,
+        3.865,
+        -0.478,
+        -0.414,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.03,
+        4.5,
+        1.69,
+        -0.478,
+        0.103,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        -0.478,
+        4.494,
+        4.308,
+        0.62,
+        0.62,
+        0.62,
+        0.711,
+        0.897,
+        0.657,
+        0.813,
+        1.182,
+        2.11,
+        2.693,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.454,
+        2.733,
+        7.4,
+        7.4,
+        7.4,
+        6.347,
+        3.995,
+        2.633,
+        0.62,
+        0.62,
+        0.62,
+        2.633,
+        3.995,
+        6.347,
+        7.4,
+        7.4,
+        7.4,
+        2.733,
+        -0.454,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        5.731,
+        6.0,
+        -0.371,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        4.5,
+        3.965,
+        -0.478,
+        -0.395,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        -0.451,
+        4.5,
+        3.088,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.28,
+        1.164,
+        1.205,
+        1.44,
+        0.764,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.068,
+        -0.454,
+        6.97,
+        7.4,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        7.4,
+        6.97,
+        -0.454,
+        0.068,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        2.917,
+        6.0,
+        1.227,
+        -0.478,
+        0.337,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        3.951,
+        3.309,
+        -0.362,
+        -0.449,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        0.022,
+        4.5,
+        1.823,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.019,
+        1.06,
+        1.205,
+        1.688,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.41,
+        -0.454,
+        7.4,
+        5.629,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        5.629,
+        7.4,
+        -0.454,
+        -0.41,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        6.0,
+        3.849,
+        -0.478,
+        -0.245,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.279,
+        0.966,
+        0.662,
+        0.72,
+        0.705,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.396,
+        -0.478,
+        0.956,
+        4.5,
+        1.08,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        0.342,
+        3.266,
+        3.026,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.454,
+        -0.158,
+        7.4,
+        2.931,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        2.931,
+        7.4,
+        -0.158,
+        -0.454,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        4.79,
+        3.11,
+        0.056,
+        -0.022,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.663,
+        0.785,
+        0.83,
+        0.83,
+        0.83,
+        0.801,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.175,
+        -0.478,
+        2.001,
+        4.5,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.438,
+        -0.478,
+        1.335,
+        6.0,
+        2.214,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.454,
+        2.499,
+        7.4,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        7.4,
+        2.499,
+        -0.454,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.758,
+        1.205,
+        1.017,
+        1.126,
+        1.073,
+        0.702,
+        0.62,
+        0.62,
+        0.65,
+        0.77,
+        0.83,
+        0.829,
+        0.83,
+        0.772,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.018,
+        -0.478,
+        2.747,
+        4.5,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.222,
+        -0.478,
+        2.546,
+        6.0,
+        1.581,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.454,
+        4.739,
+        7.4,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        7.4,
+        4.739,
+        -0.454,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.734,
+        1.453,
+        1.13,
+        1.097,
+        1.13,
+        1.13,
+        0.79,
+        0.62,
+        0.62,
+        0.62,
+        0.949,
+        1.578,
+        0.944,
+        0.252,
+        0.433,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        -0.057,
+        -0.478,
+        3.242,
+        4.5,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.098,
+        -0.478,
+        3.01,
+        6.0,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.454,
+        6.003,
+        7.4,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        7.4,
+        6.003,
+        -0.454,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.875,
+        1.471,
+        0.921,
+        1.013,
+        0.985,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        4.488,
+        1.297,
+        -0.478,
+        0.346,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        -0.049,
+        -0.478,
+        3.219,
+        4.5,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.092,
+        -0.478,
+        3.034,
+        6.0,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.454,
+        6.272,
+        7.4,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        7.4,
+        6.272,
+        -0.454,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        3.813,
+        4.57,
+        -0.085,
+        -0.441,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        4.5,
+        1.271,
+        -0.478,
+        0.351,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.071,
+        -0.178,
+        1.96,
+        4.242,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.203,
+        -0.478,
+        2.61,
+        6.0,
+        1.556,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.454,
+        6.003,
+        7.4,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        7.4,
+        6.003,
+        -0.454,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        4.392,
+        6.0,
+        -0.25,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.058,
+        4.5,
+        0.915,
+        -0.478,
+        0.425,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.715,
+        0.803,
+        0.687,
+        0.822,
+        1.469,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.412,
+        -0.478,
+        1.451,
+        6.0,
+        2.119,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.454,
+        4.739,
+        7.4,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        7.4,
+        4.739,
+        -0.454,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        5.282,
+        6.0,
+        -0.418,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.391,
+        4.5,
+        0.353,
+        -0.478,
+        0.541,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.803,
+        0.83,
+        0.83,
+        0.811,
+        0.899,
+        1.053,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        0.041,
+        6.0,
+        3.529,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.454,
+        2.499,
+        7.4,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        7.4,
+        2.499,
+        -0.454,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        5.991,
+        5.711,
+        -0.478,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        2.088,
+        4.5,
+        -0.169,
+        -0.478,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.765,
+        0.83,
+        0.805,
+        0.798,
+        1.06,
+        1.724,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.702,
+        0.147,
+        -0.343,
+        6.0,
+        5.417,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.454,
+        -0.158,
+        7.4,
+        2.931,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        2.931,
+        7.4,
+        -0.158,
+        -0.454,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        6.0,
+        4.15,
+        -0.478,
+        -0.306,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        3.154,
+        4.5,
+        -0.465,
+        -0.478,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.692,
+        0.255,
+        0.4,
+        2.9,
+        3.351,
+        0.62,
+        0.62,
+        0.62,
+        0.714,
+        1.077,
+        1.13,
+        0.765,
+        2.225,
+        3.179,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.41,
+        -0.454,
+        7.4,
+        5.629,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        5.629,
+        7.4,
+        -0.454,
+        -0.41,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        2.551,
+        6.0,
+        1.576,
+        -0.478,
+        0.251,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        4.231,
+        4.5,
+        -0.478,
+        -0.478,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        -0.478,
+        4.437,
+        4.432,
+        0.62,
+        0.62,
+        0.62,
+        0.798,
+        1.13,
+        1.13,
+        1.022,
+        1.13,
+        1.198,
+        1.894,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.068,
+        -0.454,
+        6.97,
+        7.4,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        7.4,
+        6.97,
+        -0.454,
+        0.068,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        5.446,
+        6.0,
+        -0.287,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        4.5,
+        3.781,
+        -0.478,
+        -0.347,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.196,
+        -0.478,
+        3.188,
+        4.5,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.998,
+        1.085,
+        1.004,
+        1.171,
+        1.205,
+        2.988,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.454,
+        2.733,
+        7.4,
+        7.4,
+        7.4,
+        6.347,
+        3.995,
+        2.633,
+        0.62,
+        0.62,
+        0.917,
+        1.312,
+        3.014,
+        6.347,
+        7.4,
+        7.4,
+        7.4,
+        2.733,
+        -0.454,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        6.0,
+        4.382,
+        -0.478,
+        -0.464,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.179,
+        4.5,
+        1.296,
+        -0.478,
+        0.19,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.434,
+        -0.478,
+        0.267,
+        4.5,
+        1.999,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.503,
+        1.003,
+        1.763,
+        5.427,
+        2.024,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.454,
+        -0.454,
+        -0.447,
+        1.65,
+        6.065,
+        7.4,
+        7.4,
+        7.4,
+        7.4,
+        7.112,
+        2.521,
+        1.617,
+        2.253,
+        5.542,
+        6.065,
+        1.65,
+        -0.447,
+        -0.454,
+        -0.454,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        4.877,
+        6.0,
+        0.127,
+        -0.478,
+        0.309,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        3.085,
+        4.5,
+        -0.378,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        -0.478,
+        4.5,
+        4.166,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.472,
+        -0.413,
+        -0.164,
+        6.0,
+        5.915,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.174,
+        -0.44,
+        -0.454,
+        -0.454,
+        -0.454,
+        -0.454,
+        -0.386,
+        -0.249,
+        -0.147,
+        1.403,
+        1.582,
+        1.555,
+        0.169,
+        -0.454,
+        -0.454,
+        -0.44,
+        0.174,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.862,
+        6.0,
+        4.549,
+        -0.478,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        4.5,
+        4.33,
+        -0.478,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.342,
+        -0.478,
+        3.235,
+        4.5,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.438,
+        -0.478,
+        2.748,
+        6.0,
+        3.996,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.174,
+        -0.217,
+        -0.412,
+        -0.454,
+        -0.438,
+        1.422,
+        1.617,
+        1.609,
+        0.455,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        5.982,
+        6.0,
+        -0.09,
+        -0.478,
+        0.269,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.489,
+        4.5,
+        1.409,
+        -0.478,
+        -0.002,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.483,
+        -0.478,
+        -0.185,
+        4.5,
+        3.259,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        -0.476,
+        5.036,
+        6.0,
+        2.539,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.215,
+        1.609,
+        1.408,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.259,
+        0.289,
+        5.115,
+        6.0,
+        2.114,
+        -0.478,
+        -0.453,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        4.134,
+        4.5,
+        -0.472,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        -0.478,
+        3.94,
+        4.5,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.05,
+        -0.478,
+        -0.202,
+        5.892,
+        6.0,
+        2.21,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.783,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.483,
+        0.392,
+        -0.055,
+        -0.475,
+        -0.39,
+        4.745,
+        3.802,
+        -0.478,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        1.24,
+        4.5,
+        2.702,
+        -0.478,
+        -0.381,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.261,
+        -0.478,
+        -0.027,
+        4.5,
+        3.462,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.358,
+        -0.478,
+        0.02,
+        5.981,
+        6.0,
+        2.832,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.063,
+        -0.383,
+        -0.39,
+        -0.502,
+        -0.502,
+        -0.502,
+        0.854,
+        -0.474,
+        -0.478,
+        0.327,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        4.244,
+        4.5,
+        -0.44,
+        -0.478,
+        0.549,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        -0.478,
+        3.558,
+        4.5,
+        1.234,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.461,
+        -0.478,
+        -0.02,
+        5.77,
+        6.0,
+        4.641,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.417,
+        -0.461,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.472,
+        -0.478,
+        0.079,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        2.052,
+        4.5,
+        2.026,
+        -0.478,
+        -0.396,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.396,
+        -0.478,
+        -0.426,
+        4.5,
+        4.454,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.449,
+        -0.478,
+        -0.3,
+        4.483,
+        6.0,
+        6.0,
+        3.119,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.476,
+        -0.472,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.226,
+        0.491,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        4.5,
+        4.419,
+        -0.478,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.371,
+        -0.478,
+        0.995,
+        4.5,
+        3.401,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.277,
+        -0.478,
+        -0.478,
+        1.593,
+        5.874,
+        6.0,
+        6.0,
+        4.431,
+        1.888,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.778,
+        0.991,
+        1.81,
+        5.227,
+        -0.291,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        0.051,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        4.169,
+        4.5,
+        0.028,
+        -0.478,
+        -0.076,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.478,
+        -0.478,
+        3.38,
+        4.5,
+        2.332,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.237,
+        -0.478,
+        -0.478,
+        -0.429,
+        1.983,
+        5.522,
+        6.0,
+        6.0,
+        6.0,
+        5.995,
+        5.644,
+        5.342,
+        5.423,
+        5.517,
+        1.762,
+        1.205,
+        1.205,
+        3.115,
+        -0.278,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        0.033,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        3.263,
+        4.5,
+        1.82,
+        -0.478,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.38,
+        -0.478,
+        -0.478,
+        4.191,
+        4.5,
+        1.822,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.221,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.043,
+        2.315,
+        4.443,
+        5.644,
+        5.989,
+        6.0,
+        6.0,
+        5.522,
+        1.611,
+        1.205,
+        1.205,
+        0.57,
+        -0.478,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.271,
+        0.461,
+        0.62,
+        0.62,
+        0.62,
+        2.697,
+        4.5,
+        3.469,
+        -0.478,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.027,
+        -0.478,
+        -0.453,
+        4.425,
+        4.5,
+        1.836,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.067,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.474,
+        -0.445,
+        -0.455,
+        -0.478,
+        0.344,
+        0.939,
+        0.776,
+        -0.353,
+        -0.469,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.383,
+        0.42,
+        0.62,
+        0.62,
+        0.62,
+        2.674,
+        4.5,
+        3.927,
+        -0.478,
+        -0.478,
+        0.3,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.261,
+        -0.478,
+        -0.418,
+        4.421,
+        4.5,
+        2.379,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.119,
+        -0.334,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.478,
+        -0.457,
+        -0.163,
+        0.339,
+        0.62,
+        -0.108,
+        -0.422,
+        -0.426,
+        -0.502,
+        -0.502,
+        -0.502,
+        -0.344,
+        0.62,
+        0.62,
+        0.62,
+        3.199,
+        4.5,
+        3.944,
+        -0.478,
+        -0.478,
+        0.041,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.324,
+        -0.478,
+        -0.457,
+        4.164,
+        4.5,
+        3.482,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.437,
+        0.345,
+        -0.106,
+        -0.491,
+        -0.502,
+        -0.502,
+        0.62,
+        0.62,
+        4.104,
+        4.5,
+        3.527,
+        -0.478,
+        -0.478,
+        -0.051,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.253,
+        -0.478,
+        -0.478,
+        3.301,
+        4.5,
+        4.483,
+        1.353,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.029,
+        -0.502,
+        -0.502,
+        1.929,
+        4.5,
+        4.5,
+        1.974,
+        -0.478,
+        -0.478,
+        0.027,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        -0.007,
+        -0.478,
+        -0.478,
+        0.831,
+        4.5,
+        4.5,
+        3.694,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.568,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.44,
+        -0.459,
+        -0.278,
+        3.298,
+        4.456,
+        0.114,
+        -0.478,
+        -0.478,
+        0.274,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.408,
+        -0.478,
+        -0.478,
+        -0.453,
+        3.337,
+        4.5,
+        4.5,
+        3.669,
+        1.137,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.532,
+        0.41,
+        0.381,
+        0.45,
+        0.62,
+        0.62,
+        0.62,
+        1.029,
+        1.681,
+        -0.45,
+        -0.502,
+        0.059,
+        -0.478,
+        -0.478,
+        -0.478,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62
+      ],
+      [
+        0.258,
+        0.378,
+        0.488,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.101,
+        0.02,
+        0.02,
+        0.323,
+        3.608,
+        4.5,
+        4.5,
+        4.468,
+        2.838,
+        1.125,
+        0.62,
+        0.548,
+        0.469,
+        0.379,
+        0.286,
+        0.2,
+        0.124,
+        0.092,
+        0.307,
+        0.319,
+        0.318,
+        0.32,
+        0.216,
+        0.418,
+        0.63,
+        0.697,
+        0.734,
+        -0.475,
+        -0.502,
+        -0.344,
+        0.02,
+        0.215,
+        0.291,
+        0.305,
+        0.311,
+        0.312,
+        0.308,
+        0.298,
+        0.285,
+        0.27,
+        0.255,
+        0.24,
+        0.229,
+        0.223,
+        0.224,
+        0.234,
+        0.253,
+        0.284
+      ],
+      [
+        -0.417,
+        -0.306,
+        -0.169,
+        -0.015,
+        0.145,
+        0.297,
+        0.429,
+        0.53,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        0.62,
+        2.408,
+        3.786,
+        3.35,
+        2.793,
+        2.202,
+        1.571,
+        0.809,
+        0.237,
+        -0.107,
+        -0.296,
+        -0.398,
+        -0.281,
+        0.327,
+        0.298,
+        0.298,
+        0.296,
+        0.196,
+        -0.533,
+        -0.514,
+        -0.511,
+        -0.521,
+        -0.498,
+        -0.502,
+        -0.502,
+        -0.426,
+        -0.406,
+        -0.389,
+        -0.378,
+        -0.372,
+        -0.371,
+        -0.375,
+        -0.383,
+        -0.394,
+        -0.407,
+        -0.42,
+        -0.431,
+        -0.439,
+        -0.444,
+        -0.443,
+        -0.436,
+        -0.421,
+        -0.396
+      ],
+      [
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.571,
+        -0.496,
+        -0.384,
+        -0.248,
+        -0.1,
+        0.044,
+        0.175,
+        0.286,
+        0.372,
+        0.435,
+        0.476,
+        0.499,
+        0.506,
+        0.499,
+        0.476,
+        0.436,
+        0.376,
+        0.293,
+        0.189,
+        0.065,
+        -0.07,
+        -0.209,
+        -0.34,
+        -0.274,
+        -0.379,
+        -0.544,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.594,
+        0.144,
+        0.365,
+        0.289,
+        0.325,
+        -0.252,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6
+      ],
+      [
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.593,
+        -0.548,
+        -0.477,
+        -0.394,
+        -0.312,
+        -0.241,
+        -0.186,
+        -0.152,
+        -0.141,
+        -0.152,
+        -0.186,
+        -0.239,
+        -0.309,
+        -0.388,
+        -0.468,
+        -0.539,
+        -0.587,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.579,
+        -0.248,
+        -0.148,
+        -0.449,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6
+      ],
+      [
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.599,
+        -0.598,
+        -0.599,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6
+      ],
+      [
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6
+      ],
+      [
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6
+      ],
+      [
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6,
+        -0.6
+      ]
+    ]
+  },
+  "stylized_pbr_v3_contract": {
+    "style_contract_version": "2.0.0",
+    "art_direction": "Age of Empires IV / Manor Lords Painterly Realism (Dong Son — Co Loa)",
+    "water_datum_fix_applied": {
+      "previous_v2_bug_glb_y_m": 2.28,
+      "fixed_v3_water_glb_y_m": 0.6,
+      "world_water_level_m": 0.0,
+      "flood_clearance_outer_ring_m": 0.8,
+      "flood_clearance_middle_ring_m": 1.4,
+      "flood_clearance_palace_core_m": 2.4
+    },
+    "palette_bindings": {
+      "earth_rammed_coloa": [
+        "#B99164",
+        "#8F6A43"
+      ],
+      "thatch_and_warm_wood": [
+        "#C89B54",
+        "#7D522D",
+        "#54361E"
+      ],
+      "dong_son_bronze": [
+        "#C79A3B",
+        "#8C6824",
+        "#4A7C6F"
+      ],
+      "bamboo_and_rice": [
+        "#5E8C3E",
+        "#85AD4E",
+        "#DFB94C"
+      ],
+      "water_moat_hoang_giang": [
+        "#3B7A8C",
+        "#5EA2B0"
+      ],
+      "aulac_lacquer_red_gold": [
+        "#B33228",
+        "#D9A738",
+        "#F0E2C8"
+      ]
+    },
+    "embedded_pbr_textures": {
+      "terrain_albedo": {
+        "name": "CoLoa_Terrain_Albedo_512",
+        "resolution": "512x512",
+        "format": "PNG",
+        "bytes": 310892
+      },
+      "terrain_normal": {
+        "name": "CoLoa_Terrain_Normal_512",
+        "resolution": "512x512",
+        "format": "PNG_24BIT_LOSSLESS",
+        "bytes": 269746,
+        "max_unit_dev": 0.0067
+      },
+      "terrain_orm": {
+        "name": "CoLoa_Terrain_ORM_512",
+        "resolution": "512x512",
+        "format": "PNG",
+        "bytes": 102242
+      },
+      "water_albedo": {
+        "name": "HoangGiang_Water_Albedo_256",
+        "resolution": "256x256",
+        "format": "PNG",
+        "bytes": 32641
+      },
+      "water_normal": {
+        "name": "HoangGiang_Water_Normal_256",
+        "resolution": "256x256",
+        "format": "PNG_24BIT_LOSSLESS",
+        "bytes": 79408,
+        "max_unit_dev": 0.00591
+      },
+      "water_orm": {
+        "name": "HoangGiang_Water_ORM_256",
+        "resolution": "256x256",
+        "format": "PNG",
+        "bytes": 5125
+      }
+    }
+  },
+  "time_of_day_lighting_bindings": {
+    "pg28_preset_sync": true,
+    "presets": {
+      "dawn_build": {
+        "sun_elevation_deg": 18,
+        "water_reflectance": 0.65,
+        "moat_mist_density": 0.18,
+        "ambient_hex": "#E8D5B7"
+      },
+      "noon_sun": {
+        "sun_elevation_deg": 62,
+        "water_reflectance": 0.45,
+        "moat_mist_density": 0.04,
+        "ambient_hex": "#F5F2E6"
+      },
+      "dusk_alert": {
+        "sun_elevation_deg": 14,
+        "water_reflectance": 0.72,
+        "moat_mist_density": 0.14,
+        "ambient_hex": "#D98A54"
+      },
+      "night_siege": {
+        "sun_elevation_deg": -8,
+        "water_reflectance": 0.3,
+        "moat_mist_density": 0.24,
+        "ambient_hex": "#2B3A52"
+      }
+    }
+  },
+  "heightmap_glb_v3_verification": {
+    "file": "02_ASSETS_3D/environment/env_coloa_heightmap.glb",
+    "version": "3.0",
+    "triangles_total": 1490,
+    "triangles_terrain": 1458,
+    "triangles_water": 32,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "size_bytes": 838728,
+    "sha256": "68c43d9d1d84e6da54ae76d2ab773cfcf0e11832b1a32ba0bd3116d8e6c36ed9",
+    "bbox_min_glb_m": [
+      -120.0,
+      0.0,
+      -120.0
+    ],
+    "bbox_max_glb_m": [
+      120.0,
+      7.517,
+      120.0
+    ],
+    "water_surface_glb_y_m": 0.6,
+    "nan_inf_count": 0
+  },
+  "stylized_pbr_v4_contract": {
+    "style_contract_version": "2.0.0",
+    "shoreline_foam_and_wet_roughness": true,
+    "emissive_map_included": "CoLoa_Terrain_Emissive_256 (PNG 24-bit Lossless)",
+    "gate_torch_emissive_anchors": [
+      {
+        "id": "TORCH_PALACE_NW",
+        "pos": [
+          -6.5,
+          2.4,
+          -6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.5
+      },
+      {
+        "id": "TORCH_PALACE_NE",
+        "pos": [
+          6.5,
+          2.4,
+          -6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.5
+      },
+      {
+        "id": "TORCH_PALACE_SW",
+        "pos": [
+          -6.5,
+          2.4,
+          6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.5
+      },
+      {
+        "id": "TORCH_PALACE_SE",
+        "pos": [
+          6.5,
+          2.4,
+          6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.5
+      },
+      {
+        "id": "TORCH_GATE_INNER_S",
+        "pos": [
+          8.0,
+          2.1,
+          32.0
+        ],
+        "color": "#FF9838",
+        "radius_m": 5.5
+      },
+      {
+        "id": "TORCH_GATE_MID_S",
+        "pos": [
+          16.0,
+          1.4,
+          66.0
+        ],
+        "color": "#FF9838",
+        "radius_m": 5.5
+      },
+      {
+        "id": "TORCH_GATE_MID_E",
+        "pos": [
+          68.0,
+          1.4,
+          -8.0
+        ],
+        "color": "#FF9838",
+        "radius_m": 5.5
+      },
+      {
+        "id": "TORCH_GATE_OUT_N",
+        "pos": [
+          0.0,
+          0.8,
+          -102.0
+        ],
+        "color": "#FF8C2A",
+        "radius_m": 6.0
+      },
+      {
+        "id": "TORCH_GATE_OUT_E",
+        "pos": [
+          102.0,
+          0.8,
+          -14.0
+        ],
+        "color": "#FF8C2A",
+        "radius_m": 6.0
+      },
+      {
+        "id": "TORCH_DOCK_HG",
+        "pos": [
+          18.0,
+          0.2,
+          96.0
+        ],
+        "color": "#FFAA44",
+        "radius_m": 6.5
+      }
+    ],
+    "normal_map_max_unit_dev": 0.00639,
+    "glb_size_bytes": 862856,
+    "glb_sha256": "19771673c340b54443ba0daf348c96576e6d88dd48885e937ce4b1c4ce5a5f84",
+    "triangles_total": 1490,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "water_surface_glb_y_m": 0.6,
+    "nan_inf_count": 0
+  },
+  "stylized_pbr_v5_contract": {
+    "style_contract_version": "2.0.0",
+    "worker_id": "pg27_4d8b",
+    "mesh_upgrade": "Ring-adaptive 28x28 terrain grid (784 verts, 1458 tris) + 5x5 water (25 verts, 32 tris) with analytical smooth normals & VEC4 tangents",
+    "royal_plaza_dong_son_bronze_mosaic": {
+      "center_world_m": [
+        0.0,
+        2.4,
+        0.0
+      ],
+      "radius_m": 14.5,
+      "rays": 12,
+      "metallic_factor": 0.78,
+      "roughness_factor": 0.34,
+      "palette_hex": [
+        "#C79A3B",
+        "#8C6824",
+        "#4A7C6F"
+      ]
+    },
+    "rampart_tower_stone_pads_synced": 12,
+    "water_hoang_giang_current_foam": true,
+    "emissive_map_included": "CoLoa_Terrain_Emissive_256 (PNG 24-bit Lossless)",
+    "night_siege_torch_anchors_count": 14,
+    "night_siege_torch_anchors": [
+      {
+        "id": "TORCH_PALACE_NW",
+        "pos": [
+          -6.5,
+          2.4,
+          -6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.8
+      },
+      {
+        "id": "TORCH_PALACE_NE",
+        "pos": [
+          6.5,
+          2.4,
+          -6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.8
+      },
+      {
+        "id": "TORCH_PALACE_SW",
+        "pos": [
+          -6.5,
+          2.4,
+          6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.8
+      },
+      {
+        "id": "TORCH_PALACE_SE",
+        "pos": [
+          6.5,
+          2.4,
+          6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.8
+      },
+      {
+        "id": "TORCH_INNER_TWR_W",
+        "pos": [
+          -28.0,
+          3.2,
+          -12.0
+        ],
+        "color": "#FFA63B",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_INNER_TWR_E",
+        "pos": [
+          28.0,
+          3.2,
+          -12.0
+        ],
+        "color": "#FFA63B",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_GATE_INNER_S",
+        "pos": [
+          8.0,
+          2.1,
+          32.0
+        ],
+        "color": "#FF9838",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_GATE_MID_S",
+        "pos": [
+          16.0,
+          1.4,
+          66.0
+        ],
+        "color": "#FF9838",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_GATE_MID_E",
+        "pos": [
+          68.0,
+          1.4,
+          -8.0
+        ],
+        "color": "#FF9838",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_GATE_MID_W",
+        "pos": [
+          -66.0,
+          1.4,
+          10.0
+        ],
+        "color": "#FF9838",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_GATE_OUT_N",
+        "pos": [
+          0.0,
+          0.85,
+          -102.0
+        ],
+        "color": "#FF8C2A",
+        "radius_m": 6.2
+      },
+      {
+        "id": "TORCH_GATE_OUT_E",
+        "pos": [
+          102.0,
+          0.85,
+          -14.0
+        ],
+        "color": "#FF8C2A",
+        "radius_m": 6.2
+      },
+      {
+        "id": "TORCH_DOCK_HG_E",
+        "pos": [
+          18.0,
+          0.25,
+          96.0
+        ],
+        "color": "#FFAA44",
+        "radius_m": 6.5
+      },
+      {
+        "id": "TORCH_SLUICE_HG_W",
+        "pos": [
+          -32.0,
+          0.35,
+          92.0
+        ],
+        "color": "#FFAA44",
+        "radius_m": 6.0
+      }
+    ],
+    "embedded_textures_count": 7,
+    "all_textures_pure_24bit_lossless_png": true,
+    "normal_map_max_unit_dev": 0.00554,
+    "glb_size_bytes": 964424,
+    "glb_sha256": "51534e3405868b13f3d574abf92e797beac3ad7752a71a4390f191e3d992676a",
+    "triangles_total": 1490,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "bbox_glb_min_m": [
+      -120.0,
+      0.0,
+      -120.0
+    ],
+    "bbox_glb_max_m": [
+      120.0,
+      7.121,
+      120.0
+    ],
+    "water_surface_glb_y_m": 0.6,
+    "nan_inf_count": 0
+  },
+  "stylized_pbr_v6_contract": {
+    "style_contract_version": "2.0.0",
+    "worker_id": "pg27_9f3c",
+    "royal_processional_causeway_waypoints_xz": [
+      [
+        0.0,
+        12.0
+      ],
+      [
+        8.0,
+        32.0
+      ],
+      [
+        16.0,
+        66.0
+      ],
+      [
+        18.0,
+        95.0
+      ]
+    ],
+    "terraced_paddy_bunds_and_bamboo_hedgerows": true,
+    "royal_plaza_dong_son_bronze_mosaic_v6": {
+      "center_world_m": [
+        0.0,
+        2.4,
+        0.0
+      ],
+      "radius_m": 14.6,
+      "rays": 12,
+      "lac_bird_ring_motifs": 24,
+      "metallic_factor": 0.8,
+      "roughness_factor": 0.32
+    },
+    "night_siege_torch_and_beacon_anchors_count": 18,
+    "night_siege_torch_and_beacon_anchors": [
+      {
+        "id": "TORCH_PALACE_NW",
+        "pos": [
+          -6.5,
+          2.4,
+          -6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.8
+      },
+      {
+        "id": "TORCH_PALACE_NE",
+        "pos": [
+          6.5,
+          2.4,
+          -6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.8
+      },
+      {
+        "id": "TORCH_PALACE_SW",
+        "pos": [
+          -6.5,
+          2.4,
+          6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.8
+      },
+      {
+        "id": "TORCH_PALACE_SE",
+        "pos": [
+          6.5,
+          2.4,
+          6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.8
+      },
+      {
+        "id": "TORCH_INNER_TWR_W",
+        "pos": [
+          -28.0,
+          3.2,
+          -12.0
+        ],
+        "color": "#FFA63B",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_INNER_TWR_E",
+        "pos": [
+          28.0,
+          3.2,
+          -12.0
+        ],
+        "color": "#FFA63B",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_GATE_INNER_S",
+        "pos": [
+          8.0,
+          2.1,
+          32.0
+        ],
+        "color": "#FF9838",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_GATE_MID_S",
+        "pos": [
+          16.0,
+          1.4,
+          66.0
+        ],
+        "color": "#FF9838",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_GATE_MID_E",
+        "pos": [
+          68.0,
+          1.4,
+          -8.0
+        ],
+        "color": "#FF9838",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_GATE_MID_W",
+        "pos": [
+          -66.0,
+          1.4,
+          10.0
+        ],
+        "color": "#FF9838",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_GATE_OUT_N",
+        "pos": [
+          0.0,
+          0.85,
+          -102.0
+        ],
+        "color": "#FF8C2A",
+        "radius_m": 6.2
+      },
+      {
+        "id": "TORCH_GATE_OUT_E",
+        "pos": [
+          102.0,
+          0.85,
+          -14.0
+        ],
+        "color": "#FF8C2A",
+        "radius_m": 6.2
+      },
+      {
+        "id": "TORCH_DOCK_HG_E",
+        "pos": [
+          18.0,
+          0.25,
+          96.0
+        ],
+        "color": "#FFAA44",
+        "radius_m": 6.5
+      },
+      {
+        "id": "TORCH_SLUICE_HG_W",
+        "pos": [
+          -32.0,
+          0.35,
+          92.0
+        ],
+        "color": "#FFAA44",
+        "radius_m": 6.0
+      },
+      {
+        "id": "BEACON_OUT_NW",
+        "pos": [
+          -74.0,
+          3.8,
+          -72.0
+        ],
+        "color": "#FF7A22",
+        "radius_m": 6.0
+      },
+      {
+        "id": "BEACON_OUT_NE",
+        "pos": [
+          74.0,
+          3.8,
+          -70.0
+        ],
+        "color": "#FF7A22",
+        "radius_m": 6.0
+      },
+      {
+        "id": "BEACON_OUT_SW",
+        "pos": [
+          -78.0,
+          3.6,
+          56.0
+        ],
+        "color": "#FF7A22",
+        "radius_m": 6.0
+      },
+      {
+        "id": "BEACON_OUT_SE",
+        "pos": [
+          76.0,
+          3.6,
+          54.0
+        ],
+        "color": "#FF7A22",
+        "radius_m": 6.0
+      }
+    ],
+    "embedded_textures_count": 7,
+    "all_textures_pure_24bit_lossless_png": true,
+    "normal_map_max_unit_dev": 0.00387,
+    "glb_size_bytes": 923260,
+    "glb_delta_vs_v5_bytes": -41164,
+    "glb_sha256": "f0f55ea3e7ab6e89535c227119581beeae2566374de13c5cd79b5f479e33c753",
+    "triangles_total": 1490,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "bbox_glb_min_m": [
+      -120.0,
+      0.0,
+      -120.0
+    ],
+    "bbox_glb_max_m": [
+      120.0,
+      7.121,
+      120.0
+    ],
+    "water_surface_glb_y_m": 0.6,
+    "nan_inf_count": 0
+  },
+  "stylized_pbr_v7_contract": {
+    "style_contract_version": "2.0.0",
+    "worker_id": "pg27_c4e2",
+    "cross_axis_causeway_network": {
+      "south_ngu_dao_xz": [
+        [
+          0.0,
+          12.0
+        ],
+        [
+          8.0,
+          32.0
+        ],
+        [
+          16.0,
+          66.0
+        ],
+        [
+          18.0,
+          95.0
+        ]
+      ],
+      "north_imperial_axis_xz": [
+        [
+          0.0,
+          -14.0
+        ],
+        [
+          0.0,
+          -48.0
+        ],
+        [
+          0.0,
+          -106.0
+        ]
+      ],
+      "east_gate_axis_xz": [
+        [
+          14.0,
+          -4.0
+        ],
+        [
+          68.0,
+          -8.0
+        ],
+        [
+          106.0,
+          -14.0
+        ]
+      ],
+      "ring_patrol_radius_m": 50.0
+    },
+    "rampart_timber_lacing_and_bridge_abutments": true,
+    "hoang_giang_caustics_and_wetland_reeds": true,
+    "night_siege_emissive_anchors_count": 22,
+    "night_siege_emissive_anchors": [
+      {
+        "id": "TORCH_PALACE_NW",
+        "pos": [
+          -6.5,
+          2.4,
+          -6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.8
+      },
+      {
+        "id": "TORCH_PALACE_NE",
+        "pos": [
+          6.5,
+          2.4,
+          -6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.8
+      },
+      {
+        "id": "TORCH_PALACE_SW",
+        "pos": [
+          -6.5,
+          2.4,
+          6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.8
+      },
+      {
+        "id": "TORCH_PALACE_SE",
+        "pos": [
+          6.5,
+          2.4,
+          6.5
+        ],
+        "color": "#FFB84D",
+        "radius_m": 6.8
+      },
+      {
+        "id": "TORCH_INNER_TWR_W",
+        "pos": [
+          -28.0,
+          3.2,
+          -12.0
+        ],
+        "color": "#FFA63B",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_INNER_TWR_E",
+        "pos": [
+          28.0,
+          3.2,
+          -12.0
+        ],
+        "color": "#FFA63B",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_GATE_INNER_S",
+        "pos": [
+          8.0,
+          2.1,
+          32.0
+        ],
+        "color": "#FF9838",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_GATE_MID_S",
+        "pos": [
+          16.0,
+          1.4,
+          66.0
+        ],
+        "color": "#FF9838",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_GATE_MID_E",
+        "pos": [
+          68.0,
+          1.4,
+          -8.0
+        ],
+        "color": "#FF9838",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_GATE_MID_W",
+        "pos": [
+          -66.0,
+          1.4,
+          10.0
+        ],
+        "color": "#FF9838",
+        "radius_m": 5.8
+      },
+      {
+        "id": "TORCH_GATE_OUT_N",
+        "pos": [
+          0.0,
+          0.85,
+          -102.0
+        ],
+        "color": "#FF8C2A",
+        "radius_m": 6.2
+      },
+      {
+        "id": "TORCH_GATE_OUT_E",
+        "pos": [
+          102.0,
+          0.85,
+          -14.0
+        ],
+        "color": "#FF8C2A",
+        "radius_m": 6.2
+      },
+      {
+        "id": "TORCH_DOCK_HG_E",
+        "pos": [
+          18.0,
+          0.25,
+          96.0
+        ],
+        "color": "#FFAA44",
+        "radius_m": 6.5
+      },
+      {
+        "id": "TORCH_SLUICE_HG_W",
+        "pos": [
+          -32.0,
+          0.35,
+          92.0
+        ],
+        "color": "#FFAA44",
+        "radius_m": 6.0
+      },
+      {
+        "id": "BEACON_OUT_NW",
+        "pos": [
+          -74.0,
+          3.8,
+          -72.0
+        ],
+        "color": "#FF7A22",
+        "radius_m": 6.0
+      },
+      {
+        "id": "BEACON_OUT_NE",
+        "pos": [
+          74.0,
+          3.8,
+          -70.0
+        ],
+        "color": "#FF7A22",
+        "radius_m": 6.0
+      },
+      {
+        "id": "BEACON_OUT_SW",
+        "pos": [
+          -78.0,
+          3.6,
+          56.0
+        ],
+        "color": "#FF7A22",
+        "radius_m": 6.0
+      },
+      {
+        "id": "BEACON_OUT_SE",
+        "pos": [
+          76.0,
+          3.6,
+          54.0
+        ],
+        "color": "#FF7A22",
+        "radius_m": 6.0
+      },
+      {
+        "id": "LANTERN_NGUDAO_1",
+        "pos": [
+          12.0,
+          1.7,
+          49.0
+        ],
+        "color": "#FFC266",
+        "radius_m": 5.0
+      },
+      {
+        "id": "LANTERN_NGUDAO_2",
+        "pos": [
+          17.0,
+          0.9,
+          81.0
+        ],
+        "color": "#FFC266",
+        "radius_m": 5.0
+      },
+      {
+        "id": "LANTERN_NORTH_AXIS",
+        "pos": [
+          0.0,
+          1.5,
+          -52.0
+        ],
+        "color": "#FFC266",
+        "radius_m": 5.2
+      },
+      {
+        "id": "LANTERN_EAST_AXIS",
+        "pos": [
+          44.0,
+          1.5,
+          -6.0
+        ],
+        "color": "#FFC266",
+        "radius_m": 5.2
+      }
+    ],
+    "embedded_textures_count": 7,
+    "all_textures_pure_24bit_lossless_png": true,
+    "normal_map_max_unit_dev": 0.00387,
+    "glb_size_bytes": 903244,
+    "glb_delta_vs_v6_bytes": -20016,
+    "glb_sha256": "df7d3511afebc5f62b97983c3c9e4df32fc814187b8efcb7e55e588597addc42",
+    "triangles_total": 1490,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "bbox_glb_min_m": [
+      -120.0,
+      0.0,
+      -120.0
+    ],
+    "bbox_glb_max_m": [
+      120.0,
+      7.121,
+      120.0
+    ],
+    "water_surface_glb_y_m": 0.6,
+    "nan_inf_count": 0
+  },
+  "stylized_pbr_v8_contract": {
+    "worker_id": "pg27_7e1a",
+    "generated_at_utc": "2026-12-17T21:03:00Z",
+    "glb_sha256": "46e5abd71359d349df561608744e8b95e0e197a7539dbfcdd1cc3d31c45baca2",
+    "glb_bytes": 618424,
+    "delta_vs_v7_bytes": -284820,
+    "max_normal_dev": 0.003868,
+    "cardinal_imperial_road_axes": [
+      {
+        "axis": "South_Processional_Causeway",
+        "from_xz_m": [
+          0.0,
+          14.0
+        ],
+        "to_xz_m": [
+          0.0,
+          108.0
+        ],
+        "half_width_m": 3.4
+      },
+      {
+        "axis": "North_Gate_Axis",
+        "from_xz_m": [
+          0.0,
+          -14.0
+        ],
+        "to_xz_m": [
+          0.0,
+          -108.0
+        ],
+        "half_width_m": 2.8
+      },
+      {
+        "axis": "East_Gate_Axis",
+        "from_xz_m": [
+          14.0,
+          0.0
+        ],
+        "to_xz_m": [
+          108.0,
+          0.0
+        ],
+        "half_width_m": 2.8
+      },
+      {
+        "axis": "West_Gate_Axis_v8",
+        "segments_xz_m": [
+          [
+            -14.0,
+            4.0
+          ],
+          [
+            -66.0,
+            10.0
+          ],
+          [
+            -104.0,
+            14.0
+          ]
+        ],
+        "half_width_m": 2.8
+      }
+    ],
+    "ring_patrol_tracks_m": {
+      "inner_ring_radius_m": 50.0,
+      "outer_ring_radius_m": 86.0
+    },
+    "imperial_plaza_v8_inlay": {
+      "lacquer_red_hex": "#B33228",
+      "gold_trim_hex": "#D9A738",
+      "dong_son_sun_rays": 12,
+      "lac_bird_motifs": 24
+    },
+    "night_siege_emissive_anchors_26": [
+      {
+        "xz_m": [
+          -16.0,
+          -101.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          16.0,
+          -101.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          100.0,
+          -28.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -100.0,
+          26.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          38.0,
+          -56.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          66.0,
+          8.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -58.0,
+          -34.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -58.0,
+          36.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          2.0,
+          66.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          22.0,
+          22.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -8.0,
+          31.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -23.0,
+          -23.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -11.0,
+          11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          11.0,
+          11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          -11.0,
+          -11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          11.0,
+          -11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          -4.2,
+          6.0
+        ],
+        "radius_m": 4.0,
+        "kind": "palace_brazier"
+      },
+      {
+        "xz_m": [
+          4.2,
+          6.0
+        ],
+        "radius_m": 4.0,
+        "kind": "palace_brazier"
+      },
+      {
+        "xz_m": [
+          0.0,
+          48.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          0.0,
+          86.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -48.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          48.0,
+          0.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          -48.0,
+          8.0
+        ],
+        "radius_m": 4.1,
+        "kind": "west_axis_lantern_v8"
+      },
+      {
+        "xz_m": [
+          -86.0,
+          12.0
+        ],
+        "radius_m": 4.1,
+        "kind": "west_axis_lantern_v8"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -86.0
+        ],
+        "radius_m": 4.1,
+        "kind": "outer_bridge_brazier_v8"
+      },
+      {
+        "xz_m": [
+          86.0,
+          0.0
+        ],
+        "radius_m": 4.1,
+        "kind": "outer_bridge_brazier_v8"
+      }
+    ]
+  },
+  "stylized_pbr_v9_contract": {
+    "worker_id": "pg27_3b9d",
+    "generated_at_utc": "2026-12-17T22:01:00Z",
+    "glb_sha256": "a9e640bab1dcc8bb6433c5d4e23c901c65b918563102fd808566426317c87ea2",
+    "glb_bytes": 457680,
+    "delta_vs_v8_bytes": -160744,
+    "max_normal_dev": 0.003868,
+    "gatehouse_forecourts_count": 12,
+    "palisade_footing_elevation_world_y_m": [
+      3.15,
+      3.65
+    ],
+    "sacred_lotus_ponds_enabled": true,
+    "processional_south_stairs_enabled": true,
+    "night_siege_emissive_anchors_30": [
+      {
+        "xz_m": [
+          -16.0,
+          -101.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          16.0,
+          -101.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          100.0,
+          -28.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -100.0,
+          26.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          38.0,
+          -56.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          66.0,
+          8.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -58.0,
+          -34.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -58.0,
+          36.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          2.0,
+          66.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          22.0,
+          22.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -8.0,
+          31.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -23.0,
+          -23.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -11.0,
+          11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          11.0,
+          11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          -11.0,
+          -11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          11.0,
+          -11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          -4.2,
+          6.0
+        ],
+        "radius_m": 4.0,
+        "kind": "palace_brazier"
+      },
+      {
+        "xz_m": [
+          4.2,
+          6.0
+        ],
+        "radius_m": 4.0,
+        "kind": "palace_brazier"
+      },
+      {
+        "xz_m": [
+          0.0,
+          48.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          0.0,
+          86.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -48.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          48.0,
+          0.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          -48.0,
+          8.0
+        ],
+        "radius_m": 4.1,
+        "kind": "west_axis_lantern_v8"
+      },
+      {
+        "xz_m": [
+          -86.0,
+          12.0
+        ],
+        "radius_m": 4.1,
+        "kind": "west_axis_lantern_v8"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -86.0
+        ],
+        "radius_m": 4.1,
+        "kind": "outer_bridge_brazier_v8"
+      },
+      {
+        "xz_m": [
+          86.0,
+          0.0
+        ],
+        "radius_m": 4.1,
+        "kind": "outer_bridge_brazier_v8"
+      },
+      {
+        "xz_m": [
+          0.0,
+          108.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -108.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      },
+      {
+        "xz_m": [
+          108.0,
+          0.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      },
+      {
+        "xz_m": [
+          -104.0,
+          14.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      }
+    ]
+  },
+  "stylized_pbr_v10_contract": {
+    "worker_id": "pg27_8c4f",
+    "generated_at_utc": "2026-12-17T23:10:00Z",
+    "glb_sha256": "29aa0d26621e6e280e91a3acba2ff4af8b70c90e3b123e9e5a4f67a4ad14c20b",
+    "glb_bytes": 438408,
+    "delta_vs_v9_bytes": -19272,
+    "max_normal_dev": 0.003868,
+    "building_plot_stone_plinths_count": 18,
+    "watergate_timber_pier_aprons_xz_m": [
+      [
+        18.0,
+        92.0
+      ],
+      [
+        -18.0,
+        92.0
+      ]
+    ],
+    "night_siege_emissive_anchors_34": [
+      {
+        "xz_m": [
+          -16.0,
+          -101.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          16.0,
+          -101.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          100.0,
+          -28.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -100.0,
+          26.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          38.0,
+          -56.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          66.0,
+          8.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -58.0,
+          -34.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -58.0,
+          36.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          2.0,
+          66.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          22.0,
+          22.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -8.0,
+          31.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -23.0,
+          -23.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -11.0,
+          11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          11.0,
+          11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          -11.0,
+          -11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          11.0,
+          -11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          -4.2,
+          6.0
+        ],
+        "radius_m": 4.0,
+        "kind": "palace_brazier"
+      },
+      {
+        "xz_m": [
+          4.2,
+          6.0
+        ],
+        "radius_m": 4.0,
+        "kind": "palace_brazier"
+      },
+      {
+        "xz_m": [
+          0.0,
+          48.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          0.0,
+          86.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -48.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          48.0,
+          0.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          -48.0,
+          8.0
+        ],
+        "radius_m": 4.1,
+        "kind": "west_axis_lantern_v8"
+      },
+      {
+        "xz_m": [
+          -86.0,
+          12.0
+        ],
+        "radius_m": 4.1,
+        "kind": "west_axis_lantern_v8"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -86.0
+        ],
+        "radius_m": 4.1,
+        "kind": "outer_bridge_brazier_v8"
+      },
+      {
+        "xz_m": [
+          86.0,
+          0.0
+        ],
+        "radius_m": 4.1,
+        "kind": "outer_bridge_brazier_v8"
+      },
+      {
+        "xz_m": [
+          0.0,
+          108.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -108.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      },
+      {
+        "xz_m": [
+          108.0,
+          0.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      },
+      {
+        "xz_m": [
+          -104.0,
+          14.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      },
+      {
+        "xz_m": [
+          18.0,
+          92.0
+        ],
+        "radius_m": 4.2,
+        "kind": "watergate_pier_lantern_v10"
+      },
+      {
+        "xz_m": [
+          -18.0,
+          92.0
+        ],
+        "radius_m": 4.2,
+        "kind": "watergate_pier_lantern_v10"
+      },
+      {
+        "xz_m": [
+          0.0,
+          26.0
+        ],
+        "radius_m": 4.0,
+        "kind": "inner_court_torch_v10"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -26.0
+        ],
+        "radius_m": 4.0,
+        "kind": "inner_court_torch_v10"
+      }
+    ]
+  },
+  "stylized_pbr_v11_contract": {
+    "worker_id": "pg27_5e2a",
+    "generated_at_utc": "2026-12-18T00:05:00Z",
+    "glb_sha256": "37a0a4e7928458f4575a0acee09bbbb01a4ea6b4c2765c9b23ad0affc84e8bf7",
+    "glb_bytes": 430184,
+    "delta_vs_v10_bytes": -8224,
+    "max_normal_dev": 0.003868,
+    "crossbow_training_yard_center_xz_m": [
+      32.0,
+      34.0
+    ],
+    "outer_bamboo_grove_radius_m": 116.0,
+    "moat_revetment_coping_enabled": true,
+    "night_siege_emissive_anchors_38": [
+      {
+        "xz_m": [
+          -16.0,
+          -101.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          16.0,
+          -101.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          100.0,
+          -28.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -100.0,
+          26.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          38.0,
+          -56.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          66.0,
+          8.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -58.0,
+          -34.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -58.0,
+          36.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          2.0,
+          66.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          22.0,
+          22.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -8.0,
+          31.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -23.0,
+          -23.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -11.0,
+          11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          11.0,
+          11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          -11.0,
+          -11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          11.0,
+          -11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          -4.2,
+          6.0
+        ],
+        "radius_m": 4.0,
+        "kind": "palace_brazier"
+      },
+      {
+        "xz_m": [
+          4.2,
+          6.0
+        ],
+        "radius_m": 4.0,
+        "kind": "palace_brazier"
+      },
+      {
+        "xz_m": [
+          0.0,
+          48.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          0.0,
+          86.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -48.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          48.0,
+          0.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          -48.0,
+          8.0
+        ],
+        "radius_m": 4.1,
+        "kind": "west_axis_lantern_v8"
+      },
+      {
+        "xz_m": [
+          -86.0,
+          12.0
+        ],
+        "radius_m": 4.1,
+        "kind": "west_axis_lantern_v8"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -86.0
+        ],
+        "radius_m": 4.1,
+        "kind": "outer_bridge_brazier_v8"
+      },
+      {
+        "xz_m": [
+          86.0,
+          0.0
+        ],
+        "radius_m": 4.1,
+        "kind": "outer_bridge_brazier_v8"
+      },
+      {
+        "xz_m": [
+          0.0,
+          108.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -108.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      },
+      {
+        "xz_m": [
+          108.0,
+          0.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      },
+      {
+        "xz_m": [
+          -104.0,
+          14.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      },
+      {
+        "xz_m": [
+          18.0,
+          92.0
+        ],
+        "radius_m": 4.2,
+        "kind": "watergate_pier_lantern_v10"
+      },
+      {
+        "xz_m": [
+          -18.0,
+          92.0
+        ],
+        "radius_m": 4.2,
+        "kind": "watergate_pier_lantern_v10"
+      },
+      {
+        "xz_m": [
+          0.0,
+          26.0
+        ],
+        "radius_m": 4.0,
+        "kind": "inner_court_torch_v10"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -26.0
+        ],
+        "radius_m": 4.0,
+        "kind": "inner_court_torch_v10"
+      },
+      {
+        "xz_m": [
+          26.0,
+          30.0
+        ],
+        "radius_m": 4.1,
+        "kind": "archery_yard_brazier_v11"
+      },
+      {
+        "xz_m": [
+          38.0,
+          38.0
+        ],
+        "radius_m": 4.1,
+        "kind": "archery_yard_brazier_v11"
+      },
+      {
+        "xz_m": [
+          -34.0,
+          -34.0
+        ],
+        "radius_m": 4.0,
+        "kind": "inner_ring_watch_torch_v11"
+      },
+      {
+        "xz_m": [
+          34.0,
+          -34.0
+        ],
+        "radius_m": 4.0,
+        "kind": "inner_ring_watch_torch_v11"
+      }
+    ]
+  },
+  "stylized_pbr_v12_contract": {
+    "worker_id": "pg27_a91c",
+    "generated_at_utc": "2026-12-18T00:59:30Z",
+    "glb_sha256": "0fe88053d0a230d7e57039ea323d798095ed958987a1eac39930b88d2067ec9d",
+    "glb_bytes": 426976,
+    "delta_vs_v11_bytes": -3208,
+    "max_normal_dev": 0.003868,
+    "bronze_foundry_terrace_xz_m": [
+      -32.0,
+      34.0
+    ],
+    "sacred_shrine_altar_xz_m": [
+      -32.0,
+      -34.0
+    ],
+    "night_siege_emissive_anchors_42": [
+      {
+        "xz_m": [
+          -16.0,
+          -101.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          16.0,
+          -101.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          100.0,
+          -28.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -100.0,
+          26.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          38.0,
+          -56.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          66.0,
+          8.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -58.0,
+          -34.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -58.0,
+          36.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          2.0,
+          66.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          22.0,
+          22.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -8.0,
+          31.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -23.0,
+          -23.0
+        ],
+        "radius_m": 4.2,
+        "kind": "tower_brazier"
+      },
+      {
+        "xz_m": [
+          -11.0,
+          11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          11.0,
+          11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          -11.0,
+          -11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          11.0,
+          -11.0
+        ],
+        "radius_m": 4.6,
+        "kind": "plaza_torch"
+      },
+      {
+        "xz_m": [
+          -4.2,
+          6.0
+        ],
+        "radius_m": 4.0,
+        "kind": "palace_brazier"
+      },
+      {
+        "xz_m": [
+          4.2,
+          6.0
+        ],
+        "radius_m": 4.0,
+        "kind": "palace_brazier"
+      },
+      {
+        "xz_m": [
+          0.0,
+          48.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          0.0,
+          86.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -48.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          48.0,
+          0.0
+        ],
+        "radius_m": 4.0,
+        "kind": "gate_lantern"
+      },
+      {
+        "xz_m": [
+          -48.0,
+          8.0
+        ],
+        "radius_m": 4.1,
+        "kind": "west_axis_lantern_v8"
+      },
+      {
+        "xz_m": [
+          -86.0,
+          12.0
+        ],
+        "radius_m": 4.1,
+        "kind": "west_axis_lantern_v8"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -86.0
+        ],
+        "radius_m": 4.1,
+        "kind": "outer_bridge_brazier_v8"
+      },
+      {
+        "xz_m": [
+          86.0,
+          0.0
+        ],
+        "radius_m": 4.1,
+        "kind": "outer_bridge_brazier_v8"
+      },
+      {
+        "xz_m": [
+          0.0,
+          108.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -108.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      },
+      {
+        "xz_m": [
+          108.0,
+          0.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      },
+      {
+        "xz_m": [
+          -104.0,
+          14.0
+        ],
+        "radius_m": 4.4,
+        "kind": "outer_cardinal_beacon_v9"
+      },
+      {
+        "xz_m": [
+          18.0,
+          92.0
+        ],
+        "radius_m": 4.2,
+        "kind": "watergate_pier_lantern_v10"
+      },
+      {
+        "xz_m": [
+          -18.0,
+          92.0
+        ],
+        "radius_m": 4.2,
+        "kind": "watergate_pier_lantern_v10"
+      },
+      {
+        "xz_m": [
+          0.0,
+          26.0
+        ],
+        "radius_m": 4.0,
+        "kind": "inner_court_torch_v10"
+      },
+      {
+        "xz_m": [
+          0.0,
+          -26.0
+        ],
+        "radius_m": 4.0,
+        "kind": "inner_court_torch_v10"
+      },
+      {
+        "xz_m": [
+          26.0,
+          30.0
+        ],
+        "radius_m": 4.1,
+        "kind": "archery_yard_brazier_v11"
+      },
+      {
+        "xz_m": [
+          38.0,
+          38.0
+        ],
+        "radius_m": 4.1,
+        "kind": "archery_yard_brazier_v11"
+      },
+      {
+        "xz_m": [
+          -34.0,
+          -34.0
+        ],
+        "radius_m": 4.0,
+        "kind": "inner_ring_watch_torch_v11"
+      },
+      {
+        "xz_m": [
+          34.0,
+          -34.0
+        ],
+        "radius_m": 4.0,
+        "kind": "inner_ring_watch_torch_v11"
+      },
+      {
+        "xz_m": [
+          -28.0,
+          32.0
+        ],
+        "radius_m": 4.3,
+        "kind": "bronze_foundry_furnace_v12"
+      },
+      {
+        "xz_m": [
+          -36.0,
+          36.0
+        ],
+        "radius_m": 4.3,
+        "kind": "bronze_foundry_furnace_v12"
+      },
+      {
+        "xz_m": [
+          -32.0,
+          -30.0
+        ],
+        "radius_m": 4.1,
+        "kind": "sacred_shrine_brazier_v12"
+      },
+      {
+        "xz_m": [
+          -32.0,
+          -38.0
+        ],
+        "radius_m": 4.1,
+        "kind": "sacred_shrine_brazier_v12"
+      }
+    ]
+  }
+}

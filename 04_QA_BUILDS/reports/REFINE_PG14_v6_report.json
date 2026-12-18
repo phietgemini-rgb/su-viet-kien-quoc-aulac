@@ -1,0 +1,90 @@
+{
+  "report_id": "REFINE_PG14_v6_report",
+  "task_id": "REFINE_PG14_v6",
+  "base_task_id": "PG14",
+  "asset_name": "Tháp Nỏ Liên Châu Cao Lỗ (L1-L3 + Turret)",
+  "lane": "ASSET_BUILDING",
+  "category": "buildings",
+  "worker_id": "pg14_9b4c",
+  "owner_account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG14",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1",
+  "completed_at_utc": "2026-12-17T18:44:25Z",
+  "status": "PASS",
+  "qa_verdict": "PASS",
+  "qa_score": 100,
+  "qa_errors": [],
+  "qa_warnings": [],
+  "previous_baseline": {
+    "task_id": "REFINE_PG14_v5",
+    "report_file_id": "1UwehYG7VKbP6q7lHGsGRxvOJ5znP6C7q",
+    "triangles": 2440,
+    "vertices": 1830,
+    "draw_calls": 3,
+    "file_size_kb": 502.29,
+    "smooth_vertex_ratio": 0.7463,
+    "missing_node_fixed": "turret (đã bị thiếu trong bản v5 và được khôi phục hoàn chỉnh ở v6)"
+  },
+  "deliverables": {
+    "glb": {
+      "file_name": "bld_crossbow_tower_l1_l3.glb",
+      "drive_id": "1ISGRRnqPFStme2Rg7QHa8sTd65I1hkx3",
+      "view_url": "https://drive.google.com/file/d/1ISGRRnqPFStme2Rg7QHa8sTd65I1hkx3/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "bytes": 473572,
+      "file_size_kb": 462.47,
+      "sha256": "0163eabf8a75aab0b8e83da9a9d27a6a679b1cb862be46a960d2f77010c3608f"
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG14_tower_v6_qa.jpg",
+      "drive_id": "1aybCez7BLOGw7nGsqDI7roT5tvqwNPBJ",
+      "view_url": "https://drive.google.com/file/d/1aybCez7BLOGw7nGsqDI7roT5tvqwNPBJ/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "bytes": 393176,
+      "sha256": "cf94174df764c0c4cf46943c109c631c8b241cb08c9302e1934a14c1978c4ec2",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95 (4-panel Hero/Night/RTS/Turret Close-up)"
+    },
+    "lock_file_id": "1wxhf6nAkTkgQqtirQF1wQDIxUIhLm_OQ"
+  },
+  "metrics": {
+    "gltf_version": 2,
+    "triangles": 1918,
+    "triangle_budget": "<= 3000",
+    "vertices": 3320,
+    "draw_calls": 4,
+    "draw_call_budget": 4,
+    "materials_count": 1,
+    "textures_count": 4,
+    "max_texture_px": 512,
+    "normal_strength": 3.5,
+    "pbr_channels": {
+      "baseColor": 1,
+      "normal": 1,
+      "metallicRoughness": 1,
+      "occlusion": 1,
+      "emissive": 1
+    },
+    "smooth_vertex_ratio": 0.7654,
+    "bevel_crease_compliant": true,
+    "shading_classification": "stylized_pbr_smooth_bevel",
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-6.9688, 0.0, -2.4592],
+    "bbox_max": [8.0592, 8.16, 2.4592],
+    "node_names": ["bld_crossbow_tower_l1_l3", "Level_1", "Level_2", "Level_3", "turret"],
+    "tiers": {
+      "Level_1": {"tris": 372, "verts": 666, "local_min_y": 0.0, "local_max_y": 4.62},
+      "Level_2": {"tris": 478, "verts": 824, "local_min_y": 0.0, "local_max_y": 6.84},
+      "Level_3": {"tris": 680, "verts": 1128, "local_min_y": 0.0, "local_max_y": 8.16},
+      "turret":  {"tris": 388, "verts": 702, "local_min_y": 0.0, "local_max_y": 1.32, "world_max_y": 7.52}
+    }
+  },
+  "enhancements_v6": [
+    "Khôi phục hoàn chỉnh node turret (nòng Nỏ Liên Châu Cao Lỗ xoay độc lập với bệ xoay đồng thau, cánh cung đồng kép, máng nạp đạn và 5 mũi tên đồng) vốn bị thiếu ở bản v5, nâng tổng cấu trúc lên đủ 5 node chuẩn hợp đồng.",
+    "Tối ưu hình học xuống 1,918 tris (giảm 522 tris so với v5) và dung lượng xuống 462.47 KB (giảm 7.93% so với 502.29 KB của v5) nhưng vẫn tăng tỷ lệ smooth shading lên 76.54% (crease <= 38 độ).",
+    "Tích hợp trọn bộ 4 bản đồ PBR 512x512 (Albedo, Normal strength 3.5, ORM AO 0.94, Emissive cửa châu mai và đèn hiệu ban đêm)."
+  ]
+}

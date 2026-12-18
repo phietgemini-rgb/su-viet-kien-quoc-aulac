@@ -1,0 +1,69 @@
+{
+  "task_id": "REFINE_PG30_v7",
+  "asset_code": "PG30",
+  "asset_name": "Bộ công cụ tự động kiểm định chất lượng tòa nhà & môi trường v7.0",
+  "version": "v7.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg05_3f9c",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-17T19:50:46Z",
+  "lock_file_id": "15eMjhTR8d6l9AhbShoAAljLHT1h4p52o",
+  "baseline_v6_ref": {
+    "script_file_id": "16OBgGjPa0dUZZbpvdzz3-aJiiEm7rPyD",
+    "report_file_id": "1caB68J7CzaFQb8Wk6X92pz2i3Cun90km"
+  },
+  "deliverables": {
+    "audit_script": {
+      "filename": "qa_buildings_env_audit_pack_v7.py",
+      "drive_file_id": "1YW5i3lkYr_xuT7edpMWKfCTutIr7T0VL",
+      "view_url": "https://drive.google.com/file/d/1YW5i3lkYr_xuT7edpMWKfCTutIr7T0VL/view?usp=drivesdk",
+      "bytes": 74436,
+      "lines": 1327,
+      "sha256": "8ac8b0708e77bb68b69691f69bc094a355cf33f55cb7bb36abc431fee12aced4",
+      "py_compile_ok": true
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v7_qa.jpg",
+      "drive_file_id": "1XR48rOit1PZZKZFFzraHRzLY6KZN2bjR",
+      "view_url": "https://drive.google.com/file/d/1XR48rOit1PZZKZFFzraHRzLY6KZN2bjR/view?usp=drivesdk",
+      "bytes": 350364,
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "sha256": "8ec21e772f2e2f91bfd8111aad822c9c90068b5552bd68f7f740fbb457702043"
+    }
+  },
+  "upgrades_v6_to_v7": [
+    "Mở rộng chuỗi tự động phân giải đa phiên bản ưu tiên v7 -> v6 -> v5 -> v4 -> v3 -> v2 -> v1 cho .glb, .json, _qa.jpg và báo cáo.",
+    "Bổ sung Cổng Cứng G7 (Index Range & Unsigned Type): chặn triệt để chỉ số đỉnh tràn biên (oob_index_count == 0) và componentType không hợp lệ.",
+    "Bổ sung Cổng Cứng G8 (Texture Scale Bounds): kiểm tra normalTexture.scale trong [0.0, 2.5] và occlusionTexture.strength trong [0.0, 1.0].",
+    "Cải tiến cơ chế đếm Draw Call theo từng cấp hoạt động (Level_1..Level_3) cho công trình nâng cấp đa tầng thay vì cộng dồn cả 3 tầng tĩnh.",
+    "Mở rộng thang điểm pbr_v7_score (100đ, tương thích ngược v4/v5/v6) và bộ tự kiểm định lên 7/7 kịch bản với case_7_fail_oob_index."
+  ],
+  "verification": {
+    "self_test": {
+      "passed": true,
+      "total_cases": 7,
+      "passed_cases": 7
+    },
+    "live_hero_glb_audit": {
+      "sample_asset": "PG09 bld_river_dock_l1_l3.glb (v5.0)",
+      "status": "PASS",
+      "pbr_v7_score": 100,
+      "triangles": 2474,
+      "active_level_max_draw_calls": 4,
+      "total_file_draw_calls": 12,
+      "file_bytes": 460696,
+      "file_mb": 0.4394,
+      "pbr_channels_present": 5,
+      "max_texture_px": 512,
+      "pivot_min_y": 0.0,
+      "unit_normal_max_dev": 0.0,
+      "degenerate_triangles": 0,
+      "oob_index_count": 0,
+      "texture_scale_ok": true,
+      "issues_count": 0
+    }
+  }
+}

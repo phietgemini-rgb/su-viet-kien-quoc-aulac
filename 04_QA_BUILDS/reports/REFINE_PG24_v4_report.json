@@ -1,0 +1,73 @@
+{
+  "job_id": "REFINE_PG24_v4",
+  "task_id": "PG24",
+  "title": "Mô hình 3D Thuyền nan & bè tre dân sự",
+  "lane": "ASSET_ENV_QA",
+  "phase": "PHASE_2_STYLIZED_PBR_V4",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v4.0 — Age of Empires IV / Manor Lords)",
+  "worker_id": "pg24_0bd8",
+  "account": "phiet.gemini@gmail.com",
+  "status": "passed",
+  "started_at_utc": "2026-12-17T16:43:00Z",
+  "finished_at_utc": "2026-12-17T16:44:05Z",
+  "outputs": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_wooden_boats_civil.glb",
+      "drive_file_id": "1K9hD3QgY0V_FptGW9uDceLeTb-UtyVfl",
+      "size_bytes": 618348,
+      "size_kb": 603.86,
+      "sha256": "95ce66831988709a01ee457b0bf6b2c45f3399b2f3e2eade685e6bf538d20ff8"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG24_boats_qa_v4.jpg",
+      "drive_file_id": "1_kI65qAhE0hALCtNrqa_9LIsS8xDOqOf",
+      "resolution": "1600x1080",
+      "format": "JPEG_Q95",
+      "size_bytes": 591065,
+      "sha256": "67b4031f1beac2f139213e1384eb28baf5b2209473f2e29c43bdbf2d2c78e48e"
+    }
+  },
+  "qa_metrics": {
+    "triangles_total": 1472,
+    "triangle_budget": "150..1500",
+    "vertices_total": 2085,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "nodes": [
+      "Env_Wooden_Boats_Civil_Root",
+      "Boat_Fishing_Nan",
+      "Raft_Supply_Bamboo",
+      "River_Lanterns_Emissive_FX"
+    ],
+    "materials": [
+      "Mat_Boat_Fishing_Nan_PBR",
+      "Mat_Raft_Supply_Bamboo_PBR",
+      "Mat_River_Lantern_Emissive_PBR"
+    ],
+    "per_node": {
+      "Boat_Fishing_Nan": {"tris": 658, "verts": 837, "min_y": 0.0},
+      "Raft_Supply_Bamboo": {"tris": 734, "verts": 1136, "min_y": 0.0},
+      "River_Lanterns_Emissive_FX": {"tris": 80, "verts": 112, "min_y": 0.0}
+    },
+    "bbox_min_m": [-2.5681, 0.0, -2.3428],
+    "bbox_max_m": [2.96, 2.575, 2.3428],
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "crease_angle_deg": 38.0,
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "pbr_atlas_512px": {
+      "albedo_bytes": 106711,
+      "normal_bytes": 361358,
+      "orm_bytes": 64786,
+      "emissive_bytes": 5195
+    },
+    "all_checks_passed": true
+  },
+  "upgrades_over_v3": {
+    "baseline_report_id": "1Ba3h7B6zXd97W5BjEob5xbfP-EJwEmGE",
+    "baseline_glb_id": "1CmnbvrKE6ZEWr9nPcCo9xvJfQNk8pLi5",
+    "vertex_optimization": "2606 -> 2085 verts (-20.0%) with smooth normals + 38 deg creased bevels across all 3 nodes",
+    "file_size_optimization": "694820 B (678.54 KB) -> 618348 B (603.86 KB) (-11.0% lighter) with lossless 512x512 Tangent-Space Normal Map and 128-color packed ORM Atlas",
+    "node_and_material_separation": "Maintains 3/3 specialized draw calls (Boat_Fishing_Nan, Raft_Supply_Bamboo, River_Lanterns_Emissive_FX) with glowing bow/mast lanterns and stern clay guiding brazier verified at Battle Dusk"
+  }
+}

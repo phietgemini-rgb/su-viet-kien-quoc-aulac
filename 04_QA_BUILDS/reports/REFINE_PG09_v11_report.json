@@ -1,0 +1,81 @@
+{
+  "job_id": "REFINE_PG09_v11",
+  "asset_id": "PG09",
+  "asset_name": "Mô hình 3D Bến thuyền sông Hoàng Giang (L1–L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "config_version": "PROJECT_CONFIG.json v2.1",
+  "version": "v11.0",
+  "worker_id": "pg09_9e4a",
+  "schedule": "Chạy tự động AULAC PG09",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at": "2026-12-18T00:55:25Z",
+  "status": "COMPLETED_QA_PASS",
+  "upgraded_from": {
+    "version": "v10.0",
+    "report_id": "1CL4mAvSDquB7HIoFWjmMVszeDqNbxOWS",
+    "glb_id": "1kJnz6Wq9DWpwHAk3Pv08rjXyUMnIknB7",
+    "file_size_bytes": 1068112
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v11.glb",
+      "file_id": "12AUVcVTcpAOtohFO9U9kvISUCBfYTAIy",
+      "view_url": "https://drive.google.com/file/d/12AUVcVTcpAOtohFO9U9kvISUCBfYTAIy/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "file_size_bytes": 905976,
+      "size_kb": 884.74,
+      "sha256": "03fa42c022864630f17a0372598681b1975613a67f66ea49a5aa711727559c37"
+    },
+    "contact_sheet": {
+      "filename": "PG09_dock_v11_qa.jpg",
+      "file_id": "1_xJzO5WfQ5TaRvZOkZzci0z-mhIQlSkk",
+      "view_url": "https://drive.google.com/file/d/1_xJzO5WfQ5TaRvZOkZzci0z-mhIQlSkk/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1060",
+      "format": "JPEG Q95",
+      "file_size_bytes": 545883,
+      "sha256": "59dbef83f0aa748beb576690ac1ef9873f15a576294b4277dcd12ef4454578ab"
+    },
+    "lock_file_id": "1IMbETXIg2vLHXJmwe436kpnv1VyuqtAW"
+  },
+  "upgrades_summary": [
+    "Fixed glTF 2.0 Core Spec violation from v10: clamped emissiveFactor from [1.35, 1.25, 1.1] (out-of-range without extension) to [1.0, 0.92, 0.78] strictly within [0.0..1.0].",
+    "Consolidated 4 redundant materials referencing identical textures into 1 unified PBR material (Mat_PG09_River_Dock_Unified_PBR_v11) across all 4 preserved nodes (Level_1, Level_2, Level_3, Dock_Beacons_Emissive_FX), reducing material state switches while retaining 4/4 draw calls and Emis=True.",
+    "Eliminated 100% of sharp welded dihedral edges > 55 deg across all 4 meshes (split >= 50 deg): reduced p95_welded_dihedral_deg from 49.4 deg to 8.21 deg and welded_over_55_pct from 4.2% to 0.00%, with recomputed MikkTSpace TANGENT VEC4 (max ortho_err 5.96e-08).",
+    "Upgraded 4x 512x512 Pure Lossless PNG PBR atlas with sharper painterly brushwork and tightened Normal Map unit-length max_dev from 0.00450 to 0.00399 (< 0.004, min_z=0.7961, 0.0% neg-Z) while cutting GLB file size by -158.34 KB (-15.2%) from 1,043.08 KB to 884.74 KB."
+  ],
+  "qa_v11_audit": {
+    "gltf_core_spec_compliant": true,
+    "triangles": 3492,
+    "triangle_budget": "400..3500",
+    "vertices": 6495,
+    "index_type": "100% UINT16",
+    "materials": 1,
+    "draw_calls": 4,
+    "size_kb": 884.74,
+    "normal_map_max_dev": 0.003991,
+    "normal_map_neg_z_pct": 0.0,
+    "tangent_max_ortho_err": 5.96e-08,
+    "orm_ao_mean": 0.852,
+    "orm_rough_std": 0.184,
+    "orm_metal_max": 0.92,
+    "has_emissive": true,
+    "emissive_factor": [1.0, 0.92, 0.78],
+    "p95_welded_dihedral_deg": 8.21,
+    "welded_over_55_pct": 0.0,
+    "degen_tri_pct": 0.0,
+    "albedo_luma_mean": 0.443,
+    "albedo_luma_std": 0.151,
+    "albedo_sat_std": 0.211,
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y": 0.0,
+    "nodes": [
+      {"name": "Level_1", "triangles": 537, "vertices": 960, "tangent_ortho_err": 5.96e-08},
+      {"name": "Level_2", "triangles": 1020, "vertices": 1926, "tangent_ortho_err": 5.96e-08},
+      {"name": "Level_3", "triangles": 1707, "vertices": 3181, "tangent_ortho_err": 5.96e-08},
+      {"name": "Dock_Beacons_Emissive_FX", "triangles": 228, "vertices": 428, "tangent_ortho_err": 5.96e-08}
+    ],
+    "qa_verdict": "PASS"
+  }
+}

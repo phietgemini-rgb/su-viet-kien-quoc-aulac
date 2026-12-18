@@ -1,0 +1,66 @@
+{
+  "task_id": "VO21",
+  "refinement_version": "v12",
+  "schema_version": "12.0.0",
+  "phase": "phase_12_definitive_edition_v12",
+  "release_candidate": "definitive-edition-v12",
+  "release_tier": "rc-steam-1.2-v12",
+  "worker_id": "vo21_v12_8a3c",
+  "account": "phiet.veo01@gmail.com",
+  "submitted_at_utc": "2026-12-18T01:19:00Z",
+  "proposed_status": "ready_for_qa",
+  "lock_file_id": "1PAXJbkdKh7mRnVR_Ta35XigbKGGeGKGZ",
+  "previous_version_glb_id": "1B80V_X-EZW0vlJT_DBFlSt80UEV3KkJi",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_sapper_torch.glb",
+      "drive_file_id": "1HUY6quZpIgZadKolKfwSDMLgjsgP_Zg0",
+      "view_url": "https://drive.google.com/file/d/1HUY6quZpIgZadKolKfwSDMLgjsgP_Zg0/view?usp=drivesdk",
+      "size_bytes": 539680,
+      "size_kb": 527.03,
+      "sha256": "c207d6d8ce415d92ee558229a3607ad496471f228bd9c605f5f7f496d07d2d74"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO21_qin_sapper_qa.jpg",
+      "drive_file_id": "1i2J7fUfwEYCg7iSA0MW5aT_H976Swd8P",
+      "view_url": "https://drive.google.com/file/d/1i2J7fUfwEYCg7iSA0MW5aT_H976Swd8P/view?usp=drivesdk",
+      "size_bytes": 328056,
+      "size_kb": 320.37,
+      "sha256": "b8f694785a1949d99ba2a0284173bc674eff7b2e05d0a1dfebca767247f20583"
+    }
+  ],
+  "metrics": {
+    "triangles": 1139,
+    "triangle_budget": "250..1200",
+    "vertices": 1715,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "size_kb": 527.03,
+    "size_budget_kb": 600,
+    "bounds_min": [-0.4416, 0.0, -0.3679],
+    "bounds_max": [0.4515, 2.2649, 0.7947],
+    "max_nrm_unit_err": 1e-07,
+    "max_tan_dot_n": 1e-07,
+    "embedded_pbr_maps": 10,
+    "pbr_breakdown": "4x 512x512 HD (3 Definitive Albedo JPEG Q92 + 1 HDR Emissive PNG) + 6x 256x256 PNG (Normal + ORM)",
+    "socket_count": 20,
+    "scene_nodes_total": 24,
+    "new_sockets_v12": [
+      "Socket_Camera_KillCam",
+      "Socket_Workshop_Emblem"
+    ],
+    "deterministic_seed": 20261222
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v11.0.0",
+    "auditor_drive_id": "1iLtiFz1Hh3_A-Xv55saF3gLQw91Bb7xZ",
+    "flags": "--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --require-all",
+    "status": "PASS",
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2..v11: 1/1"
+  },
+  "upgrades_from_v11": [
+    "Expanded Socket_* anchors from 18 -> 20 (24 scene nodes): added Socket_Camera_KillCam and Socket_Workshop_Emblem.",
+    "Applied Phase 12 Definitive Edition Ultrawide 21:9 HDR / 90Hz OLED PBR grading (UnsharpMask 135% + Cavity-AO + metallic edge-wear + warm torchlight rim-bounce + 1.11x S-curve; emissiveFactor [1.0, 0.47, 0.10]).",
+    "Embedded 3-tier Definitive Edition v12.0.0 metadata (gltf.asset.extras + gltf.extras + root extras) with Steam Workshop Mod API v1.2.0, Co-Op 2P team-tint hooks, VO22_v12 sync, and full v2..v11 backward compatibility."
+  ]
+}

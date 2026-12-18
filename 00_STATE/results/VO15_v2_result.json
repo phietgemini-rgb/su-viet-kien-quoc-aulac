@@ -1,0 +1,82 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO15",
+  "refine_id": "REFINE_VO15_v2",
+  "base_task_id": "VO15",
+  "title": "Nâng cấp Pha 2 Stylized PBR v2.0.0 — Mô hình 3D Cung/nỏ thủ quân địch",
+  "lane": "ASSET_UNIT_ENEMY",
+  "worker_id": "vo15_v2_5d8a",
+  "schedule_name": "AULAC_VO15",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "lock_file_id": "1KTMCLpKEILlGc5_PCqVHdwsyG7v_QB1a",
+  "finished_at_utc": "2026-12-17T14:16:30Z",
+  "completed_at_utc": "2026-12-17T14:16:30Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_archer.glb",
+      "file_name": "enemy_qin_archer.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1MznKtegm1PsHGF0wp9mJmYjwchLNErpv",
+      "folder_id": "1jX0SnJSgQJTvTMYsOemsngJ6Leov96jj",
+      "view_url": "https://drive.google.com/file/d/1MznKtegm1PsHGF0wp9mJmYjwchLNErpv/view?usp=drivesdk",
+      "bytes": 451072,
+      "size_bytes": 451072,
+      "size_kb": 440.5,
+      "sha256": "ff56efaf7f3c727ffbcace9f78eee867e6a3b38a4ae25e88a6c95683154ecbed"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO15_qin_archer_qa.jpg",
+      "file_name": "VO15_qin_archer_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1kwrz6xkM2grABKDYDmzRi56NJFQ-JleU",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/1kwrz6xkM2grABKDYDmzRi56NJFQ-JleU/view?usp=drivesdk",
+      "bytes": 358884,
+      "size_bytes": 358884,
+      "size_kb": 350.47,
+      "resolution": "1600x1060",
+      "jpeg_quality": 95,
+      "sha256": "8df4b715777aa541c7da6d59de1a290d7f82293484fce2b7fb155b40b7aee76f"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_magic_valid": true,
+    "gltf_version": 2,
+    "coordinate_system": "+Y_up_+Z_forward_1unit_1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.31292, 0.0, -0.49241],
+    "bounds_max": [0.31292, 1.98109, 0.49241],
+    "triangles": 1196,
+    "smooth_creased_triangles": 688,
+    "vertices": 3588,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "smooth_crease_angle_deg": 38,
+    "pbr_materials": [
+      "Mat_PBR_Qin_Skin_Hardwood",
+      "Mat_PBR_Qin_Charcoal_Crimson_Cloth",
+      "Mat_PBR_Qin_Forged_Iron_Lamellar"
+    ],
+    "embedded_pbr_textures_count": 9,
+    "texture_spec": "3 materials x (Albedo 256x256 JPEG Q92 + Normal 192x192 PNG + ORM 192x192 PNG)",
+    "scene_nodes": [
+      "enemy_qin_archer_root",
+      "QinArcher_Organic_Bow_PBR",
+      "QinArcher_Attire_Cloth_PBR",
+      "QinArcher_Iron_Armor_PBR"
+    ],
+    "budget_compliance": {
+      "tris_range": "250..1200",
+      "tris_pass": true,
+      "draw_calls_max": 3,
+      "draw_calls_pass": true,
+      "size_max_mb": 0.6,
+      "size_pass": true
+    }
+  },
+  "notes": "Pha 2 v2.0.0: Đã nâng cấp toàn diện VO15 (enemy_qin_archer.glb) từ bản flat-shaded Pha 1 sang chuẩn Stylized PBR Painterly Realism (AoE IV / Manor Lords): khối bo tròn 10 cạnh mượt mà với pháp tuyến góc nếp <= 38°, 3 vật liệu PBR chuyên biệt (da-gỗ cung-da bao tên, vải giáp chần than chì #2C303A & đỏ thẫm #5C2A35, phiến sắt rèn quân Tần #8E95A3) nhúng trực tiếp 9 bản đồ PBR (Albedo/Normal/ORM), giáp phiến ngực & lưng uốn cong ôm thân, hộ uyển sắt tay trái, mũ vải buộc dải đỏ, cung dài cánh cong giương mũi tên thép ba cạnh hướng +Z và bao tên 5 mũi sau lưng. Đạt chuẩn 1.196 tris (<= 1.200), 3 draw calls, 440,5 KB (<= 0,6 MB), pivot tâm đáy chính xác (0.0, 0.0, 0.0), 0 NaN/Inf, kèm ảnh kiểm định 6 góc PBR 2x-SSAA VO15_qin_archer_qa.jpg (1600x1060 JPEG Q95)."
+}

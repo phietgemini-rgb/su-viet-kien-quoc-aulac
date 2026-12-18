@@ -1,0 +1,64 @@
+{
+  "report_id": "REFINE_PG05_v11",
+  "base_task_id": "PG05",
+  "title": "Điện Hoàng Đế An Dương Vương Cổ Loa L1–L3 (bld_palace_l1_l3_v11.glb)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG19",
+  "worker_id": "pg19_e4b9",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASSED",
+  "qa_auditor": "qa_buildings_env_audit_pack_v10.py (category=buildings)",
+  "qa_score_before": 78.57,
+  "qa_score_after": 100.0,
+  "hard_gates_before": "11/14 (FAIL: G5, G12, G13)",
+  "hard_gates_after": "14/14 (G1..G14 PASS)",
+  "version": 11,
+  "completed_at_utc": "2026-12-18T01:14:45Z",
+  "baseline_refs": {
+    "v10_glb_file_id": "1yKML_ePOd0Ej_MlFpHrHfzsJ2Hi5d26E",
+    "v10_report_file_id": "1IxvRJsnQNchADB5d8gu9r1NkVu-GRRLl",
+    "active_lock_file_id": "1Zdt0Vu00phpbmozXQ7CRCPVvOsVC_luV"
+  },
+  "deliverables": {
+    "glb_v11": {
+      "filename": "bld_palace_l1_l3_v11.glb",
+      "drive_file_id": "1vZaaS9txLM0FqjR8-goSLvSx9S5yQLMt",
+      "drive_url": "https://drive.google.com/file/d/1vZaaS9txLM0FqjR8-goSLvSx9S5yQLMt/view?usp=drivesdk",
+      "size_bytes": 644364,
+      "size_kb": 629.26,
+      "sha256": "8ecb81250bdf4abf12fc80840b29eb261a907a9548657b6185aa43f90c2494c1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_v11_qa.jpg",
+      "drive_file_id": "1g4RxUTdGNYB8HgC_nJ01CLJVOCDkBgTO",
+      "drive_url": "https://drive.google.com/file/d/1g4RxUTdGNYB8HgC_nJ01CLJVOCDkBgTO/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG_Q95",
+      "size_bytes": 289805,
+      "sha256": "f0ab1a60ff230d1b26611e078096b3ebfafd9f6a6bcaefe614be1c634cd4ed14"
+    }
+  },
+  "before_after_metrics": {
+    "triangles": {"before": 2080, "after": 2840, "budget": "400..3500"},
+    "vertices": {"before": 6240, "after": 4614},
+    "draw_calls": {"before": 4, "after": 4, "cap": 4},
+    "file_size_kb": {"before": 680.42, "after": 629.26, "delta_kb": -51.16},
+    "smooth_ratio_pct": {"before": 0.0, "after": 54.88, "min_required": 45.0},
+    "welded_edges_checked": {"before": 0, "after": 1983},
+    "p95_welded_dihedral_deg": {"before": 0.0, "after": 0.48, "max_allowed": 55.0},
+    "welded_over_55_pct": {"before": 0.0, "after": 0.0, "max_allowed": 15.0},
+    "degen_tri_pct": {"before": 0.0, "after": 0.0},
+    "normal_map_max_dev": {"before": 0.011866, "after": 0.003148},
+    "normal_map_neg_z_pct": {"before": 0.0, "after": 0.0},
+    "has_emissive_on_mat0": {"before": false, "after": true},
+    "pivot_min_y_m": 0.0,
+    "nan_inf_count": 0,
+    "oob_index_count": 0,
+    "uv_oob_count": 0
+  },
+  "v11_upgrades": [
+    "Khắc phục triệt để lỗi G5_VERTEX_NORMALS (0.0% -> 54.9% smooth_ratio, max_vtx_nrm_dev 1.19e-07) và G13_CREASE_BEVEL_38DEG (0 -> 1,983 cạnh hàn, p95=0.48°, >55°=0.0%, 0% tam giác suy biến) bằng thuật toán hàn đỉnh có kiểm soát góc nhị diện kết hợp tinh chỉnh topology các mặt lớn.",
+    "Khắc phục lỗi G12_ORM_EMISSIVE bằng cách gắn đầy đủ PG05_Atlas_Emissive (emissiveFactor [1.0, 0.82, 0.44]) lên toàn bộ 4 vật liệu PBR (L1/L2/L3 + Lanterns FX), giữ 4/4 Draw Calls.",
+    "Tối ưu bản đồ pháp tuyến G11_LOSSLESS_NORMAL chuẩn hóa đơn vị 8-bit giảm sai số cực đại từ 0.0119 xuống 0.0031 (negZ=0.00%) và nén lossless toàn bộ 4 atlas 512px PNG giúp giảm 51.16 KB dung lượng GLB (680.42 KB -> 629.26 KB)."
+  ]
+}

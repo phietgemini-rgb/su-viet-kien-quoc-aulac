@@ -1,0 +1,83 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO09",
+  "lock_id": "REFINE_VO09_v3",
+  "phase": "phase_3_masterwork_pbr_v3",
+  "worker_id": "vo09loop_v3_9d2a",
+  "schedule_name": "AULAC_VO09",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_AULAC",
+  "title": "Nâng cấp Pha 3 Masterwork Stylized PBR v3.0.0 — Kỵ binh trinh sát Âu Lạc",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "finished_at_utc": "2026-12-17T15:57:15Z",
+  "lock_file_id": "1QcL5_D8LHXddPJ-PuZQWVaTcuBOvsfjR",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_cavalry_scout.glb",
+      "file_name": "unit_aulac_cavalry_scout.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1WNUD7nNSnIpZFbOqRoBrxufj4ZCk-ApJ",
+      "view_url": "https://drive.google.com/file/d/1WNUD7nNSnIpZFbOqRoBrxufj4ZCk-ApJ/view?usp=drivesdk",
+      "bytes": 331724,
+      "size_kb": 323.95,
+      "sha256": "be246adec1c2ee5045f1f7545ccc8b8ea5c4d9eec41d928d52b36137ada318f1"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO09_cavalry_qa.jpg",
+      "file_name": "VO09_cavalry_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1kEmZAJ7eHK2pcA0UA9FQKmVGNPQhMpTi",
+      "view_url": "https://drive.google.com/file/d/1kEmZAJ7eHK2pcA0UA9FQKmVGNPQhMpTi/view?usp=drivesdk",
+      "bytes": 312783,
+      "size_kb": 305.45,
+      "resolution": "1600x1060",
+      "jpeg_quality": 95,
+      "sha256": "0cf80f568bb1222f39670dcea4ef0db48c9e62cf81d348158da41fdd79283030"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "gltf_magic_valid": true,
+    "coordinate_system": "+Y_up_+Z_forward_1unit_1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "pivot_xz_offset_m": 0.0,
+    "dimensions_m": [0.817, 1.995, 1.868],
+    "triangles": 1093,
+    "vertices": 1790,
+    "raw_vertices_before_weld": 3279,
+    "vertex_weld_reduction_pct": 45.4,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "zero_normal_count": 0,
+    "non_unit_normal_count": 0,
+    "smooth_crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "zero_tangent_count": 0,
+    "invalid_tangent_w_count": 0,
+    "embedded_pbr_textures_count": 9,
+    "texture_tier": "v3_hd",
+    "texture_spec": "9x 256x256 (3 Albedo JPEG Q90 + 3 Normal PNG lossless + 3 ORM PNG lossless with full occlusionTexture on 3/3 materials and valid emissiveFactor)",
+    "materials": [
+      "Mat_PBR_Pony_Hide_Organic",
+      "Mat_PBR_AuLac_Lacquer_Attire",
+      "Mat_PBR_DongSon_Bronze_Gear"
+    ],
+    "scene_nodes": [
+      "unit_aulac_cavalry_scout_root",
+      "Mount_Pony_Organic_PBR",
+      "AuLac_Lacquer_Attire_PBR",
+      "DongSon_Bronze_Weapons_PBR",
+      "Socket_Spear_Tip",
+      "Socket_Horn_Mouth",
+      "Socket_Hoof_Dust",
+      "Socket_Unit_HUD"
+    ],
+    "vo30_v3_strict_pbr_audit": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "qa_contact_sheet_visually_inspected": true
+  },
+  "notes": "Hoàn tất nâng cấp Pha 3 (Masterwork Stylized PBR v3.0.0) cho Kỵ binh trinh sát Âu Lạc (VO09): nâng toàn bộ 9 bản đồ PBR lên chuẩn HD 256x256 (3 Albedo JPEG Q90 + 3 Normal PNG + 3 ORM PNG đủ occlusionTexture 3/3 và emissiveFactor ánh đồng Đông Sơn), hàn đỉnh indexed giảm 45,4% số đỉnh (3.279 xuống 1.790 đỉnh, 1.093 tris, 3 draw calls, 323,95 KB), xuất TANGENT VEC4 trực chuẩn Gram-Schmidt (0 lỗi handedness/vector 0), gắn 4 node socket liên-module (Socket_Spear_Tip, Socket_Horn_Mouth, Socket_Hoof_Dust, Socket_Unit_HUD) kèm extras đồng bộ VO12/VO26/VO27/VO28, đạt 100% kiểm định VO30 v3.0.0 --strict-pbr --strict-v3 (PASS 2/2, v3: 1/1, 0 WARN, 0 FAIL) và kiểm tra trực quan ảnh QA 6 khung 1600x1060 JPEG Q95."
+}

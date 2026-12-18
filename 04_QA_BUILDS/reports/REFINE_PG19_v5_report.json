@@ -1,0 +1,93 @@
+{
+  "report_id": "REFINE_PG19_v5_report",
+  "task_id": "REFINE_PG19_v5",
+  "base_task_id": "PG19",
+  "asset_name": "Kỳ đài Trống Đồng Ngọc Lũ Hero",
+  "lane": "ASSET_BUILDING",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism v5.0 — AoE IV / Manor Lords)",
+  "worker_id": "pg19_6a9d",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at": "2026-12-17T17:15:05Z",
+  "lock_file_id": "1A52KR8VYtdwTutB0zx5ZmTkB4a6QR6MZ",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_shrine_bronze_drum.glb",
+      "drive_file_id": "12zr794JEkBiXuzN7pLHxeTjUM6lovILj",
+      "view_url": "https://drive.google.com/file/d/12zr794JEkBiXuzN7pLHxeTjUM6lovILj/view?usp=drivesdk",
+      "size_bytes": 418656,
+      "size_mb": 0.3993,
+      "sha256": "a2c7d93319f994e4754cbc6b8984a4b1e097430c339a6ba9651201fdd9fd21fc"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG19_shrine_qa.jpg",
+      "drive_file_id": "1IgEWrOzAiQnAN8d8v-IR7ThloGIYQ7AX",
+      "view_url": "https://drive.google.com/file/d/1IgEWrOzAiQnAN8d8v-IR7ThloGIYQ7AX/view?usp=drivesdk",
+      "size_bytes": 459530,
+      "resolution": "1600x1120",
+      "format": "JPEG Q95",
+      "sha256": "6e3c113af0c86c094ee1950dc72b6e907d66b04c7e2346e3937fff5f7b589898"
+    }
+  },
+  "baseline_v4_comparison": {
+    "v4_report_id": "1toLhcONPAsV4GVk_PPCeRwV0o2V2jXXF",
+    "v4_glb_id": "1KMMj286DTHPkacNQdLTRLkRwcRnix3cy",
+    "v4_size_bytes": 392976,
+    "v5_size_bytes": 418656,
+    "size_delta_bytes": 25680,
+    "v4_triangles": 3120,
+    "v5_triangles": 3400,
+    "key_upgrades": [
+      "Bổ sung 4 cặp trụ đầu bậc tam cấp bọc đồng tại cả 4 lối lên chính (+Z, -Z, +X, -X) làm nổi bật đường nét kiến trúc Đông Sơn",
+      "Bổ sung 2 dải cờ hiệu sơn son thếp vàng treo ngang hai trụ sau (135° & 225°) tăng mạnh độ nhận diện silhouette RTS kiểu AoE IV / Manor Lords",
+      "Bổ sung vòng đai đồng thếp vàng (gold collar) ôm giữa eo trống đồng Ngọc Lũ và nâng cấp 4 ngọn lửa thiêng emissive cao rực hơn với bệ than hồng sáng ấm",
+      "Giữ nguyên 1 PBR Atlas duy nhất 4x 512x512 Pure PNG (Mat_Aulac_ShrineBronzeDrum_PBR_Atlas_v5), 4 draw calls, 3.400 tris (<= 3.500), 100/100 điểm QA v3"
+    ]
+  },
+  "qa_audit_v3": {
+    "auditor": "qa_buildings_env_audit_pack_v3.py",
+    "pbr_v3_score": 100,
+    "breakdown": {
+      "geometry_bevel_30": 30,
+      "pbr_atlas_palette_30": 30,
+      "pivot_coords_20": 20,
+      "budget_drawcalls_20": 20
+    },
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "triangles": 3400,
+      "vertices": 5006,
+      "draw_calls": 4,
+      "materials_count": 1,
+      "material_name": "Mat_Aulac_ShrineBronzeDrum_PBR_Atlas_v5",
+      "textures_count": 4,
+      "all_textures_pot": true,
+      "max_texture_px": 512,
+      "pbr_channels": ["base_color", "normal", "metallic_roughness", "occlusion", "emissive"],
+      "zero_nan_inf": true,
+      "degenerate_triangles": 0,
+      "unit_normal_max_dev": 0.0,
+      "explicit_vec4_tangents": true,
+      "crease_angle_deg": 38.0,
+      "smooth_vertex_ratio": 0.5906,
+      "dihedral_shared_edges": 4704,
+      "dihedral_smooth_ratio": 0.6956,
+      "dihedral_crease_ratio": 0.3044,
+      "shading_classification": "stylized_pbr_smooth_bevel",
+      "pivot_min_y": 0.0,
+      "center_xz": [0.0, 0.0],
+      "bbox_min": [-4.84, 0.0, -4.84],
+      "bbox_max": [4.84, 6.1591, 4.84],
+      "nodes": {
+        "root": "Shrine_Bronze_Drum_Root",
+        "children": [
+          {"name": "Stone_RammedEarth_Podium", "triangles": 684, "vertices": 1164},
+          {"name": "Ironwood_Lacquer_Cradle_Pillars", "triangles": 964, "vertices": 1484},
+          {"name": "DongSon_Bronze_Drum_SunAltar", "triangles": 1240, "vertices": 1636},
+          {"name": "Sacred_Brazier_Flames_SunEmissive", "triangles": 512, "vertices": 722}
+        ]
+      }
+    }
+  }
+}

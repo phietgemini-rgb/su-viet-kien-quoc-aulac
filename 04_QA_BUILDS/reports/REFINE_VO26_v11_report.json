@@ -1,0 +1,50 @@
+{
+  "schema_version": "11.0.0",
+  "phase": "phase_11_post_launch_v11",
+  "release_candidate": "rc-steam-1.1-v11",
+  "release_tier": "post-launch-v11",
+  "target_platforms": [
+    "SteamDeck_OLED_60FPS",
+    "Desktop_4K_Ready",
+    "Ultrawide_21_9_HDR",
+    "SteamDeck_OLED_90Hz"
+  ],
+  "task_id": "VO26",
+  "action": "REFINE_VO26_v11",
+  "worker_id": "vo26_v11_4c9f",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at_utc": "2026-12-17T23:45:35Z",
+  "deliverable": {
+    "path": "03_SOURCE_CODE/audio/code_audio_procedural.js",
+    "drive_file_id": "1FeA2heunG9OUpWQMOh72x0MBglLEiNOs",
+    "size_bytes": 171229,
+    "lines": 4011,
+    "sha256": "6fbaa096c8b672b851f35a7d681aa722760f7c8d526c720956532174fd2705be",
+    "external_audio_files": 0
+  },
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/VO26_audio_qa_v11.jpg",
+    "drive_file_id": "1Jrzx0F8I5_TNvMko71ZEr_ieEav5cX5E",
+    "dimensions_px": [1600, 1080],
+    "quality": 95,
+    "size_bytes": 342263,
+    "sha256": "f6fd242aafa53cff0937c4bc7226ac8c0b9d66aa4c815041211555b7f2b5db59"
+  },
+  "auditor": {
+    "script": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "version": "10.0.0",
+    "drive_file_id": "1AW8mUo56qoyE5rnTb5JevIZhqLjp8PWH",
+    "flags": "--tasks VO26 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --require-all --no-write",
+    "exit_code": 0,
+    "status": "PASS",
+    "warnings": 0,
+    "errors": 0
+  },
+  "upgrades_v10_to_v11": [
+    "Bo sung V11_POST_LAUNCH_MANIFEST (version 11.0.0, phase_11_post_launch_v11, rc-steam-1.1-v11, post-launch-v11, 4 nen tang SteamDeck_OLED_60FPS / Desktop_4K_Ready / Ultrawide_21_9_HDR / SteamDeck_OLED_90Hz, schema svkq.audio.v11 <= 2048 B).",
+    "Bo sung setDisplayAudioSyncProfile() tinh chinh lookahead 11.11ms (90Hz OLED) / 8.33ms (120Hz 21:9 HDR) va do rong truong am stereo 1.28x cho man hinh sieu rong 21:9.",
+    "Bo sung migrateCloudAudioPayload() di tru khong mat du lieu tu svkq.audio.v8/v9/v10 sang svkq.audio.v11 (608 B <= 2048 B), giu nguyen cau hinh nguoi choi.",
+    "Bo sung getHapticAudioImpulse() tinh xung rung 2 mo-to (lowFreqMotor / highFreqMotor / durationMs) dong bo voi 5 tin hieu trong tran, xung xa, no than, tu va, chien thang cho Steam Deck / DualSense.",
+    "runPostLaunchSelfCheck() dat 10/10 PASS (chu ky FNV-1a-32 51c15587), PASS kiem dinh VO30 v10.0.0 tron 9 co --strict-pbr .. --strict-v10 (0 WARN / 0 FAIL) va bao toan 100% tuong thich nguoc v3..v10."
+  ]
+}

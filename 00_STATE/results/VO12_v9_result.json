@@ -1,0 +1,66 @@
+{
+  "schema_version": "9.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "phase_9_launch_polish_v9",
+  "release_tier": "launch-polish-v9",
+  "release_candidate": "rc-steam-1.0-v9",
+  "target_platforms": [
+    "SteamDeck_OLED_60FPS",
+    "Desktop_4K_Ready"
+  ],
+  "task_id": "VO12",
+  "refine_task_id": "REFINE_VO12_v9",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo18_v9_6f1a",
+  "lock_file_id": "1FxamVf7KBu5A2az57bLRVPehMqaaMA0y",
+  "proposed_status": "ready_for_qa",
+  "submitted_at_utc": "2026-12-17T21:57:05Z",
+  "previous_result_id": "11mIx3yS9u9ch4ar4nN8kiLTcXaHe4ZoW",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_rig_pose_pack_aulac.json",
+      "file_id": "1xTJAWgRhzgVzmoGuUdA-ssyABiCHfRFy",
+      "view_url": "https://drive.google.com/file/d/1xTJAWgRhzgVzmoGuUdA-ssyABiCHfRFy/view?usp=drivesdk",
+      "bytes": 291049,
+      "sha256": "bf6e3be4dd04ce71890e47df65706d689b2a771697a72017d773cfd54190dbb3"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO12_pose_pack_v9_qa.jpg",
+      "file_id": "1ZfSM6iprvGJBAbGeqpJ1MWklvK8kCguX",
+      "view_url": "https://drive.google.com/file/d/1ZfSM6iprvGJBAbGeqpJ1MWklvK8kCguX/view?usp=drivesdk",
+      "bytes": 295949,
+      "sha256": "b30fd7db3731120c057cc52f149a90a304fa7400d214718fff03415cf8970764",
+      "dimensions": "1600x1040",
+      "format": "JPEG_Q95"
+    }
+  ],
+  "qa_verification": {
+    "auditor": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "auditor_version": "8.0.0",
+    "auditor_file_id": "1x1FAnzvamjCplqUJG_iM6UnV9OyH6hVf",
+    "flags": "--tasks VO12 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --require-all --no-write",
+    "exit_code": 0,
+    "passed": 1,
+    "warn": 0,
+    "fail": 0,
+    "missing": 0,
+    "visual_qa_inspected": true
+  },
+  "metrics": {
+    "total_verified_mat4": 600,
+    "procedural_verified_mat4": 400,
+    "prebaked_v5_to_v9_mat4": 200,
+    "nan_or_inf_count": 0,
+    "prebaked_determinant_min": 0.989925,
+    "prebaked_determinant_max": 1.030005,
+    "deterministic_replay_seed": 20261219,
+    "zero_desync_verified": true,
+    "steam_deck_endless_260u_peak_ms": 15.54,
+    "desktop_4k_endless_260u_p99_ms": 10.52,
+    "v9_new_states": [
+      "endless_citadel_overdrive_v9",
+      "launch_trailer_hero_pan_v9"
+    ]
+  },
+  "summary_vi": "Nâng cấp VO12 char_rig_pose_pack_aulac.json lên Pha 9 Launch Polish v9.0.0 (rc-steam-1.0-v9): bổ sung 2 trạng thái mới (endless_citadel_overdrive_v9, launch_trailer_hero_pan_v9) với 40 ma trận Mat4 mới nâng tổng lên 600 Mat4 hợp lệ (0 NaN/Inf), đồng bộ kiểm chuẩn song nền tảng SteamDeck OLED 60FPS (15.54 ms <= 16.67 ms) và Desktop 4K Ready (10.52 ms <= 16.67 ms) với seed 20261219 của VO22 v9.0.0, đạt PASS 1/1 trên bộ kiểm định VO30 v8.0.0."
+}

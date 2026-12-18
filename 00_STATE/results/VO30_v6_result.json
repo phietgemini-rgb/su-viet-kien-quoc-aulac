@@ -1,0 +1,54 @@
+{
+  "schema_version": "6.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "phase_6_release_candidate_v6",
+  "task_id": "VO30",
+  "lock_id": "REFINE_VO30_v6",
+  "version": "6.0.0",
+  "release_tier": "rc-steam-1.0",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo30loop_v6_7e3a",
+  "schedule_name": "AULAC_VO30",
+  "completed_at_utc": "2026-12-17T18:32:55Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Bộ kiểm định tự động 30 asset & module nhóm VO (Release Candidate v6.0.0 — Steam 1.0 RC Audit Pack)",
+  "workstream": "UI_CODE_PACKAGING",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "lock_file_id": "1QyAZaIhcHuSs3eIJB4vC7lfMRgTjwVYn",
+  "deliverables": [
+    {
+      "file_name": "qa_units_ui_audit_pack.py",
+      "rel_path": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+      "drive_file_id": "1QVbSTGcV1Agd3MOxcCwjWrPiN-NnCuMW",
+      "view_url": "https://drive.google.com/file/d/1QVbSTGcV1Agd3MOxcCwjWrPiN-NnCuMW/view?usp=drivesdk",
+      "size_bytes": 116499,
+      "size_kb": 113.77,
+      "lines": 2507,
+      "sha256": "4004f4bdc8209d16063e67d2ce85f8566c9210c7f797be693126550045adcfd8"
+    },
+    {
+      "file_name": "VO30_qa_audit_pack_v6_qa.jpg",
+      "rel_path": "04_QA_BUILDS/contact_sheets/VO30_qa_audit_pack_v6_qa.jpg",
+      "drive_file_id": "1UXybUriRTj-exkyGAP3bNR4-80YoqSte",
+      "view_url": "https://drive.google.com/file/d/1UXybUriRTj-exkyGAP3bNR4-80YoqSte/view?usp=drivesdk",
+      "size_bytes": 371079,
+      "size_kb": 362.38,
+      "resolution": "1600x1060",
+      "jpeg_quality": 95,
+      "sha256": "e43d237566522d40ae19e9b30249d289d23e3dda57f34712195eba75d4f45a82"
+    }
+  ],
+  "v6_release_candidate_upgrades": [
+    "Nâng cấp SCHEMA_VERSION & AUDIT_PACK_VERSION lên 6.0.0 và bổ sung cờ CLI --strict-v6 (giữ tương thích ngược 100% với --strict-pbr, --strict-v3, --strict-v4, --strict-v5, --require-all).",
+    "Bổ sung cổng kiểm định GLB Release Candidate v6.0.0 (pbr_v6_ready): yêu cầu đủ mọi cổng v2..v5, metadata kép gltf.extras + asset.extras (schema_version 6.x / phase_6_release_candidate), tối thiểu >= 1 bản đồ PBR HD >= 512px và >= 7 điểm neo Socket_*/extras.",
+    "Mở rộng audit_js và audit_json với strict_v6 (nhận diện dấu chuẩn 6.0.0 / release_candidate / runReleaseCandidateSelfCheck và tự động tương thích ngược để tài sản v6 vượt qua cả --strict-v5), đồng thời bổ sung theo dõi tiến độ Pha 6 (VOxx_v6_result.json, REFINE_VOxx_v6.lock/released.json, phase6_completion_pct) trong audit_state_records & báo cáo Markdown.",
+    "Mở rộng bộ tự kiểm thử nội bộ --self-test từ 28/28 lên 32/32 ca PASS 100% và chạy hồi quy thực tế trên tài sản Pha 6 (VO01 GLB v6 + VO22 JSON v6 + VO30 PY v6) đạt PASS 4/4, 0 WARN, 0 FAIL, EXIT 0."
+  ],
+  "qa_audit": {
+    "self_test": "PASS 32/32 (exit_code=0)",
+    "python_ast_utf8_check": "PASS (2507 lines, 113.77 KB, 0 UTF-8 U+FFFD errors, py_compile OK)",
+    "live_v6_regression": "EXIT 0 | Tasks: 3 | Files: 4 | PASS: 4 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1",
+    "qa_image_audit": "PASS (1600x1060 JPEG Q95, 362.38 KB, đã kiểm tra trực quan không chồng chữ)"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "report_id": "REFINE_PG07_v5",
+  "task_id": "PG07",
+  "phase": "phase_2_stylized_pbr_v5",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg07_9e2c",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG07",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T17:07:00Z",
+  "asset_title": "Mô hình 3D Ruộng lúa & kho thóc Cổ Loa (L1-L3) — Stylized PBR v5.0",
+  "lane": "ASSET_BUILDING",
+  "outputs": {
+    "glb": {
+      "filename": "bld_rice_farm_l1_l3_v5.glb",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_file_id": "1RngsYe-lGV057Tv38n8m-J2VHhUNqY6j",
+      "view_url": "https://drive.google.com/file/d/1RngsYe-lGV057Tv38n8m-J2VHhUNqY6j/view?usp=drivesdk",
+      "size_bytes": 992688,
+      "sha256": "e03830557bef638038b2b54ec0f3f173bc51de8648e07fb22ca72418b806dedd"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG07_farm_v5_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1dvBPbhTLU79C9T89pbeRoR0HEOA_W8UI",
+      "view_url": "https://drive.google.com/file/d/1dvBPbhTLU79C9T89pbeRoR0HEOA_W8UI/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "size_bytes": 447737,
+      "sha256": "86edbe278da1da910425b5aa467da7c0c284d5d5bfebd6892e95cd6c5a2095c7"
+    }
+  },
+  "metrics": {
+    "format": "glTF 2.0 binary (.glb)",
+    "coordinate_system": "+Y up / +Z forward, 1 unit = 1m",
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "triangles_total": 2602,
+    "triangles_budget": "400..3500",
+    "vertices_total": 4933,
+    "materials_count": 4,
+    "draw_calls_per_level_max": 4,
+    "embedded_textures_count": 13,
+    "texture_resolution_px": 512,
+    "crease_angle_deg": 38.0,
+    "hierarchy": "bld_rice_farm_l1_l3_Root -> [Level_1, Level_2, Level_3]",
+    "levels": {
+      "Level_1": {
+        "tris": 622,
+        "verts": 1168,
+        "draw_calls": 4,
+        "bbox_min": [-2.7, 0.0, -2.6],
+        "bbox_max": [2.7, 3.54, 2.6],
+        "dimensions_m": [5.4, 3.54, 5.2]
+      },
+      "Level_2": {
+        "tris": 746,
+        "verts": 1418,
+        "draw_calls": 4,
+        "bbox_min": [-2.7, 0.0, -2.6],
+        "bbox_max": [2.7, 4.2, 2.6],
+        "dimensions_m": [5.4, 4.2, 5.2]
+      },
+      "Level_3": {
+        "tris": 1234,
+        "verts": 2347,
+        "draw_calls": 4,
+        "bbox_min": [-2.73, 0.0, -2.6],
+        "bbox_max": [2.7, 5.216, 2.6],
+        "dimensions_m": [5.43, 5.216, 5.2]
+      }
+    }
+  },
+  "v4_to_v5_upgrades": {
+    "baseline_v4_report_id": "1aZT5W7F7W6JMpeL6w4LAB3TMY3cAm5kL",
+    "baseline_v4_glb_id": "1qecOz1hprUTRksBHLTRAQwDRiLo4YnfL",
+    "baseline_v4_tris": 2370,
+    "key_improvements": [
+      "Mở rộng từ 1 atlas 512px dùng chung (4 bản đồ) ở v4 lên 4 bộ vật liệu PBR 512x512 độc lập (Bund_Earth_Water, Rice_Thatch, Ironwood_Terracotta, Bronze_Emissive) với 13 bản đồ nhúng đầy đủ Albedo/Normal/ORM + Emissive đêm",
+      "Nâng cấp rõ nét lộ trình tiến hóa L1 -> L2 -> L3: L1 mạ xanh & chòi lá tranh -> L2 lúa chín vàng, cầu tre bắc mương & giỏ thóc -> L3 kho thóc 2 tầng mái ngói âm dương cong hình thuyền có chiều dày soffit, bồ thóc đồng Đông Sơn, tượng Chim Lạc nóc mái và 4 đèn lồng phát sáng đêm",
+      "Đạt 2.602 tris (<= 3.500), 4.933 đỉnh, 0,947 MB (<= 1,5 MB), tâm đáy (0.0, 0.0, 0.0), 0 NaN/Inf, PASS cả 6 góc kiểm định trực quan"
+    ]
+  },
+  "qa_verdict": "PASS"
+}

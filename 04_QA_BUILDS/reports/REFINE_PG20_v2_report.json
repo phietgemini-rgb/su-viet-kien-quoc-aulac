@@ -1,0 +1,65 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "refine_task_id": "REFINE_PG20_v2",
+  "base_task_id": "PG20",
+  "worker_id": "pg03_e5b9",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG03",
+  "phase": "phase2_stylized_pbr_v2",
+  "version": 2,
+  "status": "qa_passed",
+  "style_standard": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords, ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_armory_siege_workshop.glb",
+      "drive_file_id": "1_bJvG8EdoCVoda-beNKllSiUzS9iQjZC",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 817648,
+      "sha256": "a9a6d31734ad670cf0dbb4c1be690cb6fb98f6c28b11cfb917cfc43e5e43819a"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG20_armory_v2_qa.jpg",
+      "drive_file_id": "1PZy4zj8DlbpMpu57OklWeG0mXoZD9Jlg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "size_bytes": 499216,
+      "sha256": "e141335785929f0fa05f4b75385d312f73cb3ec2cea8e7f15c4d86e3fc334574"
+    }
+  ],
+  "qa_checks": {
+    "gltf_magic_valid": true,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "units": "meters",
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "bbox_min": [-4.5763, 0.0, -2.8438],
+    "bbox_max": [4.5763, 5.8823, 2.8438],
+    "dimensions_m": [9.153, 5.882, 5.688],
+    "nan_or_inf_count": 0,
+    "total_triangles": 3440,
+    "total_vertices": 6286,
+    "total_draw_calls": 4,
+    "poly_budget_pass": true,
+    "draw_call_budget_pass": true,
+    "file_size_budget_pass": true,
+    "smooth_normals_crease_deg": 38,
+    "pbr_atlas_resolution_px": 512,
+    "embedded_pbr_maps": ["baseColorTexture", "normalTexture", "metallicRoughnessTexture"],
+    "semantic_nodes": {
+      "Armory_Foundation_Plinth": 162,
+      "Armory_Main_Hall": 1164,
+      "Bronze_Forge_And_Arrows": 1128,
+      "Siege_Catapult_Yard": 986
+    },
+    "qa_image_format": "JPEG Q95",
+    "qa_image_dimensions_px": [1600, 1020]
+  },
+  "v2_upgrades_summary": [
+    "Nang cap ban do PBR tu 256px len Packed PBR Atlas 512x512 (Albedo + Tangent Normal + MetallicRoughness) voi 8 vat lieu dac trung: dat nen Co Loa, da bazan lo duc, go lim bo canh, day xoan tre, than hong dong nong chay, ngoi dat nung reu phong, son son thep vang va dong thau Dong Son anh kim.",
+    "Tai cau truc mai ngoi dat nung cong hinh thuyen da phan doan bo canh mem (crease <=38 deg) kem song mai bo dong, cap mui Chim Lac dong thau 2 dau noc va 2 co hieu son son thep vang.",
+    "Bo sung chi tiet co khi: lo duc dong vòm da co ong khoi & cua lo ruc do, de ren dong + phoi dong, 3 thung bo ten dong 3 canh co mui hinh chop 3 canh anh kim, gia no lien chau 2 khau, be lap may nem da co cuon day xoan + gao nem nap dan da, can cau go treo moc dong va kim tu thap 9 vien dan da."
+  ],
+  "finished_at_utc": "2026-12-17T14:36:00Z"
+}

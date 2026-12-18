@@ -1,0 +1,83 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO06",
+  "lock_id": "REFINE_VO06_v4",
+  "lock_file_id": "1CT050l1qmEg6SPj8ENoau0dG0m4G1K9m",
+  "phase": "phase_4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo06_v4_3b8f",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO06",
+  "completed_at_utc": "2026-12-17T16:59:20Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Voi chiến Âu Lạc — Masterwork Integration v4.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_war_elephant.glb",
+      "drive_file_id": "1na5VpB9rR31AvuWbocBXNubKTjBEQVQ2",
+      "view_url": "https://drive.google.com/file/d/1na5VpB9rR31AvuWbocBXNubKTjBEQVQ2/view?usp=drivesdk",
+      "bytes": 478952,
+      "size_kb": 467.73,
+      "sha256": "dd1e863aee6520db4da823322d0fd3aaddd2c8181d68beeb3c3d7ee74f730187"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO06_elephant_qa.jpg",
+      "drive_file_id": "19UtmTv63TiHcR6u2UGVt1GEImnd6ATF7",
+      "view_url": "https://drive.google.com/file/d/19UtmTv63TiHcR6u2UGVt1GEImnd6ATF7/view?usp=drivesdk",
+      "bytes": 516220,
+      "resolution": "1600x1100",
+      "jpeg_quality": 95,
+      "sha256": "770d7e57d80e33748bdb1dfef9d44ffd203af80128aa0cdcfd9a22130f2bd0a3"
+    }
+  ],
+  "metrics": {
+    "triangles": 1186,
+    "vertices_indexed": 2249,
+    "vertex_reduction_pct": 36.8,
+    "draw_calls": 3,
+    "glb_size_kb": 467.73,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "9x 256x256 HD PBR (3 Albedo JPEG Q94 + 3 Normal PNG + 3 ORM+AO PNG) + 1x 256x256 Dong Son Sun-Star Emissive PNG",
+    "packed_textures_total": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.22, 0.15, 0.04],
+    "node_count": 12,
+    "core_nodes_vo12_compat": [
+      "Unit_AuLac_WarElephant",
+      "Elephant_Body_PBR",
+      "Howdah_And_Mahout_PBR",
+      "DongSon_Bronze_Armor_PBR"
+    ],
+    "socket_nodes": [
+      "Socket_Ground_Aura",
+      "Socket_Mahout_Seat",
+      "Socket_Howdah_Center",
+      "Socket_Howdah_Banner_L",
+      "Socket_Howdah_Banner_R",
+      "Socket_Tusk_Charge_L",
+      "Socket_Tusk_Charge_R",
+      "Socket_Unit_HUD"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-1.038, 0.0, -2.2748],
+    "bounds_max": [1.038, 4.3, 2.2748],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all)",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "visual_inspection": "PASS — 6 góc 2x-SSAA sắc nét, liên kết đùi-thân liền mạch, chữ tiếng Việt và thông số v4.0.0 sạch không cắt biên."
+  },
+  "v4_upgrades": [
+    "Siết góc nếp mượt crease <= 36°, bảo toàn TANGENT VEC4 trực chuẩn và hàn đỉnh chỉ mục (3.558 -> 2.249 đỉnh, giảm 36,8%).",
+    "Nâng trọn bộ 10 bản đồ HD 256x256 (3 Albedo JPEG Q94 24-bit + 3 Normal PNG + 3 ORM+AO PNG + 1 bản đồ Emissive hoa văn mặt trời Đông Sơn PNG kèm emissiveFactor [0.22, 0.15, 0.04]) đồng thời giảm dung lượng từ 502,44 KB xuống 467,73 KB (<= 600 KB).",
+    "Mở rộng 8 điểm neo Socket_* (bổ sung Socket_Unit_HUD tại đỉnh bành [0, 4.55, -0.25]) kèm glTF extras tích hợp chéo VO12/VO22/VO24/VO26/VO28/VO29.",
+    "PASS 100% (2/2, 0 WARN, 0 FAIL) với VO30 v3.0.0 --strict-pbr --strict-v3 --require-all."
+  ]
+}

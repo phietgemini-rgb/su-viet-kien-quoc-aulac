@@ -1,0 +1,79 @@
+{
+  "job_id": "REFINE_PG22_v5",
+  "task_id": "PG22",
+  "version": "v5.0",
+  "phase": "PHASE_5_STYLIZED_PBR_V5",
+  "status": "completed",
+  "qa_status": "PASS",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg22_30f7",
+  "completed_at_utc": "2026-12-17T17:36:30Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "outputs": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_banyan_ancient_trees.glb",
+      "file_id": "1yhDcifCdc3gZ--N7S5Bte8XMg7ZYpag7",
+      "view_url": "https://drive.google.com/file/d/1yhDcifCdc3gZ--N7S5Bte8XMg7ZYpag7/view?usp=drivesdk",
+      "bytes": 880268,
+      "sha256": "d28db914bc7af576030fbbcca696ddc387f7897d988ab06aa84ad63fc6af9257"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG22_trees_v5_qa.jpg",
+      "file_id": "1MMGmDPJXh4JyX1QmKGfOJDqZdYqmdioy",
+      "view_url": "https://drive.google.com/file/d/1MMGmDPJXh4JyX1QmKGfOJDqZdYqmdioy/view?usp=drivesdk",
+      "bytes": 639350,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "sha256": "b557b6410ef11d67cd6f50a3c01ca6c4228be3d248c66a3627e08e0963024f8b"
+    }
+  },
+  "metrics": {
+    "total_triangles": 1482,
+    "triangle_budget": "150..1500",
+    "total_vertices": 2398,
+    "draw_calls": 3,
+    "draw_call_budget": "<= 3",
+    "materials": 1,
+    "textures_embedded": 4,
+    "texture_maps": {
+      "albedo_512": "512x512 sRGB PNG (254,625 B)",
+      "normal_512": "512x512 Tangent-Space PNG (345,098 B)",
+      "orm_512": "512x512 Packed AO/Roughness/Metallic PNG (147,237 B)",
+      "emissive_256": "256x256 Night Siege Shrine Ember PNG (4,439 B)"
+    },
+    "file_size_budget_bytes": 1048576,
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "crease_angle_deg": 35.0,
+    "nan_inf_count": 0,
+    "unit_normals_verified": true,
+    "tangents_vec4_verified": true,
+    "nodes": {
+      "Tree_Banyan_Ancient": {
+        "triangles": 435,
+        "vertices": 676,
+        "bounds_m": [7.076, 7.494, 6.423],
+        "pivot_min_y": 0.0,
+        "scene_translation": [0.0, 0.0, 0.0]
+      },
+      "Tree_Kapok_Red": {
+        "triangles": 679,
+        "vertices": 1079,
+        "bounds_m": [6.042, 9.497, 5.912],
+        "pivot_min_y": 0.0,
+        "scene_translation": [8.4, 0.0, -1.2]
+      },
+      "Reeds_Riverbank": {
+        "triangles": 368,
+        "vertices": 643,
+        "bounds_m": [1.869, 2.423, 1.636],
+        "pivot_min_y": 0.0,
+        "scene_translation": [3.9, 0.0, 4.4]
+      }
+    }
+  },
+  "upgrades_from_v4": [
+    "Refined radial hemispherical foliage normal transfer blend weights (0.86 Banyan, 0.88 Kapok pads, 0.80 Kapok blossoms) for even softer AoE IV / Manor Lords painterly cloud shading.",
+    "Warmed sunlit bark ridge highlights (#A87E4E) and enriched golden-wheat to soft-cream riverbank reed plume gradients in the 512x512 Albedo Atlas.",
+    "Maintained canonical v1-compatible node names (Tree_Banyan_Ancient, Tree_Kapok_Red, Reeds_Riverbank), exact (0,0,0) pivots, 1,482 tris (<=1,500), 3 draw calls, 859.6 KB (<=1.0 MB), and 0 NaN/Inf."
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "job_id": "REFINE_PG08_v4",
+  "base_task_id": "PG08",
+  "worker_id": "pg17_9d4a",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "Chạy tự động AULAC PG17",
+  "lane": "ASSET_BUILDING",
+  "title": "Mô hình 3D Lò đúc đồng Đông Sơn L1-L3 (Stylized PBR Painterly Realism v4.0)",
+  "status": "completed_qa_verified",
+  "version": 4,
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "completed_at_utc": "2026-12-17T16:52:45Z",
+  "selection_reason": "30/30 PG v2 & v3 da hoan thanh; trong vong v4, PG06 va PG07 dang khoa, 21/30 PG da xong v4 -> chon PG08 (bld_bronze_foundry_l1_l3.glb) chua co REFINE_PG08_v4_report.json va chua bi khoa.",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_bronze_foundry_l1_l3.glb",
+      "drive_file_id": "1WqjavKr_kU4t8V4dPFS3GD7fpHg4iYVd",
+      "view_url": "https://drive.google.com/file/d/1WqjavKr_kU4t8V4dPFS3GD7fpHg4iYVd/view?usp=drivesdk",
+      "size_bytes": 579212,
+      "size_kb": 565.64,
+      "sha256": "0358aa02375925db96115e49dc4993ffe2dbc3e259bf0f15f75efb1c01177a1e",
+      "mime_type": "model/gltf-binary"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG08_foundry_qa.jpg",
+      "drive_file_id": "1KDBWU1OKLyTgTm1KXKn2grtWcP6WAp_Z",
+      "view_url": "https://drive.google.com/file/d/1KDBWU1OKLyTgTm1KXKn2grtWcP6WAp_Z/view?usp=drivesdk",
+      "size_bytes": 364556,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "geometry_and_pbr_metrics": {
+    "total_tris": 1817,
+    "tris_budget_max": 3500,
+    "tris_by_node": {
+      "Level_1": 276,
+      "Level_2": 475,
+      "Level_3": 856,
+      "Molten_Bronze_Hearth_Emissive_FX": 210
+    },
+    "total_verts": 2873,
+    "draw_calls": 4,
+    "draw_calls_max": 4,
+    "materials_count": 4,
+    "embedded_images_count": 4,
+    "texture_resolution_px": 512,
+    "pbr_maps": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "occlusionTexture",
+      "emissiveTexture"
+    ],
+    "smooth_crease_angle_deg": 38.0,
+    "bbox_min_m": [-10.5004, 0.0, -3.075],
+    "bbox_max_m": [10.5004, 5.99, 3.075],
+    "pivot_offset_xz": [0.0, 0.0],
+    "pivot_grounded_min_y_zero": true,
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "node_hierarchy": [
+      "Bld_Bronze_Foundry_Root",
+      "Level_1",
+      "Level_2",
+      "Level_3",
+      "Molten_Bronze_Hearth_Emissive_FX"
+    ]
+  },
+  "v4_upgrades_summary": [
+    "Tach 4/4 draw calls chuyen biet (Mat_Foundry_L1_PBR, Mat_Foundry_L2_PBR, Mat_Foundry_L3_PBR va Mat_Molten_Bronze_Emissive_FX 210 tris) voi lo nung, dong dong nong chay, khuon duc va chao lua phat sang cam am dong bo PG28 Night Siege.",
+    "Sua triet de offset mat duoi mai cong (-0.08m) tranh z-fighting va dao phap tuyen, tao mai tranh cong L1, mai ngoi dat nung L2 va 2 mai chong diem gan sung mai Chim Lac dong + cot son son thep vang L3.",
+    "Tich hop tron bo 4 ban do PBR 512x512 (Albedo 3x3 painterly, Tangent-Space Normal Map, Packed ORM, Emissive), giu nguyen cau truc node bat buoc Level_1..Level_3, pivot (0.0, 0.0, 0.0), 0 NaN/Inf, 0 non-unit normals, dat PG30 audit_glb_file PASS 0 errors / 0 warnings.",
+    "Xuat anh kiem dinh 4 goc + 4 mau PBR Atlas PG08_foundry_qa.jpg (1600x1080 JPEG Q95) render 2x supersampled."
+  ],
+  "verification": {
+    "pg30_audit_status": "PASS",
+    "errors_count": 0,
+    "warnings_count": 0,
+    "qa_image_visually_verified": true
+  }
+}

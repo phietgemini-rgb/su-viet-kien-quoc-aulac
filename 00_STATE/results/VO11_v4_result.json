@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO11",
+  "lock_id": "REFINE_VO11_v4",
+  "phase": "phase_4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo11p4_7e3c",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO11",
+  "completed_at_utc": "2026-12-17T16:22:35Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Hiệu kỳ thủ Chim Lạc — Masterwork Integration v4.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_bannerman.glb",
+      "drive_file_id": "1ZDxbMu7IEVcHOUSsNnZT0x_x9Sp7IA_A",
+      "view_url": "https://drive.google.com/file/d/1ZDxbMu7IEVcHOUSsNnZT0x_x9Sp7IA_A/view?usp=drivesdk",
+      "bytes": 553264,
+      "size_kb": 540.3,
+      "sha256": "44dadc0e9a87d1cc5bc9332abd0ea6635da86f6d8f64f2162f256d6cff313e6f"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO11_bannerman_qa.jpg",
+      "drive_file_id": "1nTxWmF6Rt5taBFHwY56Ma_rJcxpO6YPQ",
+      "view_url": "https://drive.google.com/file/d/1nTxWmF6Rt5taBFHwY56Ma_rJcxpO6YPQ/view?usp=drivesdk",
+      "bytes": 513403,
+      "resolution": "1600x1180",
+      "sha256": "51590529db610aa6428635087c5fbf8fc87737bf938ad6f1ea5742e75d629ad0"
+    }
+  ],
+  "metrics": {
+    "triangles": 1184,
+    "vertices": 1932,
+    "draw_calls": 3,
+    "glb_size_kb": 540.3,
+    "crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "9x 256x256 HD PBR (Albedo JPEG Q92 + Normal PNG + ORM PNG) + 1x 256x256 Gold Chim Lac Emissive PNG",
+    "emissive_materials": 1,
+    "emissive_factor": [0.22, 0.16, 0.035],
+    "socket_nodes": [
+      "Socket_Banner_Finial_Aura",
+      "Socket_Banner_Cloth_Flutter",
+      "Socket_Banner_Crossbar_L",
+      "Socket_Banner_Crossbar_R",
+      "Socket_Bannerman_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-0.7813, 0.0, -0.3242],
+    "bounds_max": [0.5165, 3.9213, 0.4594],
+    "dimensions_m": {
+      "width": 1.298,
+      "height": 3.921,
+      "length": 0.784
+    },
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all)",
+    "summary": "PASS 2/2 | WARN 0 | FAIL 0 | MISSING 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "visual_inspection": "PASS — 6 góc nhìn 2x-SSAA sắc nét, đại kỳ đỏ-vàng cao 3.92m vượt đầu đội hình, ánh kim emissive riêng cho họa tiết Mặt trời Đông Sơn & Chim Lạc, dải 10 bản đồ 256px rõ nét."
+  },
+  "v4_upgrades": [
+    "Mở rộng hệ thống lên 7 điểm neo Socket_* (Banner_Finial_Aura, Banner_Cloth_Flutter, Banner_Crossbar_L/R, Bannerman_Audio, Unit_HUD, Unit_Ground) gắn tọa độ trực tiếp theo biên hình học thực tế.",
+    "Nhúng khối siêu dữ liệu chiến thuật gltf.extras tại asset.extras và root node khai báo rig_profile VO12, audio_hooks VO26, vfx_hooks VO27, hud_minimap_hooks VO28 và codex_ref VO29.",
+    "Bổ sung bản đồ Emissive riêng 256x256 PNG + emissiveFactor [0.22, 0.16, 0.035] tách riêng họa tiết thêu kim tuyến Mặt trời Đông Sơn & Chim Lạc trên đại kỳ (tổng GLB 540.30 KB <= 600 KB).",
+    "Đạt chứng nhận PASS 100% trên bộ kiểm định VO30 v3.0.0 với cả hai cờ --strict-pbr và --strict-v3 (0 WARN, 0 FAIL)."
+  ]
+}

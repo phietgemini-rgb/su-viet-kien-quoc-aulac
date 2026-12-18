@@ -1,0 +1,59 @@
+{
+  "report_id": "REFINE_PG06_v5",
+  "task_id": "PG06",
+  "round": "v5",
+  "worker_id": "pg17_5e8c",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "Chạy tự động AULAC PG17",
+  "completed_at_utc": "2026-12-17T18:03:20Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0 — Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords)",
+  "deliverables": {
+    "glb_path": "02_ASSETS_3D/buildings/bld_house_l1_l3.glb",
+    "glb_size_bytes": 932400,
+    "glb_size_kb": 910.55,
+    "glb_sha256": "d94d5ab11fcec6ec478fd78924a4a864c605a87320e2ba6e1c701a576f480c79",
+    "qa_path": "04_QA_BUILDS/contact_sheets/PG06_house_qa.jpg",
+    "qa_size_bytes": 665314,
+    "qa_resolution": "1600x1080",
+    "qa_format": "JPEG Q95",
+    "qa_sha256": "6934049e35711a9ff3ef66229e8221bbbf576f5fdcfa027b722fc7ff75543cf3"
+  },
+  "geometry_and_pbr_metrics": {
+    "category": "buildings",
+    "required_nodes": ["Level_1", "Level_2", "Level_3"],
+    "actual_nodes": ["Level_1", "Level_2", "Level_3", "Hearth_Lantern_Emissive_FX"],
+    "tris_by_node": {
+      "Level_1": 448,
+      "Level_2": 702,
+      "Level_3": 1184,
+      "Hearth_Lantern_Emissive_FX": 156
+    },
+    "total_tris": 2490,
+    "tris_budget": [400, 3500],
+    "total_verts": 7470,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "embedded_textures": [
+      {"name": "PG06_Atlas_Albedo", "resolution": "512x512", "mimeType": "image/png"},
+      {"name": "PG06_Atlas_Normal", "resolution": "512x512", "mimeType": "image/png"},
+      {"name": "PG06_Atlas_ORM", "resolution": "512x512", "mimeType": "image/png"},
+      {"name": "PG06_Atlas_Emissive", "resolution": "512x512", "mimeType": "image/png"}
+    ],
+    "shading": "Smooth normals with creased bevels <= 38 deg",
+    "coordinate_system": {"up_axis": "+Y", "forward_axis": "+Z", "unit": "1m"},
+    "bbox_min": [-9.486, 0.0, -3.0046],
+    "bbox_max": [9.486, 7.219, 3.0046],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0,
+    "non_unit_normals": 0
+  },
+  "upgrades_summary": [
+    "Nâng cấp toàn diện 3 cấp nhà sàn dân Âu Lạc (Level_1 nhà tranh tiểu gia đình, Level_2 nhà gỗ có hiên lan can & kèo chữ X Đông Sơn, Level_3 nhà đại gia Cổ Loa bệ đá 2 bậc, sơn mài đỏ, mái ngói 2 tầng chồng diêm gắn đầu chim Lạc đồng).",
+    "Mái cong hình thuyền đặc trưng trống đồng Ngọc Lũ có lớp mặt dưới tách offset -0.09..-0.10m, 0 z-fighting.",
+    "Nhúng đầy đủ 4 bản đồ PBR Atlas 512x512 (Albedo, Normal, ORM, Emissive) kèm lớp phát sáng Hearth_Lantern_Emissive_FX cho ánh lửa bếp & đèn lồng đêm công thành.",
+    "Kiểm tra trực quan đa góc và hiệu chỉnh khung hình 6 panel 1600x1080 JPEG Q95."
+  ],
+  "pg30_audit_status": "PASS",
+  "pg30_audit_errors": 0,
+  "pg30_audit_warnings": 0
+}

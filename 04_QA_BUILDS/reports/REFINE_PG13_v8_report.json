@@ -1,0 +1,67 @@
+{
+  "job_id": "REFINE_PG13_v8",
+  "task_id": "PG13",
+  "task_name": "Mô hình 3D Cổng thành & cầu rút Cổ Loa (L1-L3)",
+  "worker_id": "pg24_ef17",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "Chạy tự động AULAC PG24",
+  "version": "v8",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "completed",
+  "qa_verdict": "PASS",
+  "completed_at_utc": "2026-12-17T20:48:10Z",
+  "deliverables": {
+    "glb_file": {
+      "path": "02_ASSETS_3D/buildings/bld_gatehouse_l1_l3.glb",
+      "drive_file_id": "1RfAoJdbL6F-85faLkAXOWoHNaVzUHahK",
+      "view_url": "https://drive.google.com/file/d/1RfAoJdbL6F-85faLkAXOWoHNaVzUHahK/view?usp=drivesdk",
+      "size_bytes": 1010652,
+      "size_kb": 986.96,
+      "sha256": "ca1b9b5d4e5f931205dea58f22ee64b057bf02a39e61ce8df2cfe89c6d36c946"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG13_gate_qa_v8.jpg",
+      "drive_file_id": "1Cv44AwrhIvOAp74-Nhj3U7Ay89tSF-Wg",
+      "view_url": "https://drive.google.com/file/d/1Cv44AwrhIvOAp74-Nhj3U7Ay89tSF-Wg/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 574663,
+      "sha256": "86e4903271b0ed57e29fb3b1f3d3c866822bee56e03922c1b46ce193e42853c9"
+    }
+  },
+  "metrics": {
+    "triangles_total": 3490,
+    "triangles_budget": "400..3500",
+    "vertices_total": 5976,
+    "draw_calls": 3,
+    "draw_calls_budget": 4,
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "per_node": {
+      "Level_1": {"tris": 654, "verts": 1144, "dimensions_m": [9.55, 7.598, 7.269], "min_y": 0.0},
+      "Level_2": {"tris": 1260, "verts": 2123, "dimensions_m": [10.15, 11.248, 8.037], "min_y": 0.0},
+      "Level_3": {"tris": 1576, "verts": 2709, "dimensions_m": [11.054, 13.433, 8.805], "min_y": 0.0}
+    },
+    "pivot_local_per_node": [0.0, 0.0, 0.0],
+    "crease_angle_deg": 38.0,
+    "tangents": "VEC4",
+    "degenerate_triangles": 0,
+    "oob_index_count": 0,
+    "nan_inf_count": 0,
+    "embedded_pbr_atlas": {
+      "resolution": "512x512",
+      "format": "24-bit TrueColor PNG Lossless (4/4 maps)",
+      "maps": {
+        "albedo_bytes": 246277,
+        "normal_bytes": 298341,
+        "orm_bytes": 135636,
+        "emissive_bytes": 18341
+      }
+    }
+  },
+  "v8_upgrades_summary": [
+    "Kế thừa trọn vẹn hệ bản lề đồng lớn (L1–L3), thanh xà răng cổng phòng thủ (L2: 3 răng, L3: 4 răng) và chuông đồng báo hiệu kéo cầu rút (L3) từ v7.",
+    "Bổ sung cặp trụ đá bờ hào đỡ đầu ngoài cầu rút ở cả 3 cấp (L1–L3), hệ mái hiên gỗ lim che khe bắn tên trên pháo đài (L2–L3) và cặp giá đuốc đồng phát sáng Emissive bên vòm cổng Level 3.",
+    "Nâng cấp toàn bộ 4/4 bản đồ PBR Atlas 512x512 (Albedo, Normal, ORM, Emissive) lên 24-bit TrueColor PNG không suy hao, tổng dung lượng 987,0 KB <= 1,5 MB, 3.490/3.500 tam giác, 0 degenerate/OOB/NaN."
+  ]
+}

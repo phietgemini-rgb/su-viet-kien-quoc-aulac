@@ -1,0 +1,89 @@
+{
+  "task_id": "VO15",
+  "title": "Mô hình 3D Cung/nỏ thủ quân địch (Masterwork Integration v4.0.0)",
+  "phase": "phase_4_masterwork_integration",
+  "version": 4,
+  "proposed_status": "ready_for_qa",
+  "worker_id": "vo15_v4_3c8e1b",
+  "owner_account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO15",
+  "completed_at": "2026-12-17T16:45:10Z",
+  "style_contract_version": "2.0.0",
+  "audit_pack_version": "3.0.0",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_archer.glb",
+      "drive_file_id": "17FggEMqu-2x3wUA8nvvnmifgLBRDCA8j",
+      "view_url": "https://drive.google.com/file/d/17FggEMqu-2x3wUA8nvvnmifgLBRDCA8j/view?usp=drivesdk",
+      "bytes": 304184,
+      "size_kb": 297.05,
+      "sha256": "82e2439b037561b11e6c58f5a2f85ad8f04d84e608713dbdd2ddf8a0bcca8167"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO15_qin_archer_qa.jpg",
+      "drive_file_id": "1USogO6VbpC2U3coWtw4bovyOFHWkaBll",
+      "view_url": "https://drive.google.com/file/d/1USogO6VbpC2U3coWtw4bovyOFHWkaBll/view?usp=drivesdk",
+      "bytes": 352216,
+      "size_kb": 343.96,
+      "resolution": "1600x1060",
+      "format": "JPEG",
+      "sha256": "f684e23341386f4903721dbea8fafaf4c1f576005daeaa0cf30fcc5013a017d7"
+    }
+  ],
+  "metrics": {
+    "gltf_version": 2,
+    "triangles": 1196,
+    "vertices": 3588,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "zero_normal_count": 0,
+    "non_unit_normal_count": 0,
+    "has_tangents": true,
+    "zero_tangent_count": 0,
+    "invalid_tangent_w_count": 0,
+    "embedded_textures": 9,
+    "min_texture_px": 256,
+    "max_texture_px": 256,
+    "texture_tier": "v3_hd",
+    "pbr_channels": {
+      "albedo_materials": 3,
+      "normal_materials": 3,
+      "orm_materials": 3,
+      "ao_materials": 3,
+      "emissive_materials": 2,
+      "full_triplet_materials": 3,
+      "score": "3/3"
+    },
+    "socket_nodes": [
+      "Socket_Weapon_Bow",
+      "Socket_Arrow_Muzzle",
+      "Socket_Quiver_Back",
+      "Socket_Hit_VFX",
+      "Socket_Head_Overhead",
+      "Socket_Ground_Ring"
+    ],
+    "has_tactical_extras": true,
+    "bounds_m": {
+      "width": 0.6258,
+      "height": 1.9029,
+      "depth": 0.9848,
+      "min_y": 0.0,
+      "pivot_xz_offset": 0.0
+    }
+  },
+  "qa_audit": {
+    "tool": "qa_units_ui_audit_pack.py v3.0.0",
+    "flags": "--tasks VO15 --strict-pbr --strict-v3 --require-all",
+    "exit_code": 0,
+    "passed": 2,
+    "warnings": 0,
+    "failed": 0,
+    "glb_pbr_v2_ready": true,
+    "glb_pbr_v3_ready": true
+  },
+  "upgrades_v4": [
+    "Nâng cấp toàn bộ 9 bản đồ PBR nhúng (Albedo/Normal/ORM) lên chuẩn 256x256 HD (texture_tier=v3_hd) đồng thời tối ưu dung lượng xuống 297.05 KB (<= 614.4 KB).",
+    "Bổ sung đầy đủ thuộc tính TANGENT VEC4 trực chuẩn Gram-Schmidt (unit xyz, handedness w in {-1, +1}) cho mọi primitive.",
+    "Gắn 6 điểm neo Socket_* (Socket_Weapon_Bow, Socket_Arrow_Muzzle, Socket_Quiver_Back, Socket_Hit_VFX, Socket_Head_Overhead, Socket_Ground_Ring) cùng siêu dữ liệu glTF extras chiến thuật và kênh emissiveFactor hợp lệ [0..1]."
+  ]
+}

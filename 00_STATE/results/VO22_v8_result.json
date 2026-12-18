@@ -1,0 +1,58 @@
+{
+  "task_id": "VO22",
+  "phase": "phase_8_steam_1_0_final",
+  "schema_version": "8.0.0",
+  "release_candidate": "rc-steam-1.0-v8",
+  "target_profile": "SteamDeck_OLED_60FPS",
+  "lane": "ASSET_UNIT_ENEMY",
+  "worker_id": "vo22_a5c8",
+  "account": "phiet.veo01@gmail.com",
+  "lock_file_id": "1xyhipFW0LU80sVDceH_2BoVTy-628pyN",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T20:41:00Z",
+  "deliverables": {
+    "primary_spec": {
+      "filename": "enemy_formation_ai_specs.json",
+      "drive_path": "02_ASSETS_3D/units_enemy/enemy_formation_ai_specs.json",
+      "file_id": "165WjZu-Lm7ZDZGpbDs7MLsyqL-2ultpX",
+      "view_url": "https://drive.google.com/file/d/165WjZu-Lm7ZDZGpbDs7MLsyqL-2ultpX/view?usp=drivesdk",
+      "bytes": 127223,
+      "sha256": "5f51c7f840d2d3f91bbffc4f3a8d9888b171cd1c8f4fd5cd5da2312a2aad82b6",
+      "utf8_clean": true,
+      "nan_or_inf_count": 0
+    },
+    "qa_contact_sheet": {
+      "filename": "VO22_formation_ai_qa_v8.jpg",
+      "drive_path": "04_QA_BUILDS/contact_sheets/VO22_formation_ai_qa_v8.jpg",
+      "file_id": "1wM74IzSwL_Tk0uU3zk-rSwZfzGaQj8AS",
+      "view_url": "https://drive.google.com/file/d/1wM74IzSwL_Tk0uU3zk-rSwZfzGaQj8AS/view?usp=drivesdk",
+      "dimensions": "1600x1040",
+      "format": "JPEG Q95",
+      "bytes": 283221,
+      "sha256": "83dde3d595349af46d7303eb3043310a29d6c2b18c2c158cea3c011f09e7d3a1"
+    },
+    "qa_report": {
+      "filename": "REFINE_VO22_v8_report.json",
+      "drive_path": "04_QA_BUILDS/reports/REFINE_VO22_v8_report.json",
+      "file_id": "1nGFy7gdvGUHZvccTC_wY5DKPsUjp-JVW",
+      "view_url": "https://drive.google.com/file/d/1nGFy7gdvGUHZvccTC_wY5DKPsUjp-JVW/view?usp=drivesdk",
+      "bytes": 2352
+    }
+  },
+  "qa_verification": {
+    "auditor": "qa_units_ui_audit_pack.py v7.0.0",
+    "auditor_file_id": "133RRVpxontvOIVOrd-us-7h536-1SDUx",
+    "command": "--tasks VO22 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0",
+    "steam_deck_oled_peak_frame_ms": 15.0,
+    "frame_budget_60fps_ms": 16.67,
+    "deterministic_replay_seed": 20261218,
+    "zero_desync_verified": true
+  },
+  "phase_8_highlights": [
+    "v8_steam_launch_final_wave_stress_certification: 5-wave Cổ Loa stress certification (44–212 units + Boss Triệu Đà), Mulberry32 deterministic seed 20261218, peak 15.00 ms / 16.67 ms on SteamDeck_OLED_60FPS (15W TDP, 1280x800).",
+    "v8_steam_deck_oled_and_hdr_readability_profile: HDR10/OLED contrast curves, colorblind-safe tactical silhouette badges, and 1280x800 HUD/MiniMap budget caps.",
+    "v8_steam_launch_cross_module_signoff: Cross-module contract lock with Phase 8 peers (VO01, VO02, VO04, VO06, VO13, VO21, VO25) and backward compatibility with v1–v7 schemas."
+  ]
+}

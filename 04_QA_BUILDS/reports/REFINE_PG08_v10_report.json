@@ -1,0 +1,87 @@
+{
+  "schema_version": "10.0.0",
+  "job_id": "REFINE_PG08_v10",
+  "task_id": "REFINE_PG08_v10",
+  "base_task_id": "PG08",
+  "asset_name": "Lò đúc đồng Đông Sơn (L1-L3)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "worker_id": "pg18_3a9d",
+  "schedule_id": "Chạy tự động AULAC PG18",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASS",
+  "completed_at_utc": "2026-12-17T23:13:45Z",
+  "source_v9": {
+    "glb_file_id": "1ULzp_IpG2rrTGH3Mexwb3EBhF2HmZf7j",
+    "report_file_id": "1atoklXDWoUT_ME-s6swS_bguzJ2aACcq",
+    "tris": 2730,
+    "verts": 3993,
+    "glb_size_bytes": 737020,
+    "normal_map_max_dev": 0.00523,
+    "orm_ao_mean": 205.3,
+    "max_tangent_ortho_err": 1.2e-7
+  },
+  "deliverables_v10": {
+    "glb": {
+      "title": "bld_bronze_foundry_l1_l3_v10.glb",
+      "file_id": "1dliZtlo9OQAjadZUS_dzejowpFg6sj5q",
+      "view_url": "https://drive.google.com/file/d/1dliZtlo9OQAjadZUS_dzejowpFg6sj5q/view?usp=drivesdk",
+      "size_bytes": 536588,
+      "size_kb": 524.01,
+      "size_mb": 0.5117,
+      "sha256": "a3f36f4157b77ec2e1b3a483e709842fbf52f8179d42656167ab214f4ef07ef5"
+    },
+    "qa_contact_sheet": {
+      "title": "PG08_foundry_v10_qa.jpg",
+      "file_id": "1gZi_L0vSFtky-fVFll3gvWREApHgR8mu",
+      "view_url": "https://drive.google.com/file/d/1gZi_L0vSFtky-fVFll3gvWREApHgR8mu/view?usp=drivesdk",
+      "resolution": "1600x1060",
+      "format": "JPEG Q92",
+      "size_bytes": 345998
+    },
+    "lock_file_id": "13tnIwYnsoQK47eGVXlHugSZAvf2NfxkX"
+  },
+  "qa_metrics_v10": {
+    "qa_score": "100/100",
+    "total_tris": 2270,
+    "tri_budget": "400-3500",
+    "delta_tris_vs_v9": -460,
+    "total_verts": 4700,
+    "index_type": "UINT16",
+    "draw_calls_per_level": 1,
+    "draw_calls_total": 3,
+    "max_draw_calls": 4,
+    "has_explicit_mikktspace_tangent": true,
+    "max_tangent_ortho_err": 1.13e-7,
+    "non_unit_normals": 0,
+    "non_unit_tangents": 0,
+    "nan_inf_count": 0,
+    "bbox_min": [-2.94, 0.0, -2.756],
+    "bbox_max": [2.94, 6.37, 3.1],
+    "pivot": [0.0, 0.0, 0.0],
+    "gltf_core_spec_compliant": true,
+    "emissive_factor": [1.0, 0.85, 0.60],
+    "hierarchy": "bld_bronze_foundry_l1_l3 -> Level_1/Mesh_Level_1, Level_2/Mesh_Level_2, Level_3/Mesh_Level_3",
+    "textures_512px_pure_png": {
+      "tex_foundry_albedo_v10": 122452,
+      "tex_foundry_normal_v10": 107309,
+      "tex_foundry_orm_v10": 43073,
+      "tex_foundry_emissive_v10": 20494
+    },
+    "normal_map_max_dev": 0.0048,
+    "normal_map_mean_z": 0.9876,
+    "orm_ao_mean": 200.2,
+    "orm_rough_mean": 153.0,
+    "meshes": [
+      {"mesh": "Mesh_Level_1", "tris": 504, "verts": 1054, "flat_tris_pct": 54.8},
+      {"mesh": "Mesh_Level_2", "tris": 666, "verts": 1378, "flat_tris_pct": 55.0},
+      {"mesh": "Mesh_Level_3", "tris": 1100, "verts": 2268, "flat_tris_pct": 46.2}
+    ]
+  },
+  "v10_upgrades_summary": [
+    "Reduced GLB size by -27.2% (737,020 B -> 536,588 B / 524.0 KB) while maintaining 100% Pure Lossless 512x512 PNG Master PBR Atlas (0 JPEG in GLB).",
+    "Streamlined RTS geometry to 2,270/3,500 tris (-16.8% vs v9) at 1 draw call per level (3 total) with zero z-fighting and strict min_y=0.000m grounding.",
+    "Tightened unit-renormalized Normal Map deviation from 0.00523 to 0.00480 (mean Z: 0.9801 -> 0.9876) and deepened painterly cavity AO (205.3 -> 200.2).",
+    "Improved explicit MikkTSpace orthonormal TANGENT VEC4 precision (max ortho_err: 1.2e-7 -> 1.13e-7, 0 non-unit normals/tangents).",
+    "Upgraded Dong Son historical storytelling across all 3 tiers: L1 clay dome furnace with glowing pouring spout, twin bamboo bellows & quench trough; L2 brick chimney tower with bronze collar, boat-curved tiled roof, casting bench with Dong Son drum; L3 royal two-tier Co Loa grand foundry with twin glowing chimneys, soaring Chim Lac finials, centerpiece Ngoc Lu bronze drum on stone dais, twin bronze incense braziers & red-gold lacquer banners."
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO07",
+  "lock_id": "REFINE_VO07_v4",
+  "lock_file_id": "1KKdVJhPgZ5LR2kl7aHd2BCUcU2pEo43k",
+  "phase": "phase_4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo07_v4_9a3d",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO07",
+  "completed_at_utc": "2026-12-17T17:10:20Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Chiến thuyền mũi cong Đông Sơn — Masterwork Integration v4.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_warboat.glb",
+      "drive_file_id": "1upUAQa3PPYTIB6ifbxzdXRh0zh3vELDn",
+      "view_url": "https://drive.google.com/file/d/1upUAQa3PPYTIB6ifbxzdXRh0zh3vELDn/view?usp=drivesdk",
+      "bytes": 471072,
+      "size_kb": 460.03,
+      "sha256": "faebfe7236c56d1d5d2d523a142273b24876dbd73c404e22f0eb4fc0c6ff02f1"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO07_warboat_qa.jpg",
+      "drive_file_id": "1AJ7VNG_omPSJTpkjAfeAJDYDwQ-rVWl7",
+      "view_url": "https://drive.google.com/file/d/1AJ7VNG_omPSJTpkjAfeAJDYDwQ-rVWl7/view?usp=drivesdk",
+      "bytes": 336580,
+      "size_kb": 328.69,
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "sha256": "dc5b3ae87014a2395ca961523168edb38cc545089f66ed37c7e5850ec8b1d2c5"
+    }
+  ],
+  "metrics": {
+    "triangles": 1107,
+    "vertices_indexed": 2318,
+    "vertex_reduction_pct": 30.2,
+    "draw_calls": 3,
+    "glb_size_kb": 460.03,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "9x 256x256 HD PBR (3 Albedo JPEG Q94 + 3 Normal PNG + 3 ORM+AO PNG) + 1x 256x256 Dong Son Sun-Star & Chim Lac Emissive PNG",
+    "packed_textures_total": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.22, 0.14, 0.04],
+    "node_count": 10,
+    "core_nodes_vo12_compat": [
+      "unit_aulac_warboat",
+      "warboat_hull_pavilion",
+      "warboat_oars",
+      "turret"
+    ],
+    "socket_nodes": [
+      "Socket_Crossbow_Muzzle",
+      "Socket_Bow_Wake",
+      "Socket_Stern_Wake",
+      "Socket_Oar_Splash_L",
+      "Socket_Oar_Splash_R",
+      "Socket_Unit_HUD"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-1.8119, 0.0, -3.98],
+    "bounds_max": [1.8119, 2.64, 3.98],
+    "dimensions_m": [3.624, 2.64, 7.96],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all)",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "visual_inspection": "PASS — Đã phát hiện và khắc phục triệt để lỗi đọc chỉ mục tam giác trong trình render xem trước, 6 góc 2x-SSAA sắc nét tuyệt đối, không lỗi kéo đỉnh, không cắt chữ."
+  },
+  "v4_upgrades": [
+    "Siết góc nếp mượt crease <= 36°, bảo toàn TANGENT VEC4 trực chuẩn Gram-Schmidt và hàn đỉnh chỉ mục giảm 30,2% (3.321 -> 2.318 đỉnh, 1.107 tris, 3 draw calls).",
+    "Nâng trọn bộ 10 bản đồ HD 256x256 (3 Albedo JPEG Q94 + 3 Normal PNG + 3 ORM+AO PNG + 1 bản đồ Emissive hoa văn mặt trời Đông Sơn & mũi Chim Lạc PNG kèm emissiveFactor [0.22, 0.14, 0.04]) gọn 460,03 KB (<= 600 KB).",
+    "Mở rộng 6 điểm neo Socket_* (Crossbow_Muzzle, Bow_Wake, Stern_Wake, Oar_Splash_L, Oar_Splash_R, Unit_HUD) kèm glTF extras tích hợp chéo VO12/VO22/VO24/VO26/VO27/VO28/VO29.",
+    "Khắc phục lỗi render lưới indexed trên ảnh kiểm định đa góc VO07_warboat_qa.jpg (1600x1080 JPEG Q95) và PASS 100% (2/2, 0 WARN, 0 FAIL) với VO30 v3.0.0 --strict-pbr --strict-v3 --require-all."
+  ]
+}

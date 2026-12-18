@@ -1,0 +1,68 @@
+{
+  "report_id": "REFINE_VO25_v10_report",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO25",
+  "lane": "UI_CODE_PACKAGING",
+  "phase": "phase_10_day_one_master_v10",
+  "release_candidate": "rc-steam-1.0-v10",
+  "release_tier": "day-one-master-v10",
+  "schema_version": "10.0.0",
+  "worker_id": "vo25_7a4e",
+  "account": "phiet.veo01@gmail.com",
+  "lock_file_id": "1OaSwGw4hr5tTx-krFSYyH2MW2_8oG9nH",
+  "locked_at_utc": "2026-12-17T22:41:15Z",
+  "completed_at_utc": "2026-12-17T22:43:45Z",
+  "status": "PASS",
+  "target_platforms": [
+    "SteamDeck_OLED_60FPS",
+    "Desktop_4K_HDR"
+  ],
+  "deliverables": {
+    "spec": {
+      "filename": "ui_steam_packaging_spec.md",
+      "drive_folder_id": "1z1NgaLMD_Y0ntqC5NJxLqB27ZD6KNGjt",
+      "drive_file_id": "1dKmpa14TSigxFTSlJYPJwNagmH6BmawO",
+      "drive_url": "https://drive.google.com/file/d/1dKmpa14TSigxFTSlJYPJwNagmH6BmawO/view?usp=drivesdk",
+      "mime_type": "text/markdown",
+      "bytes": 124703,
+      "lines": 2884,
+      "headings": 31,
+      "sha256": "afcf5de1cc14198f0c63147bb10267736a4d535b6f1c1266a9f80911c46c438a"
+    },
+    "qa_contact_sheet": {
+      "filename": "VO25_steam_packaging_qa_v10.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1OpryvZ1sZEDryo9oylaszgslLzC372LI",
+      "drive_url": "https://drive.google.com/file/d/1OpryvZ1sZEDryo9oylaszgslLzC372LI/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1080",
+      "quality": 95,
+      "bytes": 742503,
+      "sha256": "69bc3f4b1b26a597c7b0e1066aae566c5e03d9aac215a2f01125167f97856ec8",
+      "visual_inspection": "PASS — DejaVuSans Vietnamese diacritics verified, zero clipping or overlap"
+    }
+  },
+  "automated_checks": {
+    "vo30_auditor": {
+      "script": "qa_units_ui_audit_pack.py",
+      "version": "9.0.0",
+      "drive_file_id": "1YFu_nE4Ml1hXpH7RC7zDu2NUDr3N63S9",
+      "command_flags": "--tasks VO25 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --require-all --no-write",
+      "exit_code": 0,
+      "summary": "Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0"
+    },
+    "js_syntax_node_check": "4/4 PASS",
+    "json_blocks_parse": "3/3 PASS",
+    "achievements_verified": "15/15 (ACH_AULAC_01..ACH_AULAC_15)",
+    "utf8_replacement_chars": 0,
+    "placeholders_found": 0
+  },
+  "v10_day_one_master_highlights": [
+    "package.json v10.0.0 with verify:day-one-master, qa:v10 (--strict-v9), and release:day-one-master-v10 scripts",
+    "steam_config.json v10.0.0 with release_tier day-one-master-v10, rc-steam-1.0-v10, SteamDeck_OLED_60FPS & Desktop_4K_HDR, and day_one_master_v10_gate",
+    "steam:getDayOneDisplayProfile IPC syncing scRGB_HDR10_OLED, VO24_v10 HUD atlas bake <= 1.8ms, 5 LUT modes, DPI scale 1.0..2.0, VO23_v10 176 SVG shaders, and VO06_v10 >= 16 Socket_*",
+    "steam:verifyCloudSaveIntegrity(slotId, expectedSha256) enforcing 64-hex SHA-256 atomic verification and atomic_sha256_preserve_newest conflict policy",
+    "steam:runDayOneMasterSelfCheck zero-side-effect Phase 10 readiness check and verify_release_bundle.js --day-one-master outputting release_manifest_v10.json",
+    "Section 17 Day-One Master v10.0.0 Sign-off Matrix with full v3..v9 backward compatibility"
+  ]
+}

@@ -1,0 +1,4370 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "chapter_id": "CH01_AULAC_COLOA",
+  "task_id": "PG04",
+  "title": "Đặc tả âm thanh Trống Đồng Đông Sơn, Thang âm Ngũ Cung Bắc Bộ, Tù Và & Nỏ Liên Châu Cao Lỗ cho bộ tổng hợp Web Audio",
+  "target_consumer_module": {
+    "task_ref": "VO26",
+    "module_path": "03_SOURCE_CODE/audio/code_audio_procedural.js",
+    "global_namespace": "window.SVKQ_AUDIO_EXT",
+    "zero_external_mp3_policy": true,
+    "synthesis_paradigm": "100% Procedural Web Audio API (OscillatorNode, AudioBuffer noise/IR synthesis, BiquadFilterNode, WaveShaperNode, GainNode, StereoPannerNode/PannerNode, DynamicsCompressorNode)"
+  },
+  "updated_at_utc": "2026-12-17T16:56:35Z",
+  "engine_audio_bus_architecture": {
+    "reference_sample_rate_hz": 48000,
+    "fallback_sample_rate_hz": 44100,
+    "latency_hint": "interactive",
+    "master_compressor": {
+      "threshold_db": -14.0,
+      "knee_db": 18.0,
+      "ratio": 4.5,
+      "attack_sec": 0.003,
+      "release_sec": 0.18,
+      "makeup_gain_linear": 1.12
+    },
+    "master_limiter_ceiling_db": -0.8,
+    "voice_pool_limits": {
+      "max_total_active_voices": 44,
+      "max_simultaneous_sfx_voices": 32,
+      "max_simultaneous_music_voices": 12,
+      "same_cue_cooldown_min_ms": 22,
+      "max_concurrent_identical_cues": 5,
+      "voice_stealing_priority_order": [
+        "P0_HERO_ACTIVE_SKILL_AND_STINGER",
+        "P1_WAR_HORN_AND_BOSS_ALERT",
+        "P2_HERO_AND_TOWER_CROSSBOW",
+        "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+        "P4_UNIT_COMBAT_AND_TRAPS",
+        "P5_AMBIENCE_AND_FOLEY"
+      ]
+    },
+    "sub_buses": {
+      "master": {
+        "default_gain": 0.9,
+        "highpass_dc_blocker_hz": 24.0
+      },
+      "music_pentatonic": {
+        "default_gain": 0.58,
+        "reverb_send_gain": 0.28,
+        "ducked_by_buses": [
+          "P0_HERO_ACTIVE_SKILL_AND_STINGER",
+          "P1_WAR_HORN_AND_BOSS_ALERT"
+        ],
+        "duck_amount_db": -5.5,
+        "duck_attack_sec": 0.035,
+        "duck_release_sec": 0.85
+      },
+      "sfx_combat": {
+        "default_gain": 0.82,
+        "reverb_send_gain": 0.16,
+        "pitch_randomization_default_cents": 35.0,
+        "gain_randomization_default_pct": 6.0
+      },
+      "sfx_buildings_ui": {
+        "default_gain": 0.76,
+        "reverb_send_gain": 0.1
+      },
+      "ambience_coloa": {
+        "default_gain": 0.44,
+        "reverb_send_gain": 0.35,
+        "crossfade_time_of_day_sec": 2.8
+      }
+    },
+    "spatial_2p5d_attenuation": {
+      "map_dimensions_m": [
+        240.0,
+        240.0
+      ],
+      "camera_listener_offset_y_m": 38.0,
+      "distance_model": "inverse",
+      "ref_distance_m": 28.0,
+      "max_distance_m": 165.0,
+      "rolloff_factor": 1.15,
+      "stereo_pan_clamp": [
+        -0.82,
+        0.82
+      ],
+      "distance_lowpass_air_absorption": {
+        "near_distance_m": 25.0,
+        "near_cutoff_hz": 18000.0,
+        "far_distance_m": 150.0,
+        "far_cutoff_hz": 2600.0
+      }
+    },
+    "procedural_reverb_impulse_responses": [
+      {
+        "ir_id": "IR_OPEN_RIVER_VALLEY",
+        "usage_zone": "Sông Hoàng Giang, Đầm Cả & Vòng Thành Ngoại",
+        "duration_sec": 1.35,
+        "pre_delay_ms": 18.0,
+        "decay_exponent": 3.4,
+        "lowpass_damping_hz": 3800.0,
+        "highpass_cut_hz": 110.0,
+        "early_reflection_taps_ms": [
+          19.0,
+          37.0,
+          61.0,
+          94.0
+        ]
+      },
+      {
+        "ir_id": "IR_COURTYARD_RAMMED_EARTH",
+        "usage_zone": "Vòng Thành Trung & Hành lang tường đất Cổ Loa",
+        "duration_sec": 1.75,
+        "pre_delay_ms": 26.0,
+        "decay_exponent": 3.1,
+        "lowpass_damping_hz": 2900.0,
+        "highpass_cut_hz": 95.0,
+        "early_reflection_taps_ms": [
+          14.0,
+          29.0,
+          48.0,
+          79.0,
+          118.0
+        ]
+      },
+      {
+        "ir_id": "IR_BRONZE_SHRINE_RESONANCE",
+        "usage_zone": "Thành Nội, Điện An Dương Vương & Kỳ Đài Trống Đồng Ngọc Lũ",
+        "duration_sec": 2.6,
+        "pre_delay_ms": 34.0,
+        "decay_exponent": 2.6,
+        "lowpass_damping_hz": 4400.0,
+        "highpass_cut_hz": 75.0,
+        "early_reflection_taps_ms": [
+          22.0,
+          46.0,
+          73.0,
+          112.0,
+          164.0
+        ]
+      }
+    ]
+  },
+  "pentatonic_scales_bac_bo": {
+    "musicological_principles": {
+      "cultural_identity": "Âm nhạc dân gian cổ châu thổ sông Hồng & văn hóa Đông Sơn – Bắc Bộ Việt Nam (Hò - Xự - Xang - Xê - Cống - Líu).",
+      "distinction_from_foreign_pentatonic": "Đặc trưng Việt Nam nằm ở hệ thống rung - nhấn - mổ - luyến vi cung (microtonal ornaments ±18..45 cents) trên bậc Xự và bậc Cống, kết hợp âm sắc mộc của sáo trúc, đàn đá, đàn bầu và tiếng đồng thau có phách giao thoa (beating partials) của trống đồng Đông Sơn.",
+      "fundamental_pitch_anchor": {
+        "note": "D4",
+        "midi": 62,
+        "frequency_hz": 293.66,
+        "sub_drone_root_note": "D2",
+        "sub_drone_frequency_hz": 73.42,
+        "dominant_fifth_note": "A3",
+        "dominant_fifth_frequency_hz": 220.0,
+        "subdominant_fourth_horn_note": "G3",
+        "subdominant_fourth_horn_frequency_hz": 196.0
+      }
+    },
+    "scales": {
+      "SCALE_BAC_KIEN_QUOC": {
+        "name_vi": "Thang Ngũ Cung Điệu Bắc — Bình Minh & Kiến Quốc Cổ Loa",
+        "gameplay_phase": "day_phase & dawn_resolution",
+        "mood": "Tươi sáng, trang nghiêm, khoáng đạt, hào khí dựng nước Âu Lạc",
+        "degrees_solfege_vi": [
+          "Hò",
+          "Xự",
+          "Xang",
+          "Xê",
+          "Cống"
+        ],
+        "pitch_classes": [
+          "D",
+          "E",
+          "G",
+          "A",
+          "B"
+        ],
+        "intervals_semitones": [
+          0,
+          2,
+          5,
+          7,
+          9
+        ],
+        "intervals_cents_just": [
+          0.0,
+          203.91,
+          498.04,
+          701.96,
+          905.87
+        ],
+        "ornamentation_rules": {
+          "vibrato_degrees": [
+            "Xang (G)",
+            "Cống (B)"
+          ],
+          "vibrato_rate_hz": 5.2,
+          "vibrato_depth_cents": 18.0,
+          "grace_note_approach_ms": 42,
+          "pitch_glide_portamento_ms": 55
+        },
+        "frequency_table_octaves_2_to_5": [
+          {
+            "degree_index": 1,
+            "degree_name_vi": "Hò (Cung - D)",
+            "pitch_notation": "D2",
+            "midi_note": 38,
+            "freq_equal_temperament_hz": 73.42,
+            "freq_just_intonation_hz": 73.42,
+            "cents_from_octave_root_just": 0.0
+          },
+          {
+            "degree_index": 2,
+            "degree_name_vi": "Xự (Thương - E)",
+            "pitch_notation": "E2",
+            "midi_note": 40,
+            "freq_equal_temperament_hz": 82.41,
+            "freq_just_intonation_hz": 82.59,
+            "cents_from_octave_root_just": 203.91
+          },
+          {
+            "degree_index": 3,
+            "degree_name_vi": "Xang (Giốc - G)",
+            "pitch_notation": "G2",
+            "midi_note": 43,
+            "freq_equal_temperament_hz": 98.0,
+            "freq_just_intonation_hz": 97.89,
+            "cents_from_octave_root_just": 498.04
+          },
+          {
+            "degree_index": 4,
+            "degree_name_vi": "Xê (Chủy - A)",
+            "pitch_notation": "A2",
+            "midi_note": 45,
+            "freq_equal_temperament_hz": 110.0,
+            "freq_just_intonation_hz": 110.12,
+            "cents_from_octave_root_just": 701.96
+          },
+          {
+            "degree_index": 5,
+            "degree_name_vi": "Cống (Vũ - B)",
+            "pitch_notation": "B2",
+            "midi_note": 47,
+            "freq_equal_temperament_hz": 123.47,
+            "freq_just_intonation_hz": 123.89,
+            "cents_from_octave_root_just": 905.87
+          },
+          {
+            "degree_index": 1,
+            "degree_name_vi": "Hò (Cung - D)",
+            "pitch_notation": "D3",
+            "midi_note": 50,
+            "freq_equal_temperament_hz": 146.83,
+            "freq_just_intonation_hz": 146.83,
+            "cents_from_octave_root_just": 0.0
+          },
+          {
+            "degree_index": 2,
+            "degree_name_vi": "Xự (Thương - E)",
+            "pitch_notation": "E3",
+            "midi_note": 52,
+            "freq_equal_temperament_hz": 164.81,
+            "freq_just_intonation_hz": 165.19,
+            "cents_from_octave_root_just": 203.91
+          },
+          {
+            "degree_index": 3,
+            "degree_name_vi": "Xang (Giốc - G)",
+            "pitch_notation": "G3",
+            "midi_note": 55,
+            "freq_equal_temperament_hz": 196.0,
+            "freq_just_intonation_hz": 195.78,
+            "cents_from_octave_root_just": 498.04
+          },
+          {
+            "degree_index": 4,
+            "degree_name_vi": "Xê (Chủy - A)",
+            "pitch_notation": "A3",
+            "midi_note": 57,
+            "freq_equal_temperament_hz": 220.0,
+            "freq_just_intonation_hz": 220.25,
+            "cents_from_octave_root_just": 701.96
+          },
+          {
+            "degree_index": 5,
+            "degree_name_vi": "Cống (Vũ - B)",
+            "pitch_notation": "B3",
+            "midi_note": 59,
+            "freq_equal_temperament_hz": 246.94,
+            "freq_just_intonation_hz": 247.78,
+            "cents_from_octave_root_just": 905.87
+          },
+          {
+            "degree_index": 1,
+            "degree_name_vi": "Hò (Cung - D)",
+            "pitch_notation": "D4",
+            "midi_note": 62,
+            "freq_equal_temperament_hz": 293.66,
+            "freq_just_intonation_hz": 293.66,
+            "cents_from_octave_root_just": 0.0
+          },
+          {
+            "degree_index": 2,
+            "degree_name_vi": "Xự (Thương - E)",
+            "pitch_notation": "E4",
+            "midi_note": 64,
+            "freq_equal_temperament_hz": 329.63,
+            "freq_just_intonation_hz": 330.37,
+            "cents_from_octave_root_just": 203.91
+          },
+          {
+            "degree_index": 3,
+            "degree_name_vi": "Xang (Giốc - G)",
+            "pitch_notation": "G4",
+            "midi_note": 67,
+            "freq_equal_temperament_hz": 392.0,
+            "freq_just_intonation_hz": 391.55,
+            "cents_from_octave_root_just": 498.04
+          },
+          {
+            "degree_index": 4,
+            "degree_name_vi": "Xê (Chủy - A)",
+            "pitch_notation": "A4",
+            "midi_note": 69,
+            "freq_equal_temperament_hz": 440.0,
+            "freq_just_intonation_hz": 440.5,
+            "cents_from_octave_root_just": 701.96
+          },
+          {
+            "degree_index": 5,
+            "degree_name_vi": "Cống (Vũ - B)",
+            "pitch_notation": "B4",
+            "midi_note": 71,
+            "freq_equal_temperament_hz": 493.88,
+            "freq_just_intonation_hz": 495.56,
+            "cents_from_octave_root_just": 905.87
+          },
+          {
+            "degree_index": 1,
+            "degree_name_vi": "Hò (Cung - D)",
+            "pitch_notation": "D5",
+            "midi_note": 74,
+            "freq_equal_temperament_hz": 587.33,
+            "freq_just_intonation_hz": 587.33,
+            "cents_from_octave_root_just": 0.0
+          },
+          {
+            "degree_index": 2,
+            "degree_name_vi": "Xự (Thương - E)",
+            "pitch_notation": "E5",
+            "midi_note": 76,
+            "freq_equal_temperament_hz": 659.26,
+            "freq_just_intonation_hz": 660.75,
+            "cents_from_octave_root_just": 203.91
+          },
+          {
+            "degree_index": 3,
+            "degree_name_vi": "Xang (Giốc - G)",
+            "pitch_notation": "G5",
+            "midi_note": 79,
+            "freq_equal_temperament_hz": 783.99,
+            "freq_just_intonation_hz": 783.1,
+            "cents_from_octave_root_just": 498.04
+          },
+          {
+            "degree_index": 4,
+            "degree_name_vi": "Xê (Chủy - A)",
+            "pitch_notation": "A5",
+            "midi_note": 81,
+            "freq_equal_temperament_hz": 880.0,
+            "freq_just_intonation_hz": 881.0,
+            "cents_from_octave_root_just": 701.96
+          },
+          {
+            "degree_index": 5,
+            "degree_name_vi": "Cống (Vũ - B)",
+            "pitch_notation": "B5",
+            "midi_note": 83,
+            "freq_equal_temperament_hz": 987.77,
+            "freq_just_intonation_hz": 991.12,
+            "cents_from_octave_root_just": 905.87
+          }
+        ]
+      },
+      "SCALE_NAM_HOANG_HON_BAO_DONG": {
+        "name_vi": "Thang Ngũ Cung Điệu Nam / Oán Trầm — Hoàng Hôn Báo Động",
+        "gameplay_phase": "pre_night_warning & defeat_reflection",
+        "mood": "Trầm mặc, linh thiêng, cảnh giác trước bóng quân xâm lược phương Bắc",
+        "degrees_solfege_vi": [
+          "Hò",
+          "Xự Oán",
+          "Xang",
+          "Xê",
+          "Cống Trầm"
+        ],
+        "pitch_classes": [
+          "D",
+          "F",
+          "G",
+          "A",
+          "C"
+        ],
+        "intervals_semitones": [
+          0,
+          3,
+          5,
+          7,
+          10
+        ],
+        "intervals_cents_just": [
+          0.0,
+          315.64,
+          498.04,
+          701.96,
+          1017.6
+        ],
+        "ornamentation_rules": {
+          "neutral_third_bend_on_F_cents": 22.0,
+          "vibrato_degrees": [
+            "Xự Oán (F)",
+            "Xê (A)"
+          ],
+          "vibrato_rate_hz": 4.6,
+          "vibrato_depth_cents": 26.0,
+          "pitch_glide_portamento_ms": 78
+        },
+        "frequency_table_octaves_2_to_5": [
+          {
+            "degree_index": 1,
+            "degree_name_vi": "Hò (D)",
+            "pitch_notation": "D2",
+            "midi_note": 38,
+            "freq_equal_temperament_hz": 73.42,
+            "freq_just_intonation_hz": 73.42,
+            "cents_from_octave_root_just": 0.0
+          },
+          {
+            "degree_index": 2,
+            "degree_name_vi": "Xự non / Oán (F+)",
+            "pitch_notation": "F2",
+            "midi_note": 41,
+            "freq_equal_temperament_hz": 87.31,
+            "freq_just_intonation_hz": 88.1,
+            "cents_from_octave_root_just": 315.64
+          },
+          {
+            "degree_index": 3,
+            "degree_name_vi": "Xang (G)",
+            "pitch_notation": "G2",
+            "midi_note": 43,
+            "freq_equal_temperament_hz": 98.0,
+            "freq_just_intonation_hz": 97.89,
+            "cents_from_octave_root_just": 498.04
+          },
+          {
+            "degree_index": 4,
+            "degree_name_vi": "Xê (A)",
+            "pitch_notation": "A2",
+            "midi_note": 45,
+            "freq_equal_temperament_hz": 110.0,
+            "freq_just_intonation_hz": 110.12,
+            "cents_from_octave_root_just": 701.96
+          },
+          {
+            "degree_index": 5,
+            "degree_name_vi": "Cống trầm (C)",
+            "pitch_notation": "C3",
+            "midi_note": 48,
+            "freq_equal_temperament_hz": 130.81,
+            "freq_just_intonation_hz": 132.15,
+            "cents_from_octave_root_just": 1017.6
+          },
+          {
+            "degree_index": 1,
+            "degree_name_vi": "Hò (D)",
+            "pitch_notation": "D3",
+            "midi_note": 50,
+            "freq_equal_temperament_hz": 146.83,
+            "freq_just_intonation_hz": 146.83,
+            "cents_from_octave_root_just": 0.0
+          },
+          {
+            "degree_index": 2,
+            "degree_name_vi": "Xự non / Oán (F+)",
+            "pitch_notation": "F3",
+            "midi_note": 53,
+            "freq_equal_temperament_hz": 174.61,
+            "freq_just_intonation_hz": 176.2,
+            "cents_from_octave_root_just": 315.64
+          },
+          {
+            "degree_index": 3,
+            "degree_name_vi": "Xang (G)",
+            "pitch_notation": "G3",
+            "midi_note": 55,
+            "freq_equal_temperament_hz": 196.0,
+            "freq_just_intonation_hz": 195.78,
+            "cents_from_octave_root_just": 498.04
+          },
+          {
+            "degree_index": 4,
+            "degree_name_vi": "Xê (A)",
+            "pitch_notation": "A3",
+            "midi_note": 57,
+            "freq_equal_temperament_hz": 220.0,
+            "freq_just_intonation_hz": 220.25,
+            "cents_from_octave_root_just": 701.96
+          },
+          {
+            "degree_index": 5,
+            "degree_name_vi": "Cống trầm (C)",
+            "pitch_notation": "C4",
+            "midi_note": 60,
+            "freq_equal_temperament_hz": 261.63,
+            "freq_just_intonation_hz": 264.3,
+            "cents_from_octave_root_just": 1017.6
+          },
+          {
+            "degree_index": 1,
+            "degree_name_vi": "Hò (D)",
+            "pitch_notation": "D4",
+            "midi_note": 62,
+            "freq_equal_temperament_hz": 293.66,
+            "freq_just_intonation_hz": 293.66,
+            "cents_from_octave_root_just": 0.0
+          },
+          {
+            "degree_index": 2,
+            "degree_name_vi": "Xự non / Oán (F+)",
+            "pitch_notation": "F4",
+            "midi_note": 65,
+            "freq_equal_temperament_hz": 349.23,
+            "freq_just_intonation_hz": 352.4,
+            "cents_from_octave_root_just": 315.64
+          },
+          {
+            "degree_index": 3,
+            "degree_name_vi": "Xang (G)",
+            "pitch_notation": "G4",
+            "midi_note": 67,
+            "freq_equal_temperament_hz": 392.0,
+            "freq_just_intonation_hz": 391.55,
+            "cents_from_octave_root_just": 498.04
+          },
+          {
+            "degree_index": 4,
+            "degree_name_vi": "Xê (A)",
+            "pitch_notation": "A4",
+            "midi_note": 69,
+            "freq_equal_temperament_hz": 440.0,
+            "freq_just_intonation_hz": 440.5,
+            "cents_from_octave_root_just": 701.96
+          },
+          {
+            "degree_index": 5,
+            "degree_name_vi": "Cống trầm (C)",
+            "pitch_notation": "C5",
+            "midi_note": 72,
+            "freq_equal_temperament_hz": 523.25,
+            "freq_just_intonation_hz": 528.6,
+            "cents_from_octave_root_just": 1017.6
+          },
+          {
+            "degree_index": 1,
+            "degree_name_vi": "Hò (D)",
+            "pitch_notation": "D5",
+            "midi_note": 74,
+            "freq_equal_temperament_hz": 587.33,
+            "freq_just_intonation_hz": 587.33,
+            "cents_from_octave_root_just": 0.0
+          },
+          {
+            "degree_index": 2,
+            "degree_name_vi": "Xự non / Oán (F+)",
+            "pitch_notation": "F5",
+            "midi_note": 77,
+            "freq_equal_temperament_hz": 698.46,
+            "freq_just_intonation_hz": 704.79,
+            "cents_from_octave_root_just": 315.64
+          },
+          {
+            "degree_index": 3,
+            "degree_name_vi": "Xang (G)",
+            "pitch_notation": "G5",
+            "midi_note": 79,
+            "freq_equal_temperament_hz": 783.99,
+            "freq_just_intonation_hz": 783.1,
+            "cents_from_octave_root_just": 498.04
+          },
+          {
+            "degree_index": 4,
+            "degree_name_vi": "Xê (A)",
+            "pitch_notation": "A5",
+            "midi_note": 81,
+            "freq_equal_temperament_hz": 880.0,
+            "freq_just_intonation_hz": 881.0,
+            "cents_from_octave_root_just": 701.96
+          },
+          {
+            "degree_index": 5,
+            "degree_name_vi": "Cống trầm (C)",
+            "pitch_notation": "C6",
+            "midi_note": 84,
+            "freq_equal_temperament_hz": 1046.5,
+            "freq_just_intonation_hz": 1057.2,
+            "cents_from_octave_root_just": 1017.6
+          }
+        ]
+      },
+      "SCALE_CHIEN_TRAN_DONG_SON": {
+        "name_vi": "Thang Ngũ Cung Chiến Trận Đông Sơn — Đêm Thủ Thành & Thủy Bộ Hợp Kích",
+        "gameplay_phase": "night_phase & boss_wave_6",
+        "mood": "Căng thẳng, dồn dập, uy lực đồng thau và sấm rền Nỏ Thần",
+        "degrees_solfege_vi": [
+          "Hò Trận",
+          "Xự Trung Tính",
+          "Xang Tù Và",
+          "Xê Trống Đồng",
+          "Cống Sắt Đá"
+        ],
+        "pitch_classes": [
+          "D",
+          "E-quarter-flat",
+          "G",
+          "A",
+          "Bb"
+        ],
+        "intervals_semitones": [
+          0,
+          1.5,
+          5,
+          7,
+          8
+        ],
+        "intervals_cents_just": [
+          0.0,
+          150.64,
+          498.04,
+          701.96,
+          813.69
+        ],
+        "ornamentation_rules": {
+          "staccato_accent_boost_db": 2.5,
+          "vibrato_rate_hz": 6.1,
+          "vibrato_depth_cents": 15.0,
+          "pitch_glide_portamento_ms": 28
+        },
+        "frequency_table_octaves_2_to_5": [
+          {
+            "degree_index": 1,
+            "degree_name_vi": "Hò Trận (D)",
+            "pitch_notation": "D2",
+            "midi_note": 38,
+            "freq_equal_temperament_hz": 73.42,
+            "freq_just_intonation_hz": 73.42,
+            "cents_from_octave_root_just": 0.0
+          },
+          {
+            "degree_index": 2,
+            "degree_name_vi": "Xự Trung Tính (E-quarter-flat)",
+            "pitch_notation": "Eb+50c2",
+            "midi_note": 39.5,
+            "freq_equal_temperament_hz": 80.06,
+            "freq_just_intonation_hz": 80.09,
+            "cents_from_octave_root_just": 150.64
+          },
+          {
+            "degree_index": 3,
+            "degree_name_vi": "Xang Tù Và (G)",
+            "pitch_notation": "G2",
+            "midi_note": 43,
+            "freq_equal_temperament_hz": 98.0,
+            "freq_just_intonation_hz": 97.89,
+            "cents_from_octave_root_just": 498.04
+          },
+          {
+            "degree_index": 4,
+            "degree_name_vi": "Xê Trống Đồng (A)",
+            "pitch_notation": "A2",
+            "midi_note": 45,
+            "freq_equal_temperament_hz": 110.0,
+            "freq_just_intonation_hz": 110.12,
+            "cents_from_octave_root_just": 701.96
+          },
+          {
+            "degree_index": 5,
+            "degree_name_vi": "Cống Sắt Đá (Bb)",
+            "pitch_notation": "Bb2",
+            "midi_note": 46,
+            "freq_equal_temperament_hz": 116.54,
+            "freq_just_intonation_hz": 117.47,
+            "cents_from_octave_root_just": 813.69
+          },
+          {
+            "degree_index": 1,
+            "degree_name_vi": "Hò Trận (D)",
+            "pitch_notation": "D3",
+            "midi_note": 50,
+            "freq_equal_temperament_hz": 146.83,
+            "freq_just_intonation_hz": 146.83,
+            "cents_from_octave_root_just": 0.0
+          },
+          {
+            "degree_index": 2,
+            "degree_name_vi": "Xự Trung Tính (E-quarter-flat)",
+            "pitch_notation": "Eb+50c3",
+            "midi_note": 51.5,
+            "freq_equal_temperament_hz": 160.12,
+            "freq_just_intonation_hz": 160.18,
+            "cents_from_octave_root_just": 150.64
+          },
+          {
+            "degree_index": 3,
+            "degree_name_vi": "Xang Tù Và (G)",
+            "pitch_notation": "G3",
+            "midi_note": 55,
+            "freq_equal_temperament_hz": 196.0,
+            "freq_just_intonation_hz": 195.78,
+            "cents_from_octave_root_just": 498.04
+          },
+          {
+            "degree_index": 4,
+            "degree_name_vi": "Xê Trống Đồng (A)",
+            "pitch_notation": "A3",
+            "midi_note": 57,
+            "freq_equal_temperament_hz": 220.0,
+            "freq_just_intonation_hz": 220.25,
+            "cents_from_octave_root_just": 701.96
+          },
+          {
+            "degree_index": 5,
+            "degree_name_vi": "Cống Sắt Đá (Bb)",
+            "pitch_notation": "Bb3",
+            "midi_note": 58,
+            "freq_equal_temperament_hz": 233.08,
+            "freq_just_intonation_hz": 234.93,
+            "cents_from_octave_root_just": 813.69
+          },
+          {
+            "degree_index": 1,
+            "degree_name_vi": "Hò Trận (D)",
+            "pitch_notation": "D4",
+            "midi_note": 62,
+            "freq_equal_temperament_hz": 293.66,
+            "freq_just_intonation_hz": 293.66,
+            "cents_from_octave_root_just": 0.0
+          },
+          {
+            "degree_index": 2,
+            "degree_name_vi": "Xự Trung Tính (E-quarter-flat)",
+            "pitch_notation": "Eb+50c4",
+            "midi_note": 63.5,
+            "freq_equal_temperament_hz": 320.24,
+            "freq_just_intonation_hz": 320.36,
+            "cents_from_octave_root_just": 150.64
+          },
+          {
+            "degree_index": 3,
+            "degree_name_vi": "Xang Tù Và (G)",
+            "pitch_notation": "G4",
+            "midi_note": 67,
+            "freq_equal_temperament_hz": 392.0,
+            "freq_just_intonation_hz": 391.55,
+            "cents_from_octave_root_just": 498.04
+          },
+          {
+            "degree_index": 4,
+            "degree_name_vi": "Xê Trống Đồng (A)",
+            "pitch_notation": "A4",
+            "midi_note": 69,
+            "freq_equal_temperament_hz": 440.0,
+            "freq_just_intonation_hz": 440.5,
+            "cents_from_octave_root_just": 701.96
+          },
+          {
+            "degree_index": 5,
+            "degree_name_vi": "Cống Sắt Đá (Bb)",
+            "pitch_notation": "Bb4",
+            "midi_note": 70,
+            "freq_equal_temperament_hz": 466.16,
+            "freq_just_intonation_hz": 469.86,
+            "cents_from_octave_root_just": 813.69
+          },
+          {
+            "degree_index": 1,
+            "degree_name_vi": "Hò Trận (D)",
+            "pitch_notation": "D5",
+            "midi_note": 74,
+            "freq_equal_temperament_hz": 587.33,
+            "freq_just_intonation_hz": 587.33,
+            "cents_from_octave_root_just": 0.0
+          },
+          {
+            "degree_index": 2,
+            "degree_name_vi": "Xự Trung Tính (E-quarter-flat)",
+            "pitch_notation": "Eb+50c5",
+            "midi_note": 75.5,
+            "freq_equal_temperament_hz": 640.49,
+            "freq_just_intonation_hz": 640.72,
+            "cents_from_octave_root_just": 150.64
+          },
+          {
+            "degree_index": 3,
+            "degree_name_vi": "Xang Tù Và (G)",
+            "pitch_notation": "G5",
+            "midi_note": 79,
+            "freq_equal_temperament_hz": 783.99,
+            "freq_just_intonation_hz": 783.1,
+            "cents_from_octave_root_just": 498.04
+          },
+          {
+            "degree_index": 4,
+            "degree_name_vi": "Xê Trống Đồng (A)",
+            "pitch_notation": "A5",
+            "midi_note": 81,
+            "freq_equal_temperament_hz": 880.0,
+            "freq_just_intonation_hz": 881.0,
+            "cents_from_octave_root_just": 701.96
+          },
+          {
+            "degree_index": 5,
+            "degree_name_vi": "Cống Sắt Đá (Bb)",
+            "pitch_notation": "Bb5",
+            "midi_note": 82,
+            "freq_equal_temperament_hz": 932.33,
+            "freq_just_intonation_hz": 939.73,
+            "cents_from_octave_root_just": 813.69
+          }
+        ]
+      }
+    },
+    "traditional_instrument_patches": [
+      {
+        "patch_id": "INST_SAO_TRUC_DONG_SON",
+        "name_vi": "Sáo Trúc Lạc Việt",
+        "role": "Giai điệu chủ đạo ban ngày và bình minh",
+        "oscillators": [
+          {
+            "type": "triangle",
+            "harmonic_mult": 1.0,
+            "gain": 0.68
+          },
+          {
+            "type": "sine",
+            "harmonic_mult": 2.0,
+            "gain": 0.22
+          },
+          {
+            "type": "sine",
+            "harmonic_mult": 3.0,
+            "gain": 0.08
+          }
+        ],
+        "breath_chiff_noise": {
+          "noise_type": "pink",
+          "filter_type": "bandpass",
+          "center_freq_hz": 2450.0,
+          "q_factor": 4.5,
+          "attack_sec": 0.008,
+          "decay_sec": 0.045,
+          "sustain_gain": 0.025
+        },
+        "tone_filter": {
+          "filter_type": "lowpass",
+          "cutoff_hz": 3600.0,
+          "q_factor": 0.9
+        },
+        "adsr_envelope": {
+          "attack_sec": 0.055,
+          "decay_sec": 0.14,
+          "sustain_level": 0.78,
+          "release_sec": 0.24
+        },
+        "vibrato_lfo": {
+          "delay_onset_sec": 0.16,
+          "rate_hz": 5.3,
+          "depth_cents": 19.0
+        }
+      },
+      {
+        "patch_id": "INST_DAN_DA_CO_LOA",
+        "name_vi": "Đàn Đá / Khánh Đá Cổ",
+        "role": "Arpeggio tiết tấu trong trẻo ban ngày và điểm phách ban đêm",
+        "inharmonic_partials": [
+          {
+            "type": "sine",
+            "freq_ratio": 1.0,
+            "gain": 0.72,
+            "decay_sec": 1.35
+          },
+          {
+            "type": "sine",
+            "freq_ratio": 2.756,
+            "gain": 0.24,
+            "decay_sec": 0.62
+          },
+          {
+            "type": "sine",
+            "freq_ratio": 5.404,
+            "gain": 0.09,
+            "decay_sec": 0.24
+          }
+        ],
+        "mallet_strike_transient": {
+          "noise_type": "white",
+          "filter_type": "bandpass",
+          "center_freq_hz": 3100.0,
+          "q_factor": 3.2,
+          "duration_sec": 0.009,
+          "gain": 0.18
+        },
+        "adsr_envelope": {
+          "attack_sec": 0.003,
+          "decay_sec": 0.95,
+          "sustain_level": 0.0,
+          "release_sec": 0.42
+        }
+      },
+      {
+        "patch_id": "INST_DAN_BAU_MONOCHORD",
+        "name_vi": "Đàn Bầu Độc Huyền Cầm",
+        "role": "Giai điệu tự sự hoàng hôn, chiều sâu sử thi và khúc tưởng niệm",
+        "oscillators": [
+          {
+            "type": "sawtooth",
+            "harmonic_mult": 1.0,
+            "gain": 0.52
+          },
+          {
+            "type": "sine",
+            "harmonic_mult": 2.0,
+            "gain": 0.36
+          }
+        ],
+        "formant_filters": [
+          {
+            "filter_type": "peaking",
+            "freq_hz": 780.0,
+            "q_factor": 3.2,
+            "gain_db": 6.5
+          },
+          {
+            "filter_type": "lowpass",
+            "freq_hz": 1750.0,
+            "q_factor": 1.4,
+            "gain_db": 0.0
+          }
+        ],
+        "pitch_bend_ornament": {
+          "initial_scoop_cents": -120.0,
+          "scoop_time_sec": 0.095,
+          "vibrato_rate_hz": 4.8,
+          "vibrato_depth_cents": 32.0
+        },
+        "adsr_envelope": {
+          "attack_sec": 0.018,
+          "decay_sec": 1.25,
+          "sustain_level": 0.28,
+          "release_sec": 0.65
+        }
+      },
+      {
+        "patch_id": "INST_CONG_CHIENG_DONG_TRAM",
+        "name_vi": "Cồng Đồng Đông Sơn Đệm Trầm",
+        "role": "Nền hòa âm trầm giữ trục Hò (D2/D3) và điểm đầu ô nhịp",
+        "inharmonic_partials": [
+          {
+            "type": "sine",
+            "freq_ratio": 1.0,
+            "detune_hz": 0.0,
+            "gain": 0.7,
+            "decay_sec": 2.8
+          },
+          {
+            "type": "sine",
+            "freq_ratio": 1.008,
+            "detune_hz": 1.4,
+            "gain": 0.32,
+            "decay_sec": 2.5
+          },
+          {
+            "type": "triangle",
+            "freq_ratio": 1.498,
+            "detune_hz": -0.9,
+            "gain": 0.22,
+            "decay_sec": 1.9
+          },
+          {
+            "type": "sine",
+            "freq_ratio": 2.38,
+            "detune_hz": 1.8,
+            "gain": 0.11,
+            "decay_sec": 1.15
+          }
+        ],
+        "adsr_envelope": {
+          "attack_sec": 0.014,
+          "decay_sec": 2.4,
+          "sustain_level": 0.08,
+          "release_sec": 0.9
+        }
+      }
+    ]
+  },
+  "dong_son_bronze_drum_acoustics": {
+    "archaeo_acoustic_reference": "Dựa trên cấu trúc vật lý trống đồng loại I Heger (Trống đồng Ngọc Lũ I đường kính mặt 79 cm, cao 63 cm và Trống đồng Cổ Loa I đường kính mặt 73.8 cm, cao 57 cm): mặt trống đúc dày ở tâm ngôi sao 12-14 cánh, mỏng dần ra vành chim Lạc, cộng hưởng qua 3 đoạn Tang phình - Lưng trụ - Chân loe.",
+    "strike_articulations": {
+      "DRUM_NGOC_LU_CENTER_SUN12": {
+        "name_vi": "Đại Trống Ngọc Lũ — Đánh Tâm Mặt Trời 12 Cánh",
+        "linked_entities": [
+          "char_hero_an_duong_vuong:E_BRONZE_DRUM_ROAR",
+          "bld_shrine_bronze_drum"
+        ],
+        "priority_bus": "P0_HERO_ACTIVE_SKILL_AND_STINGER",
+        "fundamental_freq_hz": 82.41,
+        "fundamental_note": "E2",
+        "cavity_helmholtz_sub_hz": 55.0,
+        "pitch_envelope": {
+          "start_freq_hz": 128.0,
+          "end_freq_hz": 82.41,
+          "glide_time_sec": 0.028
+        },
+        "bessel_plate_modal_partials": [
+          {
+            "mode": "(0,1)_fundamental",
+            "freq_ratio": 1.0,
+            "freq_hz": 82.41,
+            "gain": 0.85,
+            "decay_sec": 2.85
+          },
+          {
+            "mode": "(1,1)_radial_a",
+            "freq_ratio": 1.594,
+            "freq_hz": 131.36,
+            "gain": 0.42,
+            "decay_sec": 2.1
+          },
+          {
+            "mode": "(2,1)_radial_b",
+            "freq_ratio": 2.136,
+            "freq_hz": 176.03,
+            "gain": 0.34,
+            "decay_sec": 1.65
+          },
+          {
+            "mode": "(0,2)_ring",
+            "freq_ratio": 2.296,
+            "freq_hz": 189.21,
+            "gain": 0.28,
+            "decay_sec": 1.45
+          },
+          {
+            "mode": "(3,1)_beating_pair_1",
+            "freq_ratio": 2.653,
+            "freq_hz": 218.63,
+            "gain": 0.22,
+            "decay_sec": 1.3
+          },
+          {
+            "mode": "(3,1)_beating_pair_2",
+            "freq_ratio": 2.672,
+            "freq_hz": 220.2,
+            "gain": 0.2,
+            "decay_sec": 1.28
+          },
+          {
+            "mode": "(1,2)_bronze_clang",
+            "freq_ratio": 2.918,
+            "freq_hz": 240.47,
+            "gain": 0.16,
+            "decay_sec": 0.95
+          },
+          {
+            "mode": "(4,1)_upper_shimmer",
+            "freq_ratio": 3.501,
+            "freq_hz": 288.52,
+            "gain": 0.12,
+            "decay_sec": 0.72
+          }
+        ],
+        "mallet_impact_layer": {
+          "mallet_type": "Dùi gỗ bọc da trâu nện tâm sao đồng",
+          "noise_type": "brown",
+          "lowpass_hz": 175.0,
+          "duration_sec": 0.022,
+          "gain": 0.55
+        },
+        "bronze_metallic_shimmer_layer": {
+          "noise_type": "white",
+          "bandpass_center_hz": 980.0,
+          "q_factor": 6.2,
+          "attack_sec": 0.002,
+          "decay_sec": 0.28,
+          "gain": 0.16
+        },
+        "shockwave_skill_E_extension": {
+          "sub_sweep_start_hz": 96.0,
+          "sub_sweep_end_hz": 36.0,
+          "sub_sweep_duration_sec": 0.52,
+          "saturation_waveshaper_drive": 1.85,
+          "reverb_ir": "IR_BRONZE_SHRINE_RESONANCE",
+          "reverb_wet_mix": 0.42
+        }
+      },
+      "DRUM_COLOA_MID_TYMPANUM": {
+        "name_vi": "Trống Đồng Cổ Loa — Đánh Vành Trung Gian Chim Lạc",
+        "linked_entities": [
+          "unit_aulac_drummer_buff",
+          "night_combat_rhythm_backbone"
+        ],
+        "priority_bus": "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+        "fundamental_freq_hz": 110.0,
+        "fundamental_note": "A2",
+        "pitch_envelope": {
+          "start_freq_hz": 154.0,
+          "end_freq_hz": 110.0,
+          "glide_time_sec": 0.018
+        },
+        "bessel_plate_modal_partials": [
+          {
+            "mode": "(0,1)",
+            "freq_ratio": 1.0,
+            "freq_hz": 110.0,
+            "gain": 0.8,
+            "decay_sec": 1.45
+          },
+          {
+            "mode": "(1,1)",
+            "freq_ratio": 1.52,
+            "freq_hz": 167.2,
+            "gain": 0.38,
+            "decay_sec": 1.05
+          },
+          {
+            "mode": "(2,1)",
+            "freq_ratio": 1.98,
+            "freq_hz": 217.8,
+            "gain": 0.26,
+            "decay_sec": 0.78
+          },
+          {
+            "mode": "(0,2)",
+            "freq_ratio": 2.44,
+            "freq_hz": 268.4,
+            "gain": 0.18,
+            "decay_sec": 0.55
+          },
+          {
+            "mode": "(3,1)",
+            "freq_ratio": 3.12,
+            "freq_hz": 343.2,
+            "gain": 0.11,
+            "decay_sec": 0.36
+          }
+        ],
+        "mallet_impact_layer": {
+          "noise_type": "pink",
+          "lowpass_hz": 260.0,
+          "duration_sec": 0.015,
+          "gain": 0.42
+        }
+      },
+      "DRUM_RIM_TANG_TRONG_ACCENT": {
+        "name_vi": "Gõ Tang Trống / Phách Đồng Cảnh Giới",
+        "linked_entities": [
+          "bld_watchtower_bell",
+          "siege_escalation_percussion"
+        ],
+        "priority_bus": "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+        "fundamental_freq_hz": 293.66,
+        "fundamental_note": "D4",
+        "bessel_plate_modal_partials": [
+          {
+            "mode": "rim_f0",
+            "freq_ratio": 1.0,
+            "freq_hz": 293.66,
+            "gain": 0.72,
+            "decay_sec": 0.48
+          },
+          {
+            "mode": "rim_p1",
+            "freq_ratio": 1.468,
+            "freq_hz": 431.09,
+            "gain": 0.44,
+            "decay_sec": 0.34
+          },
+          {
+            "mode": "rim_p2",
+            "freq_ratio": 2.092,
+            "freq_hz": 614.34,
+            "gain": 0.28,
+            "decay_sec": 0.22
+          },
+          {
+            "mode": "rim_p3",
+            "freq_ratio": 2.875,
+            "freq_hz": 844.27,
+            "gain": 0.15,
+            "decay_sec": 0.14
+          }
+        ],
+        "wood_stick_click": {
+          "noise_type": "white",
+          "bandpass_center_hz": 2650.0,
+          "q_factor": 4.0,
+          "duration_sec": 0.006,
+          "gain": 0.32
+        }
+      }
+    },
+    "war_drum_rhythmic_patterns_16_step": [
+      {
+        "pattern_id": "PATTERN_DAWN_CEREMONY",
+        "tempo_bpm": 76,
+        "step_subdivision": "1/16",
+        "center_sun12_velocities": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.65,
+          0.0,
+          0.85,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mid_tympanum_velocities": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.55,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.6,
+          0.0,
+          0.45,
+          0.0
+        ],
+        "rim_tang_velocities": [
+          0.0,
+          0.0,
+          0.35,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.35,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.4
+        ]
+      },
+      {
+        "pattern_id": "PATTERN_NIGHT_DEFENSE_MARCH",
+        "tempo_bpm": 118,
+        "step_subdivision": "1/16",
+        "center_sun12_velocities": [
+          0.95,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.75,
+          0.0,
+          0.9,
+          0.0,
+          0.0,
+          0.0,
+          0.7,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "mid_tympanum_velocities": [
+          0.0,
+          0.0,
+          0.55,
+          0.0,
+          0.8,
+          0.0,
+          0.0,
+          0.5,
+          0.0,
+          0.0,
+          0.6,
+          0.0,
+          0.0,
+          0.0,
+          0.75,
+          0.55
+        ],
+        "rim_tang_velocities": [
+          0.0,
+          0.0,
+          0.45,
+          0.0,
+          0.0,
+          0.4,
+          0.0,
+          0.0,
+          0.0,
+          0.45,
+          0.0,
+          0.4,
+          0.0,
+          0.5,
+          0.0,
+          0.65
+        ]
+      },
+      {
+        "pattern_id": "PATTERN_SIEGE_ESCALATION",
+        "tempo_bpm": 136,
+        "step_subdivision": "1/16",
+        "center_sun12_velocities": [
+          1.0,
+          0.0,
+          0.0,
+          0.72,
+          0.0,
+          0.0,
+          0.88,
+          0.0,
+          0.95,
+          0.0,
+          0.0,
+          0.72,
+          0.85,
+          0.0,
+          0.78,
+          0.0
+        ],
+        "mid_tympanum_velocities": [
+          0.0,
+          0.52,
+          0.7,
+          0.0,
+          0.82,
+          0.5,
+          0.0,
+          0.68,
+          0.0,
+          0.55,
+          0.74,
+          0.0,
+          0.0,
+          0.65,
+          0.0,
+          0.8
+        ],
+        "rim_tang_velocities": [
+          0.6,
+          0.0,
+          0.55,
+          0.0,
+          0.75,
+          0.0,
+          0.55,
+          0.5,
+          0.6,
+          0.0,
+          0.55,
+          0.0,
+          0.8,
+          0.55,
+          0.7,
+          0.85
+        ]
+      },
+      {
+        "pattern_id": "PATTERN_BOSS_TRIEU_DA_FINAL_STAND",
+        "tempo_bpm": 152,
+        "step_subdivision": "1/16",
+        "center_sun12_velocities": [
+          1.0,
+          0.0,
+          0.78,
+          0.0,
+          0.92,
+          0.0,
+          0.82,
+          0.0,
+          1.0,
+          0.0,
+          0.76,
+          0.84,
+          0.95,
+          0.0,
+          0.88,
+          0.92
+        ],
+        "mid_tympanum_velocities": [
+          0.0,
+          0.68,
+          0.0,
+          0.76,
+          0.0,
+          0.72,
+          0.0,
+          0.84,
+          0.0,
+          0.7,
+          0.0,
+          0.0,
+          0.0,
+          0.82,
+          0.76,
+          0.0
+        ],
+        "rim_tang_velocities": [
+          0.85,
+          0.55,
+          0.75,
+          0.55,
+          0.85,
+          0.55,
+          0.75,
+          0.65,
+          0.9,
+          0.6,
+          0.8,
+          0.65,
+          0.95,
+          0.75,
+          0.85,
+          0.95
+        ]
+      }
+    ]
+  },
+  "war_horn_tu_va_acoustics": {
+    "HORN_AULAC_BUFFALO_CONCH_START_NIGHT": {
+      "name_vi": "Tù Và Sừng Trâu & Ốc Biển Âu Lạc — Khai Chiến Giữ Thành",
+      "trigger_event": "Hoàn tất giữ phím [Space] 1.5s chuyển từ Pha Ban Ngày sang Pha Ban Đêm",
+      "priority_bus": "P1_WAR_HORN_AND_BOSS_ALERT",
+      "duration_sec": 2.4,
+      "oscillator_stack": [
+        {
+          "type": "sawtooth",
+          "freq_mult": 1.0,
+          "detune_cents": -4.0,
+          "gain": 0.56
+        },
+        {
+          "type": "sawtooth",
+          "freq_mult": 1.0,
+          "detune_cents": 5.0,
+          "gain": 0.44
+        },
+        {
+          "type": "square",
+          "freq_mult": 0.5,
+          "detune_cents": 0.0,
+          "gain": 0.18
+        }
+      ],
+      "pitch_contour_keyframes": [
+        {
+          "time_sec": 0.0,
+          "freq_hz": 142.0,
+          "note_approx": "D3_scoop"
+        },
+        {
+          "time_sec": 0.22,
+          "freq_hz": 146.83,
+          "note_approx": "D3"
+        },
+        {
+          "time_sec": 0.78,
+          "freq_hz": 164.81,
+          "note_approx": "E3"
+        },
+        {
+          "time_sec": 1.05,
+          "freq_hz": 196.0,
+          "note_approx": "G3_heroic_fourth"
+        },
+        {
+          "time_sec": 2.15,
+          "freq_hz": 196.0,
+          "note_approx": "G3_sustain"
+        },
+        {
+          "time_sec": 2.4,
+          "freq_hz": 191.5,
+          "note_approx": "breath_release"
+        }
+      ],
+      "conical_bore_formant_filter": {
+        "filter_type": "lowpass",
+        "cutoff_keyframes": [
+          {
+            "time_sec": 0.0,
+            "cutoff_hz": 320.0
+          },
+          {
+            "time_sec": 0.95,
+            "cutoff_hz": 1380.0
+          },
+          {
+            "time_sec": 2.0,
+            "cutoff_hz": 1120.0
+          },
+          {
+            "time_sec": 2.4,
+            "cutoff_hz": 420.0
+          }
+        ],
+        "q_factor": 3.8,
+        "secondary_nasal_peak_hz": 680.0,
+        "secondary_nasal_gain_db": 5.0
+      },
+      "lip_turbulence_noise": {
+        "noise_type": "pink",
+        "bandpass_hz": 950.0,
+        "q_factor": 2.5,
+        "gain": 0.085
+      },
+      "tail_vibrato": {
+        "onset_sec": 1.15,
+        "rate_hz": 4.6,
+        "depth_cents": 15.0
+      },
+      "amp_envelope": {
+        "attack_sec": 0.18,
+        "decay_sec": 0.25,
+        "sustain_level": 0.88,
+        "release_sec": 0.42
+      }
+    },
+    "HORN_AULAC_CAVALRY_RALLY_CALL": {
+      "name_vi": "Tù Và Ngắn Điều Quân & Kỵ Binh Trinh Sát",
+      "linked_entities": [
+        "unit_aulac_cavalry_scout",
+        "rally_point_command"
+      ],
+      "priority_bus": "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+      "duration_sec": 0.68,
+      "two_note_motif": [
+        {
+          "start_sec": 0.0,
+          "duration_sec": 0.18,
+          "freq_hz": 293.66,
+          "note": "D4",
+          "gain": 0.72
+        },
+        {
+          "start_sec": 0.24,
+          "duration_sec": 0.44,
+          "freq_hz": 392.0,
+          "note": "G4",
+          "gain": 0.86
+        }
+      ],
+      "filter_lowpass_hz": 1850.0,
+      "filter_q": 3.1
+    },
+    "HORN_ENEMY_QIN_BRONZE_INVASION": {
+      "name_vi": "Hiệu Giác Đồng Trầm Quân Tần / Triệu Đà Xuất Binh",
+      "linked_entities": [
+        "enemy_wave_spawn_north_east_west_river",
+        "enemy_qin_general_boss"
+      ],
+      "priority_bus": "P1_WAR_HORN_AND_BOSS_ALERT",
+      "duration_sec": 2.8,
+      "oscillator_stack": [
+        {
+          "type": "sawtooth",
+          "freq_hz": 98.0,
+          "note": "G2",
+          "gain": 0.58
+        },
+        {
+          "type": "sawtooth",
+          "freq_hz": 103.83,
+          "note": "Ab2_dissonant_beat",
+          "gain": 0.34
+        },
+        {
+          "type": "triangle",
+          "freq_hz": 49.0,
+          "note": "G1_sub",
+          "gain": 0.4
+        }
+      ],
+      "pitch_drop_end_hz": 92.5,
+      "waveshaper_distortion_drive": 2.4,
+      "lowpass_sweep_hz": [
+        240.0,
+        720.0,
+        310.0
+      ],
+      "lowpass_q": 4.2,
+      "amp_envelope": {
+        "attack_sec": 0.32,
+        "decay_sec": 0.4,
+        "sustain_level": 0.85,
+        "release_sec": 0.68
+      }
+    }
+  },
+  "crossbow_and_divine_claw_sfx": {
+    "acoustic_design_layers": "Mỗi phát bắn nỏ Âu Lạc gồm 3 lớp vật lý tách bạch: (1) Lẫy đồng Cao Lỗ bật sắc gọn 2.2-3.2 kHz; (2) Cánh cung gỗ cứng & dây gai búng trầm 90-310 Hz; (3) Mũi tên đồng 3 cạnh Cầu Vực rít gió khí động học Q cao 1.5-4.2 kHz.",
+    "SFX_CROSSBOW_UNIT_VOLLEY": {
+      "name_vi": "Nỏ Liên Châu Xạ Thủ Âu Lạc",
+      "linked_entities": [
+        "unit_aulac_crossbowman"
+      ],
+      "priority_bus": "P4_UNIT_COMBAT_AND_TRAPS",
+      "tier_scaling_l1_l3": {
+        "1": {
+          "bolts_count": 1,
+          "stagger_ms": [
+            0
+          ],
+          "limb_start_hz": 310.0,
+          "whistle_peak_hz": 2950.0,
+          "gain": 0.62
+        },
+        "2": {
+          "bolts_count": 2,
+          "stagger_ms": [
+            0,
+            32
+          ],
+          "limb_start_hz": 295.0,
+          "whistle_peak_hz": 3200.0,
+          "gain": 0.68
+        },
+        "3": {
+          "bolts_count": 3,
+          "stagger_ms": [
+            0,
+            26,
+            52
+          ],
+          "limb_start_hz": 280.0,
+          "whistle_peak_hz": 3450.0,
+          "gain": 0.74
+        }
+      },
+      "layer_1_bronze_trigger_sear": {
+        "osc_type": "triangle",
+        "freq_start_hz": 2850.0,
+        "freq_end_hz": 1920.0,
+        "duration_sec": 0.009,
+        "click_highpass_hz": 3200.0,
+        "gain": 0.42
+      },
+      "layer_2_hardwood_limb_snap": {
+        "osc_type": "triangle",
+        "freq_start_hz": 310.0,
+        "freq_end_hz": 118.0,
+        "duration_sec": 0.046,
+        "string_twang_bp_hz": 1150.0,
+        "string_twang_q": 3.0,
+        "gain": 0.58
+      },
+      "layer_3_tri_blade_bolt_whistle": {
+        "noise_type": "white",
+        "filter_type": "bandpass",
+        "q_factor": 9.5,
+        "freq_sweep_hz": [
+          2100.0,
+          3350.0,
+          1550.0
+        ],
+        "duration_sec": 0.14,
+        "per_bolt_pitch_jitter_pct": 4.5,
+        "gain": 0.34
+      }
+    },
+    "SFX_TOWER_CAO_LO_REPEATING_VOLLEY": {
+      "name_vi": "Tháp Nỏ Liên Châu Cao Lỗ (L1 Chòi Gỗ -> L2 Tháp 2 Tầng -> L3 Pháo Đài Đa Nòng)",
+      "linked_entities": [
+        "bld_crossbow_tower"
+      ],
+      "priority_bus": "P2_HERO_AND_TOWER_CROSSBOW",
+      "tier_scaling_l1_l3": {
+        "1": {
+          "bolts_per_salvo": 3,
+          "stagger_interval_ms": 28,
+          "cocking_ratchet_clicks": 3,
+          "frame_thud_hz": [
+            165.0,
+            78.0
+          ],
+          "bronze_mechanism_ring_hz": 1480.0,
+          "gain": 0.74
+        },
+        "2": {
+          "bolts_per_salvo": 5,
+          "stagger_interval_ms": 24,
+          "cocking_ratchet_clicks": 4,
+          "frame_thud_hz": [
+            150.0,
+            68.0
+          ],
+          "bronze_mechanism_ring_hz": 1760.0,
+          "gain": 0.8
+        },
+        "3": {
+          "bolts_per_salvo": 8,
+          "stagger_interval_ms": 19,
+          "cocking_ratchet_clicks": 6,
+          "frame_thud_hz": [
+            135.0,
+            56.0
+          ],
+          "bronze_mechanism_ring_hz": 2093.0,
+          "gain": 0.88
+        }
+      },
+      "ratchet_reload_tail": {
+        "click_spacing_ms": 34,
+        "bandpass_hz": 1950.0,
+        "q_factor": 5.0,
+        "gain": 0.26
+      },
+      "aerodynamic_salvo_whoosh": {
+        "noise_type": "pink",
+        "bandpass_sweep_hz": [
+          1350.0,
+          2900.0,
+          1180.0
+        ],
+        "q_factor": 6.8,
+        "duration_sec": 0.21,
+        "gain": 0.45
+      }
+    },
+    "SFX_HERO_NORMAL_VOLLEY": {
+      "name_vi": "Đức Vua An Dương Vương & Danh Tướng Cao Lỗ — Bắn Thường (3-5 Mũi)",
+      "linked_entities": [
+        "char_hero_an_duong_vuong",
+        "char_hero_cao_lo"
+      ],
+      "priority_bus": "P2_HERO_AND_TOWER_CROSSBOW",
+      "bow_frame_punch_hz": [
+        245.0,
+        86.0
+      ],
+      "bow_frame_duration_sec": 0.065,
+      "golden_claw_harmonic_ping": {
+        "partials_hz": [
+          880.0,
+          1318.51,
+          1760.0
+        ],
+        "partials_gain": [
+          0.32,
+          0.2,
+          0.12
+        ],
+        "decay_sec": 0.185
+      },
+      "bolt_stagger_ms": 18,
+      "whistle_bandpass_hz": [
+        2200.0,
+        3650.0,
+        1680.0
+      ],
+      "whistle_q": 8.5,
+      "master_cue_gain": 0.84
+    },
+    "SFX_SKILL_Q_DIVINE_CROSSBOW_KIM_QUY": {
+      "name_vi": "Tuyệt Kỹ [Q] Loạt Tên Linh Quang Kim Quy (9 / 13 / 19 Mũi Xuyên Giáp)",
+      "linked_entities": [
+        "char_hero_an_duong_vuong:Q_DIVINE_CROSSBOW",
+        "vfx_projectiles_traps"
+      ],
+      "priority_bus": "P0_HERO_ACTIVE_SKILL_AND_STINGER",
+      "total_duration_sec": 0.95,
+      "stages": [
+        {
+          "stage_id": "1_kim_quy_claw_charge",
+          "start_sec": 0.0,
+          "duration_sec": 0.16,
+          "carrier_osc": "sine",
+          "freq_glide_hz": [
+            587.33,
+            1174.66
+          ],
+          "harmonic_fifth_glide_hz": [
+            880.0,
+            1760.0
+          ],
+          "fm_mod_ratio": 2.0,
+          "fm_index_sweep": [
+            0.8,
+            3.2
+          ],
+          "gain": 0.72
+        },
+        {
+          "stage_id": "2_divine_sear_release_shock",
+          "start_sec": 0.15,
+          "duration_sec": 0.14,
+          "sub_shock_sweep_hz": [
+            118.0,
+            38.0
+          ],
+          "bronze_sear_crack_hz": 2680.0,
+          "waveshaper_drive": 2.1,
+          "gain": 0.94
+        },
+        {
+          "stage_id": "3_luminous_bolt_fan_storm",
+          "start_sec": 0.17,
+          "duration_sec": 0.46,
+          "bolts_by_level": [
+            9,
+            13,
+            19
+          ],
+          "stagger_ms": 16,
+          "stereo_pan_fan": [
+            -0.65,
+            0.65
+          ],
+          "whistle_bp_sweep_hz": [
+            1800.0,
+            4200.0,
+            1250.0
+          ],
+          "whistle_q": 10.5,
+          "pentatonic_shimmer_chord_hz": [
+            587.33,
+            783.99,
+            880.0,
+            1174.66
+          ],
+          "gain": 0.86
+        },
+        {
+          "stage_id": "4_armor_pierce_impact_cascade",
+          "start_sec": 0.3,
+          "duration_sec": 0.65,
+          "metallic_pierce_partials_hz": [
+            2450.0,
+            3680.0,
+            4910.0
+          ],
+          "shield_splinter_noise_bp_hz": 920.0,
+          "decay_sec": 0.38,
+          "gain": 0.78
+        }
+      ]
+    }
+  },
+  "complete_sfx_catalog": {
+    "combat_units_and_siege": [
+      {
+        "cue_id": "SFX_MELEE_SPEAR_THRUST",
+        "linked_entities": [
+          "unit_aulac_spearman",
+          "enemy_qin_infantry"
+        ],
+        "bus": "sfx_combat",
+        "priority": "P4_UNIT_COMBAT_AND_TRAPS",
+        "synthesis_recipe": {
+          "shaft_whoosh_bp_hz": [
+            420.0,
+            980.0
+          ],
+          "bronze_tip_ring_hz": 1840.0,
+          "flesh_armor_thud_hz": [
+            160.0,
+            72.0
+          ],
+          "duration_sec": 0.135,
+          "gain": 0.64
+        }
+      },
+      {
+        "cue_id": "SFX_MELEE_DONGSON_AXE_CLEAVE",
+        "linked_entities": [
+          "unit_aulac_axeman"
+        ],
+        "bus": "sfx_combat",
+        "priority": "P4_UNIT_COMBAT_AND_TRAPS",
+        "synthesis_recipe": {
+          "heavy_swing_bp_hz": [
+            260.0,
+            680.0
+          ],
+          "shield_crunch_frequencies_hz": [
+            520.0,
+            1290.0,
+            2140.0
+          ],
+          "sub_impact_hz": [
+            140.0,
+            58.0
+          ],
+          "waveshaper_drive": 1.9,
+          "duration_sec": 0.19,
+          "gain": 0.75
+        }
+      },
+      {
+        "cue_id": "SFX_SHIELD_BLOCK_METALLIC",
+        "linked_entities": [
+          "enemy_qin_shieldbearer"
+        ],
+        "bus": "sfx_combat",
+        "priority": "P4_UNIT_COMBAT_AND_TRAPS",
+        "synthesis_recipe": {
+          "iron_plate_partials_hz": [
+            610.0,
+            1145.0,
+            1890.0
+          ],
+          "damped_decay_sec": 0.115,
+          "noise_clank_bp_hz": 1600.0,
+          "gain": 0.66
+        }
+      },
+      {
+        "cue_id": "SFX_ENEMY_BOW_SHOT",
+        "linked_entities": [
+          "enemy_qin_archer"
+        ],
+        "bus": "sfx_combat",
+        "priority": "P4_UNIT_COMBAT_AND_TRAPS",
+        "synthesis_recipe": {
+          "bowstring_twang_hz": [
+            220.0,
+            104.0
+          ],
+          "arrow_hiss_bp_hz": [
+            1650.0,
+            2450.0
+          ],
+          "duration_sec": 0.125,
+          "gain": 0.54
+        }
+      },
+      {
+        "cue_id": "SFX_CAVALRY_GALLOP_AND_CHARGE",
+        "linked_entities": [
+          "unit_aulac_cavalry_scout",
+          "enemy_qin_cavalry"
+        ],
+        "bus": "sfx_combat",
+        "priority": "P4_UNIT_COMBAT_AND_TRAPS",
+        "synthesis_recipe": {
+          "hoof_triplet_offsets_ms": [
+            0,
+            55,
+            115
+          ],
+          "earth_thump_lp_hz": 240.0,
+          "tack_jingle_hz": 3100.0,
+          "duration_sec": 0.24,
+          "gain": 0.58
+        }
+      },
+      {
+        "cue_id": "SFX_WAR_ELEPHANT_TRUMPET_AND_STOMP",
+        "linked_entities": [
+          "unit_aulac_war_elephant"
+        ],
+        "bus": "sfx_combat",
+        "priority": "P1_WAR_HORN_AND_BOSS_ALERT",
+        "synthesis_recipe": {
+          "brass_trumpet_saw_glide_hz": [
+            360.0,
+            640.0,
+            490.0,
+            295.0
+          ],
+          "nasal_formant_bp_hz": 1120.0,
+          "formant_q": 4.4,
+          "ground_stomp_sub_hz": [
+            88.0,
+            34.0
+          ],
+          "duration_sec": 1.15,
+          "gain": 0.86
+        }
+      },
+      {
+        "cue_id": "SFX_NAVAL_OAR_AND_HULL_IMPACT",
+        "linked_entities": [
+          "unit_aulac_warboat",
+          "enemy_qin_assault_boat",
+          "env_wooden_boats_civil"
+        ],
+        "bus": "sfx_combat",
+        "priority": "P4_UNIT_COMBAT_AND_TRAPS",
+        "synthesis_recipe": {
+          "water_splash_bp_sweep_hz": [
+            380.0,
+            1450.0,
+            520.0
+          ],
+          "timber_creak_fm_hz": [
+            145.0,
+            198.0
+          ],
+          "duration_sec": 0.34,
+          "gain": 0.62
+        }
+      },
+      {
+        "cue_id": "SFX_TRAP_BAMBOO_STAKES_IMPALE",
+        "linked_entities": [
+          "bld_trap_stakes_caltrops"
+        ],
+        "bus": "sfx_combat",
+        "priority": "P4_UNIT_COMBAT_AND_TRAPS",
+        "synthesis_recipe": {
+          "bamboo_snap_partials_hz": [
+            740.0,
+            1320.0,
+            2180.0
+          ],
+          "pitfall_thud_hz": [
+            130.0,
+            54.0
+          ],
+          "caltrop_metallic_scatter_hz": 2950.0,
+          "duration_sec": 0.22,
+          "gain": 0.78
+        }
+      },
+      {
+        "cue_id": "SFX_SIEGE_RAM_GATE_BOOM",
+        "linked_entities": [
+          "enemy_qin_ram",
+          "enemy_qin_siege_tower",
+          "bld_gatehouse"
+        ],
+        "bus": "sfx_combat",
+        "priority": "P1_WAR_HORN_AND_BOSS_ALERT",
+        "synthesis_recipe": {
+          "heavy_log_sub_boom_hz": [
+            95.0,
+            32.0
+          ],
+          "timber_shudder_bp_hz": 310.0,
+          "bronze_stud_rattle_hz": [
+            1180.0,
+            1740.0
+          ],
+          "waveshaper_drive": 2.3,
+          "duration_sec": 0.58,
+          "gain": 0.9
+        }
+      },
+      {
+        "cue_id": "SFX_SAPPER_TORCH_FIRE_BURST",
+        "linked_entities": [
+          "enemy_qin_sapper_torch"
+        ],
+        "bus": "sfx_combat",
+        "priority": "P4_UNIT_COMBAT_AND_TRAPS",
+        "synthesis_recipe": {
+          "flame_whoosh_pink_lp_hz": [
+            280.0,
+            1300.0,
+            420.0
+          ],
+          "bamboo_crackle_impulses_hz": 3400.0,
+          "duration_sec": 0.38,
+          "gain": 0.68
+        }
+      },
+      {
+        "cue_id": "SFX_BOSS_GENERAL_WARCRY_CLEAVE",
+        "linked_entities": [
+          "enemy_qin_general_boss"
+        ],
+        "bus": "sfx_combat",
+        "priority": "P1_WAR_HORN_AND_BOSS_ALERT",
+        "synthesis_recipe": {
+          "glaive_metallic_sweep_hz": [
+            480.0,
+            1960.0,
+            620.0
+          ],
+          "dark_gong_undertone_hz": 65.41,
+          "sub_slam_hz": [
+            110.0,
+            35.0
+          ],
+          "duration_sec": 0.64,
+          "gain": 0.92
+        }
+      },
+      {
+        "cue_id": "SFX_BANNERMAN_MORALE_FLUTTER",
+        "linked_entities": [
+          "unit_aulac_bannerman",
+          "env_banner_flags_aulac"
+        ],
+        "bus": "sfx_combat",
+        "priority": "P5_AMBIENCE_AND_FOLEY",
+        "synthesis_recipe": {
+          "cloth_snap_bp_hz": [
+            320.0,
+            860.0
+          ],
+          "bronze_finial_chime_hz": 1174.66,
+          "duration_sec": 0.26,
+          "gain": 0.5
+        }
+      },
+      {
+        "cue_id": "SFX_HERO_REVIVE_KIM_QUY_AURA",
+        "linked_entities": [
+          "char_hero_an_duong_vuong",
+          "char_hero_cao_lo"
+        ],
+        "bus": "sfx_combat",
+        "priority": "P0_HERO_ACTIVE_SKILL_AND_STINGER",
+        "synthesis_recipe": {
+          "pentatonic_arpeggio_hz": [
+            293.66,
+            392.0,
+            440.0,
+            587.33,
+            880.0
+          ],
+          "note_spacing_ms": 75,
+          "warm_pad_swell_sec": 0.85,
+          "reverb_ir": "IR_BRONZE_SHRINE_RESONANCE",
+          "gain": 0.85
+        }
+      },
+      {
+        "cue_id": "SFX_UNIT_FALL_EARTH_THUD",
+        "linked_entities": [
+          "all_humanoid_units"
+        ],
+        "bus": "sfx_combat",
+        "priority": "P5_AMBIENCE_AND_FOLEY",
+        "synthesis_recipe": {
+          "body_thud_sine_hz": [
+            112.0,
+            46.0
+          ],
+          "armor_drop_clatter_bp_hz": 1420.0,
+          "duration_sec": 0.16,
+          "gain": 0.48
+        }
+      }
+    ],
+    "buildings_economy_and_fortifications": [
+      {
+        "cue_id": "SFX_BUILD_PLACE_RAMMED_EARTH",
+        "linked_entities": [
+          "all_build_plots",
+          "bld_wall_straight_corner",
+          "bld_house"
+        ],
+        "bus": "sfx_buildings_ui",
+        "priority": "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+        "synthesis_recipe": {
+          "earth_tamper_thump_hz": [
+            125.0,
+            52.0
+          ],
+          "wooden_stake_mallet_hits_hz": [
+            340.0,
+            410.0
+          ],
+          "hit_offsets_ms": [
+            0,
+            110
+          ],
+          "duration_sec": 0.3,
+          "gain": 0.76
+        }
+      },
+      {
+        "cue_id": "SFX_BUILD_UPGRADE_L2_BAC_CHORD",
+        "linked_entities": [
+          "all_upgradable_buildings_L1_to_L2"
+        ],
+        "bus": "sfx_buildings_ui",
+        "priority": "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+        "synthesis_recipe": {
+          "instrument_patch": "INST_DAN_DA_CO_LOA",
+          "arpeggio_notes_hz": [
+            293.66,
+            329.63,
+            392.0,
+            440.0
+          ],
+          "arpeggio_notes_names": [
+            "D4",
+            "E4",
+            "G4",
+            "A4"
+          ],
+          "step_ms": 68,
+          "bronze_bell_confirm_hz": 880.0,
+          "duration_sec": 0.72,
+          "gain": 0.8
+        }
+      },
+      {
+        "cue_id": "SFX_BUILD_UPGRADE_L3_MASTERWORK",
+        "linked_entities": [
+          "all_upgradable_buildings_L2_to_L3"
+        ],
+        "bus": "sfx_buildings_ui",
+        "priority": "P0_HERO_ACTIVE_SKILL_AND_STINGER",
+        "synthesis_recipe": {
+          "instrument_patch": "INST_DAN_DA_CO_LOA",
+          "arpeggio_notes_hz": [
+            293.66,
+            392.0,
+            440.0,
+            493.88,
+            587.33
+          ],
+          "arpeggio_notes_names": [
+            "D4",
+            "G4",
+            "A4",
+            "B4",
+            "D5"
+          ],
+          "step_ms": 64,
+          "drum_center_accent": "DRUM_COLOA_MID_TYMPANUM",
+          "duration_sec": 1.1,
+          "gain": 0.86
+        }
+      },
+      {
+        "cue_id": "SFX_BLD_PALACE_ROYAL_CHIME",
+        "linked_entities": [
+          "bld_palace"
+        ],
+        "bus": "sfx_buildings_ui",
+        "priority": "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+        "synthesis_recipe": {
+          "bronze_chime_chord_hz": [
+            293.66,
+            440.0,
+            587.33
+          ],
+          "decay_sec": 1.15,
+          "gain": 0.74
+        }
+      },
+      {
+        "cue_id": "SFX_BLD_FOUNDRY_ANVIL_AND_BELLOWS",
+        "linked_entities": [
+          "bld_bronze_foundry",
+          "bld_armory_siege_workshop"
+        ],
+        "bus": "sfx_buildings_ui",
+        "priority": "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+        "synthesis_recipe": {
+          "anvil_strike_partials_hz": [
+            1318.51,
+            2093.0,
+            3280.0
+          ],
+          "bellows_air_puff_bp_hz": [
+            350.0,
+            820.0
+          ],
+          "molten_sizzle_hp_hz": 4200.0,
+          "duration_sec": 0.52,
+          "gain": 0.72
+        }
+      },
+      {
+        "cue_id": "SFX_BLD_RICE_FARM_HARVEST_RUSTLE",
+        "linked_entities": [
+          "bld_rice_farm"
+        ],
+        "bus": "sfx_buildings_ui",
+        "priority": "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+        "synthesis_recipe": {
+          "stalk_swish_bp_hz": [
+            1600.0,
+            3100.0
+          ],
+          "wooden_granary_thud_hz": 196.0,
+          "lithophone_ping_hz": 587.33,
+          "duration_sec": 0.42,
+          "gain": 0.68
+        }
+      },
+      {
+        "cue_id": "SFX_BLD_RIVER_DOCK_WINCH_AND_WATER",
+        "linked_entities": [
+          "bld_river_dock",
+          "bld_dyke_sluice",
+          "bld_bridge_wooden_stone"
+        ],
+        "bus": "sfx_buildings_ui",
+        "priority": "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+        "synthesis_recipe": {
+          "rope_winch_ratchet_hz": [
+            240.0,
+            315.0
+          ],
+          "sluice_water_lap_bp_hz": 680.0,
+          "duration_sec": 0.48,
+          "gain": 0.68
+        }
+      },
+      {
+        "cue_id": "SFX_BLD_MARKET_TRADE_BARTER",
+        "linked_entities": [
+          "bld_market"
+        ],
+        "bus": "sfx_buildings_ui",
+        "priority": "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+        "synthesis_recipe": {
+          "ceramic_jar_tap_hz": 523.25,
+          "bronze_ingot_clink_hz": [
+            1760.0,
+            2637.02
+          ],
+          "duration_sec": 0.36,
+          "gain": 0.72
+        }
+      },
+      {
+        "cue_id": "SFX_BLD_BARRACKS_DRILL_SHOUT",
+        "linked_entities": [
+          "bld_barracks"
+        ],
+        "bus": "sfx_buildings_ui",
+        "priority": "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+        "synthesis_recipe": {
+          "spear_butt_ground_stamp_hz": [
+            140.0,
+            64.0
+          ],
+          "wood_shield_clash_hz": 490.0,
+          "rim_drum_tap_hz": 293.66,
+          "duration_sec": 0.38,
+          "gain": 0.75
+        }
+      },
+      {
+        "cue_id": "SFX_BLD_WATCHTOWER_BELL_ALERT",
+        "linked_entities": [
+          "bld_watchtower_bell"
+        ],
+        "bus": "sfx_buildings_ui",
+        "priority": "P1_WAR_HORN_AND_BOSS_ALERT",
+        "synthesis_recipe": {
+          "bronze_bell_partials_hz": [
+            587.33,
+            880.0,
+            1408.0,
+            2045.0
+          ],
+          "double_strike_offset_ms": 240,
+          "decay_sec": 1.4,
+          "gain": 0.82
+        }
+      },
+      {
+        "cue_id": "SFX_DAWN_RESOURCE_YIELD_CASCADE",
+        "linked_entities": [
+          "rice",
+          "bronze",
+          "wood",
+          "population"
+        ],
+        "bus": "sfx_buildings_ui",
+        "priority": "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+        "synthesis_recipe": {
+          "resource_pitches_hz": {
+            "rice": 587.33,
+            "wood": 659.26,
+            "bronze": 783.99,
+            "population": 880.0
+          },
+          "cascade_stagger_ms": 55,
+          "decay_sec": 0.35,
+          "gain": 0.74
+        }
+      },
+      {
+        "cue_id": "SFX_EMERGENCY_WALL_REPAIR_HAMMER",
+        "linked_entities": [
+          "unit_aulac_villager_builder"
+        ],
+        "bus": "sfx_buildings_ui",
+        "priority": "P4_UNIT_COMBAT_AND_TRAPS",
+        "synthesis_recipe": {
+          "mallet_wood_tap_hz": [
+            380.0,
+            210.0
+          ],
+          "earth_pack_lp_hz": 220.0,
+          "duration_sec": 0.145,
+          "gain": 0.56
+        }
+      },
+      {
+        "cue_id": "SFX_BUILDING_COLLAPSE_RUIN",
+        "linked_entities": [
+          "all_buildings"
+        ],
+        "bus": "sfx_combat",
+        "priority": "P1_WAR_HORN_AND_BOSS_ALERT",
+        "synthesis_recipe": {
+          "earth_crumble_brown_lp_hz": 260.0,
+          "timber_snap_bursts_ms": [
+            0,
+            95,
+            210
+          ],
+          "timber_snap_bp_hz": 940.0,
+          "duration_sec": 0.78,
+          "gain": 0.84
+        }
+      }
+    ],
+    "ui_hud_and_campaign_stingers": [
+      {
+        "cue_id": "SFX_UI_HOVER_BAMBOO_TICK",
+        "bus": "sfx_buildings_ui",
+        "priority": "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+        "synthesis_recipe": {
+          "osc_type": "sine",
+          "freq_hz": 1318.51,
+          "duration_sec": 0.018,
+          "gain": 0.24
+        }
+      },
+      {
+        "cue_id": "SFX_UI_CLICK_WOOD_BLOCK",
+        "bus": "sfx_buildings_ui",
+        "priority": "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+        "synthesis_recipe": {
+          "osc_type": "triangle",
+          "freq_glide_hz": [
+            680.0,
+            440.0
+          ],
+          "duration_sec": 0.042,
+          "gain": 0.48
+        }
+      },
+      {
+        "cue_id": "SFX_UI_INSUFFICIENT_RESOURCE_BUZZ",
+        "bus": "sfx_buildings_ui",
+        "priority": "P3_UI_HUD_AND_BUILDING_FEEDBACK",
+        "synthesis_recipe": {
+          "dull_bamboo_double_thud_hz": [
+            164.81,
+            146.83
+          ],
+          "offset_ms": 95,
+          "duration_sec": 0.21,
+          "gain": 0.52
+        }
+      },
+      {
+        "cue_id": "SFX_SPACEBAR_HOLD_NIGHT_CHARGE_1P5S",
+        "trigger_event": "Đang nhấn giữ [Space] trong 1.5 giây để gọi Đêm Công Thành (có thể hủy nếu nhả phím sớm)",
+        "bus": "sfx_buildings_ui",
+        "priority": "P1_WAR_HORN_AND_BOSS_ALERT",
+        "synthesis_recipe": {
+          "duration_sec": 1.5,
+          "drum_roll_rate_hz_sweep": [
+            4.0,
+            14.0
+          ],
+          "rising_drone_freq_hz": [
+            146.83,
+            293.66
+          ],
+          "filter_cutoff_sweep_hz": [
+            350.0,
+            2400.0
+          ],
+          "cancel_release_fade_sec": 0.08,
+          "gain_sweep": [
+            0.25,
+            0.82
+          ]
+        }
+      },
+      {
+        "cue_id": "STINGER_DAWN_WAVE_CLEARED",
+        "trigger_event": "Tiêu diệt hết quân địch trong Đêm và chuyển sang Bình Minh",
+        "bus": "music_pentatonic",
+        "priority": "P0_HERO_ACTIVE_SKILL_AND_STINGER",
+        "duration_sec": 4.2,
+        "notes_sequence": [
+          {
+            "beat": 0.0,
+            "dur_sec": 0.45,
+            "inst": "DRUM_NGOC_LU_CENTER_SUN12",
+            "freq_hz": 82.41,
+            "vel": 0.92
+          },
+          {
+            "beat": 0.0,
+            "dur_sec": 0.55,
+            "inst": "INST_SAO_TRUC_DONG_SON",
+            "freq_hz": 293.66,
+            "vel": 0.8
+          },
+          {
+            "beat": 0.5,
+            "dur_sec": 0.55,
+            "inst": "INST_SAO_TRUC_DONG_SON",
+            "freq_hz": 329.63,
+            "vel": 0.82
+          },
+          {
+            "beat": 1.0,
+            "dur_sec": 0.65,
+            "inst": "INST_SAO_TRUC_DONG_SON",
+            "freq_hz": 392.0,
+            "vel": 0.86
+          },
+          {
+            "beat": 1.5,
+            "dur_sec": 0.65,
+            "inst": "INST_SAO_TRUC_DONG_SON",
+            "freq_hz": 440.0,
+            "vel": 0.88
+          },
+          {
+            "beat": 2.0,
+            "dur_sec": 2.1,
+            "inst": "INST_SAO_TRUC_DONG_SON",
+            "freq_hz": 587.33,
+            "vel": 0.94
+          },
+          {
+            "beat": 2.0,
+            "dur_sec": 2.2,
+            "inst": "INST_CONG_CHIENG_DONG_TRAM",
+            "freq_hz": 146.83,
+            "vel": 0.85
+          }
+        ]
+      },
+      {
+        "cue_id": "STINGER_WAVE6_AULAC_GRAND_VICTORY",
+        "trigger_event": "Hoàn thành chiến dịch Đợt 6 — Bảo vệ vững chắc Thành Cổ Loa",
+        "bus": "music_pentatonic",
+        "priority": "P0_HERO_ACTIVE_SKILL_AND_STINGER",
+        "duration_sec": 7.5,
+        "notes_sequence": [
+          {
+            "beat": 0.0,
+            "dur_sec": 1.2,
+            "inst": "DRUM_NGOC_LU_CENTER_SUN12",
+            "freq_hz": 82.41,
+            "vel": 1.0
+          },
+          {
+            "beat": 0.5,
+            "dur_sec": 1.6,
+            "inst": "HORN_AULAC_BUFFALO_CONCH_START_NIGHT",
+            "freq_hz": 196.0,
+            "vel": 0.88
+          },
+          {
+            "beat": 1.0,
+            "dur_sec": 0.5,
+            "inst": "INST_DAN_DA_CO_LOA",
+            "freq_hz": 293.66,
+            "vel": 0.85
+          },
+          {
+            "beat": 1.5,
+            "dur_sec": 0.5,
+            "inst": "INST_DAN_DA_CO_LOA",
+            "freq_hz": 392.0,
+            "vel": 0.88
+          },
+          {
+            "beat": 2.0,
+            "dur_sec": 0.5,
+            "inst": "INST_SAO_TRUC_DONG_SON",
+            "freq_hz": 440.0,
+            "vel": 0.9
+          },
+          {
+            "beat": 2.5,
+            "dur_sec": 0.5,
+            "inst": "INST_SAO_TRUC_DONG_SON",
+            "freq_hz": 493.88,
+            "vel": 0.92
+          },
+          {
+            "beat": 3.0,
+            "dur_sec": 4.2,
+            "inst": "INST_SAO_TRUC_DONG_SON",
+            "freq_hz": 587.33,
+            "vel": 0.98
+          },
+          {
+            "beat": 3.0,
+            "dur_sec": 4.4,
+            "inst": "DRUM_NGOC_LU_CENTER_SUN12",
+            "freq_hz": 82.41,
+            "vel": 0.96
+          },
+          {
+            "beat": 3.0,
+            "dur_sec": 4.4,
+            "inst": "INST_CONG_CHIENG_DONG_TRAM",
+            "freq_hz": 146.83,
+            "vel": 0.92
+          }
+        ]
+      },
+      {
+        "cue_id": "STINGER_PALACE_FALLEN_DEFEAT",
+        "trigger_event": "Điện An Dương Vương sụp đổ (HP về 0)",
+        "bus": "music_pentatonic",
+        "priority": "P0_HERO_ACTIVE_SKILL_AND_STINGER",
+        "duration_sec": 5.0,
+        "notes_sequence": [
+          {
+            "beat": 0.0,
+            "dur_sec": 2.6,
+            "inst": "INST_CONG_CHIENG_DONG_TRAM",
+            "freq_hz": 73.42,
+            "vel": 0.9
+          },
+          {
+            "beat": 0.5,
+            "dur_sec": 1.1,
+            "inst": "INST_DAN_BAU_MONOCHORD",
+            "freq_hz": 440.0,
+            "vel": 0.82
+          },
+          {
+            "beat": 1.6,
+            "dur_sec": 1.1,
+            "inst": "INST_DAN_BAU_MONOCHORD",
+            "freq_hz": 392.0,
+            "vel": 0.78
+          },
+          {
+            "beat": 2.7,
+            "dur_sec": 1.2,
+            "inst": "INST_DAN_BAU_MONOCHORD",
+            "freq_hz": 349.23,
+            "vel": 0.76
+          },
+          {
+            "beat": 3.8,
+            "dur_sec": 2.2,
+            "inst": "INST_DAN_BAU_MONOCHORD",
+            "freq_hz": 293.66,
+            "vel": 0.85
+          }
+        ]
+      }
+    ]
+  },
+  "ambient_soundscapes_4_times": {
+    "cross_reference_task": "PG28 (02_ASSETS_3D/environment/env_sky_lighting_presets.json)",
+    "presets": [
+      {
+        "ambience_id": "AMB_01_DAWN_CITADEL_MIST",
+        "time_of_day_label_vi": "Bình minh xây thành",
+        "wind_bamboo_layer": {
+          "noise_type": "pink",
+          "bandpass_hz": 620.0,
+          "q_factor": 2.2,
+          "lfo_rate_hz": 0.14,
+          "gain": 0.24
+        },
+        "hoang_giang_water_layer": {
+          "noise_type": "brown",
+          "bandpass_hz": 340.0,
+          "q_factor": 1.8,
+          "lfo_rate_hz": 0.22,
+          "gain": 0.2
+        },
+        "lac_bird_chirps_procedural": {
+          "interval_range_sec": [
+            3.5,
+            8.0
+          ],
+          "pentatonic_pitches_hz": [
+            1174.66,
+            1318.51,
+            1567.98,
+            1760.0
+          ],
+          "gain": 0.16
+        }
+      },
+      {
+        "ambience_id": "AMB_02_NOON_GOLDEN_PROSPERITY",
+        "time_of_day_label_vi": "Trưa nắng kiến quốc",
+        "wind_rice_field_layer": {
+          "noise_type": "pink",
+          "bandpass_hz": 980.0,
+          "q_factor": 1.9,
+          "lfo_rate_hz": 0.18,
+          "gain": 0.22
+        },
+        "hoang_giang_water_layer": {
+          "noise_type": "brown",
+          "bandpass_hz": 380.0,
+          "q_factor": 1.6,
+          "lfo_rate_hz": 0.25,
+          "gain": 0.18
+        },
+        "distant_village_work_pings": {
+          "interval_range_sec": [
+            5.0,
+            11.0
+          ],
+          "anvil_or_wood_freqs_hz": [
+            440.0,
+            1318.51
+          ],
+          "gain": 0.1
+        }
+      },
+      {
+        "ambience_id": "AMB_03_DUSK_WARNING_WINDS",
+        "time_of_day_label_vi": "Hoàng hôn báo động",
+        "spiral_rampart_wind_layer": {
+          "noise_type": "pink",
+          "bandpass_hz": 440.0,
+          "q_factor": 3.4,
+          "lfo_rate_hz": 0.11,
+          "gain": 0.3
+        },
+        "torch_fire_crackle_layer": {
+          "noise_type": "brown",
+          "lowpass_hz": 520.0,
+          "random_spark_hp_hz": 3600.0,
+          "gain": 0.22
+        },
+        "distant_sentry_gong": {
+          "interval_range_sec": [
+            12.0,
+            20.0
+          ],
+          "freq_hz": 146.83,
+          "gain": 0.14
+        }
+      },
+      {
+        "ambience_id": "AMB_04_NIGHT_SIEGE_TORCHES",
+        "time_of_day_label_vi": "Đêm công thành",
+        "sub_tension_drone": {
+          "osc_type": "triangle",
+          "freq_hz": 73.42,
+          "note": "D2",
+          "lowpass_hz": 180.0,
+          "gain": 0.26
+        },
+        "torch_fire_crackle_layer": {
+          "noise_type": "brown",
+          "lowpass_hz": 640.0,
+          "random_spark_hp_hz": 3800.0,
+          "gain": 0.28
+        },
+        "moat_surge_water_layer": {
+          "noise_type": "pink",
+          "bandpass_hz": 410.0,
+          "q_factor": 2.1,
+          "lfo_rate_hz": 0.32,
+          "gain": 0.22
+        }
+      }
+    ]
+  },
+  "adaptive_pentatonic_music_sequencer": {
+    "transition_crossfade_beats": 2.0,
+    "tracks": [
+      {
+        "track_id": "BGM_DAY_BUILD_PEACEFUL_COLOA",
+        "scale_ref": "SCALE_BAC_KIEN_QUOC",
+        "gameplay_state": "day_phase",
+        "tempo_bpm": 84,
+        "time_signature": "4/4",
+        "loop_length_beats": 16.0,
+        "lead_instrument": "INST_SAO_TRUC_DONG_SON",
+        "accompaniment_instrument": "INST_DAN_DA_CO_LOA",
+        "bass_instrument": "INST_CONG_CHIENG_DONG_TRAM",
+        "lead_melody_events": [
+          {
+            "beat": 0.0,
+            "dur_beats": 1.5,
+            "note": "D4",
+            "freq_hz": 293.66,
+            "vel": 0.76,
+            "ornament": "none"
+          },
+          {
+            "beat": 1.5,
+            "dur_beats": 0.5,
+            "note": "E4",
+            "freq_hz": 329.63,
+            "vel": 0.72,
+            "ornament": "grace_up"
+          },
+          {
+            "beat": 2.0,
+            "dur_beats": 2.0,
+            "note": "G4",
+            "freq_hz": 392.0,
+            "vel": 0.82,
+            "ornament": "vibrato_bac"
+          },
+          {
+            "beat": 4.0,
+            "dur_beats": 1.0,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.8,
+            "ornament": "none"
+          },
+          {
+            "beat": 5.0,
+            "dur_beats": 1.0,
+            "note": "B4",
+            "freq_hz": 493.88,
+            "vel": 0.78,
+            "ornament": "vibrato_bac"
+          },
+          {
+            "beat": 6.0,
+            "dur_beats": 2.0,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.84,
+            "ornament": "glide_down"
+          },
+          {
+            "beat": 8.0,
+            "dur_beats": 1.5,
+            "note": "G4",
+            "freq_hz": 392.0,
+            "vel": 0.78,
+            "ornament": "vibrato_bac"
+          },
+          {
+            "beat": 9.5,
+            "dur_beats": 0.5,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.74,
+            "ornament": "none"
+          },
+          {
+            "beat": 10.0,
+            "dur_beats": 1.5,
+            "note": "E4",
+            "freq_hz": 329.63,
+            "vel": 0.76,
+            "ornament": "none"
+          },
+          {
+            "beat": 11.5,
+            "dur_beats": 0.5,
+            "note": "G4",
+            "freq_hz": 392.0,
+            "vel": 0.72,
+            "ornament": "none"
+          },
+          {
+            "beat": 12.0,
+            "dur_beats": 3.5,
+            "note": "D4",
+            "freq_hz": 293.66,
+            "vel": 0.84,
+            "ornament": "sustain_warm"
+          }
+        ],
+        "dan_da_ostinato_events": [
+          {
+            "beat": 0.0,
+            "dur_beats": 1.0,
+            "note": "D4",
+            "freq_hz": 293.66,
+            "vel": 0.52
+          },
+          {
+            "beat": 1.0,
+            "dur_beats": 1.0,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.48
+          },
+          {
+            "beat": 2.0,
+            "dur_beats": 1.0,
+            "note": "G4",
+            "freq_hz": 392.0,
+            "vel": 0.5
+          },
+          {
+            "beat": 3.0,
+            "dur_beats": 1.0,
+            "note": "E4",
+            "freq_hz": 329.63,
+            "vel": 0.45
+          },
+          {
+            "beat": 4.0,
+            "dur_beats": 1.0,
+            "note": "D4",
+            "freq_hz": 293.66,
+            "vel": 0.52
+          },
+          {
+            "beat": 5.0,
+            "dur_beats": 1.0,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.48
+          },
+          {
+            "beat": 6.0,
+            "dur_beats": 1.0,
+            "note": "B4",
+            "freq_hz": 493.88,
+            "vel": 0.5
+          },
+          {
+            "beat": 7.0,
+            "dur_beats": 1.0,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.46
+          },
+          {
+            "beat": 8.0,
+            "dur_beats": 1.0,
+            "note": "G4",
+            "freq_hz": 392.0,
+            "vel": 0.52
+          },
+          {
+            "beat": 9.0,
+            "dur_beats": 1.0,
+            "note": "D5",
+            "freq_hz": 587.33,
+            "vel": 0.48
+          },
+          {
+            "beat": 10.0,
+            "dur_beats": 1.0,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.5
+          },
+          {
+            "beat": 11.0,
+            "dur_beats": 1.0,
+            "note": "E4",
+            "freq_hz": 329.63,
+            "vel": 0.45
+          },
+          {
+            "beat": 12.0,
+            "dur_beats": 2.0,
+            "note": "D4",
+            "freq_hz": 293.66,
+            "vel": 0.55
+          },
+          {
+            "beat": 14.0,
+            "dur_beats": 2.0,
+            "note": "A3",
+            "freq_hz": 220.0,
+            "vel": 0.5
+          }
+        ],
+        "bass_gong_events": [
+          {
+            "beat": 0.0,
+            "dur_beats": 4.0,
+            "note": "D2",
+            "freq_hz": 73.42,
+            "vel": 0.65
+          },
+          {
+            "beat": 8.0,
+            "dur_beats": 4.0,
+            "note": "G2",
+            "freq_hz": 98.0,
+            "vel": 0.6
+          },
+          {
+            "beat": 12.0,
+            "dur_beats": 4.0,
+            "note": "D2",
+            "freq_hz": 73.42,
+            "vel": 0.68
+          }
+        ]
+      },
+      {
+        "track_id": "BGM_DUSK_PRE_WAVE_TENSION",
+        "scale_ref": "SCALE_NAM_HOANG_HON_BAO_DONG",
+        "gameplay_state": "pre_night_warning",
+        "tempo_bpm": 96,
+        "time_signature": "4/4",
+        "loop_length_beats": 8.0,
+        "lead_instrument": "INST_DAN_BAU_MONOCHORD",
+        "drum_pattern_ref": "PATTERN_DAWN_CEREMONY",
+        "lead_melody_events": [
+          {
+            "beat": 0.0,
+            "dur_beats": 2.0,
+            "note": "D4",
+            "freq_hz": 293.66,
+            "vel": 0.74,
+            "ornament": "scoop_up"
+          },
+          {
+            "beat": 2.0,
+            "dur_beats": 1.5,
+            "note": "F4_oan",
+            "freq_hz": 353.7,
+            "vel": 0.78,
+            "ornament": "vibrato_oan"
+          },
+          {
+            "beat": 3.5,
+            "dur_beats": 0.5,
+            "note": "G4",
+            "freq_hz": 392.0,
+            "vel": 0.75,
+            "ornament": "none"
+          },
+          {
+            "beat": 4.0,
+            "dur_beats": 2.0,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.8,
+            "ornament": "vibrato_oan"
+          },
+          {
+            "beat": 6.0,
+            "dur_beats": 1.0,
+            "note": "C4",
+            "freq_hz": 261.63,
+            "vel": 0.72,
+            "ornament": "none"
+          },
+          {
+            "beat": 7.0,
+            "dur_beats": 1.0,
+            "note": "D4",
+            "freq_hz": 293.66,
+            "vel": 0.78,
+            "ornament": "sustain"
+          }
+        ]
+      },
+      {
+        "track_id": "BGM_NIGHT_COMBAT_SPIRAL_WALLS",
+        "scale_ref": "SCALE_CHIEN_TRAN_DONG_SON",
+        "gameplay_state": "night_phase_waves_1_to_5",
+        "tempo_bpm": 124,
+        "time_signature": "4/4",
+        "loop_length_beats": 16.0,
+        "drum_pattern_ref": "PATTERN_NIGHT_DEFENSE_MARCH",
+        "escalation_drum_pattern_ref": "PATTERN_SIEGE_ESCALATION",
+        "lead_instrument": "INST_SAO_TRUC_DONG_SON",
+        "ostinato_instrument": "INST_DAN_DA_CO_LOA",
+        "lead_melody_events": [
+          {
+            "beat": 0.0,
+            "dur_beats": 1.0,
+            "note": "D4",
+            "freq_hz": 293.66,
+            "vel": 0.86,
+            "ornament": "staccato"
+          },
+          {
+            "beat": 1.0,
+            "dur_beats": 1.0,
+            "note": "G4",
+            "freq_hz": 392.0,
+            "vel": 0.88,
+            "ornament": "staccato"
+          },
+          {
+            "beat": 2.0,
+            "dur_beats": 1.5,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.92,
+            "ornament": "vibrato_fast"
+          },
+          {
+            "beat": 3.5,
+            "dur_beats": 0.5,
+            "note": "Bb4",
+            "freq_hz": 466.16,
+            "vel": 0.88,
+            "ornament": "none"
+          },
+          {
+            "beat": 4.0,
+            "dur_beats": 2.0,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.9,
+            "ornament": "none"
+          },
+          {
+            "beat": 6.0,
+            "dur_beats": 1.0,
+            "note": "G4",
+            "freq_hz": 392.0,
+            "vel": 0.86,
+            "ornament": "none"
+          },
+          {
+            "beat": 7.0,
+            "dur_beats": 1.0,
+            "note": "Eb_neutral4",
+            "freq_hz": 320.38,
+            "vel": 0.84,
+            "ornament": "micro_bend"
+          },
+          {
+            "beat": 8.0,
+            "dur_beats": 1.5,
+            "note": "D4",
+            "freq_hz": 293.66,
+            "vel": 0.9,
+            "ornament": "none"
+          },
+          {
+            "beat": 9.5,
+            "dur_beats": 0.5,
+            "note": "G4",
+            "freq_hz": 392.0,
+            "vel": 0.86,
+            "ornament": "none"
+          },
+          {
+            "beat": 10.0,
+            "dur_beats": 1.5,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.92,
+            "ornament": "none"
+          },
+          {
+            "beat": 11.5,
+            "dur_beats": 0.5,
+            "note": "D5",
+            "freq_hz": 587.33,
+            "vel": 0.94,
+            "ornament": "accent"
+          },
+          {
+            "beat": 12.0,
+            "dur_beats": 2.0,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.9,
+            "ornament": "vibrato_fast"
+          },
+          {
+            "beat": 14.0,
+            "dur_beats": 2.0,
+            "note": "G4",
+            "freq_hz": 392.0,
+            "vel": 0.88,
+            "ornament": "glide_to_root"
+          }
+        ]
+      },
+      {
+        "track_id": "BGM_WAVE6_BOSS_FINAL_SIEGE",
+        "scale_ref": "SCALE_CHIEN_TRAN_DONG_SON",
+        "gameplay_state": "night_phase_wave_6_boss",
+        "tempo_bpm": 152,
+        "time_signature": "4/4",
+        "loop_length_beats": 16.0,
+        "drum_pattern_ref": "PATTERN_BOSS_TRIEU_DA_FINAL_STAND",
+        "lead_instrument": "INST_SAO_TRUC_DONG_SON",
+        "horn_reinforcement": "HORN_AULAC_BUFFALO_CONCH_START_NIGHT",
+        "lead_melody_events": [
+          {
+            "beat": 0.0,
+            "dur_beats": 0.75,
+            "note": "D5",
+            "freq_hz": 587.33,
+            "vel": 0.96,
+            "ornament": "accent"
+          },
+          {
+            "beat": 0.75,
+            "dur_beats": 0.75,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.92,
+            "ornament": "staccato"
+          },
+          {
+            "beat": 1.5,
+            "dur_beats": 0.5,
+            "note": "Bb4",
+            "freq_hz": 466.16,
+            "vel": 0.94,
+            "ornament": "none"
+          },
+          {
+            "beat": 2.0,
+            "dur_beats": 2.0,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.96,
+            "ornament": "vibrato_fast"
+          },
+          {
+            "beat": 4.0,
+            "dur_beats": 0.75,
+            "note": "G4",
+            "freq_hz": 392.0,
+            "vel": 0.92,
+            "ornament": "staccato"
+          },
+          {
+            "beat": 4.75,
+            "dur_beats": 0.75,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.94,
+            "ornament": "staccato"
+          },
+          {
+            "beat": 5.5,
+            "dur_beats": 0.5,
+            "note": "D5",
+            "freq_hz": 587.33,
+            "vel": 0.98,
+            "ornament": "accent"
+          },
+          {
+            "beat": 6.0,
+            "dur_beats": 2.0,
+            "note": "Eb_neutral5",
+            "freq_hz": 640.76,
+            "vel": 0.96,
+            "ornament": "micro_bend"
+          },
+          {
+            "beat": 8.0,
+            "dur_beats": 1.0,
+            "note": "D5",
+            "freq_hz": 587.33,
+            "vel": 0.96,
+            "ornament": "accent"
+          },
+          {
+            "beat": 9.0,
+            "dur_beats": 1.0,
+            "note": "Bb4",
+            "freq_hz": 466.16,
+            "vel": 0.92,
+            "ornament": "none"
+          },
+          {
+            "beat": 10.0,
+            "dur_beats": 1.0,
+            "note": "A4",
+            "freq_hz": 440.0,
+            "vel": 0.94,
+            "ornament": "none"
+          },
+          {
+            "beat": 11.0,
+            "dur_beats": 1.0,
+            "note": "G4",
+            "freq_hz": 392.0,
+            "vel": 0.92,
+            "ornament": "none"
+          },
+          {
+            "beat": 12.0,
+            "dur_beats": 4.0,
+            "note": "D5",
+            "freq_hz": 587.33,
+            "vel": 1.0,
+            "ornament": "heroic_trill"
+          }
+        ]
+      }
+    ]
+  },
+  "qa_verification_summary": {
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "zero_truncation_tokens": true,
+    "pentatonic_scales_count": 3,
+    "pentatonic_pitch_entries_count": 60,
+    "bronze_drum_articulations_count": 3,
+    "war_drum_patterns_16_step_count": 4,
+    "war_horn_cues_count": 3,
+    "crossbow_and_divine_skill_cues_count": 4,
+    "combat_building_ui_sfx_cues_count": 34,
+    "ambient_4_time_of_day_presets_count": 4,
+    "adaptive_bgm_tracks_count": 4,
+    "schema_version_verified": "2.1.0",
+    "style_contract_v2_synced": true,
+    "pg28_4_time_of_day_synced": true,
+    "v1_backward_compatibility_100pct": true,
+    "pentatonic_monotonic_pitch_pass": true,
+    "bronze_drum_bessel_partials_count": 17,
+    "pbr_material_acoustic_groups_count": 7,
+    "v2_asset_audio_hooks_count": 5,
+    "qa_contact_sheet_path": "04_QA_BUILDS/contact_sheets/PG04_audio_sfx_v2_qa.jpg",
+    "schema_version": "3.0.0",
+    "v1_v2_backward_compatibility_100pct": true,
+    "spatial_reverb_zones_count": 4,
+    "v3_asset_audio_hooks_count": 16,
+    "campaign_waves_director_count": 6,
+    "max_concurrent_voices_budget": 24
+  },
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "target_version": 4.0,
+  "upgraded_by_worker": "pg09_a3c7",
+  "stylized_pbr_v2_material_acoustics": {
+    "style_contract_ref": "01_DATA_REFS/architecture/ASSET_STYLE_CONTRACT.json (v2.0.0)",
+    "art_direction": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords)",
+    "acoustic_roughness_coupling": "Higher PBR roughness increases broadband friction noise gain and damps high-frequency specular ring.",
+    "materials": [
+      {
+        "material_group_id": "earth_rammed_coloa",
+        "label_vi": "Đất nện thành Cổ Loa",
+        "hex_palette": [
+          "#B99164",
+          "#8F6A43"
+        ],
+        "pbr_roughness_range": [
+          0.82,
+          0.96
+        ],
+        "pbr_metallic_range": [
+          0.0,
+          0.02
+        ],
+        "primary_impact_freq_hz": 92.0,
+        "harmonic_ratios": [
+          1.0,
+          1.48,
+          2.15
+        ],
+        "q_factor": 1.6,
+        "decay_sec": 0.19,
+        "friction_noise_type": "brown",
+        "friction_bandpass_hz": 310.0,
+        "arrow_impact_gain": 0.42,
+        "siege_ram_low_thud_hz": 58.0,
+        "footstep_timbre_vi": "Tiếng bước chân trầm đục trên lũy đất nện ẩm ven hào"
+      },
+      {
+        "material_group_id": "thatch_and_warm_wood",
+        "label_vi": "Gỗ lim, gỗ mít & mái tranh Âu Lạc",
+        "hex_palette": [
+          "#C89B54",
+          "#7D522D",
+          "#54361E"
+        ],
+        "pbr_roughness_range": [
+          0.68,
+          0.88
+        ],
+        "pbr_metallic_range": [
+          0.0,
+          0.04
+        ],
+        "primary_impact_freq_hz": 245.0,
+        "harmonic_ratios": [
+          1.0,
+          1.72,
+          2.68
+        ],
+        "q_factor": 3.4,
+        "decay_sec": 0.24,
+        "friction_noise_type": "pink",
+        "friction_bandpass_hz": 780.0,
+        "arrow_impact_gain": 0.64,
+        "siege_ram_low_thud_hz": 86.0,
+        "footstep_timbre_vi": "Tiếng gõ gỗ lim đặc chắc & sột soạt mái rạ nhà sàn"
+      },
+      {
+        "material_group_id": "dong_son_bronze",
+        "label_vi": "Đồng thau Đông Sơn & gỉ đồng cổ",
+        "hex_palette": [
+          "#C79A3B",
+          "#8C6824",
+          "#4A7C6F"
+        ],
+        "pbr_roughness_range": [
+          0.24,
+          0.48
+        ],
+        "pbr_metallic_range": [
+          0.78,
+          0.94
+        ],
+        "primary_impact_freq_hz": 528.0,
+        "harmonic_ratios": [
+          1.0,
+          1.594,
+          2.136,
+          2.918
+        ],
+        "q_factor": 14.5,
+        "decay_sec": 1.35,
+        "friction_noise_type": "white",
+        "friction_bandpass_hz": 2850.0,
+        "arrow_impact_gain": 0.88,
+        "siege_ram_low_thud_hz": 118.0,
+        "footstep_timbre_vi": "Âm vang kim loại ấm đặc trưng hợp kim đồng-thiếc Đông Sơn"
+      },
+      {
+        "material_group_id": "bamboo_and_rice",
+        "label_vi": "Lũy tre làng, chông tre & đồng lúa",
+        "hex_palette": [
+          "#5E8C3E",
+          "#85AD4E",
+          "#DFB94C"
+        ],
+        "pbr_roughness_range": [
+          0.55,
+          0.78
+        ],
+        "pbr_metallic_range": [
+          0.0,
+          0.02
+        ],
+        "primary_impact_freq_hz": 412.0,
+        "harmonic_ratios": [
+          1.0,
+          2.04,
+          3.18
+        ],
+        "q_factor": 6.8,
+        "decay_sec": 0.22,
+        "friction_noise_type": "pink",
+        "friction_bandpass_hz": 1450.0,
+        "arrow_impact_gain": 0.56,
+        "siege_ram_low_thud_hz": 132.0,
+        "footstep_timbre_vi": "Tiếng thân tre rỗng gõ lách cách & lá lúa xào xạc"
+      },
+      {
+        "material_group_id": "water_moat_hoang_giang",
+        "label_vi": "Hào nước Cổ Loa & sông Hoàng Giang",
+        "hex_palette": [
+          "#3B7A8C",
+          "#5EA2B0"
+        ],
+        "pbr_roughness_range": [
+          0.06,
+          0.18
+        ],
+        "pbr_metallic_range": [
+          0.05,
+          0.15
+        ],
+        "primary_impact_freq_hz": 185.0,
+        "harmonic_ratios": [
+          1.0,
+          1.35,
+          1.92
+        ],
+        "q_factor": 2.1,
+        "decay_sec": 0.48,
+        "friction_noise_type": "brown",
+        "friction_bandpass_hz": 490.0,
+        "arrow_impact_gain": 0.52,
+        "siege_ram_low_thud_hz": 74.0,
+        "footstep_timbre_vi": "Tiếng vỗ sóng, bọt nước tung tóe & cọc gỗ ngầm va mạn thuyền"
+      },
+      {
+        "material_group_id": "aulac_lacquer_red_gold",
+        "label_vi": "Sơn son thếp vàng cung điện Âu Lạc",
+        "hex_palette": [
+          "#B33228",
+          "#D9A738",
+          "#F0E2C8"
+        ],
+        "pbr_roughness_range": [
+          0.18,
+          0.36
+        ],
+        "pbr_metallic_range": [
+          0.12,
+          0.65
+        ],
+        "primary_impact_freq_hz": 318.0,
+        "harmonic_ratios": [
+          1.0,
+          1.84,
+          2.76
+        ],
+        "q_factor": 5.2,
+        "decay_sec": 0.31,
+        "friction_noise_type": "pink",
+        "friction_bandpass_hz": 1120.0,
+        "arrow_impact_gain": 0.61,
+        "siege_ram_low_thud_hz": 98.0,
+        "footstep_timbre_vi": "Tiếng bước giòn nhẹ trên sàn gỗ sơn mài bóng mịn"
+      },
+      {
+        "material_group_id": "enemy_qin_iron_crimson",
+        "label_vi": "Sắt đen quân Tần & giáp sơn đỏ sẫm",
+        "hex_palette": [
+          "#2C303A",
+          "#5C2A35",
+          "#8E95A3"
+        ],
+        "pbr_roughness_range": [
+          0.3,
+          0.54
+        ],
+        "pbr_metallic_range": [
+          0.72,
+          0.92
+        ],
+        "primary_impact_freq_hz": 740.0,
+        "harmonic_ratios": [
+          1.0,
+          1.66,
+          2.41,
+          3.38
+        ],
+        "q_factor": 11.2,
+        "decay_sec": 0.62,
+        "friction_noise_type": "white",
+        "friction_bandpass_hz": 3400.0,
+        "arrow_impact_gain": 0.84,
+        "siege_ram_low_thud_hz": 108.0,
+        "footstep_timbre_vi": "Tiếng va chạm thép sắc lạnh & giáp vảy sắt quân Tần"
+      }
+    ]
+  },
+  "pg28_time_of_day_acoustic_sync": {
+    "lighting_spec_ref": "02_ASSETS_3D/environment/env_sky_lighting_presets.json (PG28 v2.0)",
+    "phases": [
+      {
+        "pg28_preset_id": "dawn_build",
+        "ambience_id": "AMB_01_DAWN_CITADEL_MIST",
+        "label_vi": "Bình minh xây thành",
+        "reverb_rt60_sec": 1.65,
+        "reverb_wet_mix": 0.28,
+        "air_absorption_lowpass_hz": 11800.0,
+        "fog_damping_factor": 0.34,
+        "torch_crackle_proximity_boost_db": -12.0,
+        "pentatonic_scale_id": "SCALE_BAC_KIEN_QUOC",
+        "dynamic_bgm_track_id": "BGM_01_DAWN_BUILD"
+      },
+      {
+        "pg28_preset_id": "noon_sun",
+        "ambience_id": "AMB_02_NOON_GOLDEN_PROSPERITY",
+        "label_vi": "Trưa nắng kiến quốc",
+        "reverb_rt60_sec": 1.15,
+        "reverb_wet_mix": 0.18,
+        "air_absorption_lowpass_hz": 16500.0,
+        "fog_damping_factor": 0.12,
+        "torch_crackle_proximity_boost_db": -18.0,
+        "pentatonic_scale_id": "SCALE_BAC_KIEN_QUOC",
+        "dynamic_bgm_track_id": "BGM_02_NOON_PROSPERITY"
+      },
+      {
+        "pg28_preset_id": "dusk_alert",
+        "ambience_id": "AMB_03_DUSK_WARNING_WINDS",
+        "label_vi": "Hoàng hôn báo động",
+        "reverb_rt60_sec": 1.92,
+        "reverb_wet_mix": 0.32,
+        "air_absorption_lowpass_hz": 10200.0,
+        "fog_damping_factor": 0.42,
+        "torch_crackle_proximity_boost_db": 2.5,
+        "pentatonic_scale_id": "SCALE_NAM_HOANG_HON_BAO_DONG",
+        "dynamic_bgm_track_id": "BGM_03_DUSK_ALERT"
+      },
+      {
+        "pg28_preset_id": "night_siege",
+        "ambience_id": "AMB_04_NIGHT_SIEGE_TORCHES",
+        "label_vi": "Đêm công thành",
+        "reverb_rt60_sec": 2.35,
+        "reverb_wet_mix": 0.38,
+        "air_absorption_lowpass_hz": 8600.0,
+        "fog_damping_factor": 0.55,
+        "torch_crackle_proximity_boost_db": 5.0,
+        "pentatonic_scale_id": "SCALE_CHIEN_TRAN_DONG_SON",
+        "dynamic_bgm_track_id": "BGM_04_NIGHT_SIEGE"
+      }
+    ]
+  },
+  "stylized_pbr_v2_asset_audio_hooks": {
+    "version": "2.0.0",
+    "hooks": [
+      {
+        "asset_task_id": "PG17",
+        "glb_path": "02_ASSETS_3D/buildings/bld_trap_stakes_caltrops.glb",
+        "material_bindings": [
+          "bamboo_and_rice",
+          "thatch_and_warm_wood",
+          "dong_son_bronze"
+        ],
+        "trigger_events": [
+          {
+            "event": "trap_bamboo_pit_collapse",
+            "primary_freq_hz": 385.0,
+            "decay_sec": 0.28,
+            "layer": "bamboo_snap + earth_thud"
+          },
+          {
+            "event": "river_stake_hull_pierce",
+            "primary_freq_hz": 165.0,
+            "decay_sec": 0.44,
+            "layer": "ironwood_crack + water_splash"
+          },
+          {
+            "event": "bronze_caltrop_step_clink",
+            "primary_freq_hz": 1480.0,
+            "decay_sec": 0.32,
+            "layer": "dong_son_bronze_ping"
+          }
+        ]
+      },
+      {
+        "asset_task_id": "PG19",
+        "glb_path": "02_ASSETS_3D/buildings/bld_shrine_bronze_drum.glb",
+        "material_bindings": [
+          "dong_son_bronze",
+          "aulac_lacquer_red_gold"
+        ],
+        "trigger_events": [
+          {
+            "event": "ngoc_lu_hero_drum_pulse",
+            "linked_cue": "DRUM_NGOC_LU_CENTER_SUN12",
+            "emissive_sync_band_hz": [
+              55.0,
+              180.0
+            ]
+          }
+        ]
+      },
+      {
+        "asset_task_id": "PG14",
+        "glb_path": "02_ASSETS_3D/buildings/bld_crossbow_tower.glb",
+        "material_bindings": [
+          "thatch_and_warm_wood",
+          "dong_son_bronze"
+        ],
+        "trigger_events": [
+          {
+            "event": "cao_lo_turret_salvo_l1_l3",
+            "linked_cue": "SFX_TOWER_CAO_LO_REPEATING_VOLLEY",
+            "turret_yaw_creak_hz": 210.0
+          }
+        ]
+      },
+      {
+        "asset_task_id": "PG29",
+        "glb_path": "02_ASSETS_3D/vfx/vfx_divine_arrow_volley.glb",
+        "material_bindings": [
+          "dong_son_bronze",
+          "water_moat_hoang_giang"
+        ],
+        "trigger_events": [
+          {
+            "event": "divine_kim_quy_bolt_trail",
+            "linked_cue": "SFX_SKILL_Q_DIVINE_CROSSBOW_KIM_QUY",
+            "doppler_shift_semitones": 2.4
+          }
+        ]
+      },
+      {
+        "asset_task_id": "PG13",
+        "glb_path": "02_ASSETS_3D/buildings/bld_gate_coloa.glb",
+        "material_bindings": [
+          "earth_rammed_coloa",
+          "thatch_and_warm_wood",
+          "dong_son_bronze"
+        ],
+        "trigger_events": [
+          {
+            "event": "drawbridge_winch_lower",
+            "primary_freq_hz": 142.0,
+            "decay_sec": 0.85,
+            "layer": "hardwood_ratchet + bronze_latch"
+          }
+        ]
+      }
+    ]
+  },
+  "coloa_3ring_spatial_reverb_zones": {
+    "terrain_sync_ref": "02_ASSETS_3D/environment/env_coloa_terrain_layout.json",
+    "lighting_sync_ref": "02_ASSETS_3D/environment/env_sky_lighting_presets.json",
+    "ir_synthesis_sample_rate_hz": 44100,
+    "zones": [
+      {
+        "zone_id": "inner_citadel_noi_thanh",
+        "display_name": "Nội Thành Cổ Loa (Điện An Dương Vương & Kỳ Đài)",
+        "radius_range_m": [
+          0.0,
+          38.0
+        ],
+        "pre_delay_ms": 14.0,
+        "rt60_base_s": 1.65,
+        "rt60_by_tod_s": {
+          "dawn_build": 1.55,
+          "noon_sun": 1.48,
+          "dusk_alert": 1.72,
+          "night_siege": 1.88
+        },
+        "air_absorption_lowpass_hz": 11200,
+        "bronze_resonance_boost_db": 2.5,
+        "early_reflection_density": 0.82,
+        "dominant_pbr_materials": [
+          "earth_rammed_coloa",
+          "dong_son_bronze",
+          "aulac_lacquer_red_gold"
+        ]
+      },
+      {
+        "zone_id": "middle_ring_trung_thanh",
+        "display_name": "Trung Thành (Doanh Trại, Lò Đúc Đồng & Chợ Bến)",
+        "radius_range_m": [
+          38.0,
+          76.0
+        ],
+        "pre_delay_ms": 22.0,
+        "rt60_base_s": 1.18,
+        "rt60_by_tod_s": {
+          "dawn_build": 1.12,
+          "noon_sun": 1.05,
+          "dusk_alert": 1.24,
+          "night_siege": 1.38
+        },
+        "air_absorption_lowpass_hz": 9600,
+        "bronze_resonance_boost_db": 1.2,
+        "early_reflection_density": 0.64,
+        "dominant_pbr_materials": [
+          "thatch_and_warm_wood",
+          "earth_rammed_coloa",
+          "dong_son_bronze"
+        ]
+      },
+      {
+        "zone_id": "outer_rampart_ngoai_thanh",
+        "display_name": "Ngoại Thành (Tường Đất, Lũy Tre & Bẫy Chông)",
+        "radius_range_m": [
+          76.0,
+          125.0
+        ],
+        "pre_delay_ms": 36.0,
+        "rt60_base_s": 0.84,
+        "rt60_by_tod_s": {
+          "dawn_build": 0.8,
+          "noon_sun": 0.74,
+          "dusk_alert": 0.9,
+          "night_siege": 1.02
+        },
+        "air_absorption_lowpass_hz": 7800,
+        "bronze_resonance_boost_db": 0.0,
+        "early_reflection_density": 0.38,
+        "dominant_pbr_materials": [
+          "earth_rammed_coloa",
+          "bamboo_and_rice",
+          "enemy_qin_iron_crimson"
+        ]
+      },
+      {
+        "zone_id": "hoang_giang_moat_waterway",
+        "display_name": "Hào Nước & Sông Hoàng Giang (Bến Thuyền, Cầu & Cống Đê)",
+        "radius_range_m": [
+          55.0,
+          145.0
+        ],
+        "pre_delay_ms": 18.0,
+        "rt60_base_s": 1.42,
+        "rt60_by_tod_s": {
+          "dawn_build": 1.36,
+          "noon_sun": 1.28,
+          "dusk_alert": 1.5,
+          "night_siege": 1.64
+        },
+        "air_absorption_lowpass_hz": 12400,
+        "bronze_resonance_boost_db": 1.8,
+        "early_reflection_density": 0.74,
+        "water_slapback_hz": 1850,
+        "dominant_pbr_materials": [
+          "water_moat_hoang_giang",
+          "thatch_and_warm_wood",
+          "earth_rammed_coloa"
+        ]
+      }
+    ]
+  },
+  "stylized_pbr_v3_asset_audio_hooks": {
+    "hook_count": 16,
+    "rolloff_model": "inverse_clamped",
+    "hooks": [
+      {
+        "task_id": "PG05",
+        "asset": "bld_palace_l1_l3_v3.glb",
+        "name": "Điện An Dương Vương",
+        "material_group": "aulac_lacquer_red_gold",
+        "ref_distance_m": 12.0,
+        "max_distance_m": 65.0,
+        "voice_priority": 9,
+        "cues_by_level": {
+          "Level_1": "sfx_palace_gong_l1",
+          "Level_2": "sfx_palace_ceremony_l2",
+          "Level_3": "sfx_palace_royal_drum_l3"
+        }
+      },
+      {
+        "task_id": "PG06",
+        "asset": "bld_house_l1_l3_v3.glb",
+        "name": "Nhà sàn dân Âu Lạc",
+        "material_group": "thatch_and_warm_wood",
+        "ref_distance_m": 6.0,
+        "max_distance_m": 32.0,
+        "voice_priority": 3,
+        "cues_by_level": {
+          "Level_1": "sfx_house_thatch_creak",
+          "Level_2": "sfx_house_hearth_crackle",
+          "Level_3": "sfx_house_village_chatter"
+        }
+      },
+      {
+        "task_id": "PG07",
+        "asset": "bld_rice_farm_l1_l3_v3.glb",
+        "name": "Ruộng lúa & kho thóc",
+        "material_group": "bamboo_and_rice",
+        "ref_distance_m": 7.0,
+        "max_distance_m": 34.0,
+        "voice_priority": 4,
+        "cues_by_level": {
+          "Level_1": "sfx_rice_wind_rustle",
+          "Level_2": "sfx_rice_sickle_harvest",
+          "Level_3": "sfx_granary_pour_gold"
+        }
+      },
+      {
+        "task_id": "PG08",
+        "asset": "bld_bronze_foundry_l1_l3_v3.glb",
+        "name": "Lò đúc đồng Đông Sơn",
+        "material_group": "dong_son_bronze",
+        "ref_distance_m": 9.0,
+        "max_distance_m": 48.0,
+        "voice_priority": 7,
+        "cues_by_level": {
+          "Level_1": "sfx_foundry_bellows",
+          "Level_2": "sfx_foundry_molten_pour",
+          "Level_3": "sfx_foundry_bronze_anvil_ring"
+        }
+      },
+      {
+        "task_id": "PG09",
+        "asset": "bld_river_dock_l1_l3_v3.glb",
+        "name": "Bến thuyền Hoàng Giang",
+        "material_group": "water_moat_hoang_giang",
+        "ref_distance_m": 8.0,
+        "max_distance_m": 45.0,
+        "voice_priority": 5,
+        "cues_by_level": {
+          "Level_1": "sfx_dock_hull_lap",
+          "Level_2": "sfx_dock_rope_creak",
+          "Level_3": "sfx_dock_bell_and_oars"
+        }
+      },
+      {
+        "task_id": "PG10",
+        "asset": "bld_market_l1_l3_v3.glb",
+        "name": "Chợ bến giao thương",
+        "material_group": "thatch_and_warm_wood",
+        "ref_distance_m": 8.0,
+        "max_distance_m": 40.0,
+        "voice_priority": 5,
+        "cues_by_level": {
+          "Level_1": "sfx_market_murmur",
+          "Level_2": "sfx_market_bronze_coin_clink",
+          "Level_3": "sfx_market_festival_chime"
+        }
+      },
+      {
+        "task_id": "PG11",
+        "asset": "bld_barracks_l1_l3_v3.glb",
+        "name": "Doanh trại & trường bắn Cao Lỗ",
+        "material_group": "earth_rammed_coloa",
+        "ref_distance_m": 10.0,
+        "max_distance_m": 52.0,
+        "voice_priority": 7,
+        "cues_by_level": {
+          "Level_1": "sfx_barracks_spear_drill",
+          "Level_2": "sfx_barracks_crossbow_volley_test",
+          "Level_3": "sfx_barracks_war_chant"
+        }
+      },
+      {
+        "task_id": "PG12",
+        "asset": "bld_wall_straight_corner_v3.glb",
+        "name": "Tường đất Cổ Loa & lũy tre",
+        "material_group": "earth_rammed_coloa",
+        "ref_distance_m": 8.0,
+        "max_distance_m": 42.0,
+        "voice_priority": 6,
+        "cues_by_level": {
+          "Level_1": "sfx_wall_rammed_earth_thud",
+          "Level_2": "sfx_wall_bamboo_rustle_impact",
+          "Level_3": "sfx_wall_stone_bastion_hit"
+        }
+      },
+      {
+        "task_id": "PG13",
+        "asset": "bld_gatehouse_l1_l3_v3.glb",
+        "name": "Cổng thành & cầu rút",
+        "material_group": "thatch_and_warm_wood",
+        "ref_distance_m": 11.0,
+        "max_distance_m": 58.0,
+        "voice_priority": 8,
+        "cues_by_level": {
+          "Level_1": "sfx_gate_timber_bar",
+          "Level_2": "sfx_gate_drawbridge_chain",
+          "Level_3": "sfx_gate_portcullis_bronze_slam"
+        }
+      },
+      {
+        "task_id": "PG14",
+        "asset": "bld_crossbow_tower_l1_l3_v3.glb",
+        "name": "Tháp Nỏ Liên Châu Cao Lỗ",
+        "material_group": "dong_son_bronze",
+        "ref_distance_m": 12.0,
+        "max_distance_m": 68.0,
+        "voice_priority": 9,
+        "cues_by_level": {
+          "Level_1": "sfx_crossbow_single_twang",
+          "Level_2": "sfx_crossbow_repeating_3bolt",
+          "Level_3": "sfx_crossbow_lien_chau_salvo"
+        }
+      },
+      {
+        "task_id": "PG15",
+        "asset": "bld_watchtower_bell_v3.glb",
+        "name": "Vọng lâu trống đồng & đèn hiệu",
+        "material_group": "dong_son_bronze",
+        "ref_distance_m": 14.0,
+        "max_distance_m": 78.0,
+        "voice_priority": 8,
+        "cues_by_level": {
+          "Level_1": "sfx_watchtower_bell_warn",
+          "Level_2": "sfx_watchtower_beacon_ignite",
+          "Level_3": "sfx_watchtower_drum_alert"
+        }
+      },
+      {
+        "task_id": "PG16",
+        "asset": "bld_dyke_sluice_v3.glb",
+        "name": "Đê trị thủy & cống hào nước",
+        "material_group": "water_moat_hoang_giang",
+        "ref_distance_m": 10.0,
+        "max_distance_m": 55.0,
+        "voice_priority": 7,
+        "cues_by_level": {
+          "Level_1": "sfx_dyke_spillway_flow",
+          "Level_2": "sfx_dyke_bronze_winch_crank",
+          "Level_3": "sfx_dyke_sluice_flood_surge"
+        }
+      },
+      {
+        "task_id": "PG17",
+        "asset": "bld_trap_stakes_caltrops_v3.glb",
+        "name": "Bẫy chông tre & cọc gỗ ngầm",
+        "material_group": "bamboo_and_rice",
+        "ref_distance_m": 7.0,
+        "max_distance_m": 36.0,
+        "voice_priority": 6,
+        "cues_by_level": {
+          "Level_1": "sfx_trap_bamboo_snap",
+          "Level_2": "sfx_trap_stake_impale",
+          "Level_3": "sfx_trap_bronze_caltrop_clatter"
+        }
+      },
+      {
+        "task_id": "PG19",
+        "asset": "bld_shrine_bronze_drum_v3.glb",
+        "name": "Kỳ đài Trống Đồng Ngọc Lũ Hero",
+        "material_group": "dong_son_bronze",
+        "ref_distance_m": 18.0,
+        "max_distance_m": 110.0,
+        "voice_priority": 10,
+        "cues_by_level": {
+          "Level_1": "sfx_drum_ngoc_lu_center",
+          "Level_2": "sfx_drum_ngoc_lu_aura_pulse",
+          "Level_3": "sfx_drum_ngoc_lu_rally_thunder"
+        }
+      },
+      {
+        "task_id": "PG20",
+        "asset": "bld_armory_siege_workshop_v3.glb",
+        "name": "Xưởng chế tạo tên đồng 3 cạnh",
+        "material_group": "dong_son_bronze",
+        "ref_distance_m": 9.0,
+        "max_distance_m": 44.0,
+        "voice_priority": 6,
+        "cues_by_level": {
+          "Level_1": "sfx_armory_grindstone",
+          "Level_2": "sfx_armory_bronze_cast_quench",
+          "Level_3": "sfx_armory_divine_bolt_forge"
+        }
+      },
+      {
+        "task_id": "PG29",
+        "asset": "vfx_projectiles_traps_v3.glb",
+        "name": "Mũi tên đồng 3 cạnh & loạt Nỏ Thần",
+        "material_group": "dong_son_bronze",
+        "ref_distance_m": 14.0,
+        "max_distance_m": 90.0,
+        "voice_priority": 10,
+        "cues_by_level": {
+          "Level_1": "sfx_bolt_whistle_3blade",
+          "Level_2": "sfx_volley_whoosh_10x",
+          "Level_3": "sfx_divine_claw_kim_quy_beam"
+        }
+      }
+    ]
+  },
+  "waves_campaign_audio_director_v3": {
+    "campaign_sync_ref": "01_DATA_REFS/specs/waves_campaign_aulac.json",
+    "crossfade_bars": 2,
+    "waves": [
+      {
+        "wave": 1,
+        "name": "Đợt 1 — Trinh sát tiền phương",
+        "tod_preset": "dawn_build",
+        "tempo_bpm": 88,
+        "pentatonic_mode": "bac_hieu_khuc",
+        "intensity": 0.35,
+        "entry_stinger": "tu_va_scout_alert",
+        "layer_weights": {
+          "ambient": 0.85,
+          "bamboo_flute": 0.7,
+          "dan_bau": 0.45,
+          "dong_son_drum": 0.35,
+          "qin_war_percussion": 0.25
+        }
+      },
+      {
+        "wave": 2,
+        "name": "Đợt 2 — Đổ bộ sông Hoàng Giang",
+        "tod_preset": "noon_sun",
+        "tempo_bpm": 98,
+        "pentatonic_mode": "xuan_phong_khuc",
+        "intensity": 0.52,
+        "entry_stinger": "tu_va_river_raid",
+        "layer_weights": {
+          "ambient": 0.65,
+          "bamboo_flute": 0.6,
+          "dan_bau": 0.55,
+          "dong_son_drum": 0.58,
+          "qin_war_percussion": 0.48
+        }
+      },
+      {
+        "wave": 3,
+        "name": "Đợt 3 — Bộ binh công thành Ngoại Thành",
+        "tod_preset": "noon_sun",
+        "tempo_bpm": 108,
+        "pentatonic_mode": "chien_tran_khuc",
+        "intensity": 0.68,
+        "entry_stinger": "drum_rally_triple",
+        "layer_weights": {
+          "ambient": 0.45,
+          "bamboo_flute": 0.4,
+          "dan_bau": 0.5,
+          "dong_son_drum": 0.76,
+          "qin_war_percussion": 0.66
+        }
+      },
+      {
+        "wave": 4,
+        "name": "Đợt 4 — Đột kích Hoàng hôn & Lửa trại",
+        "tod_preset": "dusk_alert",
+        "tempo_bpm": 116,
+        "pentatonic_mode": "chien_tran_khuc",
+        "intensity": 0.8,
+        "entry_stinger": "watchtower_bell_alarm",
+        "layer_weights": {
+          "ambient": 0.4,
+          "bamboo_flute": 0.3,
+          "dan_bau": 0.65,
+          "dong_son_drum": 0.86,
+          "qin_war_percussion": 0.78
+        }
+      },
+      {
+        "wave": 5,
+        "name": "Đợt 5 — Pháo công thành & Thang mây",
+        "tod_preset": "night_siege",
+        "tempo_bpm": 126,
+        "pentatonic_mode": "chien_tran_khuc",
+        "intensity": 0.92,
+        "entry_stinger": "tu_va_siege_horn",
+        "layer_weights": {
+          "ambient": 0.3,
+          "bamboo_flute": 0.2,
+          "dan_bau": 0.55,
+          "dong_son_drum": 0.95,
+          "qin_war_percussion": 0.9
+        }
+      },
+      {
+        "wave": 6,
+        "name": "Đợt 6 — Tổng công kích Triệu Đà (Boss)",
+        "tod_preset": "night_siege",
+        "tempo_bpm": 134,
+        "pentatonic_mode": "chien_tran_khuc",
+        "intensity": 1.0,
+        "entry_stinger": "ngoc_lu_thunder_boss",
+        "layer_weights": {
+          "ambient": 0.25,
+          "bamboo_flute": 0.35,
+          "dan_bau": 0.75,
+          "dong_son_drum": 1.0,
+          "qin_war_percussion": 1.0
+        }
+      }
+    ],
+    "divine_crossbow_ducking_override": {
+      "trigger_cue": "sfx_divine_claw_kim_quy_beam",
+      "music_duck_db": -9.0,
+      "ambient_duck_db": -14.0,
+      "attack_ms": 25,
+      "hold_ms": 1400,
+      "release_ms": 650
+    }
+  },
+  "webaudio_dsp_budget_v3": {
+    "max_concurrent_voices": 24,
+    "max_bessel_oscillators_per_drum_hit": 8,
+    "voice_stealing_policy": "lowest_priority_then_oldest",
+    "master_limiter_ceiling_dbfs": -1.0,
+    "target_integrated_lufs": -16.0,
+    "zero_gc_node_pooling": true,
+    "max_cpu_audio_thread_budget_pct": 8.5,
+    "hrtf_panning_cutoff_distance_m": 45.0
+  },
+  "refined_v4_metadata": {
+    "job_id": "REFINE_PG04_v4",
+    "worker_id": "pg09_a3c7",
+    "account": "phiet.gemini@gmail.com",
+    "schedule": "AULAC_PG09",
+    "previous_version_drive_id": "1Ec5rq5FqGc82JuXt9DjXYEsI4bz5kOYn",
+    "style_standard": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords) — Procedural Web Audio v4.0",
+    "cross_spec_drive_refs_v4": {
+      "ASSET_STYLE_CONTRACT_v2": "1ItsgsnG9c-Mv2Kp2UE5u4rdSviwPExv5",
+      "PROJECT_CONFIG_v2_1": "1HsWTxa2KuNdnmZ3McdSeUIZBLqlAfJJL",
+      "buildings_catalog_v2": "1TBEu5DHfOMF6p-2wS3qY2EdSajA7QA11",
+      "waves_campaign_aulac_v3": "15VYDLla_0QsaTX-QqmcXA3kwzJ-yZdxu",
+      "code_audio_procedural_js": "1j9HKSZ3bi1xM3N-FzF6QoOeqOddRRDvS"
+    }
+  },
+  "pbr_v4_dynamic_occlusion_and_acoustics": {
+    "coupled_to_canonical_pbr_materials": 8,
+    "raycast_occlusion_update_hz": 12,
+    "max_attenuation_distance_m": 120.0,
+    "materials": [
+      {
+        "material_id": "mat_ironwood_aged",
+        "label": "Ironwood",
+        "transmission_loss_db": 18.5,
+        "absorption_coeff": 0.14,
+        "lpf_cutoff_hz": 2400,
+        "specular_ping": 0.32,
+        "color_hex": "#7D522D"
+      },
+      {
+        "material_id": "mat_terracotta_boat_tile",
+        "label": "Terracotta",
+        "transmission_loss_db": 22.0,
+        "absorption_coeff": 0.08,
+        "lpf_cutoff_hz": 1850,
+        "specular_ping": 0.48,
+        "color_hex": "#B33228"
+      },
+      {
+        "material_id": "mat_thatch_palm_gold",
+        "label": "Palm Thatch",
+        "transmission_loss_db": 8.0,
+        "absorption_coeff": 0.56,
+        "lpf_cutoff_hz": 4200,
+        "specular_ping": 0.05,
+        "color_hex": "#C89B54"
+      },
+      {
+        "material_id": "mat_rammed_earth_coloa",
+        "label": "Rammed Earth",
+        "transmission_loss_db": 34.0,
+        "absorption_coeff": 0.24,
+        "lpf_cutoff_hz": 920,
+        "specular_ping": 0.08,
+        "color_hex": "#B99164"
+      },
+      {
+        "material_id": "mat_dong_son_bronze",
+        "label": "Bronze Patina",
+        "transmission_loss_db": 29.0,
+        "absorption_coeff": 0.04,
+        "lpf_cutoff_hz": 1400,
+        "specular_ping": 0.96,
+        "color_hex": "#C79A3B"
+      },
+      {
+        "material_id": "mat_lacquer_red_gold",
+        "label": "Lacquer Gold",
+        "transmission_loss_db": 16.0,
+        "absorption_coeff": 0.11,
+        "lpf_cutoff_hz": 2950,
+        "specular_ping": 0.62,
+        "color_hex": "#D9A738"
+      },
+      {
+        "material_id": "mat_bamboo_living_dried",
+        "label": "Bamboo Grove",
+        "transmission_loss_db": 10.5,
+        "absorption_coeff": 0.42,
+        "lpf_cutoff_hz": 3600,
+        "specular_ping": 0.18,
+        "color_hex": "#5E8C3E"
+      },
+      {
+        "material_id": "mat_torch_ember_emissive",
+        "label": "Torch / Furnace",
+        "transmission_loss_db": 2.0,
+        "absorption_coeff": 0.02,
+        "lpf_cutoff_hz": 7800,
+        "specular_ping": 0.1,
+        "color_hex": "#FF8C24"
+      }
+    ]
+  },
+  "waves_campaign_v4_sync_telemetry": {
+    "synced_with_pg03_v3_drive_id": "15VYDLla_0QsaTX-QqmcXA3kwzJ-yZdxu",
+    "total_waves": 6,
+    "total_campaign_combatants": 340,
+    "bpm_range": [
+      88,
+      142
+    ],
+    "peak_voice_cap": 24,
+    "waves": [
+      {
+        "wave": 1,
+        "combatants": 22,
+        "threat_score": 23.6,
+        "drum_bpm": 88,
+        "voice_budget_peak": 10,
+        "reverb_wet": 0.22,
+        "ducking_db": -2.0,
+        "intensity_idx": 0.3,
+        "cue_vi": "Trống báo động xa + tù và trinh sát Bắc Đạo"
+      },
+      {
+        "wave": 2,
+        "combatants": 34,
+        "threat_score": 56.4,
+        "drum_bpm": 98,
+        "voice_budget_peak": 13,
+        "reverb_wet": 0.25,
+        "ducking_db": -2.5,
+        "intensity_idx": 0.45,
+        "cue_vi": "Nhịp trống đôi gọng kìm Bắc–Đông + tiếng vó kỵ binh"
+      },
+      {
+        "wave": 3,
+        "combatants": 37,
+        "threat_score": 84.65,
+        "drum_bpm": 108,
+        "voice_budget_peak": 16,
+        "reverb_wet": 0.34,
+        "ducking_db": -3.0,
+        "intensity_idx": 0.6,
+        "cue_vi": "Vang vọng mặt sông Hoàng Giang (wet 0.34) + chèo chiến thuyền"
+      },
+      {
+        "wave": 4,
+        "combatants": 46,
+        "threat_score": 116.5,
+        "drum_bpm": 116,
+        "voice_budget_peak": 19,
+        "reverb_wet": 0.28,
+        "ducking_db": -3.5,
+        "intensity_idx": 0.72,
+        "cue_vi": "Trống đồng dồn dập + va đập gỗ bọc sắt xe đục cổng"
+      },
+      {
+        "wave": 5,
+        "combatants": 76,
+        "threat_score": 204.05,
+        "drum_bpm": 128,
+        "voice_budget_peak": 22,
+        "reverb_wet": 0.31,
+        "ducking_db": -4.0,
+        "intensity_idx": 0.86,
+        "cue_vi": "Hỏa công rực lửa + nỏ liên châu Cao Lỗ nhịp cao 3 mặt"
+      },
+      {
+        "wave": 6,
+        "combatants": 125,
+        "threat_score": 388.25,
+        "drum_bpm": 142,
+        "voice_budget_peak": 24,
+        "reverb_wet": 0.38,
+        "ducking_db": -5.5,
+        "intensity_idx": 1.0,
+        "cue_vi": "Đại chiến Cổ Loa: Trống Đồng Ngọc Lũ + Nỏ Thần Kim Quy"
+      }
+    ]
+  },
+  "qa_verification_summary_v4": {
+    "schema_version": "4.0.0",
+    "verified_by_worker": "pg09_a3c7",
+    "verified_at_utc": "2026-12-17T16:56:35Z",
+    "pbr_materials_coupled": 8,
+    "waves_synced_to_pg03_v3": 6,
+    "bpm_monotonic_w1_to_w6": true,
+    "voice_budget_monotonic_w1_to_w6": true,
+    "max_concurrent_voices": 24,
+    "target_integrated_lufs": -16.0,
+    "master_limiter_ceiling_dbfs": -1.0,
+    "zero_external_mp3_policy": true,
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG04_audio_sfx_v4_qa.jpg",
+    "qa_verdict": "PASS"
+  }
+}

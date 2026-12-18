@@ -1,0 +1,60 @@
+{
+  "job_id": "REFINE_PG13_v4",
+  "base_task_id": "PG13",
+  "phase": "phase_2_stylized_pbr_v4",
+  "version": 4,
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg26_7e2b",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T16:58:50Z",
+  "selection_reason": "Toan bo 30/30 PG da hoan tat v2 va v3; o pha v4 chi con PG03 va PG13 chua co bao cao/chua bi khoa -> chon tai san 3D PG13 (bld_gatehouse_l1_l3_v4.glb).",
+  "deliverables": {
+    "glb_asset": {
+      "path": "02_ASSETS_3D/buildings/bld_gatehouse_l1_l3_v4.glb",
+      "drive_file_id": "1JLSnK8xGQvH1SWyy6KfabCD9ucIEeflE",
+      "drive_url": "https://drive.google.com/file/d/1JLSnK8xGQvH1SWyy6KfabCD9ucIEeflE/view?usp=drivesdk",
+      "size_bytes": 564316,
+      "sha256": "6b6f4a4ca4111acf3876c468858a95e9d94a01dad1a15511ce94f30ac10eb313"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG13_gate_v4_qa.jpg",
+      "drive_file_id": "1iinCjlB0GMlxh4woiHy-QUup3AjEaSWG",
+      "drive_url": "https://drive.google.com/file/d/1iinCjlB0GMlxh4woiHy-QUup3AjEaSWG/view?usp=drivesdk",
+      "dimensions": [1600, 1080],
+      "format": "JPEG Q95",
+      "size_bytes": 451048,
+      "sha256_prefix": "23594e381f67eda6"
+    }
+  },
+  "qa_checks": {
+    "format": "glTF 2.0 binary (.glb)",
+    "magic_header_valid": true,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meter",
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "bbox_min": [-4.84, 0.0, -1.98],
+    "bbox_max": [4.84, 9.438, 5.025],
+    "zero_nan_inf": true,
+    "total_triangles": 1629,
+    "tris_by_level": {
+      "Level_1": 328,
+      "Level_2": 427,
+      "Level_3": 874
+    },
+    "total_vertices": 3013,
+    "draw_calls_per_level": 3,
+    "poly_budget_pass": true,
+    "draw_call_budget_pass": true,
+    "size_budget_pass": true,
+    "shading_style": "Stylized PBR Painterly Realism v4.0 (smooth normals + creased bevels <= 38 deg, 4x 512x512 embedded PNG Albedo/Normal/ORM/Emissive atlases)"
+  },
+  "upgrade_highlights": [
+    "Dung moi mo hinh 3 cap do (Level_1: 328 tris, Level_2: 427 tris, Level_3: 874 tris -> tong 1.629 tris <= 3.500 tris, 3 DC/cap, 551,1 KB <= 1,5 MB).",
+    "Vong gac 2 mai cong chong diem Dong Son (Level_3) kem bo dau Chim Lac ma vang dong, dai tuong dat dam Co Loa #B99164 va chan da ong rieu xanh #5E8C3E.",
+    "Canh cua go doi dong dinh dong & dau noi mat troi, cau go ban le bac qua hao Hoang Giang co day xich sat & can doi trong, cap trong dong canh cong, co phuon son mai do son va lu lua Emissive soi dem."
+  ]
+}

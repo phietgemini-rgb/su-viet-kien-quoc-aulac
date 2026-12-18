@@ -1,0 +1,71 @@
+{
+  "schema_version": "5.0.0",
+  "report_type": "REFINE_V5_GOLD_MASTER",
+  "release_tier": "gold_master_steam_1.0",
+  "task_id": "VO25",
+  "refine_task_id": "REFINE_VO25_v5",
+  "lane": "UI_CODE_PACKAGING",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo25_7b4e",
+  "schedule_name": "AULAC_VO25",
+  "generated_at_utc": "2026-12-17T17:50:30Z",
+  "qa_status": "PASS",
+  "deliverables": {
+    "spec_markdown": {
+      "path": "03_SOURCE_CODE/packaging/ui_steam_packaging_spec.md",
+      "drive_file_id": "1UjPn0kAeueh7l24m0JZ9Ri-MnszvGPkU",
+      "view_url": "https://drive.google.com/file/d/1UjPn0kAeueh7l24m0JZ9Ri-MnszvGPkU/view?usp=drivesdk",
+      "bytes": 86338,
+      "lines": 2184,
+      "headings": 21,
+      "sha256": "696284c67ebe9cbae9cf163ed42a140978963db7799d2174e0e8dcdbcc5ae0bb"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/VO25_steam_packaging_qa_v5.jpg",
+      "drive_file_id": "1GfwgzoJXa_-hZN01c9peN2mq41nlZj4L",
+      "view_url": "https://drive.google.com/file/d/1GfwgzoJXa_-hZN01c9peN2mq41nlZj4L/view?usp=drivesdk",
+      "bytes": 738684,
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 (DejaVuSans)",
+      "sha256": "111ee05393c238b999b8a54074dab1f78ae0f4a8838a01bc73124ed5fa9dbc64",
+      "visual_inspection": "PASS (zero clipping, zero overlapping text, clean Vietnamese diacritics)"
+    }
+  },
+  "automated_checks": {
+    "utf8_replacement_chars": 0,
+    "placeholders_found": 0,
+    "node_syntax_check_js_blocks": {
+      "passed": 4,
+      "total": 4,
+      "status": "PASS"
+    },
+    "json_parse_blocks": {
+      "passed": 3,
+      "total": 3,
+      "status": "PASS"
+    },
+    "achievements_verified": {
+      "count": 15,
+      "range": "ACH_AULAC_01..ACH_AULAC_15",
+      "bilingual_vi_en": true,
+      "status": "PASS"
+    },
+    "vo30_v4_auditor": {
+      "command": "qa_units_ui_audit_pack.py v4.0.0 --tasks VO25 --strict-pbr --strict-v3 --strict-v4 --require-all",
+      "exit_code": 0,
+      "pass": 1,
+      "warn": 0,
+      "fail": 0,
+      "missing": 0
+    }
+  },
+  "v5_gold_master_highlights": [
+    "package.json v5.0.0 with npm run qa:v5 (--strict-v4), npm run verify:gold-master (--production --gold-master), and npm run release:gold-master",
+    "Atomic Steam Cloud Audio & Accessibility Sync (steam:saveAudioAccessibility / steam:loadAudioAccessibility -> svkq_audio_accessibility_v5.json) synced with VO26 Gold Master v5.0.0 (4 mastering presets, bilingual VI/EN directional captions, Steam Deck font >= 14px)",
+    "Steam Input Action Sets & Glyph Profile IPC (steam:setActionSet / steam:getInputGlyphProfile) for MenuControls, RTSBattlefield, RadialCommand16 synced with VO23 & VO28",
+    "Deterministic zero-side-effect runGoldMasterSelfCheck() across Renderer, Preload, and Main Process",
+    "verify_release_bundle.js --gold-master enforcing VO30 --strict-v4 GLB binary rules (indexed geometry, TANGENT VEC4, >=2 Socket_*/Anchor_*, gltf.extras, zero steam_appid.txt) and outputting release_manifest_v5.json",
+    "Section 12 Gold Master Steam 1.0 Sign-off Matrix covering Windows EV Authenticode, macOS Apple Notarization (xcrun notarytool), Steam Linux Runtime 3.0 (sniper), and SteamPipe RC-to-default promotion"
+  ]
+}

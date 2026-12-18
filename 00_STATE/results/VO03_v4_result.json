@@ -1,0 +1,90 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO03",
+  "lock_id": "REFINE_VO03_v4",
+  "phase": "phase4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo03_v4_6d4e",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO03",
+  "completed_at_utc": "2026-12-17T16:33:40Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Bộ binh giáo đồng Âu Lạc — Masterwork Integration v4.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "lock_file_id": "1oPwkBdljjz7q9LNjzR2mV53ignT4LnsS",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_spearman.glb",
+      "drive_file_id": "17cyfubuTq6EEARc2FDCO4WLxgUgGEjA8",
+      "view_url": "https://drive.google.com/file/d/17cyfubuTq6EEARc2FDCO4WLxgUgGEjA8/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "bytes": 524416,
+      "size_kb": 512.12,
+      "sha256": "2baf7e1f8a1b8cdc8b0845560d5263ecde2fa5a6fb17e4dc423231d8e611a459"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO03_spearman_qa.jpg",
+      "drive_file_id": "1oaXn_ou8QquZEUwQ_0QuOo2VpG8YjiwZ",
+      "view_url": "https://drive.google.com/file/d/1oaXn_ou8QquZEUwQ_0QuOo2VpG8YjiwZ/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "bytes": 243615,
+      "size_kb": 237.91,
+      "resolution": "1600x1120",
+      "jpeg_quality": 95,
+      "sha256": "4f6bfb53f1f4aab2e628ae251eb5efd1a996f2b677eb560731d884e859b0337d"
+    }
+  ],
+  "metrics": {
+    "triangles": 1190,
+    "indexed_vertices": 2157,
+    "unindexed_vertices": 3570,
+    "vertex_reduction_pct": 39.6,
+    "draw_calls": 3,
+    "glb_size_kb": 512.12,
+    "crease_angle_deg": 38.0,
+    "smooth_vertices": 3052,
+    "creased_vertices": 518,
+    "has_tangent_vec4": true,
+    "occlusion_texture_wired_materials": 3,
+    "embedded_pbr_textures": {
+      "albedo_jpg_q92_512_kb": 45.92,
+      "orm_png_lossless_512_kb": 153.33,
+      "normal_png_lossless_384_kb": 184.12,
+      "bronze_glint_emissive_png_256_kb": 13.15
+    },
+    "emissive_materials": 2,
+    "emissive_factors": {
+      "Mat_PBR_Spearman_Bronze_Spear": [0.22, 0.17, 0.06],
+      "Mat_PBR_Spearman_Lacquer_Bronze_Shield": [0.16, 0.12, 0.04]
+    },
+    "socket_nodes": [
+      "Socket_Spear_Tip_VFX",
+      "Socket_Spear_Collar_VFX",
+      "Socket_Shield_Block_VFX",
+      "Socket_Hand_R_Grip",
+      "Socket_Hand_L_Grip",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-0.41621, 0.0, -0.79072],
+    "bounds_max": [0.41621, 1.92644, 0.79072],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all)",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "visual_inspection": "PASS — 4 góc nhìn PBR sắc nét kèm dải 4 bản đồ PBR (Albedo/ORM/Normal/Emissive) và hệ 8 điểm neo Socket_*."
+  },
+  "v4_upgrades": [
+    "Bổ sung bản đồ Emissive 256x256 PNG không mất dữ liệu ánh kim đồng Đông Sơn (emissiveFactor [0.22, 0.17, 0.06] cho mũi giáo/vòng cổ đồng và [0.16, 0.12, 0.04] cho tâm mặt trời khiên).",
+    "Tích hợp đủ 8 điểm neo Socket_* (Spear_Tip_VFX, Spear_Collar_VFX, Shield_Block_VFX, Hand_R_Grip, Hand_L_Grip, Unit_Audio, Unit_HUD, Unit_Ground) bám sát tọa độ hình học thực tế.",
+    "Nhúng siêu dữ liệu chiến thuật gltf.extras tại cả asset.extras và unit_aulac_spearman_root liên kết đồng bộ VO12, VO22, VO26, VO27, VO28, VO29.",
+    "Đạt chứng nhận PASS 100% trên VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all) với 0 WARN, 0 FAIL."
+  ]
+}

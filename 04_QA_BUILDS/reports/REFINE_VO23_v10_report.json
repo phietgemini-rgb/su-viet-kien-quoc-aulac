@@ -1,0 +1,50 @@
+{
+  "schema_version": "10.0.0",
+  "phase": "phase_10_day_one_master_v10",
+  "release_candidate": "rc-steam-1.0-v10",
+  "release_tier": "day-one-master-v10",
+  "target_platforms": [
+    "SteamDeck_OLED_60FPS",
+    "Desktop_4K_HDR"
+  ],
+  "task_id": "VO23",
+  "action": "REFINE_VO23_v10",
+  "worker_id": "vo23_f2c8",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at_utc": "2026-12-17T22:36:47Z",
+  "deliverable": {
+    "path": "03_SOURCE_CODE/ui/ui_icons_buildings_svg.json",
+    "size_bytes": 447518,
+    "sha256": "f0c1b4c573c7ccb40e673319964b95438c3d9388fb8f3fc96d939cb973829de4",
+    "icon_count": 16,
+    "svg_gradient_shaders": 176
+  },
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/VO23_icons_buildings_qa_v10.jpg",
+    "dimensions_px": [
+      1600,
+      1120
+    ],
+    "quality": 95,
+    "size_bytes": 809521,
+    "sha256": "80d9b0a9e6d72d59907d196f3ce4e18f2850f617c0f2cc6f1fe403c585d7fd13",
+    "renderer": "PyCairo 4x-SSAA True-SVG + PIL (Day-One Master OLED/4K HDR + 5-LUT)"
+  },
+  "auditor": {
+    "script": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "version": "9.0.0",
+    "drive_file_id": "1YFu_nE4Ml1hXpH7RC7zDu2NUDr3N63S9",
+    "flags": "--tasks VO23 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --require-all --no-write",
+    "exit_code": 0,
+    "status": "PASS",
+    "warnings": 0,
+    "errors": 0
+  },
+  "upgrades_v9_to_v10": [
+    "Bổ sung v10_day_one_master_hud_manifest (day-one-master-v10 / rc-steam-1.0-v10, bake atlas cold-start <= 1.8ms, zero-allocation HUD frame loop, Steam Deck Verified DPI scale 1.0..2.0, 5 chế độ LUT mù màu/OLED) đồng bộ chuẩn với VO24 v10.0.0.",
+    "Đồng bộ buildings_catalog_v9.json (v9_silhouette_readability_and_morale_cascade + v9_endgame_wave_repair_and_siege_logistics): nhúng điểm tương phản silhouette, DPS đồn trú có hào quang Trống Đồng (+14% tốc đánh, -10% sát thương nhận), thời gian trụ Xung Xa Tần L3 theo 3 mức độ khó (Story / Standard / Legendary) vào v10_day_one_master_signoff cho 16/16 icon.",
+    "Đồng bộ audio_sfx_spec_v9.json (csm_distance_lod_audio_scaler_v9, 4-cascade CSM, DSP CPU <= 4.2% ở 24 giọng, 0 byte GC alloc/quantum) cùng mã ghim Steam Cloud HUD và viền focus tay cầm 2px cho 16/16 icon.",
+    "Nâng cấp toàn bộ 16 gốc <svg> lên data-version='10.0.0' data-release-tier='day-one-master-v10' (16/16 XML hợp lệ, 176 gradient SVG, 0 '#' thô trong RFC-3986 Data-URI) và bảo toàn 100% tương thích ngược v1..v9.",
+    "Vượt qua kiểm định VO30 qa_units_ui_audit_pack.py v9.0.0 với trọn bộ 8 cờ nghiêm ngặt (--strict-pbr --strict-v3 .. --strict-v9 --require-all): PASS 1/1, 0 lỗi, 0 cảnh báo."
+  ]
+}

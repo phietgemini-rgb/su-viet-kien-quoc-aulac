@@ -1,0 +1,43 @@
+{
+  "schema_version": "5.0.0",
+  "phase": "phase_5_gold_master_v5",
+  "task_id": "VO23",
+  "action": "REFINE_VO23_v5",
+  "worker_id": "vo23_7f2b",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at_utc": "2026-12-17T17:32:27Z",
+  "deliverable": {
+    "path": "03_SOURCE_CODE/ui/ui_icons_buildings_svg.json",
+    "size_bytes": 372446,
+    "sha256": "67b158203c2f6c783531efa844f33595c40fb08e118a8ca09dcb03ea24776751",
+    "icon_count": 16
+  },
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/VO23_icons_buildings_qa_v5.jpg",
+    "dimensions_px": [
+      1600,
+      1080
+    ],
+    "quality": 95,
+    "size_bytes": 743959,
+    "sha256": "5ae7e48bef012ec13742ccc701ee8a3c3939c1b902be669d9bf47eaf7328d7fc",
+    "renderer": "PyCairo 4x-SSAA True-SVG + PIL"
+  },
+  "auditor": {
+    "script": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "version": "4.0.0",
+    "drive_file_id": "1KWRcvQHvxDtKWv15YJ1-B2FnJ4pUBYk_",
+    "flags": "--tasks VO23 --strict-pbr --strict-v3 --strict-v4 --require-all --no-write",
+    "exit_code": 0,
+    "status": "PASS",
+    "warnings": 0,
+    "errors": 0
+  },
+  "upgrades_v4_to_v5": [
+    "Đồng bộ 16/16 icon với mã âm thanh thực tế đã xác minh từ audio_sfx_spec_v4.json (audio_cues_v5_verified, 0 mã chưa xác minh, 15 mã SFX/Stinger duy nhất).",
+    "Đồng bộ dữ liệu không gian & tiến độ EHP từ buildings_catalog_v4.json (10/10 công trình lõi có v5_spatial_footprint_telemetry đơn điệu + 4/4 tường/bẫy có glb_path và required_nodes).",
+    "Bổ sung v5_gold_master_sprite_atlas_manifest (lưới 4x4 cho GPU Texture Atlas 512px và 1024px, tọa độ UV chuẩn hóa, symbol_id cho single-draw-call HUD batching và mã băm SHA-256 từng SVG).",
+    "Cập nhật thuộc tính gốc SVG lên data-version='5.0.0' và data-atlas-cell='rXcY' (16/16 XML hợp lệ, 0 ký tự '#' thô trong RFC-3986 Data-URI) cùng chứng nhận Steam Deck Verified & WCAG AA.",
+    "Xuất bảng kiểm định True-SVG 4x-SSAA VO23_icons_buildings_qa_v5.jpg (1600x1080 JPEG Q95) hiển thị 16 icon (Normal/Hover/Disabled), ô Atlas UV, mã SFX v4 và vượt qua VO30 v4.0.0 --strict-v4 với 0 lỗi/0 cảnh báo."
+  ]
+}

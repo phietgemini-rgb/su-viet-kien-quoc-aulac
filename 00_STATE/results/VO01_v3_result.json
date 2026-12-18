@@ -1,0 +1,80 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO01",
+  "phase": "phase_3_masterwork_pbr_v3",
+  "worker_id": "vo01loop_v3_9b4d",
+  "schedule_name": "AULAC_VO01",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_AULAC",
+  "title": "Nâng cấp v3.0.0 Masterwork Stylized PBR Mô hình 3D Tướng An Dương Vương (Hero)",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "finished_at_utc": "2026-12-17T15:22:05Z",
+  "deliverables": [
+    "02_ASSETS_3D/units_aulac/char_hero_an_duong_vuong.glb",
+    "04_QA_BUILDS/contact_sheets/VO01_adv_qa_v3.jpg"
+  ],
+  "deliverables_detail": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_hero_an_duong_vuong.glb",
+      "drive_file_id": "1kpdexeJmBEkT7iApwezussfFYyT6Buuk",
+      "folder_id": "1tiyMentcd49U6m2YU4VRQObw3YAZoKjx",
+      "mime_type": "model/gltf-binary",
+      "bytes": 538012,
+      "size_kb": 525.4,
+      "sha256": "72341adca004abd7fe34819023f63375d6112c66e2c99497c47bb9c0741a68c4",
+      "view_url": "https://drive.google.com/file/d/1kpdexeJmBEkT7iApwezussfFYyT6Buuk/view?usp=drivesdk"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO01_adv_qa_v3.jpg",
+      "drive_file_id": "1sXd1ewXwFOELsmqyUWhaF3A3RapLtMDc",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "dimensions_px": [1600, 1210],
+      "jpeg_quality": 95,
+      "bytes": 379278,
+      "sha256": "ef685d6ce9779c11ef1c15a06856e10c23c4b7b4828b9c2762b288751b6d0765",
+      "view_url": "https://drive.google.com/file/d/1sXd1ewXwFOELsmqyUWhaF3A3RapLtMDc/view?usp=drivesdk"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "total_tris": 1186,
+    "tris_budget": "250..1200",
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "packed_pbr_textures": 9,
+    "pbr_texture_resolution": "224x224px (Albedo/Normal/ORM x 3 Dual-Zone Atlases)",
+    "crease_angle_deg": 38.0,
+    "emissive_nothan_kimquy": [0.14, 0.1, 0.02],
+    "node_count": 8,
+    "core_nodes_vo12_compat": [
+      "Hero_AnDuongVuong",
+      "Body_ScaleArmor_Helmet",
+      "Cape_AuLac_Crimson",
+      "Weapon_NoThan_KimQuy"
+    ],
+    "socket_nodes_added": [
+      "Socket_NoThan_Muzzle",
+      "Socket_KimQuy_Aura",
+      "Socket_Crown_Banner",
+      "Socket_Hero_Ground"
+    ],
+    "bounds_m": {
+      "min_x": -0.471,
+      "max_x": 0.482,
+      "min_y": 0.0,
+      "max_y": 2.185,
+      "min_z": -0.54,
+      "max_z": 0.959
+    },
+    "pivot_bottom_center_ok": true,
+    "zero_nan_inf": true,
+    "vo30_v2_strict_pbr_audit": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1",
+    "qa_contact_sheet_visually_inspected": true
+  },
+  "notes": "Hoàn tất nâng cấp Pha 3 (v3.0.0 Masterwork) cho Tướng An Dương Vương (VO01) sau khi xác nhận 30/30 Pha 1 và 30/30 Pha 2 đã xong: nâng mật độ 9 bản đồ PBR lên 224x224px (+36% điểm ảnh) kèm hiệu ứng oxy hóa đồng xanh Đông Sơn (#4A7C6F) trong khe vảy giáp, bổ sung ánh phát sáng nhẹ emissiveFactor trên Nỏ Thần Kim Quy, gắn 4 node socket liên-module (VFX VO27, Audio VO26, HUD VO28, Sĩ khí VO10) giữ nguyên 3 draw calls và tương thích 100% bộ rig VO12, đạt 2/2 PASS (0 WARN, 0 FAIL) với bộ kiểm định VO30 v2.0.0 --strict-pbr và kèm bảng ảnh QA 6 góc + dải xem trước PBR JPEG Q95."
+}

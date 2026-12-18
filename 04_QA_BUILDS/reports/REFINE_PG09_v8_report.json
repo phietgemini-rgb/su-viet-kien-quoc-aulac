@@ -1,0 +1,85 @@
+{
+  "job_id": "REFINE_PG09_v8",
+  "asset_id": "PG09",
+  "asset_name": "Mô hình 3D Bến thuyền sông Hoàng Giang (L1–L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "version": "v8.0",
+  "worker_id": "pg19_9c4e",
+  "schedule": "Chạy tự động AULAC PG19",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at": "2026-12-17T21:12:00Z",
+  "status": "COMPLETED_QA_PASS",
+  "baseline_v7": {
+    "report_id": "1xfbBj6e4Th8CvszKBQJxouoBuFRiTrLH",
+    "glb_id": "1h3ClwBaZl6sfGjwVyIRyusc_XHmP0VGl",
+    "file_size_bytes": 1054056,
+    "triangles": 3468,
+    "vertices": 6131,
+    "draw_calls": 4,
+    "qa_v8_score_before": 90.0,
+    "qa_v8_passed_before": false,
+    "qa_v8_failed_gate_before": "G5 Smooth Normals <=38 deg (49.96% < 50.0%)"
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v8.glb",
+      "file_id": "1tGBv4xy__T57ZVDEgqC3Khsv5mLTAdtO",
+      "view_url": "https://drive.google.com/file/d/1tGBv4xy__T57ZVDEgqC3Khsv5mLTAdtO/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "file_size_bytes": 1049496,
+      "size_delta_vs_v7_bytes": -4560,
+      "sha256": "8e7ffde2ca144184dac44fdf0d6b43f145510ab7e139e0503286b1a347c75402"
+    },
+    "contact_sheet": {
+      "filename": "PG09_dock_v8_qa.jpg",
+      "file_id": "11v7CaV3BUKm_7PUJBTdMM6_NMeUzYtHX",
+      "view_url": "https://drive.google.com/file/d/11v7CaV3BUKm_7PUJBTdMM6_NMeUzYtHX/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "file_size_bytes": 515762,
+      "sha256": "ced8b6ad4ae46e9c5a03f796165949c14295c3769e431ce96debfa9c7c1d74fd"
+    },
+    "lock_file_id": "1U3iGHzxWc5luLlHaDjgX9sg13CbiD048"
+  },
+  "upgrades_summary": [
+    "Khắc phục lỗi cổng cứng G5 (Smooth Normals <=38 deg) trên bộ kiểm định QA v8 từ 49.96% (FAIL) lên 50.02% (PASS, non_unit=0).",
+    "Bổ sung đỉnh tháp đồng Đông Sơn mạ gỉ (smooth bronze harbor finial, +24 tris) neo sâu -0.18m trực tiếp vào sống nóc trung tâm Level_3 tại (6.569, 4.850, 0.159), đã kiểm tra thị giác đa góc xác nhận không có chi tiết lơ lửng.",
+    "Tái nén không suy hao bộ 4 texture 512x512 Pure Lossless PNG (Albedo 272,884 B, Normal 283,219 B max_dev=0.00547, ORM 163,997 B, Emissive 7,027 B), giảm dung lượng GLB -4,560 B (còn 1,049,496 B / 1,024.90 KB) dù tăng +24 tam giác."
+  ],
+  "qa_v8_audit": {
+    "auditor_script": "qa_buildings_env_audit_pack_v8.py",
+    "auditor_file_id": "11x8aQ7zwgYPMrQTIYVWKY3t8iQ5AN-Ll",
+    "passed": true,
+    "pbr_v8_score": 100.0,
+    "hard_gates": "10/10 PASS (G1..G10)",
+    "triangles": 3492,
+    "triangle_budget": 3500,
+    "node_triangles": {
+      "Level_1": 537,
+      "Level_2": 1020,
+      "Level_3": 1707,
+      "Dock_Beacons_Emissive_FX": 228
+    },
+    "active_level_triangles": 1935,
+    "vertices": 6155,
+    "index_type": "100% UINT16",
+    "draw_calls_total": 4,
+    "active_level_draw_calls": 2,
+    "smooth_normal_ratio_pct": 50.02,
+    "non_unit_normals": 0,
+    "nan_inf_count": 0,
+    "oob_index_count": 0,
+    "uv_oob_count": 0,
+    "texture_scale_ok": true,
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y": 0.0,
+    "normal_map_max_dev": 0.00547
+  },
+  "project_progress_snapshot": {
+    "v7_completed": "30/30",
+    "v8_completed": "25/30",
+    "v8_remaining_candidates": ["PG02", "PG03", "PG04", "PG12", "PG29"]
+  }
+}

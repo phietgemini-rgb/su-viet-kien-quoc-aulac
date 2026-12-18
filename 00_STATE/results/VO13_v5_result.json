@@ -1,0 +1,85 @@
+{
+  "schema_version": "5.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO13",
+  "lock_id": "REFINE_VO13_v5",
+  "lock_file_id": "1lsF1QSaKOPLXNnUIKW0tRA1mOKu00HIq",
+  "phase": "phase_5_gold_master_v5",
+  "version": "5.0.0",
+  "worker_id": "vo13_v5_8a2f",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO13",
+  "completed_at_utc": "2026-12-17T17:37:35Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Bộ binh giáo quân Tần/Triệu — Gold Master v5.0.0",
+  "workstream": "ASSET_UNIT_ENEMY",
+  "style_contract_version": "2.0.0",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb",
+      "drive_file_id": "1AwRBzd9nusQhzYDgWxl0wldMl0ydWHz4",
+      "view_url": "https://drive.google.com/file/d/1AwRBzd9nusQhzYDgWxl0wldMl0ydWHz4/view?usp=drivesdk",
+      "bytes": 531400,
+      "size_kb": 518.95,
+      "sha256": "7a0f160690dbc29e91531e502813d9be8f88f0a5883462c1fef3eba7a4aabf97"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO13_qin_infantry_qa.jpg",
+      "drive_file_id": "1OvimMS7FTvu53p4w0ODUu_V9kalLQ0-7",
+      "view_url": "https://drive.google.com/file/d/1OvimMS7FTvu53p4w0ODUu_V9kalLQ0-7/view?usp=drivesdk",
+      "bytes": 496140,
+      "size_kb": 484.51,
+      "resolution": "1600x1180",
+      "jpeg_quality": 95,
+      "sha256": "24d18ace55452ff8dcb3c2d4956736e1afe2b9847b02801d949eee103b24e10f"
+    }
+  ],
+  "metrics": {
+    "triangles": 1136,
+    "vertices_indexed": 1833,
+    "indexed_primitives": 3,
+    "unindexed_primitives": 0,
+    "draw_calls": 3,
+    "glb_size_kb": 518.95,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "max_normal_unit_error": 8.25e-08,
+    "max_tangent_dot_normal": 3.52e-08,
+    "pbr_textures": "4x 512x512 HD (3 Albedo JPEG Q92 + 1 Steel-Glint Emissive PNG) + 6x 256x256 Lossless PNG (3 Normal + 3 ORM)",
+    "packed_textures_total": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.18, 0.16, 0.21],
+    "socket_count": 10,
+    "socket_nodes": [
+      "Socket_Weapon_Ji_Tip",
+      "Socket_Weapon_Ge_Hook",
+      "Socket_Weapon_Tassel",
+      "Socket_Weapon_ButtCap",
+      "Socket_Hand_R_Grip",
+      "Socket_Hand_L_Grip",
+      "Socket_Head_Topknot",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-0.42188, 0.0, -0.34094],
+    "bounds_max": [0.53476, 2.01218, 0.58104],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v4.0.0",
+    "auditor_drive_file_id": "1KWRcvQHvxDtKWv15YJ1-B2FnJ4pUBYk_",
+    "flags": "--tasks VO13 --strict-pbr --strict-v3 --strict-v4 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "PASS 2/2 | WARN 0 | FAIL 0 | MISSING 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1",
+    "visual_inspection": "PASS — 6 góc nhìn 2x-SSAA sắc nét ở độ phân giải 512px HD, dải 10 bản đồ PBR (4x512 / 6x256) và bảng 10 Socket_* rõ ràng không cắt chữ."
+  },
+  "v5_gold_master_upgrades": [
+    "Nâng cấp 4 bản đồ chủ chốt (3 Albedo + 1 Steel-Glint Emissive trên lưỡi kích Tần) lên 512x512px HD kết hợp 6 bản đồ Normal/ORM 256x256px PNG lossless trong tổng dung lượng 518.95 KB (<= 600 KB).",
+    "Áp dụng trực giao Gram-Schmidt hai lượt cho TANGENT VEC4 (max |T·N| = 3.52e-8, max_normal_unit_error = 8.25e-8), giữ crease <= 36° và 3/3 primitive indexed UINT16.",
+    "Mở rộng từ 8 lên 10 điểm neo Socket_* (bổ sung Socket_Weapon_ButtCap và Socket_Head_Topknot) cùng siêu dữ liệu Gold Master v5.0.0 (lod_profile 60 FPS Steam Deck/WebGL2 + liên kết VO12/VO22/VO26/VO27/VO28/VO29).",
+    "Đạt chứng nhận PASS 100% trên VO30 v4.0.0 (--strict-pbr --strict-v3 --strict-v4 --require-all) với 0 WARN, 0 FAIL, GLB PBR v2/v3/v4 đều 1/1."
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "job_id": "REFINE_PG09_v3",
+  "base_task_id": "PG09",
+  "phase": "phase_2_stylized_pbr_v3",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg26_4a8d",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T15:53:10Z",
+  "selection_reason": "Toan bo 30/30 PG da hoan tat v2, REFINE_PG26_v3 da hoan tat va REFINE_PG08_v3 dang khoa -> chon PG09 (bld_river_dock_l1_l3_v3.glb) la tai san 3D chua co v3 tiep theo.",
+  "deliverables": {
+    "glb_asset": {
+      "path": "02_ASSETS_3D/buildings/bld_river_dock_l1_l3_v3.glb",
+      "drive_file_id": "1J-7WqeSO8Ajv_3-S-ePQJTLZk1LImwSq",
+      "drive_url": "https://drive.google.com/file/d/1J-7WqeSO8Ajv_3-S-ePQJTLZk1LImwSq/view?usp=drivesdk",
+      "size_bytes": 727128,
+      "sha256": "e01889f4fa30264b60fb696d0b3be84fbf2fadd7d21f9fdd9f2e86e6310788d0"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG09_dock_v3_qa.jpg",
+      "drive_file_id": "1iCZFJkCe-DlC8c1n_UwHyN1PDoxVOzBz",
+      "drive_url": "https://drive.google.com/file/d/1iCZFJkCe-DlC8c1n_UwHyN1PDoxVOzBz/view?usp=drivesdk",
+      "dimensions": [1600, 1080],
+      "format": "JPEG Q95",
+      "size_bytes": 519084,
+      "sha256_prefix": "adf54538532b2e8e"
+    }
+  },
+  "qa_checks": {
+    "format": "glTF 2.0 binary (.glb)",
+    "magic_header_valid": true,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meter",
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "bbox_min": [-3.644, 0.0, -3.775],
+    "bbox_max": [4.106, 6.317, 4.124],
+    "zero_nan_inf": true,
+    "total_triangles": 3463,
+    "tris_by_level": {
+      "Level_1": 802,
+      "Level_2": 1123,
+      "Level_3": 1538
+    },
+    "total_vertices": 6519,
+    "draw_calls_per_level": 3,
+    "poly_budget_pass": true,
+    "draw_call_budget_pass": true,
+    "size_budget_pass": true,
+    "shading_style": "Stylized PBR Painterly Realism v3.0 (smooth normals + creased bevels <= 38 deg, 4x 512x512 embedded PNG Albedo/Normal/ORM/Emissive atlases)"
+  },
+  "upgrade_highlights": [
+    "Nang cap chi tiet hinh hoc tu 2.348 tris (v2) len 3.463 tris (v3, <= 3.500 tris PASS) cho 3 cap do Level_1 (802), Level_2 (1.123), Level_3 (1.538).",
+    "Nhung bo 4 ban do PBR 512x512 (Albedo, Sobel Normal, ORM, Emissive) theo bang mau Dong Son v2.0 (go lim, coc rieu xanh, mai tranh cong hinh thuyen, dong thau patina #4A7C6F, son mai do son #B33228).",
+    "Bo sung kien truc mai cong 2 tang chong diem co sung Chim Lac dong thau, gian toi ròng roc banh rang dong treo kien hang, trong dong ben cang, cap lu den hieu phat sang ban dem (Emissive) va chien thuyen mong dong gan khien son mai."
+  ]
+}

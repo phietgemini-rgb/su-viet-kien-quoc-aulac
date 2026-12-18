@@ -1,0 +1,81 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO08",
+  "lock_id": "REFINE_VO08_v4",
+  "phase": "phase_4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo08_v4_7e2a",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO08",
+  "completed_at_utc": "2026-12-17T17:00:35Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Dân làng & thợ đắp thành Âu Lạc — Masterwork Integration v4.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "lock_file_id": "1RsyJH89rtLK9J-oaJyEQn0qWlmlYSXhu",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_villager_builder.glb",
+      "drive_file_id": "1tBs-POWuTU09UDtQneBavvF6iMJ37tX4",
+      "view_url": "https://drive.google.com/file/d/1tBs-POWuTU09UDtQneBavvF6iMJ37tX4/view?usp=drivesdk",
+      "bytes": 518428,
+      "size_kb": 506.28,
+      "sha256": "cf44aa804bf4e7b284ac25a00ce377e829f8f6fcbe0be440833bd32d3fcbd035"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO08_villager_qa.jpg",
+      "drive_file_id": "15ly8tXuEChw9uec5FcH6Y4mfK3cd05AF",
+      "view_url": "https://drive.google.com/file/d/15ly8tXuEChw9uec5FcH6Y4mfK3cd05AF/view?usp=drivesdk",
+      "bytes": 490109,
+      "size_kb": 478.62,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "sha256": "bf8250faa951ca781a108d62cac86d322571f1572a478689fb61733a78680c13"
+    }
+  ],
+  "metrics": {
+    "triangles": 1193,
+    "vertices_indexed": 2270,
+    "vertex_reduction_pct": 36.6,
+    "draw_calls": 3,
+    "glb_size_kb": 506.28,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "9x 256x256 HD PBR (Albedo JPEG Q94 + Normal PNG + ORM+AO PNG) + 1x 256x256 Dong Son Bronze Mallet Emissive PNG",
+    "packed_textures_total": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.18, 0.12, 0.03],
+    "node_count": 10,
+    "core_nodes_vo12_compat": [
+      "unit_aulac_villager_builder_root",
+      "Villager_Body_Attire_PBR",
+      "Villager_NonLa_EarthBaskets_PBR",
+      "Villager_Mallet_BronzeFittings_PBR"
+    ],
+    "socket_nodes": [
+      "Socket_Mallet_Hit",
+      "Socket_Mallet_Grip",
+      "Socket_Yoke_Load_Left",
+      "Socket_Yoke_Load_Right",
+      "Socket_Ground_Step",
+      "Socket_Unit_HUD"
+    ],
+    "has_tactical_extras": true,
+    "dimensions_m": [1.527, 1.792, 0.842],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all)",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "visual_inspection": "PASS — 6 góc sắc nét kèm dải 10 bản đồ PBR+Emissive 256px rõ ràng, không cắt chữ, không chồng lấn."
+  },
+  "v4_upgrades": [
+    "Siết góc nếp mượt crease <= 36°, tính TANGENT VEC4 trực chuẩn Gram-Schmidt và hàn đỉnh chỉ mục giảm 36,6% (3.579 -> 2.270 đỉnh).",
+    "Nâng trọn bộ 10 bản đồ HD 256x256 (3 Albedo JPEG Q94 + 3 Normal PNG + 3 ORM+AO PNG + 1 Bronze Mallet Emissive PNG kèm emissiveFactor [0.18, 0.12, 0.03]) gọn 506,28 KB (<= 600 KB).",
+    "Mở rộng 6 điểm neo Socket_* (Mallet_Hit, Mallet_Grip, Yoke_Load_Left, Yoke_Load_Right, Ground_Step, Unit_HUD) kèm extras tích hợp chéo VO12/VO22/VO24/VO26/VO28/VO29.",
+    "PASS 100% (2/2, 0 WARN, 0 FAIL) với VO30 v3.0.0 --strict-pbr --strict-v3 --require-all và ảnh QA 1600x1200 JPEG Q95."
+  ]
+}

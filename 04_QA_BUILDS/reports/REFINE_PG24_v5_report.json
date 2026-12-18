@@ -1,0 +1,57 @@
+{
+  "job_id": "REFINE_PG24_v5",
+  "task_id": "PG24",
+  "version": "v5",
+  "worker_id": "pg12_3f7b",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG12",
+  "completed_at_utc": "2026-12-17T17:42:50Z",
+  "status": "passed",
+  "style_contract": "ASSET_STYLE_CONTRACT_v2.0_Stylized_PBR_Painterly_Realism",
+  "asset": {
+    "path": "02_ASSETS_3D/environment/env_wooden_boats_civil.glb",
+    "drive_file_id": "1VdkT_PkW2-_4t7VegbsKn0ClLxudR3mv",
+    "view_url": "https://drive.google.com/file/d/1VdkT_PkW2-_4t7VegbsKn0ClLxudR3mv/view?usp=drivesdk",
+    "size_bytes": 539808,
+    "size_kb": 527.2,
+    "sha256": "fc25a4ae7b142b4608a4c675722b8b64f0cbc9e96979161c84c3562e007a54e5"
+  },
+  "contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/PG24_boats_qa_v5.jpg",
+    "drive_file_id": "1OW9DNzodEhQA0E-unjjaAIl3rhiHEi1_",
+    "view_url": "https://drive.google.com/file/d/1OW9DNzodEhQA0E-unjjaAIl3rhiHEi1_/view?usp=drivesdk",
+    "size_bytes": 175606,
+    "format": "JPEG_Q95_1560x620"
+  },
+  "geometry_qa": {
+    "total_triangles": 673,
+    "budget_max_triangles": 1500,
+    "total_vertices": 2019,
+    "draw_calls": 2,
+    "budget_max_draw_calls": 3,
+    "materials": ["mat_boats_civil_pbr", "mat_boats_lantern_emissive"],
+    "nodes": ["Boat_Sampan_Fishing", "Raft_Bamboo_Grain", "Boat_Cargo_Skiff"],
+    "variant_triangles": {
+      "Boat_Sampan_Fishing": 200,
+      "Raft_Bamboo_Grain": 289,
+      "Boat_Cargo_Skiff": 184
+    },
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-4.61, 0.0, -2.7],
+    "bbox_max": [4.61, 2.51, 2.7],
+    "crease_smooth_normals_deg": 38.0,
+    "watertight_outward_normals": true,
+    "zero_uv_atlas_bleed": true,
+    "nan_inf_count": 0
+  },
+  "pbr_textures": {
+    "resolution": "512x512",
+    "maps": ["Albedo (256c MedianCut PNG)", "Normal (Lossless PNG)", "ORM AO/Roughness/Metallic (256c PNG)", "Emissive Lanterns (256c PNG)"],
+    "upgrades_v5": [
+      "Three modular Hoang Giang river vessels strictly under environment budget (673/1,500 tris, 2 draw calls, 527.2 KB)",
+      "Boat_Sampan_Fishing with woven-bamboo tarred hull, arched sun canopy, wooden oar, fish basket and glowing prow lantern",
+      "Raft_Bamboo_Grain (7-log lashed bamboo pontoon, grain sacks, terracotta jars, steering pole & crimson Au Lac pennant) and Boat_Cargo_Skiff (ironwood cargo hull, crates & lantern)"
+    ]
+  }
+}

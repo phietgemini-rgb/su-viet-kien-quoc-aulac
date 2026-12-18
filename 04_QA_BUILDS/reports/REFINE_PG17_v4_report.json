@@ -1,0 +1,75 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "refine_task_id": "REFINE_PG17_v4",
+  "base_task_id": "PG17",
+  "worker_id": "pg03_9a3f",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG03",
+  "phase": "phase2_stylized_pbr_v4",
+  "version": 4,
+  "status": "qa_passed",
+  "style_standard": "Stylized PBR Painterly Realism v4.0 (5-Channel PBR Atlas 512px + Night-Siege Emissive, ASSET_STYLE_CONTRACT.json v2.0)",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_trap_stakes_caltrops.glb",
+      "drive_file_id": "1SHoDAyQAusgrfrx_PjJnBVMS2jTbrITy",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 768784,
+      "sha256": "a60c616034b7365772712b5fd3ce0ce5bd0fc3ffa1c98780cd326e2852c5549e"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG17_traps_v4_qa.jpg",
+      "drive_file_id": "1NF5DNQvWZvvfSOKm6NquGWPoys8HDa0J",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "size_bytes": 435260,
+      "sha256": "92e6626bd7c411a06de8351c18f910192e59ddd3b26bbadac1c0bcb6a71a0f3f"
+    }
+  ],
+  "qa_checks": {
+    "gltf_magic_valid": true,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "units": "meters",
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "nan_or_inf_count": 0,
+    "total_triangles": 2258,
+    "total_vertices": 3907,
+    "total_draw_calls": 3,
+    "poly_budget_pass": true,
+    "draw_call_budget_pass": true,
+    "file_size_budget_pass": true,
+    "size_kb": 750.8,
+    "smooth_normals_crease_deg": 38,
+    "pbr_atlas_resolution_px": 512,
+    "pbr_channels": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "occlusionTexture",
+      "emissiveTexture"
+    ],
+    "hierarchy": [
+      "bld_trap_stakes_caltrops",
+      "Level_1 -> Trap_Bamboo_Pit (750 tris)",
+      "Level_2 -> Trap_River_Stakes (722 tris)",
+      "Level_3 -> Trap_Bronze_Caltrops (786 tris)"
+    ],
+    "per_level_dims_m": {
+      "Level_1": [3.683, 1.196, 3.34],
+      "Level_2": [4.0, 1.758, 3.6],
+      "Level_3": [4.1, 1.295, 3.8]
+    },
+    "night_siege_emissive_verified": true,
+    "qa_image_format": "JPEG Q95",
+    "qa_image_dimensions_px": [1600, 1080]
+  },
+  "v4_upgrades_summary": [
+    "Toi uu dung luong nhe hon v3 (-79.3 KB: 750.8 KB vs 828.2 KB) va 2,258 tris / 3 draw calls trong khi giu tron bo 5 kenh Packed PBR Atlas 512x512 (Albedo, Tangent Normal, MetallicRoughness, Occlusion AO, Emissive).",
+    "Nang cap chi tiet ca 3 cap do: Level_1 (16 chong tre vat nhon dau hun lua + 2 phen nguy trang + 2 den nhua thong phat sang dem); Level_2 (11 coc go lim nghieng +Z bit mui giao dong + 4 tang da neo + mat nuoc Hoang Giang bong guong + 2 duoc canh song); Level_3 (2 ban chong go lim dai dong cam 24 mui 3 canh + 10 chong 4 chau + 2 chau nhua thong Emissive Night-Siege).",
+    "Xuat anh kiem dinh 4 khung JPEG Q95 (1600x1080) bao gom 3 khung ban ngay (L1/L2/L3) va 1 khung Night-Siege Emissive duoi anh trang."
+  ],
+  "finished_at_utc": "2026-12-17T16:44:30Z"
+}

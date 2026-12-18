@@ -1,0 +1,61 @@
+{
+  "task_id": "REFINE_PG22_v2",
+  "base_task_id": "PG22",
+  "phase": "phase_2_stylized_pbr_v2",
+  "title": "Nâng cấp Stylized PBR v2.0 — Cây đa cổ thụ, Cây gạo hoa đỏ & Khóm lau sậy ven hào",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg06_9c5e",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T14:39:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "outputs": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_banyan_ancient_trees_v2.glb",
+      "drive_file_id": "1mJyf9Hzsjc9jLtJFvrQ2f6gagOk9WxZF",
+      "view_url": "https://drive.google.com/file/d/1mJyf9Hzsjc9jLtJFvrQ2f6gagOk9WxZF/view?usp=drivesdk",
+      "size_bytes": 675792,
+      "size_kb": 660.0,
+      "sha256": "ecbe78df413501f2afe95d3344ad450cc5cef895681e92309a3a8d7e6c04f136"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG22_trees_v2_qa.jpg",
+      "drive_file_id": "1M_l-5f3cKq4hlTWe_YU5rYMXEN3jkcvw",
+      "view_url": "https://drive.google.com/file/d/1M_l-5f3cKq4hlTWe_YU5rYMXEN3jkcvw/view?usp=drivesdk",
+      "size_bytes": 531901,
+      "size_kb": 519.4,
+      "sha256": "b1a7ec0d280ba424bc3fd75df978b287f78efa3828fdce83a3e49aa5a3674aea",
+      "resolution": "1600x1120"
+    }
+  },
+  "qa_checks": {
+    "verdict": "PASS",
+    "total_triangles": 1478,
+    "triangle_budget": "150..1500",
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "glb_size_limit_mb": 1.0,
+    "embedded_textures": "9x 256x256 PNG (Albedo + Normal + ORM packed across 3 shared PBR materials)",
+    "shading": "Smooth normals with creased bevels <= 38 deg (no flat paper-craft)",
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot_rule": "Exact bottom-center (0.0, min_y=0.0, 0.0) on all 3 independent InstancedMesh nodes",
+    "integrity": "0 NaN/Inf, UINT16 indices, outward-wound CCW faces verified visually",
+    "nodes": {
+      "Banyan_Ancient": {
+        "triangles": 562,
+        "dimensions_m": [7.22, 7.05, 6.93],
+        "pivot_min_y": 0.0
+      },
+      "Kapok_Red_Blossom": {
+        "triangles": 594,
+        "dimensions_m": [5.71, 7.50, 5.69],
+        "pivot_min_y": 0.0
+      },
+      "Riverbank_Reeds": {
+        "triangles": 322,
+        "dimensions_m": [1.63, 2.11, 2.19],
+        "pivot_min_y": 0.0
+      }
+    }
+  }
+}

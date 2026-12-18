@@ -1,0 +1,80 @@
+{
+  "schema_version": "6.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO21",
+  "lock_id": "REFINE_VO21_v6",
+  "phase": "phase_6_release_candidate",
+  "release_candidate": "rc-steam-1.0",
+  "target_profile": "SteamDeck_60FPS",
+  "worker_id": "vo17_v6_a82d",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO17",
+  "completed_at_utc": "2026-12-17T19:08:05Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Công binh đuốc đốt bẫy — Release Candidate v6.0.0",
+  "style_contract_version": "2.0.0",
+  "lock_file_id": "1FVgeElhX_wxbrp9wo8BOjH6fFpF4k6Te",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_sapper_torch.glb",
+      "drive_file_id": "1B9UAPb5L8TQmjkkjBS3iLAZ40cc_jF8Z",
+      "view_url": "https://drive.google.com/file/d/1B9UAPb5L8TQmjkkjBS3iLAZ40cc_jF8Z/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 501732,
+      "size_kb": 489.97,
+      "sha256": "774a0245b14f2df96fd731cd8e157663acfcc944ba8b8a18645e9ba041553bf4"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO21_qin_sapper_qa.jpg",
+      "drive_file_id": "1Ewd8SYuD9nbmu6YxBEsvuwyWzWWC6zsd",
+      "view_url": "https://drive.google.com/file/d/1Ewd8SYuD9nbmu6YxBEsvuwyWzWWC6zsd/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "size_bytes": 309576,
+      "size_kb": 302.32,
+      "sha256": "2a2c6b688d8996ae33e7a800f9f8e57b5aa5b740315240c1c0363f9d2fda3830"
+    }
+  ],
+  "metrics": {
+    "triangles": 1139,
+    "vertices_indexed": 1715,
+    "draw_calls": 3,
+    "glb_size_kb": 489.97,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "texture_tier": "v5_gold_hd",
+    "pbr_textures": "4x 512x512 HD (3 Albedo + 1 Torch Emissive PNG) + 6x 256x256 PNG (3 Normal + 3 ORM)",
+    "packed_textures_total": 10,
+    "node_count": 14,
+    "socket_count": 10,
+    "socket_nodes": [
+      "Socket_Torch_Flame",
+      "Socket_Torch_Embers",
+      "Socket_Axe_Impact",
+      "Socket_Oil_Jar",
+      "Socket_Back_OilStrap",
+      "Socket_Hand_L_Grip",
+      "Socket_Hand_R_Grip",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ],
+    "dual_gltf_asset_extras": true,
+    "steam_deck_60fps_ready": true,
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v6.0.0",
+    "auditor_drive_file_id": "1QVbSTGcV1Agd3MOxcCwjWrPiN-NnCuMW",
+    "command": "--tasks VO21 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all --no-write",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1",
+    "visual_inspection": "PASS — 6 góc kiểm định 1600x1200 JPEG Q95 sắc nét cùng dải 10 bản đồ PBR 512px/256px."
+  },
+  "v6_release_candidate_upgrades": [
+    "Bổ sung metadata kép chuẩn Release Candidate v6.0.0 tại cả gltf.extras lẫn gltf.asset.extras (schema_version 6.0.0, phase_6_release_candidate, rc-steam-1.0, SteamDeck_60FPS, steam_deck_60fps_ready: true).",
+    "Giữ nguyên cấu trúc nhị phân hình học chỉ mục hóa (1.139 tris, 1.715 đỉnh, 3 draw calls), 10 bản đồ PBR HD (4x 512x512 + 6x 256x256 PNG) và 10 điểm neo Socket_* trong dung lượng 489,97 KB (<= 600 KB).",
+    "Vượt kiểm định VO30 v6.0.0 với toàn bộ cờ chặt nhất (--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all): PASS 2/2, 0 WARN, 0 FAIL."
+  ]
+}

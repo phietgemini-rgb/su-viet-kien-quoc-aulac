@@ -1,0 +1,84 @@
+{
+  "job_id": "REFINE_PG09_v9",
+  "asset_id": "PG09",
+  "asset_name": "Mô hình 3D Bến thuyền sông Hoàng Giang (L1–L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "config_version": "PROJECT_CONFIG.json v2.1",
+  "version": "v9.0",
+  "worker_id": "pg19_4f2d",
+  "schedule": "Chạy tự động AULAC PG19",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at": "2026-12-17T22:00:00Z",
+  "status": "COMPLETED_QA_PASS",
+  "baseline_v8": {
+    "report_id": "1wyGWL_KYdW9ZqHkz2u3rppNUGg5bYD4p",
+    "glb_id": "1tGBv4xy__T57ZVDEgqC3Khsv5mLTAdtO",
+    "file_size_bytes": 1049496,
+    "normal_map_max_dev": 0.00547,
+    "triangles": 3492,
+    "vertices": 6155,
+    "draw_calls": 4
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v9.glb",
+      "file_id": "1s9yVIoleHDCAp8McvChGeA3IUDJ3RhUg",
+      "view_url": "https://drive.google.com/file/d/1s9yVIoleHDCAp8McvChGeA3IUDJ3RhUg/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "file_size_bytes": 1048616,
+      "size_delta_vs_v8_bytes": -880,
+      "sha256": "d9b77f7238103f03373915ba6599a5d33d36c6a17853879ed825b5020167540d"
+    },
+    "contact_sheet": {
+      "filename": "PG09_dock_v9_qa.jpg",
+      "file_id": "1umNB8L1QcKKsc1pQMUdxD2retQI2nC3S",
+      "view_url": "https://drive.google.com/file/d/1umNB8L1QcKKsc1pQMUdxD2retQI2nC3S/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "file_size_bytes": 520702,
+      "sha256": "a03fc53c86a65eed5bb245bfa9520612b4b8192d317679268749e8f2ab1ef2c4"
+    },
+    "lock_file_id": "11yOzGqK1yPmglcQgf0tnoJaDLk7c22ra"
+  },
+  "upgrades_summary": [
+    "Tái chuẩn hóa lặp đơn vị (iterative RGB boundary search) cho bản đồ pháp tuyến 512x512 Pure Lossless PNG, siết chặt sai số normal_map_max_dev từ 0.00547 (v8) xuống 0.00450 (v9, giảm 17.7%).",
+    "Nén lại không suy hao đa chiến lược zlib (DEFAULT / FILTERED / RLE / HUFFMAN_ONLY) trên bộ 4 texture 512x512 Pure Lossless PNG (Albedo 272,884 B, Normal 283,396 B, ORM 163,955 B, Emissive 6,015 B), giảm dung lượng GLB thêm -880 B xuống còn 1,048,616 B (1,024.04 KB).",
+    "Giữ nguyên cấu trúc neo chặt đỉnh tháp đồng Đông Sơn Level_3, 3,492/3,500 tam giác, 6,155 đỉnh 100% UINT16, 4 draw calls tổng (2/4 active), pivot [0, 0, 0], min_y = 0.0000m, và vượt qua trọn vẹn 10/10 cổng cứng G1..G10 = 100.0/100 PASS."
+  ],
+  "qa_audit": {
+    "auditor_script": "qa_buildings_env_audit_pack_v8.py",
+    "passed": true,
+    "pbr_v8_score": 100.0,
+    "hard_gates": "10/10 PASS (G1..G10)",
+    "triangles": 3492,
+    "triangle_budget": 3500,
+    "node_triangles": {
+      "Level_1": 537,
+      "Level_2": 1020,
+      "Level_3": 1707,
+      "Dock_Beacons_Emissive_FX": 228
+    },
+    "active_level_triangles": 1935,
+    "vertices": 6155,
+    "index_type": "100% UINT16",
+    "draw_calls_total": 4,
+    "active_level_draw_calls": 2,
+    "smooth_normal_ratio_pct": 50.02,
+    "non_unit_normals": 0,
+    "nan_inf_count": 0,
+    "oob_index_count": 0,
+    "uv_oob_count": 0,
+    "texture_scale_ok": true,
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y": 0.0,
+    "normal_map_max_dev_v8": 0.00547,
+    "normal_map_max_dev_v9": 0.00450
+  },
+  "project_progress_snapshot": {
+    "v8_completed": "30/30",
+    "v9_completed_before_run": "12/30 (+ PG25_v9 released)",
+    "v9_completed_after_run": "13/30 (+ PG25_v9 released)"
+  }
+}

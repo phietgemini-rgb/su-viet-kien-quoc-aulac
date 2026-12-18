@@ -1,0 +1,79 @@
+{
+  "job_id": "REFINE_PG22_v6",
+  "task_id": "PG22",
+  "version": "v6.0",
+  "phase": "PHASE_6_STYLIZED_PBR_V6",
+  "status": "completed",
+  "qa_status": "PASS",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg22_6de6",
+  "completed_at_utc": "2026-12-17T18:22:35Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "outputs": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_banyan_ancient_trees.glb",
+      "file_id": "1H1g3KA_-eu3uoIX3yjT4LtrrZUxBJjSt",
+      "view_url": "https://drive.google.com/file/d/1H1g3KA_-eu3uoIX3yjT4LtrrZUxBJjSt/view?usp=drivesdk",
+      "bytes": 899792,
+      "sha256": "ef1a6b6b75e3f69d62c8645dbae969236425191a001f511ee4c516fa6f246021"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG22_trees_v6_qa.jpg",
+      "file_id": "1CtZYIIqlpj1AEbyK1CULcmUxjzw_efsU",
+      "view_url": "https://drive.google.com/file/d/1CtZYIIqlpj1AEbyK1CULcmUxjzw_efsU/view?usp=drivesdk",
+      "bytes": 642522,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "sha256": "ac179d4b74d290de2391d6f1e69e85306091a920c1ec1f6a53223b22617d46e5"
+    }
+  },
+  "metrics": {
+    "total_triangles": 1482,
+    "triangle_budget": "150..1500",
+    "total_vertices": 2397,
+    "draw_calls": 3,
+    "draw_call_budget": "<= 3",
+    "materials": 1,
+    "textures_embedded": 4,
+    "texture_maps": {
+      "albedo_512": "512x512 sRGB PNG (254,625 B)",
+      "normal_512": "512x512 Tangent-Space PNG (362,306 B)",
+      "orm_512": "512x512 Packed AO/Roughness/Metallic PNG (149,603 B)",
+      "emissive_256": "256x256 Night Siege Shrine Ember PNG (4,439 B)"
+    },
+    "file_size_budget_bytes": 1048576,
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "crease_angle_deg": 35.0,
+    "nan_inf_count": 0,
+    "unit_normals_verified": true,
+    "tangents_vec4_verified": true,
+    "nodes": {
+      "Tree_Banyan_Ancient": {
+        "triangles": 435,
+        "vertices": 676,
+        "bounds_m": [7.076, 7.494, 6.423],
+        "pivot_min_y": 0.0,
+        "scene_translation": [0.0, 0.0, 0.0]
+      },
+      "Tree_Kapok_Red": {
+        "triangles": 679,
+        "vertices": 1078,
+        "bounds_m": [6.042, 9.497, 5.912],
+        "pivot_min_y": 0.0,
+        "scene_translation": [8.4, 0.0, -1.2]
+      },
+      "Reeds_Riverbank": {
+        "triangles": 368,
+        "vertices": 643,
+        "bounds_m": [1.869, 2.423, 1.636],
+        "pivot_min_y": 0.0,
+        "scene_translation": [3.9, 0.0, 4.4]
+      }
+    }
+  },
+  "upgrades_from_v5": [
+    "Deepened baked ground-contact AO at ancient trunk bases and lower canopy undersides in the 512px ORM map for grounded AoE IV / Manor Lords shadow depth.",
+    "Increased 512px Tangent-Space Normal micro-relief (strength 5.0, normalScale 1.25) for crisper bark furrows, painterly foliage clusters, and fibrous riverbank reed blades.",
+    "Enhanced ancient buttress root flares on Tree_Banyan_Ancient (0.38) and Tree_Kapok_Red (0.44) while keeping canonical v1 node names, exact (0,0,0) pivots, 1,482 tris (<=1,500), 3 draw calls, 878.7 KB (<=1.0 MB), and 0 NaN/Inf."
+  ]
+}

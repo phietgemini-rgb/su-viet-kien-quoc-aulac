@@ -1,0 +1,95 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO14",
+  "refine_id": "REFINE_VO14_v3",
+  "phase": "phase_3_masterwork_pbr_v3",
+  "worker_id": "vo14_loop_v3_c8a2",
+  "schedule_name": "AULAC_VO14",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_ENEMY",
+  "title": "Nâng cấp v3.0.0 Masterwork Stylized PBR Mô hình 3D Lính khiên nặng quân Tần",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "submitted_at_utc": "2026-12-17T15:27:50Z",
+  "deliverables": [
+    "02_ASSETS_3D/units_enemy/enemy_qin_shieldbearer.glb",
+    "04_QA_BUILDS/contact_sheets/VO14_qin_shield_qa_v3.jpg"
+  ],
+  "deliverables_detail": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_shieldbearer.glb",
+      "drive_file_id": "1aowkduH2L-1M1j7MWslAIO36ylKGUyWW",
+      "folder_id": "1jX0SnJSgQJTvTMYsOemsngJ6Leov96jj",
+      "mime_type": "model/gltf-binary",
+      "bytes": 183244,
+      "size_kb": 178.95,
+      "sha256": "d0128ac98b1b04887034c9ebb7f5f542d1fad6ae9ec5ba04e00d604a42e7f9b6",
+      "view_url": "https://drive.google.com/file/d/1aowkduH2L-1M1j7MWslAIO36ylKGUyWW/view?usp=drivesdk"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO14_qin_shield_qa_v3.jpg",
+      "drive_file_id": "1_PDefEM2i8wVk8wQiKZe1ULklusezIT2",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "dimensions_px": [1600, 1200],
+      "jpeg_quality": 95,
+      "bytes": 537662,
+      "sha256": "7b7e7313f88206e2b43ada64872743ae3cbfcb7344253ada3aab4e989869fc35",
+      "view_url": "https://drive.google.com/file/d/1_PDefEM2i8wVk8wQiKZe1ULklusezIT2/view?usp=drivesdk"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "total_tris": 650,
+    "tris_budget": "250..1200",
+    "vertices": 1950,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "size_kb": 178.95,
+    "size_budget_kb": 614.4,
+    "packed_pbr_textures": 9,
+    "pbr_texture_resolution": "Albedo 256x256 JPEG Q92 + Normal/ORM 224x224 PNG x 3 materials (Mat_PBR_Qin_Lamellar_Crimson, Mat_PBR_Qin_Tower_Shield, Mat_PBR_Qin_Steel_Bronze_Sword)",
+    "crease_angle_deg": 38.0,
+    "node_count": 8,
+    "core_nodes_vo12_compat": [
+      "enemy_qin_shieldbearer_root",
+      "Qin_Warrior_Lamellar_Body_PBR",
+      "Qin_Tower_Shield_IronWood_PBR",
+      "Qin_ShortSword_Fittings_PBR"
+    ],
+    "socket_nodes_added": [
+      "Socket_Shield_Impact",
+      "Socket_Sword_Tip",
+      "Socket_HUD_Overhead",
+      "Socket_Unit_Ground"
+    ],
+    "socket_positions": {
+      "Socket_Shield_Impact": [0.1373, 0.9936, 0.3303],
+      "Socket_Sword_Tip": [-0.42, 1.3768, 0.6573],
+      "Socket_HUD_Overhead": [0.0, 2.12, 0.0],
+      "Socket_Unit_Ground": [0.0, 0.0, 0.0]
+    },
+    "bounds_m": {
+      "min_x": -0.4638,
+      "max_x": 0.4638,
+      "min_y": 0.0,
+      "max_y": 1.98,
+      "min_z": -0.6573,
+      "max_z": 0.6573
+    },
+    "pivot_bottom_center_ok": true,
+    "zero_nan_inf": true,
+    "vo30_v2_strict_pbr_audit": {
+      "status": "PASS",
+      "glb_errors": 0,
+      "glb_warnings": 0,
+      "jpg_errors": 0,
+      "jpg_warnings": 0
+    },
+    "qa_contact_sheet_visually_inspected": true
+  },
+  "notes": "Hoàn tất nâng cấp Pha 3 Masterwork/Tactical PBR v3.0.0 cho Lính khiên nặng quân Tần (VO14) sau khi 30/30 Pha 1 và 30/30 Pha 2 đã xong: tinh chỉnh hình khối bo mượt 10 cạnh (crease <= 38°), đại khiên chữ nhật cong lồi bọc nẹp sắt đinh tán + núm đồng 3D trung tâm và mặt sau ván thiết mộc kèm quai da, giáp phiến sắt đen buộc dây đỏ thẫm Binh Mã Dũng, đoản kiếm thép hai cạnh hướng thẳng +Z kèm vỏ kiếm bên hông; nâng mật độ Normal/ORM lên 224x224px (9 bản đồ PBR nhúng); bổ sung đủ 4 node socket liên-module (Socket_Shield_Impact, Socket_Sword_Tip, Socket_HUD_Overhead, Socket_Unit_Ground) giữ nguyên 3 draw calls và tương thích VO12. Đạt PASS 0 lỗi 0 cảnh báo trên VO30 --strict-pbr và kiểm định trực quan 6 góc 2x-SSAA + dải PBR."
+}

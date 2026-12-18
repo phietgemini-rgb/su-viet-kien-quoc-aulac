@@ -1,0 +1,94 @@
+{
+  "schema_version": "6.0.0",
+  "phase": "phase_6_release_candidate_v6",
+  "release_tier": "rc-steam-1.0",
+  "version": "6.0.0",
+  "task_id": "VO17",
+  "title": "Mô hình 3D Xe công thành đục cổng Quân Tần (Release Candidate v6.0.0)",
+  "lane": "ASSET_UNIT_ENEMY",
+  "owner_email": "phiet.veo01@gmail.com",
+  "worker_id": "vo06loop_vo17_v6_8f2c",
+  "schedule_name": "AULAC_VO06",
+  "lock_file_id": "1lE2nDaaWV_9Kt7pQCVZFtSj8iuKhljA5",
+  "proposed_status": "ready_for_qa",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "completed_at_utc": "2026-12-17T18:52:05Z",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_ram.glb",
+      "drive_file_id": "1msBJEn9Ee_8P3MdHFNwhh2ZL_N8iPDK6",
+      "view_url": "https://drive.google.com/file/d/1msBJEn9Ee_8P3MdHFNwhh2ZL_N8iPDK6/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 594064,
+      "size_kb": 580.14,
+      "sha256": "3e20b24ada2bba6e01cf324ea46c5e3c1cc2272213dec4e4927f649f2244dd0f"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO17_qin_ram_qa.jpg",
+      "drive_file_id": "1LyDBh8TX5FYSXqxzKZXgoyi_L3JipNyP",
+      "view_url": "https://drive.google.com/file/d/1LyDBh8TX5FYSXqxzKZXgoyi_L3JipNyP/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1100",
+      "quality": 95,
+      "size_bytes": 463433,
+      "size_kb": 452.57,
+      "sha256": "5049a83a193eb32cb61f65f95c0944f21c07962e5480d6a113ff150ea71ed489"
+    }
+  ],
+  "metrics": {
+    "triangles": 1186,
+    "triangle_breakdown": {
+      "timber": 612,
+      "canopy": 264,
+      "iron": 310
+    },
+    "triangle_budget": "250..1200",
+    "vertices_indexed": 2254,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "indexed_primitives": 3,
+    "unindexed_primitives": 0,
+    "size_budget_kb": 600,
+    "crease_angle_deg": 38.0,
+    "max_normal_unit_error": 0.0,
+    "max_tangent_dot_normal": 6.705522537231445e-08,
+    "has_tangent_vec4": true,
+    "nan_inf_count": 0,
+    "axes": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-1.15, 0.0, -2.37],
+    "bounds_max": [1.15, 3.3616, 2.37],
+    "embedded_pbr_maps": 10,
+    "texture_tier": "v4_hd",
+    "pbr_map_tier": "4x 512x512 HD (3 Albedo JPEG Q91 + 1 Emissive PNG lossless) + 6x 256x256 PNG lossless (3 Normal + 3 ORM)",
+    "emissive_factor": [0.95, 0.48, 0.12],
+    "dual_gltf_asset_extras": true,
+    "steam_deck_60fps_ready": true,
+    "socket_count": 10,
+    "sockets": [
+      "Socket_Ram_Impact",
+      "Socket_Ram_Swing_Pivot",
+      "Socket_Brazier_L",
+      "Socket_Brazier_R",
+      "Socket_Roof_Top",
+      "Socket_Wheel_FL_Dust",
+      "Socket_Wheel_FR_Dust",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ]
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v6.0.0",
+    "auditor_drive_file_id": "1QVbSTGcV1Agd3MOxcCwjWrPiN-NnCuMW",
+    "flags": "--tasks VO17 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1"
+  },
+  "upgrades_over_v5": [
+    "Hoàn thiện chuẩn Release Candidate v6.0.0 (rc-steam-1.0) với metadata kép gltf.extras + asset.extras + root node extras đồng bộ cờ steam_deck_60fps_ready: true và cross_module_hooks (audio/hud/vfx_impact/ground_decal).",
+    "Đóng gói 10 bản đồ PBR nhúng (4x 512x512 HD gồm 3 Albedo JPEG Q91 + 1 Emissive PNG lossless, cùng 6x 256x256 PNG lossless gồm 3 Normal + 3 ORM) gọn trong 580,14 KB (<= 600 KB).",
+    "Chuẩn hóa trực giao Gram-Schmidt cho TANGENT VEC4 và NORMAL đơn vị (max normal unit error = 0.0, max |T.N| = 6.71e-8), 3/3 primitive chỉ mục hóa UINT16, 1.186 tris, 10 điểm neo Socket_* và 0 NaN/Inf.",
+    "Đạt PASS 100% (2/2, 0 WARN, 0 FAIL) với qa_units_ui_audit_pack.py v6.0.0 kèm đủ 5 cờ --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all và ảnh kiểm định 2x-SSAA 1600x1100 JPEG Q95."
+  ]
+}

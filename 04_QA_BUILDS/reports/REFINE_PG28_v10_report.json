@@ -1,0 +1,52 @@
+{
+  "job_id": "REFINE_PG28_v10",
+  "task_id": "PG28",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg28_e72b",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASS",
+  "schema_version": "10.0.0",
+  "supersedes_version": "9.0.0",
+  "completed_at_utc": "2026-12-17T22:50:30Z",
+  "deliverables": {
+    "asset_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "1Bqx_40Y7Ln8qBWtjwXZbv0ojgBvlrFJ5",
+      "view_url": "https://drive.google.com/file/d/1Bqx_40Y7Ln8qBWtjwXZbv0ojgBvlrFJ5/view?usp=drivesdk",
+      "bytes": 106278,
+      "sha256": "b1627fd325b0222fb897df2f7f83610f9966ffe8a5fb6d9e3308c01710c3b1dc"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_lighting_v10_qa.jpg",
+      "drive_file_id": "1n98cOU_FvlGofrgVwC0YFEa1Nuqa-WKW",
+      "view_url": "https://drive.google.com/file/d/1n98cOU_FvlGofrgVwC0YFEa1Nuqa-WKW/view?usp=drivesdk",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95",
+      "bytes": 519348,
+      "visually_inspected": true
+    },
+    "lock_file_id": "1L0XwxAS78UQAG7IQmGUNESfgYxUsoI2Y"
+  },
+  "v10_upgrades": [
+    "foliage_wind_sss_v10: 4 wind-synced bamboo/rice subsurface translucency profiles (windDir 122 deg, backlit power 3.4)",
+    "torch_braziers_harmonic_flicker_v10: 3-octave anti-strobe harmonic flame flicker (1.35/2.85/5.10 Hz, <= 14.0% variance, 2150K–2680K)",
+    "biome_color_grading_zones_v10: 4 Red River Delta micro-climate zones with 22.0m smooth LUT blend",
+    "tactical_contact_ao_and_rim_v10: GTAO half-res stylized contact AO + faction rim-light pop (Au Lac #F2C96B vs Qin #C85A6C)",
+    "threejs_uniform_bindings_v10: AuLacLightingV10UBO extending v9 (28 uniforms / 416 B) to 32 uniforms / 480 B (30 vec4 std140)"
+  ],
+  "qa_audit": {
+    "backward_compatibility_v1_to_v9": "100% preserved",
+    "nan_inf_count": 0,
+    "todo_placeholder_count": 0,
+    "ubo_uniforms": 32,
+    "ubo_bytes": 480,
+    "vec4_slots": 30,
+    "presets_passed": "4/4",
+    "presets_detail": {
+      "dawn_build": {"torchFlickerVariancePct": 6.5, "rimContrastGain": 1.25, "acesPeakMax": 0.9469, "uboAligned480": true, "passes_v10_gate": true},
+      "noon_sun": {"torchFlickerVariancePct": 3.0, "rimContrastGain": 1.2, "acesPeakMax": 0.9548, "uboAligned480": true, "passes_v10_gate": true},
+      "dusk_alert": {"torchFlickerVariancePct": 10.5, "rimContrastGain": 1.34, "acesPeakMax": 0.9392, "uboAligned480": true, "passes_v10_gate": true},
+      "night_siege": {"torchFlickerVariancePct": 12.8, "rimContrastGain": 1.44, "acesPeakMax": 0.909, "uboAligned480": true, "passes_v10_gate": true}
+    }
+  }
+}

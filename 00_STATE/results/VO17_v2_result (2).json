@@ -1,0 +1,49 @@
+{
+  "task_id": "VO17",
+  "phase": "phase_2_refine_v2",
+  "title": "Nâng cấp Stylized PBR v2.0.0 — Mô hình 3D Xe công thành đục cổng quân Tần",
+  "lane": "ASSET_UNIT_ENEMY",
+  "worker_id": "vo17_v2_8a3d",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "completed_at": "2026-12-17T14:21:00Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_ram.glb",
+      "drive_file_id": "1ela6hHUT6YzWSzC4QSvd0626TN1OKDmz",
+      "drive_url": "https://drive.google.com/file/d/1ela6hHUT6YzWSzC4QSvd0626TN1OKDmz/view?usp=drivesdk",
+      "size_bytes": 358952,
+      "size_kb": 350.54,
+      "sha256": "093b1555ca10e051e5abd60c9438559e496deeeaf6ed4d5a555fe6dfc5b92328"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO17_qin_ram_qa.jpg",
+      "drive_file_id": "18TvCImurB2TOVZikFcN_QH1-rtAtCwwf",
+      "drive_url": "https://drive.google.com/file/d/18TvCImurB2TOVZikFcN_QH1-rtAtCwwf/view?usp=drivesdk",
+      "size_bytes": 398928,
+      "size_kb": 389.58,
+      "sha256": "2f2983a20bc0747cc512f8e591d24f4da2963b51d655e70b36d4a7cdf8fa2e3b"
+    }
+  ],
+  "audit_metrics": {
+    "format": "glTF 2.0 binary (.glb)",
+    "valid_gltf2": true,
+    "shading": "Smooth normals with sharp creased bevels (crease_angle_deg <= 38.0; 10-sided smooth wheels & battering trunk = 36.0 deg)",
+    "triangles": 1194,
+    "triangle_budget": "250..1200",
+    "draw_calls": 3,
+    "draw_call_budget": "<= 3",
+    "materials": 3,
+    "pbr_textures_embedded": 9,
+    "texture_maps": "Albedo + Sobel Normal + ORM (AO/Roughness/Metallic) PNG <= 192px",
+    "size_kb": 350.54,
+    "size_budget_kb": 614.4,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "dimensions_m": [2.48, 3.34, 4.90],
+    "nan_inf_count": 0,
+    "nodes": ["Frame_Roof_Shield", "Wheels_4x_IronRimmed", "Ram_Beam_IronHead", "Enemy_Qin_Ram"]
+  },
+  "notes": "Hoàn tất nâng cấp Pha 2 chuẩn Stylized PBR Painterly Realism v2.0.0 cho Xe công thành đục cổng quân Tần (VO17 — enemy_qin_ram.glb): chuyển từ flat-shaded COLOR_0 v1 sang smooth normals giữ nếp sắc nét <= 38 độ, 4 bánh xe vành sắt rỗng 10 cạnh (36 độ <= 38 độ) chạm khít mặt đất min_y=0.000m có bám bụi đất Cổ Loa, khung gỗ sồi/lim nẹp sắt, mái che vòm chữ A bọc da thuộc đỏ thẫm khâu ô đinh tán chống tên, 4 khiên chữ nhật bọc sắt hai bên sườn, cờ đuôi nheo quân Tần và thân gỗ đục cổng treo xích sắt trong node độc lập `Ram_Beam_IronHead` (pivot tại dầm treo nóc để vung đục cổng tự nhiên) gắn đầu nêm thép tôi phá cổng hướng +Z."
+}

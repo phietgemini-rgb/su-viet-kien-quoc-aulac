@@ -1,0 +1,103 @@
+{
+  "schema_version": "9.0.0",
+  "report_id": "REFINE_PG16_v9",
+  "task_id": "PG16",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG13",
+  "worker_id": "pg13_f4a7",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_BUILDING",
+  "asset_name": "Mô hình 3D Đê trị thủy & cống hào nước",
+  "version": "v9.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism - Age of Empires IV / Manor Lords)",
+  "status": "PASSED",
+  "qa_score": 100,
+  "completed_at_utc": "2026-12-17T21:33:15Z",
+  "lock_file_id": "1-S_cjcdpmwPcOy9KAXNv-durZ9TgovjQ",
+  "previous_baseline": {
+    "report_id": "REFINE_PG16_v8",
+    "report_drive_id": "1-2fYahjtyOS4H1yLp1YMbEk4EOZleGeE",
+    "total_tris": 2542,
+    "total_verts": 5031,
+    "size_bytes": 731820,
+    "normal_map_max_dev": 0.006588
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v9.glb",
+      "drive_file_id": "11PfbaS8Bk2J_cSpN-YkDrtXBNlTkiPor",
+      "drive_url": "https://drive.google.com/file/d/11PfbaS8Bk2J_cSpN-YkDrtXBNlTkiPor/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 480700,
+      "size_kb": 469.43,
+      "sha256": "a8885024f91f395313e0523a62e0bb77f5d82ed8ae5b33818679683b55c4a91d"
+    },
+    "contact_sheet": {
+      "filename": "PG16_dyke_v9_qa.jpg",
+      "drive_file_id": "1Ss-8J3HQ_HYfGvC0JYVa7LzDSAzqRMmW",
+      "drive_url": "https://drive.google.com/file/d/1Ss-8J3HQ_HYfGvC0JYVa7LzDSAzqRMmW/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95 (4-panel L1 Day / L2 Day / L3 Night-Siege / L3 Opposite Day + True-Color 4-Channel PBR Atlas)",
+      "size_bytes": 600265,
+      "sha256": "40cd9c28470d4dcd3e10d9012b1a77c308a946e7565351b26860751b99572122"
+    }
+  },
+  "geometry_metrics": {
+    "coordinate_system": "glTF 2.0 (+Y up, +Z forward, 1 unit = 1m)",
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-6.07, 0.0, -3.64],
+    "bbox_max": [6.07, 7.89, 3.64],
+    "total_tris": 1744,
+    "tri_budget_max": 3500,
+    "total_verts": 3334,
+    "index_type": "UINT16",
+    "draw_calls": 3,
+    "draw_calls_per_active_level": 1,
+    "draw_call_budget_max": 4,
+    "materials": 1,
+    "material_name": "mat_coloa_dyke_unified_pbr_v9",
+    "crease_angle_deg": 38.0,
+    "smooth_vertex_ratio": 0.7118,
+    "has_nan_inf": false,
+    "non_unit_vertex_normals": 0,
+    "non_unit_vertex_tangents": 0,
+    "tangent_ortho_err_max": 6e-08,
+    "normal_map_max_dev": 0.00566,
+    "hierarchy": [
+      "DykeSluice_Root/Level_1/Dyke_Earthen_Sluice_L1",
+      "DykeSluice_Root/Level_2/Dyke_Stone_Cutwater_L2",
+      "DykeSluice_Root/Level_3/Dyke_Citadel_Pavilion_L3"
+    ],
+    "levels": {
+      "Level_1": {
+        "node": "Dyke_Earthen_Sluice_L1",
+        "tris": 364,
+        "verts": 690
+      },
+      "Level_2": {
+        "node": "Dyke_Stone_Cutwater_L2",
+        "tris": 512,
+        "verts": 972
+      },
+      "Level_3": {
+        "node": "Dyke_Citadel_Pavilion_L3",
+        "tris": 868,
+        "verts": 1672
+      }
+    }
+  },
+  "pbr_atlas_v9": {
+    "resolution": "512x512",
+    "textures": 4,
+    "albedo": "512x512 24-bit True-Color JPEG Q93 4:4:4 (eliminating 256-color palette banding)",
+    "normal": "512x512 24-bit Lossless PNG Tangent-Space Normal (strength 3.8, max_dev=0.00566)",
+    "orm": "512x512 24-bit True-Color Packed ORM (AO 0.92 / Wet-Cutwater Roughness 0.18-0.24 / Bronze Metallic 0.85-0.95)",
+    "emissive": "512x512 24-bit Night-Siege Emissive (Lantern Gallery, Eave Lanterns, Torches & Braziers, emissiveFactor=[1.0, 0.80, 0.42])"
+  },
+  "upgrades_vs_v8": [
+    "Chuyển toàn bộ Albedo, ORM và Emissive từ bảng màu 256-color PNG sang 24-bit True-Color (triệt tiêu dải màu gãy bậc trên đất nện, đá xanh Cổ Loa và ánh đồng Đông Sơn), đồng thời giữ Normal Map 24-bit PNG không suy hao và giảm sai số đơn vị normal_map_max_dev từ 0.006588 xuống 0.00566.",
+    "Giảm dung lượng tệp GLB từ 714.67 KB xuống còn 469.43 KB (-245.24 KB / -34.3%), tối ưu tổng số tam giác còn 1,744 tris (-798 tris) và 3,334 đỉnh UINT16 (-1,697 verts), vẫn giữ trọn phân cấp 3 tầng DykeSluice_Root/Level_1..3 với 1 vật liệu hợp nhất (1 DC mỗi tầng kích hoạt).",
+    "Tích hợp đầy đủ thuộc tính tiếp tuyến trực chuẩn VEC4 TANGENT (tangent_ortho_err_max = 6.0e-08, 0 non-unit normals/tangents) phục vụ đổ bóng PBR mặt nước, mố rẽ nước ẩm rêu và Lầu Trị Thủy 2 tầng phát sáng ban đêm."
+  ]
+}

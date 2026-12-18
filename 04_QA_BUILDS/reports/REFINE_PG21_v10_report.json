@@ -1,0 +1,63 @@
+{
+  "job_id": "REFINE_PG21_v10",
+  "task_id": "PG21",
+  "asset_name": "env_bamboo_groves_v10.glb",
+  "category": "environment",
+  "worker_id": "pg06_c4e9",
+  "schedule_name": "Chạy tự động AULAC PG06",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at": "2026-12-17T23:01:20Z",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "status": "PASS",
+  "gates_passed": "10/10",
+  "issues": [],
+  "warnings": [],
+  "outputs": {
+    "glb_file_id": "1Cm0F1ZuuVkKfFKSsB1DWazeaBoYY6C3b",
+    "glb_view_url": "https://drive.google.com/file/d/1Cm0F1ZuuVkKfFKSsB1DWazeaBoYY6C3b/view?usp=drivesdk",
+    "glb_size_bytes": 970840,
+    "glb_size_kb": 948.09,
+    "glb_sha256": "fa428257220332ae75d3c03d0c172a520e0f7e2f4d950a98ab93f959691ae8df",
+    "qa_image_file_id": "1yakmmZqtibBN3czQgzbCZ1CobSb-sxG7",
+    "qa_image_view_url": "https://drive.google.com/file/d/1yakmmZqtibBN3czQgzbCZ1CobSb-sxG7/view?usp=drivesdk",
+    "qa_image_size_bytes": 520989,
+    "qa_image_sha256": "45e9cbae809d059578a5bf62fdf7363b67b3cc8243c67afb40daf29f8c55e537",
+    "lock_file_id": "1ZkmtHtYBYdDMHnAqPCmKLdLPBulKsiJS"
+  },
+  "metrics": {
+    "triangles_total": 1448,
+    "poly_budget_environment": "400-1500",
+    "vertices_total": 2079,
+    "draw_calls_total": 3,
+    "max_draw_calls": 3,
+    "materials_count": 1,
+    "material_name": "mat_aulac_bamboo_groves_pbr_v10",
+    "textures_count": 4,
+    "max_texture_px": 512,
+    "texture_format": "4x 512x512 Pure Lossless PNG (Albedo, Normal, ORM, Emissive)",
+    "tangent_vec4_primitives": "3/3",
+    "tangent_method": "Gram-Schmidt orthonormalized",
+    "crease_angle_deg": 38.0,
+    "min_y_m": 0.0,
+    "nan_inf_count": 0,
+    "oob_index_count": 0,
+    "uv_oob_count": 0,
+    "node_names": [
+      "Bamboo_Small",
+      "Bamboo_Dense",
+      "Bamboo_Border",
+      "Aulac_Bamboo_Groves_v10_Root"
+    ],
+    "nodes_detail": [
+      {"name": "Bamboo_Small", "triangles": 365, "vertices": 520},
+      {"name": "Bamboo_Dense", "triangles": 570, "vertices": 823},
+      {"name": "Bamboo_Border", "triangles": 513, "vertices": 736}
+    ]
+  },
+  "upgrades_v9_to_v10": [
+    "Nâng cấp toàn diện hình khối 3 biến thể (Bamboo_Small 365 tris, Bamboo_Dense 570 tris, Bamboo_Border 513 tris = 1,448 tris <= 1,500) với thân tre uốn cong tự nhiên, măng tre non ở gốc và 2 thanh giằng tre chẻ ngang trên lũy tre phòng thủ Cổ Loa.",
+    "Nâng cấp bộ 4 bản đồ PBR 512x512 Pure Lossless PNG (Albedo, Normal, ORM, Emissive) tái hiện đốt tre có viền sáp bóng, lá tre vẽ tay nhiều tầng sáng tối, đất rêu lẫn lá tre khô và đốm đom đóm phát sáng ban đêm.",
+    "Chuẩn hóa VEC4 TANGENT trực giao Gram-Schmidt trên 3/3 primitive, góc bo mượt 38 độ, 1 vật liệu PBR hợp nhất (3 draw calls), toàn bộ hệ số vật liệu trong [0.0, 1.0], min_y = 0.000m và 0 lỗi NaN/Inf/OOB."
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "job_id": "REFINE_PG19_v11",
+  "task_id": "PG19",
+  "phase": "phase_2_refine_v11",
+  "version": "v11.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg09_5b3c",
+  "schedule_name": "AULAC_PG09",
+  "status": "completed",
+  "completed_at_utc": "2026-12-18T00:23:15Z",
+  "asset_title": "Mô hình 3D Kỳ đài Trống Đồng Ngọc Lũ Hero (Stylized PBR v11.0 — 4/4 Pure Lossless PNG, 14-Ray Sunburst & Sculpted Bronze Toads)",
+  "style_contract": {
+    "name": "ASSET_STYLE_CONTRACT.json",
+    "version": "2.0.0",
+    "style_target": "Stylized PBR Painterly Realism v11.0 (Age of Empires IV / Manor Lords)"
+  },
+  "upgraded_from": {
+    "version": "v10.0",
+    "glb_drive_file_id": "1Z7OZkAVORRRSeBdit9Pfz_PgfSMaJM_x",
+    "report_drive_file_id": "1XIsVHoMmxJpVbwQ9VqUXTUfDmg--kzLe"
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_shrine_bronze_drum_v11.glb",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_file_id": "1NhshwjdNQYiyh9Ocl_CzpWA7_DsJiT3z",
+      "view_url": "https://drive.google.com/file/d/1NhshwjdNQYiyh9Ocl_CzpWA7_DsJiT3z/view?usp=drivesdk",
+      "size_bytes": 858980,
+      "size_kb": 838.85,
+      "sha256": "603aa83ce7ba694292295454dcbf9bbe4bd84a187b2dbe0de6aa5cf8481d32bc"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG19_shrine_v11_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1gWzv1JjYvh2ODqltkw8uHCAcEsUJqVSu",
+      "view_url": "https://drive.google.com/file/d/1gWzv1JjYvh2ODqltkw8uHCAcEsUJqVSu/view?usp=drivesdk",
+      "resolution": "1600x1060",
+      "format": "JPEG Q95",
+      "size_bytes": 582704,
+      "sha256": "738d08dfde3bba0b3ecf4fa6ccd214c95729089c4caafae1adce131ea99b40a8"
+    }
+  },
+  "v11_upgrades": [
+    "Converted all 4x 512x512 PBR atlas textures (Albedo, ORM, Normal, Emissive) to 100% Pure Lossless PNG (0 JPEG; eliminating v10 JPEG artifacts on the 14-ray Ngoc Lu sunburst, Chim Lac rings, and emissive embers).",
+    "Re-normalized Tangent-Space Normal Map to strict unit length (max_dev reduced from 0.00627 to 0.00535 <= 0.006, min_z=0.6941) and deepened PBR cavity AO, metallic bronze/verdigris contrast, hammered brazier bronze, and charred-slag sacred embers.",
+    "Added authentic sculpted Dong Son hero geometry within budget (2,958 -> 3,294 tris <= 3,500): 4 ceremonial bronze Toads (Tuong Coc) on tympanum rim + 4 bronze side handles on Hero_NgocLu_Bronze_Drum, 8 grounded stone-bronze boundary bollards at y=0 on Shrine_Sun_Plinth, and 4 golden arch crest plaques on Ceremonial_Pavilion_Pillars.",
+    "Upgraded smooth-normal crease welding from <= 38 deg to <= 62 deg across UV seams and recomputed explicit MikkTSpace orthonormal TANGENT VEC4 across all 4 nodes (max ortho_err <= 8.94e-08 < 1e-5)."
+  ],
+  "qa_metrics": {
+    "gltf_version": 2,
+    "gltf_core_spec_compliant": true,
+    "triangles": 3294,
+    "poly_budget_building": "400-3500",
+    "vertices": 5093,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "materials": 1,
+    "textures_count": 4,
+    "atlas_resolution": "512x512",
+    "texture_encoding": "4/4 Pure Lossless PNG (0 JPEG)",
+    "normal_max_dev": 0.005353,
+    "tangent_vec4_present": true,
+    "tangent_max_ortho_err": 8.94e-08,
+    "crease_angle_deg": 62.0,
+    "file_size_kb": 838.85,
+    "max_file_size_kb": 1536.0,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-4.97, 0.0, -4.9472],
+    "bbox_max": [4.97, 5.66, 4.9472],
+    "dimensions_m": [9.94, 5.66, 9.8944],
+    "nan_inf_count": 0,
+    "nodes_preserved": [
+      {"name": "Shrine_Sun_Plinth", "triangles": 940, "vertices": 1486, "tangent_ortho_err": 5.96e-08},
+      {"name": "Hero_NgocLu_Bronze_Drum", "triangles": 834, "vertices": 1155, "tangent_ortho_err": 5.96e-08},
+      {"name": "Ceremonial_Pavilion_Pillars", "triangles": 864, "vertices": 1372, "tangent_ortho_err": 8.94e-08},
+      {"name": "Sacred_Braziers_Emissive", "triangles": 656, "vertices": 1080, "tangent_ortho_err": 5.96e-08}
+    ],
+    "qa_verdict": "PASS"
+  },
+  "lock_file_id": "1E7ODPwnVY0-D5nvKUMCznguzFNRVajkA"
+}

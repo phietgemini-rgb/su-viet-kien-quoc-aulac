@@ -1,0 +1,83 @@
+{
+  "schema_version": "6.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO09",
+  "lock_id": "REFINE_VO09_v6",
+  "phase": "phase_6_release_candidate",
+  "release_candidate": "rc-steam-1.0",
+  "target_profile": "SteamDeck_60FPS",
+  "worker_id": "vo09loop_v6_9d4e",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO09",
+  "completed_at_utc": "2026-12-17T18:55:50Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Kỵ binh trinh sát Âu Lạc — Release Candidate v6.0.0",
+  "style_contract_version": "2.0.0",
+  "lock_file_id": "1dFmNejzD7CuPXbHc-BbpuE1KcSU8qjXM",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_cavalry_scout.glb",
+      "drive_file_id": "1cIG_vEQrWIt-01IeY6eS9AXBOUcqLs2W",
+      "view_url": "https://drive.google.com/file/d/1cIG_vEQrWIt-01IeY6eS9AXBOUcqLs2W/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 414900,
+      "size_kb": 405.18,
+      "sha256": "35620939024b9fbe966155d9957492c02a395f9cbecf7cfc7d1459f66497380d"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO09_cavalry_qa.jpg",
+      "drive_file_id": "1JZSocR60Pf8Y37OaphhO6UeO_MJPjdgH",
+      "view_url": "https://drive.google.com/file/d/1JZSocR60Pf8Y37OaphhO6UeO_MJPjdgH/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1060",
+      "jpeg_quality": 95,
+      "size_bytes": 317993,
+      "size_kb": 310.54,
+      "sha256": "44863a5930dce473f465742ebc50541873bd9707c56ec3f3981500a697b07929"
+    }
+  ],
+  "metrics": {
+    "triangles": 1093,
+    "vertices_indexed": 1790,
+    "draw_calls": 3,
+    "glb_size_kb": 405.18,
+    "crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "texture_tier": "v5_gold_hd",
+    "pbr_textures": "4x 512x512 HD (3 Albedo Q91 + 1 Dong Son 12-Ray Emissive PNG) + 6x 256x256 PNG (3 Normal + 3 ORM)",
+    "packed_textures_total": 10,
+    "emissive_materials": 2,
+    "node_count": 14,
+    "socket_count": 10,
+    "socket_nodes": [
+      "Socket_Spear_Tip_VFX",
+      "Socket_Horn_Mouth_VFX",
+      "Socket_Helm_Crest",
+      "Socket_Chest_Medallion",
+      "Socket_Hand_R_Grip",
+      "Socket_Hand_L_Grip",
+      "Socket_Hoof_Front_Dust",
+      "Socket_Hoof_Rear_Dust",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD"
+    ],
+    "dual_gltf_asset_extras": true,
+    "steam_deck_60fps_ready": true,
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.4084, 0.0, -0.9338],
+    "bounds_max": [0.4084, 1.9955, 0.9338],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v6.0.0",
+    "auditor_drive_file_id": "1QVbSTGcV1Agd3MOxcCwjWrPiN-NnCuMW",
+    "command": "--tasks VO09 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all --no-write",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1",
+    "visual_inspection": "PASS — 6 góc kiểm định 1600x1060 JPEG Q95 sắc nét cùng dải 10 bản đồ PBR 512px/256px, không cắt chữ."
+  },
+  "v6_release_candidate_upgrades": [
+    "Bổ sung metadata kép chuẩn Release Candidate v6.0.0 tại cả gltf.extras lẫn gltf.asset.extras (schema_version 6.0.0, phase_6_release_candidate, rc-steam-1.0, SteamDeck_60FPS).",
+    "Giữ nguyên cấu trúc 10 bản đồ PBR HD (4x 512x512 + 6x 256x256 PNG) và 10 điểm neo Socket_* trong dung lượng 405.18 KB (<= 600 KB).",
+    "Vượt kiểm định VO30 v6.0.0 với toàn bộ cờ strict (--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all): PASS 2/2, 0 WARN, 0 FAIL."
+  ]
+}

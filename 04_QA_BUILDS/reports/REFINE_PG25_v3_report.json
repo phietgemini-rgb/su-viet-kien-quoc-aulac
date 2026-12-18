@@ -1,0 +1,84 @@
+{
+  "job_id": "REFINE_PG25_v3",
+  "task_id": "PG25",
+  "phase": "phase_3_stylized_pbr_v3_masterwork",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg25_9e2a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "qa_verdict": "PASS",
+  "completed_at_utc": "2026-12-17T15:40:00Z",
+  "asset_summary": {
+    "title": "Mô hình 3D Đạo cụ làng cổ & đèn đuốc ban đêm (Masterwork v3.0)",
+    "lane": "ASSET_ENV_QA",
+    "style": "Stylized PBR Painterly Realism v3.0 (Age of Empires IV / Manor Lords)",
+    "props_included": [
+      "Prop_Village_Stone_Well (Giếng đá làng cổ bát giác rêu phong, bậc đá bước chân, mái tranh cong thuyền Đông Sơn gắn đầu đao Chim Lạc đồng, tay quay ròng rọc & xô gỗ)",
+      "Prop_Night_Torch_Stand (Cột đuốc đứng ban đêm bệ đá, vải sơn mài viền vàng, chảo đồng búa gò patinated & ngọn lửa Emissive đa lưỡi bay theo gió)",
+      "Prop_Golden_Haystack (Đống rơm vàng lớp tranh thủ công kèm đai tre, bó rơm phụ tựa chân & cào gỗ)",
+      "Prop_Ironwood_Handcart (Xe kéo gỗ lim 2 bánh nan hoa trục đồng, thùng vát cạnh & 2 bao thóc vải bố)",
+      "Prop_Ceramic_Water_Jars (Cụm 3 chum nước gốm men Đông Sơn họa tiết răng cưa vàng đồng, mặt nước lấp lánh & gáo tre)"
+    ]
+  },
+  "deliverables": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_village_props.glb",
+      "file_id": "1BLy8pebzZBccxe_ADaW5laes_wVXymvf",
+      "view_url": "https://drive.google.com/file/d/1BLy8pebzZBccxe_ADaW5laes_wVXymvf/view?usp=drivesdk",
+      "file_size_bytes": 803408,
+      "size_kb": 784.58,
+      "size_mb": 0.7662,
+      "sha256": "76288cb3da0d085f0301f1a1ac08d45bffd531d1f4705d7a40d9272ca31370ae"
+    },
+    "contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG25_props_qa.jpg",
+      "file_id": "1JnZYGnMIH-DZ3x1xXbN4Xqk3V8y5LkKs",
+      "view_url": "https://drive.google.com/file/d/1JnZYGnMIH-DZ3x1xXbN4Xqk3V8y5LkKs/view?usp=drivesdk",
+      "resolution": "1600x1020",
+      "jpeg_quality": 95,
+      "file_size_bytes": 451352
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "glb_magic_valid": true,
+    "triangles": 1486,
+    "triangle_budget": "150..1500",
+    "welded_vertices": 2464,
+    "vertex_reduction_vs_v2": "-43.3%",
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "materials": 3,
+    "embedded_textures": 4,
+    "texture_maps": [
+      "Atlas_Albedo_512 (sRGB, multi-tone ashlar stone, edge-worn ironwood, layered thatch, glazed Dong Son terracotta)",
+      "Atlas_Normal_512 (Tangent-Space Linear Sobel micro-relief)",
+      "Atlas_ORM_512 (AO/Roughness/Metallic Linear)",
+      "Atlas_Emissive_512 (Incandescent Night Torch Flame & Embers)"
+    ],
+    "crease_angle_deg": 38.0,
+    "has_tangents_vec4": true,
+    "nan_inf_count": 0,
+    "pivot_bottom_center_ok": true,
+    "bounds_min": [-2.3276, 0.0, -1.9459],
+    "bounds_max": [2.3276, 2.9262, 1.9459],
+    "dimensions_m": [4.655, 2.926, 3.892],
+    "nodes": [
+      "Env_Village_Props_Root",
+      "Props_WoodStoneStraw",
+      "Props_BronzeCeramicWater",
+      "Props_NightTorch_Emissive",
+      "Prop_Village_Stone_Well",
+      "Prop_Night_Torch_Stand",
+      "Prop_Golden_Haystack",
+      "Prop_Ironwood_Handcart",
+      "Prop_Ceramic_Water_Jars"
+    ]
+  },
+  "upgrades_over_v2": [
+    "Hàn đỉnh tối ưu (Vertex Welding) giảm 43.3% số đỉnh (4,347 -> 2,464) và giảm dung lượng GLB (820.4 KB -> 784.6 KB) dù bổ sung thêm chi tiết hình khối",
+    "Bổ sung đầu đao đồng Chim Lạc hai đầu nóc giếng, bậc đá trước giếng, tay quay ròng rọc đồng, ngọn lửa đuốc đa lưỡi uốn theo gió và bó rơm phụ tựa chân đống rơm",
+    "Nâng cấp Atlas PBR 512x512 v3.0 (đá hộc đa sắc có vát cạnh & rêu chân tường, gỗ lim mòn cạnh, rơm phân tầng thủ công, gốm Đông Sơn họa tiết răng cưa ánh kim) cùng ảnh QA kết xuất có Normal-Mapping và bóng tiếp đất"
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "5.0.0",
+  "phase": "phase_5_gold_master_v5",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO14",
+  "upgrade_id": "REFINE_VO14_v5",
+  "title": "Mô hình 3D Lính khiên nặng quân Tần — Gold Master v5.0.0",
+  "lane": "ASSET_UNIT_ENEMY",
+  "owner_account": "phiet.veo01@gmail.com",
+  "worker_id": "vo14_loop_v5_a4f9",
+  "lock_file_id": "1Huiv6ecbrXfcopBA-FkMQgycyqBpamdE",
+  "completed_at_utc": "2026-12-17T17:37:15Z",
+  "proposed_status": "ready_for_qa",
+  "style_contract_version": "2.0.0",
+  "deliverables": [
+    {
+      "role": "3d_model_glb",
+      "filename": "enemy_qin_shieldbearer.glb",
+      "drive_folder_id": "1jX0SnJSgQJTvTMYsOemsngJ6Leov96jj",
+      "drive_file_id": "1l1y2WaU4vOSIHbdrU2Q5E69cIr4RHoA4",
+      "view_url": "https://drive.google.com/file/d/1l1y2WaU4vOSIHbdrU2Q5E69cIr4RHoA4/view?usp=drivesdk",
+      "bytes": 265888,
+      "size_kb": 259.66,
+      "sha256": "6b745332b436bb531b5e5bda1a06d52129f4836b15c50acc86f6003746805539"
+    },
+    {
+      "role": "qa_contact_sheet_jpg",
+      "filename": "VO14_qin_shield_qa_v5.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1mbaIMYiJI07t1eGdoctn4eoza-UbUmDc",
+      "view_url": "https://drive.google.com/file/d/1mbaIMYiJI07t1eGdoctn4eoza-UbUmDc/view?usp=drivesdk",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95",
+      "bytes": 545391,
+      "size_kb": 532.61,
+      "sha256": "7e9f93b6c1da1ce970686aee8e0d686bd5ee3bb0198fe85ada9f0db52a2935ef"
+    }
+  ],
+  "metrics": {
+    "triangles": 828,
+    "triangle_budget": "250..1200",
+    "vertices_indexed": 1411,
+    "vertices_unwelded_ref": 2484,
+    "weld_ratio_pct": 56.8,
+    "crease_angle_deg": 36.0,
+    "max_normal_unit_error": 3.8e-08,
+    "max_tangent_dot_normal": 4e-08,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "glb_size_kb": 259.66,
+    "glb_budget_kb": 614.4,
+    "embedded_pbr_maps": 10,
+    "pbr_map_breakdown": "4x 512x512 HD (3 Albedo JPEG Q90 + 1 Emissive PNG lossless) + 6x 256x256 PNG lossless (3 Normal + 3 ORM)",
+    "socket_count": 10,
+    "socket_nodes": [
+      "Socket_Shield_Impact",
+      "Socket_Shield_Bash",
+      "Socket_Sword_Tip",
+      "Socket_Sword_Guard",
+      "Socket_Hand_L_Grip",
+      "Socket_Hand_R_Grip",
+      "Socket_Helm_Crest",
+      "Socket_Hit_VFX",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ],
+    "bounds_m": {
+      "min": [-0.4717, 0.0, -0.6629],
+      "max": [0.4717, 2.0252, 0.6629],
+      "width": 0.943,
+      "height": 2.025,
+      "depth": 1.326
+    },
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 v4.0.0 (qa_units_ui_audit_pack.py)",
+    "auditor_drive_file_id": "1KWRcvQHvxDtKWv15YJ1-B2FnJ4pUBYk_",
+    "cli_flags": "--tasks VO14 --strict-pbr --strict-v3 --strict-v4 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1",
+    "visual_qa_inspected": true
+  },
+  "summary": "Nâng cấp Pha 5 Gold Master v5.0.0 cho Lính khiên nặng quân Tần (VO14): hình học hàn đỉnh chỉ mục hóa (828 tris, 1.411 đỉnh, tỷ lệ hàn 56.8%, crease 36°), bổ sung vòng giáp cổ, 4 vạt giáp đùi/hông, vành che trán + chùm lông mũ đỏ thẫm, mặt khiên cong mịn 6x3, 10 bản đồ PBR nhúng (4x512px HD + 6x256px PNG), TANGENT VEC4 trực chuẩn Gram-Schmidt (max|T.N|=4.0e-08), 10 điểm neo Socket_* và gltf.extras v5.0.0; vượt 100% kiểm định VO30 v4.0.0 --strict-v4."
+}

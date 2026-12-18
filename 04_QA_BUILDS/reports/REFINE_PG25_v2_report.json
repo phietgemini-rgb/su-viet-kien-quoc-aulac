@@ -1,0 +1,82 @@
+{
+  "job_id": "REFINE_PG25_v2",
+  "task_id": "PG25",
+  "phase": "phase_2_stylized_pbr_v2",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg25_7c4e",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "qa_verdict": "PASS",
+  "completed_at_utc": "2026-12-17T14:43:45Z",
+  "asset_summary": {
+    "title": "Mô hình 3D Đạo cụ làng cổ & đèn đuốc ban đêm",
+    "lane": "ASSET_ENV_QA",
+    "style": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+    "props_included": [
+      "Prop_Village_Stone_Well (Giếng đá làng cổ bát giác, mái tranh cong thuyền Đông Sơn, ròng rọc & xô gỗ, mặt nước Hoàng Giang)",
+      "Prop_Night_Torch_Stand (Cột đuốc đứng ban đêm bệ đá, vải sơn mài đỏ, chảo đồng Đông Sơn & ngọn lửa Emissive phát sáng)",
+      "Prop_Golden_Haystack (Đống rơm vàng uốn lượn tự nhiên, đai tre & cào gỗ tựa bên)",
+      "Prop_Ironwood_Handcart (Xe kéo gỗ 2 bánh nan hoa trục đồng, thùng vát cạnh & 2 bao thóc)",
+      "Prop_Ceramic_Water_Jars (Cụm 3 chum nước gốm hoa văn Đông Sơn, mặt nước trong chum & gáo tre)"
+    ]
+  },
+  "deliverables": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_village_props.glb",
+      "file_id": "1rDauob3tYk-7Q27B9VynZKlHagHUkc1G",
+      "view_url": "https://drive.google.com/file/d/1rDauob3tYk-7Q27B9VynZKlHagHUkc1G/view?usp=drivesdk",
+      "file_size_bytes": 840112,
+      "size_kb": 820.42,
+      "size_mb": 0.8012,
+      "sha256": "b168e20be9cc4ecbdcc35d0fa8670e64b1eb1d59f9a066d6a197ceaad4f3e822"
+    },
+    "contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG25_props_qa.jpg",
+      "file_id": "1ZvRomE7yu3qWoVzey4W7R5a0cGI3nd_Z",
+      "view_url": "https://drive.google.com/file/d/1ZvRomE7yu3qWoVzey4W7R5a0cGI3nd_Z/view?usp=drivesdk",
+      "resolution": "1600x1020",
+      "jpeg_quality": 95,
+      "file_size_bytes": 403393
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "glb_magic_valid": true,
+    "triangles": 1449,
+    "triangle_budget": "150..1500",
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "materials": 3,
+    "embedded_textures": 4,
+    "texture_maps": [
+      "Atlas_Albedo_512 (sRGB)",
+      "Atlas_Normal_512 (Tangent-Space Linear)",
+      "Atlas_ORM_512 (AO/Roughness/Metallic Linear)",
+      "Atlas_Emissive_512 (Night Torch Flame & Embers)"
+    ],
+    "crease_angle_deg": 38.0,
+    "has_tangents_vec4": true,
+    "nan_inf_count": 0,
+    "pivot_bottom_center_ok": true,
+    "bounds_min": [-2.3276, 0.0, -1.9625],
+    "bounds_max": [2.3276, 2.8497, 1.9625],
+    "dimensions_m": [4.655, 2.85, 3.925],
+    "nodes": [
+      "Env_Village_Props_Root",
+      "Props_WoodStoneStraw",
+      "Props_BronzeCeramicWater",
+      "Props_NightTorch_Emissive",
+      "Prop_Village_Stone_Well",
+      "Prop_Night_Torch_Stand",
+      "Prop_Golden_Haystack",
+      "Prop_Ironwood_Handcart",
+      "Prop_Ceramic_Water_Jars"
+    ]
+  },
+  "upgrades_over_v1": [
+    "Nâng cấp PBR Atlas từ 512x256 lên 512x512 đầy đủ 4 kênh (Albedo, Tangent-Space Normal, ORM, Emissive riêng cho đèn đuốc ban đêm)",
+    "Tính toán Smooth Normals kết hợp Creased Bevels <= 38° cùng đầy đủ VEC4 Tangents cho ánh sáng vật lý sắc nét",
+    "Nâng chất lượng hình khối cả 5 đạo cụ (mái giếng cong thuyền Đông Sơn, ròng rọc xô gỗ, xe kéo có bánh nan hoa trục đồng & 2 bao thóc, cụm 3 chum nước có gáo tre & mặt nước, cột đuốc phát sáng kèm socket gắn PointLight)"
+  ]
+}

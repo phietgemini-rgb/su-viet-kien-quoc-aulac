@@ -1,0 +1,79 @@
+{
+  "job_id": "REFINE_PG22_v11",
+  "task_id": "PG22",
+  "version": "v11.0",
+  "phase": "PHASE_11_STYLIZED_PBR_V11",
+  "status": "completed",
+  "qa_status": "PASS",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg22_3e71",
+  "completed_at_utc": "2026-12-17T23:19:40Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "outputs": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_banyan_ancient_trees.glb",
+      "file_id": "1h1IiEZ6DCNybv1Qb8xkQMWLVo-lFCTjx",
+      "view_url": "https://drive.google.com/file/d/1h1IiEZ6DCNybv1Qb8xkQMWLVo-lFCTjx/view?usp=drivesdk",
+      "bytes": 917332,
+      "sha256": "3c0f6953ca0007a4a4cb7aba376abaf2c33f4387d6f566b1b853ed6bd7d1e3c1"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG22_trees_v11_qa.jpg",
+      "file_id": "1qJ6uQO4p4uRoxWoHyqdFul3hW5XflkiW",
+      "view_url": "https://drive.google.com/file/d/1qJ6uQO4p4uRoxWoHyqdFul3hW5XflkiW/view?usp=drivesdk",
+      "bytes": 648367,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "sha256": "94dae0e2df708bdb899e8dcf4f1adc75b7177da065dcf42d3396aa50a3af4729"
+    }
+  },
+  "metrics": {
+    "total_triangles": 1492,
+    "triangle_budget": "150..1500",
+    "total_vertices": 2417,
+    "draw_calls": 3,
+    "draw_call_budget": "<= 3",
+    "materials": 1,
+    "textures_embedded": 4,
+    "texture_maps": {
+      "albedo_512": "512x512 sRGB PNG (261,751 B)",
+      "normal_512": "512x512 Tangent-Space PNG (368,988 B)",
+      "orm_512": "512x512 Packed AO/Roughness/Metallic PNG (152,315 B)",
+      "emissive_256": "256x256 Night Siege Shrine Ember & Firefly PNG (4,439 B)"
+    },
+    "file_size_budget_bytes": 1048576,
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "crease_angle_deg": 35.0,
+    "nan_inf_count": 0,
+    "unit_normals_verified": true,
+    "tangents_vec4_verified": true,
+    "nodes": {
+      "Tree_Banyan_Ancient": {
+        "triangles": 445,
+        "vertices": 696,
+        "bounds_m": [7.076, 7.494, 6.423],
+        "pivot_min_y": 0.0,
+        "scene_translation": [0.0, 0.0, 0.0]
+      },
+      "Tree_Kapok_Red": {
+        "triangles": 679,
+        "vertices": 1078,
+        "bounds_m": [6.042, 9.497, 5.912],
+        "pivot_min_y": 0.0,
+        "scene_translation": [8.4, 0.0, -1.2]
+      },
+      "Reeds_Riverbank": {
+        "triangles": 368,
+        "vertices": 643,
+        "bounds_m": [1.869, 2.423, 1.636],
+        "pivot_min_y": 0.0,
+        "scene_translation": [3.9, 0.0, 4.4]
+      }
+    }
+  },
+  "upgrades_from_v10": [
+    "Widened painterly value contrast across the 512px foliage Albedo quadrant: deeper emerald inner canopy shadow (#1C3A18) paired with warmer sunlit golden-green crown highlights (#C2D25C) for crisp RTS altitude readability.",
+    "Intensified Kapok crimson blossom contrast (#7A1812 deep lacquer recesses vs #E44226 sunlit outer petals) so iconic red-flowering Kapok trees pop cleanly across the Au Lac landscape.",
+    "Preserved canonical v1 node names (Tree_Banyan_Ancient, Tree_Kapok_Red, Reeds_Riverbank), exact (0,0,0) pivots, 1,492 tris (<=1,500), 3 draw calls, 895.8 KB (<=1.0 MB), and 0 NaN/Inf."
+  ]
+}

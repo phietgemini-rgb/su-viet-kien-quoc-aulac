@@ -1,0 +1,60 @@
+{
+  "job_id": "REFINE_PG12_v3",
+  "task_id": "PG12",
+  "version": "v3",
+  "worker_id": "pg12_4e8d",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG12",
+  "completed_at_utc": "2026-12-17T15:38:15Z",
+  "status": "passed",
+  "style_contract": "ASSET_STYLE_CONTRACT_v2.0_Stylized_PBR_Painterly_Realism",
+  "asset": {
+    "path": "02_ASSETS_3D/buildings/bld_wall_straight_corner.glb",
+    "drive_file_id": "1nJ8b-E6oYhBklBtQqtFyPcoGBW4gdw5x",
+    "view_url": "https://drive.google.com/file/d/1nJ8b-E6oYhBklBtQqtFyPcoGBW4gdw5x/view?usp=drivesdk",
+    "size_bytes": 680948,
+    "size_kb": 665.0,
+    "sha256": "46f1acad89cca4dc8214d24374d6bfa811bfafaec5f9cdc21eb7f0b5323e701b"
+  },
+  "contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/PG12_wall_qa_v3.jpg",
+    "drive_file_id": "17ATFhHfZqjRjpNKoKxKWNw0tmdr4O2a0",
+    "view_url": "https://drive.google.com/file/d/17ATFhHfZqjRjpNKoKxKWNw0tmdr4O2a0/view?usp=drivesdk",
+    "size_bytes": 434930,
+    "format": "JPEG_Q95_1560x1020"
+  },
+  "geometry_qa": {
+    "total_triangles": 2559,
+    "budget_max_triangles": 3500,
+    "total_vertices": 7677,
+    "draw_calls": 2,
+    "budget_max_draw_calls": 4,
+    "materials": ["mat_coloa_wall_pbr", "mat_coloa_brazier_emissive"],
+    "nodes": ["Straight_L1", "Straight_L2", "Straight_L3", "Corner_L1", "Corner_L2", "Corner_L3"],
+    "variant_triangles": {
+      "Straight_L1": 372,
+      "Straight_L2": 397,
+      "Straight_L3": 530,
+      "Corner_L1": 354,
+      "Corner_L2": 420,
+      "Corner_L3": 486
+    },
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-10.225, 0.0, -6.1718],
+    "bbox_max": [10.225, 7.14, 6.1718],
+    "crease_smooth_normals_deg": 38.0,
+    "watertight_outward_normals": true,
+    "zero_uv_atlas_bleed": true,
+    "nan_inf_count": 0
+  },
+  "pbr_textures": {
+    "resolution": "512x512",
+    "maps": ["Albedo (256c MedianCut PNG)", "Normal (Lossless PNG)", "ORM AO/Roughness/Metallic (256c PNG)", "Emissive Brazier (256c PNG)"],
+    "upgrades_v3": [
+      "Watertight outward-facing smooth-beveled geometry across all 6 modular variants (Straight_L1..L3, Corner_L1..L3)",
+      "Zero UV atlas bleeding with strict [0,1] tile clamping and subdivided rammed-earth strata + river-stone/laterite base revetments",
+      "Curved boat-shaped terracotta tile eaves (Straight_L3) and octagonal pavilion roof (Corner_L3) with Dong Son 12-ray bronze sun shields and glowing bronze braziers"
+    ]
+  }
+}

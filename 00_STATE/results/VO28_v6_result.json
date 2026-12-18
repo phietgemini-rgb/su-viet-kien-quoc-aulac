@@ -1,0 +1,67 @@
+{
+  "task_id": "VO28",
+  "title": "Module Minimap chiến thuật 3 vòng thành Cổ Loa (Release Candidate v6.0.0)",
+  "phase": "phase_6_release_candidate",
+  "version": 6,
+  "release_channel": "rc-steam-1.0",
+  "proposed_status": "ready_for_qa",
+  "worker_id": "vo28_v6_7a3f9c",
+  "owner_account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO15",
+  "completed_at": "2026-12-17T18:43:55Z",
+  "style_contract_version": "2.0.0",
+  "audit_pack_version": "6.0.0",
+  "outputs": [
+    {
+      "path": "03_SOURCE_CODE/ui/code_minimap_tactical.js",
+      "drive_file_id": "12MhTOAwV3rX5BuWj9h5e-2tSWYu6zaIH",
+      "view_url": "https://drive.google.com/file/d/12MhTOAwV3rX5BuWj9h5e-2tSWYu6zaIH/view?usp=drivesdk",
+      "bytes": 140649,
+      "size_kb": 137.35,
+      "lines": 3598,
+      "sha256": "d095fe009d0a1765d12980067dbe811a6b845ad9bfec7ddbde58c18b0b5ba5ed"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO28_minimap_tactical_qa.jpg",
+      "drive_file_id": "11WfB4dAMZNP7YsrSC2Gg6gDypJ2Kwvep",
+      "view_url": "https://drive.google.com/file/d/11WfB4dAMZNP7YsrSC2Gg6gDypJ2Kwvep/view?usp=drivesdk",
+      "bytes": 412886,
+      "size_kb": 403.21,
+      "resolution": "1600x920",
+      "format": "JPEG",
+      "sha256": "37c9aa6e9471e7e4aecd7599fc4b9c3d4747591e04143d2a42320e0f95d658a1"
+    }
+  ],
+  "metrics": {
+    "version": "6.0.0",
+    "release_channel": "rc-steam-1.0",
+    "lines": 3598,
+    "chars": 137606,
+    "node_check_used": true,
+    "has_export_or_global": true,
+    "v2_palette_hits": 17,
+    "has_v2_marker": true,
+    "gold_master_v5_ready": true,
+    "release_candidate_v6_ready": true,
+    "rc_self_check_passed": 10,
+    "rc_self_check_total": 10,
+    "accessibility_presets": 3,
+    "frame_budget_ms": 1.6
+  },
+  "qa_audit": {
+    "tool": "qa_units_ui_audit_pack.py v6.0.0",
+    "flags": "--tasks VO28 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all",
+    "exit_code": 0,
+    "passed": 1,
+    "warnings": 0,
+    "failed": 0,
+    "node_syntax_check": "PASS",
+    "rc_self_check": "PASS (10/10)"
+  },
+  "upgrades_v6": [
+    "Chuẩn hóa V6_RELEASE_CANDIDATE_MANIFEST (version 6.0.0, kênh rc-steam-1.0, ngân sách khung hình <= 1.6 ms @ 60 FPS, tương thích chéo VO22/VO23/VO24/VO30 v6.0.0).",
+    "Bổ sung 3 preset trợ năng & màn hình Steam (V6_STEAM_HUD_ACCESSIBILITY_PRESETS: steam_deck_verified 800p, desktop_standard 1080p/1440p, tournament_4k kèm reducedMotion) qua applyReleaseCandidatePreset().",
+    "Tích hợp bộ giám sát hiệu năng 60 FPS tự thích ứng (createPerformanceWatchdog, recordFrameTiming, getPerformanceWatchdogReport) theo dõi avg/p95 ms và chọn mức chất lượng ULTRA/HIGH/BALANCED.",
+    "Cài đặt bộ tự kiểm thử tích hợp runReleaseCandidateSelfCheck() & runGoldMasterSelfCheck() (10/10 bài kiểm thử runtime PASS)."
+  ]
+}

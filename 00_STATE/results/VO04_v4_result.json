@@ -1,0 +1,75 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO04",
+  "lock_id": "REFINE_VO04_v4",
+  "phase": "phase_4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo12loop_v4_9a2c",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO12",
+  "completed_at_utc": "2026-12-17T16:23:05Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Xạ thủ nỏ liên châu — Masterwork Integration Stylized PBR v4.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "lock_file_id": "1uoaBQRK53xVLiG5A8yW7P9Jb0_pabAV2",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_crossbowman.glb",
+      "drive_file_id": "1UDjHxRvj442CAqiCmJ-G5P5Akd7HczNj",
+      "view_url": "https://drive.google.com/file/d/1UDjHxRvj442CAqiCmJ-G5P5Akd7HczNj/view?usp=drivesdk",
+      "bytes": 472916,
+      "size_kb": 461.83,
+      "sha256": "cafff19c499f518f4754cb40ace40e909c66044fd43fb7b8adfd0baf6eca3667"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO04_crossbow_qa.jpg",
+      "drive_file_id": "1rNkzw9YARFFglzkrS7Hy4Jk9McBW8BRy",
+      "view_url": "https://drive.google.com/file/d/1rNkzw9YARFFglzkrS7Hy4Jk9McBW8BRy/view?usp=drivesdk",
+      "bytes": 445418,
+      "resolution": "1600x1180",
+      "sha256": "8d8b360d40b501810d462a8b7f2b807cded4692c80b520ca1b8edb7d341a7fc5"
+    }
+  ],
+  "metrics": {
+    "triangles": 982,
+    "vertices": 1474,
+    "draw_calls": 3,
+    "glb_size_kb": 461.83,
+    "crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "9x 256x256 HD PBR (Albedo JPEG Q92 + Normal PNG + ORM PNG) + 1x 256x256 Emissive PNG",
+    "emissive_materials": 1,
+    "emissive_factor": [0.22, 0.16, 0.04],
+    "socket_nodes": [
+      "Socket_Crossbow_Muzzle",
+      "Socket_Crossbow_Trigger",
+      "Socket_Back_Quiver",
+      "Socket_Head_Circlet",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-0.4848, 0.0, -0.3046],
+    "bounds_max": [0.4848, 1.8848, 0.94],
+    "dimensions_m": {
+      "width": 0.97,
+      "height": 1.885,
+      "length": 1.245
+    },
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all)",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "visual_inspection": "PASS — 6 góc nhìn 2x-SSAA sắc nét, tư thế hai tay cầm Nỏ Liên Châu tự nhiên không xuyên cắt, ống tên đồng sau lưng có 3 mũi tên đồng, lẫy nỏ phát sáng nhẹ ban đêm và đủ dải 9 bản đồ PBR HD 256px."
+  },
+  "v4_upgrades": [
+    "Bổ sung 6 điểm neo Socket_* (Crossbow_Muzzle, Crossbow_Trigger, Back_Quiver, Head_Circlet, Unit_Audio, Unit_HUD) liên kết trực tiếp với rig VO12, âm thanh VO26, VFX VO27 và HUD VO21/VO24/VO28.",
+    "Nhúng siêu dữ liệu chiến thuật gltf.extras tại asset.extras và root node (rig_profile, audio_hooks, vfx_hooks, hud_hooks, socket_anchors).",
+    "Bổ sung bản đồ Emissive 256px PNG + emissiveFactor [0.22, 0.16, 0.04] tạo ánh vàng đồng ấm trên Lẫy Nỏ Liên Châu và đầu mũi tên đồng.",
+    "Đạt chứng nhận PASS 100% trên bộ kiểm định VO30 v3.0.0 với đầy đủ cờ --strict-pbr --strict-v3 --require-all (0 WARN, 0 FAIL)."
+  ]
+}

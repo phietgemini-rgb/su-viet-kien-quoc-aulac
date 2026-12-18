@@ -1,0 +1,32 @@
+{
+  "report_id": "REFINE_VO26_v6_report",
+  "task_id": "VO26",
+  "phase": "phase_6_release_candidate_v6",
+  "version": "6.0.0",
+  "release_tier": "rc-steam-1.0",
+  "target_platform": "SteamDeck_60FPS",
+  "worker_id": "vo26_v6_3e8a",
+  "account": "phiet.veo01@gmail.com",
+  "timestamp_utc": "2026-12-17T18:57:35Z",
+  "status": "PASS",
+  "upgrades_from_v5": [
+    "Added V6_RELEASE_CANDIDATE_MANIFEST (version 6.0.0, rc-steam-1.0, SteamDeck_60FPS, cloudPayloadMaxBytes 2048, pendingQueueMaxSize 24, FNV-1a-32).",
+    "Added enqueuePendingCue() and flushPendingCues() pre-unlock cold-start cue queue.",
+    "Added getReleaseSignature() deterministic FNV-1a-32 checksum over the cue registry & manifest (signature: 3ede79f8).",
+    "Added getCloudSafeAudioPayload() compact JSON payload guard (427 / 2048 bytes) synced with VO25 v6.0.0 steam:getCloudQuota.",
+    "Added runReleaseCandidateSelfCheck() verifying Gold Master + RC v6.0.0 invariants, cloud quota, and release signature.",
+    "Fixed runGoldMasterSelfCheck() version guard to accept both 5.0.0 and 6.0.0 so RC self-check passes cleanly.",
+    "Extended getTelemetry() with releaseTier, targetPlatform, pendingUnlockQueueLength, rcQueueFlushedCount, rcDiagnostics."
+  ],
+  "deliverables": {
+    "code_audio_procedural_js_id": "1HXD-Xt--ulNtt3pGcFl8TZ0QHOaJ3ABJ",
+    "code_audio_procedural_js_url": "https://drive.google.com/file/d/1HXD-Xt--ulNtt3pGcFl8TZ0QHOaJ3ABJ/view?usp=drivesdk",
+    "qa_contact_sheet_id": "1w9kgo9D_geeCPO3lR25saRxZ_NJBO3jl",
+    "qa_contact_sheet_url": "https://drive.google.com/file/d/1w9kgo9D_geeCPO3lR25saRxZ_NJBO3jl/view?usp=drivesdk"
+  },
+  "sha256": "85c97c3f94d903ac4610863b3d971e4f3513b058cb3443b5a5558ab41d230b3a",
+  "bytes": 133849,
+  "lines": 3188,
+  "auditor_summary": "[VO30 QA] Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0",
+  "runtime_summary": "VO26_V6_RC_ALL_PASS (52 SFX, 4 BGM, 3 Stingers, 4 Ambience, 4 Mix Presets, Sig 3ede79f8, Cloud 427/2048 B, 4/4 Pre-Unlock Flushed, dispose zero-leak)"
+}

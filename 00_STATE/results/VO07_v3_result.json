@@ -1,0 +1,80 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO07",
+  "lock_id": "REFINE_VO07_v3",
+  "phase": "phase_3_masterwork_pbr_v3",
+  "worker_id": "vo07_v3_8c2e",
+  "schedule_name": "AULAC_VO07",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_AULAC",
+  "title": "Nâng cấp Pha 3 Masterwork Stylized PBR v3.0.0 — Chiến thuyền mũi cong Đông Sơn",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "finished_at_utc": "2026-12-17T15:43:30Z",
+  "lock_file_id": "1fK-mxVxHjAp4bcc8FjuQTBk0Mq2dRhp6",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_warboat.glb",
+      "file_name": "unit_aulac_warboat.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1C0ETe4gbnYC-9d11drnVSTJ5QHM5vo3d",
+      "view_url": "https://drive.google.com/file/d/1C0ETe4gbnYC-9d11drnVSTJ5QHM5vo3d/view?usp=drivesdk",
+      "bytes": 440576,
+      "size_kb": 430.25,
+      "sha256": "cab3e43222325f8b8aa8d850ca7be79cb8403972edc9f084d571c96f562271ce"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO07_warboat_qa.jpg",
+      "file_name": "VO07_warboat_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1lEdkW2fJac8a7W1AUZiOt8YlXsAdIay7",
+      "view_url": "https://drive.google.com/file/d/1lEdkW2fJac8a7W1AUZiOt8YlXsAdIay7/view?usp=drivesdk",
+      "bytes": 365279,
+      "size_kb": 356.72,
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "sha256": "6bb2da81051004aea4856cfac82a6348d432ad88fb504d358ba4e5a43b8c68ef"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "gltf_magic_valid": true,
+    "coordinate_system": "+Y_up_+Z_forward_1unit_1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-1.8119, 0.0, -3.98],
+    "bounds_max": [1.8119, 2.64, 3.98],
+    "triangles": 1107,
+    "vertices": 2322,
+    "vertex_weld_reduction_pct": 30.1,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "smooth_crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "zero_tangent_count": 0,
+    "invalid_tangent_w_count": 0,
+    "embedded_pbr_textures_count": 9,
+    "texture_tier": "v3_hd",
+    "texture_spec": "9x 256x256 (3 Albedo JPEG Q92 + 3 Normal PNG lossless + 3 ORM PNG lossless with full occlusionTexture on 3/3 materials)",
+    "materials": [
+      "mat_aulac_warboat_hull_pbr",
+      "mat_aulac_oars_pbr",
+      "mat_aulac_crossbow_turret_pbr"
+    ],
+    "scene_nodes": [
+      "unit_aulac_warboat",
+      "warboat_hull_pavilion",
+      "warboat_oars",
+      "turret",
+      "Socket_Crossbow_Muzzle",
+      "Socket_Bow_Wake",
+      "Socket_Oar_Splash",
+      "Socket_Unit_HUD"
+    ],
+    "vo30_v3_strict_pbr_audit": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "qa_contact_sheet_visually_inspected": true
+  },
+  "notes": "Hoàn tất nâng cấp Pha 3 (Masterwork Stylized PBR v3.0.0) cho Chiến thuyền mũi cong Đông Sơn (VO07): nâng toàn bộ 9 bản đồ PBR lên chuẩn HD 256x256 (3 Albedo JPEG Q92 + 3 Normal PNG + 3 ORM PNG đủ kênh occlusionTexture 3/3 vật liệu), hàn đỉnh indexed giảm 30,1% (từ 3.321 xuống 2.322 đỉnh, 1.107 tris, 3 draw calls, 430,25 KB), xuất TANGENT VEC4 trực chuẩn Gram-Schmidt, gắn 4 node socket liên-module (Socket_Crossbow_Muzzle, Socket_Bow_Wake, Socket_Oar_Splash cho VO26 SFX_WARBOAT_OAR_SPLASH, Socket_Unit_HUD cho VO28), vượt qua 100% kiểm định VO30 v3.0.0 --strict-pbr --strict-v3 (PASS 2/2, v3: 1/1, 0 WARN, 0 FAIL) kèm ảnh QA 6 góc 1600x1080 JPEG Q95."
+}

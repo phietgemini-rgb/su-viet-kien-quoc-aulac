@@ -1,0 +1,95 @@
+{
+  "job_id": "REFINE_PG23_v3",
+  "task_id": "PG23",
+  "phase": "phase_2_refine_v3",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg23_a7c4",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T15:24:15Z",
+  "style_contract": {
+    "name": "ASSET_STYLE_CONTRACT.json",
+    "version": "2.0.0",
+    "drive_file_id": "1ItsgsnG9c-Mv2Kp2UE5u4rdSviwPExv5",
+    "style_target": "Stylized PBR Painterly Realism v3.0 (Age of Empires IV / Manor Lords)"
+  },
+  "previous_version": {
+    "report_id": "1NkVBMm-tMuzvG_DZnwD_9KoijCUGyeRL",
+    "glb_id": "1F8hTB0p4sUfqOsLVMuKkn_gj477b3xi_",
+    "triangles": 1454,
+    "vertices": 2015,
+    "size_bytes": 411872,
+    "textures": "Albedo 512px, Normal 384px, ORM 384px"
+  },
+  "outputs": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs.glb",
+      "drive_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "drive_file_id": "1XczjREHavxDLmin_JdaTfefTDDYP5yd7",
+      "view_url": "https://drive.google.com/file/d/1XczjREHavxDLmin_JdaTfefTDDYP5yd7/view?usp=drivesdk",
+      "size_bytes": 762788,
+      "size_kb": 744.91,
+      "sha256": "60236a06736479a32c05a435f9158e52d8501840fb2036291f4452f1cc2d41b4"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG23_rocks_v3_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1GWYMBehqFoXSWe1xo9_V0cnThsnwbful",
+      "view_url": "https://drive.google.com/file/d/1GWYMBehqFoXSWe1xo9_V0cnThsnwbful/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 679705,
+      "sha256": "9671e8172d7b6e752e418da6e84b3510e645088aecbb0169f97ea874ab83ec87"
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "triangles": 1120,
+    "poly_budget_env": "150-1500",
+    "vertices": 1734,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "file_size_kb": 744.91,
+    "max_file_size_kb": 1024.0,
+    "textures_count": 9,
+    "albedo_px": 512,
+    "normal_px": 512,
+    "orm_px": 512,
+    "crease_angle_deg": 38.0,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-3.2396, 0.0, -2.1373],
+    "bbox_max": [3.2396, 3.0708, 2.1373],
+    "nan_inf_count": 0,
+    "nodes_preserved": [
+      {
+        "name": "Rocks_Cliffs_And_Riprap",
+        "triangles": 540,
+        "vertices": 832,
+        "material": "mat_hoang_giang_limestone_moss"
+      },
+      {
+        "name": "Riverbank_Rammed_Earth",
+        "triangles": 178,
+        "vertices": 158,
+        "material": "mat_coloa_rammed_earth_bank"
+      },
+      {
+        "name": "Embankment_Ironwood_Bamboo",
+        "triangles": 402,
+        "vertices": 744,
+        "material": "mat_ironwood_bamboo_bronze_tie"
+      }
+    ],
+    "qa_verdict": "PASS"
+  },
+  "v2_to_v3_upgrades": [
+    "Nâng toàn bộ 9/9 bản đồ PBR (Albedo, Normal, ORM) lên chuẩn đồng nhất 512x512 (bản v2 chỉ 384px cho Normal/ORM).",
+    "Cân bằng lại mật độ lưới 3 cụm node (540 / 178 / 402 tris = 1.120 tris, giảm 23% tải đỉnh so với v2 nhưng tăng >2x độ chi tiết bờ đất nện Cổ Loa từ 88 lên 178 tris với bậc thềm và vách kín đáy).",
+    "Tăng cường chi tiết kè bờ sông Hoàng Giang: 7 cọc gỗ lim vát đầu, 3 thanh giằng tre già ngang, 2 thanh chống chéo và 14 đai buộc đồng Đông Sơn.",
+    "Chuẩn hóa smooth normals + creased bevels <= 38 độ, pivot tâm đáy chính xác (0.0, 0.0, 0.0), 0 NaN/Inf, giữ nguyên 100% tên 3 node gốc."
+  ],
+  "lock_file_id": "1RXlBp2r25OGAVQNdh6iG_JCfy3nMBPlG"
+}

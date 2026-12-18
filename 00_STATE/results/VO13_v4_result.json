@@ -1,0 +1,76 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO13",
+  "lock_id": "REFINE_VO13_v4",
+  "phase": "phase_4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo13_v4_3e8b",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO13",
+  "completed_at_utc": "2026-12-17T16:27:00Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Bộ binh giáo quân Tần/Triệu — Masterwork Integration v4.0.0",
+  "workstream": "ASSET_UNIT_ENEMY",
+  "style_contract_version": "2.0.0",
+  "lock_file_id": "1VtvWDwrJ25wGp_0q1C_67F64P491GtQj",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb",
+      "drive_file_id": "1E0s7jY8VSc0QpCaPy5_uV8zDEHFeG5B3",
+      "view_url": "https://drive.google.com/file/d/1E0s7jY8VSc0QpCaPy5_uV8zDEHFeG5B3/view?usp=drivesdk",
+      "bytes": 365896,
+      "size_kb": 357.32,
+      "sha256": "e165f806b4677e7c06ff17067e914c349e5c22b24b7f59b1751ebd1cda5e82d7"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO13_qin_infantry_qa.jpg",
+      "drive_file_id": "14j8r82t6T7GB0Owcf6Ukf1JiLr7-gj8V",
+      "view_url": "https://drive.google.com/file/d/14j8r82t6T7GB0Owcf6Ukf1JiLr7-gj8V/view?usp=drivesdk",
+      "bytes": 493132,
+      "size_kb": 481.57,
+      "resolution": "1600x1180",
+      "jpeg_quality": 95,
+      "sha256": "1dcb19a68e06cc758fa9775058cc86e8297b073f5fc72894ab78a4ac6ba21f4e"
+    }
+  ],
+  "metrics": {
+    "triangles": 1136,
+    "vertices": 1833,
+    "draw_calls": 3,
+    "glb_size_kb": 357.32,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "9x 256x256 HD PBR (Albedo JPEG Q92 + Normal PNG + ORM PNG) + 1x 256x256 Steel-Glint Emissive PNG",
+    "embedded_pbr_textures_count": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.16, 0.14, 0.18],
+    "socket_nodes": [
+      "Socket_Weapon_Ji_Tip",
+      "Socket_Weapon_Ge_Hook",
+      "Socket_Weapon_Tassel",
+      "Socket_Hand_R_Grip",
+      "Socket_Hand_L_Grip",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-0.42188, 0.0, -0.34094],
+    "bounds_max": [0.53476, 2.01218, 0.58104],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all)",
+    "summary": "EXIT 0 | PASS 2/2 | WARN 0 | FAIL 0 | MISSING 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "visual_inspection": "PASS — 6 góc nhìn 2x-SSAA sắc nét kèm dải 10 bản đồ PBR 256px (Albedo/Normal/ORM/Emissive) và sơ đồ 8 điểm neo Socket_*."
+  },
+  "v4_upgrades": [
+    "Bổ sung thuộc tính TANGENT VEC4 trực chuẩn (Gram-Schmidt, handedness w = ±1) cho cả 3 lưới mesh.",
+    "Thêm bản đồ Emissive 256x256 PNG riêng (emissiveFactor [0.16, 0.14, 0.18]) cho mép lưỡi kích thép rèn và khâu đồng trên Mat_PBR_Qin_ForgedSteel_Ji (tổng 10 bản đồ 256px, 357.32 KB <= 600 KB).",
+    "Tích hợp 8 điểm neo Socket_* (Ji_Tip, Ge_Hook, Tassel, Hand_R/L_Grip, Unit_Audio, Unit_HUD, Unit_Ground) gắn tọa độ trực tiếp theo biên hình học thực tế.",
+    "Nhúng siêu dữ liệu chiến thuật gltf.extras (tại asset.extras và root node) liên kết đầy đủ VO12 rig, VO22 đội hình, VO26 âm thanh, VO27 VFX, VO28 HUD/minimap và VO29 bách khoa.",
+    "Đạt chứng nhận PASS 100% trên VO30 v3.0.0 (--strict-pbr --strict-v3 --require-all) với 0 WARN, 0 FAIL."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "report_id": "REFINE_PG04_v10_report",
+  "refine_id": "REFINE_PG04_v10",
+  "job_id": "REFINE_PG04_v10",
+  "task_id": "PG04",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg29_e47a",
+  "owner_account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG29",
+  "status": "PASS",
+  "qa_score": 100,
+  "completed_utc": "2026-12-18T00:09:30Z",
+  "wave_milestone": "Closes 30/30 (100%) PG01..PG30 at Wave v10",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism + PG28 v10 480B UBO Torch 3-Octave/Foliage Wind SSS 122deg + PG02 v10 16-Structure Siege Repair & Micro-Climate LUT + PG29 v10 Bronze VFX)",
+  "baseline_v9_ref": {
+    "spec_file_id": "1dqupysJb4AeaUuQ4Vmtz-r1BPIorCkLs",
+    "report_file_id": "1cfZB7uXua2jel-XkRiFJGbbsMa6_6J8p"
+  },
+  "lock_file_id": "1r-LBwHNwPhUVcxxS8-0oSagC2loCFNl8",
+  "deliverables": {
+    "spec_json": {
+      "title": "audio_sfx_spec_v10.json",
+      "folder_path": "01_DATA_REFS/specs/audio_sfx_spec_v10.json",
+      "drive_file_id": "14R0vEoT8T5DvY4m8RyuRmkCwzEx3V2Pn",
+      "view_url": "https://drive.google.com/file/d/14R0vEoT8T5DvY4m8RyuRmkCwzEx3V2Pn/view?usp=drivesdk",
+      "size_bytes": 70212,
+      "sha256": "9e19e3b47401a2d614cdbe01c167230e3cecea5e5390a28483162833e0925f5b",
+      "schema_version": "10.0.0"
+    },
+    "qa_contact_sheet": {
+      "title": "PG04_audio_v10_qa_clean.jpg",
+      "folder_path": "04_QA_BUILDS/contact_sheets/PG04_audio_v10_qa_clean.jpg",
+      "drive_file_id": "17IBrMdCI4WIOTxi7yXnWJSps20jMQOwA",
+      "view_url": "https://drive.google.com/file/d/17IBrMdCI4WIOTxi7yXnWJSps20jMQOwA/view?usp=drivesdk",
+      "format": "JPEG Q95",
+      "dimensions": [1600, 1080],
+      "size_bytes": 461586,
+      "sha256": "f3ef143d82f3d34d7522e9a0b8dc123aa02c96876da0810195cff96f05ad103e"
+    }
+  },
+  "qa_metrics": {
+    "zero_external_mp3_dependencies": true,
+    "sample_rate_hz": 48000,
+    "max_concurrent_voices": 24,
+    "dsp_cpu_budget_pct": 4.0,
+    "gc_alloc_bytes_per_quantum": 0,
+    "target_integrated_lufs": -16.0,
+    "measured_master_lufs": -16.0,
+    "peak_ceiling_dbtp": -1.0,
+    "measured_peak_dbtp": -2.38,
+    "pentatonic_scales_count": 8,
+    "motifs_count": 14,
+    "dynamic_music_states_count": 9,
+    "sfx_and_instrument_presets_count": 30,
+    "pbr_material_impact_profiles_count": 16,
+    "micro_climate_acoustic_zones_count": 4,
+    "vo26_runtime_hooks_count": 28,
+    "v9_keys_preserved": 28,
+    "v10_total_top_keys": 32,
+    "hard_gates_passed": "12/12 (A1..A12)",
+    "utf8_clean_verified": true,
+    "nan_inf_count": 0,
+    "placeholder_count": 0,
+    "visual_qa_inspected": true
+  },
+  "v10_upgrades_summary": [
+    "Khép kín 30/30 (100%) nhóm PG01..PG30 ở Wave v10; bảo toàn 100% 28/28 khóa v1..v9 và mở rộng lên 32 khóa cấp cao (Schema 10.0.0, 70.212 B).",
+    "Mở rộng 8 thang âm Ngũ cung (+co_loa_nguyet_da_tuan_thanh), 14 motif (+torch_brazier_harmonic_vigil, +red_river_wind_sss_canopy_sway) và 9 trạng thái nhạc động (+NIGHT_TORCH_VIGIL).",
+    "Bổ sung 4 preset SFX (26 -> 30): lửa đuốc 3 quãng chống chớp PG28 v10 (1.35/2.85/5.10 Hz), rì rào gió lá tre/lúa 122°, vồ gỗ tổ thợ sửa thành L3 (108-132 HP/s, PG02 v10) và mũi tên đồng 3 cạnh bật tia lửa PG29 v10.",
+    "Mở rộng 16 vật liệu PBR (+sơn son thếp vàng, +đất đắp ẩm ven hào), 4 vùng âm học vi khí hậu LUT hòa trộn 22m, 28 VO26 runtime hooks và siết 12/12 cổng DSP A1..A12 (CPU <= 4.0% tại 24 voices 48 kHz, đo thực tế -16.0 LUFS / -2.38 dBTP)."
+  ]
+}

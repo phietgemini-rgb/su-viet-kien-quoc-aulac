@@ -1,0 +1,49 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO22",
+  "lock_id": "REFINE_VO22_v4",
+  "phase": "phase_4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo22_b9d4",
+  "schedule_name": "AULAC_VO22",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_ENEMY",
+  "title": "Đặc tả đội hình, khắc chế & AI đường đi — Masterwork Integration v4.0.0",
+  "proposed_status": "ready_for_qa",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "lock_file_id": "1Wyk_KgV9JOzcEMHaVwVVo_97oRp5aFwo",
+  "finished_at_utc": "2026-12-17T16:36:45Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_formation_ai_specs.json",
+      "drive_file_id": "1GNoJAFIdHvfUORsYMdcRW5iSjoyygzLC",
+      "folder_id": "1jX0SnJSgQJTvTMYsOemsngJ6Leov96jj",
+      "view_url": "https://drive.google.com/file/d/1GNoJAFIdHvfUORsYMdcRW5iSjoyygzLC/view?usp=drivesdk",
+      "bytes": 90892,
+      "sha256": "7c4b9b7d440f20f3c38464d012d3f97912d6ab51f5dc524f074ded0242f90617"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO22_formation_ai_qa_v4.jpg",
+      "drive_file_id": "1OLak44j1mkypndWbgDQBnWjFYshyrUQQ",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/1OLak44j1mkypndWbgDQBnWjFYshyrUQQ/view?usp=drivesdk",
+      "bytes": 332165,
+      "resolution": "1600x1040",
+      "jpeg_quality": 95,
+      "sha256": "9e825c354ae5011fb82e58702239dc0cdae49bba6e9d074ee5dbc08282e26abd"
+    }
+  ],
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--tasks VO22 --strict-pbr --strict-v3 --require-all --no-write)",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0",
+    "visual_inspection": "PASS — 4 bảng kiểm định trực quan sắc nét (font DejaVu Sans, 0 chồng chữ): Ma trận khắc chế 8x8, Biểu đồ tốc độ/tầm đánh kèm nhãn [v4], Sơ đồ đột phá 3 vòng thành Cổ Loa và Bảng tổng hợp điểm neo Socket_* v4.0.0."
+  },
+  "v4_upgrades": [
+    "Bổ sung v4_masterwork_socket_and_bounds_registry đồng bộ kích thước biên hình học thực đo (bounds_min/max) và toàn bộ 29 điểm neo Socket_* từ các mô hình địch v4.0.0 đã kiểm định (VO13: 8 sockets, VO19: 6 sockets, VO20: 6 sockets, VO21: 9 sockets).",
+    "Hiệu chuẩn khoảng cách đội hình & hành lang vượt sông Hoàng Giang theo biên thực tế (7.2m cho Thuyền đổ bộ VO19, 1.9m cho Boss VO20, 1.15m cho đội hình bộ binh VO13/VO21 chống xuyên khối).",
+    "Bổ sung v4_wave_director_and_performance_telemetry (60 FPS, 250 đơn vị đồng thời, 10Hz steering, 30Hz socket VFX sampling, <= 3 draw calls/loại binh chủng, PBR 256px).",
+    "Vượt qua 100% kiểm định trực tiếp trên VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all) với EXIT 0, PASS 1/1, 0 WARN, 0 FAIL."
+  ]
+}

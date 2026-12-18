@@ -1,0 +1,70 @@
+{
+  "job_id": "REFINE_PG21_v3",
+  "task_id": "PG21",
+  "version": "v3",
+  "style_standard": "Stylized PBR Painterly Realism v3.0 Hero Polish (ASSET_STYLE_CONTRACT.json v2.0.0 / PROJECT_CONFIG.json v2.1.0)",
+  "worker_id": "pg21_8e9f",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-17T15:36:10Z",
+  "status": "PASS",
+  "audit_tool": "qa_buildings_env_audit_pack.py (--strict)",
+  "audit_summary": {
+    "status": "PASS",
+    "errors": [],
+    "warnings": []
+  },
+  "asset": {
+    "path": "02_ASSETS_3D/environment/env_bamboo_groves.glb",
+    "drive_file_id": "1w_aoR_i2iNf9J8Z3NK-vY9z5lCCAQ_oY",
+    "drive_url": "https://drive.google.com/file/d/1w_aoR_i2iNf9J8Z3NK-vY9z5lCCAQ_oY/view?usp=drivesdk",
+    "size_bytes": 597060,
+    "size_kb": 583.07,
+    "size_mb": 0.5694,
+    "sha256": "6d77066385cee7d39615818a8406840038c1bb11178f47745dc65762a2516b9e",
+    "category": "environment_and_vfx",
+    "node_names": ["Bamboo_Small", "Bamboo_Dense", "Bamboo_Border"],
+    "variant_tris": {
+      "Bamboo_Small": 324,
+      "Bamboo_Dense": 550,
+      "Bamboo_Border": 621
+    },
+    "total_tris": 1495,
+    "poly_budget_max": 1500,
+    "total_verts": 2497,
+    "draw_calls": 3,
+    "draw_call_budget_max": 3,
+    "materials_count": 1,
+    "embedded_images_count": 4,
+    "embedded_image_dimensions": [[512, 512], [512, 512], [512, 512], [512, 512]],
+    "pbr_maps": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "occlusionTexture",
+      "emissiveTexture"
+    ],
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "smooth_normals_crease_deg": 38.0,
+    "pivot_offset_xz": [0.0, 0.0],
+    "bbox_min": [-3.2442, 0.0, -2.2322],
+    "bbox_max": [3.2442, 6.085, 2.2322]
+  },
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/PG21_bamboo_qa_v3.jpg",
+    "drive_file_id": "1Pkn7xO6Q8BGVdIgzPKCzyse0f-jlVBdv",
+    "drive_url": "https://drive.google.com/file/d/1Pkn7xO6Q8BGVdIgzPKCzyse0f-jlVBdv/view?usp=drivesdk",
+    "dimensions": [1600, 1060],
+    "format": "JPEG Q95",
+    "size_bytes": 593773,
+    "sha256": "d563d9ebae9496ffebca9d6c21e73df867fabe789b4d0200455124577ae5faae",
+    "displayed_inline": true
+  },
+  "upgrades_v2_to_v3": [
+    "Repainted 512x512 Tile 2 bamboo foliage into 3 dense painterly lanceolate leaf spray layers with branch twigs and sunlit golden-hour gradient (AoE IV / Manor Lords feel, eliminating coarse v2 camo speckles).",
+    "Upgraded Tile 3 Co Loa rammed-earth mound with mossy emerald root-collar shading and 90 scattered dried golden-brown fallen bamboo leaves.",
+    "Added faceted low-poly mossy Co Loa river boulder (+18 tris) nestled beside shoots in Bamboo_Dense for environmental storytelling.",
+    "Added Au Lac lacquer crimson-and-gold boundary ribbon (#B33228 / #D9A738, +6 tris) on Bamboo_Border left ironwood post to visually balance the glowing Dong Son bronze watch lantern on the right post.",
+    "Reframed all 6 QA contact sheet panels (JPEG Q95, 1600x1060) with generous crown headroom and zero telemetry text clipping while reducing GLB size from 610.1 KB to 583.1 KB."
+  ]
+}

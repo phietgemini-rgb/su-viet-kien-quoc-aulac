@@ -1,0 +1,85 @@
+{
+  "task_id": "REFINE_PG06_v10",
+  "base_task_id": "PG06",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG06",
+  "worker_id": "pg06_9f2b",
+  "account": "phiet.gemini@gmail.com",
+  "version": "v10.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at": "2026-12-17T23:43:30Z",
+  "status": "PASS",
+  "qa_score": 100,
+  "deliverables": {
+    "glb_model": {
+      "filename": "bld_house_l1_l3_v10.glb",
+      "drive_file_id": "1YP-d8HeQn0uZY6AMWnTQWDYLVHI71xxg",
+      "drive_url": "https://drive.google.com/file/d/1YP-d8HeQn0uZY6AMWnTQWDYLVHI71xxg/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "file_size_bytes": 928164,
+      "file_size_kb": 906.41,
+      "file_size_mb": 0.885,
+      "sha256": "f49e88fd71b4e9975ece8e7bc41a1e6f3717b1e9abd93f40a930c7deff33ebba"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG06_house_v10_qa.jpg",
+      "drive_file_id": "1B0lxPL9aeKUIzw6IDSYScNocci1RiAJ3",
+      "drive_url": "https://drive.google.com/file/d/1B0lxPL9aeKUIzw6IDSYScNocci1RiAJ3/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1080",
+      "file_size_bytes": 582408,
+      "inline_displayed": true
+    },
+    "lock_file": {
+      "filename": "REFINE_PG06_v10.lock.json",
+      "drive_file_id": "1ebFTJkDGjIZkW2C6Jbvy-aMjllwqrn3i",
+      "drive_url": "https://drive.google.com/file/d/1ebFTJkDGjIZkW2C6Jbvy-aMjllwqrn3i/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "canonical_hierarchy": [
+      "HouseAuLac_Root",
+      "HouseAuLac_Root/Level_1/House_Stilt_Thatch_L1",
+      "HouseAuLac_Root/Level_2/House_LimWood_Veranda_L2",
+      "HouseAuLac_Root/Level_3/House_Noble_LacHau_L3"
+    ],
+    "total_triangles": 1276,
+    "triangle_budget": "400-3500",
+    "delta_vs_v9_tris_pct": -34.8,
+    "total_vertices": 2433,
+    "index_type": "UINT16",
+    "delta_vs_v9_verts_pct": -39.6,
+    "draw_calls_per_level": 1,
+    "total_draw_calls": 3,
+    "materials_count": 1,
+    "material_name": "mat_aulac_house_l1_l3_pbr_v10",
+    "textures": {
+      "format": "Pure Lossless PNG (4x 512x512, 8-tile unified atlas)",
+      "channels": ["baseColor", "normal", "occlusionRoughnessMetallic", "emissive"]
+    },
+    "tangents": "Orthonormal MikkTSpace VEC4 TANGENT (38-deg crease smoothing)",
+    "level_breakdown": {
+      "Level_1": {"node": "House_Stilt_Thatch_L1", "triangles": 328, "vertices": 625, "draw_calls": 1},
+      "Level_2": {"node": "House_LimWood_Veranda_L2", "triangles": 328, "vertices": 626, "draw_calls": 1},
+      "Level_3": {"node": "House_Noble_LacHau_L3", "triangles": 620, "vertices": 1182, "draw_calls": 1}
+    },
+    "bounding_box_m": {
+      "min": [-3.4474, 0.0, -2.8],
+      "max": [3.4474, 6.895, 3.26]
+    },
+    "integrity_checks": {
+      "min_y_grounded": 0.0,
+      "nan_or_inf_count": 0,
+      "oob_indices_count": 0,
+      "uv_oob_count": 0,
+      "ridge_beam_z_fighting": "NONE"
+    }
+  },
+  "v10_upgrades_over_v9": [
+    "Toi uu luoi hinh hoc giam 34.8% so tam giac (1,276 vs 1,958) va 39.6% so dinh (2,433 vs 4,028) trong khi giu nguyen cau truc phan cap HouseAuLac_Root -> Level_1/2/3.",
+    "Nang cap atlas PBR 8-tile 512x512 Pure Lossless PNG (Albedo, Normal, ORM, Emissive) voi van mai tranh Dong Son, ngoi dat nung cong mu thuyen, tuong nan tre, go lim son son va hoa van co Lac Viet.",
+    "Hoan thien kenh Emissive cho khung canh Night Siege (cua so am anh den, den long san/hien, lu huong dong 2 ben bac them Phu De Lac Hau L3).",
+    "Kiem dinh truc quan 4 khung hinh (L1 Noon, L2 Dawn, L3 Noon, Night Siege Emissive) dat 100/100 QA Gate."
+  ]
+}

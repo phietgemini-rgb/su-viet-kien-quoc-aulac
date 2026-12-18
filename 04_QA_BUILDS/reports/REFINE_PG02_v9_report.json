@@ -1,0 +1,65 @@
+{
+  "job_id": "REFINE_PG02_v9",
+  "task_id": "PG02",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg20_4a9f",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG20",
+  "completed_at_utc": "2026-12-17T22:14:25Z",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1",
+  "schema_version": "9.0.0",
+  "supersedes_version": "8.0.0",
+  "qa_status": "PASS",
+  "qa_score": 100,
+  "lock_file_id": "1TB2cSy5to8ikzfP9budOysHbMyY9zDww",
+  "baseline_v8_ref": {
+    "spec_file_id": "1p20xPi1qp41TsU_1dQGrSYy5pB0DOJ87",
+    "report_file_id": "1LD6_Nl-dRqIURHhZC8KTVZgNHz_FOxNo"
+  },
+  "deliverables": {
+    "spec_json": {
+      "path": "01_DATA_REFS/specs/buildings_catalog_v9.json",
+      "file_id": "18O_Vcf6k0FlbpbuRh2x_uSuXQ2q4cdcn",
+      "view_url": "https://drive.google.com/file/d/18O_Vcf6k0FlbpbuRh2x_uSuXQ2q4cdcn/view?usp=drivesdk",
+      "bytes": 304937,
+      "sha256": "5b464492763cf90dc5ff601fc651f17ae5f746c2eec001ab9919a9d5e4a80783"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG02_buildings_catalog_v9_qa.jpg",
+      "file_id": "10hKHg4RiBin1mX6bywD98Wc95gipuEyF",
+      "view_url": "https://drive.google.com/file/d/10hKHg4RiBin1mX6bywD98Wc95gipuEyF/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "bytes": 302950,
+      "jpeg_quality": 95,
+      "sha256": "30996843765dc3123e417ec9ab551c1544564599bfdf9d230571e1367a8f1a40"
+    }
+  },
+  "qa_checks": {
+    "verdict": "PASS",
+    "backward_compatibility_v1_to_v8": true,
+    "v8_keys_preserved": 37,
+    "v9_total_top_keys": 43,
+    "core_buildings_count": 10,
+    "core_tiers_l1_l3_count": 30,
+    "companion_structures_count": 6,
+    "all_monotonic_ehp_pass": true,
+    "all_monotonic_height_pass": true,
+    "all_monotonic_vision_pass": true,
+    "all_monotonic_cumulative_cost_pass": true,
+    "pg05_to_pg20_v9_plus_count": 12,
+    "pg05_to_pg20_v9_completion_pct": 75.0,
+    "v10_lead_assets": ["PG11", "PG15"],
+    "max_brdf_energy_sum": 0.95,
+    "max_ev_swing_ev": 1.2,
+    "zero_nan_inf": true,
+    "utf8_clean": true,
+    "visual_qa_inspected": true
+  },
+  "v9_upgrade_highlights": [
+    "Nâng cấp schema_version 8.0.0 -> 9.0.0, bảo toàn 100% 37 khóa v1..v8 trên 10 công trình chính (30 cấp L1–L3) và 6 công trình phụ trợ Cổ Loa.",
+    "Đồng bộ v9_live_asset_sync_manifest với 12/16 tài sản PG05..PG20 đã đạt v9+ (75.0%, dẫn đầu là PG11 v10 và PG15 v10), liên kết chéo PG20 v9 (bld_armory_siege_workshop.glb, 3.429 tris, 1 DC/cấp, crease <=36°) và PG01 v9.",
+    "Bổ sung v9_silhouette_readability_and_morale_cascade ánh xạ 5 lớp vật liệu BRDF (năng lượng <= 0.95), thưởng tương phản bóng +12%..+22% và hào quang trống đồng 24m (+14% tốc độ bắn, -10% sát thương nhận).",
+    "Bổ sung v9_endgame_wave_repair_and_siege_logistics tính thời gian trụ hạng L3 trước enemy_qin_ram 146.12 DPS trên 3 bậc độ khó (Story 0.75x / Standard 1.00x / Legendary 1.35x)."
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "5.0.0",
+  "task_id": "VO06",
+  "refine_task_id": "REFINE_VO06_v5",
+  "phase": "phase_5_gold_master_v5",
+  "owner": "phiet.veo01@gmail.com",
+  "worker_id": "vo10loop_v5_8d1c",
+  "schedule_name": "AULAC_VO10",
+  "completed_at_utc": "2026-12-17T18:06:30Z",
+  "proposed_status": "ready_for_qa",
+  "supersedes": {
+    "result_file": "VO06_v4_result.json",
+    "result_file_id": "1I_6V5uV_EnCUZxvpbLRrEUFCtyaubD8n",
+    "glb_file_id": "1na5VpB9rR31AvuWbocBXNubKTjBEQVQ2"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "unit_aulac_war_elephant.glb",
+      "folder_id": "1tiyMentcd49U6m2YU4VRQObw3YAZoKjx",
+      "file_id": "1-vc74vPe6XEsFZxexzuCPi6iv6U4VkUX",
+      "view_url": "https://drive.google.com/file/d/1-vc74vPe6XEsFZxexzuCPi6iv6U4VkUX/view?usp=drivesdk",
+      "size_bytes": 603616,
+      "size_kb": 589.47,
+      "sha256": "3c8be89b8d6e5e87d3c3efdf4b841185d6fe8035e7ba8d12c28e09320da23011"
+    },
+    "qa_contact_sheet": {
+      "filename": "VO06_elephant_qa_v5.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "file_id": "11zJk4ZRBCzqHKmyt7lO19HLeU05TgSPZ",
+      "view_url": "https://drive.google.com/file/d/11zJk4ZRBCzqHKmyt7lO19HLeU05TgSPZ/view?usp=drivesdk",
+      "dimensions": "1600x1180",
+      "size_bytes": 524348,
+      "size_kb": 512.06,
+      "sha256": "1b407166eec34a5f5208bdf81fcbf606b28ba412cdf213bd9e81f4a01721f75c"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "triangles": 1186,
+    "vertices_indexed": 2249,
+    "draw_calls": 3,
+    "crease_angle_deg": 36.0,
+    "tangent_vec4": true,
+    "nan_inf_count": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-1.038, 0.0, -2.2748],
+    "bounds_max": [1.038, 4.3, 2.2748],
+    "textures_packed": 10,
+    "texture_spec": "4x 512x512 HD Albedo/Emissive JPEG + 6x 256x256 lossless PNG Normal/ORM",
+    "materials": [
+      "Mat_Elephant_Hide_PBR",
+      "Mat_AuLac_Lacquer_Wood_PBR",
+      "Mat_DongSon_Bronze_Gold_PBR"
+    ],
+    "emissive_factor_bronze": [0.28, 0.2, 0.05],
+    "node_count": 14,
+    "core_nodes": [
+      "Unit_AuLac_WarElephant",
+      "Elephant_Body_PBR",
+      "Howdah_And_Mahout_PBR",
+      "DongSon_Bronze_Armor_PBR"
+    ],
+    "socket_nodes": [
+      "Socket_Ground_Aura",
+      "Socket_Mahout_Seat",
+      "Socket_Howdah_Center",
+      "Socket_Howdah_Banner_L",
+      "Socket_Howdah_Banner_R",
+      "Socket_Tusk_Charge_L",
+      "Socket_Tusk_Charge_R",
+      "Socket_Unit_HUD",
+      "Socket_Trunk_Trumpet",
+      "Socket_Trample_Impact"
+    ]
+  },
+  "qa_audit": {
+    "auditor": "qa_units_ui_audit_pack.py v4.0.0",
+    "flags": "--tasks VO06 --strict-pbr --strict-v3 --strict-v4 --require-all --no-write",
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1",
+    "visual_inspection": "PASS — 6x 2x-SSAA views + 10-map PBR strip verified crisp with zero clipping or text overlap"
+  },
+  "upgrades_from_v4": [
+    "Upgraded 4 Albedo/Emissive maps to 512x512 HD while keeping 6 Normal/ORM maps at 256x256 lossless PNG within 600 KB ceiling (589.47 KB)",
+    "Recomputed Gram-Schmidt orthonormal TANGENT VEC4 (w = +-1.0) across all 3 mesh primitives",
+    "Added 2 v5 gameplay VFX/SFX sockets (Socket_Trunk_Trumpet, Socket_Trample_Impact) for 10 total Socket_* nodes",
+    "Synchronized gltf.extras v5.0.0 metadata with VO10/VO12/VO21..VO30 Gold Master fleet",
+    "Generated 1600x1180 2x-SSAA 6-angle + 10-map PBR contact sheet VO06_elephant_qa_v5.jpg"
+  ]
+}

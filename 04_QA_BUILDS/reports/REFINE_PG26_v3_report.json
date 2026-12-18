@@ -1,0 +1,71 @@
+{
+  "task_id": "REFINE_PG26_v3",
+  "base_task_id": "PG26",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "PHASE_3_STYLIZED_PBR_V3",
+  "style_contract_version": "2.0.0",
+  "worker_id": "pg04_e81d",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T15:48:35Z",
+  "deliverables": {
+    "glb_v3": {
+      "filename": "env_banner_flags_aulac_v3.glb",
+      "drive_path": "02_ASSETS_3D/environment/env_banner_flags_aulac_v3.glb",
+      "file_id": "1CdgutoN9UgJKqd9xksbiPDeuIx4zYQx_",
+      "file_bytes": 519440,
+      "file_mb": 0.4954,
+      "sha256": "0e1d3dff567e260d6ea9474c2310c27a7f6d9b36cfce4f3cfb05f26f01482fba"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG26_flags_v3_qa.jpg",
+      "drive_path": "04_QA_BUILDS/contact_sheets/PG26_flags_v3_qa.jpg",
+      "file_id": "1vsnlW-MFqNnbviy3-MGh6RwEU7iLaVWX",
+      "file_bytes": 315177,
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "sha256": "84a32e2de8f9e611d09c877f790a259cbb7f7531869301c3ebb90f4cafbca6ce"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "category": "environment_and_vfx",
+    "triangles": 1160,
+    "per_variant_tris": {
+      "Banner_Aulac_Standard": 476,
+      "Banner_Aulac_Pennant": 336,
+      "Banner_Enemy_Warning": 348
+    },
+    "draw_calls": 3,
+    "vertices": 870,
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "smooth_vertex_ratio": 0.9385,
+    "shading_classification": "stylized_pbr_smooth_bevel",
+    "pivot_min_y": 0.0,
+    "bbox_min": [-3.0262, 0.0, -0.42],
+    "bbox_max": [2.74, 4.6, 0.42],
+    "materials_count": 1,
+    "textures_count": 4,
+    "max_texture_px": 512,
+    "pbr_channels": {
+      "baseColor": 1,
+      "normal": 1,
+      "metallicRoughness": 1,
+      "occlusion": 1,
+      "emissive": 1
+    },
+    "pbr_v2_score": 100,
+    "nodes_preserved": [
+      "env_banner_flags_aulac",
+      "Banner_Aulac_Standard",
+      "Banner_Aulac_Pennant",
+      "Banner_Enemy_Warning"
+    ]
+  },
+  "v3_upgrades": [
+    "Unified 512x512 4-map Stylized PBR Atlas (Albedo + Sobel Normal + packed ORM + Emissive) consolidating all 3 banner variants into 1 material & 3 independent instancable draw calls (0.4954 MB, 17% lighter than v2).",
+    "Upgraded smooth-bevel normal continuity to 0.9385 (up from 0.5286 in v2) with 100% chamfered octagonal stone plinths, bronze socket collars, tapered ironwood poles, and swept bronze Chim Lac finial.",
+    "Added glowing emissive embers inside the bronze signal brazier crown on Banner_Enemy_Warning for night-siege readability.",
+    "Verified 100/100 PASS with 0 errors and 0 warnings via qa_buildings_env_audit_pack_v2.py."
+  ]
+}

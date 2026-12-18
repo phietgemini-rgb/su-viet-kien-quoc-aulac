@@ -1,0 +1,62 @@
+{
+  "task_id": "VO26",
+  "phase": 2,
+  "version": 2,
+  "worker_id": "vo26_v2_4f7b",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO07",
+  "title": "Module Web Audio ngũ cung & trống trận (Pha 2 v2.1.0)",
+  "workstream": "CODE_AUDIO",
+  "proposed_status": "ready_for_qa",
+  "style_contract_version": "2.0.0",
+  "module_version": "2.1.0",
+  "completed_at": "2026-12-17T15:02:15Z",
+  "lock_file_id": "1prdrezoA3BrZ9WZgzVs5nvdiF6ErKF8y",
+  "deliverables": [
+    {
+      "path": "03_SOURCE_CODE/audio/code_audio_procedural.js",
+      "file_name": "code_audio_procedural.js",
+      "drive_file_id": "1Qm_KwtQNTsXq0toObwy5TkZLl80ULKGo",
+      "drive_url": "https://drive.google.com/file/d/1Qm_KwtQNTsXq0toObwy5TkZLl80ULKGo/view?usp=drivesdk",
+      "mime_type": "application/javascript",
+      "size_bytes": 87772,
+      "sha256": "7e0d53d7fb579325370fe980cb83ca966a133d9ff305636574bfd8e1c94b0d5a"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO26_audio_qa.jpg",
+      "file_name": "VO26_audio_qa.jpg",
+      "drive_file_id": "17uIiLzRbiOA493A2TeJPkIYFgpnHcj62",
+      "drive_url": "https://drive.google.com/file/d/17uIiLzRbiOA493A2TeJPkIYFgpnHcj62/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "dimensions": "1600x1080",
+      "jpeg_quality": 95,
+      "size_bytes": 346028,
+      "sha256": "74446e7f66424f001adc38ce572448bd5549bf88293b0edf429f3e6be7aceaf0"
+    }
+  ],
+  "upgrades_and_fixes": [
+    "Khắc phục lỗi setMuted(false) ghi đè âm lượng tùy chỉnh của người dùng bằng trạng thái busVolumes riêng cho từng bus.",
+    "Khắc phục rò rỉ bộ hẹn giờ (_releaseCueAfter) bằng tập quản lý _cueTimers (Set) và giải phóng triệt để trong dispose().",
+    "Bổ sung installAutoUnlock(target) tự động mở khóa AudioContext khi người dùng tương tác và getTelemetry() phục vụ kiểm định QA thời gian thực.",
+    "Thêm 3 hiệu ứng SFX đồng bộ đơn vị Pha 2: SFX_SIEGE_RAM_GATE_IMPACT (VO17), SFX_WARBOAT_OAR_SPLASH (VO07), SFX_SAPPER_TORCH_IGNITE (VO21).",
+    "Cập nhật styleContractVersion lên 2.0.0, giữ chuẩn 100% Web Audio API thủ tục, 0 tệp MP3 ngoài và 0 lỗi ký tự UTF-8."
+  ],
+  "qa_audit": {
+    "runtime": "Node.js v18.20.4 ESM + MockAudioContext",
+    "esm_verified": true,
+    "global_bridge_ready": true,
+    "mute_volume_restore_ok": true,
+    "nodes_created": 540,
+    "started_osc_and_buffers": 173,
+    "total_cues_triggered": 21,
+    "phase2_new_cues": [
+      "SFX_SIEGE_RAM_GATE_IMPACT",
+      "SFX_WARBOAT_OAR_SPLASH",
+      "SFX_SAPPER_TORCH_IGNITE"
+    ],
+    "nan_inf_param_errors": 0,
+    "leaked_timers_after_dispose": 0,
+    "external_audio_files": 0,
+    "qa_image_displayed_in_chat": true
+  }
+}

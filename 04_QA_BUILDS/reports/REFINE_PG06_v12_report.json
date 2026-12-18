@@ -1,0 +1,94 @@
+{
+  "task_id": "REFINE_PG06_v12",
+  "base_task_id": "PG06",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG18",
+  "worker_id": "pg18_4d7a",
+  "account": "phiet.gemini@gmail.com",
+  "version": "v12.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at": "2026-12-18T01:58:35Z",
+  "status": "PASS",
+  "qa_score": 100,
+  "deliverables": {
+    "glb_model": {
+      "filename": "bld_house_l1_l3_v12.glb",
+      "drive_file_id": "1rRb43yXUaVzufBa8SArQLEPdmLWW_G2j",
+      "drive_url": "https://drive.google.com/file/d/1rRb43yXUaVzufBa8SArQLEPdmLWW_G2j/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "file_size_bytes": 604240,
+      "file_size_kb": 590.08,
+      "sha256": "6f564c2a6fdb1c6359a4bc27c729d7dff05a9cfedd025c93ada071956436d544"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG06_house_v12_qa.jpg",
+      "drive_file_id": "1s6jz3vXD_qDP6RkBtfkaAMVSw9-llhCu",
+      "drive_url": "https://drive.google.com/file/d/1s6jz3vXD_qDP6RkBtfkaAMVSw9-llhCu/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1060",
+      "quality": "JPEG Q95",
+      "file_size_bytes": 449273,
+      "panels": 6,
+      "inline_displayed": true
+    },
+    "lock_file": {
+      "filename": "REFINE_PG06_v12.lock.json",
+      "drive_file_id": "1qKdPugV5t_Gzsbl5ltsoytF5TRLDPUyj",
+      "drive_url": "https://drive.google.com/file/d/1qKdPugV5t_Gzsbl5ltsoytF5TRLDPUyj/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "canonical_hierarchy": [
+      "HouseAuLac_Root",
+      "HouseAuLac_Root/Level_1/House_Stilt_Thatch_L1",
+      "HouseAuLac_Root/Level_2/House_LimWood_Veranda_L2",
+      "HouseAuLac_Root/Level_3/House_Noble_LacHau_L3"
+    ],
+    "total_triangles": 2682,
+    "triangle_budget": "400-3500",
+    "total_vertices": 5504,
+    "smooth_vertex_ratio": 0.3481,
+    "index_type": "UINT16",
+    "draw_calls_per_level": 1,
+    "total_draw_calls": 3,
+    "materials_count": 1,
+    "material_name": "mat_aulac_house_l1_l3_pbr_v12",
+    "textures": {
+      "format": "Pure Lossless PNG (4x 512x512, 8-tile 4x2 unified atlas, 0 JPEG)",
+      "channels": ["baseColor", "normal", "occlusionRoughnessMetallic", "emissive"],
+      "bytes": {
+        "tex_house_albedo_v12": 126347,
+        "tex_house_normal_v12": 122189,
+        "tex_house_orm_v12": 57286,
+        "tex_house_emissive_v12": 13950
+      }
+    },
+    "normal_map_max_dev": 0.00535,
+    "normal_map_mean_z": 0.9873,
+    "orm_ao_mean": 189.8,
+    "orm_rough_mean": 165.1,
+    "tangents": "Orthonormal MikkTSpace VEC4 TANGENT (max_ortho_err: 1.25e-7, 62-deg crease smoothing)",
+    "level_breakdown": {
+      "Level_1": {"node": "House_Stilt_Thatch_L1", "triangles": 742, "vertices": 1506, "draw_calls": 1, "min_y": 0.0, "max_y": 5.14},
+      "Level_2": {"node": "House_LimWood_Veranda_L2", "triangles": 758, "vertices": 1530, "draw_calls": 1, "min_y": 0.0, "max_y": 5.4376},
+      "Level_3": {"node": "House_Noble_LacHau_L3", "triangles": 1182, "vertices": 2468, "draw_calls": 1, "min_y": 0.0, "max_y": 7.2196}
+    },
+    "bounding_box_m": {
+      "min": [-3.8076, 0.0, -2.82],
+      "max": [3.8076, 7.2196, 3.4]
+    },
+    "integrity_checks": {
+      "min_y_grounded": 0.0,
+      "nan_or_inf_count": 0,
+      "oob_indices_count": 0,
+      "uv_oob_count": 0,
+      "ridge_beam_z_fighting": "NONE"
+    }
+  },
+  "v12_upgrades_over_v11": [
+    "Tang ty le dinh bo min smooth normals tu 21.8% len 34.8% nho luoi mai cong mu thuyen 8x4 va cot/lu huong/trong dong hinh tru 8 canh muot ma (MikkTSpace max_ortho_err: 1.25e-7).",
+    "Bo sung chi tiet storytelling dam chat Lac Viet: L1 them giang cheo X-brace duoi gam san va bo thoc nan tre; L2 them keo cong-xon go lim, thanh bac tam cap da ong va den da san phat sang; L3 them trong dong Dong Son trung bay tren hien va tay chong dong son son thep vang.",
+    "Tang do sau Cavity AO (orm_ao_mean: 189.8) va xuat contact sheet 6 goc chat luong cao JPEG Q95 (1600x1060), giu nguyen 1 Draw Call moi cap (3 DC tong) va 100% Pure 512px PNG Atlas."
+  ]
+}

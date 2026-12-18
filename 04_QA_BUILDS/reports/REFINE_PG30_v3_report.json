@@ -1,0 +1,76 @@
+{
+  "task_id": "REFINE_PG30_v3",
+  "base_task_id": "PG30",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "PHASE_3_STYLIZED_PBR_AUDIT_V3",
+  "style_contract_version": "2.0.0",
+  "worker_id": "pg30_7e4b",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "completed_at_utc": "2026-12-17T15:14:25Z",
+  "deliverables": {
+    "audit_script_v3": {
+      "filename": "qa_buildings_env_audit_pack_v3.py",
+      "drive_path": "04_QA_BUILDS/reports/qa_buildings_env_audit_pack_v3.py",
+      "file_id": "1MKtw-XlPB_AZQlp9sxoUgPzChijipXwf",
+      "file_bytes": 78792,
+      "lines": 1924,
+      "sha256": "feb3c5c6ec7cffd72404267755b002b465d57f2a629ac773bf7550c1aa1933da",
+      "utf8_clean": true,
+      "syntax_valid": true
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v3_qa.jpg",
+      "drive_path": "04_QA_BUILDS/contact_sheets/PG30_audit_v3_qa.jpg",
+      "file_id": "12cDjyf94q94ohyPIJVjXUChHSeVxN1vl",
+      "file_bytes": 444214,
+      "resolution": "1600x1020",
+      "format": "JPEG Q95",
+      "sha256": "6832ab9806702a9873aa46737695617a045d34b44fa530b312d98407b6a51df0"
+    }
+  },
+  "upgrades_over_v2": [
+    "Multi-version candidate resolution (v3 > v2 > v1) across all 30 tasks PG01..PG30 (.glb, .json, _qa.jpg, REFINE_PG*_v3/v2_report.json).",
+    "True shared-edge dihedral angle calculator (<= 38 deg smooth bevel vs hard crease), degenerate triangle counter (area < 1e-8 m2), and unit-normal deviation check.",
+    "4-pillar Stylized PBR v3 Composite Scorecard (0..100): Geometry & Bevel (30), PBR Atlas & Dong Son Palette Harmony (30), Pivot & Semantic Node Hierarchy L1-L3 (20), Budget & Draw Calls (20).",
+    "Multi-worker lock auditor for 00_STATE/locks detecting active (< 45 min TTL) and expired locks plus Wave 1 / v2 / v3 coverage.",
+    "Built-in --self-test mode synthesizing both a valid Stylized PBR v2.0 .glb (448 tris, 256px Albedo/Normal/ORM PNGs, 100/100 PASS) and an intentional failure .glb (NaN + off-pivot 0.45m -> FAIL).",
+    "Integrated --out-jpg visual QA dashboard renderer (Pillow, JPEG Q95, <= 1600px, Noto Sans Vietnamese typography)."
+  ],
+  "verification_results": {
+    "self_test_passed": true,
+    "synthetic_pass_case": {
+      "status": "PASS",
+      "triangles": 448,
+      "draw_calls": 1,
+      "pivot_min_y": 0.0,
+      "dihedral_smooth_ratio": 0.8571,
+      "max_texture_px": 256,
+      "pbr_v3_score": 100
+    },
+    "synthetic_fail_case": {
+      "status": "FAIL",
+      "zero_nan_inf": false,
+      "pivot_min_y": 0.45,
+      "issues_detected_count": 2
+    },
+    "live_json_specs_audited": [
+      "PROJECT_CONFIG.json (4443 B, PASS, UTF-8 clean, 0 NaN/Inf)",
+      "ASSET_STYLE_CONTRACT.json (2445 B, PASS, UTF-8 clean, 0 NaN/Inf)",
+      "TASK_BOARD.json (47148 B, PASS, UTF-8 clean, 0 NaN/Inf)",
+      "REFINE_PG30_v2_report.json (3326 B, PASS, UTF-8 clean, 0 NaN/Inf)"
+    ],
+    "live_drive_pg_coverage_snapshot_utc": "2026-12-17T15:08:35Z",
+    "wave1_completed": "30/30",
+    "phase2_v2_completed": "29/30 (PG03 actively locked)",
+    "phase3_v3_completed": ["PG05", "PG27", "PG30"]
+  },
+  "qa_gates": {
+    "zero_nan_inf": true,
+    "utf8_clean": true,
+    "no_placeholders": true,
+    "visual_qa_attached": true
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "job_id": "REFINE_PG19_v8",
+  "task_id": "PG19",
+  "phase": "phase_2_refine_v8",
+  "version": "v8.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg05_9a4e",
+  "schedule_name": "AULAC_PG05",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T20:35:00Z",
+  "asset_title": "Mô hình 3D Kỳ đài Trống Đồng Ngọc Lũ Hero (v8.0)",
+  "style_contract": {
+    "name": "ASSET_STYLE_CONTRACT.json",
+    "version": "2.0.0",
+    "style_target": "Stylized PBR Painterly Realism v8.0 (Age of Empires IV / Manor Lords)"
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_shrine_bronze_drum.glb",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_file_id": "1HGGXJt2Spl9rB_xGasr8w9YMnpuYSoLr",
+      "view_url": "https://drive.google.com/file/d/1HGGXJt2Spl9rB_xGasr8w9YMnpuYSoLr/view?usp=drivesdk",
+      "size_bytes": 671696,
+      "size_kb": 655.95,
+      "sha256": "34900bfda9a79dda602031806fc3df9ccfcd4c371eaceb257784f6eeb040c142"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG19_shrine_v8_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1Voh6RFdq1oADL6PmWX3OBfgvxyNK2Ok4",
+      "view_url": "https://drive.google.com/file/d/1Voh6RFdq1oADL6PmWX3OBfgvxyNK2Ok4/view?usp=drivesdk",
+      "resolution": "1600x1160",
+      "format": "JPEG Q95",
+      "size_bytes": 943971
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "triangles": 2874,
+    "poly_budget_building": "400-3500",
+    "vertices": 4391,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "materials": 1,
+    "textures_count": 4,
+    "atlas_resolution": "512x512",
+    "normal_encoding": "PNG lossless",
+    "normal_max_dev": 0.0,
+    "tangent_vec4_present": true,
+    "tangent_max_dev": 0.0,
+    "tangent_bad_w": 0,
+    "file_size_kb": 655.95,
+    "max_file_size_kb": 1536.0,
+    "crease_angle_deg": 38.0,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-4.97, 0.0, -4.9472],
+    "bbox_max": [4.97, 5.64, 4.9472],
+    "dimensions_m": [9.94, 5.64, 9.8944],
+    "nan_inf_count": 0,
+    "oob_indices": 0,
+    "degenerate_tris": 0,
+    "gates_passed": "8/8",
+    "nodes_preserved": [
+      {"name": "Shrine_Sun_Plinth", "triangles": 780, "vertices": 1262, "material": "mat_ngoclu_shrine_unified_pbr_v8"},
+      {"name": "Hero_NgocLu_Bronze_Drum", "triangles": 670, "vertices": 869, "material": "mat_ngoclu_shrine_unified_pbr_v8"},
+      {"name": "Ceremonial_Pavilion_Pillars", "triangles": 768, "vertices": 1180, "material": "mat_ngoclu_shrine_unified_pbr_v8"},
+      {"name": "Sacred_Braziers_Emissive", "triangles": 656, "vertices": 1080, "material": "mat_ngoclu_shrine_unified_pbr_v8"}
+    ],
+    "qa_verdict": "PASS"
+  },
+  "v7_to_v8_upgrades": {
+    "baseline_report_drive_id": "13Ihj_I1gf0QTF7SBq8e0eXhtbnTV5BnF",
+    "baseline_vertices": 7632,
+    "new_vertices": 4391,
+    "vertex_reduction_pct": 42.47,
+    "summary": [
+      "Added explicit MikkTSpace-compatible TANGENT VEC4 attributes (unit XYZ, w in {-1,+1}, max_dev=0.0) across all 4 canonical mesh primitives for consistent tangent-space normal mapping across Unity, Unreal, Three.js, and Godot.",
+      "Implemented true 38-degree crease-smooth vertex welding, slashing vertex count by 42.47% (7,632 -> 4,391) while enriching Heger I Bronze Drum silhouette (20-segment smooth lathe, twin braided handles, 4 rim bronze toad figurines, 12-ray sunburst tympanum).",
+      "Upgraded 512x512 4-quadrant unified Stylized PBR atlas (mat_ngoclu_shrine_unified_pbr_v8) with lossless PNG ORM + lossless PNG Tangent-Space Normal + 24-bit Albedo & Night-Siege Emissive.",
+      "Passed all 8/8 Hard Gates (G1-G8): 2,874 tris <= 3,500, 4/4 draw calls <= 4, 655.95 KB <= 1,536 KB, 0 NaN/Inf/OOB/degen, exact bottom-center pivot (0,0,0)."
+    ]
+  },
+  "lock_file_id": "1kjRF35bgn_mHEygkQX1oCLfnwn3anOkF"
+}

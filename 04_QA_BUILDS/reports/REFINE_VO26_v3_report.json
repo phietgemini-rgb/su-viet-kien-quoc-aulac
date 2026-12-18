@@ -1,0 +1,53 @@
+{
+  "schema_version": "3.0.0",
+  "report_id": "REFINE_VO26_v3_report",
+  "task_id": "VO26",
+  "phase": "phase_3_masterwork_v3",
+  "worker_id": "vo26_v3_9c4e",
+  "account": "phiet.veo01@gmail.com",
+  "generated_at_utc": "2026-12-17T15:50:40Z",
+  "status": "PASS",
+  "deliverable_metrics": {
+    "file": "03_SOURCE_CODE/audio/code_audio_procedural.js",
+    "drive_file_id": "1j9HKSZ3bi1xM3N-FzF6QoOeqOddRRDvS",
+    "module_version": "3.0.0",
+    "style_contract_version": "2.0.0",
+    "size_bytes": 105344,
+    "lines": 2537,
+    "sha256": "619a783c0d1c289c568faaa34e720fff8fd1619671bde41c185d99e27ac49b93",
+    "sfx_cues_total": 42,
+    "bgm_tracks_total": 4,
+    "stingers_total": 3,
+    "ambience_presets_total": 4,
+    "reverb_zones_total": 3,
+    "pentatonic_scales_total": 3,
+    "runtime_nodes_created": 1287,
+    "analyser_fft_size": 256,
+    "analyser_rms": 0.2377,
+    "utf8_clean": true,
+    "external_mp3_wav_count": 0
+  },
+  "v3_upgrades": [
+    "Bo khong gian hoa 2.5D Doppler (computeSpatialProfile, setCameraZoom) va suy hao am hoc theo 3 vong thanh xoan oc Co Loa (Inner 36m / Middle 78m / Outer 120m)",
+    "Bo tron cang thang chien dau dong (setCombatTension 0..1) tu dong kich hoat escalation khi >= 0.72",
+    "Ho so hieu nang Steam Deck / Desktop (desktop_ultra 48 voices, steam_deck_60fps 32 voices, low_power 20 voices) kem priority voice-stealing",
+    "8 cue SFX Pha 3 dong bo lien-module: SFX_HERO_CAOLO_VOLLEY_CHARGE (VO01/VO24), SFX_MINIMAP_PING_BREACH & SFX_MINIMAP_PING_RALLY (VO28), SFX_CODEX_PAGE_TURN & SFX_CODEX_SEAL_STAMP (VO29), SFX_STEAM_ACHIEVEMENT_DONGSON (VO25), SFX_VFX_RAIN_STORM_THUNDER (VO27), SFX_UI_TACTICAL_GROUP_SELECT (VO24)",
+    "API ho tro lien-module (playVfxSyncCue, playMinimapAlert, getCueRegistry, getSpectrumSnapshot) va dong bo bang mau ASSET_STYLE_CONTRACT v2.0.0"
+  ],
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/VO26_audio_qa_v3.jpg",
+    "drive_file_id": "1cGqyldto83WvmuA70YiprbBCDhX4G_Yf",
+    "dimensions": "1600x1080",
+    "format": "JPEG",
+    "quality": 95,
+    "size_bytes": 332427,
+    "audit_status": "PASS"
+  },
+  "audit_command": "python3 qa_units_ui_audit_pack.py --tasks VO26 --strict-pbr --strict-v3 --no-write",
+  "audit_summary": {
+    "pass": 1,
+    "warn": 0,
+    "fail": 0,
+    "missing": 0
+  }
+}

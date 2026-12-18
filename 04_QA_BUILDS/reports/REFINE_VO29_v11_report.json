@@ -1,0 +1,49 @@
+{
+  "schema_version": "11.0.0",
+  "phase": "phase_11_post_launch_v11",
+  "release_channel": "rc-steam-1.1-v11",
+  "release_tier": "post-launch-v11",
+  "target_platforms": [
+    "SteamDeck_OLED_60FPS",
+    "Desktop_4K_Ready",
+    "Ultrawide_21_9_HDR",
+    "SteamDeck_OLED_90Hz"
+  ],
+  "task_id": "VO29",
+  "action": "REFINE_VO29_v11",
+  "worker_id": "vo26_9b4e",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at_utc": "2026-12-18T00:52:50Z",
+  "deliverable": {
+    "path": "03_SOURCE_CODE/ui/code_campaign_codex.js",
+    "drive_file_id": "1hNchw_VkKmboOokN4AbXufujz-FbkI9Z",
+    "size_bytes": 357052,
+    "lines": 7224,
+    "sha256": "d80ec82f211152755e10c9910f9d6a211e13a7946b05fbef7cee9daac683a1a8"
+  },
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/VO29_campaign_codex_qa_v11.jpg",
+    "drive_file_id": "1Mx3_J-ChqIt5o0bagu6x_W8hLR6yNB9d",
+    "dimensions_px": [1600, 919],
+    "quality": 95,
+    "size_bytes": 289358,
+    "sha256": "bf3d52ec46f35d6b38d288e3ff4e4385bd4a6af6e7b3e3c7230095959bd2afeb"
+  },
+  "auditor": {
+    "script": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "version": "11.0.0",
+    "drive_file_id": "1iLtiFz1Hh3_A-Xv55saF3gLQw91Bb7xZ",
+    "flags": "--tasks VO29 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --require-all --no-write",
+    "exit_code": 0,
+    "status": "PASS",
+    "warnings": 0,
+    "errors": 0
+  },
+  "upgrades_v10_to_v11": [
+    "Bo sung V11_POST_LAUNCH_MANIFEST (version 11.0.0, phase_11_post_launch_v11, rc-steam-1.1-v11, post-launch-v11, 4 nen tang SteamDeck_OLED_60FPS / Desktop_4K_Ready / Ultrawide_21_9_HDR / SteamDeck_OLED_90Hz).",
+    "Bo sung getV11ReadingProfile() ho tro SteamDeck_OLED_90Hz (frameBudgetMs 11.11ms, scrollInertiaDamping 0.92, fontScale 1.14) va Ultrawide_21_9_HDR (innerSafeMarginPx 320px, 120Hz).",
+    "Bo sung exportCloudSettingsV11() / importCloudSettingsV11() voi xac thuc FNV-1a-32 (266 / 4096 B) va di tru khong mat du lieu tu ca 3 schema cu svkq.codex.v10, v9, v8.",
+    "Bo sung 5 moc am thanh & xung rung hai mo-to getV11AudioHapticHook() dong bo truc tiep voi VO26 v11.0.0 (codex_open, tab_switch, achievement_unlock, timeline_scrub, bookmark_toggle).",
+    "runPostLaunchSelfCheck() dat 12/12 PASS (ke thua v10 18/18 PASS, chu ky b7cbf487) va PASS kiem dinh VO30 v11.0.0 tron 10 co --strict-pbr .. --strict-v11 (0 WARN / 0 FAIL)."
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "task_id": "VO06",
+  "refinement_id": "REFINE_VO06_v10",
+  "phase": "phase_10_day_one_master_v10",
+  "schema_version": "10.0.0",
+  "release_candidate": "rc-steam-1.0-v10",
+  "release_tier": "day-one-master-v10",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo06loop_v10_9f3c",
+  "scheduled_action": "AULAC_VO06",
+  "completed_at_utc": "2026-12-17T22:39:05Z",
+  "proposed_status": "ready_for_qa",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "style_contract_version": "2.0.0",
+  "target_profile": "SteamDeck_OLED_60FPS_Desktop_4K_HDR",
+  "deliverables": [
+    {
+      "name": "unit_aulac_war_elephant.glb",
+      "drive_folder": "02_ASSETS_3D/units_aulac",
+      "drive_file_id": "1pl2LnAhD6jUHe2iJL1FE8xN2pVSsdnvx",
+      "drive_url": "https://drive.google.com/file/d/1pl2LnAhD6jUHe2iJL1FE8xN2pVSsdnvx/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 559704,
+      "size_kb": 546.59,
+      "sha256": "5ca35fd3620f636eca39ec613a7ad3ac731bbad3f56e1a4f320e3db4d0b4ba21"
+    },
+    {
+      "name": "VO06_elephant_qa.jpg",
+      "drive_folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1citNw8PZYVA6gh0fpelF0Y2NQL0wLnpY",
+      "drive_url": "https://drive.google.com/file/d/1citNw8PZYVA6gh0fpelF0Y2NQL0wLnpY/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "size_bytes": 502046,
+      "size_kb": 490.28,
+      "resolution": "1600x1100",
+      "jpeg_quality": 95,
+      "sha256": "13d9ab8ac243093358a155fc375e47d4a7c5c19eb84f01dd52b16d35df575c92"
+    }
+  ],
+  "geometry_and_pbr_metrics": {
+    "gltf_version": "2.0",
+    "triangles": 1186,
+    "triangle_budget": 1200,
+    "triangle_breakdown": {
+      "Elephant_Body_PBR": 474,
+      "Howdah_And_Mahout_PBR": 444,
+      "DongSon_Bronze_Armor_PBR": 268
+    },
+    "vertices_indexed": 2249,
+    "draw_calls": 3,
+    "packed_textures": 10,
+    "texture_layout": "3x 512x512 HD Cavity-AO + OLED/HDR S-curve Albedo JPEG Q92 subsampling=0 + 1x 512x512 Dong Son Bronze Emissive PNG + 6x 256x256 lossless PNG Normal/ORM",
+    "emissive_factor_bronze": [0.3, 0.22, 0.055],
+    "scene_nodes_total": 20,
+    "socket_nodes_count": 16,
+    "socket_nodes": [
+      "Socket_Ground_Aura",
+      "Socket_Mahout_Seat",
+      "Socket_Howdah_Center",
+      "Socket_Howdah_Banner_L",
+      "Socket_Howdah_Banner_R",
+      "Socket_Tusk_Charge_L",
+      "Socket_Tusk_Charge_R",
+      "Socket_Trunk_Trumpet_VFX",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Mahout_Goad_Tip",
+      "Socket_Footstep_Dust_Front",
+      "Socket_Forehead_Emblem_Glint",
+      "Socket_Footstep_Dust_Rear",
+      "Socket_Howdah_Archer_Left",
+      "Socket_Howdah_Archer_Right"
+    ],
+    "nan_inf_count": 0,
+    "bounds_min_m": [-1.038, 0.0, -2.2748],
+    "bounds_max_m": [1.038, 4.3, 2.2748],
+    "pivot": [0.0, 0.0, 0.0]
+  },
+  "v10_upgrades": [
+    "Single-pass Day-One Master v10.0.0 procedural synthesis (không nén JPEG kép): 3x 512x512 HD Albedo JPEG Q92 subsampling=0 có Cavity-AO micro-coupling & OLED/HDR S-curve + 1x 512x512 Dong Son Bronze Emissive PNG ([0.30, 0.22, 0.055]) + 6x 256x256 lossless PNG Normal/ORM trong dung lượng 546,59 KB (<= 600 KB).",
+    "Mở rộng hệ điểm neo từ 14 lên đủ 16 nút Socket_* (tổng 20 node cảnh): bổ sung Socket_Howdah_Archer_Left và Socket_Howdah_Archer_Right cho cung thủ xạ kích trên bành voi.",
+    "Đồng bộ metadata 3 tầng (asset.extras, gltf.extras, Unit_AuLac_WarElephant.extras) chuẩn v10.0.0 cùng đầy đủ tương thích ngược v6..v9 (rig_profile VO12_WarElephant_Howdah_v10_DayOne).",
+    "Kết xuất ảnh kiểm định đa góc 6 view 2x-SSAA 1600x1100 JPEG Q95 chuẩn ASCII <= và đạt PASS 100% trên VO30 v9.0.0."
+  ],
+  "qa_audit": {
+    "auditor": "qa_units_ui_audit_pack.py v9.0.0 (1YFu_nE4Ml1hXpH7RC7zDu2NUDr3N63S9)",
+    "flags": "--tasks VO06 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1 | v7: 1/1 | v8: 1/1 | v9: 1/1",
+    "visual_qa_verified": true
+  },
+  "lock_file_id": "1jndXgPuVb5d64nItTEbuW3WYiBAeuvx2",
+  "previous_result_id": "1vIyJTv3Zjv0wUrGQS_cEkv6S9-n0aoOS"
+}

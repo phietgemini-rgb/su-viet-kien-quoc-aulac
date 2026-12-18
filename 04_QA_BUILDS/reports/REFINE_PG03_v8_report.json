@@ -1,0 +1,58 @@
+{
+  "task_id": "REFINE_PG03_v8",
+  "asset_id": "PG03",
+  "version": "8.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "worker_id": "pg30_8b3e",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-17T21:14:15Z",
+  "status": "PASS",
+  "overall_qa_score": 100,
+  "previous_version_reference": {
+    "spec_file": "waves_campaign_aulac_v7.json",
+    "spec_file_id": "1ZgrZG6EYGJYODkXw8j5HrBmHa7gYQ0ak",
+    "report_file": "REFINE_PG03_v7_report.json",
+    "report_file_id": "1U2qubrY_YjqYswpdByZkmBjLmVwVVhUf"
+  },
+  "deliverables": {
+    "spec_json": {
+      "file_name": "waves_campaign_aulac_v8.json",
+      "drive_file_id": "1b_GgrECbjD-4XKJiGoNqKpBgIANRVWZo",
+      "view_url": "https://drive.google.com/file/d/1b_GgrECbjD-4XKJiGoNqKpBgIANRVWZo/view?usp=drivesdk",
+      "parent_folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "size_bytes": 200277,
+      "sha256": "abd5d031b84ff753a0a2e9782916b6ffb27cabdf63594a0492daaf6158b76ffd"
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG03_waves_campaign_v8_qa.jpg",
+      "drive_file_id": "1Gy_W7OCYH-ro120h0pGnpvEg1paOm5y5",
+      "view_url": "https://drive.google.com/file/d/1Gy_W7OCYH-ro120h0pGnpvEg1paOm5y5/view?usp=drivesdk",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 299030,
+      "sha256": "92d4d8a0e43a8514de4918e362dbaaa5cc6eba4244267daadaa5b746d30a9f57"
+    },
+    "lock_file_id": "18MWdwPUEm-h2_Wix31Gmw6ad6vpO2MS0"
+  },
+  "v8_upgrade_highlights": [
+    "Added v8_tactical_killzone_crossfire_and_chokepoint_matrix across all 8 3D routes: total turning angle (90.7 deg to 494.9 deg), sharp bends >35 deg, column turn slowdown factor (0.88x-0.94x), PG19 aura effective dwell time (13.0s-30.2s), optimal Nỏ Liên Châu tower anchor XYZ coordinates, and crossfire grade (6 A+, 2 A).",
+    "Added v8_difficulty_tier_scaling_profiles across all 6 waves for STORY_HISTORICAL (91,277.4 EHP), STANDARD_AULAC (121,703.2 EHP), and LEGENDARY_CO_LOA (164,299.4 EHP) with monotonic escalation and tower tier guidance.",
+    "Added v8_audio_vfx_and_camera_cue_timeline synced to ring ETAs with <=480 active VFX particles cap (peak 470 in Wave 6).",
+    "Synced v8_live_campaign_asset_sync to 24 live v8 reports + 1 live v9 report (PG15_v9) with 100% backward compatibility (v1-v7)."
+  ],
+  "qa_checks": {
+    "utf8_clean_no_bom_no_replacement": true,
+    "zero_nan_or_inf": true,
+    "zero_todo_placeholders": true,
+    "difficulty_tiers_monotonic_ehp": true,
+    "all_waves_within_480_vfx_particle_cap": true,
+    "max_wave_vfx_particles": 470,
+    "routes_with_grade_A_or_Aplus": 8,
+    "wave_count": 6,
+    "route_count_3d": 8,
+    "total_combatants": 340,
+    "visual_qa_contact_sheet_verified": true
+  }
+}

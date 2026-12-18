@@ -1,0 +1,52 @@
+{
+  "schema_version": "2.2.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "refine_task_id": "REFINE_PG03_v2",
+  "base_task_id": "PG03",
+  "worker_id": "pg03_7c4d",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG03",
+  "phase": "phase2_stylized_pbr_v2",
+  "version": 2,
+  "status": "qa_passed",
+  "style_standard": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords, ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "deliverables": [
+    {
+      "path": "01_DATA_REFS/specs/waves_campaign_aulac.json",
+      "drive_file_id": "1FrYavcHKptSG3kV4GgCDP_0LLnmUvRzy",
+      "drive_folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "mime_type": "application/json",
+      "size_bytes": 130803,
+      "sha256": "6d6832f5b7d7a5f6b5bc3eccd0857bad0141ac882092d78e732bdb88caae309d"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG03_waves_campaign_v2_qa.jpg",
+      "drive_file_id": "19CkCqhMzv8v53B8yxQs39Xe9F4W09GVt",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "size_bytes": 470273,
+      "sha256": "a280aeac5544c0446c8a421a61e5c37cd169d444b07d676dc0f21de9da0ace85"
+    }
+  ],
+  "qa_checks": {
+    "utf8_clean": true,
+    "nan_or_inf_count": 0,
+    "waves_count": 6,
+    "spawn_points_count": 8,
+    "routes_count": 8,
+    "directions_covered": ["NORTH", "EAST", "WEST", "RIVER_HOANG_GIANG"],
+    "total_campaign_enemy_combatants": 340,
+    "cumulative_rewards": {"rice": 3406, "bronze": 1823, "wood": 1593},
+    "max_route_length_error_after_fix_m": 0.0,
+    "pg28_lighting_bindings_verified": true,
+    "pbr_v2_palette_bindings_verified": true,
+    "qa_image_format": "JPEG Q95",
+    "qa_image_dimensions_px": [1600, 1020]
+  },
+  "v2_upgrades_summary": [
+    "Kiem toan va chuan hoa chinh xac 0.00m do dai Euclidean tren toan bo 8 lo trinh song/bo (6 tuyen bo + 2 tuyen thuy-bo song Hoang Giang) qua 3 vong thanh xoan oc Co Loa (r=105m, 68m, 32m).",
+    "Xac minh 100% 6 dot tan cong (Wave 1-6, 340 quan dich), diem de doa leo thang (23.6 -> 388.25), phan thuong kinh te tich luy (Lua 3,406 / Dong 1,823 / Go 1,593) va rang buoc Stylized PBR v2.0 + PG28 lighting presets.",
+    "Xuat bang tong hop truc quan 4 khung PG03_waves_campaign_v2_qa.jpg (ban do chien thuat 240x240m, bieu do leo thang quan so & de doa, phan bo phan thuong, va ma tran kiem dinh 8 lo trinh) — khep kin 30/30 (100%) Pha 2 v2 cho toan bo nhom PG01..PG30."
+  ],
+  "finished_at_utc": "2026-12-17T15:34:30Z"
+}

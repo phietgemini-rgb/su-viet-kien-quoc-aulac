@@ -1,0 +1,59 @@
+{
+  "job_id": "REFINE_PG10_v11",
+  "task_id": "PG10",
+  "asset_name": "Chợ bến giao thương Âu Lạc (L1-L3)",
+  "version": "11.0.0",
+  "worker_id": "pg10_fa8d",
+  "schedule": "AULAC_PG10",
+  "completed_at": "2026-12-18T00:28:40Z",
+  "status": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "outputs": {
+    "asset_glb": {
+      "filename": "bld_market_l1_l3.glb",
+      "drive_file_id": "1uDhF0P8bjUBhsVkTxwJTrKn9qcA1vQgX",
+      "drive_url": "https://drive.google.com/file/d/1uDhF0P8bjUBhsVkTxwJTrKn9qcA1vQgX/view?usp=drivesdk",
+      "size_bytes": 634020,
+      "size_kb": 619.16
+    },
+    "qa_contact_sheet": {
+      "filename": "PG10_market_qa_v11.jpg",
+      "drive_file_id": "1UPOz-ZnI1lBhcjJYWr1zTaNski7_Mn4A",
+      "drive_url": "https://drive.google.com/file/d/1UPOz-ZnI1lBhcjJYWr1zTaNski7_Mn4A/view?usp=drivesdk",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "size_bytes": 363085,
+      "size_kb": 354.58
+    }
+  },
+  "metrics": {
+    "nodes": {
+      "Level_1": { "triangles": 744 },
+      "Level_2": { "triangles": 1142 },
+      "Level_3": { "triangles": 1560 }
+    },
+    "total_triangles": 3446,
+    "poly_budget_range": "400-3500",
+    "draw_calls": 1,
+    "material_name": "mat_aulac_market_pbr_v11",
+    "pbr_atlas_resolution": "512x512",
+    "pbr_maps": ["Albedo (JPEG Q92)", "Tangent Normal (PNG)", "ORM (PNG)", "Emissive (JPEG Q90)"],
+    "shading": "Smooth beveled geometry, crease_deg <= 36.0",
+    "coordinate_system": "+Y up, +Z forward, 1m scale",
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "v11_enhancements": [
+    "Level_1: bổ sung đòn nóc tre cùng cặp cọc gỗ neo thuyền bến sông.",
+    "Level_2: tinh chỉnh đầu đao đồng hồi mái, mái ngói đất nung uốn cong sâu hơn, cân đồng Đông Sơn và bảng hiệu phường hội.",
+    "Level_3: thương quán bến sông 2 tầng gắn đỉnh đồng Chim Lạc, cờ phướn sơn mài đỏ son và 4 đèn lồng bến đêm Emissive."
+  ],
+  "qa_checks": {
+    "poly_budget_pass": true,
+    "file_size_under_1_5mb": true,
+    "zero_nan_inf": true,
+    "zero_flat_papercraft": true,
+    "visual_inspection_pass": true
+  }
+}

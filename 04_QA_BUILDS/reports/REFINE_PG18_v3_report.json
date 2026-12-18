@@ -1,0 +1,69 @@
+{
+  "report_id": "REFINE_PG18_v3",
+  "task_id": "PG18",
+  "phase": "phase_2_stylized_pbr_v3",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg07_b4e9",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG07",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T15:45:40Z",
+  "asset_title": "Mô hình 3D Cầu gỗ & cầu đá nối 3 vòng thành — Thượng Gia Hạ Kiều (Stylized PBR v3.0)",
+  "lane": "ASSET_BUILDING",
+  "outputs": {
+    "glb": {
+      "filename": "bld_bridge_wooden_stone_v3.glb",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_file_id": "1Y9gaDFtzZtBI4-9h1m5wxIDsjbMiptpC",
+      "view_url": "https://drive.google.com/file/d/1Y9gaDFtzZtBI4-9h1m5wxIDsjbMiptpC/view?usp=drivesdk",
+      "size_bytes": 938716,
+      "sha256": "4073e90dea81ed78f8e225149b66983d3b960a28938856f6fceaf73031dba0a0"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG18_bridge_v3_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1RHKaCCXo_l4xqWePoVOo1pKiR5uY6A9Q",
+      "view_url": "https://drive.google.com/file/d/1RHKaCCXo_l4xqWePoVOo1pKiR5uY6A9Q/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "size_bytes": 507422,
+      "sha256": "7c7a745421584b35721a22210edad91efa0a97a3827e295e5b54f78af9583705"
+    }
+  },
+  "metrics": {
+    "format": "glTF 2.0 binary (.glb)",
+    "coordinate_system": "+Y up / +Z forward, 1 unit = 1m",
+    "pivot_min_y": 0.0,
+    "pivot_offset_xz": [0.0, 0.0],
+    "nan_inf_count": 0,
+    "triangles_total": 2482,
+    "triangles_budget": "400..3500",
+    "vertices_total": 4622,
+    "materials_count": 4,
+    "draw_calls": 4,
+    "embedded_textures_count": 13,
+    "texture_resolution_px": 512,
+    "crease_angle_deg": 38.0,
+    "bbox_min": [-3.0, 0.0, -7.0],
+    "bbox_max": [3.0, 8.4652, 7.0],
+    "dimensions_m": [6.0, 8.4652, 14.0],
+    "hierarchy": "bld_bridge_wooden_stone_Root -> [Stone_Abutments_And_Piers, Ironwood_Deck_And_Railings, AuLac_Terracotta_Canopy_And_Lacquer, DongSon_Bronze_ChimLac_Finials]",
+    "parts": {
+      "Stone_Abutments_And_Piers": {"tris": 312, "verts": 542},
+      "Ironwood_Deck_And_Railings": {"tris": 656, "verts": 1312},
+      "AuLac_Terracotta_Canopy_And_Lacquer": {"tris": 358, "verts": 444},
+      "DongSon_Bronze_ChimLac_Finials": {"tris": 1156, "verts": 2324}
+    }
+  },
+  "v2_to_v3_upgrades": {
+    "baseline_v2_report_id": "1jsK-sSaTVNodvC5VygvPzhB8mrQzCrUQ",
+    "baseline_v2_glb_id": "1UVuv43PgyMvA8-3MZcL5qSHD3HFIy82x",
+    "baseline_v2_tris": 3402,
+    "key_improvements": [
+      "Nâng cấp dáng cầu phẳng sang mặt cầu vòm cong nhẹ chuẩn kiến trúc Cầu Ngói (Thượng Gia Hạ Kiều) với 3 nhịp vòm cuốn đá ong/sa thạch có đá khóa vòm nổi và trụ rẽ nước chữ V 60 độ giữ chính xác footprint 6.00m x 14.00m",
+      "Nâng cấp mái đình cầu thành 2 tầng mái ngói âm dương cong hình thuyền có chiều dày mái hắt (soffit), bờ nóc sơn son thếp vàng và tượng Chim Lạc đồng Đông Sơn trên đỉnh nóc",
+      "Mở rộng hệ thống ánh sáng đêm từ 4 đèn treo lên 8 điểm phát sáng Emissive (4 đèn lồng canh hào dưới mái + 4 đỉnh lửa đồng tại 4 trụ đá đầu cầu), tối ưu tổng lưới còn 2.482 tris (-27,0% so với v2) với 13 bản đồ PBR 512x512 sắc nét"
+    ]
+  },
+  "qa_verdict": "PASS"
+}

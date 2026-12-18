@@ -1,0 +1,65 @@
+{
+  "job_id": "REFINE_PG12_v11",
+  "task_id": "PG12",
+  "asset_name": "Tường thành đất nện Cổ Loa thẳng và góc (L1-L3)",
+  "version": "11.0.0",
+  "worker_id": "pg10_4173",
+  "schedule": "AULAC_PG10",
+  "completed_at": "2026-12-18T01:06:50Z",
+  "status": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "outputs": {
+    "asset_glb": {
+      "filename": "bld_wall_straight_corner.glb",
+      "drive_file_id": "1iHIBscg335rV9imFz3jYGgOPgV91TetH",
+      "drive_url": "https://drive.google.com/file/d/1iHIBscg335rV9imFz3jYGgOPgV91TetH/view?usp=drivesdk",
+      "size_bytes": 523168,
+      "size_kb": 510.91,
+      "sha256": "b91b998e742fdea5ad8771ec99bc9e64c44c4a34a1b90f137530eee22666b639"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG12_wall_qa_v11.jpg",
+      "drive_file_id": "1IobQQy-0I4xvDaqkyi79LePOa4kV-8Pt",
+      "drive_url": "https://drive.google.com/file/d/1IobQQy-0I4xvDaqkyi79LePOa4kV-8Pt/view?usp=drivesdk",
+      "resolution": "1600x1120",
+      "format": "JPEG Q95",
+      "size_bytes": 365750,
+      "size_kb": 357.18,
+      "sha256": "3e3c60e794de0a375c455d27e08331c17236a207b9b0b6d5c0d9643f80b0a762"
+    }
+  },
+  "metrics": {
+    "modules": {
+      "Straight_L1": { "triangles": 336, "vertices": 730, "size_m": [6.0, 3.03, 2.955], "min_y": 0.0 },
+      "Straight_L2": { "triangles": 230, "vertices": 460, "size_m": [6.0, 3.52, 3.25], "min_y": 0.0 },
+      "Straight_L3": { "triangles": 434, "vertices": 888, "size_m": [6.5, 5.6, 3.6], "min_y": 0.0 },
+      "Corner_L1": { "triangles": 359, "vertices": 787, "size_m": [4.87, 3.18, 4.87], "min_y": 0.0 },
+      "Corner_L2": { "triangles": 426, "vertices": 826, "size_m": [5.1, 6.1, 5.1], "min_y": 0.0 },
+      "Corner_L3": { "triangles": 558, "vertices": 1140, "size_m": [5.45, 7.24, 5.45], "min_y": 0.0 }
+    },
+    "total_triangles": 2343,
+    "total_vertices": 4831,
+    "poly_budget_range": "400-3500",
+    "draw_calls": 1,
+    "material_name": "mat_aulac_wall_pbr_v11",
+    "pbr_atlas_resolution": "512x512",
+    "pbr_maps": ["Albedo (JPEG Q92)", "Tangent Normal (PNG)", "ORM (PNG)", "Emissive (JPEG Q90)"],
+    "shading": "Smooth beveled geometry, crease_deg <= 36.0",
+    "coordinate_system": "+Y up, +Z forward, 1m scale",
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "v11_enhancements": [
+    "Straight_L1 & Corner_L1: lũy đất nện phân lớp Cổ Loa, bó cọc tre vót nhọn buộc dây mây, sàn đi gỗ lim và móng đá vát cạnh.",
+    "Straight_L2 & Corner_L2: bổ sung trụ ốp gỗ lim và trụ đá góc, lỗ châu mai vát cạnh mịn, khiên đồng Đông Sơn dập nổi và điếm canh mái ngói cong.",
+    "Straight_L3 & Corner_L3: trường thành có hành lang mái ngói đất nung uốn cong, lầu canh góc 2 tầng gắn đỉnh đồng Chim Lạc, cờ phướn đỏ son và 4 đài lửa Emissive phát sáng đêm."
+  ],
+  "qa_checks": {
+    "poly_budget_pass": true,
+    "file_size_under_1_5mb": true,
+    "zero_nan_inf": true,
+    "zero_flat_papercraft": true,
+    "visual_inspection_pass": true
+  }
+}

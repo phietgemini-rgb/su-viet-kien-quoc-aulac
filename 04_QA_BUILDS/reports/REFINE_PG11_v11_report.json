@@ -1,0 +1,80 @@
+{
+  "job_id": "REFINE_PG11_v11",
+  "base_task_id": "PG11",
+  "title": "Nâng cấp Stylized PBR v11.0 — Doanh trại & Trường bắn Cao Lỗ (L1–L3)",
+  "phase": "PHASE_2_STYLIZED_PBR_UPGRADE",
+  "lane": "ASSET_BUILDING",
+  "version": 11,
+  "worker_id": "pg11_38f5",
+  "schedule_id": "8b561aee-451c-4953-ab57-af9a4ce11db9",
+  "started_at_utc": "2026-12-17T23:23:45Z",
+  "completed_at_utc": "2026-12-17T23:24:30Z",
+  "status": "COMPLETED",
+  "qa_verdict": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "supersedes_report_id": "1boMvKri9-aTBxbVpbDsXL0GmN87U2ARC",
+  "lock_file_id": "1cpkyyFA2Ff8DTp27DyB0vZxUVhxiJpGX",
+  "deliverables": {
+    "glb_asset": {
+      "filename": "bld_barracks_l1_l3.glb",
+      "drive_file_id": "1Z3xSW0W2oIBckoYbKd5pdapdj_5odnYP",
+      "view_url": "https://drive.google.com/file/d/1Z3xSW0W2oIBckoYbKd5pdapdj_5odnYP/view?usp=drivesdk",
+      "size_bytes": 895688,
+      "size_kb": 874.7,
+      "sha256": "fb443a0bfd94be53f0b7fb1366838f455b02a9f9d3b4294052b365517b8df789"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG11_barracks_qa_v11.jpg",
+      "drive_file_id": "18Yf_6W8kIZi4X5ZYSUi7KOt9_fGUaIib",
+      "view_url": "https://drive.google.com/file/d/18Yf_6W8kIZi4X5ZYSUi7KOt9_fGUaIib/view?usp=drivesdk",
+      "size_bytes": 514410,
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95",
+      "sha256": "68984c3643e9f65e0d66bed56ed88cfde69bf753c2227ad3d5c941a39479f258"
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "gltf_magic_valid": true,
+    "axes": "+Y up, +Z forward, 1 unit = 1m",
+    "nodes": ["bld_barracks_l1_l3_root", "Level_1", "Level_2", "Level_3"],
+    "total_tris": 3484,
+    "budget_max_tris": 3500,
+    "total_verts": 10452,
+    "draw_calls": 3,
+    "budget_max_draw_calls": 4,
+    "materials": [
+      "Mat_Barracks_Architecture_PBR",
+      "Mat_Barracks_DongSon_Bronze_PBR",
+      "Mat_Barracks_Torch_Emissive_PBR"
+    ],
+    "pbr_atlas_resolution": "512x512",
+    "nan_inf_count": 0,
+    "levels": {
+      "Level_1": {
+        "tris": 732,
+        "verts": 2196,
+        "dims_m": [6.391, 3.76, 5.082],
+        "pivot_min_y": 0.0
+      },
+      "Level_2": {
+        "tris": 1196,
+        "verts": 3588,
+        "dims_m": [7.722, 4.52, 6.111],
+        "pivot_min_y": 0.0
+      },
+      "Level_3": {
+        "tris": 1556,
+        "verts": 4668,
+        "dims_m": [8.99, 6.46, 6.992],
+        "pivot_min_y": 0.0
+      }
+    }
+  },
+  "upgrade_notes": [
+    "Bổ sung cờ đuôi nheo Âu Lạc viền vàng nền đỏ son (Lac Viet Crimson-Gold Battle Pennant Standard) dựng tại góc trước doanh trại đồng bộ cả 3 cấp độ (L1–L3).",
+    "Tối ưu lưới ống đựng tên, khiên tròn và mặt chiêng đồng (giảm số cạnh thừa ở góc nhìn RTS) để giữ ngân sách chặt 3.484/3.500 tris dù tăng chi tiết thị giác.",
+    "Tăng cường độ nổi PBR Normal Map từ 4.3 lên 4.4 trên bộ texture atlas 512x512 đóng gói."
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "job_id": "REFINE_PG03_v5",
+  "task_id": "PG03",
+  "phase": "phase2_stylized_pbr_v5",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "worker_id": "pg19_3c8e",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "Chạy tự động AULAC PG19",
+  "lane": "DATA_SPEC",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-17T18:17:55Z",
+  "lock_file_id": "1YQi3BCpORBTAJORvOGJ2UemvXjHME1PZ",
+  "previous_version_drive_id": "1OMZLdG65oP1E2Ycm5zQt7kDWrnyjXzEy",
+  "deliverables": {
+    "upgraded_spec_json": {
+      "path": "01_DATA_REFS/specs/waves_campaign_aulac.json",
+      "drive_file_id": "1AwrOsVMTgowLR4tL7f_CCPKP4WKUZSRO",
+      "view_url": "https://drive.google.com/file/d/1AwrOsVMTgowLR4tL7f_CCPKP4WKUZSRO/view?usp=drivesdk",
+      "schema_version": "5.0.0",
+      "file_size_bytes": 155880,
+      "sha256": "de9840aed87fc88bb0ab593c6b4ca6984df68b4be039737eef72a29f9051fb64"
+    },
+    "qa_contact_sheet_jpg": {
+      "path": "04_QA_BUILDS/contact_sheets/PG03_waves_campaign_v5_qa.jpg",
+      "drive_file_id": "1wXlSgH1zPdKZVuTb78S308Lg8swBGm1i",
+      "view_url": "https://drive.google.com/file/d/1wXlSgH1zPdKZVuTb78S308Lg8swBGm1i/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "file_size_bytes": 343577,
+      "sha256": "c3f59a8bc6ee3a1e344301e0ce48497e47261b9c9843c5c15cbbf250ab0704d1"
+    }
+  },
+  "qa_checks": {
+    "waves_verified": 6,
+    "total_campaign_combatants": 340,
+    "routes_verified_3d": 8,
+    "spawn_points_verified": 8,
+    "all_routes_within_240m_bounds": true,
+    "monotonic_combatants_w1_to_w6": true,
+    "monotonic_threat_score_w1_to_w6": true,
+    "vfx_v5_linked": true,
+    "vfx_v5_drive_id": "1Sr5Z71jkIxohyLu-Zb9PIrTMnASmuGRr",
+    "shrine_hero_v5_linked": true,
+    "shrine_hero_v5_drive_id": "12zr794JEkBiXuzN7pLHxeTjUM6lovILj",
+    "qa_pack_v5_drive_id": "1rI1K5vfNMvpEv3DJmB8LuHfuZfSbv-7V",
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "qa_verdict": "PASS"
+  },
+  "upgrades_from_v4": [
+    "Nâng cấp waves_campaign_aulac.json từ Schema v4.0.0 lên v5.0.0 (155.880 bytes, 0 NaN/Inf, UTF-8 sạch).",
+    "Liên kết chéo trực tiếp bộ VFX v5.0 (PG29: vfx_projectiles_traps_v5.glb, 675.428 bytes, nhẹ hơn 27,99% so với v4, normal scale 1.12), Kỳ đài Trống Đồng Hero v5.0 (PG19: bld_shrine_bronze_drum.glb, 3.400 tris, 100/100 QA, aura sĩ khí r=42m) và bộ kiểm định QA v5.0 (PG30: qa_buildings_env_audit_pack_v5.py).",
+    "Bổ sung v5_morale_and_chokepoint_audit cho toàn bộ 8 lộ trình 3D (chiều dài cung 3D, biên độ cao độ, điểm đi vào vùng sĩ khí PG19 r=42m, tốc độ và thời gian hành quân thực tế cho 6 tuyến bộ & 2 tuyến thủy quân sông Hoàng Giang).",
+    "Bổ sung v5_morale_aura_and_chokepoint_synergy cho đủ 6 đợt quân (340 quân tăng tiến đơn điệu 22 -> 34 -> 37 -> 46 -> 76 -> 125; điểm đe dọa 23,6 -> 388,25) kèm ngân sách GPU VFX v5.0 và xuất ảnh kiểm định chiến thuật 1600x1080 JPEG Q95."
+  ]
+}

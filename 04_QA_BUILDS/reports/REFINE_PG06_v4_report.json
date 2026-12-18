@@ -1,0 +1,75 @@
+{
+  "report_id": "REFINE_PG06_v4",
+  "task_id": "PG06",
+  "version": "v4.0",
+  "title": "Mô hình 3D Nhà sàn dân Âu Lạc (L1–L3) — Stylized PBR Painterly Realism v4.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Age of Empires IV / Manor Lords)",
+  "worker_id": "pg18_5e1d",
+  "schedule_name": "Chạy tự động AULAC PG18",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-17T16:51:00Z",
+  "status": "PASS",
+  "qa_errors": [],
+  "qa_warnings": [],
+  "deliverables": {
+    "glb": {
+      "name": "bld_house_l1_l3.glb",
+      "drive_id": "1qbZ6mVeXuaU_J61brP90zZSF62XgcsNw",
+      "view_url": "https://drive.google.com/file/d/1qbZ6mVeXuaU_J61brP90zZSF62XgcsNw/view?usp=drivesdk",
+      "size_bytes": 586128,
+      "size_mb": 0.559,
+      "sha256": "a5f4c178626e1931f2685e5fadc4a379464e0793fff4e84bc8ea3c2db10fa8e2"
+    },
+    "qa_jpg": {
+      "name": "PG06_house_qa_v4.jpg",
+      "drive_id": "15BLBq00SAMyGu46k7g0XtxzG58HLzMON",
+      "view_url": "https://drive.google.com/file/d/15BLBq00SAMyGu46k7g0XtxzG58HLzMON/view?usp=drivesdk",
+      "size_bytes": 235831,
+      "resolution": "1600x1040",
+      "sha256": "bd3893a59f1a2145bcda3b771cfb3fba07bdbe12bfe026354d4f559bae360f3b"
+    }
+  },
+  "metrics_v4": {
+    "total_tris": 2812,
+    "total_verts": 4902,
+    "draw_calls": 3,
+    "materials_count": 1,
+    "embedded_images_count": 4,
+    "texture_resolution": "512x512",
+    "pbr_maps": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "occlusionTexture",
+      "emissiveTexture"
+    ],
+    "required_nodes": ["Level_1", "Level_2", "Level_3"],
+    "pivot_offset_xz": [0.0, 0.0],
+    "bbox_min": [-8.4522, 0.0, -3.68],
+    "bbox_max": [8.4522, 6.1742, 3.68],
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "crease_angle_deg": 38.0,
+    "tiers": {
+      "Level_1": {"tris": 594, "verts": 1046, "height_m": 3.861, "silhouette": "Bamboo & golden thatch stilt house with stone footing pads and bamboo ladder"},
+      "Level_2": {"tris": 894, "verts": 1612, "height_m": 4.93, "silhouette": "Ironwood stilt house with veranda, wooden staircase, and curved lacquer-red terracotta roof"},
+      "Level_3": {"tris": 1324, "verts": 2244, "height_m": 6.153, "silhouette": "Noble Dong Son stilt mansion with two-tier stepped stone plinth, bronze column collars, flared double-tier roof, twin Chim Lac finials, and warm glowing lattice windows"}
+    }
+  },
+  "baseline_comparison_v3_to_v4": {
+    "v3_size_bytes": 707916,
+    "v4_size_bytes": 586128,
+    "size_delta_bytes": -121788,
+    "v3_tris": 3167,
+    "v4_tris": 2812,
+    "tris_delta": -355,
+    "v3_draw_calls": 3,
+    "v4_draw_calls": 3,
+    "improvements": [
+      "Consolidated single 512x512 4-quadrant Stylized PBR Atlas (Albedo/Normal/ORM/Emissive) reducing file size by 17.2% (707.9 KB -> 586.1 KB)",
+      "Exact bottom-center pivot (0.0, 0.0, 0.0) with 0 errors and 0 warnings in qa_buildings_env_audit_pack.py",
+      "Enhanced visual silhouette hierarchy across Level_1 (3.86m), Level_2 (4.93m), and Level_3 (6.15m) with Dong Son bronze collars, flared boat-shaped roofs, Chim Lac finials, and warm emissive window lattices",
+      "Creased smooth normals <= 38° with 0 NaN/Inf and 0 non-unit normals"
+    ]
+  }
+}

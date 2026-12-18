@@ -1,0 +1,80 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO10",
+  "lock_id": "REFINE_VO10_v4",
+  "phase": "phase_4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo10loop_v4_3c8d",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO10",
+  "completed_at_utc": "2026-12-17T16:23:55Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Đội trống đồng cổ vũ Âu Lạc — Masterwork Integration v4.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_drummer_buff.glb",
+      "drive_file_id": "1Bsci0nF7wYyDh5A97Xk506lFHW4NdhPx",
+      "folder_id": "1tiyMentcd49U6m2YU4VRQObw3YAZoKjx",
+      "view_url": "https://drive.google.com/file/d/1Bsci0nF7wYyDh5A97Xk506lFHW4NdhPx/view?usp=drivesdk",
+      "bytes": 538844,
+      "size_kb": 526.21,
+      "sha256": "38a101fde6c23c410e504062eee0e455a72789b7ac517946afd29355c723f962"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO10_drummer_qa_v4.jpg",
+      "drive_file_id": "1FyyUAm9wJkUGjr6MJVgziuF-fTXjRifQ",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/1FyyUAm9wJkUGjr6MJVgziuF-fTXjRifQ/view?usp=drivesdk",
+      "bytes": 400669,
+      "size_kb": 391.28,
+      "resolution": "1600x1060",
+      "jpeg_quality": 95,
+      "sha256": "dc09b7e950125d6a57e5fc97209dc92eb0777ea093dc2bbb79e92b3426b9a817"
+    }
+  ],
+  "metrics": {
+    "triangles": 1168,
+    "vertices": 3504,
+    "draw_calls": 3,
+    "glb_size_kb": 526.21,
+    "crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "9x HD PBR (384px Albedo JPEG Q90 + 256px Normal PNG + 256px ORM PNG) + 1x 256px Dong Son Sun Emissive PNG",
+    "embedded_textures_count": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.26, 0.19, 0.04],
+    "socket_nodes": [
+      "Socket_Drum_Hit_Center",
+      "Socket_Hand_R_Stick",
+      "Socket_Hand_L_Stick",
+      "Socket_Banner_Left",
+      "Socket_Banner_Right",
+      "Socket_Unit_HUD"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-0.3918, 0.0, -0.6271],
+    "bounds_max": [0.3918, 2.0565, 0.6271],
+    "dimensions_m": {
+      "width": 0.784,
+      "height": 2.057,
+      "length": 1.254
+    },
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all)",
+    "summary": "PASS 2/2 | WARN 0 | FAIL 0 | MISSING 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "visual_inspection": "PASS — 6 góc nhìn 2x-SSAA sắc nét, ánh kim emissive ấm trên trống đồng Ngọc Lũ và mũ chim Lạc, 10 bản đồ PBR+Emissive rõ nét."
+  },
+  "v4_upgrades": [
+    "Bổ sung thuộc tính TANGENT VEC4 trực chuẩn (Gram-Schmidt + handedness w = +-1.0) cho cả 3 primitive vật liệu PBR.",
+    "Thêm 6 nút con Socket_* độc lập trong cây cảnh glTF (Socket_Drum_Hit_Center, Socket_Hand_R_Stick, Socket_Hand_L_Stick, Socket_Banner_Left, Socket_Banner_Right, Socket_Unit_HUD) đồng bộ trực tiếp với rig VO12, đội hình VO22, âm thanh VO26, VFX VO27 và HUD VO21/VO24.",
+    "Bổ sung bản đồ Emissive 256x256 PNG + emissiveFactor [0.26, 0.19, 0.04] tạo ánh kim Mặt Trời Đông Sơn ấm trên vật liệu đồng.",
+    "Đạt chứng nhận PASS 100% trên bộ kiểm định VO30 v3.0.0 với cả hai cờ --strict-pbr và --strict-v3 --require-all (0 WARN, 0 FAIL)."
+  ]
+}

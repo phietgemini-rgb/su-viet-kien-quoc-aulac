@@ -1,0 +1,82 @@
+{
+  "report_id": "REFINE_PG03_v11",
+  "base_task_id": "PG03",
+  "title": "Dữ liệu 6 wave chiến dịch & 8 tuyến hành quân 3D (Waves Campaign Spec v11.0)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG13",
+  "worker_id": "pg13_a7d4",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASSED",
+  "qa_score": 100.0,
+  "hard_gates_passed": "16/16 (S01..S16)",
+  "schema_version": "11.0.0",
+  "completed_at_utc": "2026-12-18T01:27:30Z",
+  "baseline_refs": {
+    "v10_spec_file_id": "1jXH6OTW0Ssr9xNA3IiqPc89_Rl2mVcMe",
+    "v10_report_file_id": "1dmGtTvdakkSELPhOLlPo3JIC_zEGwADc",
+    "active_lock_file_id": "1T0nN8c8Ibbkkh5l7WFSpQBZnpbnYNXMY"
+  },
+  "deliverables": {
+    "waves_campaign_spec_v11": {
+      "filename": "waves_campaign_aulac_v11.json",
+      "drive_file_id": "1XhfL49kv6OKeK5Ak5XcObmudoBAk3Kbe",
+      "drive_url": "https://drive.google.com/file/d/1XhfL49kv6OKeK5Ak5XcObmudoBAk3Kbe/view?usp=drivesdk",
+      "size_bytes": 280719,
+      "sha256": "517787821619bbddd43492ea8e3a3675d6f8b24ba6f36cf8e0f234181cc6c67c"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG03_waves_campaign_v11_qa.jpg",
+      "drive_file_id": "1aWRH54recQGE8ro62JjyBGMsf1hiZTQ3",
+      "drive_url": "https://drive.google.com/file/d/1aWRH54recQGE8ro62JjyBGMsf1hiZTQ3/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG_Q95",
+      "size_bytes": 354978,
+      "sha256": "f9d32c270c1c89b72eb901639d0a424842769bf20707f3e86766913fd9e754b7"
+    }
+  },
+  "metrics": {
+    "v10_keys_preserved": 45,
+    "v11_total_top_keys": 48,
+    "wave_count": 6,
+    "route_count_3d": 8,
+    "total_combatants": 340,
+    "total_campaign_effective_hp": 121703.2,
+    "peak_simultaneous_dps_max": 1455.9,
+    "simulated_peak_concurrent_units_max": 54,
+    "webgl2_draw_calls_v11_max": 80,
+    "webgl2_draw_call_hard_cap": 140,
+    "webgl2_vram_mb_v11_max": 38.3,
+    "webgl2_vram_hard_cap_mb": 48.0,
+    "live_v11_reports_synced": 35,
+    "pg_v11_synced_count": 27,
+    "vo_v11_synced_count": 8,
+    "live_v12_reports_synced": 8,
+    "total_live_v11_v12_synced": 43,
+    "route_max_turn_deg": 130.09,
+    "route_max_grade_pct": 6.48
+  },
+  "v11_upgrades": [
+    "Bổ sung khối v11_combat_dps_ehp_and_ttk_simulation cho cả 6 wave: mô phỏng theo từng giây từ spawn_groups, enemy_unit_archetypes và chiều dài thực 3D của 8 tuyến để tính chính xác Effective HP (tổng chiến dịch 121,703.2 EHP), Peak Simultaneous DPS (đỉnh 1,455.9 DPS tại Wave 6), thời điểm tiếp xúc cổng thành ngoài, cửa sổ tiến vào Điện An Dương Vương và khuyến nghị DPS tháp phòng thủ Âu Lạc.",
+    "Bổ sung khối v11_night_siege_vram_and_g14_pbr_budget cho 6 wave: tối ưu hóa ngân sách WebGL2 Draw Calls v11 giảm ~11% (đỉnh 80/140 DC so với 90 DC ở v10) nhờ unified PBR atlas + Lossless 24-bit PNG Normal + VEC4 TANGENT, kiểm soát VRAM texture đỉnh 38.3/48.0 MB và ánh xạ Emissive Night-Siege theo bảng màu ASSET_STYLE_CONTRACT.json v2.0.",
+    "Bổ sung khối v11_chokepoint_killzone_and_elevation_profile trên cả 8 tuyến hành quân 3D: tự động xác định 2 tọa độ điểm nghẽn Killzone xạ thủ tối ưu (góc cua gắt nhất & thời gian lưu hỏa lực), hồ sơ cao độ Y (0.00m mực sông Hoàng Giang đến +2.40m nền Điện An Dương Vương, độ dốc cực đại 6.48%), thời gian qua từng vòng thành Cổ Loa và liên kết trực tiếp tài sản môi trường v11/v12 (PG23_v11, PG22_v12, PG15_v12, PG13_v11).",
+    "Đồng bộ v11_live_campaign_asset_sync trực tiếp 43 báo cáo live mới nhất từ Google Drive (27 PG v11 + 8 VO v11 + 8 v12), bảo toàn 100% tương thích ngược 45/45 khóa cấp cao của v10."
+  ],
+  "qa_checks": {
+    "S01_SCHEMA_V11_HEADER": "PASS",
+    "S02_BACKWARD_COMPAT_45_KEYS": "PASS",
+    "S03_WAVE_COUNT_6": "PASS",
+    "S04_ROUTE_COUNT_8_3D": "PASS",
+    "S05_COMBATANTS_TOTAL_340": "PASS",
+    "S06_MONOTONIC_3D_WAYPOINTS": "PASS",
+    "S07_ZERO_NAN_INF": "PASS",
+    "S08_ZERO_PLACEHOLDERS": "PASS",
+    "S09_UTF8_CLEAN": "PASS",
+    "S10_WEBGL2_DC_AND_VRAM_CAP": "PASS",
+    "S11_WAVE_COMBAT_SIM_TTK_EHP": "PASS",
+    "S12_WAVE_NIGHT_SIEGE_VRAM_G14": "PASS",
+    "S13_ROUTE_KILLZONE_ELEVATION_V11": "PASS",
+    "S14_LIVE_DRIVE_V11_V12_SYNC": "PASS",
+    "S15_CONTACT_SHEET_1600X1080_Q95": "PASS",
+    "S16_ZERO_REGRESSION_V1_TO_V10": "PASS"
+  }
+}

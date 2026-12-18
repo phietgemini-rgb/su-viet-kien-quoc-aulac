@@ -1,0 +1,62 @@
+{
+  "job_id": "REFINE_PG13_v3",
+  "task_id": "PG13",
+  "title": "Mô hình 3D Cổng thành & cầu rút (L1-L3)",
+  "lane": "ASSET_BUILDING",
+  "phase": "PHASE_2_STYLIZED_PBR_V3",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v3.0 — Age of Empires IV / Manor Lords)",
+  "worker_id": "pg24_7a3f",
+  "account": "phiet.gemini@gmail.com",
+  "status": "passed",
+  "started_at_utc": "2026-12-17T15:50:55Z",
+  "finished_at_utc": "2026-12-17T15:55:40Z",
+  "outputs": {
+    "glb": {
+      "path": "02_ASSETS_3D/buildings/bld_gatehouse_l1_l3.glb",
+      "drive_file_id": "1W-8Z73Ibd0xKBkmBAIt0IvFPbSDSHjHc",
+      "size_bytes": 705596,
+      "size_kb": 689.06,
+      "sha256": "af38290ff73a29bc48da8ac66b9cc82c69b280f04dfd3209edfeda15ab78debb"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG13_gate_qa_v3.jpg",
+      "drive_file_id": "1YvWQKl1AK77N9IImUNnOI-6F9_oisvms",
+      "resolution": "1600x1080",
+      "format": "JPEG_Q95",
+      "size_bytes": 565487,
+      "sha256": "861bf74f7f4b88f479c07a3f61ab91bbaa3ede8e7ddd7d690261e667c216e344"
+    }
+  },
+  "qa_metrics": {
+    "triangles_total": 2587,
+    "triangle_budget": "400..3500",
+    "vertices_total": 4308,
+    "draw_calls": 3,
+    "draw_call_budget": 4,
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "per_node": {
+      "Level_1": {"tris": 566, "verts": 980, "dimensions_m": [9.55, 7.56, 7.241], "min_y": 0.0},
+      "Level_2": {"tris": 936, "verts": 1533, "dimensions_m": [10.15, 11.215, 8.009], "min_y": 0.0},
+      "Level_3": {"tris": 1085, "verts": 1795, "dimensions_m": [11.054, 13.4, 8.777], "min_y": 0.0}
+    },
+    "pivot_local_per_node": [0.0, 0.0, 0.0],
+    "crease_angle_deg": 38.0,
+    "tangents": "VEC4_MIKK_STYLE",
+    "nan_inf_count": 0,
+    "pbr_atlas_512px": {
+      "albedo_bytes": 95496,
+      "normal_bytes": 298341,
+      "orm_bytes": 75290,
+      "emissive_bytes": 9908
+    },
+    "all_checks_passed": true
+  },
+  "upgrades_over_v2": {
+    "baseline_report_id": "1NoeWLnUNLosC9t2-n7YQ3yvBo2QJqAsT",
+    "baseline_glb_id": "17CeN8goQflU6oFWlDEgZ6nfLSoOkZwWW",
+    "vertex_welding_reduction": "7680 -> 4308 verts (-43.9%) with smooth normals + 38 deg creased bevels & VEC4 tangents",
+    "emissive_channel_added": "Added 4th 512x512 Emissive PBR map for glowing watchtower lanterns and wall braziers (verified in Battle Dusk QA panel)",
+    "file_size_optimization": "715520 B (698.8 KB) -> 705596 B (689.1 KB) (-1.4% lighter while adding 4th Emissive texture)",
+    "silhouette_and_detail": "Enhanced 3-tier Co Loa rampart progression: L1 rammed earth + boat-curved thatch roof, L2 double-eave curved terracotta + chain drawbridge + corner crenellations, L3 royal crimson lacquer watchtower + Dong Son bronze shields + twin glowing braziers"
+  }
+}

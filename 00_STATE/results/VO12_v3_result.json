@@ -1,0 +1,50 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO12",
+  "title": "Nâng cấp Pha 3 Masterwork PBR v3.0.0 — Bộ tham số animation procedural, liên kết Socket v3 & TANGENT VEC4 cho InstancedMesh",
+  "lane": "ASSET_UNIT_AULAC",
+  "phase": "phase_3_masterwork_pbr_v3",
+  "worker_id": "vo30loop_v3_8c2f",
+  "schedule_name": "AULAC_VO30",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "finished_at_utc": "2026-12-17T16:11:05Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_rig_pose_pack_aulac.json",
+      "drive_file_id": "1Y9Q8saX3ADHsKKnL8YUXflq7fvdi3kt3",
+      "folder_id": "1tiyMentcd49U6m2YU4VRQObw3YAZoKjx",
+      "view_url": "https://drive.google.com/file/d/1Y9Q8saX3ADHsKKnL8YUXflq7fvdi3kt3/view?usp=drivesdk",
+      "bytes": 169733,
+      "size_kb": 165.75,
+      "sha256": "d26230d8b0dc71fb1c35f7a21e8575c3f0d68b0f0f12bc8ae0ea142368a1be71"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO12_pose_pack_v3_qa.jpg",
+      "drive_file_id": "1aZFl6nljzqC93hMvMLHjJGDkizqlee2X",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/1aZFl6nljzqC93hMvMLHjJGDkizqlee2X/view?usp=drivesdk",
+      "bytes": 374009,
+      "resolution": "1600x1060",
+      "format": "JPEG Q95",
+      "sha256": "c29932d47d71c9bf05567584e1f7e5c3adf458d59f1b5acdd848630335d3fbf3"
+    }
+  ],
+  "qa_metrics": {
+    "utf8_clean_zero_ufffd": true,
+    "zero_nan_inf": true,
+    "units_aulac_rigged": 11,
+    "enemy_units_mapped": 9,
+    "total_socket_anchors_mapped": 80,
+    "tested_matrices_count": 300,
+    "alive_normalized_det_range": [0.99, 1.0559],
+    "lod_crowd_target": "640 units @ 60 FPS (LOD0 28m / LOD1 65m / LOD2 140m)",
+    "vo30_v3_strict_audit": "EXIT 0 | Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0",
+    "qa_contact_sheet_visually_inspected": true
+  },
+  "notes": "Hoàn tất nâng cấp Pha 3 (v3.0.0) cho VO12 (char_rig_pose_pack_aulac.json) sau khi phát hiện đây là nhiệm vụ chưa có _v3_result.json và chưa bị khóa trong nhóm VO01..VO30: bổ sung hợp đồng shader GLSL bảo toàn TANGENT VEC4 trực chuẩn Gram-Schmidt + aInstanceV3Tactical (emissive pulse, patina #4A7C6F, morale tier, LOD fade), ánh xạ 80 điểm neo Socket_* (4 socket/unit cho toàn bộ 11 đơn vị Âu Lạc + 9 đơn vị Tần) cùng hàm transformSocketWorld() không cấp phát GC cho VO26/VO27/VO28/VO30, thêm 3 trạng thái chiến thuật mới (MORALE_RALLY_CHANT 120 BPM, SHIELD_WALL_BRACE, HERO_NOTHAN_VOLLEY_CHARGE) và bộ lịch LOD0/LOD1/LOD2 cho 640 đơn vị ở 60 FPS; kiểm chứng 300/300 ma trận (det 0.9900..1.0559, 0 NaN/Inf) và vượt qua kiểm định VO30 v3.0.0 (--strict-pbr --strict-v3 --require-all) với 0 WARN, 0 FAIL."
+}

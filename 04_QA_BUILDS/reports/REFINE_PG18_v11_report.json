@@ -1,0 +1,86 @@
+{
+  "schema_version": "11.0.0",
+  "job_id": "REFINE_PG18_v11",
+  "task_id": "REFINE_PG18_v11",
+  "base_task_id": "PG18",
+  "version": "v11",
+  "title": "Mô hình 3D Cầu gỗ & cầu đá nối 3 vòng thành Cổ Loa (14.0m x 6.0m, Stylized PBR v11.0)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "worker_id": "pg18_6f4e",
+  "schedule_id": "Chạy tự động AULAC PG18",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASS",
+  "pbr_v2_score": 100,
+  "completed_at_utc": "2026-12-18T00:13:20Z",
+  "source_v10": {
+    "glb_file_id": "1aQ9HC8xzH5eudEcJBf4XNMyFb1pG3mKZ",
+    "report_file_id": "1gK4fCBpJkuyg_iblSlPsps4dCqcX00EU",
+    "tris": 2212,
+    "verts": 1610,
+    "glb_size_bytes": 540392,
+    "draw_calls": 3
+  },
+  "deliverables_v11": {
+    "glb": {
+      "title": "bld_bridge_wooden_stone_v11.glb",
+      "file_id": "1v_eQnk49FVnntnP0ryRFwz3HcV_0TdNu",
+      "view_url": "https://drive.google.com/file/d/1v_eQnk49FVnntnP0ryRFwz3HcV_0TdNu/view?usp=drivesdk",
+      "size_bytes": 466284,
+      "size_kb": 455.36,
+      "size_mb": 0.4447,
+      "sha256": "08e4f7b05b667c4e6dab62332f71491b84341a6f970695b652ce58fcdd75ff08"
+    },
+    "qa_contact_sheet": {
+      "title": "PG18_bridge_v11_qa.jpg",
+      "file_id": "1sbMd3dEUOFjSjFA8TpeLVlv_VaYl2Axi",
+      "view_url": "https://drive.google.com/file/d/1sbMd3dEUOFjSjFA8TpeLVlv_VaYl2Axi/view?usp=drivesdk",
+      "resolution": "1600x1060",
+      "format": "JPEG Q92",
+      "size_bytes": 392954
+    },
+    "lock_file_id": "1_g5gAbYW35mv_ZL8HdQXfaAaEbwSqSrR"
+  },
+  "qa_metrics_v11": {
+    "qa_score": "100/100",
+    "total_tris": 1832,
+    "tri_budget": "400-3500",
+    "delta_tris_vs_v10": -380,
+    "total_verts": 3750,
+    "index_type": "UINT16",
+    "draw_calls": 3,
+    "max_draw_calls": 4,
+    "materials_count": 1,
+    "has_explicit_mikktspace_tangent": true,
+    "max_tangent_ortho_err": 9.29e-8,
+    "non_unit_normals": 0,
+    "non_unit_tangents": 0,
+    "nan_inf_count": 0,
+    "bbox_min": [-7.0, 0.0, -3.285],
+    "bbox_max": [7.0, 6.903, 3.285],
+    "pivot": [0.0, 0.0, 0.0],
+    "gltf_core_spec_compliant": true,
+    "emissive_factor": [1.0, 0.80, 0.45],
+    "hierarchy": "CoLoa_Bridge_14x6_v11_Root -> Bridge_Stone_Base, Bridge_Timber_Deck, Bridge_Roof_And_Bronze",
+    "textures_512px_pure_png": {
+      "tex_bridge_albedo_v11": 113762,
+      "tex_bridge_normal_v11": 93680,
+      "tex_bridge_orm_v11": 45454,
+      "tex_bridge_emissive_v11": 18314
+    },
+    "normal_map_max_dev": 0.0048,
+    "normal_map_mean_z": 0.9873,
+    "orm_ao_mean": 199.1,
+    "orm_rough_mean": 146.1,
+    "meshes": [
+      {"mesh": "Bridge_Stone_Base", "tris": 440, "verts": 904, "ortho_err": 9e-8},
+      {"mesh": "Bridge_Timber_Deck", "tris": 816, "verts": 1664, "ortho_err": 6e-8},
+      {"mesh": "Bridge_Roof_And_Bronze", "tris": 576, "verts": 1182, "ortho_err": 5e-8}
+    ]
+  },
+  "v11_upgrades_summary": [
+    "Reduced GLB size by -13.7% (540,392 B -> 466,284 B / 455.4 KB) while preserving 100% Pure Lossless 512x512 PNG Master PBR Atlas (0 JPEG in GLB).",
+    "Added explicit MikkTSpace orthonormal TANGENT (VEC4, max ortho_err: 9.29e-8, 0 non-unit normals/tangents) across all 3 semantic meshes.",
+    "Unit-renormalized Normal Map (max_dev: 0.00480, mean Z: 0.9873) and deepened cavity AO (199.1) across laterite masonry, mossy river piers, ironwood deck planks, and boat-curved terracotta tiles.",
+    "Preserved exact 14.0m x 6.0m Co Loa moat bridge proportions (X: [-7.0, +7.0], min_y=0.000m) with 3 vaulted stone arches + boat-nose cutwaters, cambered ironwood roadway, central covered pavilion with soaring Chim Lac finials, Dong Son sun-disc reliefs, 4 lacquer banners, and 12 warm Emissive lanterns for Night Siege PG28."
+  ]
+}

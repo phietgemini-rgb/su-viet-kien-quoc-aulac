@@ -1,0 +1,52 @@
+{
+  "job_id": "REFINE_PG04_v3",
+  "task_id": "PG04",
+  "phase": "phase2_stylized_pbr_v3",
+  "version": 3,
+  "schema_version": "3.0.0",
+  "worker_id": "pg01_c3b0",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG01",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "lane": "DATA_SPEC",
+  "qa_status": "PASS",
+  "milestone": "30/30 (100%) PG01..PG30 v3 CLOSURE",
+  "deliverables": {
+    "spec_json": {
+      "path": "01_DATA_REFS/specs/audio_sfx_spec_v3.json",
+      "drive_file_id": "1Ec5rq5FqGc82JuXt9DjXYEsI4bz5kOYn",
+      "drive_url": "https://drive.google.com/file/d/1Ec5rq5FqGc82JuXt9DjXYEsI4bz5kOYn/view?usp=drivesdk",
+      "size_bytes": 117901,
+      "sha256_prefix": "dc4e89a005afad68"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG04_audio_v3_qa.jpg",
+      "drive_file_id": "1rC5VSPFOI9ZaFVT2EFFZ8Ad_w00AwOFm",
+      "drive_url": "https://drive.google.com/file/d/1rC5VSPFOI9ZaFVT2EFFZ8Ad_w00AwOFm/view?usp=drivesdk",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 306898
+    }
+  },
+  "qa_checks": {
+    "v1_v2_backward_compatibility_100pct": true,
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "zero_truncation_tokens": true,
+    "spatial_reverb_zones_count": 4,
+    "v3_asset_audio_hooks_count": 16,
+    "campaign_waves_director_count": 6,
+    "pbr_material_acoustic_groups_count": 7,
+    "max_concurrent_voices_budget": 24,
+    "visual_qa_board_verified_pass": true
+  },
+  "upgrades_from_v2": [
+    "Nang cap schema_version len 3.0.0, giu nguyen 100% khoa tuong thich nguoc v1/v2 cho code_audio_procedural.js.",
+    "Mo rong tu 5 len 16 Spatial 3D Asset Audio Hooks (PG05..PG17, PG19, PG20, PG29) voi cau hinh am hoc theo 3 cap Level_1..Level_3, khoang cach suy hao ref/max va do uu tien voice.",
+    "Bo sung 4 vung vang khong gian 3 vong thanh Co Loa (Noi Thanh, Trung Thanh, Ngoai Thanh, Hao Nuoc Song Hoang Giang) dong bo 1-1 voi PG27 va 4 thoi khac PG28 (RT60 tu 0.74s den 1.88s).",
+    "Bo sung bo dieu phoi am nhac dong 6 dot quan Tan/Trieu Da (dong bo PG03, 88-134 BPM, phoi 5 lop nhac cu + ducking No Than Kim Quy) va ngan sach DSP WebAudio 24 voice chong nghen.",
+    "Khep kin cot moc 30/30 (100%) nhom PG01..PG30 o phien ban v3 kem bang QA 4 bieu do 1600x1080 JPEG Q95."
+  ],
+  "finished_at_utc": "2026-12-17T16:11:45Z"
+}

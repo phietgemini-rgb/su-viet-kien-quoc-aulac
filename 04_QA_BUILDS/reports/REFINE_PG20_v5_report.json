@@ -1,0 +1,84 @@
+{
+  "job_id": "REFINE_PG20_v5",
+  "task_id": "PG20",
+  "task_title": "Mô hình 3D Xưởng chế tạo tên đồng 3 cạnh",
+  "lane": "ASSET_BUILDING",
+  "phase": "Pha 2 — Stylized PBR v5.0 (5-Channel PBR Atlas + Night-Siege Emissive)",
+  "worker_id": "pg03_b4e2",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_id": "110d757e-1e35-43a6-8724-1877c4b3e151",
+  "schedule_name": "Chạy tự động AULAC PG03",
+  "completed_at_utc": "2026-12-17T17:25:30Z",
+  "status": "PASS",
+  "style_contract_version": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1",
+  "lock_file_id": "1QBbdReKwDWWbwQh8kfM8NmOc_om74S6w",
+  "asset": {
+    "filename": "bld_armory_siege_workshop.glb",
+    "drive_file_id": "11Yupso7XVzCLhjwb4brlCGt74v_xXfzR",
+    "drive_view_url": "https://drive.google.com/file/d/11Yupso7XVzCLhjwb4brlCGt74v_xXfzR/view?usp=drivesdk",
+    "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+    "size_bytes": 971736,
+    "size_kb": 948.96,
+    "sha256": "7503bb040e594ca531aa534ab31d2cf36016e13f9227105214dafec84e291888",
+    "total_tris": 3440,
+    "total_verts": 6286,
+    "draw_calls": 4,
+    "dimensions_m": [9.153, 5.882, 5.688],
+    "bbox_min": [-4.5763, 0.0, -2.8438],
+    "bbox_max": [4.5763, 5.8823, 2.8438],
+    "pivot": [0.0, 0.0, 0.0],
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "has_nan_inf": false,
+    "crease_smooth_deg": 38.0,
+    "node_tris": {
+      "Armory_Foundation_Plinth": 162,
+      "Armory_Main_Hall": 1164,
+      "Bronze_Forge_And_Arrows": 1128,
+      "Siege_Catapult_Yard": 986
+    },
+    "pbr_atlas_5ch": {
+      "resolution": "512x512",
+      "tiles": 8,
+      "channels": [
+        "baseColorTexture",
+        "normalTexture",
+        "metallicRoughnessTexture",
+        "occlusionTexture",
+        "emissiveTexture"
+      ],
+      "emissive_factor": [1.0, 0.85, 0.55],
+      "occlusion_strength": 0.9
+    }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG20_armory_v5_qa.jpg",
+    "drive_file_id": "18NcShOBaVGPFzdKNw6clbiPJSsZCeUHi",
+    "drive_view_url": "https://drive.google.com/file/d/18NcShOBaVGPFzdKNw6clbiPJSsZCeUHi/view?usp=drivesdk",
+    "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+    "format": "JPEG Q95",
+    "resolution": "1600x1080",
+    "size_bytes": 516185,
+    "sha256": "303783475afd1e48ea1c2ebd9c040871dc0a19ffb1d126850cc1d0260887056d",
+    "panels": [
+      "1. Hero 3/4 Trước-Phải (Daytime)",
+      "2. Cận cảnh Trước-Trái: Lò đúc đồng, 3 thùng tên 3 cạnh & giá nỏ (Daytime)",
+      "3. Góc 3/4 Phía Sau: Khung gỗ lim, ống khói lò & mũi Chim Lạc (Daytime)",
+      "4. Night-Siege Emissive: Lò đúc đồng rực sáng & đồng ánh kim Đông Sơn"
+    ]
+  },
+  "qa_checks": {
+    "tris_budget_400_3500": true,
+    "draw_calls_le_4": true,
+    "file_size_le_1_5_mb": true,
+    "pivot_bottom_center": true,
+    "zero_nan_inf": true,
+    "five_channel_pbr_atlas_512": true,
+    "visual_inspection_passed": true
+  },
+  "upgrades_from_v2": [
+    "Nâng từ 3-channel PBR Atlas lên 5-channel PBR Atlas 512x512 (bổ sung occlusionTexture baked crevice AO & emissiveTexture lò đúc đồng/nồi nấu đồng nóng chảy).",
+    "Kiểm định góc Night-Siege Emissive với ánh sáng phản xạ cam ấm từ cửa lò đúc đồng lên khung gỗ lim và 3 thùng tên đồng 3 cạnh.",
+    "Tinh chỉnh framing panel 2 và panel 4 đảm bảo toàn bộ mũi Chim Lạc đồng Đông Sơn trên nóc mái không bị cắt biên."
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "task_id": "REFINE_PG20_v10",
+  "base_task_id": "PG20",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG09",
+  "worker_id": "pg09_d2e7",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "config_version": "PROJECT_CONFIG.json v2.1",
+  "completed_at": "2026-12-17T23:00:15Z",
+  "status": "PASS",
+  "upgraded_from": {
+    "version": "v9",
+    "glb_drive_file_id": "1XEnEaouHRkA0P-vWvChJPpa4IKENT2xW",
+    "report_drive_file_id": "1GNighmYMtwmov_lu-eGCbuTln2ZoIt91"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_armory_siege_workshop_v10.glb",
+      "drive_folder": "02_ASSETS_3D/buildings",
+      "drive_file_id": "1zgaDnXg_6_OmKICMr8Qr0A_R7WI6-b-X",
+      "view_url": "https://drive.google.com/file/d/1zgaDnXg_6_OmKICMr8Qr0A_R7WI6-b-X/view?usp=drivesdk",
+      "size_bytes": 955696,
+      "sha256": "836d1b3ac292c16f14102da000045eb74ee7fda40e51b0859bb0eb436123fb15"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG20_armory_v10_qa.jpg",
+      "drive_folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1K3Ovrz0__zIMlwmbATzxZNFuOW2YHqKQ",
+      "view_url": "https://drive.google.com/file/d/1K3Ovrz0__zIMlwmbATzxZNFuOW2YHqKQ/view?usp=drivesdk",
+      "size_bytes": 503959,
+      "sha256": "4d14f35816b403f2f5e521354cc039f273b7b14b57c6fc301cdc09425a9cd295"
+    }
+  },
+  "v10_upgrades": [
+    "Added explicit MikkTSpace orthonormal TANGENT (VEC4) attribute on all 3 levels (max ortho_err <= 5.96e-08; missing in v9).",
+    "Re-welded creased smooth normals (<= 62 deg across UV seams, upgraded from <= 36 deg) for seamless curved columns, roofs, and siege timber.",
+    "Re-normalized 512x512 Pure Lossless PNG Normal Map to strict unit length (max_dev reduced from 0.01268 to 0.00535 <= 0.006, min_z=0.7961).",
+    "Upgraded 4x 512x512 Stylized PBR Painterly Realism atlas: mossy ashlar stone, aged ironwood knots, kiln-fired terracotta tiles with deep cavity AO, troweled wattle-and-daub plaster, Lac Viet crimson banner with Dong Son gold brocade trim, patinated Dong Son bronze with verdigris pockets, and charred-slag glowing forge coals.",
+    "Added grounded front-corner Dong Son bronze bollards (+20 tris/level, total 3,489 tris <= 3,500) while reducing total GLB size by -98.2 KB (-9.3%) to 933.30 KB."
+  ],
+  "technical_audit": {
+    "gltf_binary_valid": true,
+    "gltf_core_spec_compliant": true,
+    "emissive_factor": [1.0, 0.85, 0.55],
+    "axes_and_units": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_errors": 0,
+    "node_names": ["Level_1", "Level_2", "Level_3"],
+    "total_triangles": 3489,
+    "polycount_budget": "400-3500",
+    "size_limit_bytes": 1572864,
+    "materials": 1,
+    "draw_calls_per_level": 1,
+    "tangents": "Explicit MikkTSpace VEC4 (max ortho_err 5.96e-08 < 1e-5)",
+    "shading": "Crease-welded smooth normals <= 62 deg across UV seams",
+    "packed_textures": {
+      "count": 4,
+      "resolution": "512x512",
+      "format": "Pure Lossless PNG",
+      "maps": ["Albedo", "Normal", "ORM", "Emissive"],
+      "normal_max_dev": 0.005351
+    },
+    "levels": {
+      "Level_1": {
+        "triangles": 772,
+        "vertices": 1547,
+        "dimensions_m": [5.922, 4.25, 4.665],
+        "min_y": 0.0,
+        "tangent_ortho_err": 2.05e-08
+      },
+      "Level_2": {
+        "triangles": 1146,
+        "vertices": 2299,
+        "dimensions_m": [6.786, 5.25, 5.51],
+        "min_y": 0.0,
+        "tangent_ortho_err": 3.14e-08
+      },
+      "Level_3": {
+        "triangles": 1571,
+        "vertices": 3151,
+        "dimensions_m": [7.815, 6.269, 6.13],
+        "min_y": 0.0,
+        "tangent_ortho_err": 5.96e-08
+      }
+    }
+  },
+  "visual_qa_notes": "6-panel 1600x1060 Q95 contact sheet visually verified: crisp L1->L2->L3 progression from thatched crossbow shed to Dong Son bronze armory and imperial trebuchet siege workshop, accurate 4-map PBR atlas mapping, vibrant forge hearth emissive glow with zero bleed, grounded corner bronze bollards, and zero shading or text-clipping defects."
+}

@@ -1,0 +1,68 @@
+{
+  "report_id": "REFINE_PG03_v9",
+  "base_task_id": "PG03",
+  "title": "Dữ liệu 6 wave chiến dịch & 8 tuyến hành quân 3D (Waves Campaign Spec v9.0)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG03",
+  "worker_id": "pg03_b625",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASSED",
+  "schema_version": "9.0.0",
+  "completed_at_utc": "2026-12-17T22:19:50Z",
+  "baseline_refs": {
+    "v8_spec_file_id": "1b_GgrECbjD-4XKJiGoNqKpBgIANRVWZo",
+    "v8_report_file_id": "1BKo8Zumvyd5lAWLJQPyzF0a3oCUO7S5G",
+    "active_lock_file_id": "18i4wJz1EMcLWeZrMvLRNmbNPyQo3wLNk"
+  },
+  "deliverables": {
+    "waves_campaign_spec_v9": {
+      "filename": "waves_campaign_aulac_v9.json",
+      "drive_file_id": "1h2fa_09VdyMKbNkdKFAFpcZ4qNekVlJ2",
+      "drive_url": "https://drive.google.com/file/d/1h2fa_09VdyMKbNkdKFAFpcZ4qNekVlJ2/view?usp=drivesdk",
+      "size_bytes": 151438,
+      "sha256": "9bb475362c53f28699302b3be5c8c00bf544d72b5892c7f2ad5e1a066e62d56d"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG03_waves_campaign_v9_qa.jpg",
+      "drive_file_id": "1Fe1qDDoxZK9IVrvz-oZYqploeQpGU8dy",
+      "drive_url": "https://drive.google.com/file/d/1Fe1qDDoxZK9IVrvz-oZYqploeQpGU8dy/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG_Q95",
+      "size_bytes": 280022,
+      "sha256": "80dea77698e2d3d0553eda72feca4b251d3524b99dc75065f3e1528d3b194d73"
+    }
+  },
+  "metrics": {
+    "v8_keys_preserved": 39,
+    "v9_total_top_keys": 42,
+    "wave_count": 6,
+    "route_count_3d": 8,
+    "total_combatants": 340,
+    "cumulative_inflow_standard": {
+      "rice": 3406,
+      "bronze": 1823,
+      "wood": 1593
+    },
+    "cumulative_inflow_perfect": {
+      "rice": 3991,
+      "bronze": 2213,
+      "wood": 2028
+    },
+    "total_synced_reports_v9_v10": 24,
+    "max_vfx_particle_cap": 480,
+    "webgl_60fps_unit_cap": 160
+  },
+  "v9_upgrades": [
+    "Bo sung v9_economy_snowball_profile cho 6 wave: tong nguon thu chuan (3406 lua, 1823 dong, 1593 go) va phong thu hoan hao (3991 lua, 2213 dong, 2028 go), ty so kinh te/de doa va rang buoc trang thai nhac PG04 v9.",
+    "Bo sung v9_endless_and_ngplus_scaling cho 3 vong lap Endless/NG+ (he so HP 1.43x-2.77x, bounty 1.25x-1.75x, gioi han 160 unit dong thoi va <=480 hat VFX giu 60 FPS WebGL).",
+    "Bo sung v9_path_congestion_and_defense_spacing_audit tren 8 tuyen 3D (mat do dinh/100m, chi so tac nghen, khoang cach dat bay chong PG17 14m, phoi hop cong dap PG16 va vung hoi am PG04 v9).",
+    "Dong bo v9_live_campaign_asset_sync voi 24 bao cao live tren Drive (2 v10 + 22 v9), giu nguyen 39 khoa cap cao cua v8."
+  ],
+  "qa_checks": {
+    "schema_and_backward_compat": "PASS",
+    "zero_nan_or_inf": "PASS",
+    "zero_todo_placeholders": "PASS",
+    "utf8_clean": "PASS",
+    "visual_qa_contact_sheet": "PASS"
+  }
+}

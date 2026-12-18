@@ -1,0 +1,87 @@
+{
+  "job_id": "REFINE_PG23_v8",
+  "task_id": "PG23",
+  "asset_name": "Mô hình 3D Đá ghềnh & kè bờ sông Hoàng Giang",
+  "category": "environment",
+  "version": "8.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg23_8d2f",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG23",
+  "status": "PASSED",
+  "completed_at_utc": "2026-12-17T20:20:46Z",
+  "previous_version": {
+    "version": "7.0",
+    "report_file_id": "1phMFWqG487-g-zC1lP6mNpHWscTPCduo",
+    "glb_file_id": "1_A8ITqhDkbJ71F0U87IjdjDJOJqxXX-o",
+    "file_size_bytes": 637444,
+    "triangles": 1424,
+    "vertices": 2687,
+    "normal_max_dev": 0.003868
+  },
+  "outputs": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs_v8.glb",
+      "folder": "02_ASSETS_3D/environment",
+      "file_id": "1BnfJsX-M0CLDOWgXTKBSAaRPyiVxA8Sn",
+      "view_url": "https://drive.google.com/file/d/1BnfJsX-M0CLDOWgXTKBSAaRPyiVxA8Sn/view?usp=drivesdk",
+      "file_size_bytes": 649656,
+      "file_size_kb": 634.43,
+      "sha256": "392f1f5d8216f913e63ea40542c9b392a42ba15ca31a3c27baba6907197b45c1"
+    },
+    "contact_sheet": {
+      "filename": "PG23_rocks_v8_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "file_id": "1PxieV_02D5tYpodUiUZuGkZ6bQ1RO1bm",
+      "view_url": "https://drive.google.com/file/d/1PxieV_02D5tYpodUiUZuGkZ6bQ1RO1bm/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "file_size_bytes": 833494,
+      "sha256": "520a8d7773bb2de90992410ca1d0bf0e6b8483a6138059d0293c2c11c32db3b3"
+    }
+  },
+  "upgrades_v7_to_v8": [
+    "Added Ceremonial Hoang Giang River-Beacon Lantern (ironwood mast & bracket arm, bronze pagoda roof hood, glowing amber glass core, bronze base cup) mounted cleanly atop the hero mooring bollard, utilizing the remaining poly headroom up to 1,496/1,500 tris.",
+    "Packed a dedicated 512x512 Emissive Map (4.5 KB compressed PNG) into the single unified PBR material (preserving 1 material & 3/3 draw calls) mapped strictly to an isolated lantern UV patch for Night-Siege riverfront beacon illumination.",
+    "Re-centered and capped the Dong Son bronze crown cap and twin bronze collar bands directly around the true hero bollard axis (1.201, 0.557) for 100% watertight 360-degree wrap with zero trunk clipping.",
+    "Applied multi-channel (dx,dy,dz) unit-vector optimization to the lossless 512x512 PNG Tangent-Space Normal Map, tightening normal_max_dev from 0.003868 (v7) down to 0.003454 (1.76x tighter than v6).",
+    "Maintained 100% outward CCW winding (doubleSided=false), welded <=38.0 deg creased smooth normals (2,846 verts), 100% UINT16 indices, explicit VEC4 TANGENT on 3/3 primitives, exact grounded pivot (0,0,0), 0 NaN/Inf, and compact 634.43 KB GLB size (<= 1,024 KB)."
+  ],
+  "geometry_and_pbr_metrics": {
+    "total_triangles": 1496,
+    "triangle_budget": "150-1500",
+    "total_vertices": 2846,
+    "draw_calls": 3,
+    "max_draw_calls_budget": 3,
+    "materials": 1,
+    "textures_count": 4,
+    "atlas_resolution": "512x512",
+    "normal_encoding": "PNG lossless (multi-channel unit-renormalized)",
+    "normal_max_dev": 0.003454,
+    "emissive_map": "512x512 PNG (4,517 bytes, isolated lantern patch)",
+    "index_component_type": "UINT16 (5123) — 3/3 primitives",
+    "tangent_attribute": "VEC4 — 3/3 primitives",
+    "crease_angle_deg": 38.0,
+    "double_sided": false,
+    "nan_or_inf_count": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-3.199, 0.0, -1.851],
+    "bbox_max": [3.199, 3.1218, 2.0322],
+    "nodes_preserved": [
+      {"name": "Rocks_Cliffs_And_Riprap", "triangles": 576, "vertices": 1058},
+      {"name": "Riverbank_Rammed_Earth", "triangles": 96, "vertices": 101},
+      {"name": "Embankment_Ironwood_Bamboo", "triangles": 824, "vertices": 1687}
+    ]
+  },
+  "qa_checks": {
+    "gltf_2_0_binary_valid": true,
+    "outward_ccw_winding_verified": true,
+    "pivot_bottom_center_grounded": true,
+    "budget_poly_pass": true,
+    "budget_filesize_pass": true,
+    "budget_drawcalls_pass": true,
+    "visual_inspection_6_panels_pass": true
+  },
+  "lock_file_id": "1E9LXkdGsY-4uRHxFt5Z8JDPyZEx85Ak9"
+}

@@ -1,0 +1,65 @@
+{
+  "job_id": "REFINE_PG29_v6",
+  "task_id": "PG29",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg29_d94e",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "qa_verdict": "PASS",
+  "completed_at_utc": "2026-12-17T19:16:30Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "deliverables": {
+    "glb": {
+      "filename": "vfx_projectiles_traps_v6.glb",
+      "drive_id": "1TJakzASlBRMIj7q3IOtyvux2-TfeioKa",
+      "url": "https://drive.google.com/file/d/1TJakzASlBRMIj7q3IOtyvux2-TfeioKa/view?usp=drivesdk",
+      "size_bytes": 424000,
+      "size_kb": 414.06,
+      "size_mb": 0.4044,
+      "sha256": "e5afebb5991a0d3264f31ebe87f9dd12decf3afb2d9b24019908506286c96065"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG29_vfx_v6_qa.jpg",
+      "drive_id": "1G_PK6-qxwDzLe0BzFeR5jtTgaAmidIZf",
+      "url": "https://drive.google.com/file/d/1G_PK6-qxwDzLe0BzFeR5jtTgaAmidIZf/view?usp=drivesdk",
+      "resolution": "1600x1040",
+      "size_bytes": 526818
+    }
+  },
+  "metrics": {
+    "total_triangles": 1468,
+    "triangle_budget": "150-1500",
+    "total_vertices": 1728,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "nodes": {
+      "Bolt_Bronze_3Wing": {"tris": 264, "verts": 352},
+      "Volley_Divine_Crossbow_5": {"tris": 724, "verts": 1014},
+      "Wave_Water_Bronze_Drum": {"tris": 480, "verts": 362}
+    },
+    "attributes": ["POSITION", "NORMAL", "TANGENT", "TEXCOORD_0"],
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-1.55, 0.0, -1.55],
+    "bbox_max": [1.55, 1.312, 1.55],
+    "nan_inf_count": 0,
+    "max_normal_unit_deviation": 1.192e-07,
+    "max_tangent_unit_deviation": 5.960e-08,
+    "textures_count": 8,
+    "texture_resolution": "512x512",
+    "normal_png_max_dev": {
+      "img1_bolt_normal": 0.003454,
+      "img5_water_normal": 0.003454
+    },
+    "normal_scale": 1.15,
+    "emissive_factors": {
+      "Mat_CoLoa_Bronze_DivineVFX_v6": [1.0, 0.90, 0.42],
+      "Mat_HoangGiang_NgocLu_WaterDrum_v6": [0.95, 0.93, 0.80]
+    }
+  },
+  "improvements_over_v5": [
+    "Nâng cấp hình học 1.398 -> 1.468 tris (giữ vững <= 1.500): thêm khâu đồng nối cán & rãnh thoát máu sắc nét trên mũi tên 3 cạnh, dải xoắn khí động vàng trên loạt Nỏ Thần 5 mũi và nâng mặt sóng Hoàng Giang lên 32 phân đoạn tròn đều (480 tris).",
+    "Tối ưu lượng tử hóa pháp tuyến 8-bit tìm điểm lưới tối ưu trên cả 2 bản đồ Normal PNG không suy hao: giảm sai số đơn vị max_dev từ 0,004485 xuống 0,003454.",
+    "Giảm dung lượng tệp GLB 37,2% so với v5 (675.428 B -> 424.000 B / 414,06 KB) nhờ mã hóa Normal Lossless PNG kết hợp Albedo/ORM/Emissive tối ưu."
+  ]
+}

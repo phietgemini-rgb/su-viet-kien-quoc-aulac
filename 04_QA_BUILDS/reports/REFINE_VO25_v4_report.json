@@ -1,0 +1,70 @@
+{
+  "schema_version": "4.0.0",
+  "report_type": "REFINE_V4_MASTERWORK_INTEGRATION",
+  "task_id": "VO25",
+  "lane": "UI_CODE_PACKAGING",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo25_d83f",
+  "schedule_name": "AULAC_VO25",
+  "generated_at_utc": "2026-12-17T16:50:00Z",
+  "qa_status": "PASS",
+  "deliverables": {
+    "spec_markdown": {
+      "path": "03_SOURCE_CODE/packaging/ui_steam_packaging_spec.md",
+      "drive_file_id": "1wPQVWRFjNSt8qHOEa8f6tToDLhKwiJK8",
+      "view_url": "https://drive.google.com/file/d/1wPQVWRFjNSt8qHOEa8f6tToDLhKwiJK8/view?usp=drivesdk",
+      "bytes": 72379,
+      "lines": 1913,
+      "headings": 19,
+      "sha256": "36f6f4885418d486e8415e21b7caee6c1b3e8237d8b84fb33db5fc42339a44b8"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/VO25_steam_packaging_qa_v4.jpg",
+      "drive_file_id": "1rzAo-HiPz5pZM-GPfOSm-5finTcQfxjO",
+      "view_url": "https://drive.google.com/file/d/1rzAo-HiPz5pZM-GPfOSm-5finTcQfxjO/view?usp=drivesdk",
+      "bytes": 738215,
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 (DejaVuSans)",
+      "sha256": "5ac3b5719158ae3f1d8be0955b8ed0729eff827216bbad5bd33d6811f5f93ad5",
+      "visual_inspection": "PASS (zero clipping, zero overlapping text, clean Vietnamese diacritics)"
+    }
+  },
+  "automated_checks": {
+    "utf8_replacement_chars": 0,
+    "placeholders_found": 0,
+    "node_syntax_check_js_blocks": {
+      "passed": 4,
+      "total": 4,
+      "status": "PASS"
+    },
+    "json_parse_blocks": {
+      "passed": 3,
+      "total": 3,
+      "status": "PASS"
+    },
+    "achievements_verified": {
+      "count": 15,
+      "range": "ACH_AULAC_01..ACH_AULAC_15",
+      "bilingual_vi_en": true,
+      "status": "PASS"
+    },
+    "vo30_auditor": {
+      "command": "qa_units_ui_audit_pack.py --tasks VO25 --strict-pbr --strict-v3 --require-all",
+      "exit_code": 0,
+      "pass": 1,
+      "warn": 0,
+      "fail": 0,
+      "missing": 0
+    }
+  },
+  "v4_masterwork_integration_highlights": [
+    "Electron 33.3.1 LTS + steamworks.js ^0.3.1 + electron-builder ^25.1.8 (package.json v4.0.0 with npm run qa:v4)",
+    "GPU/WebGL2 Masterwork v4 telemetry IPC (steam:reportPerfTelemetry, steam:getGpuDiagnostics) synced with VO22 (60 FPS, 250 units, 30Hz socket VFX, auto fallback masterwork_v4 -> high_v3 -> steam_deck_60fps)",
+    "Local-only crashReporter (userData/crash_dumps_v4, uploadToServer: false) + child-process-gone/render-process-gone GPU watchdog (max 3 recoveries)",
+    "Atomic Steam Cloud Save v4.0.0 (.staging rename + .bak.json + SHA-256 + automatic v2/v3 -> v4 migration)",
+    "Read-only Steam Workshop JSON scenario sandbox (steam:listWorkshopScenarios, .json <= 256KB, JS execution blocked)",
+    "Deep binary GLB JSON-chunk parser in verify_release_bundle.js v4.0.0 verifying TANGENT (VEC4) and Socket_*/Anchor_* nodes, blocking steam_appid.txt in --production, generating release_manifest_v4.json",
+    "15 bilingual VI/EN Steam Achievements (ACH_AULAC_01..15) with Steam Stats, cross-module hooks (PG01..PG29, VO01..VO29), Steam Rich Presence VDF, 3 SteamPipe Depots, and Steam Deck Verified checklist (1280x800, .svkq-steam-deck-hud >= 14px)"
+  ]
+}

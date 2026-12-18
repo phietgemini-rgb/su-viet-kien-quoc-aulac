@@ -1,0 +1,82 @@
+{
+  "schema_version": "6.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO05",
+  "lock_id": "REFINE_VO05_v6",
+  "phase": "phase_6_release_candidate_v6",
+  "version": "6.0.0",
+  "worker_id": "vo05loop_v6_a8c3",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO05",
+  "completed_at_utc": "2026-12-17T18:45:45Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Chiến binh rìu chiến Đông Sơn — Release Candidate v6.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "lock_file_id": "1aebADM2Lu5FmZqTl43qdwvPGhx1fX1sW",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_axeman.glb",
+      "drive_file_id": "1oMNXWwxKzqs5UcjYzZUlsdsXfQXaTDZd",
+      "view_url": "https://drive.google.com/file/d/1oMNXWwxKzqs5UcjYzZUlsdsXfQXaTDZd/view?usp=drivesdk",
+      "bytes": 543300,
+      "size_kb": 530.57,
+      "sha256": "0558e8b9db72b3a64792394da3a3a5af0b112ec6ae4846c9d68813ebb68b1875"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO05_axeman_qa.jpg",
+      "drive_file_id": "12XUCsWSKd-mOI08sRXr95-pyRIIefPq8",
+      "view_url": "https://drive.google.com/file/d/12XUCsWSKd-mOI08sRXr95-pyRIIefPq8/view?usp=drivesdk",
+      "bytes": 452881,
+      "size_kb": 442.27,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "sha256": "b3ca6cd9388e8744aa5aed298102b7a411e8e070af8bb208548fc12304607f55"
+    }
+  ],
+  "metrics": {
+    "triangles": 1168,
+    "vertices_indexed": 1822,
+    "draw_calls": 3,
+    "glb_size_kb": 530.57,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "texture_tier": "v5_gold_hd",
+    "pbr_textures": "4x 512x512 HD (3 Albedo JPEG Q91 + 1 Axe Emissive PNG) + 6x 256x256 PNG (3 Normal + 3 ORM)",
+    "packed_textures_total": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.24, 0.16, 0.04],
+    "node_count": 14,
+    "socket_count": 10,
+    "socket_nodes": [
+      "Socket_Axe_Cleaver_Hit",
+      "Socket_Axe_Handle_Grip",
+      "Socket_Shield_Buckler_Block",
+      "Socket_Chest_Armor_Buff",
+      "Socket_Ground_Step",
+      "Socket_Unit_HUD",
+      "Socket_Head_Helm",
+      "Socket_LeftHand_Grip",
+      "Socket_Command_AuraRing",
+      "Socket_Unit_Audio"
+    ],
+    "dual_gltf_asset_extras": true,
+    "steam_deck_60fps_ready": true,
+    "bounds_min": [-0.4997, 0.0, -0.2583],
+    "bounds_max": [0.6034, 2.1296, 1.4289],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v6.0.0 (1QVbSTGcV1Agd3MOxcCwjWrPiN-NnCuMW)",
+    "command": "--tasks VO05 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all --no-write",
+    "self_test": "PASS 32/32",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1",
+    "visual_inspection": "PASS — 6 góc 2x-SSAA sắc nét (giáp đồng Đông Sơn hoa văn đồng tâm, khố sơn mài đỏ, khiên gỗ tròn, rìu lưỡi xéo Đông Sơn), dải 10 bản đồ PBR ALB512/NRM256/ORM256/EMIS512 rõ ràng, không chồng chữ."
+  },
+  "v6_release_candidate_upgrades": [
+    "Nâng cấp hệ bản đồ PBR lên tầng v5_gold_hd (4 bản đồ 512x512px gồm 3 Albedo JPEG Q91 + 1 Axe Emissive PNG và 6 bản đồ 256x256px Normal/ORM PNG nén lượng tử MEDIANCUT cấp 9), giữ tổng dung lượng GLB gọn nhẹ 530,57 KB (<= 0,6 MB).",
+    "Mở rộng hệ điểm neo chiến thuật từ 6 lên đầy đủ 10 điểm Socket_* (bổ sung Socket_Head_Helm, Socket_LeftHand_Grip, Socket_Command_AuraRing, Socket_Unit_Audio) kèm metadata kép gltf.extras + asset.extras chuẩn schema_version 6.0.0 / rc-steam-1.0 / SteamDeck_60FPS.",
+    "Đạt chuẩn kiểm định chặt nhất bộ công cụ VO30 v6.0.0 (--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all): PASS 2/2, 0 WARN, 0 FAIL, pbr_v6_ready = true."
+  ]
+}

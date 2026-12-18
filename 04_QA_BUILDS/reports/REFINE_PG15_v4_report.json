@@ -1,0 +1,42 @@
+{
+  "job_id": "REFINE_PG15_v4",
+  "task_id": "PG15",
+  "version": "v4",
+  "worker_id": "pg02_b93c",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "target_asset": "02_ASSETS_3D/buildings/bld_watchtower_bell_v4.glb",
+  "target_asset_drive_id": "1BPJ17VRnCsfhJYuHvINvGAKAkEIaEVgR",
+  "target_asset_sha256": "c1cf415d4d5e52cabac01456a85b1c35c80877289f555ec2bb198011e7a60863",
+  "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG15_watchtower_qa_v4.jpg",
+  "qa_contact_sheet_drive_id": "1cmbCC2RcXDKzKrwSUcXRNYalG8KyR_Pf",
+  "qa_contact_sheet_sha256": "624317fefe977ecaa2f85e7bdde6ebe805e1963950157f77119d28f2551c529d",
+  "qa_status": "PASS",
+  "metrics": {
+    "triangles": 3130,
+    "vertices": 5052,
+    "draw_calls": 4,
+    "materials_count": 1,
+    "textures_count": 4,
+    "texture_resolution": "512x512",
+    "glb_size_bytes": 727364,
+    "glb_size_kb": 710.32,
+    "glb_size_mb": 0.694,
+    "pivot": [0.0, 0.0, 0.0],
+    "pivot_min_y": 0.0,
+    "bbox_min": [-3.3369, 0.0, -2.325],
+    "bbox_max": [3.3369, 12.08, 2.44],
+    "max_vertex_normal_dev": 0.00000012,
+    "nan_inf_count": 0,
+    "node_hierarchy": "Watchtower_Root -> Foundation_RammedEarth (554t), Timber_Tower_Structure (1464t), Curved_Terracotta_Roof (376t), DongSon_Drum_And_Beacon (736t)"
+  },
+  "upgrades_from_v3": [
+    "Rebuilt Watchtower_Root -> 4 semantic child nodes (3,130 tris <= 3,500 budget, 4 draw calls <= 4, 710.3 KB <= 1.5 MB).",
+    "Added twin vertical Aulac crimson-gold war banners hanging from bronze crossbars on the front watch deck.",
+    "Expanded lighting from 2 to 4 corner hanging glowing Dong Son signal lanterns (front & rear) paired with the rooftop beacon brazier.",
+    "Added stepped stone entrance staircase with cheek walls, mid-height stone buttresses, corner bronze-capped bollards, and internal wooden access ladder.",
+    "Applied 512x512 Stylized PBR Atlas with Sobel-weighted unit-length Normal map and exact unit-length vertex normals (max_vertex_normal_dev = 1.2e-7, 0 NaN/Inf, exact pivot min_y = 0.0)."
+  ],
+  "finished_at_utc": "2026-12-17T16:24:15Z"
+}

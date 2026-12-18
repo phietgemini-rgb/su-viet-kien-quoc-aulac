@@ -1,0 +1,84 @@
+{
+  "schema_version": "9.0.0",
+  "job_id": "REFINE_PG08_v9",
+  "task_id": "REFINE_PG08_v9",
+  "base_task_id": "PG08",
+  "asset_name": "Lò đúc đồng Đông Sơn (L1-L3)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "worker_id": "pg09_a4b9",
+  "schedule_id": "AULAC_PG09",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASS",
+  "completed_at_utc": "2026-12-17T22:15:10Z",
+  "source_v8": {
+    "glb_file_id": "1R8zHA0EK_N7CBJiBb-hCfoldkNLP3i1c",
+    "report_file_id": "1i4mzbh5SNXJouRhnvF16VmqAaqKJc-mY",
+    "tris": 1740,
+    "verts": 2618,
+    "glb_size_bytes": 260180,
+    "has_tangent": false,
+    "normal_map_max_dev": 0.01261,
+    "orm_ao_mean": 219.9
+  },
+  "deliverables_v9": {
+    "glb": {
+      "title": "bld_bronze_foundry_l1_l3_v9.glb",
+      "file_id": "1ULzp_IpG2rrTGH3Mexwb3EBhF2HmZf7j",
+      "view_url": "https://drive.google.com/file/d/1ULzp_IpG2rrTGH3Mexwb3EBhF2HmZf7j/view?usp=drivesdk",
+      "size_bytes": 737020,
+      "size_kb": 719.75,
+      "size_mb": 0.7029,
+      "sha256": "24cf0f62bcd647a15680ff8567e55fedc51ee05407a0f7a5e48ec8c595b622b4"
+    },
+    "qa_contact_sheet": {
+      "title": "PG08_foundry_v9_qa.jpg",
+      "file_id": "10jaZNRYptzjyf71YteJFLr1-MeCkMs7-",
+      "view_url": "https://drive.google.com/file/d/10jaZNRYptzjyf71YteJFLr1-MeCkMs7-/view?usp=drivesdk",
+      "resolution": "1600x1060",
+      "format": "JPEG Q95",
+      "size_bytes": 653743
+    },
+    "lock_file_id": "1e0LdkxmT9025fE_Tw2Vh4pzK81crv69W"
+  },
+  "qa_metrics_v9": {
+    "total_tris": 2730,
+    "tri_budget": "400-3500",
+    "delta_tris_vs_v8": 990,
+    "total_verts": 3993,
+    "draw_calls_per_level": 1,
+    "draw_calls_total": 3,
+    "max_draw_calls": 4,
+    "has_explicit_mikktspace_tangent": true,
+    "max_tangent_ortho_err": 1.2e-07,
+    "non_unit_normals": 0,
+    "non_unit_tangents": 0,
+    "nan_inf_count": 0,
+    "bbox_min": [-2.94, 0.0, -2.7],
+    "bbox_max": [2.94, 6.4, 2.7],
+    "pivot": [0.0, 0.0, 0.0],
+    "gltf_core_spec_compliant": true,
+    "emissive_factor": [1.0, 0.85, 0.60],
+    "hierarchy": "bld_bronze_foundry_l1_l3 -> Level_1, Level_2, Level_3",
+    "textures_512px_pure_png": {
+      "tex_foundry_albedo_v9": 276566,
+      "tex_foundry_normal_v9": 132774,
+      "tex_foundry_orm_v9": 99851,
+      "tex_foundry_emissive_v9": 15467
+    },
+    "normal_map_max_dev": 0.00523,
+    "normal_map_mean_z": 0.9801,
+    "orm_ao_mean": 205.3,
+    "orm_rough_mean": 166.5,
+    "meshes": [
+      {"mesh": "Mesh_Level_1", "v8_tris": 320, "v9_tris": 548, "v9_verts": 816, "flat_tris_pct": 51.8},
+      {"mesh": "Mesh_Level_2", "v8_tris": 458, "v9_tris": 794, "v9_verts": 1173, "flat_tris_pct": 48.6},
+      {"mesh": "Mesh_Level_3", "v8_tris": 962, "v9_tris": 1388, "v9_verts": 2004, "flat_tris_pct": 45.5}
+    ]
+  },
+  "v9_upgrades_summary": [
+    "Added explicit MikkTSpace orthonormal TANGENT (VEC4, ortho_err <= 1.2e-7, 0 non-unit) to all 3 meshes (absent in v8).",
+    "Welded vertices with <= 62 deg crease smooth-normal clustering across UV seams, reducing flat-shaded triangles across all tiers (L1: 53.8%->51.8%, L2: 60.7%->48.6%, L3: 52.6%->45.5%).",
+    "Added +990 tris of grounded Dong Son foundry props (2,730/3,500 tris, 1 DC/lvl): bronze ingot pallets, wooden quench troughs with cooling water, fired-clay/bronze molten crucibles, glowing bronze braziers (dinh dong), charcoal barrels, and ceremonial red-gold Au Lac foundry banners at L3.",
+    "Unit-renormalized 512x512 Pure Lossless PNG Normal Map (max_dev 0.01261 -> 0.00523, 2.41x tighter), deepened ORM cavity AO (219.9 -> 205.3), polished bronze/water specular roughness, and enhanced molten bronze Emissive night glow."
+  ]
+}

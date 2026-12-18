@@ -1,0 +1,59 @@
+{
+  "job_id": "REFINE_PG02_v5",
+  "task_id": "PG02",
+  "phase": "phase_2_stylized_pbr_v5",
+  "target_version": "5.0",
+  "schema_version": "5.0.0",
+  "style_contract_version": "2.0.0",
+  "worker_id": "pg30_5075",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T18:07:30Z",
+  "selection_reason": "PG30 da hoan tat v5; trong hang doi v5 PG01/PG27 dang khoa, chon tiep muc PG02 chua co REFINE_PG02_v5_report.json va chua bi khoa.",
+  "lock_ref": {
+    "file_name": "REFINE_PG02_v5.lock.json",
+    "file_id": "1bTtXMeyoKB0-lL4nlz7g165VldqqRdmt"
+  },
+  "deliverables": {
+    "spec_json": {
+      "path": "01_DATA_REFS/specs/buildings_catalog_v5.json",
+      "drive_file_id": "1PuWOmBNPRVy5B_Qpjq-e7miEeA6r1WE6",
+      "view_url": "https://drive.google.com/file/d/1PuWOmBNPRVy5B_Qpjq-e7miEeA6r1WE6/view?usp=drivesdk",
+      "size_bytes": 210795,
+      "size_kb": 205.9,
+      "sha256": "920f5420a5c433988023c1987426c4981ec7c8c942bf14dbe99cee8bde191e40"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG02_buildings_catalog_v5_qa.jpg",
+      "drive_file_id": "1FfWGqo0VYggvZt2PPEnoey3dEr_ey7dp",
+      "view_url": "https://drive.google.com/file/d/1FfWGqo0VYggvZt2PPEnoey3dEr_ey7dp/view?usp=drivesdk",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 301219,
+      "size_kb": 294.2,
+      "sha256": "8ee79c88c8f9e5f9214d678e0339ca63fb7d67f0c4a7a55206a4623ef26cc3e9"
+    }
+  },
+  "qa_checks": {
+    "verdict": "PASS",
+    "backward_compatibility_v1_v2_v3_v4": true,
+    "core_buildings_count": 10,
+    "core_tiers_l1_l3_count": 30,
+    "companion_structures_count": 6,
+    "all_monotonic_ehp_pass": true,
+    "all_monotonic_height_pass": true,
+    "v5_completed_mapped_assets": 16,
+    "total_mapped_assets": 16,
+    "v5_completion_pct": 100.0,
+    "zero_nan_inf": true,
+    "utf8_clean": true,
+    "zero_todo_placeholders": true
+  },
+  "v5_upgrade_highlights": [
+    "Nang cap schema_version tu 4.0.0 len 5.0.0, giu nguyen 100% khoa tuong thich nguoc v1–v4.",
+    "Bo sung v5_live_asset_sync_manifest dong bo 16/16 (100%) tai san PG05..PG20 da hoan tat bao cao v5 tren Google Drive (ghi nhan PG20 da len v6) va lien ket bo kiem dinh PG30 v5.0.",
+    "Bo sung v5_combat_economy_and_roi_analytics phan tich hieu suat EHP/chi phi, DPS/100 chi phi, mat do EHP/m2 va tong hop theo nhom cong trinh cho toan bo 30 cap L1–L3.",
+    "Bo sung v5_pbr_audit_gate_requirements chuan hoa cac cong FAIL cung theo PG30 v5.0 (unit_normal_max_dev <= 0.01, 0 degenerate triangles, UV [0,1], 5/5 kenh PBR).",
+    "Ket xuat bang anh QA 4 bieu do 1600x1080 JPEG Q95 (EHP log-scale, mat do EHP/m2 & chieu cao +Y, phan tan chi phi-EHP-DPS, ma tran dong bo 16/16 tai san v5)."
+  ]
+}

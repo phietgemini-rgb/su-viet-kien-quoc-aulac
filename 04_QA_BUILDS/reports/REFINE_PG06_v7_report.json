@@ -1,0 +1,70 @@
+{
+  "schema_version": "7.0.0",
+  "job_id": "REFINE_PG06_v7",
+  "task_id": "REFINE_PG06_v7",
+  "base_task_id": "PG06",
+  "title": "Mô hình 3D Nhà dân Âu Lạc L1–L3 — Stylized PBR v7.0 (Unified 1-Draw-Call PBR Atlas + Boat-Curved X-Gable & Noble 2-Tier Pavilion)",
+  "status": "PASS",
+  "worker_id": "pg06_e72a",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG06",
+  "completed_at_utc": "2026-12-17T20:03:15Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "lock_file": {
+    "id": "12dC0m7yrUCx-i56Q02B8Jm0EEBJ8EL_r",
+    "name": "REFINE_PG06_v7.lock.json"
+  },
+  "deliverables": {
+    "glb": {
+      "id": "1Sqa54JzRLYk6Ve3sLJJyxCiov4ZM5VqW",
+      "name": "bld_house_l1_l3_v7.glb",
+      "parent_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "url": "https://drive.google.com/file/d/1Sqa54JzRLYk6Ve3sLJJyxCiov4ZM5VqW/view?usp=drivesdk",
+      "size_bytes": 779072,
+      "size_mb": 0.743,
+      "sha256": "13e8efce1373f27656e8a3324b3dfb54fed47d9592d4fb34d3ee1aaf3eb1abde"
+    },
+    "qa_contact_sheet": {
+      "id": "1boNE7GnKvk6jh56cULb10lSzljrCstr2",
+      "name": "PG06_house_v7_qa.jpg",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "url": "https://drive.google.com/file/d/1boNE7GnKvk6jh56cULb10lSzljrCstr2/view?usp=drivesdk",
+      "size_bytes": 439108,
+      "dimensions": "1600x1040",
+      "format": "JPEG Q95"
+    }
+  },
+  "metrics": {
+    "total_triangles": 2588,
+    "total_vertices": 5480,
+    "levels": {
+      "Level_1": {"node": "House_Stilt_Thatch_L1", "triangles": 490, "vertices": 1026, "draw_calls": 1},
+      "Level_2": {"node": "House_LimWood_Veranda_L2", "triangles": 768, "vertices": 1620, "draw_calls": 1},
+      "Level_3": {"node": "House_Noble_LacHau_L3", "triangles": 1330, "vertices": 2834, "draw_calls": 1}
+    },
+    "materials_count": 1,
+    "draw_calls_per_active_level": 1,
+    "draw_calls_total": 3,
+    "textures": {
+      "count": 4,
+      "resolution": "512x512",
+      "format": "PNG",
+      "maps": ["Albedo", "Normal", "ORM", "Emissive"],
+      "tiles": ["earth", "thatch", "wood", "tile", "bamboo", "bronze", "lacquer", "emissive"]
+    },
+    "bbox_min": [-3.5, 0.0, -2.8],
+    "bbox_max": [3.5, 6.53, 3.275],
+    "min_y": 0.0,
+    "nan_or_inf_count": 0,
+    "hierarchy": "HouseAuLac_Root -> Level_1/House_Stilt_Thatch_L1, Level_2/House_LimWood_Veranda_L2, Level_3/House_Noble_LacHau_L3"
+  },
+  "budget_checks": {
+    "triangles_400_to_3500": "PASS (2588)",
+    "draw_calls_le_4": "PASS (1/lvl, 3 total vs 4 in v6)",
+    "size_le_1_5_mb": "PASS (0.743 MB vs 0.829 MB in v6)",
+    "texture_le_512px": "PASS (4x 512x512)",
+    "pivot_bottom_center_y0": "PASS (min_y = 0.000m)",
+    "no_nan_inf": "PASS (0)",
+    "visual_qa_contact_sheet": "PASS (Real 3D PBR Render: L1 Noon, L2 Dawn, L3 Noon, L3 Night Siege Emissive)"
+  }
+}

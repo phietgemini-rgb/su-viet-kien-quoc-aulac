@@ -1,0 +1,57 @@
+{
+  "report_id": "REFINE_PG27_v10_report",
+  "task_id": "REFINE_PG27_v10",
+  "asset_id": "PG27",
+  "worker_id": "pg27_8c4f",
+  "account": "phiet.gemini@gmail.com",
+  "phase": "Stylized_PBR_v10.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-17T23:12:40Z",
+  "status": "PASS",
+  "deliverables": {
+    "env_coloa_heightmap.glb": {
+      "drive_id": "1okhUO7nss_PAIkrR3A0H37u8kW16JOcQ",
+      "view_url": "https://drive.google.com/file/d/1okhUO7nss_PAIkrR3A0H37u8kW16JOcQ/view?usp=drivesdk",
+      "bytes": 438408,
+      "kb": 428.13,
+      "delta_vs_v9_bytes": -19272,
+      "sha256": "29aa0d26621e6e280e91a3acba2ff4af8b70c90e3b123e9e5a4f67a4ad14c20b"
+    },
+    "env_coloa_terrain_layout.json": {
+      "drive_id": "1y8hE0sJPsLe6S0ycpRCa2MYUVxnP-6ES",
+      "view_url": "https://drive.google.com/file/d/1y8hE0sJPsLe6S0ycpRCa2MYUVxnP-6ES/view?usp=drivesdk",
+      "schema_version": "10.0.0",
+      "bytes": 142623,
+      "sha256": "d37907803998ad68194769c63734bed8ab259c9b809dca1ebce7e1a4adf4e099"
+    },
+    "PG27_terrain_qa_v10.jpg": {
+      "drive_id": "1tp3k6CiZ9MC4wm0lPA_duXw5sSBpLyEJ",
+      "view_url": "https://drive.google.com/file/d/1tp3k6CiZ9MC4wm0lPA_duXw5sSBpLyEJ/view?usp=drivesdk",
+      "resolution": "1600x1040",
+      "bytes": 432129,
+      "sha256": "36d08c94f08bea70b3749851364570291d3f759ae256f3b7783508e9411fa64f"
+    }
+  },
+  "qa_metrics": {
+    "triangles_total": 1490,
+    "triangles_terrain": 1458,
+    "triangles_water": 32,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "budget_triangles_max": 1500,
+    "budget_draw_calls_max": 3,
+    "budget_glb_bytes_max": 1048576,
+    "textures_pure_24bit_png": "7/7",
+    "max_normal_dev": 0.003868,
+    "nan_inf_count": 0,
+    "water_level_glb_y_m": 0.6,
+    "water_level_world_y_m": 0.0,
+    "night_siege_emissive_anchors": 34
+  },
+  "v10_upgrades": [
+    "Added carved-limestone foundation plinth pads with darkened AO borders beneath all 18 building plots (PLOT_01..18) for clean Age of Empires IV building seating.",
+    "Added 2 timber-planked Water-Gate & Hoang Giang River Pier Aprons at (18, 92) and (-18, 92) anchoring the southern moat waterway entrance.",
+    "Expanded Night Siege Emissive from 30 to 34 warm anchors (+2 Water-Gate timber pier lanterns, +2 Inner Citadel flanking court torches).",
+    "Applied 3x3 binomial bevel smoothing on terrain height-relief before optimal Z-refinement normal quantization (max_dev=0.003868), reducing GLB size by -19,272 B (-4.2%) vs v9 (428.13 KB vs 446.95 KB) with 7/7 pure 24-bit Lossless PNGs."
+  ]
+}

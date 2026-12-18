@@ -1,0 +1,72 @@
+{
+  "schema_version": "7.0.0",
+  "report_id": "REFINE_PG16_v7",
+  "task_id": "PG16",
+  "phase": 7,
+  "worker_id": "pg09_3b9c",
+  "schedule_name": "Chạy tự động AULAC PG09",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed_qa_ready",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "art_direction": "Stylized PBR Painterly Realism v7.0 (Age of Empires IV / Manor Lords)",
+  "source_v6": {
+    "path": "02_ASSETS_3D/buildings/bld_dyke_sluice_v6.glb",
+    "drive_file_id": "18fu9twdYhukBPTTYzZNlksOxEBCZXrbl",
+    "size_bytes": 784180
+  },
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_dyke_sluice_v7.glb",
+      "drive_file_id": "1SGzfmDsWbbEqnpMDUnNEbkzAvu91CoKZ",
+      "view_url": "https://drive.google.com/file/d/1SGzfmDsWbbEqnpMDUnNEbkzAvu91CoKZ/view?usp=drivesdk",
+      "size_bytes": 963024,
+      "size_mb": 0.918,
+      "sha256": "2b1d0e06ec3b0aaf60a6bf73f8af8243e506de2569cbbac5d61ee52d4b641d46"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG16_dyke_v7_qa.jpg",
+      "drive_file_id": "1lIigH5ZWXYE3NMnrudsJgdUxrqgVWIh6",
+      "view_url": "https://drive.google.com/file/d/1lIigH5ZWXYE3NMnrudsJgdUxrqgVWIh6/view?usp=drivesdk",
+      "size_bytes": 577527,
+      "dimensions": "1600x1060",
+      "format": "JPEG Q95",
+      "sha256": "7d91daf5fc3220645d5108858fe0767eab8e52f793bfedb6ffbeb97f04d1918f"
+    }
+  ],
+  "metrics": {
+    "gltf_version": 2,
+    "total_triangles": 3416,
+    "poly_budget_building": "400-3500",
+    "total_vertices": 6804,
+    "levels": {
+      "Level_1": {"node": "Dyke_Earthen_Sluice_L1", "triangles": 804, "vertices": 1672, "draw_calls": 1},
+      "Level_2": {"node": "Dyke_Stone_Cutwater_L2", "triangles": 960, "vertices": 1884, "draw_calls": 1, "flat_tris_before_pct": 92.8, "flat_tris_after_pct": 73.8},
+      "Level_3": {"node": "Dyke_Citadel_Pavilion_L3", "triangles": 1652, "vertices": 3248, "draw_calls": 1, "flat_tris_before_pct": 91.4, "flat_tris_after_pct": 74.8}
+    },
+    "materials_count": 1,
+    "draw_calls_per_active_level": 1,
+    "draw_calls_total": 3,
+    "size_bytes": 963024,
+    "size_budget_bytes": 1572864,
+    "emissive_factor": [1.0, 0.8, 0.46],
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-6.0, 0.0, -3.0],
+    "bbox_max": [6.0, 6.6214, 3.0],
+    "nan_inf_count": 0,
+    "non_unit_vertex_normals": 0,
+    "non_unit_vertex_tangents": 0,
+    "tangent_ortho_err_max": 3e-08,
+    "normal_map_max_dev_before": 0.01118,
+    "normal_map_max_dev_after": 0.005659,
+    "textures_format": "4x 512x512 Pure Lossless PNG (Albedo, Normal, ORM, Emissive)",
+    "hierarchy": "DykeSluice_Root -> Level_1/Dyke_Earthen_Sluice_L1, Level_2/Dyke_Stone_Cutwater_L2, Level_3/Dyke_Citadel_Pavilion_L3"
+  },
+  "v7_upgrades": [
+    "Khắc phục triệt để lỗi chuẩn lõi glTF 2.0 trên emissiveFactor (đưa từ [1.8, 1.35, 0.75] vượt chuẩn về [1.0, 0.80, 0.46] trong đoạn [0..1]) kết hợp tăng cường độ lõi sáng trên tex_dyke_emissive_v7.png để đèn lồng công thành ban đêm rực ấm mà không vi phạm validator.",
+    "Tái tính toán pháp tuyến mượt có gờ (creased smooth normals <= 38 độ theo ASSET_STYLE_CONTRACT v2.0), giảm tỷ lệ tam giác flat trên L2 từ 92.8% xuống 73.8% và trên L3 từ 91.4% xuống 74.8%, đồng thời bổ sung thuộc tính TANGENT (VEC4 MikkTSpace trực giao, sai số 3.0e-08, 0 non-unit) cho cả 3 cấp độ.",
+    "Tái chuẩn hóa đơn vị toàn bộ Normal Map 512x512 PNG (giảm max_dev gần một nửa từ 0.01118 xuống 0.00566), bổ sung độ bóng ẩm chân đá mực nước & hào sông Hoàng Giang trên ORM PNG lossless và tăng tương phản Painterly AoE4 trên Albedo PNG.",
+    "Làm giàu hình học trong ngân sách (3,152 -> 3,416 / 3,500 tris, 0.918 MB <= 1.5 MB, giữ nguyên 1 Material / 1 DC mỗi cấp): bổ sung 6 trụ buộc thuyền bo cạnh dọc bờ đê (L1 gỗ, L2 đá, L3 đồng thau) và 2 đầu đao Chim Lạc đồng mạ vàng vút cong trên bờ nóc Lầu trị thủy L3."
+  ],
+  "finished_at_utc": "2026-12-17T19:22:55Z"
+}

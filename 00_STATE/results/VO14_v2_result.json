@@ -1,0 +1,78 @@
+{
+  "task_id": "REFINE_VO14_v2",
+  "base_task_id": "VO14",
+  "title": "Nâng cấp Pha 2 Stylized PBR v2.0.0 — Mô hình 3D Lính khiên nặng quân Tần",
+  "lane": "ASSET_UNIT_ENEMY",
+  "worker_id": "vo09loop_v2_6d2f",
+  "schedule_name": "AULAC_VO09",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "submitted_at_utc": "2026-12-17T14:19:45Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_shieldbearer.glb",
+      "file_name": "enemy_qin_shieldbearer.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1fiPxM5f7PTlRgqZpBspKJv0WgXf5G_7n",
+      "view_url": "https://drive.google.com/file/d/1fiPxM5f7PTlRgqZpBspKJv0WgXf5G_7n/view?usp=drivesdk",
+      "bytes": 259816,
+      "size_kb": 253.73,
+      "sha256": "80abb34b0d25d000c9a61e08e9ed97b48f447b2b403940bf513003cdebbac8cb"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO14_qin_shield_qa.jpg",
+      "file_name": "VO14_qin_shield_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1L6GqBbjSl8OR_C-egZnWBEnFNMkQjY6j",
+      "view_url": "https://drive.google.com/file/d/1L6GqBbjSl8OR_C-egZnWBEnFNMkQjY6j/view?usp=drivesdk",
+      "bytes": 327923,
+      "size_kb": 320.24,
+      "resolution": "1600x1060",
+      "jpeg_quality": 95,
+      "sha256": "9f4bc8df8dbe57bb902ef9718cb4613529c69db5a5ca24114d618b801a0b99f3"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "binary_magic_valid": true,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.4309, 0.0, -0.7234],
+    "bounds_max": [0.4309, 1.9013, 0.7234],
+    "dimensions_m": {
+      "width_x": 0.862,
+      "height_y": 1.901,
+      "depth_z": 1.447
+    },
+    "triangles": 1092,
+    "vertices": 3276,
+    "smooth_shared_vertices": 2968,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "smooth_crease_angle_deg": 38.0,
+    "pbr_materials": [
+      "Mat_PBR_Qin_Lamellar_Crimson",
+      "Mat_PBR_Qin_Tower_Shield",
+      "Mat_PBR_Qin_Steel_Bronze_Sword"
+    ],
+    "embedded_pbr_textures_count": 9,
+    "texture_spec": "3 materials x (Albedo 256px JPEG Q92 + Normal 192px PNG + MetallicRoughness 192px PNG)",
+    "scene_nodes": [
+      "enemy_qin_shieldbearer_root",
+      "Qin_Warrior_Lamellar_Body_PBR",
+      "Qin_Tower_Shield_IronWood_PBR",
+      "Qin_ShortSword_Fittings_PBR"
+    ],
+    "budget_compliance": {
+      "triangles_ok": true,
+      "draw_calls_ok": true,
+      "file_size_ok": true,
+      "qa_image_ok": true
+    }
+  },
+  "notes": "Pha 2 v2.0.0: Worker đa nhiệm vòng lặp AULAC_VO09 nâng cấp toàn diện VO14 (enemy_qin_shieldbearer.glb) từ bản flat-shaded Pha 1 sang chuẩn Stylized PBR Painterly Realism (AoE IV / Manor Lords): pháp tuyến mượt góc nếp chính xác <= 38.0° (2,968/3,276 đỉnh chia sẻ mượt), 3 vật liệu PBR với 9 bản đồ Albedo/Normal/ORM nhúng trực tiếp đúng bảng màu enemy_qin_iron_crimson (#2C303A, #5C2A35, #8E95A3), đại khiên chữ nhật uốn cong bọc nẹp sắt đinh tán có núm sắt-đồng trung tâm & ván gỗ thiết mộc ghép dọc mặt sau kèm quai da, giáp phiến sắt đen buộc dây đỏ thẫm Binh Mã Dũng với bả vai xếp tầng, búi tóc lệch Pianji cài trâm, đoản kiếm thép hai cạnh chắn tay đồng hình thoi đâm về +Z và vỏ kiếm bên hông. Đạt 1,092 tris (<=1200), 3 draw calls, 253.73 KB (<=0.6 MB), pivot chuẩn (0,0,0), 0 NaN/Inf, đã kiểm định trực quan 6 góc 1.5x-SSAA qua VO14_qin_shield_qa.jpg (JPEG Q95 1600x1060)."
+}

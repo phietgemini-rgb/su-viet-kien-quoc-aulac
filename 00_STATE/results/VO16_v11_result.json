@@ -1,0 +1,112 @@
+{
+  "schema_version": "11.0.0",
+  "phase": "phase_11_post_launch_v11",
+  "release_candidate": "post-launch-v11",
+  "release_tier": "rc-steam-1.1-v11",
+  "target_profile": "SteamDeck_OLED_90Hz",
+  "target_platforms": [
+    "SteamDeck_OLED_60FPS",
+    "SteamDeck_OLED_90Hz",
+    "Desktop_4K_Ready",
+    "Ultrawide_21_9_HDR"
+  ],
+  "task_id": "VO16",
+  "refine_task_id": "REFINE_VO16_v11",
+  "title": "Mô hình 3D Kỵ binh giáp sắt quân địch (enemy_qin_cavalry.glb) — Pha 11 Post-Launch v11.0.0",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo16_v11_9a7b",
+  "schedule_name": "AULAC_VO16",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T23:59:15Z",
+  "completed_at_vn": "2026-12-18T06:59:15+07:00",
+  "lock_file": {
+    "title": "REFINE_VO16_v11.lock.json",
+    "drive_file_id": "1v7g5QyXll0XUB1RK8wx5FLNmPtNtWu9H",
+    "url": "https://drive.google.com/file/d/1v7g5QyXll0XUB1RK8wx5FLNmPtNtWu9H/view?usp=drivesdk"
+  },
+  "previous_version_glb_id": "1nHRD8dse6Et-EdmVXXcUSgu4DxiCbhRD",
+  "deliverables": [
+    {
+      "name": "enemy_qin_cavalry.glb",
+      "folder": "02_ASSETS_3D/units_enemy",
+      "folder_id": "1jX0SnJSgQJTvTMYsOemsngJ6Leov96jj",
+      "drive_file_id": "1lCRQiSNJoaCrtc3cvSOosw_eKmo3Sare",
+      "url": "https://drive.google.com/file/d/1lCRQiSNJoaCrtc3cvSOosw_eKmo3Sare/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 515776,
+      "size_kb": 503.69,
+      "sha256": "a4ba573dbc613452c05c5db9e126a95ea4d979db96a49debf9f3eebbdd8ae867"
+    },
+    {
+      "name": "VO16_qin_cav_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1ABMiH4xjqnGK_KCy6bJ3R4bt-pmgLzcx",
+      "url": "https://drive.google.com/file/d/1ABMiH4xjqnGK_KCy6bJ3R4bt-pmgLzcx/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1210",
+      "format": "JPEG Q95",
+      "size_bytes": 382969,
+      "size_kb": 373.99,
+      "sha256": "d920de01640375b96b096e527b7ee53c9415716e5cd2444bf1bda40b9fc2034c"
+    }
+  ],
+  "technical_metrics": {
+    "triangles": 1031,
+    "triangle_budget": 1200,
+    "indexed_vertices": 1917,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "crease_angle_deg": 36.0,
+    "tangent_vec4_orthonormal": true,
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0,
+    "embedded_textures_total": 10,
+    "texture_tier": "v11_post_launch_hd_4x512_q95_6x256",
+    "emissive_factor": [0.32, 0.185, 0.105],
+    "scene_nodes_total": 22,
+    "socket_nodes_count": 18,
+    "sockets": [
+      "Socket_Lance_Tip",
+      "Socket_Lance_Impact",
+      "Socket_Rider_Helm",
+      "Socket_Rider_Chest",
+      "Socket_Rider_Hand_R",
+      "Socket_Horse_Head",
+      "Socket_Horse_Hoof_Dust",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground",
+      "Socket_Horse_ChestImpact",
+      "Socket_Formation_WedgeAnchor",
+      "Socket_Horse_TailTrail",
+      "Socket_Banner_Mount",
+      "Socket_Horse_RearHoof_L",
+      "Socket_Horse_RearHoof_R",
+      "Socket_Camera_KillCam",
+      "Socket_Armor_BackCloak"
+    ],
+    "steam_deck_oled_60fps_ready": true,
+    "steam_deck_oled_90hz_ready": true,
+    "desktop_4k_ready": true,
+    "ultrawide_21_9_hdr_ready": true,
+    "photo_mode_replay_scrub_ready": true,
+    "day_one_master_v10_ready": true,
+    "post_launch_v11_ready": true,
+    "rig_profile": "VO12_Mounted_Qin_Cavalry_v11_PostLaunch"
+  },
+  "qa_audit": {
+    "auditor": "qa_units_ui_audit_pack.py v10.0.0",
+    "auditor_drive_file_id": "1AW8mUo56qoyE5rnTb5JevIZhqLjp8PWH",
+    "flags": "--tasks VO16 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "[VO30 QA] Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1 | v7: 1/1 | v8: 1/1 | v9: 1/1 | v10: 1/1",
+    "visual_qa_verified": true
+  },
+  "v11_upgrades": [
+    "Mở rộng hệ điểm neo Socket_* từ 16 lên 18 socket (22 scene nodes) đồng bộ chuẩn VO12_v11 & VO14_v11: bổ sung Socket_Camera_KillCam [0.55, 1.95, 1.45] cho Photo Mode / Replay Scrub / KillCam và Socket_Armor_BackCloak [0.0, 1.78, -0.34] cho mô phỏng áo choàng 90Hz",
+    "Tinh chỉnh emissiveFactor lưỡi kích kỵ lên [0.32, 0.185, 0.105] tối ưu dải sáng Ultrawide 21:9 HDR & SteamDeck OLED 90Hz",
+    "Nhúng metadata 3 tầng (gltf.asset.extras + gltf.extras + nodes[0].extras) chuẩn schema_version 11.0.0 / phase_11_post_launch_v11 / rc-steam-1.1-v11 tương thích ngược toàn phần v2..v10",
+    "Cập nhật bảng kiểm định đa góc VO16_qin_cav_qa.jpg (1600x1210 JPEG Q95) chuẩn Pha 11 Post-Launch v11.0.0"
+  ]
+}

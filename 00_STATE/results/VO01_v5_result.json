@@ -1,0 +1,82 @@
+{
+  "schema_version": "5.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO01",
+  "lock_id": "REFINE_VO01_v5",
+  "phase": "phase_5_gold_master_v5",
+  "version": "5.0.0",
+  "worker_id": "vo30loop_v5_9b4e",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO30",
+  "completed_at_utc": "2026-12-17T17:18:30Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Tướng An Dương Vương (Hero) — Gold Master v5.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_hero_an_duong_vuong.glb",
+      "drive_file_id": "1Wf-boFpn-GzZA5D-6GUFIWZVHahWQKVo",
+      "view_url": "https://drive.google.com/file/d/1Wf-boFpn-GzZA5D-6GUFIWZVHahWQKVo/view?usp=drivesdk",
+      "bytes": 602104,
+      "size_kb": 587.99,
+      "sha256": "a4168a13e0bc6603b4c7f094de62e0a301e0ce0eca12e939656d05ea6b2f53b9"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO01_adv_qa_v5.jpg",
+      "drive_file_id": "15fWEGagLxpIRORUD1XbIiVG9QlYfScUb",
+      "view_url": "https://drive.google.com/file/d/15fWEGagLxpIRORUD1XbIiVG9QlYfScUb/view?usp=drivesdk",
+      "bytes": 358690,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "sha256": "6452bdb8822453c8e0544e53ff2dab5370864a1110614787a5587e1d49b5c9b9"
+    }
+  ],
+  "metrics": {
+    "triangles": 1186,
+    "vertices_indexed": 2089,
+    "draw_calls": 3,
+    "glb_size_kb": 587.99,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "4x 512x512 HD (3 Albedo + 1 Kim Quy Emissive) + 6x 256x256 Re-Normalized Normal/ORM",
+    "packed_textures_total": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.32, 0.23, 0.05],
+    "node_count": 13,
+    "core_nodes_vo12_compat": [
+      "Hero_AnDuongVuong",
+      "Body_ScaleArmor_Helmet",
+      "Cape_AuLac_Crimson",
+      "Weapon_NoThan_KimQuy"
+    ],
+    "socket_nodes": [
+      "Socket_NoThan_Muzzle",
+      "Socket_KimQuy_Trigger",
+      "Socket_Head_Helm",
+      "Socket_Cape_Clasp",
+      "Socket_Back_Quiver",
+      "Socket_Crown_Banner",
+      "Socket_Hero_Ground",
+      "Socket_Command_AuraRing",
+      "Socket_LeftHand_Grip"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-0.4708, 0.0, -0.5398],
+    "bounds_max": [0.4821, 2.185, 0.9591],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all)",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "visual_inspection": "PASS — 6 góc 2x-SSAA sắc nét, ánh kim emissive ấm trên Nỏ Thần Kim Quy, dải 10 bản đồ PBR 512px/256px rõ ràng không chồng chữ."
+  },
+  "v5_gold_master_upgrades": [
+    "Nâng độ phân giải 4 bản đồ chủ chốt (3 Albedo giáp đồng Đông Sơn/áo choàng gấm đỏ/Nỏ Thần + 1 Emissive Kim Quy) lên 512x512px chuẩn Stylized PBR Painterly Realism, tái chuẩn hóa 6 bản đồ Normal/ORM 256px trong tổng dung lượng gọn 587,99 KB (<= 600 KB).",
+    "Tái tính và xác minh trực chuẩn Gram-Schmidt TANGENT VEC4 (|T·N| < 1e-4), chuẩn hóa pháp tuyến, giữ pivot đáy tâm chính xác (0, 0, 0), 1.186 tam giác, 3 draw calls, 0 NaN/Inf.",
+    "Mở rộng 9 điểm neo chiến thuật Socket_* (bổ sung Socket_Command_AuraRing và Socket_LeftHand_Grip) kèm siêu dữ liệu Gold Master v5.0.0 đồng bộ VO12/VO22/VO26/VO27/VO28/VO29.",
+    "Đạt PASS 100% (2/2, 0 WARN, 0 FAIL, EXIT 0) qua bộ kiểm định VO30 v3.0.0 --strict-pbr --strict-v3 --require-all."
+  ]
+}

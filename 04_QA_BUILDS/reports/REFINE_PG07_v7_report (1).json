@@ -1,0 +1,87 @@
+{
+  "report_id": "REFINE_PG07_v7",
+  "task_id": "PG07",
+  "phase": "phase_2_stylized_pbr_v7",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg18_4c7a",
+  "owner_slot": "PG18",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG18",
+  "status": "completed_qa_verified",
+  "version": 7,
+  "qa_score": 100,
+  "completed_at_utc": "2026-12-17T19:56:50Z",
+  "asset_title": "Mô hình 3D Ruộng lúa & kho thóc Cổ Loa (L1–L3) — Stylized PBR Painterly Realism v7.0",
+  "lane": "ASSET_BUILDING",
+  "outputs": {
+    "glb": {
+      "filename": "bld_rice_farm_l1_l3_v7.glb",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_file_id": "1S9doXubI_PSbX_7dV-LAjgSv79Y74mML",
+      "view_url": "https://drive.google.com/file/d/1S9doXubI_PSbX_7dV-LAjgSv79Y74mML/view?usp=drivesdk",
+      "size_bytes": 840220,
+      "sha256": "8abf4869af2d6c8f2936897f6aa33513c2efd214a73f395649273b51a3348bf7"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG07_farm_v7_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1kiFcNkNpnjK3hstqmsYH6FQLUhKEUeJs",
+      "view_url": "https://drive.google.com/file/d/1kiFcNkNpnjK3hstqmsYH6FQLUhKEUeJs/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "size_bytes": 434414,
+      "sha256": "bc35972b17de95c86a5608ee6216eaf2a275b350bef95dad766fee724d559d22"
+    }
+  },
+  "metrics": {
+    "format": "glTF 2.0 binary (.glb)",
+    "coordinate_system": "+Y up / +Z forward, 1 unit = 1m",
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "triangles_total": 3139,
+    "triangles_budget": "400..3500",
+    "vertices_total": 5435,
+    "indices_type": "UINT16",
+    "materials_count": 4,
+    "draw_calls_per_level_max": 4,
+    "embedded_textures_count": 13,
+    "texture_resolution_px": 512,
+    "hierarchy": "bld_rice_farm_l1_l3_Root -> [Level_1, Level_2, Level_3]",
+    "levels": {
+      "Level_1": {
+        "tris": 548,
+        "verts": 984,
+        "draw_calls": 3,
+        "bbox_min": [-2.7, 0.0, -2.6],
+        "bbox_max": [2.7, 3.489, 2.62],
+        "dimensions_m": [5.4, 3.489, 5.22]
+      },
+      "Level_2": {
+        "tris": 1131,
+        "verts": 1955,
+        "draw_calls": 4,
+        "bbox_min": [-2.746, 0.0, -2.6],
+        "bbox_max": [2.7, 4.013, 2.62],
+        "dimensions_m": [5.446, 4.013, 5.22]
+      },
+      "Level_3": {
+        "tris": 1460,
+        "verts": 2496,
+        "draw_calls": 4,
+        "bbox_min": [-2.957, 0.0, -2.6],
+        "bbox_max": [2.7, 5.841, 2.62],
+        "dimensions_m": [5.657, 5.841, 5.22]
+      }
+    }
+  },
+  "v6_to_v7_upgrades": {
+    "baseline_v6_report_id": "1PPlL6Y9bxZ2Mqw9ssJpSDucjaJaLj-qu",
+    "baseline_v6_glb_id": "1S47n8Zwk3T6PNpOGqJ7FtwxEGVVYmQ_m",
+    "key_improvements": [
+      "Nâng cấp hình khối 3 cấp L1->L2->L3 sắc nét chuẩn Age of Empires IV / Manor Lords (3.139 tris trong trần 3.500, giảm 27,9% dung lượng GLB từ 1,11 MB xuống 820,5 KB nhờ nén thông minh bản đồ Albedo/Emissive trong khi giữ nguyên 13 bản đồ Stylized PBR 512x512).",
+      "Mở rộng kiến trúc Đại Kho Lương L3 hai tầng mái cong hình thuyền, cặp tượng Chim Lạc vươn cánh kèm đĩa mặt trời đồng Đông Sơn trên bờ nóc, cửa đồng chạm khắc kết hợp cờ đỏ sơn son thếp vàng, cầu gỗ bắc qua kênh thủy lợi, guồng nước 10 nan gỗ lim và 4 đèn lồng Emissive ấm cho chế độ Night Siege PG28.",
+      "Kiểm chứng trực quan 6 góc PG07_farm_v7_qa.jpg (1600x1080 JPEG Q95) xác nhận pivot tâm đáy min_y = 0.000m, không cắt đỉnh Chim Lạc và nhận diện rõ ràng từ góc nhìn chiến thuật RTS Top-Down."
+    ]
+  },
+  "qa_verdict": "PASS"
+}

@@ -1,0 +1,80 @@
+{
+  "job_id": "REFINE_PG30_v10",
+  "base_asset_id": "PG30",
+  "asset_name": "qa_buildings_env_audit_pack_v10.py",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG30",
+  "worker_id": "pg30_9a4c",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "status": "COMPLETED_PASS",
+  "qa_verdict": "PASS",
+  "qa_score": 100,
+  "started_at_utc": "2026-12-17T23:06:57Z",
+  "completed_at_utc": "2026-12-17T23:10:05Z",
+  "baseline_v9": {
+    "report_id": "1v1LzUrxAiZ-yd45GmChIOGoyMYo8hc8v",
+    "script_id": "1vixUHHDOcT75rI0lVrKICSoyPijWViY1",
+    "hard_gates": "G1..G12",
+    "self_tests": "12/12"
+  },
+  "deliverables": {
+    "script": {
+      "file_name": "qa_buildings_env_audit_pack_v10.py",
+      "drive_file_id": "1CUP_XyMXXhbgrA-72Hhv2V-cX8NCg5Dj",
+      "view_url": "https://drive.google.com/file/d/1CUP_XyMXXhbgrA-72Hhv2V-cX8NCg5Dj/view?usp=drivesdk",
+      "size_bytes": 48196,
+      "line_count": 1114,
+      "sha256": "43e45c5582c1091bc10bdafc8876ea923abbe2ad9f29db146eb08bcbe501f728",
+      "py_compile_ok": true
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG30_audit_v10_qa.jpg",
+      "drive_file_id": "1dgnPr474MYow1sXWWxpqvS3a9Spu1xh-",
+      "view_url": "https://drive.google.com/file/d/1dgnPr474MYow1sXWWxpqvS3a9Spu1xh-/view?usp=drivesdk",
+      "size_bytes": 572135,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "sha256": "570515f0b8c32e1d34f7d8338171f881318e2e3f3f9382fa95d4c79d8e283019"
+    },
+    "lock_file_id": "1tRT5_XuwNK2A7r1iVsXMbaAEKkG-D2cg"
+  },
+  "v10_upgrades": [
+    "Multi-version resolver extended to v12 -> v11 -> v10 -> ... -> v1 with PROJECT_CONFIG v2.1 temp-artifact guard (.tmp/.bak/.lock/_tmp) and multi-extension support (.glb/.json/.py)",
+    "Full 3-category ASSET_STYLE_CONTRACT v2.0 budget enforcement (buildings, environment, units_and_heroes) with tris_min floor and tris_max ceiling",
+    "Hard Gate G13 (Creased Bevel Dihedral <= 38 deg & Anti-Paper-Craft Shading): computes welded-edge dihedral angles and degenerate triangle ratio, rejecting un-beveled 90-degree flat paper-craft cubes",
+    "Hard Gate G14 (Painterly Albedo Dynamic Range & Palette Richness): validates baseColorTexture luminance and saturation variance, rejecting flat monochrome fills",
+    "Dedicated JSON/Spec UTF-8 & Placeholder Auditor (J1..J4: 0 BOM, 0 U+FFFD, valid schema, 0 NaN/Inf, 0 TODO/TBD/...) for PG01..PG29 JSON specs",
+    "Deterministic self-test suite expanded from 12/12 to 16/16 GLB + JSON unit fixtures",
+    "Live production asset benchmark integration (--live-glb / --live-json) rendered on 1600x1080 JPEG Q95 executive QA dashboard"
+  ],
+  "verification": {
+    "hard_gates_glb": "G1..G14",
+    "hard_gates_json": "J1..J4",
+    "self_tests_passed": "16/16",
+    "golden_benchmark_score": 100.0,
+    "golden_benchmark_gates": "14/14",
+    "live_glb_benchmark": {
+      "file_name": "bld_palace_l1_l3_v9.glb",
+      "gates_passed": "14/14",
+      "score": 100.0,
+      "triangles": 3156,
+      "draw_calls": 3,
+      "welded_edges_checked": 1954,
+      "p95_welded_dihedral_deg": 11.33,
+      "welded_over_38_pct": 0.0,
+      "degen_tri_pct": 0.0,
+      "albedo_luma_mean": 0.4642,
+      "albedo_luma_std": 0.1599,
+      "albedo_sat_std": 0.258
+    },
+    "live_json_benchmark": {
+      "file_name": "waves_campaign_aulac_v8.json",
+      "gates_passed": "4/4",
+      "score": 100.0,
+      "size_bytes": 200277
+    },
+    "resolver_all_ok": true
+  }
+}

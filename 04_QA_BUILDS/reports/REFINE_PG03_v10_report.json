@@ -1,0 +1,76 @@
+{
+  "report_id": "REFINE_PG03_v10",
+  "base_task_id": "PG03",
+  "title": "Dữ liệu 6 wave chiến dịch & 8 tuyến hành quân 3D (Waves Campaign Spec v10.0)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG19",
+  "worker_id": "pg19_7a4c",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASSED",
+  "qa_score": 100.0,
+  "hard_gates_passed": "14/14 (S01..S14)",
+  "schema_version": "10.0.0",
+  "completed_at_utc": "2026-12-18T00:04:00Z",
+  "baseline_refs": {
+    "v9_spec_file_id": "1h2fa_09VdyMKbNkdKFAFpcZ4qNekVlJ2",
+    "v9_report_file_id": "1DjCnrg93eQ2KIrDN7U-xnlval_C_tjml",
+    "active_lock_file_id": "1nMNCPe65hbZvGO3n-_jkcqZskdK_Mj10"
+  },
+  "deliverables": {
+    "waves_campaign_spec_v10": {
+      "filename": "waves_campaign_aulac_v10.json",
+      "drive_file_id": "1jXH6OTW0Ssr9xNA3IiqPc89_Rl2mVcMe",
+      "drive_url": "https://drive.google.com/file/d/1jXH6OTW0Ssr9xNA3IiqPc89_Rl2mVcMe/view?usp=drivesdk",
+      "size_bytes": 245511,
+      "sha256": "a4c92e2dca5054ddad80138a2220124d84a30b569cb9d979f407cbc697a912c8"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG03_waves_campaign_v10_qa.jpg",
+      "drive_file_id": "1-5Ii5vr4L_IQ43TBU-TKhHK77K4YCA9f",
+      "drive_url": "https://drive.google.com/file/d/1-5Ii5vr4L_IQ43TBU-TKhHK77K4YCA9f/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG_Q95",
+      "size_bytes": 347775,
+      "sha256": "0ae91029131d9be7418fcbf5c62559ad669842f3500d246b609a0faa82f062a5"
+    }
+  },
+  "metrics": {
+    "v9_keys_preserved": 42,
+    "v10_total_top_keys": 45,
+    "wave_count": 6,
+    "route_count_3d": 8,
+    "total_combatants": 340,
+    "peak_concurrent_units_max": 92,
+    "webgl2_draw_calls_max": 90,
+    "webgl2_draw_call_hard_cap": 140,
+    "max_vfx_particle_cap": 467,
+    "live_v10_reports_synced": 34,
+    "pg_v10_synced_count": 27,
+    "vo_v10_synced_count": 7,
+    "route_max_turn_deg": 130.09,
+    "route_max_grade_pct": 6.48,
+    "route_avg_sightline_pct": 73.6
+  },
+  "v10_upgrades": [
+    "Bổ sung khối v10_pbr_emissive_and_drawcall_budget cho cả 6 wave: ánh xạ trực tiếp tín hiệu Emissive G12 (đuốc trinh sát, đèn bến Hoàng Giang PG09 v10, lửa lò rèn PG08 v10, hào quang Điện Hoàng Đế PG05 v10), cường độ bloom (0.42–0.85), khoảng cách chuyển LOD G13 [22, 58, 125 m] và ngân sách WebGL2 Draw Calls tối đa 90/140 DC.",
+    "Bổ sung khối v10_ai_director_pacing_and_anti_stall_rules cho 6 wave: phân nhịp 3 giai đoạn (mở màn, cao trào, tàn cuộc), ngưỡng cứu trợ chống kẹt 24–30s và telemetry cân bằng động theo HP thành Cổ Loa (>=80%, 50–79%, <50%).",
+    "Bổ sung khối v10_navmesh_clearance_and_sightline_audit tính toán thực từ tọa độ 3D trên 8 tuyến hành quân: góc cua cực đại (59°–130.09°), độ dốc tối đa (6.48%), hành lang Navmesh (7.2–11.5m), bán kính quay xe công thành và độ phủ tầm nhìn xạ thủ trung bình 73.6% đồng bộ tường thành G13 (PG15–PG17 v10).",
+    "Đồng bộ v10_live_campaign_asset_sync với 34 báo cáo v10 live trực tiếp từ Drive (27 PG v10 + 7 VO v10), giữ nguyên tương thích ngược 100% 42 khóa cấp cao của v9."
+  ],
+  "qa_checks": {
+    "S01_SCHEMA_V10_HEADER": "PASS",
+    "S02_BACKWARD_COMPAT_42_KEYS": "PASS",
+    "S03_WAVE_COUNT_6": "PASS",
+    "S04_ROUTE_COUNT_8_3D": "PASS",
+    "S05_COMBATANTS_TOTAL_340": "PASS",
+    "S06_MONOTONIC_3D_WAYPOINTS": "PASS",
+    "S07_ZERO_NAN_INF": "PASS",
+    "S08_ZERO_PLACEHOLDERS": "PASS",
+    "S09_UTF8_CLEAN": "PASS",
+    "S10_WEBGL2_DC_AND_FPS_CAP": "PASS",
+    "S11_WAVE_PBR_EMISSIVE_G12_SYNC": "PASS",
+    "S12_ROUTE_NAVMESH_G13_AUDIT": "PASS",
+    "S13_LIVE_DRIVE_V10_SYNC": "PASS",
+    "S14_CONTACT_SHEET_1600X1080_Q95": "PASS"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "job_id": "REFINE_PG30_v12",
+  "task_id": "PG30",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG30",
+  "worker_id": "pg30_c82f",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100,
+  "version": "12.0.0",
+  "supersedes_version": "11.0.0",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "started_at_utc": "2026-12-18T02:00:00Z",
+  "completed_at_utc": "2026-12-18T02:03:00Z",
+  "lock_file_id": "11deEwi6AlGISRKSLuu_AuCj6pzuyrcUx",
+  "deliverables": {
+    "audit_script": {
+      "filename": "qa_buildings_env_audit_pack_v12.py",
+      "drive_file_id": "18pHr0eDYYc-kv2lw23Zm3kzgPjVLKsz2",
+      "view_url": "https://drive.google.com/file/d/18pHr0eDYYc-kv2lw23Zm3kzgPjVLKsz2/view?usp=drivesdk",
+      "folder_id": "1v_AIDtexnY-Vej-ryKzjgV15-RIr5oZP",
+      "bytes": 58555,
+      "lines": 1324,
+      "sha256": "d3a2b404d0d7feb4d33090c08b06e3e57244a88728c652d239d1081b4eaf6222"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v12_qa.jpg",
+      "drive_file_id": "1JWlUrnwtbXxphyRqq_qBxWE17B7wkhGk",
+      "view_url": "https://drive.google.com/file/d/1JWlUrnwtbXxphyRqq_qBxWE17B7wkhGk/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "format": "JPEG Q95",
+      "bytes": 626442,
+      "sha256": "6d6ba2a1097157d17452fbd8a6849191304e7abc3ec7015467c6833d7d1087f3",
+      "visually_inspected": true
+    }
+  },
+  "v12_upgrades": [
+    "Expanded Triad Hard-Gate Audit Pack from 24 to 28 Hard Gates (18 GLB G1..G18 + 5 JSON J1..J5 + 5 JPG I1..I5)",
+    "G17_NORMAL_LATTICE_DEV: enforces lossless PNG normal map unit-length lattice quantization max_dev <= 0.015 & negZ <= 0.1%",
+    "G18_ZERO_DEGEN_UNIQUE_NODES: enforces 0.00% degenerate triangles and 0 duplicate glTF scene-graph node names",
+    "J5_UNIQUE_KEYS_SEMVER: custom object_pairs_hook duplicate JSON key detector & schema_version SemVer validation",
+    "I5_ASPECT_RATIO_GUARD: contact-sheet aspect-ratio guard (0.50 <= width/height <= 2.50)",
+    "Multi-version resolver extended to v18 -> v1 with temp-artifact guard (.tmp/.bak/.lock/.wip)",
+    "Deterministic self-test suite expanded from 20/20 to 24/24 GLB + JSON + JPG fixtures (24/24 PASS)"
+  ],
+  "live_triad_benchmark": {
+    "live_glb": {
+      "filename": "vfx_projectiles_traps_v12.glb",
+      "drive_file_id": "1yvUw7gfQy7QyOs5rCg8WSfeDrGytT8XO",
+      "gates_passed": "18/18",
+      "score": 100.0,
+      "triangles": 1500,
+      "draw_calls": 3,
+      "normal_map_max_dev": 0.001429,
+      "degen_tri_pct": 0.0,
+      "duplicate_node_count": 0
+    },
+    "live_json": {
+      "filename": "buildings_catalog_v11.json",
+      "drive_file_id": "1DfQg9dUwkPCDNxVaBHM0WAHk2DzvYyhz",
+      "gates_passed": "5/5",
+      "score": 100.0,
+      "bytes": 386250
+    },
+    "self_jpg": {
+      "filename": "PG30_audit_v12_qa.jpg",
+      "gates_passed": "5/5",
+      "score": 100.0,
+      "dimensions": "1600x1200",
+      "bytes": 626442
+    }
+  }
+}

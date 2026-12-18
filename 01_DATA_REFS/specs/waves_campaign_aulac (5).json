@@ -1,0 +1,4925 @@
+{
+  "schema_version": "5.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "chapter_id": "CH01_AULAC_COLOA",
+  "task_id": "PG03",
+  "title": "Kịch bản 6 đợt quân Tần/Triệu Đà & lộ trình sông/bộ qua 3 vòng thành xoắn ốc Cổ Loa",
+  "genre_model": "Thronefall-inspired Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords) Tactical City Builder & Day/Night Siege Defense",
+  "language_support": [
+    "vi",
+    "en"
+  ],
+  "cross_spec_alignment": {
+    "lore_and_balance_ref": "01_DATA_REFS/specs/aulac_lore_balance.json",
+    "buildings_catalog_ref": "01_DATA_REFS/specs/buildings_catalog.json",
+    "terrain_layout_ref": "02_ASSETS_3D/environment/env_coloa_terrain_layout.json",
+    "tactical_minimap_ref": "03_SOURCE_CODE/ui/code_minimap_tactical.js",
+    "style_contract_ref": "01_DATA_REFS/architecture/ASSET_STYLE_CONTRACT.json",
+    "project_config_ref": "00_STATE/PROJECT_CONFIG.json",
+    "lighting_presets_ref": "02_ASSETS_3D/environment/env_sky_lighting_presets.json",
+    "vfx_projectiles_ref": {
+      "task_id": "PG29",
+      "path": "02_ASSETS_3D/vfx/vfx_projectiles_traps_v5.glb",
+      "drive_file_id": "1Sr5Z71jkIxohyLu-Zb9PIrTMnASmuGRr",
+      "view_url": "https://drive.google.com/file/d/1Sr5Z71jkIxohyLu-Zb9PIrTMnASmuGRr/view?usp=drivesdk",
+      "version": "5.0.0",
+      "size_bytes": 675428,
+      "size_mb": 0.6441,
+      "delta_vs_v4_pct": -27.99,
+      "sha256": "f2ea673f90afa34dda787977674297a363ddac4fb163db42d974ab42139c0cf9",
+      "triangles": 1398,
+      "vertices": 1846,
+      "draw_calls": 3,
+      "normal_texture_scale": 1.12,
+      "renormalized_normal_max_dev": 0.004485,
+      "emissive_factors": {
+        "mat_divine_volley_pbr_v5": [
+          1.0,
+          0.88,
+          0.4
+        ],
+        "mat_water_drum_wave_pbr_v5": [
+          0.94,
+          0.92,
+          0.78
+        ]
+      },
+      "nodes": [
+        "Bolt_Bronze_3Wing",
+        "Volley_Divine_Crossbow_5",
+        "Wave_Water_Bronze_Drum"
+      ],
+      "qa_sheet_url": "https://drive.google.com/file/d/1lQrrs_TJY1-_3CoHhADOQSwYp__I5wT7/view?usp=drivesdk"
+    },
+    "bridge_moat_ref": "02_ASSETS_3D/buildings/bld_bridge_wooden_stone.glb",
+    "terrain_heightmap_ref": "02_ASSETS_3D/environment/env_coloa_heightmap.glb",
+    "synced_phase2_version": "2.0.0",
+    "drive_file_refs_v3": {
+      "ASSET_STYLE_CONTRACT_v2": "1ItsgsnG9c-Mv2Kp2UE5u4rdSviwPExv5",
+      "PROJECT_CONFIG_v2_1": "1HsWTxa2KuNdnmZ3McdSeUIZBLqlAfJJL",
+      "buildings_catalog_v2": "1TBEu5DHfOMF6p-2wS3qY2EdSajA7QA11",
+      "enemy_formation_ai_specs_v3": "1lKPTJh6aXpnlJu4Xb1g7F5b_gTXM96lD",
+      "vfx_projectiles_traps_v3": "1H0bnua2_i4x7uXGSg2LswZ6RDwZnA6he"
+    },
+    "shrine_bronze_drum_hero_ref": {
+      "task_id": "PG19",
+      "path": "02_ASSETS_3D/buildings/bld_shrine_bronze_drum.glb",
+      "drive_file_id": "12zr794JEkBiXuzN7pLHxeTjUM6lovILj",
+      "view_url": "https://drive.google.com/file/d/12zr794JEkBiXuzN7pLHxeTjUM6lovILj/view?usp=drivesdk",
+      "version": "5.0.0",
+      "size_bytes": 418656,
+      "size_mb": 0.3993,
+      "triangles": 3400,
+      "vertices": 5006,
+      "draw_calls": 4,
+      "material_name": "Mat_Aulac_ShrineBronzeDrum_PBR_Atlas_v5",
+      "morale_aura_radius_m": 42.0,
+      "qa_score": 100
+    },
+    "qa_audit_pack_v5_ref": {
+      "task_id": "PG30",
+      "path": "04_QA_BUILDS/qa_buildings_env_audit_pack_v5.py",
+      "drive_file_id": "1rI1K5vfNMvpEv3DJmB8LuHfuZfSbv-7V",
+      "view_url": "https://drive.google.com/file/d/1rI1K5vfNMvpEv3DJmB8LuHfuZfSbv-7V/view?usp=drivesdk",
+      "version": "5.0.0",
+      "self_test_passed": "5/5"
+    }
+  },
+  "generated_at_utc": "2026-12-17T03:43:50Z",
+  "coordinate_contract": {
+    "unit": "meter",
+    "unit_scale": 1.0,
+    "gltf_up_axis": "+Y",
+    "gltf_forward_axis": "+Z",
+    "compass_mapping": {
+      "NORTH": "-Z",
+      "SOUTH_HOANG_GIANG": "+Z",
+      "EAST": "+X",
+      "WEST": "-X"
+    },
+    "map_size_m": [
+      240.0,
+      240.0
+    ],
+    "world_bounds_min": [
+      -120.0,
+      -2.0,
+      -120.0
+    ],
+    "world_bounds_max": [
+      120.0,
+      18.0,
+      120.0
+    ],
+    "palace_core_anchor": [
+      0.0,
+      2.4,
+      0.0
+    ]
+  },
+  "campaign_loop_rules": {
+    "starting_resources": {
+      "rice": 120,
+      "bronze": 45,
+      "wood": 110,
+      "population_used": 4,
+      "population_cap": 12,
+      "max_global_population_cap": 80
+    },
+    "day_phase_mechanics": {
+      "allow_building_and_upgrades": true,
+      "show_next_wave_direction_banners": true,
+      "show_minimap_spiral_path_preview": true,
+      "manual_early_night_call_bonus_rice_per_10s": 5
+    },
+    "night_phase_mechanics": {
+      "lock_economy_construction": true,
+      "active_heroes": [
+        "char_hero_an_duong_vuong",
+        "char_hero_cao_lo"
+      ],
+      "active_skills": {
+        "Q": {
+          "skill_id": "skill_divine_crossbow_q",
+          "name_vi": "Nỏ Thần Linh Quang Kim Quy",
+          "cooldown_sec": 22.0,
+          "fan_bolts_count": 15,
+          "pierce_targets": 5,
+          "damage_per_bolt": 95
+        },
+        "E": {
+          "skill_id": "skill_bronze_drum_e",
+          "name_vi": "Hào Khí Trống Đồng Ngọc Lũ",
+          "cooldown_sec": 30.0,
+          "radius_m": 28.0,
+          "duration_sec": 10.0,
+          "attack_speed_bonus_pct": 35,
+          "move_speed_bonus_pct": 25
+        }
+      },
+      "post_wave_recovery": {
+        "auto_rebuild_destroyed_buildings_at_50pct_hp": true,
+        "destroyed_palace_triggers_defeat": true,
+        "surviving_economic_buildings_harvest_at_dawn": true
+      }
+    },
+    "difficulty_modes": {
+      "story_chronicle": {
+        "enemy_hp_mult": 0.8,
+        "enemy_damage_mult": 0.8,
+        "reward_mult": 1.15,
+        "boss_tier": 1
+      },
+      "standard_thronefall": {
+        "enemy_hp_mult": 1.0,
+        "enemy_damage_mult": 1.0,
+        "reward_mult": 1.0,
+        "boss_tier": 2
+      },
+      "legend_kim_quy": {
+        "enemy_hp_mult": 1.3,
+        "enemy_damage_mult": 1.25,
+        "reward_mult": 1.0,
+        "boss_tier": 3
+      }
+    }
+  },
+  "spiral_rings_topology": {
+    "historical_basis": "Thành Cổ Loa (Loa Thành) gồm 3 vòng thành đất nện xoắn ốc kết nối hào nước tự nhiên với sông Hoàng Giang và hồ nội thủy Đầm Cả (PG01: RING_OUTER r=105m, RING_MIDDLE r=68m, RING_INNER r=32m trên bản đồ 240x240m).",
+    "rings": [
+      {
+        "ring_id": "RING_OUTER",
+        "name_vi": "Thành Ngoại (Chu vi lịch sử 8.000m -> bán kính bản đồ 105.0m)",
+        "gameplay_map_radius_m": 105.0,
+        "ground_elevation_m": 0.8,
+        "wall_crest_elevation_m": 4.5,
+        "moat_outer_radius_m": 112.0,
+        "moat_inner_radius_m": 104.0,
+        "chokepoints": [
+          {
+            "node_id": "GATE_OUTER_NORTH",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              0.0,
+              0.8,
+              -102.0
+            ],
+            "sector": "NORTH"
+          },
+          {
+            "node_id": "GATE_OUTER_EAST",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              102.0,
+              0.8,
+              -14.0
+            ],
+            "sector": "EAST"
+          },
+          {
+            "node_id": "GATE_OUTER_WEST",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              -102.0,
+              0.8,
+              12.0
+            ],
+            "sector": "WEST"
+          },
+          {
+            "node_id": "DOCK_HOANG_GIANG",
+            "building_ref": "bld_river_dock_l1_l3",
+            "pos": [
+              18.0,
+              0.2,
+              96.0
+            ],
+            "sector": "RIVER_HOANG_GIANG"
+          },
+          {
+            "node_id": "SLUICE_HOANG_GIANG",
+            "building_ref": "bld_dyke_sluice",
+            "pos": [
+              50.0,
+              0.2,
+              94.0
+            ],
+            "sector": "RIVER_HOANG_GIANG"
+          }
+        ]
+      },
+      {
+        "ring_id": "RING_MIDDLE",
+        "name_vi": "Thành Trung & Thủy môn Đầm Cả (Chu vi lịch sử 6.500m -> bán kính bản đồ 68.0m)",
+        "gameplay_map_radius_m": 68.0,
+        "ground_elevation_m": 1.4,
+        "wall_crest_elevation_m": 6.0,
+        "moat_outer_radius_m": 78.0,
+        "moat_inner_radius_m": 70.0,
+        "chokepoints": [
+          {
+            "node_id": "GATE_MIDDLE_EAST_WATERGATE",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              68.0,
+              1.4,
+              -8.0
+            ],
+            "sector": "EAST"
+          },
+          {
+            "node_id": "GATE_MIDDLE_NORTHWEST",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              -64.0,
+              1.4,
+              -22.0
+            ],
+            "sector": "NORTH"
+          },
+          {
+            "node_id": "GATE_MIDDLE_SOUTHWEST",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              -63.0,
+              1.4,
+              25.0
+            ],
+            "sector": "WEST"
+          },
+          {
+            "node_id": "GATE_MIDDLE_SOUTH",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              16.0,
+              1.4,
+              66.0
+            ],
+            "sector": "RIVER_HOANG_GIANG"
+          },
+          {
+            "node_id": "BASIN_DAM_CA_LAGOON",
+            "building_ref": "unit_aulac_warboat",
+            "pos": [
+              34.0,
+              0.5,
+              56.0
+            ],
+            "sector": "RIVER_HOANG_GIANG"
+          }
+        ]
+      },
+      {
+        "ring_id": "RING_INNER",
+        "name_vi": "Thành Nội — Ngự triều di quy & 18 ụ hỏa hồi (Chu vi lịch sử 1.650m -> bán kính bản đồ 32.0m)",
+        "gameplay_map_radius_m": 32.0,
+        "ground_elevation_m": 2.4,
+        "wall_crest_elevation_m": 7.4,
+        "moat_outer_radius_m": 40.0,
+        "moat_inner_radius_m": 33.0,
+        "chokepoints": [
+          {
+            "node_id": "GATE_INNER_SOUTH",
+            "building_ref": "bld_gatehouse_l1_l3",
+            "pos": [
+              8.0,
+              2.1,
+              32.0
+            ],
+            "sector": "SOUTH"
+          },
+          {
+            "node_id": "BASTION_INNER_NORTHWEST",
+            "building_ref": "bld_wall_straight_corner",
+            "pos": [
+              -23.0,
+              2.2,
+              -23.0
+            ],
+            "sector": "WEST"
+          },
+          {
+            "node_id": "CITADEL_PALACE_CORE",
+            "building_ref": "bld_palace_l1_l3",
+            "pos": [
+              0.0,
+              2.4,
+              0.0
+            ],
+            "sector": "CORE"
+          }
+        ]
+      }
+    ],
+    "v2_chokepoint_asset_bindings": {
+      "moat_bridges": {
+        "asset": "02_ASSETS_3D/buildings/bld_bridge_wooden_stone.glb",
+        "dimensions_m": [
+          14.0,
+          6.0
+        ],
+        "pivot": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "style_note": "Cầu gỗ & cầu đá nối 3 vòng thành xoắn ốc với trụ cột chạm đầu chim Lạc (PG18 v2.0)."
+      },
+      "gatehouses": {
+        "asset": "02_ASSETS_3D/buildings/bld_gatehouse_l1_l3.glb",
+        "tiers": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ]
+      },
+      "crossbow_towers": {
+        "asset": "02_ASSETS_3D/buildings/bld_crossbow_tower_l1_l3.glb",
+        "tiers": [
+          "Level_1",
+          "Level_2",
+          "Level_3",
+          "turret"
+        ]
+      },
+      "river_sluice_dyke": {
+        "asset": "02_ASSETS_3D/buildings/bld_dyke_sluice.glb",
+        "tiers": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ]
+      }
+    }
+  },
+  "spawn_points": [
+    {
+      "spawn_id": "SPAWN_NORTH_MAIN",
+      "name_vi": "Đồi Bắc Trấn Vũ (Chính đạo phương Bắc)",
+      "direction": "NORTH",
+      "domain": "land",
+      "pos": [
+        0.0,
+        0.6,
+        -118.0
+      ],
+      "heading_deg": 180.0,
+      "warning_banner_pos": [
+        0.0,
+        3.2,
+        -110.0
+      ],
+      "minimap_uv": [
+        0.5,
+        0.0083
+      ],
+      "terrain_note": "Bãi bằng đất nện dẫn thẳng tới Cầu Hào Ngoại Bắc và Cửa Bắc Thành Ngoại (r=102m)."
+    },
+    {
+      "spawn_id": "SPAWN_NORTH_FLANK_NW",
+      "name_vi": "Gò Tây Bắc Tiên Du (Cánh bọc sườn Bắc)",
+      "direction": "NORTH",
+      "domain": "land",
+      "pos": [
+        -46.0,
+        0.7,
+        -116.0
+      ],
+      "heading_deg": 155.0,
+      "warning_banner_pos": [
+        -38.0,
+        3.2,
+        -108.0
+      ],
+      "minimap_uv": [
+        0.3083,
+        0.0167
+      ],
+      "terrain_note": "Đường mòn ven lũy tre Tây Bắc ép vào sườn Cửa Bắc Cổ Loa."
+    },
+    {
+      "spawn_id": "SPAWN_EAST_MAIN",
+      "name_vi": "Lộ Đông Gia Lâm (Chính đạo phương Đông)",
+      "direction": "EAST",
+      "domain": "land",
+      "pos": [
+        118.0,
+        0.6,
+        -14.0
+      ],
+      "heading_deg": 270.0,
+      "warning_banner_pos": [
+        110.0,
+        3.2,
+        -14.0
+      ],
+      "minimap_uv": [
+        0.9917,
+        0.4417
+      ],
+      "terrain_note": "Trục đường bộ rộng cho Thiết kỵ và Xe công thành tiến đánh Cửa Đông Thành Ngoại."
+    },
+    {
+      "spawn_id": "SPAWN_EAST_FLANK_NE",
+      "name_vi": "Bãi Đông Bắc Cầu Vực (Sườn Đông Bắc)",
+      "direction": "EAST",
+      "domain": "land",
+      "pos": [
+        114.0,
+        0.6,
+        -58.0
+      ],
+      "heading_deg": 240.0,
+      "warning_banner_pos": [
+        106.0,
+        3.2,
+        -50.0
+      ],
+      "minimap_uv": [
+        0.975,
+        0.2583
+      ],
+      "terrain_note": "Hướng phụ trợ hợp điểm trước Cầu Hào Ngoại Đông gần khu vực kho mũi tên Cầu Vực."
+    },
+    {
+      "spawn_id": "SPAWN_WEST_MAIN",
+      "name_vi": "Đồi Tây Phong Khê (Chính đạo phương Tây)",
+      "direction": "WEST",
+      "domain": "land",
+      "pos": [
+        -118.0,
+        0.6,
+        12.0
+      ],
+      "heading_deg": 90.0,
+      "warning_banner_pos": [
+        -110.0,
+        3.2,
+        12.0
+      ],
+      "minimap_uv": [
+        0.0083,
+        0.55
+      ],
+      "terrain_note": "Sườn đồi thoai thoải phía Tây thuận lợi đẩy Tháp công thành gỗ 3 tầng và Xe đục cổng."
+    },
+    {
+      "spawn_id": "SPAWN_WEST_FLANK_SW",
+      "name_vi": "Bãi Bồi Tây Nam Ven Sông (Sườn Tây Nam)",
+      "direction": "WEST",
+      "domain": "land",
+      "pos": [
+        -114.0,
+        0.4,
+        56.0
+      ],
+      "heading_deg": 65.0,
+      "warning_banner_pos": [
+        -105.0,
+        3.0,
+        48.0
+      ],
+      "minimap_uv": [
+        0.025,
+        0.7333
+      ],
+      "terrain_note": "Cánh quân bộ đi dọc bãi bồi tả ngạn sông Hoàng Giang đánh thốc lên Cửa Tây."
+    },
+    {
+      "spawn_id": "SPAWN_RIVER_HOANG_GIANG_EAST",
+      "name_vi": "Thượng nguồn Đông Nam Sông Hoàng Giang",
+      "direction": "RIVER_HOANG_GIANG",
+      "domain": "water",
+      "pos": [
+        114.0,
+        0.0,
+        108.0
+      ],
+      "heading_deg": 285.0,
+      "warning_banner_pos": [
+        88.0,
+        2.8,
+        100.0
+      ],
+      "minimap_uv": [
+        0.975,
+        0.95
+      ],
+      "terrain_note": "Luồng nước sâu dẫn thẳng tới Đê trị thủy & Cống hào nước thông vào Đầm Cả."
+    },
+    {
+      "spawn_id": "SPAWN_RIVER_HOANG_GIANG_WEST",
+      "name_vi": "Khúc uốn Nam Sông Hoàng Giang",
+      "direction": "RIVER_HOANG_GIANG",
+      "domain": "water",
+      "pos": [
+        -48.0,
+        0.0,
+        115.0
+      ],
+      "heading_deg": 68.0,
+      "warning_banner_pos": [
+        -20.0,
+        2.8,
+        104.0
+      ],
+      "minimap_uv": [
+        0.3,
+        0.9792
+      ],
+      "terrain_note": "Luồng sông chính phía Nam đưa thuyền đổ bộ áp sát Bến thuyền sông Hoàng Giang."
+    }
+  ],
+  "routes": [
+    {
+      "route_id": "ROUTE_NORTH_SPIRAL_EAST",
+      "name_vi": "Lộ trình Bắc Đạo xoắn ốc Đông Bắc -> Cửa Bắc Thành Ngoại -> Thủy môn Đông Thành Trung -> Cửa Nam Thành Nội",
+      "name_en": "Northern Main Spiral Route via Outer North & Middle East Gates",
+      "primary_direction": "NORTH",
+      "domain": "land",
+      "total_length_m": 283.04,
+      "waypoint_count": 11,
+      "description": "Quân địch từ Đồi Bắc vượt Cầu Hào Ngoại Bắc, qua Cửa Bắc Thành Ngoại (r=102m), bị lũy đất xoắn ốc ép rẽ dọc hành lang tử địa Đông Bắc (r=84m) xuống Cửa Đông Thành Trung (r=68m), rồi men bờ Bắc Đầm Cả vào Cửa Nam Thành Nội (r=32m) tiến đánh Điện An Dương Vương.",
+      "waypoints": [
+        {
+          "step": 1,
+          "wp_id": "ROUTE_NORTH_SPIRAL_EAST_WP01",
+          "pos": [
+            0.0,
+            0.6,
+            -118.0
+          ],
+          "minimap_uv": [
+            0.5,
+            0.0083
+          ],
+          "ring_zone": "OUTSIDE_MOAT",
+          "action": "advance",
+          "segment_length_m": 0.0,
+          "cumulative_distance_m": 0.0,
+          "tactical_note": "Tập kết tiền quân phương Bắc"
+        },
+        {
+          "step": 2,
+          "wp_id": "ROUTE_NORTH_SPIRAL_EAST_WP02",
+          "pos": [
+            0.0,
+            0.9,
+            -108.0
+          ],
+          "minimap_uv": [
+            0.5,
+            0.05
+          ],
+          "ring_zone": "OUTER_MOAT_BRIDGE",
+          "action": "cross_bridge",
+          "segment_length_m": 10.0,
+          "cumulative_distance_m": 10.0,
+          "target_structure": "bld_bridge_wooden_stone",
+          "tactical_note": "Vượt Cầu Hào Ngoại Bắc (dài 14m rộng 6m)"
+        },
+        {
+          "step": 3,
+          "wp_id": "ROUTE_NORTH_SPIRAL_EAST_WP03",
+          "pos": [
+            0.0,
+            0.8,
+            -102.0
+          ],
+          "minimap_uv": [
+            0.5,
+            0.075
+          ],
+          "ring_zone": "RING_OUTER",
+          "action": "breach_gate",
+          "segment_length_m": 6.0,
+          "cumulative_distance_m": 16.0,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Đột phá Cửa Bắc Thành Ngoại (r=102m)"
+        },
+        {
+          "step": 4,
+          "wp_id": "ROUTE_NORTH_SPIRAL_EAST_WP04",
+          "pos": [
+            46.0,
+            1.0,
+            -82.0
+          ],
+          "minimap_uv": [
+            0.6917,
+            0.1583
+          ],
+          "ring_zone": "SPIRAL_CORRIDOR_OUTER_TO_MIDDLE",
+          "action": "spiral_march",
+          "segment_length_m": 50.16,
+          "cumulative_distance_m": 66.16,
+          "target_structure": "bld_trap_stakes_caltrops",
+          "tactical_note": "Hành lang xoắn ốc Đông Bắc nằm dưới hỏa lực bắn chéo của Tháp Nỏ Liên Châu"
+        },
+        {
+          "step": 5,
+          "wp_id": "ROUTE_NORTH_SPIRAL_EAST_WP05",
+          "pos": [
+            78.0,
+            1.1,
+            -42.0
+          ],
+          "minimap_uv": [
+            0.825,
+            0.325
+          ],
+          "ring_zone": "SPIRAL_CORRIDOR_OUTER_TO_MIDDLE",
+          "action": "spiral_march",
+          "segment_length_m": 51.23,
+          "cumulative_distance_m": 117.39,
+          "tactical_note": "Di chuyển tiếp tuyến dọc bờ ngoài Hào Trung"
+        },
+        {
+          "step": 6,
+          "wp_id": "ROUTE_NORTH_SPIRAL_EAST_WP06",
+          "pos": [
+            76.0,
+            1.3,
+            -8.0
+          ],
+          "minimap_uv": [
+            0.8167,
+            0.4667
+          ],
+          "ring_zone": "MIDDLE_MOAT_BRIDGE",
+          "action": "cross_bridge",
+          "segment_length_m": 34.06,
+          "cumulative_distance_m": 151.45,
+          "target_structure": "bld_bridge_wooden_stone",
+          "tactical_note": "Cầu Hào Trung phía Đông"
+        },
+        {
+          "step": 7,
+          "wp_id": "ROUTE_NORTH_SPIRAL_EAST_WP07",
+          "pos": [
+            68.0,
+            1.4,
+            -8.0
+          ],
+          "minimap_uv": [
+            0.7833,
+            0.4667
+          ],
+          "ring_zone": "RING_MIDDLE",
+          "action": "breach_gate",
+          "segment_length_m": 8.0,
+          "cumulative_distance_m": 159.45,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Công phá Cửa Đông Thành Trung (r=68m)"
+        },
+        {
+          "step": 8,
+          "wp_id": "ROUTE_NORTH_SPIRAL_EAST_WP08",
+          "pos": [
+            44.0,
+            1.6,
+            34.0
+          ],
+          "minimap_uv": [
+            0.6833,
+            0.6417
+          ],
+          "ring_zone": "SPIRAL_CORRIDOR_MIDDLE_TO_INNER",
+          "action": "spiral_march",
+          "segment_length_m": 48.37,
+          "cumulative_distance_m": 207.82,
+          "tactical_note": "Xoắn ốc qua vành đai Trường bắn Cao Lỗ"
+        },
+        {
+          "step": 9,
+          "wp_id": "ROUTE_NORTH_SPIRAL_EAST_WP09",
+          "pos": [
+            8.0,
+            1.9,
+            38.0
+          ],
+          "minimap_uv": [
+            0.5333,
+            0.6583
+          ],
+          "ring_zone": "INNER_MOAT_BRIDGE",
+          "action": "cross_bridge",
+          "segment_length_m": 36.22,
+          "cumulative_distance_m": 244.04,
+          "target_structure": "bld_bridge_wooden_stone",
+          "tactical_note": "Cầu rút Hào Nội phía Nam"
+        },
+        {
+          "step": 10,
+          "wp_id": "ROUTE_NORTH_SPIRAL_EAST_WP10",
+          "pos": [
+            8.0,
+            2.1,
+            32.0
+          ],
+          "minimap_uv": [
+            0.5333,
+            0.6333
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "breach_gate",
+          "segment_length_m": 6.0,
+          "cumulative_distance_m": 250.04,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Đột phá Cửa Nam Thành Nội (r=32m, giữa 18 ụ hỏa hồi)"
+        },
+        {
+          "step": 11,
+          "wp_id": "ROUTE_NORTH_SPIRAL_EAST_WP11",
+          "pos": [
+            0.0,
+            2.4,
+            0.0
+          ],
+          "minimap_uv": [
+            0.5,
+            0.5
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "attack_palace",
+          "segment_length_m": 32.99,
+          "cumulative_distance_m": 283.03,
+          "target_structure": "bld_palace_l1_l3",
+          "tactical_note": "Công kích Ngự triều di quy — Điện An Dương Vương"
+        }
+      ],
+      "route_visual_telegraph_v2": {
+        "preview_line_hex": "#B33228",
+        "preview_glow_hex": "#FF7A28",
+        "dash_pattern_m": [
+          1.8,
+          1.2
+        ],
+        "banner_pillar_asset": "02_ASSETS_3D/environment/env_banner_flags_aulac.glb",
+        "computed_polyline_length_m": 283.04,
+        "length_delta_m": 0.01
+      },
+      "v3_geometry_audit": {
+        "recomputed_3d_length_m": 283.04,
+        "declared_length_m": 283.04,
+        "delta_m": 0.0,
+        "within_240m_map_bounds": true,
+        "zero_nan_inf": true
+      },
+      "v4_geometry_and_pacing_audit": {
+        "length_3d_exact_m": 283.04,
+        "waypoint_count": 11,
+        "elev_min_m": 0.6,
+        "elev_max_m": 2.4,
+        "within_240m_bounds": true,
+        "nominal_speed_mps": 3.6,
+        "estimated_transit_sec": 78.6,
+        "schema_version": "4.0.0"
+      },
+      "v5_morale_and_chokepoint_audit": {
+        "exact_3d_arc_length_m": 283.04,
+        "elevation_span_m": [
+          0.6,
+          2.4
+        ],
+        "nominal_speed_mps": 3.8,
+        "estimated_transit_sec": 74.5,
+        "enters_pg19_shrine_morale_aura_at_m": 244.05,
+        "chokepoint_crossfire_bonus_pct": 20,
+        "v5_vfx_normal_scale": 1.12
+      }
+    },
+    {
+      "route_id": "ROUTE_NORTH_FLANK_WEST",
+      "name_vi": "Lộ trình Sườn Tây Bắc xoắn ngược -> Cửa Tây Bắc Thành Trung -> Thành Nội",
+      "name_en": "North-West Flank Reverse Spiral Route",
+      "primary_direction": "NORTH",
+      "domain": "land",
+      "total_length_m": 312.27,
+      "waypoint_count": 10,
+      "description": "Cánh bọc sườn Tây Bắc qua Cửa Bắc Thành Ngoại rồi rẽ ngược sang hành lang xoắn phía Tây để công phá Cửa Tây Bắc Thành Trung (r=68m), kéo giãn lực lượng phòng ngự Âu Lạc.",
+      "waypoints": [
+        {
+          "step": 1,
+          "wp_id": "ROUTE_NORTH_FLANK_WEST_WP01",
+          "pos": [
+            -46.0,
+            0.7,
+            -116.0
+          ],
+          "minimap_uv": [
+            0.3083,
+            0.0167
+          ],
+          "ring_zone": "OUTSIDE_MOAT",
+          "action": "advance",
+          "segment_length_m": 0.0,
+          "cumulative_distance_m": 0.0,
+          "tactical_note": "Xuất phát từ Gò Tây Bắc Tiên Du"
+        },
+        {
+          "step": 2,
+          "wp_id": "ROUTE_NORTH_FLANK_WEST_WP02",
+          "pos": [
+            -14.0,
+            0.7,
+            -109.0
+          ],
+          "minimap_uv": [
+            0.4417,
+            0.0458
+          ],
+          "ring_zone": "OUTSIDE_MOAT",
+          "action": "advance",
+          "segment_length_m": 32.76,
+          "cumulative_distance_m": 32.76,
+          "tactical_note": "Ép sát bờ Hào Ngoại Bắc"
+        },
+        {
+          "step": 3,
+          "wp_id": "ROUTE_NORTH_FLANK_WEST_WP03",
+          "pos": [
+            0.0,
+            0.8,
+            -102.0
+          ],
+          "minimap_uv": [
+            0.5,
+            0.075
+          ],
+          "ring_zone": "RING_OUTER",
+          "action": "breach_gate",
+          "segment_length_m": 15.65,
+          "cumulative_distance_m": 48.41,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Qua Cửa Bắc Thành Ngoại"
+        },
+        {
+          "step": 4,
+          "wp_id": "ROUTE_NORTH_FLANK_WEST_WP04",
+          "pos": [
+            -48.0,
+            1.0,
+            -78.0
+          ],
+          "minimap_uv": [
+            0.3,
+            0.175
+          ],
+          "ring_zone": "SPIRAL_CORRIDOR_OUTER_TO_MIDDLE",
+          "action": "spiral_march",
+          "segment_length_m": 53.67,
+          "cumulative_distance_m": 102.08,
+          "tactical_note": "Rẽ sang hành lang xoắn ốc Tây Bắc"
+        },
+        {
+          "step": 5,
+          "wp_id": "ROUTE_NORTH_FLANK_WEST_WP05",
+          "pos": [
+            -74.0,
+            1.2,
+            -32.0
+          ],
+          "minimap_uv": [
+            0.1917,
+            0.3667
+          ],
+          "ring_zone": "MIDDLE_MOAT_BRIDGE",
+          "action": "cross_bridge",
+          "segment_length_m": 52.84,
+          "cumulative_distance_m": 154.92,
+          "target_structure": "bld_bridge_wooden_stone",
+          "tactical_note": "Vượt Cầu Hào Trung Tây Bắc"
+        },
+        {
+          "step": 6,
+          "wp_id": "ROUTE_NORTH_FLANK_WEST_WP06",
+          "pos": [
+            -64.0,
+            1.4,
+            -22.0
+          ],
+          "minimap_uv": [
+            0.2333,
+            0.4083
+          ],
+          "ring_zone": "RING_MIDDLE",
+          "action": "breach_gate",
+          "segment_length_m": 14.14,
+          "cumulative_distance_m": 169.06,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Công phá Cửa Tây Bắc Thành Trung (r=68m)"
+        },
+        {
+          "step": 7,
+          "wp_id": "ROUTE_NORTH_FLANK_WEST_WP07",
+          "pos": [
+            -42.0,
+            1.6,
+            26.0
+          ],
+          "minimap_uv": [
+            0.325,
+            0.6083
+          ],
+          "ring_zone": "SPIRAL_CORRIDOR_MIDDLE_TO_INNER",
+          "action": "spiral_march",
+          "segment_length_m": 52.8,
+          "cumulative_distance_m": 221.86,
+          "tactical_note": "Vòng qua khu Lò đúc đồng Đông Sơn tiến xuống phía Nam Thành Nội"
+        },
+        {
+          "step": 8,
+          "wp_id": "ROUTE_NORTH_FLANK_WEST_WP08",
+          "pos": [
+            8.0,
+            1.9,
+            38.0
+          ],
+          "minimap_uv": [
+            0.5333,
+            0.6583
+          ],
+          "ring_zone": "INNER_MOAT_BRIDGE",
+          "action": "cross_bridge",
+          "segment_length_m": 51.42,
+          "cumulative_distance_m": 273.28,
+          "target_structure": "bld_bridge_wooden_stone",
+          "tactical_note": "Hợp điểm tại Cầu Hào Nội Nam"
+        },
+        {
+          "step": 9,
+          "wp_id": "ROUTE_NORTH_FLANK_WEST_WP09",
+          "pos": [
+            8.0,
+            2.1,
+            32.0
+          ],
+          "minimap_uv": [
+            0.5333,
+            0.6333
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "breach_gate",
+          "segment_length_m": 6.0,
+          "cumulative_distance_m": 279.28,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Cửa Nam Thành Nội"
+        },
+        {
+          "step": 10,
+          "wp_id": "ROUTE_NORTH_FLANK_WEST_WP10",
+          "pos": [
+            0.0,
+            2.4,
+            0.0
+          ],
+          "minimap_uv": [
+            0.5,
+            0.5
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "attack_palace",
+          "segment_length_m": 32.99,
+          "cumulative_distance_m": 312.27,
+          "target_structure": "bld_palace_l1_l3",
+          "tactical_note": "Điện An Dương Vương"
+        }
+      ],
+      "route_visual_telegraph_v2": {
+        "preview_line_hex": "#B33228",
+        "preview_glow_hex": "#FF7A28",
+        "dash_pattern_m": [
+          1.8,
+          1.2
+        ],
+        "banner_pillar_asset": "02_ASSETS_3D/environment/env_banner_flags_aulac.glb",
+        "computed_polyline_length_m": 312.27,
+        "length_delta_m": 0.0
+      },
+      "v3_geometry_audit": {
+        "recomputed_3d_length_m": 312.27,
+        "declared_length_m": 312.27,
+        "delta_m": 0.0,
+        "within_240m_map_bounds": true,
+        "zero_nan_inf": true
+      },
+      "v4_geometry_and_pacing_audit": {
+        "length_3d_exact_m": 312.27,
+        "waypoint_count": 10,
+        "elev_min_m": 0.7,
+        "elev_max_m": 2.4,
+        "within_240m_bounds": true,
+        "nominal_speed_mps": 3.6,
+        "estimated_transit_sec": 86.7,
+        "schema_version": "4.0.0"
+      },
+      "v5_morale_and_chokepoint_audit": {
+        "exact_3d_arc_length_m": 312.27,
+        "elevation_span_m": [
+          0.7,
+          2.4
+        ],
+        "nominal_speed_mps": 3.8,
+        "estimated_transit_sec": 82.2,
+        "enters_pg19_shrine_morale_aura_at_m": 273.28,
+        "chokepoint_crossfire_bonus_pct": 20,
+        "v5_vfx_normal_scale": 1.12
+      }
+    },
+    {
+      "route_id": "ROUTE_EAST_SPIRAL_MAIN",
+      "name_vi": "Lộ trình Đông Đạo Gia Lâm -> Túi xoắn Đông Nam -> Cửa Đông Thành Trung -> Thành Nội",
+      "name_en": "Eastern Highway Spiral Pocket Route",
+      "primary_direction": "EAST",
+      "domain": "land",
+      "total_length_m": 224.83,
+      "waypoint_count": 10,
+      "description": "Đạo quân phía Đông vượt Cầu Hào Ngoại Đông, phá Cửa Đông Thành Ngoại (r=102m), bị lũy đất lệch tâm ép vòng xuống túi xoắn Đông Nam trước khi quay ngược lên Cửa Đông Thành Trung (r=68m).",
+      "waypoints": [
+        {
+          "step": 1,
+          "wp_id": "ROUTE_EAST_SPIRAL_MAIN_WP01",
+          "pos": [
+            118.0,
+            0.6,
+            -14.0
+          ],
+          "minimap_uv": [
+            0.9917,
+            0.4417
+          ],
+          "ring_zone": "OUTSIDE_MOAT",
+          "action": "advance",
+          "segment_length_m": 0.0,
+          "cumulative_distance_m": 0.0,
+          "tactical_note": "Xuất phát từ Lộ Đông Gia Lâm"
+        },
+        {
+          "step": 2,
+          "wp_id": "ROUTE_EAST_SPIRAL_MAIN_WP02",
+          "pos": [
+            108.0,
+            0.9,
+            -14.0
+          ],
+          "minimap_uv": [
+            0.95,
+            0.4417
+          ],
+          "ring_zone": "OUTER_MOAT_BRIDGE",
+          "action": "cross_bridge",
+          "segment_length_m": 10.0,
+          "cumulative_distance_m": 10.0,
+          "target_structure": "bld_bridge_wooden_stone",
+          "tactical_note": "Vượt Cầu Hào Ngoại Đông"
+        },
+        {
+          "step": 3,
+          "wp_id": "ROUTE_EAST_SPIRAL_MAIN_WP03",
+          "pos": [
+            102.0,
+            0.8,
+            -14.0
+          ],
+          "minimap_uv": [
+            0.925,
+            0.4417
+          ],
+          "ring_zone": "RING_OUTER",
+          "action": "breach_gate",
+          "segment_length_m": 6.0,
+          "cumulative_distance_m": 16.0,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Phá Cửa Đông Thành Ngoại (r=103m)"
+        },
+        {
+          "step": 4,
+          "wp_id": "ROUTE_EAST_SPIRAL_MAIN_WP04",
+          "pos": [
+            86.0,
+            1.0,
+            28.0
+          ],
+          "minimap_uv": [
+            0.8583,
+            0.6167
+          ],
+          "ring_zone": "SPIRAL_CORRIDOR_OUTER_TO_MIDDLE",
+          "action": "spiral_march",
+          "segment_length_m": 44.94,
+          "cumulative_distance_m": 60.94,
+          "tactical_note": "Lũy chắn chữ Đinh ép địch lọt vào túi xoắn Đông Nam"
+        },
+        {
+          "step": 5,
+          "wp_id": "ROUTE_EAST_SPIRAL_MAIN_WP05",
+          "pos": [
+            76.0,
+            1.1,
+            10.0
+          ],
+          "minimap_uv": [
+            0.8167,
+            0.5417
+          ],
+          "ring_zone": "SPIRAL_CORRIDOR_OUTER_TO_MIDDLE",
+          "action": "spiral_march",
+          "segment_length_m": 20.59,
+          "cumulative_distance_m": 81.53,
+          "target_structure": "bld_crossbow_tower_l1_l3",
+          "tactical_note": "Đi ngược dọc bờ Hào Trung dưới tầm bắn ụ hỏa hồi"
+        },
+        {
+          "step": 6,
+          "wp_id": "ROUTE_EAST_SPIRAL_MAIN_WP06",
+          "pos": [
+            68.0,
+            1.4,
+            -8.0
+          ],
+          "minimap_uv": [
+            0.7833,
+            0.4667
+          ],
+          "ring_zone": "RING_MIDDLE",
+          "action": "breach_gate",
+          "segment_length_m": 19.7,
+          "cumulative_distance_m": 101.23,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Công phá Cửa Đông Thành Trung (r=68m)"
+        },
+        {
+          "step": 7,
+          "wp_id": "ROUTE_EAST_SPIRAL_MAIN_WP07",
+          "pos": [
+            44.0,
+            1.6,
+            34.0
+          ],
+          "minimap_uv": [
+            0.6833,
+            0.6417
+          ],
+          "ring_zone": "SPIRAL_CORRIDOR_MIDDLE_TO_INNER",
+          "action": "spiral_march",
+          "segment_length_m": 48.37,
+          "cumulative_distance_m": 149.6,
+          "tactical_note": "Hành lang Thành Trung dẫn về Cửa Nam Thành Nội"
+        },
+        {
+          "step": 8,
+          "wp_id": "ROUTE_EAST_SPIRAL_MAIN_WP08",
+          "pos": [
+            8.0,
+            1.9,
+            38.0
+          ],
+          "minimap_uv": [
+            0.5333,
+            0.6583
+          ],
+          "ring_zone": "INNER_MOAT_BRIDGE",
+          "action": "cross_bridge",
+          "segment_length_m": 36.22,
+          "cumulative_distance_m": 185.82,
+          "target_structure": "bld_bridge_wooden_stone",
+          "tactical_note": "Cầu Hào Nội Nam"
+        },
+        {
+          "step": 9,
+          "wp_id": "ROUTE_EAST_SPIRAL_MAIN_WP09",
+          "pos": [
+            8.0,
+            2.1,
+            32.0
+          ],
+          "minimap_uv": [
+            0.5333,
+            0.6333
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "breach_gate",
+          "segment_length_m": 6.0,
+          "cumulative_distance_m": 191.82,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Cửa Nam Thành Nội"
+        },
+        {
+          "step": 10,
+          "wp_id": "ROUTE_EAST_SPIRAL_MAIN_WP10",
+          "pos": [
+            0.0,
+            2.4,
+            0.0
+          ],
+          "minimap_uv": [
+            0.5,
+            0.5
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "attack_palace",
+          "segment_length_m": 32.99,
+          "cumulative_distance_m": 224.81,
+          "target_structure": "bld_palace_l1_l3",
+          "tactical_note": "Điện An Dương Vương"
+        }
+      ],
+      "route_visual_telegraph_v2": {
+        "preview_line_hex": "#B33228",
+        "preview_glow_hex": "#FF7A28",
+        "dash_pattern_m": [
+          1.8,
+          1.2
+        ],
+        "banner_pillar_asset": "02_ASSETS_3D/environment/env_banner_flags_aulac.glb",
+        "computed_polyline_length_m": 224.83,
+        "length_delta_m": 0.02
+      },
+      "v3_geometry_audit": {
+        "recomputed_3d_length_m": 224.83,
+        "declared_length_m": 224.83,
+        "delta_m": 0.0,
+        "within_240m_map_bounds": true,
+        "zero_nan_inf": true
+      },
+      "v4_geometry_and_pacing_audit": {
+        "length_3d_exact_m": 224.83,
+        "waypoint_count": 10,
+        "elev_min_m": 0.6,
+        "elev_max_m": 2.4,
+        "within_240m_bounds": true,
+        "nominal_speed_mps": 3.6,
+        "estimated_transit_sec": 62.5,
+        "schema_version": "4.0.0"
+      },
+      "v5_morale_and_chokepoint_audit": {
+        "exact_3d_arc_length_m": 224.83,
+        "elevation_span_m": [
+          0.6,
+          2.4
+        ],
+        "nominal_speed_mps": 3.8,
+        "estimated_transit_sec": 59.2,
+        "enters_pg19_shrine_morale_aura_at_m": 185.84,
+        "chokepoint_crossfire_bonus_pct": 20,
+        "v5_vfx_normal_scale": 1.12
+      }
+    },
+    {
+      "route_id": "ROUTE_EAST_FLANK_CONVERGE",
+      "name_vi": "Lộ trình Sườn Đông Bắc Cầu Vực -> Hợp kích Cửa Đông",
+      "name_en": "North-East Cau Vuc Converging Flank Route",
+      "primary_direction": "EAST",
+      "domain": "land",
+      "total_length_m": 212.45,
+      "waypoint_count": 9,
+      "description": "Mũi kỵ xạ tốc chiến từ Bãi Đông Bắc Cầu Vực lao chéo xuống Cầu Hào Ngoại Đông để hợp kích Cửa Đông rồi thọc sâu vào vòng xoắn Thành Trung.",
+      "waypoints": [
+        {
+          "step": 1,
+          "wp_id": "ROUTE_EAST_FLANK_CONVERGE_WP01",
+          "pos": [
+            114.0,
+            0.6,
+            -58.0
+          ],
+          "minimap_uv": [
+            0.975,
+            0.2583
+          ],
+          "ring_zone": "OUTSIDE_MOAT",
+          "action": "advance",
+          "segment_length_m": 0.0,
+          "cumulative_distance_m": 0.0,
+          "tactical_note": "Xuất phát từ Bãi Đông Bắc Cầu Vực"
+        },
+        {
+          "step": 2,
+          "wp_id": "ROUTE_EAST_FLANK_CONVERGE_WP02",
+          "pos": [
+            109.0,
+            0.7,
+            -34.0
+          ],
+          "minimap_uv": [
+            0.9542,
+            0.3583
+          ],
+          "ring_zone": "OUTSIDE_MOAT",
+          "action": "advance",
+          "segment_length_m": 24.52,
+          "cumulative_distance_m": 24.52,
+          "tactical_note": "Cơ động dọc bờ ngoài Hào Ngoại Đông"
+        },
+        {
+          "step": 3,
+          "wp_id": "ROUTE_EAST_FLANK_CONVERGE_WP03",
+          "pos": [
+            108.0,
+            0.9,
+            -14.0
+          ],
+          "minimap_uv": [
+            0.95,
+            0.4417
+          ],
+          "ring_zone": "OUTER_MOAT_BRIDGE",
+          "action": "cross_bridge",
+          "segment_length_m": 20.03,
+          "cumulative_distance_m": 44.55,
+          "target_structure": "bld_bridge_wooden_stone",
+          "tactical_note": "Hợp lưu tại Cầu Hào Ngoại Đông"
+        },
+        {
+          "step": 4,
+          "wp_id": "ROUTE_EAST_FLANK_CONVERGE_WP04",
+          "pos": [
+            102.0,
+            0.8,
+            -14.0
+          ],
+          "minimap_uv": [
+            0.925,
+            0.4417
+          ],
+          "ring_zone": "RING_OUTER",
+          "action": "breach_gate",
+          "segment_length_m": 6.0,
+          "cumulative_distance_m": 50.55,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Cửa Đông Thành Ngoại"
+        },
+        {
+          "step": 5,
+          "wp_id": "ROUTE_EAST_FLANK_CONVERGE_WP05",
+          "pos": [
+            82.0,
+            1.0,
+            6.0
+          ],
+          "minimap_uv": [
+            0.8417,
+            0.525
+          ],
+          "ring_zone": "SPIRAL_CORRIDOR_OUTER_TO_MIDDLE",
+          "action": "spiral_march",
+          "segment_length_m": 28.28,
+          "cumulative_distance_m": 78.83,
+          "tactical_note": "Vòng qua hành lang giữa hai lớp hào"
+        },
+        {
+          "step": 6,
+          "wp_id": "ROUTE_EAST_FLANK_CONVERGE_WP06",
+          "pos": [
+            68.0,
+            1.4,
+            -8.0
+          ],
+          "minimap_uv": [
+            0.7833,
+            0.4667
+          ],
+          "ring_zone": "RING_MIDDLE",
+          "action": "breach_gate",
+          "segment_length_m": 19.8,
+          "cumulative_distance_m": 98.63,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Cửa Đông Thành Trung"
+        },
+        {
+          "step": 7,
+          "wp_id": "ROUTE_EAST_FLANK_CONVERGE_WP07",
+          "pos": [
+            40.0,
+            1.6,
+            32.0
+          ],
+          "minimap_uv": [
+            0.6667,
+            0.6333
+          ],
+          "ring_zone": "SPIRAL_CORRIDOR_MIDDLE_TO_INNER",
+          "action": "spiral_march",
+          "segment_length_m": 48.83,
+          "cumulative_distance_m": 147.46,
+          "tactical_note": "Áp sát Hào Nội"
+        },
+        {
+          "step": 8,
+          "wp_id": "ROUTE_EAST_FLANK_CONVERGE_WP08",
+          "pos": [
+            8.0,
+            2.1,
+            32.0
+          ],
+          "minimap_uv": [
+            0.5333,
+            0.6333
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "breach_gate",
+          "segment_length_m": 32.0,
+          "cumulative_distance_m": 179.46,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Cửa Nam Thành Nội"
+        },
+        {
+          "step": 9,
+          "wp_id": "ROUTE_EAST_FLANK_CONVERGE_WP09",
+          "pos": [
+            0.0,
+            2.4,
+            0.0
+          ],
+          "minimap_uv": [
+            0.5,
+            0.5
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "attack_palace",
+          "segment_length_m": 32.99,
+          "cumulative_distance_m": 212.45,
+          "target_structure": "bld_palace_l1_l3",
+          "tactical_note": "Điện An Dương Vương"
+        }
+      ],
+      "route_visual_telegraph_v2": {
+        "preview_line_hex": "#B33228",
+        "preview_glow_hex": "#FF7A28",
+        "dash_pattern_m": [
+          1.8,
+          1.2
+        ],
+        "banner_pillar_asset": "02_ASSETS_3D/environment/env_banner_flags_aulac.glb",
+        "computed_polyline_length_m": 212.45,
+        "length_delta_m": 0.0
+      },
+      "v3_geometry_audit": {
+        "recomputed_3d_length_m": 212.45,
+        "declared_length_m": 212.45,
+        "delta_m": 0.0,
+        "within_240m_map_bounds": true,
+        "zero_nan_inf": true
+      },
+      "v4_geometry_and_pacing_audit": {
+        "length_3d_exact_m": 212.45,
+        "waypoint_count": 9,
+        "elev_min_m": 0.6,
+        "elev_max_m": 2.4,
+        "within_240m_bounds": true,
+        "nominal_speed_mps": 3.6,
+        "estimated_transit_sec": 59.0,
+        "schema_version": "4.0.0"
+      },
+      "v5_morale_and_chokepoint_audit": {
+        "exact_3d_arc_length_m": 212.45,
+        "elevation_span_m": [
+          0.6,
+          2.4
+        ],
+        "nominal_speed_mps": 3.8,
+        "estimated_transit_sec": 55.9,
+        "enters_pg19_shrine_morale_aura_at_m": 179.46,
+        "chokepoint_crossfire_bonus_pct": 20,
+        "v5_vfx_normal_scale": 1.12
+      }
+    },
+    {
+      "route_id": "ROUTE_WEST_SPIRAL_MAIN",
+      "name_vi": "Lộ trình Tây Đạo Phong Khê -> Hành lang xoắn Tây Nam -> Cửa Tây Nam Thành Trung -> Thành Nội",
+      "name_en": "Western Ridge Main Spiral Route",
+      "primary_direction": "WEST",
+      "domain": "land",
+      "total_length_m": 207.42,
+      "waypoint_count": 10,
+      "description": "Đạo quân chủ lực phía Tây vượt Cầu Hào Ngoại Tây, phá Cửa Tây Thành Ngoại (r=103m), xoắn xuống Cửa Tây Nam Thành Trung (r=68m) rồi hợp vây Cửa Nam Thành Nội.",
+      "waypoints": [
+        {
+          "step": 1,
+          "wp_id": "ROUTE_WEST_SPIRAL_MAIN_WP01",
+          "pos": [
+            -118.0,
+            0.6,
+            12.0
+          ],
+          "minimap_uv": [
+            0.0083,
+            0.55
+          ],
+          "ring_zone": "OUTSIDE_MOAT",
+          "action": "advance",
+          "segment_length_m": 0.0,
+          "cumulative_distance_m": 0.0,
+          "tactical_note": "Tập kết trên Đồi Tây Phong Khê"
+        },
+        {
+          "step": 2,
+          "wp_id": "ROUTE_WEST_SPIRAL_MAIN_WP02",
+          "pos": [
+            -108.0,
+            0.9,
+            12.0
+          ],
+          "minimap_uv": [
+            0.05,
+            0.55
+          ],
+          "ring_zone": "OUTER_MOAT_BRIDGE",
+          "action": "cross_bridge",
+          "segment_length_m": 10.0,
+          "cumulative_distance_m": 10.0,
+          "target_structure": "bld_bridge_wooden_stone",
+          "tactical_note": "Cầu Hào Ngoại Tây"
+        },
+        {
+          "step": 3,
+          "wp_id": "ROUTE_WEST_SPIRAL_MAIN_WP03",
+          "pos": [
+            -102.0,
+            0.8,
+            12.0
+          ],
+          "minimap_uv": [
+            0.075,
+            0.55
+          ],
+          "ring_zone": "RING_OUTER",
+          "action": "breach_gate",
+          "segment_length_m": 6.0,
+          "cumulative_distance_m": 16.0,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Đột phá Cửa Tây Thành Ngoại (r=103m)"
+        },
+        {
+          "step": 4,
+          "wp_id": "ROUTE_WEST_SPIRAL_MAIN_WP04",
+          "pos": [
+            -86.0,
+            1.0,
+            -14.0
+          ],
+          "minimap_uv": [
+            0.1417,
+            0.4417
+          ],
+          "ring_zone": "SPIRAL_CORRIDOR_OUTER_TO_MIDDLE",
+          "action": "spiral_march",
+          "segment_length_m": 30.53,
+          "cumulative_distance_m": 46.53,
+          "tactical_note": "Lũy đất chữ Loa ép vòng qua khúc quanh Tây"
+        },
+        {
+          "step": 5,
+          "wp_id": "ROUTE_WEST_SPIRAL_MAIN_WP05",
+          "pos": [
+            -72.0,
+            1.3,
+            22.0
+          ],
+          "minimap_uv": [
+            0.2,
+            0.5917
+          ],
+          "ring_zone": "MIDDLE_MOAT_BRIDGE",
+          "action": "cross_bridge",
+          "segment_length_m": 38.63,
+          "cumulative_distance_m": 85.16,
+          "target_structure": "bld_bridge_wooden_stone",
+          "tactical_note": "Cầu Hào Trung Tây Nam"
+        },
+        {
+          "step": 6,
+          "wp_id": "ROUTE_WEST_SPIRAL_MAIN_WP06",
+          "pos": [
+            -63.0,
+            1.4,
+            25.0
+          ],
+          "minimap_uv": [
+            0.2375,
+            0.6042
+          ],
+          "ring_zone": "RING_MIDDLE",
+          "action": "breach_gate",
+          "segment_length_m": 9.49,
+          "cumulative_distance_m": 94.65,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Phá Cửa Tây Nam Thành Trung (r=68m)"
+        },
+        {
+          "step": 7,
+          "wp_id": "ROUTE_WEST_SPIRAL_MAIN_WP07",
+          "pos": [
+            -34.0,
+            1.6,
+            38.0
+          ],
+          "minimap_uv": [
+            0.3583,
+            0.6583
+          ],
+          "ring_zone": "SPIRAL_CORRIDOR_MIDDLE_TO_INNER",
+          "action": "spiral_march",
+          "segment_length_m": 31.78,
+          "cumulative_distance_m": 126.43,
+          "tactical_note": "Hành lang Thành Trung phía Tây Nam"
+        },
+        {
+          "step": 8,
+          "wp_id": "ROUTE_WEST_SPIRAL_MAIN_WP08",
+          "pos": [
+            8.0,
+            1.9,
+            38.0
+          ],
+          "minimap_uv": [
+            0.5333,
+            0.6583
+          ],
+          "ring_zone": "INNER_MOAT_BRIDGE",
+          "action": "cross_bridge",
+          "segment_length_m": 42.0,
+          "cumulative_distance_m": 168.43,
+          "target_structure": "bld_bridge_wooden_stone",
+          "tactical_note": "Cầu Hào Nội Nam"
+        },
+        {
+          "step": 9,
+          "wp_id": "ROUTE_WEST_SPIRAL_MAIN_WP09",
+          "pos": [
+            8.0,
+            2.1,
+            32.0
+          ],
+          "minimap_uv": [
+            0.5333,
+            0.6333
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "breach_gate",
+          "segment_length_m": 6.0,
+          "cumulative_distance_m": 174.43,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Cửa Nam Thành Nội"
+        },
+        {
+          "step": 10,
+          "wp_id": "ROUTE_WEST_SPIRAL_MAIN_WP10",
+          "pos": [
+            0.0,
+            2.4,
+            0.0
+          ],
+          "minimap_uv": [
+            0.5,
+            0.5
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "attack_palace",
+          "segment_length_m": 32.99,
+          "cumulative_distance_m": 207.42,
+          "target_structure": "bld_palace_l1_l3",
+          "tactical_note": "Điện An Dương Vương"
+        }
+      ],
+      "route_visual_telegraph_v2": {
+        "preview_line_hex": "#B33228",
+        "preview_glow_hex": "#FF7A28",
+        "dash_pattern_m": [
+          1.8,
+          1.2
+        ],
+        "banner_pillar_asset": "02_ASSETS_3D/environment/env_banner_flags_aulac.glb",
+        "computed_polyline_length_m": 207.42,
+        "length_delta_m": 0.0
+      },
+      "v3_geometry_audit": {
+        "recomputed_3d_length_m": 207.42,
+        "declared_length_m": 207.42,
+        "delta_m": 0.0,
+        "within_240m_map_bounds": true,
+        "zero_nan_inf": true
+      },
+      "v4_geometry_and_pacing_audit": {
+        "length_3d_exact_m": 207.42,
+        "waypoint_count": 10,
+        "elev_min_m": 0.6,
+        "elev_max_m": 2.4,
+        "within_240m_bounds": true,
+        "nominal_speed_mps": 3.6,
+        "estimated_transit_sec": 57.6,
+        "schema_version": "4.0.0"
+      },
+      "v5_morale_and_chokepoint_audit": {
+        "exact_3d_arc_length_m": 207.42,
+        "elevation_span_m": [
+          0.6,
+          2.4
+        ],
+        "nominal_speed_mps": 3.8,
+        "estimated_transit_sec": 54.6,
+        "enters_pg19_shrine_morale_aura_at_m": 168.43,
+        "chokepoint_crossfire_bonus_pct": 20,
+        "v5_vfx_normal_scale": 1.12
+      }
+    },
+    {
+      "route_id": "ROUTE_WEST_SIEGE_TOWER_ASSAULT",
+      "name_vi": "Lộ trình Tháp công thành Tây Đạo -> Bắc cầu vượt ụ hỏa hồi Tây Bắc Thành Nội",
+      "name_en": "Western Siege Tower Wall-Scaling Route",
+      "primary_direction": "WEST",
+      "domain": "land",
+      "total_length_m": 175.06,
+      "waypoint_count": 7,
+      "description": "Lộ trình chuyên dụng cho Tháp công thành gỗ 3 tầng (Wave 5 & Wave 6): vượt Cửa Tây Thành Ngoại và Cửa Tây Bắc Thành Trung rồi áp sát thẳng ụ hỏa hồi Tây Bắc Thành Nội (r=32m) để thả cầu gỗ đổ bộ quân tinh nhuệ vượt tường.",
+      "waypoints": [
+        {
+          "step": 1,
+          "wp_id": "ROUTE_WEST_SIEGE_TOWER_ASSAULT_WP01",
+          "pos": [
+            -114.0,
+            0.4,
+            56.0
+          ],
+          "minimap_uv": [
+            0.025,
+            0.7333
+          ],
+          "ring_zone": "OUTSIDE_MOAT",
+          "action": "advance",
+          "segment_length_m": 0.0,
+          "cumulative_distance_m": 0.0,
+          "tactical_note": "Đẩy tháp công thành từ Bãi Bồi Tây Nam lên trục Tây"
+        },
+        {
+          "step": 2,
+          "wp_id": "ROUTE_WEST_SIEGE_TOWER_ASSAULT_WP02",
+          "pos": [
+            -108.0,
+            0.9,
+            12.0
+          ],
+          "minimap_uv": [
+            0.05,
+            0.55
+          ],
+          "ring_zone": "OUTER_MOAT_BRIDGE",
+          "action": "cross_bridge",
+          "segment_length_m": 44.41,
+          "cumulative_distance_m": 44.41,
+          "target_structure": "bld_bridge_wooden_stone",
+          "tactical_note": "Qua Cầu Hào Ngoại Tây"
+        },
+        {
+          "step": 3,
+          "wp_id": "ROUTE_WEST_SIEGE_TOWER_ASSAULT_WP03",
+          "pos": [
+            -102.0,
+            0.8,
+            12.0
+          ],
+          "minimap_uv": [
+            0.075,
+            0.55
+          ],
+          "ring_zone": "RING_OUTER",
+          "action": "breach_gate",
+          "segment_length_m": 6.0,
+          "cumulative_distance_m": 50.41,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Vượt Cửa Tây Thành Ngoại"
+        },
+        {
+          "step": 4,
+          "wp_id": "ROUTE_WEST_SIEGE_TOWER_ASSAULT_WP04",
+          "pos": [
+            -64.0,
+            1.4,
+            -22.0
+          ],
+          "minimap_uv": [
+            0.2333,
+            0.4083
+          ],
+          "ring_zone": "RING_MIDDLE",
+          "action": "breach_gate",
+          "segment_length_m": 50.99,
+          "cumulative_distance_m": 101.4,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Vượt Cửa Tây Bắc Thành Trung"
+        },
+        {
+          "step": 5,
+          "wp_id": "ROUTE_WEST_SIEGE_TOWER_ASSAULT_WP05",
+          "pos": [
+            -42.0,
+            1.6,
+            -24.0
+          ],
+          "minimap_uv": [
+            0.325,
+            0.4
+          ],
+          "ring_zone": "SPIRAL_CORRIDOR_MIDDLE_TO_INNER",
+          "action": "advance",
+          "segment_length_m": 22.09,
+          "cumulative_distance_m": 123.49,
+          "tactical_note": "Áp sát bờ Hào Nội Tây Bắc"
+        },
+        {
+          "step": 6,
+          "wp_id": "ROUTE_WEST_SIEGE_TOWER_ASSAULT_WP06",
+          "pos": [
+            -23.0,
+            2.2,
+            -23.0
+          ],
+          "minimap_uv": [
+            0.4042,
+            0.4042
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "scale_wall",
+          "segment_length_m": 19.04,
+          "cumulative_distance_m": 142.53,
+          "target_structure": "bld_wall_straight_corner",
+          "tactical_note": "Thả cầu gỗ công thành vượt tường tại ụ hỏa hồi Tây Bắc Thành Nội (r=32.5m)"
+        },
+        {
+          "step": 7,
+          "wp_id": "ROUTE_WEST_SIEGE_TOWER_ASSAULT_WP07",
+          "pos": [
+            0.0,
+            2.4,
+            0.0
+          ],
+          "minimap_uv": [
+            0.5,
+            0.5
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "attack_palace",
+          "segment_length_m": 32.53,
+          "cumulative_distance_m": 175.06,
+          "target_structure": "bld_palace_l1_l3",
+          "tactical_note": "Đánh thẳng hậu điện An Dương Vương"
+        }
+      ],
+      "route_visual_telegraph_v2": {
+        "preview_line_hex": "#B33228",
+        "preview_glow_hex": "#FF7A28",
+        "dash_pattern_m": [
+          1.8,
+          1.2
+        ],
+        "banner_pillar_asset": "02_ASSETS_3D/environment/env_banner_flags_aulac.glb",
+        "computed_polyline_length_m": 175.06,
+        "length_delta_m": 0.0
+      },
+      "v3_geometry_audit": {
+        "recomputed_3d_length_m": 175.06,
+        "declared_length_m": 175.06,
+        "delta_m": 0.0,
+        "within_240m_map_bounds": true,
+        "zero_nan_inf": true
+      },
+      "v4_geometry_and_pacing_audit": {
+        "length_3d_exact_m": 175.06,
+        "waypoint_count": 7,
+        "elev_min_m": 0.4,
+        "elev_max_m": 2.4,
+        "within_240m_bounds": true,
+        "nominal_speed_mps": 3.6,
+        "estimated_transit_sec": 48.6,
+        "schema_version": "4.0.0"
+      },
+      "v5_morale_and_chokepoint_audit": {
+        "exact_3d_arc_length_m": 175.06,
+        "elevation_span_m": [
+          0.4,
+          2.4
+        ],
+        "nominal_speed_mps": 3.8,
+        "estimated_transit_sec": 46.1,
+        "enters_pg19_shrine_morale_aura_at_m": 142.53,
+        "chokepoint_crossfire_bonus_pct": 20,
+        "v5_vfx_normal_scale": 1.12
+      }
+    },
+    {
+      "route_id": "ROUTE_RIVER_HOANG_GIANG_DOCK_LANDING",
+      "name_vi": "Thủy trình Sông Hoàng Giang -> Bến Thuyền -> Cửa Nam Thành Trung -> Thành Nội",
+      "name_en": "Hoang Giang River Dock Amphibious Assault Route",
+      "primary_direction": "RIVER_HOANG_GIANG",
+      "domain": "amphibious_water_to_land",
+      "total_length_m": 166.86,
+      "waypoint_count": 8,
+      "description": "Thuyền chiến đổ bộ lướt dọc sông Hoàng Giang phía Nam, vượt bãi cọc gỗ ngầm, cập Bến thuyền Hoàng Giang (r=98m) để thả bộ binh đánh xuyên qua Chợ bến và Cửa Nam Thành Trung (r=68m) vào Thành Nội.",
+      "waypoints": [
+        {
+          "step": 1,
+          "wp_id": "ROUTE_RIVER_HOANG_GIANG_DOCK_LANDING_WP01",
+          "pos": [
+            -48.0,
+            0.0,
+            115.0
+          ],
+          "minimap_uv": [
+            0.3,
+            0.9792
+          ],
+          "ring_zone": "RIVER_CHANNEL",
+          "action": "sail",
+          "segment_length_m": 0.0,
+          "cumulative_distance_m": 0.0,
+          "tactical_note": "Hạm thuyền xuất phát từ khúc uốn Nam sông Hoàng Giang"
+        },
+        {
+          "step": 2,
+          "wp_id": "ROUTE_RIVER_HOANG_GIANG_DOCK_LANDING_WP02",
+          "pos": [
+            -10.0,
+            0.0,
+            106.0
+          ],
+          "minimap_uv": [
+            0.4583,
+            0.9417
+          ],
+          "ring_zone": "RIVER_CHANNEL",
+          "action": "sail",
+          "segment_length_m": 39.05,
+          "cumulative_distance_m": 39.05,
+          "target_structure": "bld_trap_stakes_caltrops",
+          "tactical_note": "Luồng sông Hoàng Giang có bãi cọc gỗ ngầm chống thuyền (PG17)"
+        },
+        {
+          "step": 3,
+          "wp_id": "ROUTE_RIVER_HOANG_GIANG_DOCK_LANDING_WP03",
+          "pos": [
+            18.0,
+            0.2,
+            96.0
+          ],
+          "minimap_uv": [
+            0.575,
+            0.9
+          ],
+          "ring_zone": "AMPHIBIOUS_LANDING",
+          "action": "beach_and_disembark",
+          "segment_length_m": 29.73,
+          "cumulative_distance_m": 68.78,
+          "target_structure": "bld_river_dock_l1_l3",
+          "tactical_note": "Cập Bến thuyền sông Hoàng Giang (PG09) và đổ bộ quân xung kích"
+        },
+        {
+          "step": 4,
+          "wp_id": "ROUTE_RIVER_HOANG_GIANG_DOCK_LANDING_WP04",
+          "pos": [
+            18.0,
+            0.8,
+            82.0
+          ],
+          "minimap_uv": [
+            0.575,
+            0.8417
+          ],
+          "ring_zone": "RING_OUTER",
+          "action": "advance",
+          "segment_length_m": 14.01,
+          "cumulative_distance_m": 82.79,
+          "target_structure": "bld_market_l1_l3",
+          "tactical_note": "Đánh qua khu Chợ bến giao thương ven sông (PG10)"
+        },
+        {
+          "step": 5,
+          "wp_id": "ROUTE_RIVER_HOANG_GIANG_DOCK_LANDING_WP05",
+          "pos": [
+            16.0,
+            1.4,
+            66.0
+          ],
+          "minimap_uv": [
+            0.5667,
+            0.775
+          ],
+          "ring_zone": "RING_MIDDLE",
+          "action": "breach_gate",
+          "segment_length_m": 16.14,
+          "cumulative_distance_m": 98.93,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Đột phá Cửa Nam Thành Trung (r=68m)"
+        },
+        {
+          "step": 6,
+          "wp_id": "ROUTE_RIVER_HOANG_GIANG_DOCK_LANDING_WP06",
+          "pos": [
+            12.0,
+            1.7,
+            48.0
+          ],
+          "minimap_uv": [
+            0.55,
+            0.7
+          ],
+          "ring_zone": "SPIRAL_CORRIDOR_MIDDLE_TO_INNER",
+          "action": "spiral_march",
+          "segment_length_m": 18.44,
+          "cumulative_distance_m": 117.37,
+          "tactical_note": "Tiến dọc bờ Tây Đầm Cả lên Cầu Hào Nội Nam"
+        },
+        {
+          "step": 7,
+          "wp_id": "ROUTE_RIVER_HOANG_GIANG_DOCK_LANDING_WP07",
+          "pos": [
+            8.0,
+            2.1,
+            32.0
+          ],
+          "minimap_uv": [
+            0.5333,
+            0.6333
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "breach_gate",
+          "segment_length_m": 16.5,
+          "cumulative_distance_m": 133.87,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Cửa Nam Thành Nội"
+        },
+        {
+          "step": 8,
+          "wp_id": "ROUTE_RIVER_HOANG_GIANG_DOCK_LANDING_WP08",
+          "pos": [
+            0.0,
+            2.4,
+            0.0
+          ],
+          "minimap_uv": [
+            0.5,
+            0.5
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "attack_palace",
+          "segment_length_m": 32.99,
+          "cumulative_distance_m": 166.86,
+          "target_structure": "bld_palace_l1_l3",
+          "tactical_note": "Điện An Dương Vương"
+        }
+      ],
+      "route_visual_telegraph_v2": {
+        "preview_line_hex": "#3B7A8C",
+        "preview_glow_hex": "#5EA2B0",
+        "dash_pattern_m": [
+          2.2,
+          1.4
+        ],
+        "banner_pillar_asset": "02_ASSETS_3D/environment/env_banner_flags_aulac.glb",
+        "computed_polyline_length_m": 166.86,
+        "length_delta_m": 0.0
+      },
+      "v3_geometry_audit": {
+        "recomputed_3d_length_m": 166.86,
+        "declared_length_m": 166.86,
+        "delta_m": 0.0,
+        "within_240m_map_bounds": true,
+        "zero_nan_inf": true
+      },
+      "v4_geometry_and_pacing_audit": {
+        "length_3d_exact_m": 166.86,
+        "waypoint_count": 8,
+        "elev_min_m": 0.0,
+        "elev_max_m": 2.4,
+        "within_240m_bounds": true,
+        "nominal_speed_mps": 3.6,
+        "estimated_transit_sec": 46.4,
+        "schema_version": "4.0.0"
+      },
+      "v5_morale_and_chokepoint_audit": {
+        "exact_3d_arc_length_m": 166.86,
+        "elevation_span_m": [
+          0.0,
+          2.4
+        ],
+        "nominal_speed_mps": 3.2,
+        "estimated_transit_sec": 52.1,
+        "enters_pg19_shrine_morale_aura_at_m": 133.87,
+        "chokepoint_crossfire_bonus_pct": 25,
+        "v5_vfx_normal_scale": 1.12
+      }
+    },
+    {
+      "route_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH",
+      "name_vi": "Thủy trình Thượng nguồn Hoàng Giang -> Phá Cống Đê Trị Thủy -> Thủy môn Đông Đầm Cả -> Thành Nội",
+      "name_en": "Upper Hoang Giang Sluice Breach & Dam Ca Lagoon Route",
+      "primary_direction": "RIVER_HOANG_GIANG",
+      "domain": "amphibious_water_to_land",
+      "total_length_m": 175.73,
+      "waypoint_count": 8,
+      "description": "Mũi thủy quân tinh nhuệ từ thượng nguồn Đông Nam sông Hoàng Giang công phá Cống Đê Trị Thủy (PG16), theo kênh nước xoắn ốc luồn qua Thủy môn Đông vào hồ Đầm Cả rồi đổ bộ thẳng vào lòng Thành Trung.",
+      "waypoints": [
+        {
+          "step": 1,
+          "wp_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH_WP01",
+          "pos": [
+            114.0,
+            0.0,
+            108.0
+          ],
+          "minimap_uv": [
+            0.975,
+            0.95
+          ],
+          "ring_zone": "RIVER_CHANNEL",
+          "action": "sail",
+          "segment_length_m": 0.0,
+          "cumulative_distance_m": 0.0,
+          "tactical_note": "Xuất phát từ thượng nguồn Đông Nam sông Hoàng Giang"
+        },
+        {
+          "step": 2,
+          "wp_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH_WP02",
+          "pos": [
+            78.0,
+            0.0,
+            102.0
+          ],
+          "minimap_uv": [
+            0.825,
+            0.925
+          ],
+          "ring_zone": "RIVER_CHANNEL",
+          "action": "sail",
+          "segment_length_m": 36.5,
+          "cumulative_distance_m": 36.5,
+          "tactical_note": "Áp sát cửa kênh dẫn nước vào hệ thống hào xoắn Cổ Loa"
+        },
+        {
+          "step": 3,
+          "wp_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH_WP03",
+          "pos": [
+            50.0,
+            0.2,
+            94.0
+          ],
+          "minimap_uv": [
+            0.7083,
+            0.8917
+          ],
+          "ring_zone": "RING_OUTER",
+          "action": "breach_gate",
+          "segment_length_m": 29.12,
+          "cumulative_distance_m": 65.62,
+          "target_structure": "bld_dyke_sluice",
+          "tactical_note": "Phá Đê trị thủy & cống hào nước (PG16, r=106m)"
+        },
+        {
+          "step": 4,
+          "wp_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH_WP04",
+          "pos": [
+            44.0,
+            0.0,
+            72.0
+          ],
+          "minimap_uv": [
+            0.6833,
+            0.8
+          ],
+          "ring_zone": "SPIRAL_MOAT_BASIN",
+          "action": "sail",
+          "segment_length_m": 22.8,
+          "cumulative_distance_m": 88.42,
+          "tactical_note": "Chèo theo hào nối vào Thủy môn Đầm Cả (giao chiến với Chiến thuyền Đông Sơn VO07)"
+        },
+        {
+          "step": 5,
+          "wp_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH_WP05",
+          "pos": [
+            34.0,
+            0.5,
+            56.0
+          ],
+          "minimap_uv": [
+            0.6417,
+            0.7333
+          ],
+          "ring_zone": "AMPHIBIOUS_LANDING",
+          "action": "beach_and_disembark",
+          "segment_length_m": 18.87,
+          "cumulative_distance_m": 107.29,
+          "tactical_note": "Đổ bộ lên bờ Bắc hồ nội thủy Đầm Cả bên trong vành đai Thành Trung (r=65m)"
+        },
+        {
+          "step": 6,
+          "wp_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH_WP06",
+          "pos": [
+            22.0,
+            1.6,
+            44.0
+          ],
+          "minimap_uv": [
+            0.5917,
+            0.6833
+          ],
+          "ring_zone": "SPIRAL_CORRIDOR_MIDDLE_TO_INNER",
+          "action": "spiral_march",
+          "segment_length_m": 17.01,
+          "cumulative_distance_m": 124.3,
+          "tactical_note": "Hợp lưu về hướng Cầu Hào Nội Nam"
+        },
+        {
+          "step": 7,
+          "wp_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH_WP07",
+          "pos": [
+            8.0,
+            2.1,
+            32.0
+          ],
+          "minimap_uv": [
+            0.5333,
+            0.6333
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "breach_gate",
+          "segment_length_m": 18.45,
+          "cumulative_distance_m": 142.75,
+          "target_structure": "bld_gatehouse_l1_l3",
+          "tactical_note": "Cửa Nam Thành Nội"
+        },
+        {
+          "step": 8,
+          "wp_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH_WP08",
+          "pos": [
+            0.0,
+            2.4,
+            0.0
+          ],
+          "minimap_uv": [
+            0.5,
+            0.5
+          ],
+          "ring_zone": "RING_INNER",
+          "action": "attack_palace",
+          "segment_length_m": 32.99,
+          "cumulative_distance_m": 175.74,
+          "target_structure": "bld_palace_l1_l3",
+          "tactical_note": "Điện An Dương Vương"
+        }
+      ],
+      "route_visual_telegraph_v2": {
+        "preview_line_hex": "#3B7A8C",
+        "preview_glow_hex": "#5EA2B0",
+        "dash_pattern_m": [
+          2.2,
+          1.4
+        ],
+        "banner_pillar_asset": "02_ASSETS_3D/environment/env_banner_flags_aulac.glb",
+        "computed_polyline_length_m": 175.73,
+        "length_delta_m": 0.01
+      },
+      "v3_geometry_audit": {
+        "recomputed_3d_length_m": 175.73,
+        "declared_length_m": 175.73,
+        "delta_m": 0.0,
+        "within_240m_map_bounds": true,
+        "zero_nan_inf": true
+      },
+      "v4_geometry_and_pacing_audit": {
+        "length_3d_exact_m": 175.73,
+        "waypoint_count": 8,
+        "elev_min_m": 0.0,
+        "elev_max_m": 2.4,
+        "within_240m_bounds": true,
+        "nominal_speed_mps": 3.6,
+        "estimated_transit_sec": 48.8,
+        "schema_version": "4.0.0"
+      },
+      "v5_morale_and_chokepoint_audit": {
+        "exact_3d_arc_length_m": 175.73,
+        "elevation_span_m": [
+          0.0,
+          2.4
+        ],
+        "nominal_speed_mps": 3.2,
+        "estimated_transit_sec": 54.9,
+        "enters_pg19_shrine_morale_aura_at_m": 142.75,
+        "chokepoint_crossfire_bonus_pct": 25,
+        "v5_vfx_normal_scale": 1.12
+      }
+    }
+  ],
+  "enemy_unit_archetypes": {
+    "enemy_qin_infantry": {
+      "unit_id": "enemy_qin_infantry",
+      "task_ref": "VO13",
+      "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb",
+      "name_vi": "Bộ binh giáo/kích quân Tần-Triệu",
+      "armor_class": "INFANTRY_LIGHT",
+      "domain": "land",
+      "threat_weight": 1.0,
+      "bounty_l1_l3": [
+        {
+          "rice": 2,
+          "bronze": 1,
+          "wood": 0
+        },
+        {
+          "rice": 3,
+          "bronze": 1,
+          "wood": 0
+        },
+        {
+          "rice": 5,
+          "bronze": 2,
+          "wood": 0
+        }
+      ],
+      "levels": {
+        "1": {
+          "wave_tier": "Waves 1-2",
+          "hp": 125,
+          "armor": 2,
+          "armor_penetration": 1,
+          "attack_damage": 14,
+          "attack_interval_sec": 1.25,
+          "dps": 11.2,
+          "attack_range_m": 2.1,
+          "move_speed_mps": 4.1
+        },
+        "2": {
+          "wave_tier": "Waves 3-4",
+          "hp": 190,
+          "armor": 4,
+          "armor_penetration": 2,
+          "attack_damage": 21,
+          "attack_interval_sec": 1.2,
+          "dps": 17.5,
+          "attack_range_m": 2.1,
+          "move_speed_mps": 4.3
+        },
+        "3": {
+          "wave_tier": "Waves 5-6",
+          "hp": 280,
+          "armor": 6,
+          "armor_penetration": 4,
+          "attack_damage": 30,
+          "attack_interval_sec": 1.15,
+          "dps": 26.09,
+          "attack_range_m": 2.2,
+          "move_speed_mps": 4.5
+        }
+      },
+      "priority_targets": [
+        "unit_aulac_spearman",
+        "unit_aulac_crossbowman",
+        "bld_gatehouse_l1_l3",
+        "bld_palace_l1_l3"
+      ],
+      "stylized_pbr_v2": {
+        "primary_hex": "#2C303A",
+        "accent_hex": "#5C2A35",
+        "metallic": 0.72,
+        "roughness": 0.48,
+        "emissive_torch_hex": null,
+        "pg29_vfx_binding": "dust_march_light",
+        "rts_silhouette_scale_factor": 1.0
+      },
+      "v3_verified_drive_glb": {
+        "file_name": "enemy_qin_infantry.glb",
+        "drive_file_id": "1ceJ0qbkiBahf32x1Y8WR_J3us3AspczB",
+        "drive_url": "https://drive.google.com/file/d/1ceJ0qbkiBahf32x1Y8WR_J3us3AspczB/view?usp=drivesdk",
+        "file_size_bytes": 332364,
+        "file_size_mb": 0.317,
+        "within_0_6_mb_unit_budget": true,
+        "pbr_tier": "v3_stylized_pbr",
+        "night_emissive_enabled": false
+      }
+    },
+    "enemy_qin_shieldbearer": {
+      "unit_id": "enemy_qin_shieldbearer",
+      "task_ref": "VO14",
+      "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_shieldbearer.glb",
+      "name_vi": "Lính khiên nặng quân Tần",
+      "armor_class": "INFANTRY_SHIELD",
+      "domain": "land",
+      "threat_weight": 2.2,
+      "bounty_l1_l3": [
+        {
+          "rice": 3,
+          "bronze": 2,
+          "wood": 0
+        },
+        {
+          "rice": 5,
+          "bronze": 3,
+          "wood": 0
+        },
+        {
+          "rice": 7,
+          "bronze": 4,
+          "wood": 0
+        }
+      ],
+      "levels": {
+        "1": {
+          "wave_tier": "Waves 2-3",
+          "hp": 230,
+          "armor": 7,
+          "armor_penetration": 1,
+          "attack_damage": 13,
+          "attack_interval_sec": 1.35,
+          "dps": 9.63,
+          "attack_range_m": 1.8,
+          "move_speed_mps": 3.3
+        },
+        "2": {
+          "wave_tier": "Waves 4-5",
+          "hp": 350,
+          "armor": 11,
+          "armor_penetration": 2,
+          "attack_damage": 19,
+          "attack_interval_sec": 1.3,
+          "dps": 14.62,
+          "attack_range_m": 1.8,
+          "move_speed_mps": 3.5
+        },
+        "3": {
+          "wave_tier": "Wave 6 Elite",
+          "hp": 520,
+          "armor": 15,
+          "armor_penetration": 4,
+          "attack_damage": 27,
+          "attack_interval_sec": 1.25,
+          "dps": 21.6,
+          "attack_range_m": 1.9,
+          "move_speed_mps": 3.6
+        }
+      },
+      "priority_targets": [
+        "bld_gatehouse_l1_l3",
+        "unit_aulac_spearman",
+        "bld_crossbow_tower_l1_l3",
+        "bld_palace_l1_l3"
+      ],
+      "stylized_pbr_v2": {
+        "primary_hex": "#2C303A",
+        "accent_hex": "#8E95A3",
+        "metallic": 0.82,
+        "roughness": 0.42,
+        "emissive_torch_hex": null,
+        "pg29_vfx_binding": "shield_spark_bronze",
+        "rts_silhouette_scale_factor": 1.0
+      },
+      "v3_verified_drive_glb": {
+        "file_name": "enemy_qin_shieldbearer.glb",
+        "drive_file_id": "1aowkduH2L-1M1j7MWslAIO36ylKGUyWW",
+        "drive_url": "https://drive.google.com/file/d/1aowkduH2L-1M1j7MWslAIO36ylKGUyWW/view?usp=drivesdk",
+        "file_size_bytes": 183244,
+        "file_size_mb": 0.1748,
+        "within_0_6_mb_unit_budget": true,
+        "pbr_tier": "v3_stylized_pbr",
+        "night_emissive_enabled": false
+      }
+    },
+    "enemy_qin_archer": {
+      "unit_id": "enemy_qin_archer",
+      "task_ref": "VO15",
+      "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_archer.glb",
+      "name_vi": "Cung/nỏ thủ quân địch",
+      "armor_class": "RANGED",
+      "domain": "land",
+      "threat_weight": 1.4,
+      "bounty_l1_l3": [
+        {
+          "rice": 2,
+          "bronze": 1,
+          "wood": 0
+        },
+        {
+          "rice": 4,
+          "bronze": 2,
+          "wood": 0
+        },
+        {
+          "rice": 6,
+          "bronze": 3,
+          "wood": 0
+        }
+      ],
+      "levels": {
+        "1": {
+          "wave_tier": "Waves 1-2",
+          "hp": 85,
+          "armor": 1,
+          "armor_penetration": 2,
+          "attack_damage": 13,
+          "attack_interval_sec": 1.65,
+          "dps": 7.88,
+          "attack_range_m": 16.5,
+          "move_speed_mps": 4.0
+        },
+        "2": {
+          "wave_tier": "Waves 3-4",
+          "hp": 130,
+          "armor": 2,
+          "armor_penetration": 3,
+          "attack_damage": 19,
+          "attack_interval_sec": 1.55,
+          "dps": 12.26,
+          "attack_range_m": 18.0,
+          "move_speed_mps": 4.2
+        },
+        "3": {
+          "wave_tier": "Waves 5-6",
+          "hp": 190,
+          "armor": 3,
+          "armor_penetration": 5,
+          "attack_damage": 27,
+          "attack_interval_sec": 1.45,
+          "dps": 18.62,
+          "attack_range_m": 19.5,
+          "move_speed_mps": 4.3
+        }
+      },
+      "priority_targets": [
+        "unit_aulac_crossbowman",
+        "unit_aulac_spearman",
+        "bld_watchtower_bell",
+        "bld_palace_l1_l3"
+      ],
+      "stylized_pbr_v2": {
+        "primary_hex": "#5C2A35",
+        "accent_hex": "#8E95A3",
+        "metallic": 0.45,
+        "roughness": 0.62,
+        "emissive_torch_hex": null,
+        "pg29_vfx_binding": "arrow_volley_qin",
+        "rts_silhouette_scale_factor": 1.0
+      },
+      "v3_verified_drive_glb": {
+        "file_name": "enemy_qin_archer.glb",
+        "drive_file_id": "14oeyGmS-DG9cJBlaK4aav6Z7g7MhmRjV",
+        "drive_url": "https://drive.google.com/file/d/14oeyGmS-DG9cJBlaK4aav6Z7g7MhmRjV/view?usp=drivesdk",
+        "file_size_bytes": 453928,
+        "file_size_mb": 0.4329,
+        "within_0_6_mb_unit_budget": true,
+        "pbr_tier": "v3_stylized_pbr",
+        "night_emissive_enabled": true
+      }
+    },
+    "enemy_qin_cavalry": {
+      "unit_id": "enemy_qin_cavalry",
+      "task_ref": "VO16",
+      "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_cavalry.glb",
+      "name_vi": "Kỵ binh giáp sắt quân địch",
+      "armor_class": "CAVALRY",
+      "domain": "land",
+      "threat_weight": 2.8,
+      "bounty_l1_l3": [
+        {
+          "rice": 4,
+          "bronze": 2,
+          "wood": 0
+        },
+        {
+          "rice": 6,
+          "bronze": 4,
+          "wood": 0
+        },
+        {
+          "rice": 9,
+          "bronze": 6,
+          "wood": 0
+        }
+      ],
+      "levels": {
+        "1": {
+          "wave_tier": "Wave 2",
+          "hp": 220,
+          "armor": 4,
+          "armor_penetration": 3,
+          "attack_damage": 23,
+          "attack_interval_sec": 1.25,
+          "dps": 18.4,
+          "attack_range_m": 2.3,
+          "move_speed_mps": 6.8
+        },
+        "2": {
+          "wave_tier": "Waves 3-4",
+          "hp": 335,
+          "armor": 7,
+          "armor_penetration": 5,
+          "attack_damage": 34,
+          "attack_interval_sec": 1.2,
+          "dps": 28.33,
+          "attack_range_m": 2.4,
+          "move_speed_mps": 7.1
+        },
+        "3": {
+          "wave_tier": "Waves 5-6",
+          "hp": 495,
+          "armor": 10,
+          "armor_penetration": 7,
+          "attack_damage": 48,
+          "attack_interval_sec": 1.15,
+          "dps": 41.74,
+          "attack_range_m": 2.5,
+          "move_speed_mps": 7.4
+        }
+      },
+      "priority_targets": [
+        "unit_aulac_crossbowman",
+        "bld_rice_farm_l1_l3",
+        "bld_market_l1_l3",
+        "bld_palace_l1_l3"
+      ],
+      "stylized_pbr_v2": {
+        "primary_hex": "#2C303A",
+        "accent_hex": "#5C2A35",
+        "metallic": 0.76,
+        "roughness": 0.44,
+        "emissive_torch_hex": null,
+        "pg29_vfx_binding": "hoof_dust_trail",
+        "rts_silhouette_scale_factor": 1.0
+      },
+      "v3_verified_drive_glb": {
+        "file_name": "enemy_qin_cavalry.glb",
+        "drive_file_id": "1LWcTvLIlhAnaxMw8CoT17caQpQSC5o1v",
+        "drive_url": "https://drive.google.com/file/d/1LWcTvLIlhAnaxMw8CoT17caQpQSC5o1v/view?usp=drivesdk",
+        "file_size_bytes": 369696,
+        "file_size_mb": 0.3526,
+        "within_0_6_mb_unit_budget": true,
+        "pbr_tier": "v2_stylized_pbr",
+        "night_emissive_enabled": false
+      }
+    },
+    "enemy_qin_sapper_torch": {
+      "unit_id": "enemy_qin_sapper_torch",
+      "task_ref": "VO21",
+      "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_sapper_torch.glb",
+      "name_vi": "Công binh đuốc đốt bẫy",
+      "armor_class": "INFANTRY_LIGHT",
+      "domain": "land",
+      "threat_weight": 1.6,
+      "bounty_l1_l3": [
+        {
+          "rice": 3,
+          "bronze": 1,
+          "wood": 0
+        },
+        {
+          "rice": 4,
+          "bronze": 2,
+          "wood": 0
+        },
+        {
+          "rice": 6,
+          "bronze": 3,
+          "wood": 0
+        }
+      ],
+      "levels": {
+        "1": {
+          "wave_tier": "Waves 2-3",
+          "hp": 100,
+          "armor": 1,
+          "armor_penetration": 2,
+          "attack_damage": 18,
+          "attack_interval_sec": 1.1,
+          "dps": 16.36,
+          "attack_range_m": 1.8,
+          "move_speed_mps": 5.3
+        },
+        "2": {
+          "wave_tier": "Waves 4-5",
+          "hp": 150,
+          "armor": 2,
+          "armor_penetration": 3,
+          "attack_damage": 27,
+          "attack_interval_sec": 1.05,
+          "dps": 25.71,
+          "attack_range_m": 1.9,
+          "move_speed_mps": 5.6
+        },
+        "3": {
+          "wave_tier": "Wave 6",
+          "hp": 220,
+          "armor": 4,
+          "armor_penetration": 5,
+          "attack_damage": 38,
+          "attack_interval_sec": 1.0,
+          "dps": 38.0,
+          "attack_range_m": 2.0,
+          "move_speed_mps": 5.9
+        }
+      },
+      "priority_targets": [
+        "bld_trap_stakes_caltrops",
+        "bld_wall_straight_corner",
+        "bld_rice_farm_l1_l3",
+        "bld_house_l1_l3"
+      ],
+      "stylized_pbr_v2": {
+        "primary_hex": "#5C2A35",
+        "accent_hex": "#FF7A28",
+        "metallic": 0.3,
+        "roughness": 0.68,
+        "emissive_torch_hex": "#FF7A28",
+        "pg29_vfx_binding": "fire_torch_embers",
+        "rts_silhouette_scale_factor": 1.0
+      },
+      "v3_verified_drive_glb": {
+        "file_name": "enemy_qin_sapper_torch.glb",
+        "drive_file_id": "1yw5eSZ86bXXUAycwOH4lmxO6wmSEFi3m",
+        "drive_url": "https://drive.google.com/file/d/1yw5eSZ86bXXUAycwOH4lmxO6wmSEFi3m/view?usp=drivesdk",
+        "file_size_bytes": 301412,
+        "file_size_mb": 0.2874,
+        "within_0_6_mb_unit_budget": true,
+        "pbr_tier": "v3_stylized_pbr",
+        "night_emissive_enabled": true
+      }
+    },
+    "enemy_qin_ram": {
+      "unit_id": "enemy_qin_ram",
+      "task_ref": "VO17",
+      "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_ram.glb",
+      "name_vi": "Xe công thành đục cổng",
+      "armor_class": "SIEGE_ENGINE",
+      "domain": "land",
+      "threat_weight": 6.5,
+      "bounty_l1_l3": [
+        {
+          "rice": 12,
+          "bronze": 8,
+          "wood": 10
+        },
+        {
+          "rice": 18,
+          "bronze": 12,
+          "wood": 15
+        },
+        {
+          "rice": 26,
+          "bronze": 18,
+          "wood": 22
+        }
+      ],
+      "levels": {
+        "1": {
+          "wave_tier": "Wave 4",
+          "hp": 680,
+          "armor": 9,
+          "armor_penetration": 8,
+          "attack_damage": 75,
+          "attack_interval_sec": 2.5,
+          "dps": 30.0,
+          "attack_range_m": 2.5,
+          "move_speed_mps": 2.2
+        },
+        "2": {
+          "wave_tier": "Wave 5",
+          "hp": 1020,
+          "armor": 13,
+          "armor_penetration": 11,
+          "attack_damage": 110,
+          "attack_interval_sec": 2.4,
+          "dps": 45.83,
+          "attack_range_m": 2.5,
+          "move_speed_mps": 2.3
+        },
+        "3": {
+          "wave_tier": "Wave 6",
+          "hp": 1520,
+          "armor": 17,
+          "armor_penetration": 15,
+          "attack_damage": 160,
+          "attack_interval_sec": 2.3,
+          "dps": 69.57,
+          "attack_range_m": 2.6,
+          "move_speed_mps": 2.5
+        }
+      },
+      "priority_targets": [
+        "bld_gatehouse_l1_l3",
+        "bld_wall_straight_corner",
+        "bld_palace_l1_l3"
+      ],
+      "stylized_pbr_v2": {
+        "primary_hex": "#54361E",
+        "accent_hex": "#2C303A",
+        "metallic": 0.65,
+        "roughness": 0.58,
+        "emissive_torch_hex": null,
+        "pg29_vfx_binding": "ram_gate_impact_dust",
+        "rts_silhouette_scale_factor": 1.15
+      },
+      "v3_verified_drive_glb": {
+        "file_name": "enemy_qin_ram.glb",
+        "drive_file_id": "1ela6hHUT6YzWSzC4QSvd0626TN1OKDmz",
+        "drive_url": "https://drive.google.com/file/d/1ela6hHUT6YzWSzC4QSvd0626TN1OKDmz/view?usp=drivesdk",
+        "file_size_bytes": 358952,
+        "file_size_mb": 0.3423,
+        "within_0_6_mb_unit_budget": true,
+        "pbr_tier": "v2_stylized_pbr",
+        "night_emissive_enabled": false
+      }
+    },
+    "enemy_qin_siege_tower": {
+      "unit_id": "enemy_qin_siege_tower",
+      "task_ref": "VO18",
+      "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_siege_tower.glb",
+      "name_vi": "Tháp công thành gỗ 3 tầng",
+      "armor_class": "SIEGE_ENGINE",
+      "domain": "land",
+      "threat_weight": 8.5,
+      "bounty_l1_l3": [
+        {
+          "rice": 15,
+          "bronze": 10,
+          "wood": 15
+        },
+        {
+          "rice": 22,
+          "bronze": 15,
+          "wood": 20
+        },
+        {
+          "rice": 32,
+          "bronze": 22,
+          "wood": 30
+        }
+      ],
+      "levels": {
+        "1": {
+          "wave_tier": "Wave 5",
+          "hp": 850,
+          "armor": 8,
+          "armor_penetration": 4,
+          "attack_damage": 35,
+          "troop_payload": 4,
+          "attack_interval_sec": 2.0,
+          "dps": 17.5,
+          "attack_range_m": 14.0,
+          "move_speed_mps": 1.9
+        },
+        "2": {
+          "wave_tier": "Wave 5 Late",
+          "hp": 1280,
+          "armor": 11,
+          "armor_penetration": 6,
+          "attack_damage": 52,
+          "troop_payload": 6,
+          "attack_interval_sec": 1.9,
+          "dps": 27.37,
+          "attack_range_m": 15.0,
+          "move_speed_mps": 2.0
+        },
+        "3": {
+          "wave_tier": "Wave 6",
+          "hp": 1880,
+          "armor": 15,
+          "armor_penetration": 9,
+          "attack_damage": 74,
+          "troop_payload": 8,
+          "attack_interval_sec": 1.8,
+          "dps": 41.11,
+          "attack_range_m": 16.0,
+          "move_speed_mps": 2.1
+        }
+      },
+      "priority_targets": [
+        "bld_wall_straight_corner",
+        "bld_crossbow_tower_l1_l3",
+        "bld_palace_l1_l3"
+      ],
+      "stylized_pbr_v2": {
+        "primary_hex": "#54361E",
+        "accent_hex": "#5C2A35",
+        "metallic": 0.55,
+        "roughness": 0.64,
+        "emissive_torch_hex": "#FF7A28",
+        "pg29_vfx_binding": "siege_tower_creak_flames",
+        "rts_silhouette_scale_factor": 1.15
+      },
+      "v3_verified_drive_glb": {
+        "file_name": "enemy_qin_siege_tower.glb",
+        "drive_file_id": "1HfCTySY5ikpeKS8saOaODASHpo-HOy62",
+        "drive_url": "https://drive.google.com/file/d/1HfCTySY5ikpeKS8saOaODASHpo-HOy62/view?usp=drivesdk",
+        "file_size_bytes": 347168,
+        "file_size_mb": 0.3311,
+        "within_0_6_mb_unit_budget": true,
+        "pbr_tier": "v2_stylized_pbr",
+        "night_emissive_enabled": true
+      }
+    },
+    "enemy_qin_assault_boat": {
+      "unit_id": "enemy_qin_assault_boat",
+      "task_ref": "VO19",
+      "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_assault_boat.glb",
+      "name_vi": "Thuyền đổ bộ sông Hoàng Giang",
+      "armor_class": "NAVAL_BOAT",
+      "domain": "water",
+      "threat_weight": 5.0,
+      "bounty_l1_l3": [
+        {
+          "rice": 10,
+          "bronze": 5,
+          "wood": 12
+        },
+        {
+          "rice": 15,
+          "bronze": 8,
+          "wood": 18
+        },
+        {
+          "rice": 22,
+          "bronze": 12,
+          "wood": 25
+        }
+      ],
+      "levels": {
+        "1": {
+          "wave_tier": "Wave 3",
+          "hp": 440,
+          "armor": 5,
+          "armor_penetration": 3,
+          "attack_damage": 22,
+          "troop_payload": 4,
+          "attack_interval_sec": 1.7,
+          "dps": 12.94,
+          "attack_range_m": 15.0,
+          "move_speed_mps": 4.8
+        },
+        "2": {
+          "wave_tier": "Waves 4-5",
+          "hp": 660,
+          "armor": 8,
+          "armor_penetration": 5,
+          "attack_damage": 32,
+          "troop_payload": 6,
+          "attack_interval_sec": 1.6,
+          "dps": 20.0,
+          "attack_range_m": 16.5,
+          "move_speed_mps": 5.1
+        },
+        "3": {
+          "wave_tier": "Wave 6",
+          "hp": 980,
+          "armor": 11,
+          "armor_penetration": 8,
+          "attack_damage": 46,
+          "troop_payload": 8,
+          "attack_interval_sec": 1.5,
+          "dps": 30.67,
+          "attack_range_m": 18.0,
+          "move_speed_mps": 5.4
+        }
+      },
+      "priority_targets": [
+        "bld_river_dock_l1_l3",
+        "bld_dyke_sluice",
+        "unit_aulac_warboat"
+      ],
+      "stylized_pbr_v2": {
+        "primary_hex": "#7D522D",
+        "accent_hex": "#3B7A8C",
+        "metallic": 0.2,
+        "roughness": 0.66,
+        "emissive_torch_hex": null,
+        "pg29_vfx_binding": "hoang_giang_water_wake",
+        "rts_silhouette_scale_factor": 1.0
+      },
+      "v3_verified_drive_glb": {
+        "file_name": "enemy_qin_assault_boat.glb",
+        "drive_file_id": "1GUa0HQfa0gkQ1qiGvxq2_vURHf0Pl3Hl",
+        "drive_url": "https://drive.google.com/file/d/1GUa0HQfa0gkQ1qiGvxq2_vURHf0Pl3Hl/view?usp=drivesdk",
+        "file_size_bytes": 251984,
+        "file_size_mb": 0.2403,
+        "within_0_6_mb_unit_budget": true,
+        "pbr_tier": "v2_stylized_pbr",
+        "night_emissive_enabled": true
+      }
+    },
+    "enemy_qin_general_boss": {
+      "unit_id": "enemy_qin_general_boss",
+      "task_ref": "VO20",
+      "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_general_boss.glb",
+      "name_vi": "Chủ Tướng Quân Xâm Lược (Boss Đợt 6)",
+      "armor_class": "HERO_BOSS",
+      "domain": "land",
+      "threat_weight": 28.0,
+      "bounty_l1_l3": [
+        {
+          "rice": 150,
+          "bronze": 100,
+          "wood": 80
+        },
+        {
+          "rice": 220,
+          "bronze": 150,
+          "wood": 120
+        },
+        {
+          "rice": 320,
+          "bronze": 220,
+          "wood": 180
+        }
+      ],
+      "levels": {
+        "1": {
+          "wave_tier": "Story Mode Boss",
+          "hp": 3200,
+          "armor": 12,
+          "armor_penetration": 10,
+          "attack_damage": 85,
+          "cleave_radius_m": 3.2,
+          "attack_interval_sec": 1.5,
+          "dps": 56.67,
+          "attack_range_m": 3.0,
+          "move_speed_mps": 4.2
+        },
+        "2": {
+          "wave_tier": "Standard Campaign Boss (Wave 6)",
+          "hp": 4800,
+          "armor": 16,
+          "armor_penetration": 13,
+          "attack_damage": 120,
+          "cleave_radius_m": 3.5,
+          "attack_interval_sec": 1.4,
+          "dps": 85.71,
+          "attack_range_m": 3.2,
+          "move_speed_mps": 4.4
+        },
+        "3": {
+          "wave_tier": "Heroic Challenge Boss",
+          "hp": 7200,
+          "armor": 20,
+          "armor_penetration": 17,
+          "attack_damage": 170,
+          "cleave_radius_m": 3.8,
+          "attack_interval_sec": 1.3,
+          "dps": 130.77,
+          "attack_range_m": 3.4,
+          "move_speed_mps": 4.6
+        }
+      },
+      "priority_targets": [
+        "char_hero_an_duong_vuong",
+        "char_hero_cao_lo",
+        "bld_gatehouse_l1_l3",
+        "bld_palace_l1_l3"
+      ],
+      "scale_multiplier": 1.4,
+      "command_aura": {
+        "radius_m": 18.0,
+        "ally_armor_bonus": 4,
+        "ally_move_speed_bonus_pct": 15,
+        "ally_attack_damage_bonus_pct": 20
+      },
+      "stylized_pbr_v2": {
+        "primary_hex": "#2C303A",
+        "accent_hex": "#D9A738",
+        "metallic": 0.88,
+        "roughness": 0.34,
+        "emissive_torch_hex": "#FF7A28",
+        "pg29_vfx_binding": "boss_crimson_aura_banner",
+        "rts_silhouette_scale_factor": 1.25
+      },
+      "v3_verified_drive_glb": {
+        "file_name": "enemy_qin_general_boss.glb",
+        "drive_file_id": "1EM8ZvmSGK8CXI3ZcMHfn-k4tAy6f9x2q",
+        "drive_url": "https://drive.google.com/file/d/1EM8ZvmSGK8CXI3ZcMHfn-k4tAy6f9x2q/view?usp=drivesdk",
+        "file_size_bytes": 539532,
+        "file_size_mb": 0.5145,
+        "within_0_6_mb_unit_budget": true,
+        "pbr_tier": "v3_stylized_pbr",
+        "night_emissive_enabled": true
+      }
+    }
+  },
+  "waves": [
+    {
+      "wave_number": 1,
+      "wave_id": "WAVE_01_NORTHERN_VANGUARD",
+      "pg01_phase_label": "Đợt 1 — Quân Trinh Sát Biên Viễn",
+      "historical_year_bce": 214,
+      "era_context": "Chiến dịch Lĩnh Nam của Hiệu úy Đồ Thư nhà Tần",
+      "title_vi": "Đợt 1: Quân Trinh Sát Biên Viễn Phương Bắc",
+      "title_en": "Wave 1: Northern Frontier Scouting Vanguard",
+      "enemy_commander": "Đô úy Tiên phong quân Tần",
+      "lighting_preset_day": "DAWN_BUILD_CITADEL",
+      "lighting_preset_night": "DUSK_WARNING_TORCH",
+      "audio_theme_day": "pentatonic_morning_flute_drum",
+      "audio_theme_combat": "war_drum_bronze_tier1",
+      "prep_phase_duration_sec": 75,
+      "warning_horn_lead_sec": 12,
+      "estimated_combat_duration_sec": 65,
+      "active_directions": [
+        "NORTH"
+      ],
+      "expected_player_economy_milestone": "Dựng 2 Ruộng lúa L1, 1 Lò đúc đồng L1, 1 Nhà sàn L1 và 2 Chòi nỏ L1 giữ cửa Bắc.",
+      "narrative_briefing_vi": "Mùa thu năm 214 TCN, toán quân trinh sát đầu tiên của nhà Tần men theo Đồi Bắc Trấn Vũ tiến xuống thăm dò hư thực của Loa Thành vừa đắp.",
+      "tactical_hint_vi": "Dựng 2 Ruộng lúa L1, 1 Lò đúc đồng L1, 1 Nhà sàn L1 lấy đà kinh tế ban ngày và đặt 2 Chòi nỏ L1 khóa chặt Cầu Hào Ngoại Bắc.",
+      "spawn_groups": [
+        {
+          "group_id": "W1_G01_NORTH_PROBE",
+          "spawn_delay_sec": 0.0,
+          "spawn_interval_sec": 1.4,
+          "direction": "NORTH",
+          "spawn_point_id": "SPAWN_NORTH_MAIN",
+          "route_id": "ROUTE_NORTH_SPIRAL_EAST",
+          "unit_id": "enemy_qin_infantry",
+          "count": 8,
+          "level_tier": 1,
+          "formation": "line_column_2x4",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb"
+        },
+        {
+          "group_id": "W1_G02_NORTH_FLANK_ARCHERS",
+          "spawn_delay_sec": 12.0,
+          "spawn_interval_sec": 1.6,
+          "direction": "NORTH",
+          "spawn_point_id": "SPAWN_NORTH_FLANK_NW",
+          "route_id": "ROUTE_NORTH_FLANK_WEST",
+          "unit_id": "enemy_qin_archer",
+          "count": 4,
+          "level_tier": 1,
+          "formation": "ranged_line",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_archer.glb"
+        },
+        {
+          "group_id": "W1_G03_NORTH_MAIN_PUSH",
+          "spawn_delay_sec": 22.0,
+          "spawn_interval_sec": 1.2,
+          "direction": "NORTH",
+          "spawn_point_id": "SPAWN_NORTH_MAIN",
+          "route_id": "ROUTE_NORTH_SPIRAL_EAST",
+          "unit_id": "enemy_qin_infantry",
+          "count": 10,
+          "level_tier": 1,
+          "formation": "phalanx_wedge",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb"
+        }
+      ],
+      "rewards": {
+        "base_completion_reward": {
+          "rice": 65,
+          "bronze": 25,
+          "wood": 60
+        },
+        "population_cap_bonus": 4,
+        "no_outer_ring_breach_bonus": {
+          "rice": 20,
+          "bronze": 10,
+          "wood": 15
+        },
+        "palace_unscathed_bonus": {
+          "rice": 15,
+          "bronze": 10,
+          "wood": 10
+        },
+        "unlocks": [
+          "bld_barracks_l1_l3",
+          "bld_trap_stakes_caltrops",
+          "bld_river_dock_l1_l3"
+        ],
+        "steam_achievement_trigger": "ACH_01_FIRST_STAND_AT_NORTH_GATE"
+      },
+      "metrics": {
+        "direct_spawned_units": 22,
+        "amphibious_disembarked_units": 0,
+        "siege_tower_deployed_units": 0,
+        "boss_escort_units": 0,
+        "total_wave_combatants": 22,
+        "total_threat_score": 23.6,
+        "estimated_kill_bounty_total": {
+          "rice": 44,
+          "bronze": 22,
+          "wood": 0
+        }
+      },
+      "pg28_lighting_day_key": "dawn_build",
+      "pg28_lighting_night_key": "dusk_alert",
+      "stylized_pbr_v2_atmosphere": {
+        "day_preset": {
+          "pg28_key": "dawn_build",
+          "sun_elevation_deg": 18.0,
+          "fog_density": 0.0042,
+          "torch_emissive_mult": 0.35,
+          "rim_contrast_ratio": 1.15,
+          "sky_tint_hex": "#F0E2C8"
+        },
+        "night_preset": {
+          "pg28_key": "dusk_alert",
+          "sun_elevation_deg": 9.5,
+          "fog_density": 0.0055,
+          "torch_emissive_mult": 1.45,
+          "rim_contrast_ratio": 1.35,
+          "sky_tint_hex": "#C89B54"
+        },
+        "vfx_intensity_scale": 1.0,
+        "water_foam_visibility": "ambient"
+      },
+      "v3_pbr_combat_telegraph_profile": {
+        "torchlight_density": 0.35,
+        "bronze_arrow_trail_emissive": 1.6,
+        "fog_tint_hex": "#2A3348",
+        "water_specular_boost": 1.0,
+        "boss_aura_emissive": 0.0,
+        "telegraph_cue_vi": "Cờ đen viền sắt phương Bắc và ánh đuốc trinh sát nhẹ trên đồi Bắc"
+      },
+      "v4_tangent_pbr_lighting_and_vfx_budget": {
+        "tangent_normal_mapping_enabled": true,
+        "vfx_asset_ref": "02_ASSETS_3D/vfx/vfx_projectiles_traps.glb (v4.0)",
+        "max_active_bolt_instances": 42,
+        "max_active_divine_volley_arcs": 3,
+        "water_caustics_intensity": 0.5,
+        "bronze_drum_emissive_pulse_hz": 0.77,
+        "shadow_cascade_bias": 0.0008,
+        "recommended_lod_switch_m": 62.0,
+        "boss_shockwave_enabled": false
+      },
+      "v5_morale_aura_and_chokepoint_synergy": {
+        "pg19_shrine_v5_aura_radius_m": 42.0,
+        "morale_attack_speed_buff_pct": 12,
+        "bronze_drum_shockwave_cooldown_sec": 32.0,
+        "v5_vfx_ref_id": "1Sr5Z71jkIxohyLu-Zb9PIrTMnASmuGRr",
+        "v5_divine_volley_emissive_factor": [
+          1.0,
+          0.88,
+          0.4
+        ],
+        "v5_water_drum_emissive_factor": [
+          0.94,
+          0.92,
+          0.78
+        ],
+        "max_concurrent_vfx_instances": 24,
+        "target_gpu_vfx_frame_budget_ms": 0.45
+      }
+    },
+    {
+      "wave_number": 2,
+      "wave_id": "WAVE_02_NORTH_EAST_CAVALRY_AND_ARCHERS",
+      "pg01_phase_label": "Đợt 2 — Kỵ Binh & Cung Thủ Phương Bắc",
+      "historical_year_bce": 210,
+      "era_context": "Quân Tần chia hai gọng kìm Bắc - Đông tập kích Gia Lâm",
+      "title_vi": "Đợt 2: Kỵ Binh & Cung Thủ Gọng Kìm Bắc – Đông",
+      "title_en": "Wave 2: North-East Cavalry & Archer Pincer",
+      "enemy_commander": "Hiệu úy Kỵ xạ Đông Đạo",
+      "lighting_preset_day": "NOON_GOLDEN_DONG_SON",
+      "lighting_preset_night": "NIGHT_SIEGE_INDIGO",
+      "audio_theme_day": "pentatonic_harvest_bronze",
+      "audio_theme_combat": "war_drum_cavalry_gallop",
+      "prep_phase_duration_sec": 85,
+      "warning_horn_lead_sec": 14,
+      "estimated_combat_duration_sec": 80,
+      "active_directions": [
+        "NORTH",
+        "EAST"
+      ],
+      "expected_player_economy_milestone": "Mở Doanh trại Cao Lỗ L1 (Giáo đồng + Xạ thủ nỏ), gia cố Tường đất L1 và Bến thuyền L1.",
+      "narrative_briefing_vi": "Không khoan thủng được Cửa Bắc, quân giặc tung Thiết kỵ tốc độ cao (6.8 m/s) và Cung nỏ thủ vòng sang Lộ Đông Gia Lâm đánh gọng kìm hai mặt kết hợp Công binh đuốc đốt lũy tre.",
+      "tactical_hint_vi": "Mở Doanh trại Cao Lỗ L1 chiêu mộ Bộ binh giáo đồng khắc chế Kỵ binh trước Cầu Hào Ngoại Đông, đồng thời gia cố Tường đất L1 và xây Bến thuyền L1 chuẩn bị mặt sông.",
+      "spawn_groups": [
+        {
+          "group_id": "W2_G01_NORTH_SHIELD_AND_SPEAR",
+          "spawn_delay_sec": 0.0,
+          "spawn_interval_sec": 1.2,
+          "direction": "NORTH",
+          "spawn_point_id": "SPAWN_NORTH_MAIN",
+          "route_id": "ROUTE_NORTH_SPIRAL_EAST",
+          "unit_id": "enemy_qin_infantry",
+          "count": 10,
+          "level_tier": 1,
+          "formation": "shield_wall_2x5",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb"
+        },
+        {
+          "group_id": "W2_G02_NORTH_HEAVY_VANGUARD",
+          "spawn_delay_sec": 6.0,
+          "spawn_interval_sec": 1.5,
+          "direction": "NORTH",
+          "spawn_point_id": "SPAWN_NORTH_MAIN",
+          "route_id": "ROUTE_NORTH_SPIRAL_EAST",
+          "unit_id": "enemy_qin_shieldbearer",
+          "count": 4,
+          "level_tier": 1,
+          "formation": "iron_tortoise_2x2",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_shieldbearer.glb"
+        },
+        {
+          "group_id": "W2_G03_EAST_SHOCK_CAVALRY",
+          "spawn_delay_sec": 14.0,
+          "spawn_interval_sec": 1.5,
+          "direction": "EAST",
+          "spawn_point_id": "SPAWN_EAST_MAIN",
+          "route_id": "ROUTE_EAST_SPIRAL_MAIN",
+          "unit_id": "enemy_qin_cavalry",
+          "count": 6,
+          "level_tier": 1,
+          "formation": "cavalry_wedge",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_cavalry.glb"
+        },
+        {
+          "group_id": "W2_G04_EAST_TORCH_SAPPERS",
+          "spawn_delay_sec": 22.0,
+          "spawn_interval_sec": 1.3,
+          "direction": "EAST",
+          "spawn_point_id": "SPAWN_EAST_FLANK_NE",
+          "route_id": "ROUTE_EAST_FLANK_CONVERGE",
+          "unit_id": "enemy_qin_sapper_torch",
+          "count": 6,
+          "level_tier": 1,
+          "formation": "skirmish_loose",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_sapper_torch.glb"
+        },
+        {
+          "group_id": "W2_G05_EAST_ARCHER_COVER",
+          "spawn_delay_sec": 28.0,
+          "spawn_interval_sec": 1.3,
+          "direction": "EAST",
+          "spawn_point_id": "SPAWN_EAST_MAIN",
+          "route_id": "ROUTE_EAST_SPIRAL_MAIN",
+          "unit_id": "enemy_qin_archer",
+          "count": 8,
+          "level_tier": 1,
+          "formation": "ranged_double_rank",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_archer.glb"
+        }
+      ],
+      "rewards": {
+        "base_completion_reward": {
+          "rice": 95,
+          "bronze": 40,
+          "wood": 85
+        },
+        "population_cap_bonus": 6,
+        "no_outer_ring_breach_bonus": {
+          "rice": 30,
+          "bronze": 15,
+          "wood": 20
+        },
+        "palace_unscathed_bonus": {
+          "rice": 20,
+          "bronze": 15,
+          "wood": 15
+        },
+        "unlocks": [
+          "bld_dyke_sluice",
+          "unit_aulac_warboat",
+          "char_hero_cao_lo",
+          "palace_upgrade_l2"
+        ],
+        "steam_achievement_trigger": "ACH_02_BROKEN_HOOVES_AT_GIA_LAM"
+      },
+      "metrics": {
+        "direct_spawned_units": 34,
+        "amphibious_disembarked_units": 0,
+        "siege_tower_deployed_units": 0,
+        "boss_escort_units": 0,
+        "total_wave_combatants": 34,
+        "total_threat_score": 56.4,
+        "estimated_kill_bounty_total": {
+          "rice": 90,
+          "bronze": 44,
+          "wood": 0
+        }
+      },
+      "pg28_lighting_day_key": "noon_sun",
+      "pg28_lighting_night_key": "night_siege",
+      "stylized_pbr_v2_atmosphere": {
+        "day_preset": {
+          "pg28_key": "noon_sun",
+          "sun_elevation_deg": 56.0,
+          "fog_density": 0.0022,
+          "torch_emissive_mult": 0.15,
+          "rim_contrast_ratio": 1.05,
+          "sky_tint_hex": "#DFB94C"
+        },
+        "night_preset": {
+          "pg28_key": "night_siege",
+          "sun_elevation_deg": -8.0,
+          "fog_density": 0.0068,
+          "torch_emissive_mult": 2.4,
+          "rim_contrast_ratio": 1.65,
+          "sky_tint_hex": "#2C303A"
+        },
+        "vfx_intensity_scale": 1.15,
+        "water_foam_visibility": "ambient"
+      },
+      "v3_pbr_combat_telegraph_profile": {
+        "torchlight_density": 0.5,
+        "bronze_arrow_trail_emissive": 1.9,
+        "fog_tint_hex": "#272F45",
+        "water_specular_boost": 1.05,
+        "boss_aura_emissive": 0.0,
+        "telegraph_cue_vi": "Vệt bụi kỵ binh gọng kìm Bắc–Đông và mưa tên lửa chạng vạng"
+      },
+      "v4_tangent_pbr_lighting_and_vfx_budget": {
+        "tangent_normal_mapping_enabled": true,
+        "vfx_asset_ref": "02_ASSETS_3D/vfx/vfx_projectiles_traps.glb (v4.0)",
+        "max_active_bolt_instances": 60,
+        "max_active_divine_volley_arcs": 5,
+        "water_caustics_intensity": 0.58,
+        "bronze_drum_emissive_pulse_hz": 0.89,
+        "shadow_cascade_bias": 0.0008,
+        "recommended_lod_switch_m": 62.0,
+        "boss_shockwave_enabled": false
+      },
+      "v5_morale_aura_and_chokepoint_synergy": {
+        "pg19_shrine_v5_aura_radius_m": 42.0,
+        "morale_attack_speed_buff_pct": 14,
+        "bronze_drum_shockwave_cooldown_sec": 29.5,
+        "v5_vfx_ref_id": "1Sr5Z71jkIxohyLu-Zb9PIrTMnASmuGRr",
+        "v5_divine_volley_emissive_factor": [
+          1.0,
+          0.88,
+          0.4
+        ],
+        "v5_water_drum_emissive_factor": [
+          0.94,
+          0.92,
+          0.78
+        ],
+        "max_concurrent_vfx_instances": 34,
+        "target_gpu_vfx_frame_budget_ms": 0.59
+      }
+    },
+    {
+      "wave_number": 3,
+      "wave_id": "WAVE_03_HOANG_GIANG_AMPHIBIOUS_LANDING",
+      "pg01_phase_label": "Đợt 3 — Thủy Quân Đổ Bộ Hoàng Giang",
+      "historical_year_bce": 208,
+      "era_context": "Thủy chiến đêm sương trên sông Hoàng Giang & nghi binh Cửa Tây",
+      "title_vi": "Đợt 3: Thủy Quân Đổ Bộ Sông Hoàng Giang & Mặt Trận Tây Đạo",
+      "title_en": "Wave 3: Hoang Giang River Amphibious Landing & Western Front",
+      "enemy_commander": "Thủy sư Đô úy Lĩnh Nam",
+      "lighting_preset_day": "DAWN_BUILD_CITADEL",
+      "lighting_preset_night": "NIGHT_SIEGE_INDIGO",
+      "audio_theme_day": "pentatonic_river_trade",
+      "audio_theme_combat": "war_drum_naval_horns",
+      "prep_phase_duration_sec": 95,
+      "warning_horn_lead_sec": 15,
+      "estimated_combat_duration_sec": 95,
+      "active_directions": [
+        "RIVER_HOANG_GIANG",
+        "WEST"
+      ],
+      "expected_player_economy_milestone": "Nâng Điện An Dương Vương lên L2, mở Chiến thuyền Đông Sơn, Tháp Nỏ Liên Châu L2 và Bẫy cọc gỗ ngầm.",
+      "narrative_briefing_vi": "Lợi dụng đêm nước dâng trên sông Hoàng Giang, hạm đội thuyền sàn phẳng của địch chèo ngược dòng đổ bộ lên Bến thuyền phía Nam và phá Cống hào Đầm Cả, phối hợp cùng lính khiên sắt và kỵ binh ép vào Cửa Tây Phong Khê.",
+      "tactical_hint_vi": "Nâng Điện An Dương Vương lên L2, hạ thủy Chiến thuyền mũi cong Đông Sơn, cắm Bẫy cọc gỗ ngầm trên luồng sông Hoàng Giang và nâng Tháp Nỏ Liên Châu L2 giữ Thủy môn.",
+      "spawn_groups": [
+        {
+          "group_id": "W3_G01_WEST_SHIELD_PHALANX",
+          "spawn_delay_sec": 0.0,
+          "spawn_interval_sec": 1.4,
+          "direction": "WEST",
+          "spawn_point_id": "SPAWN_WEST_MAIN",
+          "route_id": "ROUTE_WEST_SPIRAL_MAIN",
+          "unit_id": "enemy_qin_shieldbearer",
+          "count": 8,
+          "level_tier": 1,
+          "formation": "iron_tortoise_2x4",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_shieldbearer.glb"
+        },
+        {
+          "group_id": "W3_G02_WEST_ARCHERS_AND_CAVALRY",
+          "spawn_delay_sec": 8.0,
+          "spawn_interval_sec": 1.3,
+          "direction": "WEST",
+          "spawn_point_id": "SPAWN_WEST_FLANK_SW",
+          "route_id": "ROUTE_WEST_SPIRAL_MAIN",
+          "unit_id": "enemy_qin_cavalry",
+          "count": 4,
+          "level_tier": 2,
+          "formation": "cavalry_wedge",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_cavalry.glb"
+        },
+        {
+          "group_id": "W3_G03_RIVER_DOCK_ASSAULT_BOATS",
+          "spawn_delay_sec": 12.0,
+          "spawn_interval_sec": 3.8,
+          "direction": "RIVER_HOANG_GIANG",
+          "spawn_point_id": "SPAWN_RIVER_HOANG_GIANG_WEST",
+          "route_id": "ROUTE_RIVER_HOANG_GIANG_DOCK_LANDING",
+          "unit_id": "enemy_qin_assault_boat",
+          "count": 3,
+          "level_tier": 1,
+          "formation": "naval_echelon",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "disembark_payload": {
+            "landing_wp_id": "ROUTE_RIVER_HOANG_GIANG_DOCK_LANDING_WP03",
+            "troop_payload_per_boat": 4,
+            "squads": [
+              {
+                "unit_id": "enemy_qin_infantry",
+                "count_per_boat": 3,
+                "level_tier": 2,
+                "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb"
+              },
+              {
+                "unit_id": "enemy_qin_sapper_torch",
+                "count_per_boat": 1,
+                "level_tier": 1,
+                "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_sapper_torch.glb"
+              }
+            ]
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_assault_boat.glb"
+        },
+        {
+          "group_id": "W3_G04_RIVER_SLUICE_ASSAULT_BOATS",
+          "spawn_delay_sec": 24.0,
+          "spawn_interval_sec": 4.2,
+          "direction": "RIVER_HOANG_GIANG",
+          "spawn_point_id": "SPAWN_RIVER_HOANG_GIANG_EAST",
+          "route_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH",
+          "unit_id": "enemy_qin_assault_boat",
+          "count": 2,
+          "level_tier": 1,
+          "formation": "naval_column",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "disembark_payload": {
+            "landing_wp_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH_WP05",
+            "troop_payload_per_boat": 4,
+            "squads": [
+              {
+                "unit_id": "enemy_qin_infantry",
+                "count_per_boat": 2,
+                "level_tier": 2,
+                "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb"
+              },
+              {
+                "unit_id": "enemy_qin_archer",
+                "count_per_boat": 2,
+                "level_tier": 2,
+                "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_archer.glb"
+              }
+            ]
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_assault_boat.glb"
+        }
+      ],
+      "rewards": {
+        "base_completion_reward": {
+          "rice": 140,
+          "bronze": 65,
+          "wood": 120
+        },
+        "population_cap_bonus": 8,
+        "no_outer_ring_breach_bonus": {
+          "rice": 40,
+          "bronze": 25,
+          "wood": 30
+        },
+        "palace_unscathed_bonus": {
+          "rice": 25,
+          "bronze": 20,
+          "wood": 20
+        },
+        "unlocks": [
+          "bld_armory_siege_workshop",
+          "bld_market_l1_l3",
+          "unit_aulac_axeman",
+          "skill_divine_crossbow_q"
+        ],
+        "steam_achievement_trigger": "ACH_03_GUARDIAN_OF_HOANG_GIANG"
+      },
+      "metrics": {
+        "direct_spawned_units": 17,
+        "amphibious_disembarked_units": 20,
+        "siege_tower_deployed_units": 0,
+        "boss_escort_units": 0,
+        "total_wave_combatants": 37,
+        "total_threat_score": 84.65,
+        "estimated_kill_bounty_total": {
+          "rice": 162,
+          "bronze": 81,
+          "wood": 60
+        }
+      },
+      "pg28_lighting_day_key": "dawn_build",
+      "pg28_lighting_night_key": "night_siege",
+      "stylized_pbr_v2_atmosphere": {
+        "day_preset": {
+          "pg28_key": "dawn_build",
+          "sun_elevation_deg": 18.0,
+          "fog_density": 0.0042,
+          "torch_emissive_mult": 0.35,
+          "rim_contrast_ratio": 1.15,
+          "sky_tint_hex": "#F0E2C8"
+        },
+        "night_preset": {
+          "pg28_key": "night_siege",
+          "sun_elevation_deg": -8.0,
+          "fog_density": 0.0068,
+          "torch_emissive_mult": 2.4,
+          "rim_contrast_ratio": 1.65,
+          "sky_tint_hex": "#2C303A"
+        },
+        "vfx_intensity_scale": 1.3,
+        "water_foam_visibility": "high"
+      },
+      "v3_pbr_combat_telegraph_profile": {
+        "torchlight_density": 0.65,
+        "bronze_arrow_trail_emissive": 2.2,
+        "fog_tint_hex": "#1F3042",
+        "water_specular_boost": 1.45,
+        "boss_aura_emissive": 0.0,
+        "telegraph_cue_vi": "Đèn mũi chiến thuyền phản xạ mạnh trên mặt sông Hoàng Giang (#3B7A8C)"
+      },
+      "v4_tangent_pbr_lighting_and_vfx_budget": {
+        "tangent_normal_mapping_enabled": true,
+        "vfx_asset_ref": "02_ASSETS_3D/vfx/vfx_projectiles_traps.glb (v4.0)",
+        "max_active_bolt_instances": 78,
+        "max_active_divine_volley_arcs": 7,
+        "water_caustics_intensity": 0.66,
+        "bronze_drum_emissive_pulse_hz": 1.01,
+        "shadow_cascade_bias": 0.0008,
+        "recommended_lod_switch_m": 62.0,
+        "boss_shockwave_enabled": false
+      },
+      "v5_morale_aura_and_chokepoint_synergy": {
+        "pg19_shrine_v5_aura_radius_m": 42.0,
+        "morale_attack_speed_buff_pct": 16,
+        "bronze_drum_shockwave_cooldown_sec": 27.0,
+        "v5_vfx_ref_id": "1Sr5Z71jkIxohyLu-Zb9PIrTMnASmuGRr",
+        "v5_divine_volley_emissive_factor": [
+          1.0,
+          0.88,
+          0.4
+        ],
+        "v5_water_drum_emissive_factor": [
+          0.94,
+          0.92,
+          0.78
+        ],
+        "max_concurrent_vfx_instances": 44,
+        "target_gpu_vfx_frame_budget_ms": 0.73
+      }
+    },
+    {
+      "wave_number": 4,
+      "wave_id": "WAVE_04_HEAVY_SHIELDS_AND_BATTERING_RAMS",
+      "pg01_phase_label": "Đợt 4 — Thiết Giáp Khiên Nặng & Xe Đục Cổng",
+      "historical_year_bce": 196,
+      "era_context": "Nam Việt Vũ Vương Triệu Đà phát binh công phá cổng thành ngoại",
+      "title_vi": "Đợt 4: Thiết Giáp Khiên Nặng & Chiến Xa Đục Cổng Triệu Đà",
+      "title_en": "Wave 4: Heavy Ironclad Shields & Zhao Tuo's Battering Rams",
+      "enemy_commander": "Tả tướng quân Nam Việt",
+      "lighting_preset_day": "NOON_GOLDEN_DONG_SON",
+      "lighting_preset_night": "DUSK_WARNING_TORCH",
+      "audio_theme_day": "pentatonic_forge_preparation",
+      "audio_theme_combat": "war_drum_siege_rams",
+      "prep_phase_duration_sec": 105,
+      "warning_horn_lead_sec": 16,
+      "estimated_combat_duration_sec": 110,
+      "active_directions": [
+        "EAST",
+        "WEST",
+        "NORTH"
+      ],
+      "expected_player_economy_milestone": "Chiêu mộ Chiến binh rìu chiến Đông Sơn L2, Xưởng tên đồng 3 cạnh L2, Chợ bến L2.",
+      "narrative_briefing_vi": "Nhà Tần sụp đổ nhưng Triệu Đà cát cứ Phiên Ngung lập nước Nam Việt, xua đại quân đẩy Xe công thành đục cổng bọc sắt đồng loạt oanh kích Cửa Đông và Cửa Tây, trong khi Thiết kỵ L2 đánh thốc từ hướng Bắc.",
+      "tactical_hint_vi": "Chiêu mộ Chiến binh rìu chiến Đông Sơn L2 để bổ vỡ Khiên sắt và Xe đục cổng, dựng Xưởng tên đồng 3 cạnh L2 tăng sức xuyên giáp cho toàn bộ Tháp Nỏ Liên Châu dọc hành lang xoắn ốc.",
+      "spawn_groups": [
+        {
+          "group_id": "W4_G01_EAST_BATTERING_RAMS",
+          "spawn_delay_sec": 0.0,
+          "spawn_interval_sec": 3.5,
+          "direction": "EAST",
+          "spawn_point_id": "SPAWN_EAST_MAIN",
+          "route_id": "ROUTE_EAST_SPIRAL_MAIN",
+          "unit_id": "enemy_qin_ram",
+          "count": 2,
+          "level_tier": 1,
+          "formation": "heavy_siege_column",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_ram.glb"
+        },
+        {
+          "group_id": "W4_G02_EAST_IRON_TORTOISE_ESCORT",
+          "spawn_delay_sec": 3.0,
+          "spawn_interval_sec": 1.1,
+          "direction": "EAST",
+          "spawn_point_id": "SPAWN_EAST_MAIN",
+          "route_id": "ROUTE_EAST_SPIRAL_MAIN",
+          "unit_id": "enemy_qin_shieldbearer",
+          "count": 10,
+          "level_tier": 2,
+          "formation": "iron_tortoise_2x5",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_shieldbearer.glb"
+        },
+        {
+          "group_id": "W4_G03_WEST_BATTERING_RAMS",
+          "spawn_delay_sec": 12.0,
+          "spawn_interval_sec": 3.5,
+          "direction": "WEST",
+          "spawn_point_id": "SPAWN_WEST_MAIN",
+          "route_id": "ROUTE_WEST_SPIRAL_MAIN",
+          "unit_id": "enemy_qin_ram",
+          "count": 2,
+          "level_tier": 1,
+          "formation": "heavy_siege_column",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_ram.glb"
+        },
+        {
+          "group_id": "W4_G04_WEST_HALBERDIERS_AND_ARCHERS",
+          "spawn_delay_sec": 15.0,
+          "spawn_interval_sec": 1.0,
+          "direction": "WEST",
+          "spawn_point_id": "SPAWN_WEST_MAIN",
+          "route_id": "ROUTE_WEST_SPIRAL_MAIN",
+          "unit_id": "enemy_qin_infantry",
+          "count": 14,
+          "level_tier": 2,
+          "formation": "phalanx_wedge",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb"
+        },
+        {
+          "group_id": "W4_G05_WEST_CROSSBOW_BATTERY",
+          "spawn_delay_sec": 22.0,
+          "spawn_interval_sec": 1.2,
+          "direction": "WEST",
+          "spawn_point_id": "SPAWN_WEST_FLANK_SW",
+          "route_id": "ROUTE_WEST_SPIRAL_MAIN",
+          "unit_id": "enemy_qin_archer",
+          "count": 10,
+          "level_tier": 2,
+          "formation": "ranged_double_rank",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_archer.glb"
+        },
+        {
+          "group_id": "W4_G06_NORTH_CAVALRY_SWEEP",
+          "spawn_delay_sec": 28.0,
+          "spawn_interval_sec": 1.3,
+          "direction": "NORTH",
+          "spawn_point_id": "SPAWN_NORTH_FLANK_NW",
+          "route_id": "ROUTE_NORTH_FLANK_WEST",
+          "unit_id": "enemy_qin_cavalry",
+          "count": 8,
+          "level_tier": 2,
+          "formation": "cavalry_wedge",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_cavalry.glb"
+        }
+      ],
+      "rewards": {
+        "base_completion_reward": {
+          "rice": 200,
+          "bronze": 100,
+          "wood": 165
+        },
+        "population_cap_bonus": 10,
+        "no_outer_ring_breach_bonus": {
+          "rice": 55,
+          "bronze": 35,
+          "wood": 40
+        },
+        "palace_unscathed_bonus": {
+          "rice": 35,
+          "bronze": 25,
+          "wood": 25
+        },
+        "unlocks": [
+          "bld_shrine_bronze_drum",
+          "unit_aulac_war_elephant",
+          "skill_bronze_drum_e",
+          "palace_upgrade_l3"
+        ],
+        "steam_achievement_trigger": "ACH_04_SPIRAL_KILLZONE_OF_CAO_LO"
+      },
+      "metrics": {
+        "direct_spawned_units": 46,
+        "amphibious_disembarked_units": 0,
+        "siege_tower_deployed_units": 0,
+        "boss_escort_units": 0,
+        "total_wave_combatants": 46,
+        "total_threat_score": 116.5,
+        "estimated_kill_bounty_total": {
+          "rice": 228,
+          "bronze": 128,
+          "wood": 40
+        }
+      },
+      "pg28_lighting_day_key": "noon_sun",
+      "pg28_lighting_night_key": "dusk_alert",
+      "stylized_pbr_v2_atmosphere": {
+        "day_preset": {
+          "pg28_key": "noon_sun",
+          "sun_elevation_deg": 56.0,
+          "fog_density": 0.0022,
+          "torch_emissive_mult": 0.15,
+          "rim_contrast_ratio": 1.05,
+          "sky_tint_hex": "#DFB94C"
+        },
+        "night_preset": {
+          "pg28_key": "dusk_alert",
+          "sun_elevation_deg": 9.5,
+          "fog_density": 0.0055,
+          "torch_emissive_mult": 1.45,
+          "rim_contrast_ratio": 1.35,
+          "sky_tint_hex": "#C89B54"
+        },
+        "vfx_intensity_scale": 1.45,
+        "water_foam_visibility": "ambient"
+      },
+      "v3_pbr_combat_telegraph_profile": {
+        "torchlight_density": 0.78,
+        "bronze_arrow_trail_emissive": 2.5,
+        "fog_tint_hex": "#2C2333",
+        "water_specular_boost": 1.15,
+        "boss_aura_emissive": 0.0,
+        "telegraph_cue_vi": "Ánh kim giáp sắt (#2C303A) & đầu gỗ bọc sắt xe đục cổng dưới ánh lửa thành"
+      },
+      "v4_tangent_pbr_lighting_and_vfx_budget": {
+        "tangent_normal_mapping_enabled": true,
+        "vfx_asset_ref": "02_ASSETS_3D/vfx/vfx_projectiles_traps.glb (v4.0)",
+        "max_active_bolt_instances": 96,
+        "max_active_divine_volley_arcs": 9,
+        "water_caustics_intensity": 0.74,
+        "bronze_drum_emissive_pulse_hz": 1.13,
+        "shadow_cascade_bias": 0.0008,
+        "recommended_lod_switch_m": 62.0,
+        "boss_shockwave_enabled": false
+      },
+      "v5_morale_aura_and_chokepoint_synergy": {
+        "pg19_shrine_v5_aura_radius_m": 42.0,
+        "morale_attack_speed_buff_pct": 18,
+        "bronze_drum_shockwave_cooldown_sec": 24.5,
+        "v5_vfx_ref_id": "1Sr5Z71jkIxohyLu-Zb9PIrTMnASmuGRr",
+        "v5_divine_volley_emissive_factor": [
+          1.0,
+          0.88,
+          0.4
+        ],
+        "v5_water_drum_emissive_factor": [
+          0.94,
+          0.92,
+          0.78
+        ],
+        "max_concurrent_vfx_instances": 54,
+        "target_gpu_vfx_frame_budget_ms": 0.87
+      }
+    },
+    {
+      "wave_number": 5,
+      "wave_id": "WAVE_05_THREE_FRONT_SIEGE_TOWERS_AND_SABOTEURS",
+      "pg01_phase_label": "Đợt 5 — Đêm Gián Điệp & Tháp Công Thành Ba Mặt",
+      "historical_year_bce": 185,
+      "era_context": "Đêm gián điệp phá bẫy, Tháp công thành 3 tầng & thủy quân đột nhập Đầm Cả",
+      "title_vi": "Đợt 5: Đêm Gián Điệp & Tháp Công Thành Ba Mặt",
+      "title_en": "Wave 5: Night of Saboteurs & Three-Front Siege Towers",
+      "enemy_commander": "Hữu tướng quân Công thành doanh",
+      "lighting_preset_day": "DUSK_WARNING_TORCH",
+      "lighting_preset_night": "NIGHT_SIEGE_INDIGO",
+      "audio_theme_day": "pentatonic_solemn_oath",
+      "audio_theme_combat": "war_drum_heavy_siege_tier3",
+      "prep_phase_duration_sec": 115,
+      "warning_horn_lead_sec": 18,
+      "estimated_combat_duration_sec": 130,
+      "active_directions": [
+        "WEST",
+        "NORTH",
+        "RIVER_HOANG_GIANG"
+      ],
+      "expected_player_economy_milestone": "Nâng Điện An Dương Vương lên L3, dựng Kỳ đài Trống Đồng Ngọc Lũ, Pháo đài Nỏ Thần L3 và Voi chiến.",
+      "narrative_briefing_vi": "Trong màn sương đặc quánh, công binh gián điệp cầm đuốc lao vào đốt bẫy mở đường cho Tháp công thành gỗ 3 tầng áp sát ụ hỏa hồi Tây Bắc Thành Nội, trong khi chiến thuyền L2 thọc sâu vào hồ Đầm Cả và Thiết kỵ L3 tràn xuống từ hướng Bắc.",
+      "tactical_hint_vi": "Nâng Điện An Dương Vương lên L3, dựng Kỳ đài Trống Đồng Ngọc Lũ, nâng Pháo đài Nỏ Thần L3 tại góc Tây Bắc Thành Nội và đưa Voi chiến Âu Lạc ra húc đổ Tháp công thành!",
+      "spawn_groups": [
+        {
+          "group_id": "W5_G01_WEST_SIEGE_TOWERS",
+          "spawn_delay_sec": 0.0,
+          "spawn_interval_sec": 6.0,
+          "direction": "WEST",
+          "spawn_point_id": "SPAWN_WEST_FLANK_SW",
+          "route_id": "ROUTE_WEST_SIEGE_TOWER_ASSAULT",
+          "unit_id": "enemy_qin_siege_tower",
+          "count": 2,
+          "level_tier": 2,
+          "formation": "heavy_siege_column",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "wall_deploy_payload": {
+            "deploy_wp_id": "ROUTE_WEST_SIEGE_TOWER_ASSAULT_WP06",
+            "unit_id": "enemy_qin_infantry",
+            "count_per_tower": 6,
+            "level_tier": 3,
+            "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb"
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_siege_tower.glb"
+        },
+        {
+          "group_id": "W5_G02_WEST_SHIELD_AND_RAM_COLUMN",
+          "spawn_delay_sec": 5.0,
+          "spawn_interval_sec": 1.1,
+          "direction": "WEST",
+          "spawn_point_id": "SPAWN_WEST_MAIN",
+          "route_id": "ROUTE_WEST_SPIRAL_MAIN",
+          "unit_id": "enemy_qin_shieldbearer",
+          "count": 12,
+          "level_tier": 2,
+          "formation": "iron_tortoise_3x4",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_shieldbearer.glb"
+        },
+        {
+          "group_id": "W5_G03_NORTH_SABOTEUR_TORCH_WAVE",
+          "spawn_delay_sec": 12.0,
+          "spawn_interval_sec": 0.95,
+          "direction": "NORTH",
+          "spawn_point_id": "SPAWN_NORTH_FLANK_NW",
+          "route_id": "ROUTE_NORTH_FLANK_WEST",
+          "unit_id": "enemy_qin_sapper_torch",
+          "count": 12,
+          "level_tier": 2,
+          "formation": "skirmish_loose",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_sapper_torch.glb"
+        },
+        {
+          "group_id": "W5_G04_NORTH_ELITE_CAVALRY_AND_RAM",
+          "spawn_delay_sec": 18.0,
+          "spawn_interval_sec": 1.2,
+          "direction": "NORTH",
+          "spawn_point_id": "SPAWN_NORTH_MAIN",
+          "route_id": "ROUTE_NORTH_SPIRAL_EAST",
+          "unit_id": "enemy_qin_cavalry",
+          "count": 10,
+          "level_tier": 3,
+          "formation": "cavalry_wedge",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_cavalry.glb"
+        },
+        {
+          "group_id": "W5_G05_RIVER_DAM_CA_ARMADA",
+          "spawn_delay_sec": 24.0,
+          "spawn_interval_sec": 3.8,
+          "direction": "RIVER_HOANG_GIANG",
+          "spawn_point_id": "SPAWN_RIVER_HOANG_GIANG_EAST",
+          "route_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH",
+          "unit_id": "enemy_qin_assault_boat",
+          "count": 4,
+          "level_tier": 2,
+          "formation": "naval_double_column",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "disembark_payload": {
+            "landing_wp_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH_WP05",
+            "troop_payload_per_boat": 6,
+            "squads": [
+              {
+                "unit_id": "enemy_qin_infantry",
+                "count_per_boat": 4,
+                "level_tier": 3,
+                "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb"
+              },
+              {
+                "unit_id": "enemy_qin_archer",
+                "count_per_boat": 2,
+                "level_tier": 3,
+                "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_archer.glb"
+              }
+            ]
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_assault_boat.glb"
+        }
+      ],
+      "rewards": {
+        "base_completion_reward": {
+          "rice": 280,
+          "bronze": 150,
+          "wood": 230
+        },
+        "population_cap_bonus": 12,
+        "no_outer_ring_breach_bonus": {
+          "rice": 75,
+          "bronze": 45,
+          "wood": 55
+        },
+        "palace_unscathed_bonus": {
+          "rice": 50,
+          "bronze": 35,
+          "wood": 40
+        },
+        "unlocks": [
+          "divine_crossbow_overcharge_volley",
+          "royal_elephant_guard_veterancy"
+        ],
+        "steam_achievement_trigger": "ACH_05_UNBROKEN_RAMPART_OF_AU_LAC"
+      },
+      "metrics": {
+        "direct_spawned_units": 40,
+        "amphibious_disembarked_units": 24,
+        "siege_tower_deployed_units": 12,
+        "boss_escort_units": 0,
+        "total_wave_combatants": 76,
+        "total_threat_score": 204.05,
+        "estimated_kill_bounty_total": {
+          "rice": 490,
+          "bronze": 262,
+          "wood": 112
+        }
+      },
+      "pg28_lighting_day_key": "dusk_alert",
+      "pg28_lighting_night_key": "night_siege",
+      "stylized_pbr_v2_atmosphere": {
+        "day_preset": {
+          "pg28_key": "dusk_alert",
+          "sun_elevation_deg": 9.5,
+          "fog_density": 0.0055,
+          "torch_emissive_mult": 1.45,
+          "rim_contrast_ratio": 1.35,
+          "sky_tint_hex": "#C89B54"
+        },
+        "night_preset": {
+          "pg28_key": "night_siege",
+          "sun_elevation_deg": -8.0,
+          "fog_density": 0.0068,
+          "torch_emissive_mult": 2.4,
+          "rim_contrast_ratio": 1.65,
+          "sky_tint_hex": "#2C303A"
+        },
+        "vfx_intensity_scale": 1.6,
+        "water_foam_visibility": "high"
+      },
+      "v3_pbr_combat_telegraph_profile": {
+        "torchlight_density": 0.92,
+        "bronze_arrow_trail_emissive": 2.9,
+        "fog_tint_hex": "#2B1E2A",
+        "water_specular_boost": 1.35,
+        "boss_aura_emissive": 0.0,
+        "telegraph_cue_vi": "Đuốc hỏa công rực cam (#FF8C24) từ lính phá hoại & tháp công thành 3 mặt"
+      },
+      "v4_tangent_pbr_lighting_and_vfx_budget": {
+        "tangent_normal_mapping_enabled": true,
+        "vfx_asset_ref": "02_ASSETS_3D/vfx/vfx_projectiles_traps.glb (v4.0)",
+        "max_active_bolt_instances": 114,
+        "max_active_divine_volley_arcs": 11,
+        "water_caustics_intensity": 0.82,
+        "bronze_drum_emissive_pulse_hz": 1.25,
+        "shadow_cascade_bias": 0.0008,
+        "recommended_lod_switch_m": 62.0,
+        "boss_shockwave_enabled": true
+      },
+      "v5_morale_aura_and_chokepoint_synergy": {
+        "pg19_shrine_v5_aura_radius_m": 42.0,
+        "morale_attack_speed_buff_pct": 20,
+        "bronze_drum_shockwave_cooldown_sec": 22.0,
+        "v5_vfx_ref_id": "1Sr5Z71jkIxohyLu-Zb9PIrTMnASmuGRr",
+        "v5_divine_volley_emissive_factor": [
+          1.0,
+          0.88,
+          0.4
+        ],
+        "v5_water_drum_emissive_factor": [
+          0.94,
+          0.92,
+          0.78
+        ],
+        "max_concurrent_vfx_instances": 64,
+        "target_gpu_vfx_frame_budget_ms": 1.01
+      }
+    },
+    {
+      "wave_number": 6,
+      "wave_id": "WAVE_06_FINAL_GRAND_SIEGE_BOSS_COMMANDER",
+      "pg01_phase_label": "Đợt 6 — Đại Chiến Bảo Vệ Cổ Loa (Boss Chủ Tướng)",
+      "historical_year_bce": 179,
+      "era_context": "Đại chiến định mệnh giữ vững Nỏ Thần Linh Quang Kim Quy & quốc thống Âu Lạc",
+      "title_vi": "Đợt 6: Đại Chiến Bảo Vệ Cổ Loa — Tứ Diện Tổng Công & Chủ Tướng Xuất Trận",
+      "title_en": "Wave 6: Grand Battle for Co Loa — Four-Front Total Siege & Boss Commander",
+      "enemy_commander": "Chủ Tướng Quân Xâm Lược (Boss Đợt 6 — Scale 1.4x)",
+      "lighting_preset_day": "DUSK_WARNING_TORCH",
+      "lighting_preset_night": "NIGHT_SIEGE_INDIGO",
+      "audio_theme_day": "pentatonic_final_stand_kim_quy",
+      "audio_theme_combat": "boss_symphony_bronze_drum_storm",
+      "prep_phase_duration_sec": 135,
+      "warning_horn_lead_sec": 20,
+      "estimated_combat_duration_sec": 180,
+      "active_directions": [
+        "NORTH",
+        "EAST",
+        "WEST",
+        "RIVER_HOANG_GIANG"
+      ],
+      "expected_player_economy_milestone": "Toàn lực 3 vòng thành L3, phối hợp Voi chiến + Chiến thuyền + Nỏ Thần [Q] & Trống Đồng [E] đập tan đại quân xâm lược.",
+      "narrative_briefing_vi": "Đêm quyết chiến năm 179 TCN! Đại quân xâm lược dốc toàn lực tổng công kích đồng loạt từ cả 4 hướng: Bắc, Đông, Tây và Bến sông Hoàng Giang. Chủ Tướng địch (HP 4800 chuẩn / 7200 Anh hùng, scale 1.4x) đích thân vung đại đao dẫn đoàn chiến xa, thiết kỵ và tháp công thành thề san phẳng Ngự triều di quy!",
+      "tactical_hint_vi": "Huy động toàn lực 3 vòng thành L3: cho Chiến thuyền Đông Sơn khóa cửa sông Hoàng Giang, Voi chiến chặn xe đục cổng Đông - Tây, và dồn Nỏ Thần [Q] cùng hào khí Trống Đồng [E] kết liễu Chủ Tướng địch ngay trong hành lang xoắn ốc Thành Trung!",
+      "spawn_groups": [
+        {
+          "group_id": "W6_G01_EAST_HEAVY_RAMS",
+          "spawn_delay_sec": 0.0,
+          "spawn_interval_sec": 3.2,
+          "direction": "EAST",
+          "spawn_point_id": "SPAWN_EAST_MAIN",
+          "route_id": "ROUTE_EAST_SPIRAL_MAIN",
+          "unit_id": "enemy_qin_ram",
+          "count": 2,
+          "level_tier": 3,
+          "formation": "heavy_siege_column",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_ram.glb"
+        },
+        {
+          "group_id": "W6_G02_EAST_ELITE_CAVALRY_STORM",
+          "spawn_delay_sec": 4.0,
+          "spawn_interval_sec": 0.95,
+          "direction": "EAST",
+          "spawn_point_id": "SPAWN_EAST_FLANK_NE",
+          "route_id": "ROUTE_EAST_FLANK_CONVERGE",
+          "unit_id": "enemy_qin_cavalry",
+          "count": 10,
+          "level_tier": 3,
+          "formation": "cavalry_wedge",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_cavalry.glb"
+        },
+        {
+          "group_id": "W6_G03_WEST_ELITE_SIEGE_TOWERS",
+          "spawn_delay_sec": 10.0,
+          "spawn_interval_sec": 5.5,
+          "direction": "WEST",
+          "spawn_point_id": "SPAWN_WEST_FLANK_SW",
+          "route_id": "ROUTE_WEST_SIEGE_TOWER_ASSAULT",
+          "unit_id": "enemy_qin_siege_tower",
+          "count": 2,
+          "level_tier": 3,
+          "formation": "heavy_siege_column",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "wall_deploy_payload": {
+            "deploy_wp_id": "ROUTE_WEST_SIEGE_TOWER_ASSAULT_WP06",
+            "unit_id": "enemy_qin_infantry",
+            "count_per_tower": 8,
+            "level_tier": 3,
+            "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb"
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_siege_tower.glb"
+        },
+        {
+          "group_id": "W6_G04_WEST_IRON_SHIELD_WALL",
+          "spawn_delay_sec": 14.0,
+          "spawn_interval_sec": 0.9,
+          "direction": "WEST",
+          "spawn_point_id": "SPAWN_WEST_MAIN",
+          "route_id": "ROUTE_WEST_SPIRAL_MAIN",
+          "unit_id": "enemy_qin_shieldbearer",
+          "count": 14,
+          "level_tier": 3,
+          "formation": "iron_tortoise_2x7",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_shieldbearer.glb"
+        },
+        {
+          "group_id": "W6_G05_RIVER_DOCK_ASSAULT_ARMADA",
+          "spawn_delay_sec": 20.0,
+          "spawn_interval_sec": 3.5,
+          "direction": "RIVER_HOANG_GIANG",
+          "spawn_point_id": "SPAWN_RIVER_HOANG_GIANG_WEST",
+          "route_id": "ROUTE_RIVER_HOANG_GIANG_DOCK_LANDING",
+          "unit_id": "enemy_qin_assault_boat",
+          "count": 3,
+          "level_tier": 3,
+          "formation": "naval_echelon",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "disembark_payload": {
+            "landing_wp_id": "ROUTE_RIVER_HOANG_GIANG_DOCK_LANDING_WP03",
+            "troop_payload_per_boat": 8,
+            "squads": [
+              {
+                "unit_id": "enemy_qin_shieldbearer",
+                "count_per_boat": 2,
+                "level_tier": 3,
+                "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_shieldbearer.glb"
+              },
+              {
+                "unit_id": "enemy_qin_infantry",
+                "count_per_boat": 4,
+                "level_tier": 3,
+                "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb"
+              },
+              {
+                "unit_id": "enemy_qin_sapper_torch",
+                "count_per_boat": 2,
+                "level_tier": 3,
+                "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_sapper_torch.glb"
+              }
+            ]
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_assault_boat.glb"
+        },
+        {
+          "group_id": "W6_G06_RIVER_DAM_CA_SLUICE_ARMADA",
+          "spawn_delay_sec": 24.0,
+          "spawn_interval_sec": 3.5,
+          "direction": "RIVER_HOANG_GIANG",
+          "spawn_point_id": "SPAWN_RIVER_HOANG_GIANG_EAST",
+          "route_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH",
+          "unit_id": "enemy_qin_assault_boat",
+          "count": 2,
+          "level_tier": 3,
+          "formation": "naval_column",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "disembark_payload": {
+            "landing_wp_id": "ROUTE_RIVER_DAM_CA_SLUICE_BREACH_WP05",
+            "troop_payload_per_boat": 8,
+            "squads": [
+              {
+                "unit_id": "enemy_qin_infantry",
+                "count_per_boat": 5,
+                "level_tier": 3,
+                "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb"
+              },
+              {
+                "unit_id": "enemy_qin_archer",
+                "count_per_boat": 3,
+                "level_tier": 3,
+                "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_archer.glb"
+              }
+            ]
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_assault_boat.glb"
+        },
+        {
+          "group_id": "W6_G07_NORTH_IMPERIAL_HALBERD_PHALANX",
+          "spawn_delay_sec": 30.0,
+          "spawn_interval_sec": 0.85,
+          "direction": "NORTH",
+          "spawn_point_id": "SPAWN_NORTH_MAIN",
+          "route_id": "ROUTE_NORTH_SPIRAL_EAST",
+          "unit_id": "enemy_qin_infantry",
+          "count": 18,
+          "level_tier": 3,
+          "formation": "imperial_phalanx_3x6",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb"
+        },
+        {
+          "group_id": "W6_G08_NORTH_CROSSBOW_VOLLEY_LINE",
+          "spawn_delay_sec": 34.0,
+          "spawn_interval_sec": 1.0,
+          "direction": "NORTH",
+          "spawn_point_id": "SPAWN_NORTH_FLANK_NW",
+          "route_id": "ROUTE_NORTH_FLANK_WEST",
+          "unit_id": "enemy_qin_archer",
+          "count": 12,
+          "level_tier": 3,
+          "formation": "ranged_double_rank",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_archer.glb"
+        },
+        {
+          "group_id": "W6_G09_NORTH_GRAND_COMMANDER_BOSS",
+          "spawn_delay_sec": 42.0,
+          "spawn_interval_sec": 2.0,
+          "direction": "NORTH",
+          "spawn_point_id": "SPAWN_NORTH_MAIN",
+          "route_id": "ROUTE_NORTH_SPIRAL_EAST",
+          "unit_id": "enemy_qin_general_boss",
+          "count": 1,
+          "level_tier": 2,
+          "level_tier_by_difficulty": {
+            "story_chronicle": 1,
+            "standard_thronefall": 2,
+            "legend_kim_quy": 3
+          },
+          "formation": "boss_command_center",
+          "stat_multipliers": {
+            "hp": 1.0,
+            "damage": 1.0,
+            "speed": 1.0
+          },
+          "boss_escort": [
+            {
+              "unit_id": "enemy_qin_cavalry",
+              "count": 4,
+              "level_tier": 3,
+              "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_cavalry.glb"
+            },
+            {
+              "unit_id": "enemy_qin_ram",
+              "count": 1,
+              "level_tier": 3,
+              "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_ram.glb"
+            }
+          ],
+          "glb_asset": "02_ASSETS_3D/units_enemy/enemy_qin_general_boss.glb"
+        }
+      ],
+      "rewards": {
+        "base_completion_reward": {
+          "rice": 450,
+          "bronze": 250,
+          "wood": 350
+        },
+        "population_cap_bonus": 20,
+        "no_outer_ring_breach_bonus": {
+          "rice": 120,
+          "bronze": 80,
+          "wood": 90
+        },
+        "palace_unscathed_bonus": {
+          "rice": 100,
+          "bronze": 75,
+          "wood": 75
+        },
+        "unlocks": [
+          "chapter_01_aulac_victory_ending",
+          "endless_spiral_defense_mode",
+          "golden_kim_quy_palace_banner"
+        ],
+        "steam_achievement_trigger": "ACH_15_ETERNAL_CITADEL_OF_CO_LOA"
+      },
+      "metrics": {
+        "direct_spawned_units": 64,
+        "amphibious_disembarked_units": 40,
+        "siege_tower_deployed_units": 16,
+        "boss_escort_units": 5,
+        "total_wave_combatants": 125,
+        "total_threat_score": 388.25,
+        "estimated_kill_bounty_total": {
+          "rice": 1162,
+          "bronze": 656,
+          "wood": 371
+        }
+      },
+      "pg28_lighting_day_key": "dusk_alert",
+      "pg28_lighting_night_key": "night_siege",
+      "stylized_pbr_v2_atmosphere": {
+        "day_preset": {
+          "pg28_key": "dusk_alert",
+          "sun_elevation_deg": 9.5,
+          "fog_density": 0.0055,
+          "torch_emissive_mult": 1.45,
+          "rim_contrast_ratio": 1.35,
+          "sky_tint_hex": "#C89B54"
+        },
+        "night_preset": {
+          "pg28_key": "night_siege",
+          "sun_elevation_deg": -8.0,
+          "fog_density": 0.0068,
+          "torch_emissive_mult": 2.4,
+          "rim_contrast_ratio": 1.65,
+          "sky_tint_hex": "#2C303A"
+        },
+        "vfx_intensity_scale": 1.75,
+        "water_foam_visibility": "high"
+      },
+      "v3_pbr_combat_telegraph_profile": {
+        "torchlight_density": 1.0,
+        "bronze_arrow_trail_emissive": 3.5,
+        "fog_tint_hex": "#241824",
+        "water_specular_boost": 1.5,
+        "boss_aura_emissive": 2.8,
+        "telegraph_cue_vi": "Tứ diện tổng công, hào quang đỏ thẫm Chủ Tướng (#5C2A35) và mưa tên Nỏ Thần ánh đồng"
+      },
+      "v4_tangent_pbr_lighting_and_vfx_budget": {
+        "tangent_normal_mapping_enabled": true,
+        "vfx_asset_ref": "02_ASSETS_3D/vfx/vfx_projectiles_traps.glb (v4.0)",
+        "max_active_bolt_instances": 132,
+        "max_active_divine_volley_arcs": 12,
+        "water_caustics_intensity": 0.9,
+        "bronze_drum_emissive_pulse_hz": 1.37,
+        "shadow_cascade_bias": 0.0008,
+        "recommended_lod_switch_m": 62.0,
+        "boss_shockwave_enabled": true
+      },
+      "v5_morale_aura_and_chokepoint_synergy": {
+        "pg19_shrine_v5_aura_radius_m": 42.0,
+        "morale_attack_speed_buff_pct": 22,
+        "bronze_drum_shockwave_cooldown_sec": 19.5,
+        "v5_vfx_ref_id": "1Sr5Z71jkIxohyLu-Zb9PIrTMnASmuGRr",
+        "v5_divine_volley_emissive_factor": [
+          1.0,
+          0.88,
+          0.4
+        ],
+        "v5_water_drum_emissive_factor": [
+          0.94,
+          0.92,
+          0.78
+        ],
+        "max_concurrent_vfx_instances": 74,
+        "target_gpu_vfx_frame_budget_ms": 1.15
+      }
+    }
+  ],
+  "campaign_balance_summary": {
+    "total_waves": 6,
+    "directions_covered": [
+      "NORTH",
+      "EAST",
+      "WEST",
+      "RIVER_HOANG_GIANG"
+    ],
+    "total_campaign_enemy_combatants": 340,
+    "cumulative_combat_and_clear_resources": {
+      "rice": 3406,
+      "bronze": 1823,
+      "wood": 1593
+    },
+    "per_wave_progression": [
+      {
+        "wave_number": 1,
+        "wave_id": "WAVE_01_NORTHERN_VANGUARD",
+        "active_directions": [
+          "NORTH"
+        ],
+        "total_wave_combatants": 22,
+        "total_threat_score": 23.6,
+        "clear_reward": {
+          "rice": 65,
+          "bronze": 25,
+          "wood": 60
+        },
+        "kill_bounty_total": {
+          "rice": 44,
+          "bronze": 22,
+          "wood": 0
+        },
+        "total_wave_combat_income": {
+          "rice": 109,
+          "bronze": 47,
+          "wood": 60
+        }
+      },
+      {
+        "wave_number": 2,
+        "wave_id": "WAVE_02_NORTH_EAST_CAVALRY_AND_ARCHERS",
+        "active_directions": [
+          "NORTH",
+          "EAST"
+        ],
+        "total_wave_combatants": 34,
+        "total_threat_score": 56.4,
+        "clear_reward": {
+          "rice": 95,
+          "bronze": 40,
+          "wood": 85
+        },
+        "kill_bounty_total": {
+          "rice": 90,
+          "bronze": 44,
+          "wood": 0
+        },
+        "total_wave_combat_income": {
+          "rice": 185,
+          "bronze": 84,
+          "wood": 85
+        }
+      },
+      {
+        "wave_number": 3,
+        "wave_id": "WAVE_03_HOANG_GIANG_AMPHIBIOUS_LANDING",
+        "active_directions": [
+          "RIVER_HOANG_GIANG",
+          "WEST"
+        ],
+        "total_wave_combatants": 37,
+        "total_threat_score": 84.65,
+        "clear_reward": {
+          "rice": 140,
+          "bronze": 65,
+          "wood": 120
+        },
+        "kill_bounty_total": {
+          "rice": 162,
+          "bronze": 81,
+          "wood": 60
+        },
+        "total_wave_combat_income": {
+          "rice": 302,
+          "bronze": 146,
+          "wood": 180
+        }
+      },
+      {
+        "wave_number": 4,
+        "wave_id": "WAVE_04_HEAVY_SHIELDS_AND_BATTERING_RAMS",
+        "active_directions": [
+          "EAST",
+          "WEST",
+          "NORTH"
+        ],
+        "total_wave_combatants": 46,
+        "total_threat_score": 116.5,
+        "clear_reward": {
+          "rice": 200,
+          "bronze": 100,
+          "wood": 165
+        },
+        "kill_bounty_total": {
+          "rice": 228,
+          "bronze": 128,
+          "wood": 40
+        },
+        "total_wave_combat_income": {
+          "rice": 428,
+          "bronze": 228,
+          "wood": 205
+        }
+      },
+      {
+        "wave_number": 5,
+        "wave_id": "WAVE_05_THREE_FRONT_SIEGE_TOWERS_AND_SABOTEURS",
+        "active_directions": [
+          "WEST",
+          "NORTH",
+          "RIVER_HOANG_GIANG"
+        ],
+        "total_wave_combatants": 76,
+        "total_threat_score": 204.05,
+        "clear_reward": {
+          "rice": 280,
+          "bronze": 150,
+          "wood": 230
+        },
+        "kill_bounty_total": {
+          "rice": 490,
+          "bronze": 262,
+          "wood": 112
+        },
+        "total_wave_combat_income": {
+          "rice": 770,
+          "bronze": 412,
+          "wood": 342
+        }
+      },
+      {
+        "wave_number": 6,
+        "wave_id": "WAVE_06_FINAL_GRAND_SIEGE_BOSS_COMMANDER",
+        "active_directions": [
+          "NORTH",
+          "EAST",
+          "WEST",
+          "RIVER_HOANG_GIANG"
+        ],
+        "total_wave_combatants": 125,
+        "total_threat_score": 388.25,
+        "clear_reward": {
+          "rice": 450,
+          "bronze": 250,
+          "wood": 350
+        },
+        "kill_bounty_total": {
+          "rice": 1162,
+          "bronze": 656,
+          "wood": 371
+        },
+        "total_wave_combat_income": {
+          "rice": 1612,
+          "bronze": 906,
+          "wood": 721
+        }
+      }
+    ]
+  },
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "phase": "phase2_stylized_pbr_v5",
+  "upgraded_at_utc": "2026-12-17T18:16:30Z",
+  "upgraded_by_worker": "pg19_3c8e",
+  "stylized_pbr_v2_palette_bindings": {
+    "contract_ref": "ASSET_STYLE_CONTRACT.json#v2.0.0",
+    "aesthetic_pillars": [
+      "Age of Empires IV / Manor Lords painterly realism",
+      "High top-down RTS silhouette readability (enemy Qin iron-crimson vs Au Lac bronze-lacquer)",
+      "Embedded 512px PBR atlases with smooth normals & creased bevels <= 38 deg"
+    ],
+    "faction_palettes": {
+      "enemy_qin_iron_crimson": {
+        "iron_armor_hex": "#2C303A",
+        "crimson_plume_banner_hex": "#5C2A35",
+        "steel_edge_highlight_hex": "#8E95A3",
+        "siege_torch_emissive_hex": "#FF7A28",
+        "metallic_range": [
+          0.7,
+          0.88
+        ],
+        "roughness_range": [
+          0.34,
+          0.56
+        ]
+      },
+      "aulac_defense_markers": {
+        "lacquer_red_hex": "#B33228",
+        "dong_son_bronze_hex": "#C79A3B",
+        "patina_teal_hex": "#4A7C6F",
+        "rammed_earth_coloa_hex": "#B99164",
+        "hoang_giang_water_hex": "#3B7A8C"
+      }
+    },
+    "pg28_lighting_preset_mapping": {
+      "DAWN_BUILD_CITADEL": {
+        "pg28_key": "dawn_build",
+        "sun_elevation_deg": 18.0,
+        "fog_density": 0.0042,
+        "torch_emissive_mult": 0.35,
+        "rim_contrast_ratio": 1.15,
+        "sky_tint_hex": "#F0E2C8"
+      },
+      "NOON_GOLDEN_DONG_SON": {
+        "pg28_key": "noon_sun",
+        "sun_elevation_deg": 56.0,
+        "fog_density": 0.0022,
+        "torch_emissive_mult": 0.15,
+        "rim_contrast_ratio": 1.05,
+        "sky_tint_hex": "#DFB94C"
+      },
+      "DUSK_WARNING_TORCH": {
+        "pg28_key": "dusk_alert",
+        "sun_elevation_deg": 9.5,
+        "fog_density": 0.0055,
+        "torch_emissive_mult": 1.45,
+        "rim_contrast_ratio": 1.35,
+        "sky_tint_hex": "#C89B54"
+      },
+      "NIGHT_SIEGE_INDIGO": {
+        "pg28_key": "night_siege",
+        "sun_elevation_deg": -8.0,
+        "fog_density": 0.0068,
+        "torch_emissive_mult": 2.4,
+        "rim_contrast_ratio": 1.65,
+        "sky_tint_hex": "#2C303A"
+      }
+    }
+  },
+  "stylized_pbr_v2_qa_audit": {
+    "audited_by_worker": "pg03_7c4d",
+    "audited_at_utc": "2026-12-17T15:33:00Z",
+    "style_standard": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+    "coordinate_system": "+Y up, +Z South / -Z North, 1 unit = 1m, 240x240m Co Loa map centered at (0,0,0)",
+    "nan_or_inf_count": 0,
+    "routes_verified": 8,
+    "max_route_length_rounding_fixed_m": 0.02,
+    "spawn_points_verified": 8,
+    "waves_verified": 6,
+    "directions_covered": [
+      "NORTH",
+      "EAST",
+      "WEST",
+      "RIVER_HOANG_GIANG"
+    ],
+    "visual_qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG03_waves_campaign_v2_qa.jpg",
+    "qa_status": "PASS"
+  },
+  "refined_v3_metadata": {
+    "job_id": "REFINE_PG03_v3",
+    "worker_id": "pg09_e4f1",
+    "account": "phiet.gemini@gmail.com",
+    "schedule": "AULAC_PG09",
+    "previous_version_drive_id": "1FrYavcHKptSG3kV4GgCDP_0LLnmUvRzy",
+    "style_standard": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords) — Wave/Route Telemetry v3.0"
+  },
+  "stylized_pbr_v3_qa_audit": {
+    "audited_by_worker": "pg09_e4f1",
+    "audited_at_utc": "2026-12-17T15:58:32Z",
+    "schema_version": "3.0.0",
+    "waves_verified": 6,
+    "routes_verified": 8,
+    "spawn_points_verified": 8,
+    "enemy_archetypes_glb_verified": 9,
+    "max_enemy_glb_size_mb": 0.5145,
+    "all_enemy_glbs_under_0_6_mb_budget": true,
+    "all_routes_within_240m_bounds": true,
+    "monotonic_combatants_w1_to_w6": true,
+    "monotonic_threat_score_w1_to_w6": true,
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG03_waves_campaign_v3_qa.jpg",
+    "qa_verdict": "PASS"
+  },
+  "refined_v4_metadata": {
+    "job_id": "REFINE_PG03_v4",
+    "worker_id": "pg29_a4d2",
+    "account": "phiet.gemini@gmail.com",
+    "schedule": "Chạy tự động AULAC PG29",
+    "previous_version_drive_id": "15VYDLla_0QsaTX-QqmcXA3kwzJ-yZdxu",
+    "style_standard": "ASSET_STYLE_CONTRACT.json v2.0.0 — Stylized PBR Painterly Realism v4.0 (VEC4 TANGENT + Lossless PNG NRM/ORM)",
+    "upgraded_at_utc": "2026-12-17T17:00:00Z"
+  },
+  "stylized_pbr_v4_qa_audit": {
+    "audited_by_worker": "pg29_a4d2",
+    "audited_at_utc": "2026-12-17T17:00:00Z",
+    "schema_version": "4.0.0",
+    "waves_verified": 6,
+    "total_campaign_combatants": 340,
+    "routes_verified_3d": 8,
+    "spawn_points_verified": 8,
+    "all_routes_within_240m_bounds": true,
+    "monotonic_combatants_w1_to_w6": true,
+    "monotonic_threat_score_w1_to_w6": true,
+    "vfx_v4_linked": true,
+    "vfx_v4_drive_id": "1Q33s9pR2ubTIW8AVY8vayj2ErmFxyl4q",
+    "nan_or_inf_count": 0,
+    "utf8_clean": true,
+    "qa_verdict": "PASS"
+  },
+  "refined_v5_metadata": {
+    "job_id": "REFINE_PG03_v5",
+    "worker_id": "pg19_3c8e",
+    "account": "phiet.gemini@gmail.com",
+    "schedule": "Chạy tự động AULAC PG19",
+    "previous_version_drive_id": "1OMZLdG65oP1E2Ycm5zQt7kDWrnyjXzEy",
+    "style_standard": "Stylized PBR Painterly Realism v5.0 (Age of Empires IV / Manor Lords)",
+    "upgraded_at_utc": "2026-12-17T18:16:30Z"
+  },
+  "stylized_pbr_v5_qa_audit": {
+    "audited_by_worker": "pg19_3c8e",
+    "audited_at_utc": "2026-12-17T18:16:30Z",
+    "schema_version": "5.0.0",
+    "waves_verified": 6,
+    "total_campaign_combatants": 340,
+    "routes_verified_3d": 8,
+    "spawn_points_verified": 8,
+    "all_routes_within_240m_bounds": true,
+    "monotonic_combatants_w1_to_w6": true,
+    "monotonic_threat_score_w1_to_w6": true,
+    "vfx_v5_linked": true,
+    "vfx_v5_drive_id": "1Sr5Z71jkIxohyLu-Zb9PIrTMnASmuGRr",
+    "shrine_hero_v5_linked": true,
+    "shrine_hero_v5_drive_id": "12zr794JEkBiXuzN7pLHxeTjUM6lovILj",
+    "qa_pack_v5_drive_id": "1rI1K5vfNMvpEv3DJmB8LuHfuZfSbv-7V",
+    "zero_nan_inf": true,
+    "utf8_clean": true,
+    "qa_verdict": "PASS"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_VO12_v2",
+  "base_task_id": "VO12",
+  "phase": "phase2_stylized_pbr_upgrade",
+  "style_contract_version": "2.0.0",
+  "title": "Nâng cấp Pha 2 Stylized PBR v2.0.0 — Bộ tham số animation procedural & phân tách 3-Draw-Call cho Three.js InstancedMesh",
+  "lane": "ASSET_UNIT_AULAC",
+  "worker_id": "vo12_v2_8a5d",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO12",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "lock_file_id": "12pIb5HiuP9g6GQfaXVgREJ9W5tF0YK5S",
+  "completed_at_utc": "2026-12-17T14:23:20Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_rig_pose_pack_aulac.json",
+      "file_name": "char_rig_pose_pack_aulac.json",
+      "mime_type": "application/json",
+      "drive_file_id": "1n5FvQLOt-2rk9NZ6NDF_lwlKTdM2FDcY",
+      "folder_id": "1tiyMentcd49U6m2YU4VRQObw3YAZoKjx",
+      "view_url": "https://drive.google.com/file/d/1n5FvQLOt-2rk9NZ6NDF_lwlKTdM2FDcY/view?usp=drivesdk",
+      "size_bytes": 154793,
+      "size_kb": 151.17,
+      "sha256": "17c4be6353ec0d57ff6c36c67b837beef3fb6fcf93c56560fa4ba9ed4339ca07"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO12_pose_pack_qa.jpg",
+      "file_name": "VO12_pose_pack_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1V-cGzyAfGpiQatKnr2li7JTWn0ODN4Bm",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/1V-cGzyAfGpiQatKnr2li7JTWn0ODN4Bm/view?usp=drivesdk",
+      "size_bytes": 524317,
+      "size_kb": 512.03,
+      "resolution": "1600x1060",
+      "jpeg_quality": 95,
+      "sha256": "fc8096fa75af8cfac857a677e878ffa344ebd080c416746d942cc64a37ee0a76"
+    }
+  ],
+  "qa_metrics": {
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "zero_truncation_tokens": true,
+    "vo30_audit_strict_pbr": "PASS (0 FAIL, 0 WARN)",
+    "units_aulac_rigged": 11,
+    "enemy_units_mapped": 9,
+    "draw_call_subnodes_per_unit": 3,
+    "tested_matrices_count": 200,
+    "alive_normalized_det_range": [
+      0.9408,
+      1.0481
+    ],
+    "normal_matrix_glsl_patch": "fastAdjugate3x3 (preserves <= 38 deg smooth PBR normals & tangents under squash/shear)",
+    "qa_contact_sheet": {
+      "format": "JPEG",
+      "quality": 95,
+      "resolution": "1600x1060",
+      "panels": 6,
+      "ssaa": "2x",
+      "inline_chat_attached": true
+    }
+  },
+  "notes": "Nâng cấp hoàn tất Pha 2 Stylized PBR Painterly Realism v2.0.0 cho VO12 (char_rig_pose_pack_aulac.json): đồng bộ 100% tên scene_nodes, pbr_materials và kích thước thực tế của các mô hình .glb Pha 2 v2.0.0; bổ sung khớp chuyển động độc lập 3-Draw-Call (thân + khiên/phụ kiện + vũ khí/tháp nỏ/mái chèo) tuân thủ quy tắc bàn tay phải rot_x(+42..+72 deg) hướng mũi vũ khí về +Z; tích hợp patch shader GLSL fastAdjugate3x3 bảo toàn pháp tuyến mượt <= 38 độ & aInstancePbrState (hit-flash, ánh kim trống đồng, độ ướt nước sông Hoàng Giang); kiểm định trực quan bằng bảng kết xuất 3D PBR 6 khung 2x-SSAA VO12_pose_pack_qa.jpg (JPEG Q95 1600x1060) và PASS 100% bộ kiểm định VO30 --strict-pbr."
+}

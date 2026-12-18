@@ -1,0 +1,66 @@
+{
+  "task_id": "VO27",
+  "title": "Hệ thống hạt & hiệu ứng chiến trường 3D VFX (Gold Master v5.0.0)",
+  "phase": "phase_5_gold_master",
+  "version": "5.0.0",
+  "worker_id": "vo28_f4c1",
+  "schedule_name": "AULAC_VO28",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at_utc": "2026-12-17T18:04:35Z",
+  "style_contract": {
+    "version": "2.0.0",
+    "style": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords inspired)",
+    "crease_angle_deg": 38,
+    "tangent_spec": "GRAM_SCHMIDT_VEC4"
+  },
+  "artifacts": {
+    "source_code": {
+      "path": "03_SOURCE_CODE/vfx/code_vfx_particles.js",
+      "drive_file_id": "1-hxVntopgk-AIioqe7K55xv1fevLOnIz",
+      "view_url": "https://drive.google.com/file/d/1-hxVntopgk-AIioqe7K55xv1fevLOnIz/view?usp=drivesdk",
+      "bytes": 123149,
+      "lines": 3447,
+      "sha256": "607fa55c3f56ea7c65e18eac881bc6afe123736afb911560b9e4c7acba20ad29",
+      "encoding": "utf-8"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/VO27_vfx_particles_qa_v5.jpg",
+      "drive_file_id": "1m_1pEbDvBhZr6rpF--ZRgea7i5aucFsk",
+      "view_url": "https://drive.google.com/file/d/1m_1pEbDvBhZr6rpF--ZRgea7i5aucFsk/view?usp=drivesdk",
+      "bytes": 581774,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95 (2x-SSAA)"
+    }
+  },
+  "v5_gold_master_upgrades": [
+    "V5_GOLD_MASTER_MANIFEST synced across VO01..VO30 for Steam 1.0 Gold Master release",
+    "4 Steam 1.0 Accessibility & Photosensitivity Guard profiles (standard, reduced_motion, photosensitive_safe, high_visibility_deck) synced with VO26/VO29",
+    "spawnColoaBreachVfx(ringName, x, z, opts) synced with VO28 3-ring Co Loa breach prediction (RING_OUTER / RING_MIDDLE / RING_INNER)",
+    "Zero-GC 128-slot Replay Event Ring Buffer (getVfxEventHistory / clearVfxEventHistory) synced with VO28 60-second tactical replay",
+    "Zero-side-effect runGoldMasterSelfCheck() verifying 6/6 Steam 1.0 invariants while preserving 4 fixed GPU draw calls and 100% v2/v3/v4 backward compatibility"
+  ],
+  "verification": {
+    "node_syntax_check": "PASS",
+    "node_runtime_600_frame_stress": {
+      "status": "PASS",
+      "frames": 600,
+      "elapsed_ms": 21.15,
+      "fixed_draw_calls": 4,
+      "peak_active_particles": 261,
+      "total_spawns": 790,
+      "breach_vfx_count": 6,
+      "replay_event_count": 7,
+      "self_check_score": "6/6",
+      "nan_inf_count": 0
+    },
+    "vo30_audit_cli": {
+      "tool": "qa_units_ui_audit_pack.py v4.0.0",
+      "flags": "--tasks VO27 --strict-pbr --strict-v3 --strict-v4 --require-all --no-write",
+      "exit_code": 0,
+      "summary": "[VO30 QA] Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0"
+    },
+    "zero_todo_zero_ellipsis": true,
+    "visual_qa_inspected": true
+  },
+  "status": "PASS"
+}

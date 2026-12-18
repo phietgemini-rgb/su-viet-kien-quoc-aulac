@@ -1,0 +1,103 @@
+{
+  "task_id": "REFINE_PG30_v5",
+  "asset_id": "PG30",
+  "version": "5.0.0",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg30_ad88",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at": "2026-12-17T17:18:35Z",
+  "contract_refs": {
+    "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1"
+  },
+  "lock_ref": {
+    "file_name": "REFINE_PG30_v5.lock.json",
+    "file_id": "1nNn2e0quqs9Tx3tJofJ0AvfoXfYHbusq"
+  },
+  "deliverables": {
+    "audit_script": {
+      "file_name": "qa_buildings_env_audit_pack_v5.py",
+      "file_id": "1rI1K5vfNMvpEv3DJmB8LuHfuZfSbv-7V",
+      "view_url": "https://drive.google.com/file/d/1rI1K5vfNMvpEv3DJmB8LuHfuZfSbv-7V/view?usp=drivesdk",
+      "bytes": 66261,
+      "lines": 1182,
+      "sha256": "9f2e9d02ad5e91557e12047832d3735f6934d0e8f292258659ff8603fd34bcaf",
+      "utf8_clean": true,
+      "syntax_valid": true
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG30_audit_v5_qa.jpg",
+      "file_id": "1B5Msr_u1QuNu83_0qySLhVCRLl1adw2C",
+      "view_url": "https://drive.google.com/file/d/1B5Msr_u1QuNu83_0qySLhVCRLl1adw2C/view?usp=drivesdk",
+      "format": "JPEG Q95",
+      "dimensions": "1600x1020",
+      "bytes": 439297,
+      "sha256": "f97c4d001012136f0d84af0f6d75095b63f4fe1662f59d62160c9bb39c252b74"
+    }
+  },
+  "v5_upgrades": [
+    "Uu tien phan giai phien ban tu dong v5 > v4 > v3 > v2 > v1",
+    "Cong FAIL cung cho do lech chuan hoa vertex normal (unit_normal_max_dev <= 0.01)",
+    "Cong FAIL cung cho tam giac suy bien dien tich bang 0 (degenerate_triangles == 0)",
+    "Kiem dinh gioi han emissiveFactor trong [0.0, 1.0] va dem so kenh PBR nhung (5/5)",
+    "Mo rong bo self-test len 5 kich ban tu dong (bo sung bẫy normal chua chuan hoa va tam giac suy bien)"
+  ],
+  "self_test_summary": {
+    "self_test_passed": true,
+    "cases_passed": "5/5",
+    "case_1_pass": {
+      "result": "PASS",
+      "tris": 448,
+      "draw_calls": 1,
+      "pivot_min_y": 0.0,
+      "dihedral_smooth_ratio": 0.8571,
+      "max_texture_px": 256,
+      "unit_normal_max_dev": 0.0,
+      "degenerate_triangles": 0,
+      "pbr_channels_present": 5,
+      "pbr_v5_score": 100,
+      "score_breakdown": {
+        "geometry_bevel_30": 30,
+        "pbr_atlas_uv_30": 30,
+        "pivot_coords_20": 20,
+        "budget_drawcalls_20": 20
+      }
+    },
+    "case_2_fail_nan_pivot": {
+      "result": "FAIL",
+      "zero_nan_inf": false,
+      "pivot_min_y": 0.45,
+      "issues_caught": 2
+    },
+    "case_3_fail_uv_pbr": {
+      "result": "FAIL",
+      "uv_oob_count": 1,
+      "material_factors_valid": false,
+      "issues_caught": 2
+    },
+    "case_4_fail_unnorm_normal": {
+      "result": "FAIL",
+      "unit_normal_max_dev": 0.8,
+      "issues_caught": 1
+    },
+    "case_5_fail_degenerate_tri": {
+      "result": "FAIL",
+      "degenerate_triangles": 1,
+      "issues_caught": 1
+    }
+  },
+  "project_status_snapshot": {
+    "wave_1": "30/30 DONE",
+    "phase_2_v2": "30/30 DONE",
+    "phase_3_v3": "30/30 DONE",
+    "phase_4_v4": "30/30 DONE",
+    "phase_5_v5_done": ["PG07", "PG10", "PG11", "PG16", "PG19", "PG30"],
+    "phase_5_v5_locked": ["PG17"]
+  },
+  "quality_checks": {
+    "zero_nan_inf": true,
+    "utf8_clean": true,
+    "no_placeholders": true
+  }
+}

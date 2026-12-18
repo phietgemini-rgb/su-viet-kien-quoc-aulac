@@ -1,0 +1,64 @@
+{
+  "job_id": "REFINE_PG02_v11",
+  "task_id": "PG02",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG30",
+  "worker_id": "pg30_7b4e",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100,
+  "schema_version": "11.0.0",
+  "supersedes_version": "10.0.0",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "started_at_utc": "2026-12-18T01:21:00Z",
+  "completed_at_utc": "2026-12-18T01:24:00Z",
+  "lock_file_id": "1mSZsXjQAyfX7wjTeHUbWwXNsY_dbBOWS",
+  "deliverables": {
+    "spec_json": {
+      "filename": "buildings_catalog_v11.json",
+      "drive_file_id": "1DfQg9dUwkPCDNxVaBHM0WAHk2DzvYyhz",
+      "view_url": "https://drive.google.com/file/d/1DfQg9dUwkPCDNxVaBHM0WAHk2DzvYyhz/view?usp=drivesdk",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "bytes": 386250,
+      "sha256": "6b01dd47092db0d0b4ced38b674fdb4c8271d72cd709b769099a7c9466ebe669"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG02_buildings_catalog_v11_qa.jpg",
+      "drive_file_id": "1RKcLnCajyYALTbNv90WVgINOoGTOKA15",
+      "view_url": "https://drive.google.com/file/d/1RKcLnCajyYALTbNv90WVgINOoGTOKA15/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95",
+      "bytes": 325543,
+      "stddev": 54.91,
+      "sha256": "1760d70e815057de0a0b9f6e0d457e38918880afead26e1bca180beb956f4d77",
+      "visually_inspected": true
+    }
+  },
+  "v11_upgrades": [
+    "v11_live_asset_sync_manifest: 16/16 (100.0%) PG05..PG20 structures verified at v11+ (leads: PG07 v12, PG15 v13) with cross-spec anchors to PG28 v11, PG29 v12, PG30 v11",
+    "v11_monsoon_wetness_ember_and_ubo544_matrix: binds all 16 structures to PG28 v11 AuLacLightingV11UBO (36 uniforms / 544 B / 34 vec4 std140), porosityDarken <= 0.41 (cap 0.42), wetRoughnessFloor >= 0.10 (min 0.08), <= 8 siege ember bounces (7.5m, 2350K), tactical contrast 4.8:1..6.2:1 >= 4.5:1",
+    "v11_pg30_triad_16_gate_compliance: binds all 16 structures + spec + QA sheet to PG30 v11 qa_buildings_env_audit_pack_v11.py (GLB G1..G16 incl. G15 Pivot/Scale & G16 4-byte Align + JSON J1..J4 + JPG I1..I4, 20/20 self-tests)",
+    "v11_world_scale_pivot_and_navmesh_clearance_matrix: deterministic 1m-unit bounding-box, G15 bottom-center XZ pivot tolerances, and navmesh clearance corridors across all 16 structures",
+    "v11_siege_upgrade_economy_and_roi_matrix: deterministic L1->L3 cumulative weighted cost, EHP/100res, DPS/100res, and strict monotonic EHP/height/vision/cost verification across all 10 core buildings (30 tiers)",
+    "qa_summary_v11: 49/49 v1..v10 keys preserved (55 total top-level keys), 0 BOM, 0 U+FFFD, 0 NaN/Inf, 0 TODO/TBD"
+  ],
+  "qa_audit": {
+    "backward_compatibility_v1_to_v10": "100% preserved (49/49 keys)",
+    "total_top_level_keys": 55,
+    "core_buildings": 10,
+    "core_tiers_l1_l3": 30,
+    "companion_structures": 6,
+    "pg05_to_pg20_v11_plus_pct": 100.0,
+    "monotonic_ehp_pass": true,
+    "monotonic_height_pass": true,
+    "monotonic_vision_pass": true,
+    "monotonic_cost_pass": true,
+    "pg30_v11_json_gates": "4/4 PASS",
+    "pg30_v11_jpg_gates": "4/4 PASS",
+    "nan_inf_count": 0,
+    "todo_placeholder_count": 0,
+    "utf8_clean": true
+  }
+}

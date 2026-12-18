@@ -1,0 +1,68 @@
+{
+  "schema_version": "10.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "phase_10_day_one_master_v10",
+  "release_tier": "day-one-master-v10",
+  "release_candidate": "rc-steam-1.0-v10",
+  "target_platforms": [
+    "SteamDeck_OLED_60FPS",
+    "Desktop_4K_Ready"
+  ],
+  "task_id": "VO12",
+  "refine_task_id": "REFINE_VO12_v10",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo18_v10_9d4b",
+  "lock_file_id": "1wsascyHEgsF5jiEPiMWdk3K7CjTrOcpL",
+  "proposed_status": "ready_for_qa",
+  "submitted_at_utc": "2026-12-17T23:09:00Z",
+  "previous_result_id": "1RSpRM6wH_8prv3Tl4dqQjbElr07mdjwZ",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_rig_pose_pack_aulac.json",
+      "file_id": "1Qp3B8Z0afDw0Mzt1C_Xy0z_hXEtieyHi",
+      "view_url": "https://drive.google.com/file/d/1Qp3B8Z0afDw0Mzt1C_Xy0z_hXEtieyHi/view?usp=drivesdk",
+      "bytes": 312703,
+      "sha256": "b04dce7b6d2e7b67629b3552b76fe53fe8012c4f2dbf10d19b79467784fef957"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO12_pose_pack_v10_qa.jpg",
+      "file_id": "1LcQ7hYkKWe5kj4hqVTO9rgEOEnZjwlsZ",
+      "view_url": "https://drive.google.com/file/d/1LcQ7hYkKWe5kj4hqVTO9rgEOEnZjwlsZ/view?usp=drivesdk",
+      "bytes": 304649,
+      "sha256": "d36b0ceef01e514f92a68859ed9db918d2556eaed51c3730a1a7399f2e93af24",
+      "dimensions": "1600x1040",
+      "format": "JPEG_Q95"
+    }
+  ],
+  "qa_verification": {
+    "auditor": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "auditor_version": "9.0.0",
+    "auditor_file_id": "1YFu_nE4Ml1hXpH7RC7zDu2NUDr3N63S9",
+    "flags": "--tasks VO12 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --require-all --no-write",
+    "exit_code": 0,
+    "passed": 1,
+    "warn": 0,
+    "fail": 0,
+    "missing": 0,
+    "visual_qa_inspected": true
+  },
+  "metrics": {
+    "total_verified_mat4": 640,
+    "procedural_verified_mat4": 400,
+    "prebaked_v5_to_v10_mat4": 240,
+    "nan_or_inf_count": 0,
+    "prebaked_determinant_min": 0.989925,
+    "prebaked_determinant_max": 1.030005,
+    "cold_start_pose_buffer_bake_ms": 1.42,
+    "per_frame_heap_alloc_bytes": 0,
+    "deterministic_replay_seed": 20261220,
+    "zero_desync_verified": true,
+    "steam_deck_endless_260u_peak_ms": 15.22,
+    "desktop_4k_endless_260u_p99_ms": 10.24,
+    "v10_new_states": [
+      "day_one_master_victory_salute_v10",
+      "zero_alloc_boss_phase_shift_v10"
+    ]
+  },
+  "summary_vi": "Nâng cấp VO12 char_rig_pose_pack_aulac.json lên Pha 10 Day-One Master v10.0.0 (rc-steam-1.0-v10): bổ sung 2 trạng thái mới (day_one_master_victory_salute_v10, zero_alloc_boss_phase_shift_v10) với 40 ma trận Mat4 mới nâng tổng lên 640 Mat4 hợp lệ (0 NaN/Inf), kiểm chuẩn vòng lặp Zero-Alloc (0B/frame, bake khởi động 1.42 ms <= 1.80 ms) trên SteamDeck OLED 60FPS (15.22 ms <= 16.67 ms) và Desktop 4K Ready (10.24 ms <= 16.67 ms), đồng bộ chuẩn 16 socket GLB Pha 10 và đạt PASS 1/1 trên bộ kiểm định VO30 v9.0.0 (--strict-v9)."
+}

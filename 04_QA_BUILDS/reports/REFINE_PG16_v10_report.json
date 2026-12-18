@@ -1,0 +1,82 @@
+{
+  "job_id": "REFINE_PG16_v10",
+  "task_id": "PG16",
+  "version": "v10",
+  "worker_id": "pg14_3c7b",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG14",
+  "started_at_utc": "2026-12-17T22:36:10Z",
+  "completed_at_utc": "2026-12-17T22:37:00Z",
+  "status": "PASSED",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "baseline_v9": {
+    "report_id": "1bQtjIMo5jURxjk_ZLbFmRPH0KcGdJ2vU",
+    "glb_id": "11PfbaS8Bk2J_cSpN-YkDrtXBNlTkiPor",
+    "triangles": 1744,
+    "vertices": 3334,
+    "smooth_vertex_ratio_pct": 71.18,
+    "size_bytes": 480700
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v10.glb",
+      "drive_file_id": "1fbKekWm6C9ZBLe_7JJ5HyKI5xhWxCtAT",
+      "view_url": "https://drive.google.com/file/d/1fbKekWm6C9ZBLe_7JJ5HyKI5xhWxCtAT/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 611084,
+      "size_kb": 596.76,
+      "sha256": "67a7c4ef1cc6f8051978653d4cf208c5720d26cb54ecd6f5bb78a75ddcc19197"
+    },
+    "contact_sheet": {
+      "filename": "PG16_dyke_v10_qa.jpg",
+      "drive_file_id": "1v6VyyAnRhQTd8YXhwoCVewrdK252q6Mj",
+      "view_url": "https://drive.google.com/file/d/1v6VyyAnRhQTd8YXhwoCVewrdK252q6Mj/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "size_bytes": 402769,
+      "sha256": "ad3ee4999d506f51a8c33b15eca336e05fc0cbe42c0c9402ef9a3610185db5e4"
+    }
+  },
+  "geometry_metrics": {
+    "triangles": 2176,
+    "tri_budget_max": 3500,
+    "vertices": 1201,
+    "index_type": "UINT16",
+    "smooth_normal_ratio_pct": 99.17,
+    "draw_calls": 3,
+    "draw_calls_per_active_level": 1,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-5.3, 0.0, -2.9],
+    "bbox_max": [5.3, 6.97, 2.9],
+    "levels_tris": {"Level_1": 448, "Level_2": 640, "Level_3": 1088},
+    "hierarchy": [
+      "DykeSluice_Root/Level_1/Dyke_Earthen_Sluice_L1",
+      "DykeSluice_Root/Level_2/Dyke_Stone_Cutwater_L2",
+      "DykeSluice_Root/Level_3/Dyke_Citadel_Pavilion_L3"
+    ]
+  },
+  "pbr_atlas_v10": {
+    "resolution": "512x512",
+    "channels": [
+      "Albedo (24-bit True-Color JPEG Q93 4:4:4)",
+      "Normal (24-bit Lossless PNG tangent-space, scale=1.25)",
+      "ORM (24-bit True-Color PNG AO/Roughness/Metallic, AO strength=0.90)",
+      "Emissive (24-bit PNG Night-Siege warm lanterns, emissiveFactor=[1.0, 0.78, 0.38])"
+    ]
+  },
+  "qa_audit_v8": {
+    "auditor": "qa_buildings_env_audit_pack_v8.py",
+    "hard_gates_passed": "10/10 (G1..G10)",
+    "pbr_v8_score": 100.0,
+    "nan_inf_count": 0,
+    "oob_index_count": 0,
+    "uv_oob_count": 0
+  },
+  "v10_upgrades": [
+    "Tăng tỷ lệ đỉnh chia sẻ mượt (smooth indexed vertices) từ 71.18% (v9) lên 99.17% (v10) với 2,176 tris nhưng giảm mạnh còn 1,201 đỉnh UINT16 (-2,133 đỉnh so với v9)",
+    "Hoàn thiện mái ngói đất nung cong hình thuyền (boat-shaped curved terracotta roof) và Lầu Trị Thủy phát sáng ban đêm (Night-Siege emissive core + 4 đèn lồng góc mái)",
+    "Kiểm định nhị phân trực tiếp bằng PG30 Audit Pack v8.0 đạt 10/10 cổng cứng G1..G10 và 100/100 điểm pbr_v8_score"
+  ]
+}

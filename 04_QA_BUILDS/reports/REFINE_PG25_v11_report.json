@@ -1,0 +1,85 @@
+{
+  "task_id": "REFINE_PG25_v11",
+  "base_task_id": "PG25",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG06",
+  "worker_id": "pg06_3c8a",
+  "account": "phiet.gemini@gmail.com",
+  "version": "v11.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at": "2026-12-18T00:51:15Z",
+  "status": "PASS",
+  "qa_score": 100,
+  "deliverables": {
+    "glb_model": {
+      "filename": "env_village_props_v11.glb",
+      "drive_file_id": "1oFsmFT9LMjzzUDzO6rFHPnfmC9hDxBIW",
+      "drive_url": "https://drive.google.com/file/d/1oFsmFT9LMjzzUDzO6rFHPnfmC9hDxBIW/view?usp=drivesdk",
+      "folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "file_size_bytes": 694184,
+      "file_size_kb": 677.91,
+      "file_size_mb": 0.662,
+      "sha256": "aff27b4a2dc25e5a0257dcaa5a9ce1e37ba4ab48ab35e7cd06dd31687c7ca325"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG25_props_v11_qa.jpg",
+      "drive_file_id": "1n4GN97gDx-BQfVaa4oGlUHfkLqUGm4wz",
+      "drive_url": "https://drive.google.com/file/d/1n4GN97gDx-BQfVaa4oGlUHfkLqUGm4wz/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1080",
+      "file_size_bytes": 502435,
+      "sha256": "3f61cf3916223b0e08ab3153076a8d4bcd609edb6ef5eefcd96cd8fa82d8b470",
+      "inline_displayed": true
+    },
+    "lock_file": {
+      "filename": "REFINE_PG25_v11.lock.json",
+      "drive_file_id": "13sagkq5hBU7Fp-A0sfypio4_2JxKS9c4",
+      "drive_url": "https://drive.google.com/file/d/13sagkq5hBU7Fp-A0sfypio4_2JxKS9c4/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "canonical_hierarchy": [
+      "VillagePropsAuLac_Root",
+      "VillagePropsAuLac_Root/Prop_Torch_And_Well",
+      "VillagePropsAuLac_Root/Prop_Haystack_And_Cart",
+      "VillagePropsAuLac_Root/Prop_Water_Jars"
+    ],
+    "total_triangles": 2780,
+    "triangle_budget": "400-3500",
+    "total_vertices": 4049,
+    "index_type": "UINT16",
+    "vertex_to_tri_ratio": 1.46,
+    "draw_calls_per_cluster": 1,
+    "total_draw_calls": 3,
+    "materials_count": 1,
+    "material_name": "mat_aulac_village_props_pbr_v11",
+    "textures": {
+      "format": "Pure Lossless PNG (4x 512x512, 8-tile unified atlas)",
+      "channels": ["baseColor", "normal", "occlusionRoughnessMetallic", "emissive"]
+    },
+    "tangents": "Orthonormal MikkTSpace VEC4 TANGENT (38-deg crease smoothing)",
+    "cluster_breakdown": {
+      "Prop_Torch_And_Well": {"triangles": 802, "vertices": 1188, "draw_calls": 1},
+      "Prop_Haystack_And_Cart": {"triangles": 1246, "vertices": 2167, "draw_calls": 1},
+      "Prop_Water_Jars": {"triangles": 732, "vertices": 694, "draw_calls": 1}
+    },
+    "bounding_box_m": {
+      "min": [-3.06, 0.0, -1.32],
+      "max": [2.97, 2.6229, 2.0532]
+    },
+    "integrity_checks": {
+      "min_y_grounded": 0.0,
+      "nan_or_inf_count": 0,
+      "oob_indices_count": 0,
+      "uv_oob_count": 0,
+      "outward_normals_verified": true
+    }
+  },
+  "v11_upgrades_over_v10": [
+    "Han dinh chia se (UINT16 welded vertices, ty le 1.46 dinh/tam giac thay vi 3.00 khong han o v10) ket hop VEC4 TANGENT truc chuan va lam muot goc 38 do.",
+    "Nang cap chi tiet kien truc 3 cum dao cu (2,780 tris / 677.91 KB): gieng da reu phong co mat nuoc xanh ngoc, truc quay gau go va mai tranh cong mui thuyen; cot duoc Dong Son phat sang dem; dong rom coc tre kem bo rom roi & xe keo go 2 banh 6 nan hoa cho bao lua, chum gom; cum 3 chum nuoc gom trang men co nap go va gao tre.",
+    "Dong goi 4 ban do PBR 512x512 Pure Lossless PNG (8-tile unified atlas: da Co Loa, go lim, rom tranh, dong Dong Son, gom trang men, vai bao tai, mat nuoc, ngon lua Emissive).",
+    "Kiem dinh truc quan 4 goc nhin (Noon, Dawn, Close-up Chum Gom, Night Siege Emissive) dat 100/100 QA Gate."
+  ]
+}

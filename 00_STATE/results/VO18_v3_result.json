@@ -1,0 +1,68 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO18",
+  "phase": "phase_3_master_polish_v3",
+  "version": 3,
+  "worker_id": "vo18_v3_4d8e",
+  "schedule_name": "AULAC_VO18",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_ENEMY",
+  "title": "Nâng cấp Masterwork Stylized PBR v3.0.0 — Mô hình 3D Tháp công thành gỗ",
+  "proposed_status": "ready_for_qa",
+  "style_contract_version": "2.0.0",
+  "polish_version": "3.0.0",
+  "render_style": "Stylized PBR Painterly Realism",
+  "lock_file_id": "1GFv4YmnMCb-HK6gax5BZnTJ_zI2lZ5nK",
+  "completed_at_utc": "2026-12-17T16:07:15Z",
+  "deliverables": [
+    {
+      "role": "primary_glb",
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_siege_tower.glb",
+      "drive_file_id": "1HcrZxnN9ra1hA1T1nDZFh5_5rMlbYn3B",
+      "view_url": "https://drive.google.com/file/d/1HcrZxnN9ra1hA1T1nDZFh5_5rMlbYn3B/view?usp=drivesdk",
+      "size_bytes": 368332,
+      "size_kb": 359.7,
+      "sha256": "d0d95b29ad114bf7f4dbc0807eda561bffc24dfc72d83a1796fbf0bc5cc0fd72",
+      "triangles": 1164,
+      "vertices": 3492,
+      "draw_calls": 3,
+      "embedded_textures": 3,
+      "texture_resolution_px": "512x512",
+      "pivot": [0.0, 0.0, 0.0],
+      "bounds_m": {
+        "min": [-1.602, 0.0, -2.4893],
+        "max": [1.602, 7.08, 2.4893]
+      }
+    },
+    {
+      "role": "qa_contact_sheet",
+      "path": "04_QA_BUILDS/contact_sheets/VO18_qin_tower_qa.jpg",
+      "drive_file_id": "1ssiZaPEkdCfaNqj1XTzYFFEIjsjheF7L",
+      "view_url": "https://drive.google.com/file/d/1ssiZaPEkdCfaNqj1XTzYFFEIjsjheF7L/view?usp=drivesdk",
+      "format": "JPEG",
+      "quality": 95,
+      "resolution": "1600x1060",
+      "size_bytes": 303466,
+      "sha256": "ce01812ae2c31514675d6de3328e1b3cdf2bf7b0a6daf989631804e83a0dafd6"
+    }
+  ],
+  "polish_v3_highlights": [
+    "Tăng cường micro-relief cho bộ 3 bản đồ PBR HD 512x512 (Albedo tăng độ tương phản vân gỗ sắt/sơn mài đỏ thẫm, ORM sắc nét hốc AO, Normal tăng biên độ nổi 1.22x kèm chuẩn hóa lại kênh Z) với normalTexture.scale 1.15..1.22.",
+    "Bổ sung 7 điểm neo Socket_* liên-module (Socket_Siege_Ground, Socket_Drawbridge_Pivot, Socket_Torch_Front_L, Socket_Torch_Front_R, Socket_Tower_Banner, Socket_Wheel_Dust_L, Socket_Wheel_Dust_R) cùng siêu dữ liệu chiến thuật glTF extras liên kết trực tiếp với VO26 Audio, VO27 VFX và VO28 Minimap.",
+    "Tích hợp kênh emissiveFactor [0.06, 0.025, 0.008] trên vật liệu thân tháp Mat_Qin_Siege_Tower_PBR_v3 giúp đọc rõ ánh lửa đuốc công thành trong pha chiến đấu ban đêm.",
+    "Xuất ảnh kiểm định đa góc 6 khung hình (Front 3/4 + Sockets, Rear 3/4, Side Profile, Front Elevation, Top-Down, Night Siege Dusk) định dạng JPEG Q95 1600x1060 và vượt qua kiểm định VO30 --strict-pbr --strict-v3 với 0 lỗi, 0 cảnh báo."
+  ],
+  "qa_verification": {
+    "vo30_audit_strict_pbr_v3": "PASS (0 errors, 0 warnings)",
+    "pbr_v3_ready": true,
+    "has_tangents_vec4": true,
+    "zero_tangent_count": 0,
+    "invalid_tangent_w_count": 0,
+    "socket_nodes_count": 7,
+    "has_tactical_extras": true,
+    "emissive_materials": 1,
+    "nan_or_inf_count": 0,
+    "pivot_bottom_center_exact": true
+  }
+}

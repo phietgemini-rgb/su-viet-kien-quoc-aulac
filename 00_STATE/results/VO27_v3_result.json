@@ -1,0 +1,48 @@
+{
+  "schema_version": "3.0.0",
+  "task_id": "VO27",
+  "refine_task_id": "REFINE_VO27_v3",
+  "phase": "phase3_masterwork_v3",
+  "title": "Nâng cấp Pha 3 Masterwork Stylized PBR VFX v3.0.0 — Module hiệu ứng hạt 3D VFX (mưa tên, bụi, sóng)",
+  "lane": "UI_CODE_PACKAGING",
+  "worker_id": "vo27_9f4c",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO27",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "module_version": "3.0.0",
+  "style_contract_version": "2.0.0",
+  "completed_at_utc": "2026-12-17T16:03:45Z",
+  "lock_file_id": "1vN2NqlqPzeOJzJscuOHHB7BJeRQl3uND",
+  "deliverables": [
+    {
+      "path": "03_SOURCE_CODE/vfx/code_vfx_particles.js",
+      "file_name": "code_vfx_particles.js",
+      "mime_type": "application/javascript",
+      "drive_file_id": "1ZHfsHgunQMTmLOHhScv6L2xzejbeD2zs",
+      "view_url": "https://drive.google.com/file/d/1ZHfsHgunQMTmLOHhScv6L2xzejbeD2zs/view?usp=drivesdk",
+      "bytes": 102279,
+      "lines": 2901,
+      "sha256": "42f2cef73ae203bfbc8592b9cf38b250ed58081a7b78aa8fd98a5604c085a98e"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO27_vfx_particles_qa_v3.jpg",
+      "file_name": "VO27_vfx_particles_qa_v3.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1wLGmAPXT_7SFqLk5vKhRL0a5mEOXF0Qr",
+      "view_url": "https://drive.google.com/file/d/1wLGmAPXT_7SFqLk5vKhRL0a5mEOXF0Qr/view?usp=drivesdk",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95",
+      "bytes": 425000,
+      "sha256": "2bc7cb2bec313f87a7e2237fa5cf06825ef1c8094bf7d4607bd3fb9ff0dd2b8a"
+    }
+  ],
+  "verification": {
+    "vo30_strict_pbr_v3_audit": "PASS (1/1 PASS, 0 WARN, 0 FAIL)",
+    "node_syntax_check": "PASS",
+    "node_360f_runtime_suite": "PASS (759 TANGENT VEC4 verts verified, peak 396 active particles, 4 fixed draw calls, 0 NaN/Inf, 0 leak on dispose)",
+    "cross_module_bridges": "PASS (VO26 audio 3 spatial cues, VO28 minimap 2 pings)",
+    "utf8_clean": true
+  },
+  "notes": "Hoan tat nang cap VO27 (window.SVKQ_VFX_EXT) len Masterwork Stylized PBR VFX v3.0.0: Gram-Schmidt TANGENT VEC4 cho mui ten dong Co Loa & dia trong dong Ngoc Lu, he thong neo Socket_* (VO01..VO21), 5 hieu ung chien truong moi giu nguyen 4 draw calls co dinh, 3 bang mau Colorblind-Safe, Steam Deck 60fps Adaptive LOD, cau noi VO26/VO28 va dat 100% kiem dinh VO30 --strict-pbr --strict-v3."
+}

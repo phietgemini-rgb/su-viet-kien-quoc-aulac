@@ -1,0 +1,85 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_VO13_v3",
+  "base_task_id": "VO13",
+  "title": "Nâng cấp Pha 3 Master Polish v3.0.0 — Mô hình 3D Bộ binh giáo quân Tần/Triệu",
+  "lane": "ASSET_UNIT_ENEMY",
+  "phase": "phase3_master_pbr_v3",
+  "worker_id": "vo13_v3_9c4a",
+  "schedule_name": "AULAC_VO13",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "completed_at_utc": "2026-12-17T15:27:00Z",
+  "lock_file_id": "1m_M586Vyi6YgfNAt1umjID5CaQtx8ElR",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb",
+      "file_name": "enemy_qin_infantry.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1ceJ0qbkiBahf32x1Y8WR_J3us3AspczB",
+      "view_url": "https://drive.google.com/file/d/1ceJ0qbkiBahf32x1Y8WR_J3us3AspczB/view?usp=drivesdk",
+      "bytes": 332364,
+      "size_kb": 324.57,
+      "sha256": "c161e6d738c84b4bb476f550d2c6d00c8ae05bb7967b2f9fca986e18eab7ff5b"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO13_qin_infantry_qa.jpg",
+      "file_name": "VO13_qin_infantry_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1NemFjGFVND3NmxTy4-X5VIIBs1UGSJdZ",
+      "view_url": "https://drive.google.com/file/d/1NemFjGFVND3NmxTy4-X5VIIBs1UGSJdZ/view?usp=drivesdk",
+      "bytes": 398861,
+      "size_kb": 389.51,
+      "resolution": "1600x1060",
+      "jpeg_quality": 95,
+      "sha256": "090557fe357e636acce21a442cfaa26f97d839c81f3fd33806120e90a067136f"
+    }
+  ],
+  "qa_metrics": {
+    "vo30_strict_pbr_audit": "EXIT 0 | Files: 2/2 PASS | WARN: 0 | FAIL: 0 | GLB PBR v2: 1/1",
+    "gltf_magic_valid": true,
+    "gltf_version": 2,
+    "coordinate_system": "+Y_up_+Z_forward_1unit_1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.42188, 0.0, -0.34094],
+    "bounds_max": [0.53476, 2.01218, 0.58104],
+    "triangles": 1136,
+    "vertices": 1833,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "smooth_crease_angle_deg": 36,
+    "pbr_materials": [
+      "Mat_PBR_Qin_CrimsonCloth_Skin",
+      "Mat_PBR_Qin_Lamellar_DarkIron",
+      "Mat_PBR_Qin_ForgedSteel_Ji"
+    ],
+    "embedded_pbr_textures_count": 9,
+    "texture_spec": "Albedo 256x256 JPEG Q92 + Normal 256x256 PNG + ORM 256x256 PNG per material (2x2 clean UV atlas)",
+    "scene_nodes": [
+      "enemy_qin_infantry_root",
+      "Body_Qin_Infantry_PBR",
+      "Armor_Lamellar_Iron_PBR",
+      "Weapon_Qin_Ji_PBR"
+    ],
+    "qa_contact_sheet": {
+      "format": "JPEG",
+      "quality": 95,
+      "resolution": "1600x1060",
+      "views": 6,
+      "ssaa": "2x",
+      "inline_chat_attached": true
+    },
+    "budget_compliance": {
+      "tris_range": "250..1200",
+      "tris_pass": true,
+      "draw_calls_max": 3,
+      "draw_calls_pass": true,
+      "size_max_mb": 0.6,
+      "size_pass": true
+    }
+  },
+  "notes": "Hoàn tất nâng cấp Pha 3 Master Polish v3.0.0 cho VO13 Bộ binh giáo quân Tần/Triệu: tái dựng tư thế chiến đấu cầm trường kích 2 tay lệch sang bên phải (+X/+Z) để lộ hoàn toàn khuôn mặt và giáp ngực (khắc phục lỗi cán kích cắt ngang mặt ở bản v2), điêu khắc đầu Binh Mã Dũng tự nhiên với búi tóc lệch thiên kế (pianji) + dải khăn đỏ + tóc phủ kín gáy, nâng độ phân giải 9 bản đồ PBR lên 256x256 (giáp phiến sắt đen #2C303A khâu dây lụa đỏ, hộ tâm kính vát cạnh viền thép, khóa đai đồng, giáp hông 4 mảng cong, hộ uyển, xà cạp, giày mũi vuông và kích chữ T lưỡi qua dài có tua đỏ). Đạt 1.136 tam giác, 3 draw calls, 324,57 KB, pivot (0,0,0), 0 NaN/Inf, PASS 2/2 (0 WARN, 0 FAIL) với bộ kiểm định VO30 v2 --strict-pbr."
+}

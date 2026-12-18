@@ -1,0 +1,76 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO03",
+  "lock_id": "REFINE_VO03_v3",
+  "phase": "phase_3_masterwork_pbr_v3",
+  "worker_id": "vo12loop_v3_4d9e",
+  "schedule_name": "AULAC_VO12",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_AULAC",
+  "title": "Nâng cấp Pha 3 Masterwork Stylized PBR v3.0.0 — Mô hình 3D Bộ binh giáo đồng Âu Lạc",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "finished_at_utc": "2026-12-17T15:34:45Z",
+  "lock_file_id": "1CL0kLtXwTgfwhWXcuT9wRjl7kpfiMg2E",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_spearman.glb",
+      "file_name": "unit_aulac_spearman.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1NxTVYHZyyfh7lv65Bw9ltXbyF7CuTZb0",
+      "view_url": "https://drive.google.com/file/d/1NxTVYHZyyfh7lv65Bw9ltXbyF7CuTZb0/view?usp=drivesdk",
+      "bytes": 497540,
+      "size_kb": 485.88,
+      "sha256": "70e89559c4b879adcd3cb4eccc20bcdafd526a4fcc6af16a5726816f13ac8eb0"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO03_spearman_qa.jpg",
+      "file_name": "VO03_spearman_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1Dc7roM5PRWYq3XbLN4qWoZr7RRw8Swr9",
+      "view_url": "https://drive.google.com/file/d/1Dc7roM5PRWYq3XbLN4qWoZr7RRw8Swr9/view?usp=drivesdk",
+      "bytes": 449003,
+      "size_kb": 438.48,
+      "resolution": "1600x1180",
+      "jpeg_quality": 95,
+      "sha256": "e1ac6fcc89f15d0ea14f717bd3de0cca28761d8c188090d8d5abdb32a70e6097"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "gltf_magic_valid": true,
+    "coordinate_system": "+Y_up_+Z_forward_1unit_1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.3557, 0.0, -0.4522],
+    "bounds_max": [0.4965, 2.2015, 1.3709],
+    "triangles": 1172,
+    "vertices": 1641,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "smooth_crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "embedded_pbr_textures_count": 9,
+    "texture_spec": "9x 256x256 (Albedo JPEG Q92 + Normal PNG lossless + ORM PNG lossless with full AO/Roughness/Metallic per material)",
+    "materials": [
+      "Mat_PBR_Spearman_DongSon_Bronze_Helm",
+      "Mat_PBR_Spearman_Warrior_Attire",
+      "Mat_PBR_Spearman_Spear_Shield"
+    ],
+    "scene_nodes": [
+      "unit_aulac_spearman_root",
+      "Spearman_DongSon_Bronze_Armor_Helm",
+      "Spearman_Warrior_Attire_Tunic",
+      "Spearman_Bronze_Spear_Shield",
+      "Socket_Spear_Tip_VFX",
+      "Socket_Shield_Impact",
+      "Socket_Spearman_Audio",
+      "Socket_Unit_Ground"
+    ],
+    "vo30_v2_strict_pbr_audit": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1",
+    "qa_contact_sheet_visually_inspected": true
+  },
+  "notes": "Hoàn tất nâng cấp Pha 3 (Masterwork Stylized PBR v3.0.0) cho Bộ binh giáo đồng Âu Lạc (VO03): dựng lại lưới indexed tối ưu 1172 tris / 1641 đỉnh với góc gãy mượt <= 38 độ và TANGENT VEC4 trực chuẩn Gram-Schmidt, nhúng đủ 9 bản đồ PBR 256x256 riêng cho 3 vật liệu (Albedo JPEG Q92 + Normal PNG không mất dữ liệu + ORM PNG đủ kênh occlusionTexture), mũi giáo đồng hình lá mía xoay chuẩn quy tắc bàn tay phải rot_x(+46 độ) hướng về trước +Z, gắn 4 node socket liên-module (VFX VO27, Audio VO26, HUD VO28), vượt qua 100% kiểm định VO30 v2.0.0 --strict-pbr (PASS 2/2, 0 WARN, 0 FAIL) và đính kèm ảnh QA 6 góc 2x-SSAA JPEG Q95."
+}

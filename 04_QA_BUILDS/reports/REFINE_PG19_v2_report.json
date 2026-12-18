@@ -1,0 +1,45 @@
+{
+  "job_id": "REFINE_PG19_v2",
+  "task_id": "PG19",
+  "worker_id": "pg19_9d4e",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "target_asset": "02_ASSETS_3D/buildings/bld_shrine_bronze_drum.glb",
+  "target_asset_drive_id": "1NQEEmD9MXSwtHWfIA9I65Q9rBPyzhxPJ",
+  "target_asset_sha256": "8787874e670d750ea6a039e5d14444ffcf06b9ce6af26dd3677474a5032b4735",
+  "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG19_shrine_qa.jpg",
+  "qa_contact_sheet_drive_id": "1_A03e2vseUHCKWZkh5nWWaATh_ZiMw3a",
+  "qa_contact_sheet_sha256": "48a10208d6bdb046917010deff77cd4065a164a485ade3bed3329e898c36d0bc",
+  "qa_status": "PASS",
+  "metrics": {
+    "triangles": 3330,
+    "vertices": 5319,
+    "draw_calls": 4,
+    "materials_count": 4,
+    "textures_count": 13,
+    "texture_format": "image/png (512x512 pure lossless PNG)",
+    "pbr_channels": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "occlusionTexture",
+      "emissiveTexture"
+    ],
+    "glb_size_bytes": 932576,
+    "glb_size_mb": 0.8894,
+    "pivot_min_y": 0.0,
+    "pivot_offset_xz": [0.0, 0.0],
+    "bbox_min": [-4.25, 0.0, -4.25],
+    "bbox_max": [4.25, 6.7108, 4.25],
+    "nan_inf_count": 0,
+    "non_unit_normals": 0
+  },
+  "upgrades_from_v1": [
+    "Rebuilt architectural composition per buildings_catalog.json: suspended & cradled monumental Heger I Ngoc Lu Bronze Drum tilted toward +Z inside a carved ironwood & crimson-gold lacquer ceremonial frame crowned by a sweeping boat-curved Dong Son terracotta canopy roof and twin Chim Lac bronze finials (eliminating v1's flat plank roofs and floating red blocks).",
+    "Upgraded all embedded PBR textures from 9 lossy JPEG maps (which lacked emissiveTexture and suffered chroma/block compression on Normal and ORM channels) to 13 crisp 512x512 pure lossless PNG maps covering Albedo, Normal, ORM, and Emissive.",
+    "Added 4th dedicated emissive PBR material (Mat_Sacred_Fire_Solar_Emissive_PBR) powering 4 blazing sacred Dong Son bronze braziers and concentric glowing solar morale aura channels around the 3D 12-rayed Bronze Sun Altar.",
+    "Restructured clean 4-node semantic hierarchy under Shrine_Bronze_Drum_Root (Altar_Foundation_RammedEarth_Stone, Pavilion_Ironwood_Terracotta_Frame, NgocLu_Hero_Drum_And_SunAltar, Sacred_Braziers_And_Solar_Emissive) with <= 38 deg creased smooth normals, exact 8.50m x 8.50m x 6.71m catalog dimensions, and (0.0, 0.0, 0.0) bottom-center pivot."
+  ],
+  "finished_at_utc": "2026-12-17T14:34:15Z"
+}

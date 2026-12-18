@@ -1,0 +1,50 @@
+{
+  "job_id": "REFINE_PG28_v8",
+  "task_id": "PG28",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg28_d83e",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASS",
+  "schema_version": "8.0.0",
+  "supersedes_version": "7.0.0",
+  "completed_at_utc": "2026-12-17T20:49:35Z",
+  "deliverables": {
+    "asset_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "1PkSbeikqinhew4lE6VR4lGD4PEvmpfac",
+      "view_url": "https://drive.google.com/file/d/1PkSbeikqinhew4lE6VR4lGD4PEvmpfac/view?usp=drivesdk",
+      "bytes": 91674,
+      "sha256": "6224c5399d334df73c4363e7f8c7040b296b50023e54676c857a0741ccab67b2"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_lighting_v8_qa.jpg",
+      "drive_file_id": "1YkZxgVa2sv59qC_s0stVEgUIpU5mzZx3",
+      "view_url": "https://drive.google.com/file/d/1YkZxgVa2sv59qC_s0stVEgUIpU5mzZx3/view?usp=drivesdk",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95",
+      "bytes": 567628,
+      "visually_inspected": true
+    },
+    "lock_file_id": "1DMd3KnyLqkiDD22909jE2VokdXY15DqP"
+  },
+  "v8_upgrades": [
+    "auto_exposure_adaptation_v8: 64-bin log-luminance histogram (low 15%, high 92%), SpeedUp 2.8 EV/s vs SpeedDown 1.4 EV/s, cameraPanDamping 0.65, max EV swing <= 1.25 EV",
+    "material_brdf_overrides_v8: 5 Đông Sơn / Âu Lạc Stylized PBR BRDF classes (Cast Bronze Patina, Lacquered War Shield Clearcoat, Woven Bamboo Anisotropic, Wet Rammed Earth Porosity, Hoàng Giang Silt Water SSS) all energy-conserving <= 0.95",
+    "canopy_dapple_and_cloud_shadows_v8: Dual-octave wind-synced cloud gobo & bamboo canopy dapple projection with altitude LOD fade (42m–88m)",
+    "threejs_uniform_bindings_v8: AuLacLightingV8UBO extending v7 (20 uniforms / 288 B) to 24 uniforms / 352 B std140-aligned for Three.js r165+ WebGL2/WebGPU TSL"
+  ],
+  "qa_audit": {
+    "backward_compatibility_v1_to_v7": "100% preserved",
+    "nan_inf_count": 0,
+    "todo_placeholder_count": 0,
+    "ubo_uniforms": 24,
+    "ubo_bytes": 352,
+    "presets_passed": "4/4",
+    "presets_detail": {
+      "dawn_build": {"evSwingSpan": 1.0, "maxBrdfEnergySum": 0.95, "clearcoatBronzeAcesPeak": 0.9483, "dappleStrength": 0.34, "passes_v8_gate": true},
+      "noon_sun": {"evSwingSpan": 1.05, "maxBrdfEnergySum": 0.95, "clearcoatBronzeAcesPeak": 0.9609, "dappleStrength": 0.46, "passes_v8_gate": true},
+      "dusk_alert": {"evSwingSpan": 1.1, "maxBrdfEnergySum": 0.95, "clearcoatBronzeAcesPeak": 0.9377, "dappleStrength": 0.32, "passes_v8_gate": true},
+      "night_siege": {"evSwingSpan": 1.2, "maxBrdfEnergySum": 0.95, "clearcoatBronzeAcesPeak": 0.696, "dappleStrength": 0.18, "passes_v8_gate": true}
+    }
+  }
+}

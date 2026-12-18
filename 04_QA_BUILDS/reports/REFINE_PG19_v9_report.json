@@ -1,0 +1,84 @@
+{
+  "job_id": "REFINE_PG19_v9",
+  "task_id": "PG19",
+  "phase": "phase_2_refine_v9",
+  "version": "v9.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg06_7a3d",
+  "schedule_name": "AULAC_PG06",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T21:45:40Z",
+  "asset_title": "Mô hình 3D Kỳ đài Trống Đồng Ngọc Lũ Hero (Stylized PBR v9.0)",
+  "style_contract": {
+    "name": "ASSET_STYLE_CONTRACT.json",
+    "version": "2.0.0",
+    "style_target": "Stylized PBR Painterly Realism v9.0 (Age of Empires IV / Manor Lords)"
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_shrine_bronze_drum_v9.glb",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_file_id": "1Iwy39IgIifjB61ReHWLCbvfe3XVyTEAg",
+      "view_url": "https://drive.google.com/file/d/1Iwy39IgIifjB61ReHWLCbvfe3XVyTEAg/view?usp=drivesdk",
+      "size_bytes": 1132096,
+      "size_kb": 1105.56,
+      "size_mb": 1.08,
+      "sha256": "384b8ae82750fad38d3a854a324628d7d8513511dc649876de209971b6bc37d8"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG19_shrine_v9_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1oEXU3NhFoWBrVLBAZ4eQl_K2PdkoandE",
+      "view_url": "https://drive.google.com/file/d/1oEXU3NhFoWBrVLBAZ4eQl_K2PdkoandE/view?usp=drivesdk",
+      "resolution": "1600x1120",
+      "format": "JPEG Q95",
+      "size_bytes": 693031
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "triangles": 3492,
+    "poly_budget_building": "400-3500",
+    "vertices": 5323,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "materials": 1,
+    "textures_count": 4,
+    "atlas_resolution": "512x512",
+    "normal_encoding": "PNG lossless",
+    "tangent_vec4_present": true,
+    "tangent_method": "MikkTSpace-compatible Gram-Schmidt orthonormalized",
+    "file_size_kb": 1105.56,
+    "max_file_size_kb": 1536.0,
+    "crease_angle_deg": 38.0,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-5.02, 0.0, -5.02],
+    "bbox_max": [5.02, 5.56, 5.02],
+    "dimensions_m": [10.04, 5.56, 10.04],
+    "nan_inf_count": 0,
+    "oob_indices": 0,
+    "degenerate_tris": 0,
+    "gates_passed": "8/8",
+    "nodes_preserved": [
+      {"name": "Shrine_Sun_Plinth", "triangles": 684, "vertices": 1166, "material": "mat_ngoclu_shrine_unified_pbr_v9"},
+      {"name": "Hero_NgocLu_Bronze_Drum", "triangles": 960, "vertices": 1393, "material": "mat_ngoclu_shrine_unified_pbr_v9"},
+      {"name": "Ceremonial_Pavilion_Pillars", "triangles": 984, "vertices": 1596, "material": "mat_ngoclu_shrine_unified_pbr_v9"},
+      {"name": "Sacred_Braziers_Emissive", "triangles": 864, "vertices": 1168, "material": "mat_ngoclu_shrine_unified_pbr_v9"}
+    ],
+    "qa_verdict": "PASS"
+  },
+  "v8_to_v9_upgrades": {
+    "baseline_report_drive_id": "1xmS_P86_pjTKfmZVU1J-0kealjsDu_MK",
+    "summary": [
+      "Nâng cấp riêng ô mặt trống Ngọc Lũ lên vùng độ phân giải cao 256x256 trong atlas PBR 512x512 (sao mặt trời 14 cánh, các vành chim Lạc/răng cưa đồng tâm, lớp gỉ đồng xanh verdigris trong khe lõm & đồng thau ánh kim trên gờ nổi).",
+      "Bổ sung 4 bộ quai kép Đông Sơn (twin-braided loop handles) dạng ống uốn cong, 4 tượng cóc đồng trên vành trống và bệ kê gỗ lim chạm khắc trong node Hero_NgocLu_Bronze_Drum (960 tris).",
+      "Hoàn thiện 4 cột gỗ lim bát giác với cổ sơn son thếp vàng, mái đao cong hình thuyền lợp ngói đất nung mở giếng trời đón sáng và 8 dải cờ hiệu Âu Lạc đỏ thêu mặt trời vàng.",
+      "Nâng cấp 4 đỉnh đồng 3 chân (Sacred_Braziers_Emissive) với lõi lửa thiêng Emissive và kiểm định trực quan 4 góc nhìn (Noon / Dawn Close-up / Elevated / Night Siege)."
+    ]
+  },
+  "lock_file_id": "1XVvpiMQWdB2KKSdREXoAAIfeC7JxHaJ3"
+}

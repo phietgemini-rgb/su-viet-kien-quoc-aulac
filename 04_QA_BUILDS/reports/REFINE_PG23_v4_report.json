@@ -1,0 +1,95 @@
+{
+  "job_id": "REFINE_PG23_v4",
+  "task_id": "PG23",
+  "phase": "phase_2_refine_v4",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg23_c531",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T16:23:45Z",
+  "style_contract": {
+    "name": "ASSET_STYLE_CONTRACT.json",
+    "version": "2.0.0",
+    "drive_file_id": "1ItsgsnG9c-Mv2Kp2UE5u4rdSviwPExv5",
+    "style_target": "Stylized PBR Painterly Realism v4.0 (Age of Empires IV / Manor Lords)"
+  },
+  "previous_version": {
+    "report_id": "1yzX2p6jQnsWXk-ZvW6Tb0bpAgRRlZrZT",
+    "glb_id": "1XczjREHavxDLmin_JdaTfefTDDYP5yd7",
+    "triangles": 1120,
+    "vertices": 1734,
+    "size_bytes": 762788,
+    "file_size_kb": 744.91
+  },
+  "outputs": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs.glb",
+      "drive_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "drive_file_id": "1TBE6jLBsr3ItxKsOqhvcn99xvoQ7-02q",
+      "view_url": "https://drive.google.com/file/d/1TBE6jLBsr3ItxKsOqhvcn99xvoQ7-02q/view?usp=drivesdk",
+      "size_bytes": 731236,
+      "size_kb": 714.1,
+      "sha256": "abbff1346598726793fec4e0c488a066e942799f307b9b290ed3c5a79ad51afc"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG23_rocks_v4_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1NHkRAG_tDptje6GqQ538urXk6izpu1Bv",
+      "view_url": "https://drive.google.com/file/d/1NHkRAG_tDptje6GqQ538urXk6izpu1Bv/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 637405,
+      "sha256": "1c31b9dbbe0ab2af443ab61f9830169211e4e20a23ab860c3c91d961a55f9981"
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "triangles": 1195,
+    "poly_budget_env": "150-1500",
+    "vertices": 1876,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "file_size_kb": 714.1,
+    "max_file_size_kb": 1024.0,
+    "textures_count": 9,
+    "albedo_px": 512,
+    "normal_px": 512,
+    "orm_px": 512,
+    "crease_angle_deg": 38.0,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-3.2396, 0.0, -2.1596],
+    "bbox_max": [3.2396, 3.0708, 2.1596],
+    "nan_inf_count": 0,
+    "nodes_preserved": [
+      {
+        "name": "Rocks_Cliffs_And_Riprap",
+        "triangles": 600,
+        "vertices": 953,
+        "material": "mat_hoang_giang_limestone_moss"
+      },
+      {
+        "name": "Riverbank_Rammed_Earth",
+        "triangles": 193,
+        "vertices": 179,
+        "material": "mat_coloa_rammed_earth_bank"
+      },
+      {
+        "name": "Embankment_Ironwood_Bamboo",
+        "triangles": 402,
+        "vertices": 744,
+        "material": "mat_ironwood_bamboo_bronze_tie"
+      }
+    ],
+    "qa_verdict": "PASS"
+  },
+  "v3_to_v4_upgrades": [
+    "Khử hoàn toàn sọc đen tương phản gắt trên đá vôi (v3), thay bằng shader địa tầng đá vôi Painterly đa tần số tông ấm (Age of Empires IV / Manor Lords) kết hợp rêu mềm và dải ẩm ven sông Hoàng Giang.",
+    "Sửa triệt để chiều pháp tuyến (winding order) vách sau và bổ sung vách kín mép nước phía trước của Riverbank_Rammed_Earth (193 tris) — kín khít 360 độ, không còn khe hở ở góc nhìn sau.",
+    "Bổ sung 3 tảng đá hộc phủ rêu vát cạnh dọc mép nước (Rocks_Cliffs_And_Riprap tăng từ 540 lên 600 tris) giúp chuyển tiếp tự nhiên xuống mặt sông.",
+    "Tối ưu nhẹ hơn v3 (714,1 KB so với 744,91 KB, giảm 30,8 KB) trong khi vẫn giữ trọn 9/9 bản đồ PBR 512x512, 3/3 draw calls, smooth normals <= 38 độ, pivot (0,0,0), 0 NaN/Inf."
+  ],
+  "lock_file_id": "1sI-VxpoaaXbJFSQsyXRtljmXAFl2UvbL"
+}

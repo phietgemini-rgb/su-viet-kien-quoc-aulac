@@ -1,0 +1,81 @@
+{
+  "task_id": "REFINE_PG26_v8",
+  "base_asset_id": "PG26",
+  "asset_name": "Mô hình 3D Cờ phướn Chim Lạc Đông Sơn (env_banner_flags_aulac_v8.glb)",
+  "lane": "ASSET_ENV_QA",
+  "version": "v8.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg26_7d2b",
+  "completed_at": "2026-12-17T20:43:10Z",
+  "status": "COMPLETED_QA_PASS",
+  "deliverables": {
+    "glb": {
+      "filename": "env_banner_flags_aulac_v8.glb",
+      "drive_folder": "02_ASSETS_3D/environment",
+      "file_id": "1H_B2PrmwLia0Mh71w3WA8-1JQ1-3FDiG",
+      "view_url": "https://drive.google.com/file/d/1H_B2PrmwLia0Mh71w3WA8-1JQ1-3FDiG/view?usp=drivesdk",
+      "size_bytes": 597500,
+      "size_kb": 583.5,
+      "sha256": "eb6be17472263480af296b13933a6454d68b8331fee8f749703b10523fe7f9ba"
+    },
+    "contact_sheet": {
+      "filename": "PG26_flags_qa_v8.jpg",
+      "drive_folder": "04_QA_BUILDS/contact_sheets",
+      "file_id": "1VEIrQBipwVnLrf_52rHaI0qMczlIKHKm",
+      "view_url": "https://drive.google.com/file/d/1VEIrQBipwVnLrf_52rHaI0qMczlIKHKm/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 574216,
+      "sha256_prefix": "f5015637a0b599bf"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG26_v8.lock.json",
+      "file_id": "1WZjHAh3nj5DWABRtH5lPOli3_eCoBA7Q",
+      "view_url": "https://drive.google.com/file/d/1WZjHAh3nj5DWABRtH5lPOli3_eCoBA7Q/view?usp=drivesdk"
+    }
+  },
+  "geometry_metrics": {
+    "root_node": "env_banner_flags_aulac",
+    "nodes": {
+      "Flag_Imperial_Pennant": { "tris": 186, "verts": 332 },
+      "Flag_LacBird_Streamer": { "tris": 242, "verts": 420 },
+      "Flag_EnemyAlert_Beacon": { "tris": 229, "verts": 383 },
+      "Alert_Signal_Fire_Emissive": { "tris": 81, "verts": 166 }
+    },
+    "total_tris": 738,
+    "total_verts": 1301,
+    "draw_calls": 2,
+    "materials": [
+      "Mat_Aulac_Flags_PBR_v8",
+      "Mat_Alert_Brazier_Emissive_v8"
+    ],
+    "emissive_factor": [1.0, 0.58, 0.16],
+    "index_component_type": "UINT16 (5123) on 4/4 primitives",
+    "tangent_attribute": "VEC4 TANGENT on 4/4 primitives",
+    "normal_max_dev": 0.005907,
+    "shading": "Smooth normals + creased bevels <= 38 deg",
+    "bbox_min": [-3.09, 0.0, -0.48],
+    "bbox_max": [3.7, 4.88, 0.48],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_count": 0
+  },
+  "pbr_textures": {
+    "resolution": "512x512 PNG embedded (4 maps)",
+    "maps": [
+      "img_pg26_v8_albedo",
+      "img_pg26_v8_normal",
+      "img_pg26_v8_orm",
+      "img_pg26_v8_emissive"
+    ]
+  },
+  "qa_checks": {
+    "tris_budget_pass": true,
+    "draw_calls_le_4_pass": true,
+    "size_le_1_5mb_pass": true,
+    "uint16_indices_pass": true,
+    "vec4_tangent_pass": true,
+    "pivot_ground_zero_pass": true,
+    "visual_qa_6panel_pass": true
+  }
+}

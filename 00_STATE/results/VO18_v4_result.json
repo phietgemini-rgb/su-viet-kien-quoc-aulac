@@ -1,0 +1,86 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO18",
+  "lock_id": "REFINE_VO18_v4",
+  "phase": "phase_4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo19_b84e",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO19",
+  "completed_at_utc": "2026-12-17T16:59:00Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Tháp công thành gỗ (Quân Tần) — Masterwork Integration v4.0.0",
+  "workstream": "ASSET_UNIT_ENEMY",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "lock_file_id": "1CVJr1mCea1NgmiWBT-c5aioHd-Vd0taK",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_siege_tower.glb",
+      "drive_file_id": "1fe3sW4oTj3KgUlKZrucgl9Rzis7n3lf6",
+      "folder_id": "1jX0SnJSgQJTvTMYsOemsngJ6Leov96jj",
+      "view_url": "https://drive.google.com/file/d/1fe3sW4oTj3KgUlKZrucgl9Rzis7n3lf6/view?usp=drivesdk",
+      "bytes": 277704,
+      "size_kb": 271.2,
+      "sha256": "8646242a4adc9331da3623a085167daf70de0c1c24dcdcba21ad2c1e11fe782b"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO18_qin_tower_qa.jpg",
+      "drive_file_id": "18NME2DSIiHul337FXIc467PWuPaiVK60",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/18NME2DSIiHul337FXIc467PWuPaiVK60/view?usp=drivesdk",
+      "bytes": 300649,
+      "size_kb": 293.6,
+      "resolution": "1600x1060",
+      "jpeg_quality": 95,
+      "sha256": "0b0e87c1b0f775e8e64482464883f23ba0b53c66ea904216e8b9316b0422fd3c"
+    }
+  ],
+  "metrics": {
+    "triangles": 1026,
+    "indexed_vertices": 1972,
+    "unindexed_vertices": 3078,
+    "vertex_reduction_pct": 35.9,
+    "draw_calls": 3,
+    "glb_size_kb": 271.2,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "10x 256px HD (3 Albedo JPEG Q92 + 3 Normal PNG + 3 ORM PNG + 1 Brazier Emissive PNG)",
+    "embedded_textures_count": 10,
+    "occlusion_texture_wired_materials": 3,
+    "emissive_materials": 1,
+    "emissive_factor": [0.92, 0.4, 0.1],
+    "socket_nodes": [
+      "Socket_Bridge_Pivot",
+      "Socket_Bridge_Landing",
+      "Socket_Wheel_FL",
+      "Socket_Wheel_FR",
+      "Socket_Deck_Archer_L",
+      "Socket_Deck_Archer_R",
+      "Socket_Brazier_Top",
+      "Socket_Unit_HUD"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-1.61, 0.0, -2.69],
+    "bounds_max": [1.61, 7.82, 2.69],
+    "dimensions_m": {
+      "width": 3.22,
+      "height": 7.82,
+      "length": 5.38
+    },
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3)",
+    "summary": "PASS 2/2 | WARN 0 | FAIL 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "visual_inspection": "PASS — 6 góc nhìn PBR 2x-SSAA sắc nét, tháp gỗ 3 tầng với 4 bánh xe bọc đai sắt, cầu thả công thành +Z có xích treo, giáp sắt đinh tán, thang leo sau lưng, 2 lò đuốc phát sáng và cờ Tần đỏ sẫm rõ nét, toàn bộ 8 điểm neo Socket_* căn đúng vị trí."
+  },
+  "v4_upgrades": [
+    "Hàn đỉnh indexed uint16 giảm 35,9% số đỉnh (1.972/3.078 đỉnh) với pháp tuyến bo mượt góc gãy <= 36° và thuộc tính TANGENT VEC4 trực chuẩn Lengyel (w = +-1.0) cho cả 3 lưới vật liệu.",
+    "Đóng gói 10 bản đồ PBR HD 256x256 (3 Albedo JPEG Q92 + 3 Normal PNG + 3 ORM PNG gắn đủ occlusionTexture 3/3 vật liệu + 1 bản đồ Emissive PNG với emissiveFactor [0.92, 0.40, 0.10] cho cặp lò đuốc chiến trên đài đỉnh).",
+    "Hoàn thiện kiến trúc tháp công thành gỗ 3 tầng (1.026/1.200 tris, 3 draw calls, 271,2 KB): 4 bánh xe bọc sắt chạm đáy Y=0, cầu thả công thành hướng +Z có xích treo và mấu móc tường, giáp lá chắn sắt đinh tán, thang leo cùng thanh đẩy phía sau và cờ chiến quân Tần.",
+    "Tích hợp 8 node Socket_* chiến thuật và metadata 2 tầng gltf.extras/asset.extras liên kết đồng bộ với VO22, VO24, VO26, VO27, VO28 và VO29; đạt PASS 100% qua VO30 v3.0.0 (--strict-pbr --strict-v3, 0 lỗi, 0 cảnh báo)."
+  ]
+}

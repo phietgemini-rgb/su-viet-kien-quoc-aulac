@@ -1,0 +1,62 @@
+{
+  "job_id": "REFINE_PG10_v12",
+  "task_id": "PG10",
+  "asset_name": "Chợ bến giao thương Âu Lạc (L1-L3)",
+  "version": "12.0.0",
+  "worker_id": "pg10_0c41",
+  "schedule": "AULAC_PG10",
+  "completed_at": "2026-12-18T02:03:45Z",
+  "status": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "outputs": {
+    "asset_glb": {
+      "filename": "bld_market_l1_l3.glb",
+      "drive_file_id": "1f6wX24fkmkbP8AxFpAJeboaQLjcSWZTc",
+      "drive_url": "https://drive.google.com/file/d/1f6wX24fkmkbP8AxFpAJeboaQLjcSWZTc/view?usp=drivesdk",
+      "size_bytes": 411404,
+      "size_kb": 401.76,
+      "sha256": "7d9fc24ebe7ac3a8469f7da63228ddef5c0a55566fd251bf4343e59cce886a33"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG10_market_qa_v12.jpg",
+      "drive_file_id": "1Hu20F7wohfMCQachi261NANRxp9lr41B",
+      "drive_url": "https://drive.google.com/file/d/1Hu20F7wohfMCQachi261NANRxp9lr41B/view?usp=drivesdk",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "size_bytes": 357198,
+      "size_kb": 348.83,
+      "sha256": "b278024e87fdfe634f0054ccd32aa87e6d60360a848d7057190763ac9c719f1f"
+    }
+  },
+  "metrics": {
+    "nodes": {
+      "Level_1": { "triangles": 641, "vertices": 1305, "size_m": [5.2, 3.7, 5.79], "min_y": 0.0 },
+      "Level_2": { "triangles": 613, "vertices": 1245, "size_m": [6.4, 4.44, 5.6], "min_y": 0.0 },
+      "Level_3": { "triangles": 686, "vertices": 1396, "size_m": [7.05, 7.11, 6.25], "min_y": 0.0 }
+    },
+    "total_triangles": 1940,
+    "total_vertices": 3946,
+    "poly_budget_range": "400-3500",
+    "draw_calls": 1,
+    "material_name": "mat_aulac_market_pbr_v12",
+    "pbr_atlas_resolution": "512x512",
+    "pbr_maps": ["Albedo (JPEG Q92)", "Tangent Normal (PNG)", "ORM (PNG)", "Emissive (JPEG Q90)"],
+    "shading": "Smooth beveled geometry, crease_deg <= 36.0",
+    "coordinate_system": "+Y up, +Z forward, 1m scale",
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "v12_enhancements": [
+    "Level_1: bổ sung thuyền độc mộc Âu Lạc chở lúa neo sát cầu gỗ bến sông cùng cặp cọc neo buộc dây, sạp mái tranh uốn cong và mái hiên chàm kẻ sọc.",
+    "Level_2: tinh chỉnh nhà chợ mái ngói đất nung cong sâu hình thuyền, bổ sung cân đòn đồng Đông Sơn, bảng hiệu phường hội đồng và 2 đèn lồng phát sáng.",
+    "Level_3: thương quán bến sông 2 tầng có tam cấp đá, cặp trống đồng Đông Sơn giao thương, cờ phướn đỏ son, đỉnh đồng Chim Lạc và 4 đèn lồng Emissive đêm."
+  ],
+  "qa_checks": {
+    "poly_budget_pass": true,
+    "file_size_under_1_5mb": true,
+    "zero_nan_inf": true,
+    "zero_flat_papercraft": true,
+    "visual_inspection_pass": true
+  }
+}

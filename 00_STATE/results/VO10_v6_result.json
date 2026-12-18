@@ -1,0 +1,84 @@
+{
+  "schema_version": "6.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO10",
+  "lock_id": "REFINE_VO10_v6",
+  "phase": "phase_6_release_candidate_v6",
+  "version": "6.0.0",
+  "release_tier": "rc-steam-1.0",
+  "worker_id": "vo30loop_v6_4c9d",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO30",
+  "completed_at_utc": "2026-12-17T19:11:30Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Đội trống đồng cổ vũ Âu Lạc — Release Candidate v6.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "lock_file_id": "12_AkkgmPTEYVD4Gji3YRTk8V0sb0c_0r",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_drummer_buff.glb",
+      "drive_file_id": "100qwbWbkRPapLWfjDqU0R-VfNOPLSN5E",
+      "view_url": "https://drive.google.com/file/d/100qwbWbkRPapLWfjDqU0R-VfNOPLSN5E/view?usp=drivesdk",
+      "bytes": 508840,
+      "size_kb": 496.91,
+      "sha256": "f6f665b585af241a6ffbdc319d2f4985240715d86a3f8be6e44042f74261b7ca"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO10_drummer_qa_v6.jpg",
+      "drive_file_id": "1jEqyAlYAlMERQX2DBpJzqNwSqUP6SmhW",
+      "view_url": "https://drive.google.com/file/d/1jEqyAlYAlMERQX2DBpJzqNwSqUP6SmhW/view?usp=drivesdk",
+      "bytes": 340309,
+      "size_kb": 332.33,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "sha256": "2afd63b3cd41bcb46caf51bd8afb0b6c21008c82ef8323f4e08c5ef093cda22f"
+    }
+  ],
+  "metrics": {
+    "triangles": 1168,
+    "vertices_orig": 3504,
+    "vertices_welded": 2158,
+    "vert_reduction_pct": 38.4,
+    "draw_calls": 3,
+    "glb_size_kb": 496.91,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "4x 512x512 HD (3 Albedo + 1 Dong Son Sun Emissive) + 6x 256x256 PNG Normal/ORM",
+    "packed_textures_total": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.3, 0.22, 0.05],
+    "node_count": 14,
+    "socket_nodes": [
+      "Socket_Drum_Hit_Center",
+      "Socket_Hand_R_Stick",
+      "Socket_Hand_L_Stick",
+      "Socket_Banner_Left",
+      "Socket_Banner_Right",
+      "Socket_Head_Helm",
+      "Socket_Unit_HUD",
+      "Socket_Morale_AuraRing",
+      "Socket_Unit_Ground",
+      "Socket_Unit_Audio"
+    ],
+    "dual_gltf_asset_extras": true,
+    "steam_deck_60fps_ready": true,
+    "bounds_min": [-0.3918, 0.0, -0.6271],
+    "bounds_max": [0.3918, 2.0565, 0.6271],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v6.0.0",
+    "command": "--tasks VO10 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all --no-write",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1",
+    "visual_inspection": "PASS — 6 góc 2x-SSAA sắc nét, dải 10 bản đồ PBR 512px/256px rõ ràng không chồng chữ."
+  },
+  "v6_release_candidate_upgrades": [
+    "Hàn đỉnh trùng thuộc tính (vertex welding: 3.504 -> 2.158 đỉnh, giảm 38,4% bộ đệm GPU) giúp thu gọn dung lượng GLB từ 585,58 KB xuống 496,91 KB (-88,67 KB) mà vẫn giữ nguyên 1.168 tam giác và 3 draw calls.",
+    "Giữ trọn 4 bản đồ PBR HD 512x512px (3 Albedo + 1 Emissive Mặt Trời Đông Sơn) cùng 6 bản đồ Normal/ORM 256x256px PNG nén cấp 9 và xác minh TANGENT VEC4 trực chuẩn Gram-Schmidt (|T·N| < 1e-4).",
+    "Mở rộng từ 9 lên 10 điểm neo Socket_* (bổ sung Socket_Unit_Audio cho nguồn phát tiếng trống đồng) kèm metadata kép gltf.extras + asset.extras (schema_version 6.0.0, Steam Deck 60 FPS ready).",
+    "Đạt PASS 100% (2/2, 0 WARN, 0 FAIL, EXIT 0) trên bộ kiểm định VO30 v6.0.0 với trọn bộ cờ --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all."
+  ]
+}

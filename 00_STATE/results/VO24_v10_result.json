@@ -1,0 +1,54 @@
+{
+  "task_id": "VO24",
+  "phase": 10,
+  "version": "10.0.0",
+  "release_tier": "day-one-master-v10",
+  "worker_id": "vo24_e9a4",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "UI_CODE_PACKAGING",
+  "completed_at_utc": "2026-12-17T22:28:55Z",
+  "lock_file": "REFINE_VO24_v10.lock.json",
+  "lock_file_id": "13MaGkcXdtsXqxXG-xikl59mL1XvtJ1NX",
+  "proposed_status": "ready_for_qa",
+  "deliverables": {
+    "ui_icons_units_skills_svg": {
+      "path": "03_SOURCE_CODE/ui/ui_icons_units_skills_svg.json",
+      "file_id": "1l5AWrtjH-zw69rAHnas_A6xvyjBylh9T",
+      "view_url": "https://drive.google.com/file/d/1l5AWrtjH-zw69rAHnas_A6xvyjBylh9T/view?usp=drivesdk",
+      "bytes": 368513,
+      "sha256": "419468476c4b9608cede73e16a89ee8374771fcf3090ba1518b21ce493a68e41"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/VO24_icons_units_skills_qa_v10.jpg",
+      "file_id": "1ogSw-dcTWVtBtA6_IorCKbBWbKZSeRHB",
+      "view_url": "https://drive.google.com/file/d/1ogSw-dcTWVtBtA6_IorCKbBWbKZSeRHB/view?usp=drivesdk",
+      "bytes": 781363,
+      "sha256": "2aa4836b0cdffd2e1a9e55797a23697e19a8bffdd0bc7f874628576c298696a5",
+      "dimensions": "1600x1080",
+      "format": "JPEG"
+    },
+    "refine_report": {
+      "path": "04_QA_BUILDS/reports/REFINE_VO24_v10_report.json",
+      "file_id": "1N5CTaOhQBqRhlX0WNNecEApHmSJ2Yjbl",
+      "view_url": "https://drive.google.com/file/d/1N5CTaOhQBqRhlX0WNNecEApHmSJ2Yjbl/view?usp=drivesdk",
+      "bytes": 1311
+    }
+  },
+  "qa_audit": {
+    "auditor": "qa_units_ui_audit_pack.py v9.0.0",
+    "auditor_file_id": "1YFu_nE4Ml1hXpH7RC7zDu2NUDr3N63S9",
+    "flags": "--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --require-all",
+    "exit_code": 0,
+    "pass": 1,
+    "warn": 0,
+    "fail": 0,
+    "missing": 0,
+    "qa_image_audit": "PASS (0 errors, 0 warnings, JPEG 1600x1080, 763.05 KB)",
+    "visual_inspection": "PASS — 16/16 icon sắc nét, không chồng chữ, đủ 5 cỡ hiển thị (96/48/32/24/Off), phím tắt [HUD]/[Q]/[E]/[1]–[8]/[Space] và nhãn v10•r0c0..v10•r3c3 chuẩn xác"
+  },
+  "v10_highlights": [
+    "Bổ sung v10_day_one_master_hud_manifest (day-one-master-v10, bake atlas cold-start <= 1.8ms, zero-allocation HUD frame loop, Steam Deck Verified DPI scale 1.0..2.0, 5 chế độ LUT mù màu/OLED)",
+    "Bổ sung v10_day_one_master_signoff cho đủ 16/16 icon (atlas_uv_padding_px: 2, mipmap_sharpen_bias: -0.35, gamepad_focus_ring_px: 2, steam_cloud_hud_pin_id, svg_sha256)",
+    "Nâng cấp toàn bộ 16 gốc <svg> lên data-version='10.0.0' data-release-tier='day-one-master-v10', giữ tương thích ngược v5..v9 và đồng bộ SHA-256 xuyên suốt tất cả manifest"
+  ]
+}

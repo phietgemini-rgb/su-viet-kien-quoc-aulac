@@ -1,0 +1,62 @@
+{
+  "task_id": "VO18",
+  "refine_id": "REFINE_VO18_v2",
+  "phase": "phase2_pbr_upgrade",
+  "style_contract_version": "2.0.0",
+  "worker_id": "vo18_v2_7b2d",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "completed_at_utc": "2026-12-17T14:18:45Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_siege_tower.glb",
+      "drive_file_id": "1HfCTySY5ikpeKS8saOaODASHpo-HOy62",
+      "drive_url": "https://drive.google.com/file/d/1HfCTySY5ikpeKS8saOaODASHpo-HOy62/view?usp=drivesdk",
+      "size_bytes": 347168,
+      "sha256": "76be0b8a6f569938ab1f08ef09d27c94fdd9ca9d929522b91b89847d78dcde48"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO18_qin_tower_qa.jpg",
+      "drive_file_id": "1DsAsgJsHWlizCaWd4HYEuEx4uhU8ziZw",
+      "drive_url": "https://drive.google.com/file/d/1DsAsgJsHWlizCaWd4HYEuEx4uhU8ziZw/view?usp=drivesdk",
+      "size_bytes": 321940,
+      "sha256": "d5aa40a5d2deffd27a59fbbf2a2b67bf2261174672f656574309fcecd3c6d622"
+    }
+  ],
+  "qa_telemetry": {
+    "gltf_version": "2.0",
+    "magic_valid": true,
+    "nan_inf_count": 0,
+    "triangles": 1164,
+    "triangle_budget": "250..1200",
+    "per_mesh_triangles": {
+      "mesh_chassis_and_wheels": 392,
+      "mesh_tower_3_tiers": 620,
+      "mesh_drawbridge": 152
+    },
+    "draw_calls": 3,
+    "file_size_kb": 339.03,
+    "size_budget_kb": 614.4,
+    "pivot_bottom_center_m": [0.0, 0.0, 0.0],
+    "dimensions_m": [3.204, 7.08, 4.979],
+    "nodes": ["enemy_qin_siege_tower", "chassis_and_wheels", "tower_3_tiers", "drawbridge"],
+    "shading": "Smooth angle-weighted vertex normals with sharp crease split at 38 deg (3048 smooth / 444 creased verts)",
+    "pbr_textures_embedded": {
+      "count": 3,
+      "resolution": "512x512",
+      "maps": [
+        "baseColorTexture (JPEG Q90)",
+        "ORM occlusion+metallicRoughnessTexture (JPEG Q92, R=AO, G=Roughness, B=Metallic)",
+        "normalTexture (JPEG Q92)"
+      ],
+      "vertex_attributes": ["POSITION", "NORMAL", "TEXCOORD_0", "TANGENT"]
+    },
+    "qa_image": {
+      "format": "JPEG",
+      "quality": 95,
+      "dimensions_px": [1600, 1080]
+    }
+  },
+  "notes": "Hoàn tất nâng cấp Pha 2 chuẩn ASSET_STYLE_CONTRACT.json v2.0.0 (Stylized PBR Painterly Realism) cho Tháp công thành gỗ 3 tầng quân Tần (VO18). Xây mới thân tháp vát cạnh bo mượt 2 cấp (góc 30° <= 38°), mái vòm sắt chống tên lửa, bánh xe công thành và trục tời bo tròn, cờ Tần uốn lượn, nhúng bộ 3 bản đồ PBR 512x512 (Albedo + ORM + Tangent-space Normal), giữ gọn 1164 tris, 3 draw calls, 339.03 KB và pivot tâm đáy (0.0, 0.0, 0.0)."
+}

@@ -1,0 +1,110 @@
+{
+  "schema_version": "5.0.0",
+  "task_id": "REFINE_PG16_v5",
+  "base_task_id": "PG16",
+  "title": "Mô hình 3D Đê trị thủy & cống hào nước — Stylized PBR v5.0 (Unified PBR Atlas + Night-Siege Emissive)",
+  "status": "PASS",
+  "worker_id": "pg01_a3f1",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG01",
+  "completed_at_utc": "2026-12-17T17:16:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "lock_file": {
+    "id": "1lsJMOaqTTMJHqlLqpIzQ1tEPqdNBzaYg",
+    "name": "REFINE_PG16_v5.lock.json"
+  },
+  "deliverables": {
+    "glb": {
+      "id": "1XJGA-lqcUtnXXgVNGwWY2KZku4bEwbI-",
+      "name": "bld_dyke_sluice_v5.glb",
+      "parent_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "url": "https://drive.google.com/file/d/1XJGA-lqcUtnXXgVNGwWY2KZku4bEwbI-/view?usp=drivesdk",
+      "size_bytes": 477364,
+      "size_mb": 0.455
+    },
+    "qa_contact_sheet": {
+      "id": "1b-MLIRdRRuKxyEvY4R0xpbnXmD8cF2k5",
+      "name": "PG16_dyke_v5_qa.jpg",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "url": "https://drive.google.com/file/d/1b-MLIRdRRuKxyEvY4R0xpbnXmD8cF2k5/view?usp=drivesdk",
+      "size_bytes": 479812,
+      "dimensions": "1600x1040",
+      "format": "JPEG Q95"
+    }
+  },
+  "metrics": {
+    "total_triangles": 3234,
+    "total_vertices": 6152,
+    "levels": {
+      "Level_1": {
+        "node": "Dyke_Earthen_Sluice_L1",
+        "triangles": 720,
+        "vertices": 1412,
+        "draw_calls": 1
+      },
+      "Level_2": {
+        "node": "Dyke_Stone_Cutwater_L2",
+        "triangles": 932,
+        "vertices": 1814,
+        "draw_calls": 1
+      },
+      "Level_3": {
+        "node": "Dyke_Citadel_Pavilion_L3",
+        "triangles": 1582,
+        "vertices": 2926,
+        "draw_calls": 1
+      }
+    },
+    "materials_count": 1,
+    "draw_calls_per_active_level": 1,
+    "draw_calls_total": 3,
+    "textures": {
+      "count": 4,
+      "resolution": "512x512",
+      "format": "PNG",
+      "maps": ["Albedo", "Normal", "ORM", "Emissive"]
+    },
+    "bbox_min": [-6.0, 0.0, -3.0],
+    "bbox_max": [6.0, 6.02, 3.0],
+    "min_y": 0.0,
+    "nan_or_inf_count": 0,
+    "hierarchy": "DykeSluice_Root -> Level_1/Dyke_Earthen_Sluice_L1, Level_2/Dyke_Stone_Cutwater_L2, Level_3/Dyke_Citadel_Pavilion_L3"
+  },
+  "budget_checks": {
+    "triangles_400_to_3500": "PASS (3234)",
+    "draw_calls_le_4": "PASS (1/lvl, 3 total)",
+    "size_le_1_5_mb": "PASS (0.455 MB)",
+    "texture_le_512px": "PASS (4x 512x512)",
+    "pivot_bottom_center_y0": "PASS (min_y = 0.000m)",
+    "no_nan_inf": "PASS (0)",
+    "visual_qa_contact_sheet": "PASS (Day L1/L2/L3 + Dusk Emissive L3)"
+  },
+  "comparison_vs_prior": {
+    "v3": {
+      "file_id": "1PYYBlPQwebes9IKPx2RuJGdSqriENKff",
+      "triangles": 3496,
+      "materials": 3,
+      "draw_calls_per_level": 3,
+      "textures": "10x512px PNG",
+      "size_bytes": 979264
+    },
+    "v4": {
+      "file_id": "12FhWN8KVHu93E2IyUa9OWgSnGpNngCT5",
+      "triangles": 1794,
+      "materials": 1,
+      "draw_calls_per_level": 1,
+      "textures": "4x512px PNG",
+      "size_bytes": 724656
+    },
+    "v5_delta_vs_v4": {
+      "triangles": "+1440 (+80.3%)",
+      "size_bytes": "-247292 (-34.1%)",
+      "draw_calls_per_level": "1 (maintained optimal)"
+    },
+    "v5_delta_vs_v3": {
+      "size_bytes": "-501900 (-51.3%)",
+      "draw_calls_per_level": "-2 (3 -> 1)",
+      "texture_maps": "10 -> 4 unified atlas"
+    }
+  }
+}

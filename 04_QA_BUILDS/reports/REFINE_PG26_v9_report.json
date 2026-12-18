@@ -1,0 +1,87 @@
+{
+  "task_id": "REFINE_PG26_v9",
+  "base_asset_id": "PG26",
+  "asset_name": "Mô hình 3D Cờ phướn Chim Lạc Đông Sơn (env_banner_flags_aulac_v9.glb)",
+  "lane": "ASSET_ENV_QA",
+  "version": "v9.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg26_3f8a",
+  "completed_at": "2026-12-17T21:51:15Z",
+  "status": "COMPLETED_QA_PASS",
+  "deliverables": {
+    "glb": {
+      "filename": "env_banner_flags_aulac_v9.glb",
+      "drive_folder": "02_ASSETS_3D/environment",
+      "file_id": "10eCQcxJC9QyP2xJMzFm1fi5wwg1gz8qU",
+      "view_url": "https://drive.google.com/file/d/10eCQcxJC9QyP2xJMzFm1fi5wwg1gz8qU/view?usp=drivesdk",
+      "size_bytes": 604964,
+      "size_kb": 590.8,
+      "sha256": "b1afe7cabe7fea9808ad3f50de543513f384093489b8e88650e82093a8116bcf"
+    },
+    "contact_sheet": {
+      "filename": "PG26_flags_qa_v9.jpg",
+      "drive_folder": "04_QA_BUILDS/contact_sheets",
+      "file_id": "1l7VDn8J_GN4YRWmmn-GBy82iqy7k0M5s",
+      "view_url": "https://drive.google.com/file/d/1l7VDn8J_GN4YRWmmn-GBy82iqy7k0M5s/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 585458,
+      "sha256_prefix": "090a338ae1816c83"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG26_v9.lock.json",
+      "file_id": "1gvhk5x4Czg_ycOGIOonAudYMTF9RkTd7",
+      "view_url": "https://drive.google.com/file/d/1gvhk5x4Czg_ycOGIOonAudYMTF9RkTd7/view?usp=drivesdk"
+    }
+  },
+  "v9_upgrades": [
+    "Added mid-mast Đông Sơn bronze collar rings across all 3 flag poles for richer RTS silhouette breaks",
+    "Upgraded Flag_Imperial_Pennant cloth wave mesh (8x4), added twin gold tassels, Đông Sơn concentric dot-ring around 12-ray Sun emblem, and painterly trailing hem wear",
+    "Upgraded Flag_LacBird_Streamer cloth wave mesh (5x8), sculpted twin wing-crest finial horns, and added golden wave-scroll header + sharper Chim Lạc wings in PBR atlas",
+    "Added diagonal bronze support strut and twin vertical bronze cage ribs to Flag_EnemyAlert_Beacon fire basket, scorched soot weathering on lower alert streamers, and 4th sculpted flame tongue to Alert_Signal_Fire_Emissive"
+  ],
+  "geometry_metrics": {
+    "root_node": "env_banner_flags_aulac",
+    "nodes": {
+      "Flag_Imperial_Pennant": { "tris": 250, "verts": 434 },
+      "Flag_LacBird_Streamer": { "tris": 314, "verts": 531 },
+      "Flag_EnemyAlert_Beacon": { "tris": 295, "verts": 508 },
+      "Alert_Signal_Fire_Emissive": { "tris": 96, "verts": 197 }
+    },
+    "total_tris": 955,
+    "total_verts": 1670,
+    "draw_calls": 2,
+    "materials": [
+      "Mat_Aulac_Flags_PBR_v9",
+      "Mat_Alert_Brazier_Emissive_v9"
+    ],
+    "emissive_factor": [1.0, 0.58, 0.16],
+    "index_component_type": "UINT16 (5123) on 4/4 primitives",
+    "tangent_attribute": "VEC4 TANGENT on 4/4 primitives",
+    "normal_max_dev": 0.005965,
+    "shading": "Smooth normals + creased bevels <= 38 deg",
+    "bbox_min": [-3.1, 0.0, -0.49],
+    "bbox_max": [3.7, 4.9, 0.49],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_count": 0
+  },
+  "pbr_textures": {
+    "resolution": "512x512 PNG embedded (4 maps)",
+    "maps": [
+      "img_pg26_v9_albedo",
+      "img_pg26_v9_normal",
+      "img_pg26_v9_orm",
+      "img_pg26_v9_emissive"
+    ]
+  },
+  "qa_checks": {
+    "tris_budget_pass": true,
+    "draw_calls_le_4_pass": true,
+    "size_le_1_5mb_pass": true,
+    "uint16_indices_pass": true,
+    "vec4_tangent_pass": true,
+    "pivot_ground_zero_pass": true,
+    "visual_qa_6panel_pass": true
+  }
+}

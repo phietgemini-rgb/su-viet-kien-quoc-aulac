@@ -1,0 +1,103 @@
+{
+  "schema_version": "10.0.0",
+  "phase": "phase_10_day_one_master_v10",
+  "release_candidate": "day-one-master-v10",
+  "release_tier": "rc-steam-1.0-v10",
+  "target_profile": "SteamDeck_OLED_60FPS",
+  "target_platforms": ["SteamDeck_OLED_60FPS", "Desktop_4K_Ready"],
+  "deterministic_seed": 20261219,
+  "task_id": "VO09",
+  "refine_task_id": "REFINE_VO09_v10",
+  "title": "Mô hình 3D Kỵ binh trinh sát Âu Lạc (unit_aulac_cavalry_scout.glb) — Pha 10 Day-One Master v10.0.0",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo09loop_v10_8b3c",
+  "schedule_name": "AULAC_VO09",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T23:02:40Z",
+  "completed_at_vn": "2026-12-18T06:02:40+07:00",
+  "lock_file": {
+    "title": "REFINE_VO09_v10.lock.json",
+    "drive_file_id": "1ZZ5w2VBpCPVnGA2KcY85s7LczMYUdQ6i",
+    "url": "https://drive.google.com/file/d/1ZZ5w2VBpCPVnGA2KcY85s7LczMYUdQ6i/view?usp=drivesdk"
+  },
+  "previous_version_glb_id": "1qi94Sk21tjXZyViueVIA-NyYDJgZaP7A",
+  "deliverables": [
+    {
+      "name": "unit_aulac_cavalry_scout.glb",
+      "folder": "02_ASSETS_3D/units_aulac",
+      "folder_id": "1tiyMentcd49U6m2YU4VRQObw3YAZoKjx",
+      "drive_file_id": "1wxFy1S5CV7gaA0N7v7gD9B54_jwP2UsV",
+      "url": "https://drive.google.com/file/d/1wxFy1S5CV7gaA0N7v7gD9B54_jwP2UsV/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 417656,
+      "size_kb": 407.87,
+      "sha256": "9eed4fec49c1d3c98550c6b894d4ce5375bc5932c195e42c8a7d348d8dde2add"
+    },
+    {
+      "name": "VO09_cavalry_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1ZXM8aRPvxquWi8z98XMrblhDhdykmuv3",
+      "url": "https://drive.google.com/file/d/1ZXM8aRPvxquWi8z98XMrblhDhdykmuv3/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1060",
+      "format": "JPEG Q95",
+      "size_bytes": 318721,
+      "size_kb": 311.25,
+      "sha256": "108363f58d2a7f1d550e40ecc82006b8d9c9fc61517e404341e48c4d2a9d2b9e"
+    }
+  ],
+  "technical_metrics": {
+    "triangles": 1093,
+    "triangle_budget": 1200,
+    "indexed_vertices": 1790,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "crease_angle_deg": 38.0,
+    "tangent_vec4_orthonormal": true,
+    "bounds_min": [-0.4084, 0.0, -0.9338],
+    "bounds_max": [0.4084, 1.9955, 0.9338],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0,
+    "embedded_textures_total": 10,
+    "texture_tier": "v10_day_one_master_hd_4x512_6x256",
+    "scene_nodes_total": 20,
+    "socket_nodes_count": 16,
+    "sockets": [
+      "Socket_Spear_Tip_VFX",
+      "Socket_Horn_Mouth_VFX",
+      "Socket_Helm_Crest",
+      "Socket_Chest_Medallion",
+      "Socket_Hand_R_Grip",
+      "Socket_Hand_L_Grip",
+      "Socket_Hoof_Front_Dust",
+      "Socket_Hoof_Rear_Dust",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Saddle_Banner",
+      "Socket_Unit_Ground",
+      "Socket_Rein_Bridle",
+      "Socket_Quiver_Side",
+      "Socket_Spear_Bronze_Glint",
+      "Socket_Stirrup_Foot_L"
+    ],
+    "steam_deck_oled_60fps_ready": true,
+    "desktop_4k_ready": true,
+    "colorblind_safe_palette": true,
+    "launch_polish_v9_ready": true,
+    "day_one_master_v10_ready": true
+  },
+  "qa_audit": {
+    "auditor": "qa_units_ui_audit_pack.py v9.0.0",
+    "auditor_drive_file_id": "1YFu_nE4Ml1hXpH7RC7zDu2NUDr3N63S9",
+    "flags": "--tasks VO09 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "[VO30 QA] Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1 | v7: 1/1 | v8: 1/1 | v9: 1/1",
+    "visual_qa_verified": true
+  },
+  "v10_upgrades": [
+    "Mở rộng hệ thống điểm neo Socket_* từ 14 lên 16 socket (20 scene nodes): bổ sung Socket_Spear_Bronze_Glint [0.26, 1.56, 0.88] cho hiệu ứng ánh đồng mũi giáo OLED-HDR/4K với VO27 và Socket_Stirrup_Foot_L [-0.24, 0.84, -0.02] đồng bộ IK bàn đạp ngựa phi với VO12.",
+    "Nhúng metadata 3 tầng Day-One Master v10.0.0 (gltf.asset.extras + gltf.extras + nodes[0].extras) chuẩn rc-steam-1.0-v10 / day-one-master-v10 / song nền tảng SteamDeck_OLED_60FPS + Desktop_4K_Ready, tương thích ngược toàn phần v2..v9.",
+    "Vượt kiểm định VO30 v9.0.0 với toàn bộ cờ strict (--strict-pbr .. --strict-v9 --require-all): PASS 2/2, 0 WARN, 0 FAIL (PBR v2..v9 đạt 1/1) trong dung lượng 407.87 KB (<= 600 KB)."
+  ]
+}

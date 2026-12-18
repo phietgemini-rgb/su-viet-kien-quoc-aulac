@@ -1,0 +1,44 @@
+{
+  "job_id": "REFINE_PG17_v5",
+  "task_id": "PG17",
+  "version": "v5",
+  "worker_id": "pg02_e41f",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "target_asset": "02_ASSETS_3D/buildings/bld_trap_stakes_caltrops.glb",
+  "target_asset_drive_id": "1tMLQy-kGh3yyCoamaPNjW10t1eOr1IrG",
+  "target_asset_sha256": "33811d5c539b3945126da478a08e8c7b31370a9f0612a9f56347cb4fdf1cbfdd",
+  "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG17_traps_v5_qa.jpg",
+  "qa_contact_sheet_drive_id": "1ufJTRkfXT1Iis70uCcGzlH10TPQKYwNp",
+  "qa_contact_sheet_sha256": "cf8207d480d364e5e7e2efab017c6965da398e3538f3d2a81209eb1515248044",
+  "qa_status": "PASS",
+  "metrics": {
+    "triangles": 2912,
+    "vertices": 4750,
+    "draw_calls": 3,
+    "materials_count": 1,
+    "textures_count": 4,
+    "texture_resolution": "512x512",
+    "glb_size_bytes": 715380,
+    "glb_size_kb": 698.61,
+    "glb_size_mb": 0.682,
+    "pivot": [0.0, 0.0, 0.0],
+    "pivot_min_y": 0.0,
+    "max_vertex_normal_dev": 0.00000012,
+    "nan_inf_count": 0,
+    "levels": {
+      "Level_1": {"tris": 788, "verts": 1275, "bbox_min": [-1.9, 0.0, -1.7], "bbox_max": [1.9, 1.35, 1.7]},
+      "Level_2": {"tris": 808, "verts": 1313, "bbox_min": [-2.0, 0.0, -1.8], "bbox_max": [2.0, 1.764, 1.8]},
+      "Level_3": {"tris": 1316, "verts": 2162, "bbox_min": [-2.05, 0.0, -1.9], "bbox_max": [2.05, 1.04, 1.9]}
+    }
+  },
+  "upgrades_from_v4": [
+    "Lighter binary (-52.1 KB vs v4: 698.6 KB vs 750.8 KB) while upgrading geometry richness from 2,258 tris to 2,912 tris (<= 3,500 budget) and 3 draw calls (<= 4).",
+    "Level_1 (Trap_Bamboo_Pit, 788t): Upgraded to 18 staggered fire-hardened bamboo stakes, rope-tied corner anchor stakes, folded camouflage mat & 2 glowing resin torches.",
+    "Level_2 (Trap_River_Stakes, 808t): Upgraded to 12 bronze-tipped Bach Dang ironwood river stakes, submerged cross-bracing tie beams, 4 boulder anchors, Hoang Giang water & 2 river guard torches.",
+    "Level_3 (Trap_Bronze_Caltrops, 1316t): Twin bronze-strapped spike planks (24 three-sided bronze tines), 12 four-pronged Dong Son bronze caltrops & 2 glowing Night-Siege bronze pitch braziers.",
+    "Sobel-weighted unit-length 512x512 tangent-space Normal map + exact unit-length vertex normals (max_vertex_normal_dev = 1.2e-7, 0 NaN/Inf, exact pivot min_y = 0.0 on all 3 levels)."
+  ],
+  "finished_at_utc": "2026-12-17T17:16:15Z"
+}

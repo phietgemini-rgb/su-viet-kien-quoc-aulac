@@ -1,0 +1,65 @@
+{
+  "report_id": "REFINE_VO27_v4",
+  "task_id": "VO27",
+  "phase": "phase4_masterwork_integration_v4",
+  "version": "4.0.0",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 + Masterwork Integration v4.0",
+  "lane": "UI_CODE_PACKAGING",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo27_c7a2",
+  "completed_at_utc": "2026-12-17T16:54:00Z",
+  "deliverables": {
+    "source_module": {
+      "path": "03_SOURCE_CODE/vfx/code_vfx_particles.js",
+      "drive_file_id": "1oV1HWIjn1OIyzhbJ76VDXMezjPsZXWVI",
+      "drive_url": "https://drive.google.com/file/d/1oV1HWIjn1OIyzhbJ76VDXMezjPsZXWVI/view?usp=drivesdk",
+      "bytes": 113115,
+      "lines": 3180,
+      "sha256": "c1c2884d244621741bf0b433d68d9aa4de01375bfa97f2c80c0ef39394a9f5c5",
+      "encoding": "UTF-8",
+      "global_export": "window.SVKQ_VFX_EXT",
+      "threejs_compat": "r128"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/VO27_vfx_particles_qa_v4.jpg",
+      "drive_file_id": "1Er7hFOJD-ChM_vcyv8SUs6XJXQw58-a6",
+      "drive_url": "https://drive.google.com/file/d/1Er7hFOJD-ChM_vcyv8SUs6XJXQw58-a6/view?usp=drivesdk",
+      "bytes": 384708,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95 (2x SSAA)",
+      "sha256": "f4c834a08f1dcb08896be44e4616e8e156d159a94d5cb9caf68d5f66fc0c4cad"
+    }
+  },
+  "v4_upgrades": [
+    "V4_INTEGRATION_MANIFEST dong bo cross-module VO01..VO30 & PG02 (weather, formation counter-matrix, trap hooks, audio/minimap bridges).",
+    "Co Loa 3-Ring Weather Engine (setWeatherState: clear_dawn, river_mist, monsoon_rain, siege_dusk) tai su dung pool san co voi 0 draw call phat sinh va tu dong dong bo Day/Night.",
+    "Formation Counter-Matrix & Boss VFX (spawnCounterHitVfx: spear_vs_cavalry, crossbow_vs_infantry, axe_vs_shield_siege, boss_aura) lien ket VO12/VO20/VO22.",
+    "Building & Trap Activation VFX (spawnTrapTriggerVfx: spike_pit, fire_oil_moat, caltrop_field, crossbow_tower_upgrade) lien ket PG02/VO23.",
+    "Deterministic Mulberry32 PRNG (setDeterministicSeed) dam bao mo phong QA/benchmark tai lap bit-identical.",
+    "Camera Distance Culling (setCameraPosition, mac dinh 65m Steam Deck / 85m desktop) giu nguyen VFX chien thuat uu tien cao va luoc bo vi hat xa."
+  ],
+  "qa_verification": {
+    "node_syntax_check": "PASS",
+    "node_480f_integration_suite": {
+      "status": "PASS",
+      "frames_simulated": 480,
+      "fps_target": 60,
+      "fixed_draw_calls": 4,
+      "peak_active_particles": 439,
+      "culled_spawns": 1,
+      "deterministic_prng_verified": true,
+      "tangent_vertices_verified": 759,
+      "nan_inf_count": 0,
+      "audio_bridge_events": 7,
+      "minimap_bridge_pings": 2,
+      "dispose_leaks": 0
+    },
+    "vo30_cli_audit": {
+      "command": "qa_units_ui_audit_pack.py --tasks VO27 --strict-pbr --strict-v3 --require-all --no-write",
+      "exit_code": 0,
+      "summary": "Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0"
+    },
+    "visual_qa_inspection": "PASS (6-panel contact sheet crisp, zero clipping, zero text overlap)"
+  },
+  "verdict": "PASS"
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "job_id": "REFINE_PG16_v4",
+  "base_task_id": "PG16",
+  "title": "Mô hình 3D Đê trị thủy & cống hào nước (Stylized PBR v4.0 Unified Atlas + Night-Siege Emissive)",
+  "lane": "ASSET_BUILDING",
+  "phase": "PHASE_2_STYLIZED_PBR_V4",
+  "version": 4,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE IV / Manor Lords)",
+  "worker_id": "pg13_544a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "started_at_utc": "2026-12-17T16:19:40Z",
+  "finished_at_utc": "2026-12-17T16:21:00Z",
+  "lock_file_id": "1Jl7WMHUjuvXpTKMHigS7xdKv_KvY8MPf",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_dyke_sluice.glb",
+      "drive_file_id": "12FhWN8KVHu93E2IyUa9OWgSnGpNngCT5",
+      "drive_url": "https://drive.google.com/file/d/12FhWN8KVHu93E2IyUa9OWgSnGpNngCT5/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 724656,
+      "sha256": "e241bac0a5ac4226ea6a55eff1f6c8346cf34ed7266af04fcaa7f00067508ee9"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG16_dyke_qa.jpg",
+      "drive_file_id": "1JW0Ym4NwKP-8LGCJoL-oAcMWvCNfdlLL",
+      "drive_url": "https://drive.google.com/file/d/1JW0Ym4NwKP-8LGCJoL-oAcMWvCNfdlLL/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "size_bytes": 305482,
+      "sha256": "ab6cf010d4797ac86e766147e4b950137d205c76be9aacd3a1a417564ce363e2",
+      "resolution": "1600x1080"
+    }
+  ],
+  "metrics": {
+    "gltf_version": "2.0",
+    "total_triangles": 1794,
+    "triangle_budget_min": 400,
+    "triangle_budget_max": 3500,
+    "total_vertices": 3250,
+    "draw_calls": 3,
+    "draw_calls_per_active_level": 1,
+    "draw_call_budget_max": 4,
+    "materials_count": 1,
+    "textures_count": 4,
+    "file_size_kb": 707.7,
+    "file_size_budget_kb": 1536.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y": 0.0,
+    "nan_or_inf_count": 0,
+    "smooth_crease_angle_deg": 38.0,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "scale_unit": "1 unit = 1m",
+    "node_names": [
+      "DykeSluice_Root",
+      "Level_1",
+      "Level_2",
+      "Level_3",
+      "Dyke_Earthen_Sluice_L1",
+      "Dyke_Stone_Cutwater_L2",
+      "Dyke_Citadel_Pavilion_L3"
+    ],
+    "per_level": {
+      "Level_1": {
+        "semantic_node": "Dyke_Earthen_Sluice_L1",
+        "triangles": 354,
+        "vertices": 650,
+        "bbox_min": [-6.0, 0.0, -2.9],
+        "bbox_max": [6.0, 4.025, 2.9]
+      },
+      "Level_2": {
+        "semantic_node": "Dyke_Stone_Cutwater_L2",
+        "triangles": 594,
+        "vertices": 1100,
+        "bbox_min": [-6.1, 0.0, -2.9],
+        "bbox_max": [6.1, 4.26, 2.9]
+      },
+      "Level_3": {
+        "semantic_node": "Dyke_Citadel_Pavilion_L3",
+        "triangles": 846,
+        "vertices": 1500,
+        "bbox_min": [-6.2, 0.0, -2.9],
+        "bbox_max": [6.2, 6.47, 2.9]
+      }
+    },
+    "pbr_channels": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "occlusionTexture",
+      "emissiveTexture"
+    ],
+    "texture_max_resolution_px": 512
+  },
+  "upgrades_from_v3": [
+    "Hợp nhất toàn bộ 3 vật liệu / 10 texture của v3 xuống 1 vật liệu Unified 512x512 Packed PBR Atlas (4 ảnh PNG: Albedo/Normal/ORM/Emissive), giảm draw calls mỗi cấp hoạt động từ 3 DC xuống 1 DC/Level (tổng 3/4 DC) và giảm dung lượng GLB từ 979.264 B (956,3 KB) xuống 724.656 B (707,7 KB, nhẹ hơn -26,0%).",
+    "Tối ưu hình học sạch hơn (1.794 tris / 3.250 verts, mượt tách nếp <= 38°) giữ nguyên phân cấp DykeSluice_Root -> Level_1/Level_2/Level_3 và bổ sung xà gỗ lim đỡ dưới mái đình ngói cong hình thuyền ở Level_3 để không bị hở cạnh từ góc thấp.",
+    "Hoàn chỉnh 3 bậc tiến hóa kiến trúc rõ nét: Level_1 đê đất nện Cổ Loa + cọc gỗ & cửa phai gỗ lim; Level_2 kè đá xẻ vát nghiêng + trụ rẽ nước lục giác & cặp tời đồng Đông Sơn; Level_3 thành lũy công sự có tường răng cưa, đình điều tiết mái ngói đất nung cong hình thuyền, phù điêu mặt trời Đông Sơn trên cửa cống, cặp cờ đỏ son thếp vàng và chậu lửa nhựa thông phát sáng Emissive trong màn công thành đêm."
+  ],
+  "qa_checks": {
+    "budget_pass": true,
+    "pivot_grounded": true,
+    "smooth_bevel_normals": true,
+    "night_siege_emissive_verified": true,
+    "contact_sheet_visual_verified": true
+  }
+}

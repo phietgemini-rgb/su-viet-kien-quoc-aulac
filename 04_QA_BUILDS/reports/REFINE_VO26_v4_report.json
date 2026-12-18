@@ -1,0 +1,56 @@
+{
+  "schema_version": "4.0.0",
+  "report_id": "REFINE_VO26_v4_report",
+  "task_id": "VO26",
+  "phase": "phase_4_masterwork_integration_v4",
+  "worker_id": "vo26_v4_7a3d",
+  "account": "phiet.veo01@gmail.com",
+  "generated_at_utc": "2026-12-17T16:59:25Z",
+  "status": "PASS",
+  "deliverable_metrics": {
+    "file": "03_SOURCE_CODE/audio/code_audio_procedural.js",
+    "drive_file_id": "1qS43Lpgzq9b4oEVEkXGPd7uVF81jgs26",
+    "module_version": "4.0.0",
+    "style_contract_version": "2.0.0",
+    "size_bytes": 118721,
+    "lines": 2826,
+    "sha256": "79d020488f9149446aedc9e331ed7065b5c40a1cc356bca7b9d07f0e64036134",
+    "sfx_cues_total": 48,
+    "bgm_tracks_total": 4,
+    "stingers_total": 3,
+    "ambience_presets_total": 4,
+    "weather_states_total": 4,
+    "counter_matrix_matchups_total": 4,
+    "trap_types_total": 4,
+    "crowd_lod_normal": "full",
+    "crowd_lod_stress_260_units": "batched_250",
+    "runtime_nodes_created": 1332,
+    "analyser_rms": 0.2446,
+    "deterministic_prng_verified": true,
+    "utf8_clean": true,
+    "external_mp3_wav_count": 0
+  },
+  "v4_upgrades": [
+    "V4_INTEGRATION_MANIFEST dong bo lien-module PG02, PG04, VO01..VO30 (weather, counter-matrix, trap hooks, Wave Director 4-sector, Steam Deck 60fps)",
+    "Co Loa Weather Acoustic Engine (setWeatherAudio: clear_dawn, river_mist, monsoon_rain, siege_dusk) dong bo truc tiep VO27 v4.0.0",
+    "Formation Counter-Matrix & Trap Audio Bridges (playCounterMatrixHit, playTrapTriggerAudio) kem 6 cue SFX Pha 4 (tong 48 SFX cues)",
+    "Wave Director 4-Sector & 250-Unit Crowd Acoustic LOD (setWaveDirectorAudioState, setCrowdLodMode > 140 units -> batched_250, playGamepadSectorSwitch) dong bo VO28 v4.0.0",
+    "Deterministic Mulberry32 PRNG (setDeterministicSeed, nextDeterministicRandom) dam bao QA/benchmark tai lap bit-identical"
+  ],
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/VO26_audio_qa_v4.jpg",
+    "drive_file_id": "1ewSTNVd7dCk6HOlsTgBwnd-nLV7AOWq8",
+    "dimensions": "1600x1080",
+    "format": "JPEG",
+    "quality": 95,
+    "size_bytes": 322749,
+    "audit_status": "PASS"
+  },
+  "audit_command": "python3 qa_units_ui_audit_pack.py --tasks VO26 --strict-pbr --strict-v3 --require-all --no-write",
+  "audit_summary": {
+    "pass": 1,
+    "warn": 0,
+    "fail": 0,
+    "missing": 0
+  }
+}

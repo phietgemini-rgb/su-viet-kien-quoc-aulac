@@ -1,0 +1,78 @@
+{
+  "schema_version": "10.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "phase_10_day_one_master_v10",
+  "release_candidate": "rc-steam-1.0-v10",
+  "release_tier": "day-one-master-v10",
+  "target_profile": "SteamDeck_OLED_60FPS_Desktop_4K_HDR",
+  "target_platforms": ["SteamDeck_OLED_60FPS", "Desktop_4K_Ready"],
+  "deterministic_seed": 20261220,
+  "task_id": "VO21",
+  "refine_task_id": "REFINE_VO21_v10",
+  "title": "Mô hình 3D Công binh đuốc đốt bẫy quân Tần (enemy_qin_sapper_torch.glb) — Pha 10 Day-One Master v10.0.0",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo21_v10_8a3f",
+  "schedule_name": "AULAC_VO21",
+  "lock_file_id": "1TckZ0anvxKrMGupfWCpsNLpgkzx-AE1N",
+  "previous_version_glb_id": "1lQj2NqQzeg8Zdw-15e81js53txXN357B",
+  "completed_at_utc": "2026-12-17T23:32:15Z",
+  "proposed_status": "ready_for_qa",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_sapper_torch.glb",
+      "drive_file_id": "1LrWxs7ucHsezMXLzAgDSfYxq4HqOKkCl",
+      "view_url": "https://drive.google.com/file/d/1LrWxs7ucHsezMXLzAgDSfYxq4HqOKkCl/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 534036,
+      "size_kb": 521.52,
+      "sha256": "5fe906336c136cae032cf7991a96410eb233ba0c55344c0146dadc391956434c"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO21_qin_sapper_qa.jpg",
+      "drive_file_id": "1apLqkDB77ykvS3vF-wjkPBZUEYyh_oya",
+      "view_url": "https://drive.google.com/file/d/1apLqkDB77ykvS3vF-wjkPBZUEYyh_oya/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95",
+      "size_bytes": 324421,
+      "size_kb": 316.82,
+      "sha256": "22e6a965426dcd81600782e82cee3292e9c05eb387bd28aedc98d63a06108a19"
+    }
+  ],
+  "metrics": {
+    "triangles": 1139,
+    "triangle_budget": 1200,
+    "indexed_vertices": 1715,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "bounds_min": [-0.4416, 0.0, -0.3679],
+    "bounds_max": [0.4515, 2.2649, 0.7947],
+    "pivot": [0.0, 0.0, 0.0],
+    "max_nrm_unit_err": 1e-07,
+    "max_tan_dot_n": 1e-07,
+    "nan_inf_count": 0,
+    "embedded_pbr_maps": 10,
+    "pbr_texture_tier": "v10_day_one_master_hd_4x512_6x256",
+    "emissive_factor": [0.98, 0.45, 0.09],
+    "scene_nodes_total": 20,
+    "socket_count": 16,
+    "new_sockets_v10": [
+      "Socket_Torch_HeatHaze",
+      "Socket_Footstep_Dust_L",
+      "Socket_Footstep_Dust_R"
+    ]
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v10.0.0",
+    "auditor_drive_id": "1AW8mUo56qoyE5rnTb5JevIZhqLjp8PWH",
+    "flags": "--tasks VO21 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "[VO30 QA] Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1 | v7: 1/1 | v8: 1/1 | v9: 1/1 | v10: 1/1",
+    "visual_qa_verified": true
+  },
+  "v10_upgrades": [
+    "Mở rộng hệ điểm neo Socket_* từ 13 lên 16 nút (20 scene nodes): thêm Socket_Torch_HeatHaze [-0.33, 2.34, 0.44] cho hiệu ứng gợn nhiệt HDR phía trên đuốc, cùng Socket_Footstep_Dust_L [-0.14, 0.02, 0.08] và Socket_Footstep_Dust_R [0.14, 0.02, -0.04] đồng bộ bụi bước chân/âm thanh VO26-VO27 v10",
+    "Tinh chỉnh PBR Day-One Master v10.0.0 (UnsharpMask 125% + Cavity-AO + edge-wear kim loại + warm torchlight rim-bounce + S-curve 1.09x) trên 3 bản đồ Albedo 512x512 HD và tăng cường lõi lửa Emissive 512x512 PNG (emissiveFactor [0.98, 0.45, 0.09]) trong dung lượng 521.52 KB (<= 600 KB)",
+    "Nhúng metadata 3 tầng Day-One Master v10.0.0 (gltf.asset.extras + gltf.extras + root extras) chuẩn rc-steam-1.0-v10 / seed 20261220, vượt qua VO30 v10.0.0 --strict-v10 (PASS 2/2, 0 WARN, 0 FAIL, PBR v2..v10: 1/1)"
+  ]
+}

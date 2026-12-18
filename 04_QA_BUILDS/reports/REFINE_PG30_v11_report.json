@@ -1,0 +1,85 @@
+{
+  "job_id": "REFINE_PG30_v11",
+  "base_asset_id": "PG30",
+  "asset_name": "qa_buildings_env_audit_pack_v11.py",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG30",
+  "worker_id": "pg30_e3b1",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "status": "COMPLETED_PASS",
+  "qa_verdict": "PASS",
+  "qa_score": 100,
+  "started_at_utc": "2026-12-18T00:27:58Z",
+  "completed_at_utc": "2026-12-18T00:31:00Z",
+  "baseline_v10": {
+    "report_id": "1pk8Ph9QB6_Oc2T05OxqR6_6ja_CUU96B",
+    "script_id": "1CUP_XyMXXhbgrA-72Hhv2V-cX8NCg5Dj",
+    "hard_gates": "G1..G14 + J1..J4",
+    "self_tests": "16/16"
+  },
+  "deliverables": {
+    "script": {
+      "file_name": "qa_buildings_env_audit_pack_v11.py",
+      "drive_file_id": "1D5R-9hpP_7YIrXXHTmu_AKBDmpKXVsJC",
+      "view_url": "https://drive.google.com/file/d/1D5R-9hpP_7YIrXXHTmu_AKBDmpKXVsJC/view?usp=drivesdk",
+      "size_bytes": 54695,
+      "line_count": 1257,
+      "sha256": "a011f71419d598f0208eb6eff1c219af82f9895202c5a1646db6af081917811d",
+      "py_compile_ok": true
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG30_audit_v11_qa.jpg",
+      "drive_file_id": "1woCRzBa8GnRykVYP89i2RimIsFws-KLQ",
+      "view_url": "https://drive.google.com/file/d/1woCRzBa8GnRykVYP89i2RimIsFws-KLQ/view?usp=drivesdk",
+      "size_bytes": 616567,
+      "resolution": "1600x1140",
+      "format": "JPEG Q95",
+      "sha256": "4844d2d9188d9d547d7e305b160b0aa64dfef657e59b94a23c50947373fb1ef5"
+    },
+    "lock_file_id": "1qOH_Ue_rAxqVRU4PN-HL8lhlSc3EUONF"
+  },
+  "v11_upgrades": [
+    "Full Triad Asset Auditing across .glb (G1..G16), .json (J1..J4), and .jpg/.jpeg (I1..I4) via unified CLI",
+    "Hard Gate G15 (Bottom-Center Pivot XZ Symmetry & 1m World-Scale Bounds): enforces horizontal center alignment and category meter-scale limits",
+    "Hard Gate G16 (glTF 2.0 Buffer 4-Byte Alignment & Zero-Orphan Packing): validates bufferView bounds/alignment and rejects unreferenced orphan images",
+    "Dedicated QA Contact-Sheet JPEG Auditor (I1..I4: JPEG magic/format, <=1600px resolution cap, visual entropy >=0.04, size sanity)",
+    "Multi-version resolver extended to v15 -> v14 -> ... -> v1 with temp-artifact guard across .glb/.json/.jpg",
+    "Deterministic self-test suite expanded from 16/16 to 20/20 GLB + JSON + JPG fixtures",
+    "Live triad benchmark (bld_palace_l1_l3_v9.glb 16/16, waves_campaign_aulac_v8.json 4/4, self-verified PG30_audit_v11_qa.jpg 4/4)"
+  ],
+  "verification": {
+    "hard_gates_glb": "G1..G16",
+    "hard_gates_json": "J1..J4",
+    "hard_gates_jpg": "I1..I4",
+    "self_tests_passed": "20/20",
+    "golden_benchmark_score": 100.0,
+    "golden_benchmark_gates": "16/16",
+    "live_glb_benchmark": {
+      "file_name": "bld_palace_l1_l3_v9.glb",
+      "gates_passed": "16/16",
+      "score": 100.0,
+      "triangles": 3156,
+      "draw_calls": 3,
+      "pivot_xz_offset_m": 0.3215,
+      "bbox_m": [7.946, 7.251, 6.693],
+      "unaligned_bv_count": 0,
+      "oob_bv_count": 0,
+      "orphan_image_count": 0
+    },
+    "live_json_benchmark": {
+      "file_name": "waves_campaign_aulac_v8.json",
+      "gates_passed": "4/4",
+      "score": 100.0,
+      "size_bytes": 200277
+    },
+    "self_jpg_benchmark": {
+      "file_name": "PG30_audit_v11_qa.jpg",
+      "gates_passed": "4/4",
+      "score": 100.0,
+      "resolution": "1600x1140"
+    },
+    "resolver_all_ok": true
+  }
+}

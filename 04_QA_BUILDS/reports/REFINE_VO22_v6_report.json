@@ -1,0 +1,41 @@
+{
+  "task_id": "VO22",
+  "phase": "phase_6_release_candidate_v6",
+  "version": "6.0.0",
+  "release_tier": "rc-steam-1.0",
+  "style_contract_version": "2.0.0",
+  "worker_id": "vo22_d7a2",
+  "schedule_name": "AULAC_VO22",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at_utc": "2026-12-17T18:27:00Z",
+  "deliverable": {
+    "path": "02_ASSETS_3D/units_enemy/enemy_formation_ai_specs.json",
+    "size_bytes": 113233,
+    "sha256": "c09b2ff220febd0a8e3f58c6417e31abd4a07408be12baa22b296e1511affaf2",
+    "utf8_clean": true
+  },
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/VO22_formation_ai_qa_v6.jpg",
+    "format": "JPEG",
+    "quality": 95,
+    "dimensions_px": [
+      1600,
+      1040
+    ],
+    "size_bytes": 259182,
+    "sha256": "282b6c746e1f35d79c579fa18ec31d66a90cee93db51cbf1f30886110ec7bbbb"
+  },
+  "upgrades_v6": [
+    "Bổ sung v6_release_candidate_combat_simulation_certification: mô phỏng tất định Mulberry32 (0 desync) TTK, EHP, DPS và biên thắng cho 6 cặp khắc chế cốt lõi trên cả 3 độ khó (Sử Thi, Cổ Loa, Hào Khí) cùng bảng đối chiếu L3 của 9/9 binh chủng địch.",
+    "Bổ sung v6_steam_deck_and_4k_runtime_budgets: phân bổ ngân sách khung hình 60 FPS (16.67 ms) cho Steam Deck 15W (1280x800, FlowField <= 1.4 ms, 250 đơn vị <= 256 MB VRAM) và Desktop 4K, kèm ánh xạ điều khiển tay cầm & icon HUD 32px đồng bộ VO23 v6.0.0.",
+    "Bổ sung v6_release_candidate_cross_module_manifest: liên kết trực tiếp với VO01 v6.0.0, VO03 v6.0.0, VO23 v6.0.0, VO13..VO21 v5.0.0, VO25..VO29 và bộ kiểm định VO30 v5.0.0.",
+    "Giữ nguyên 100% trường dữ liệu v1..v5 và vượt qua kiểm định VO30 v5.0.0 (--tasks VO22 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --require-all) với EXIT 0 | PASS 1/1 | WARN 0 | FAIL 0."
+  ],
+  "verification": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v5.0.0",
+    "flags": "--tasks VO22 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "[VO30 QA] Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 0/0 | v3: 0/0 | v4: 0/0 | v5: 0/0",
+    "replay_verification_sha256": "c67ac715b363ec1bcd035646abad91c80304befdc0792c9a22e9f411e39b4ce7"
+  }
+}

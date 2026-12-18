@@ -1,0 +1,76 @@
+{
+  "task_id": "VO04",
+  "phase": "phase_9_launch_polish_v9",
+  "schema_version": "9.0.0",
+  "release_candidate": "rc-steam-1.0-v9",
+  "release_tier": "launch-polish-v9",
+  "steam_final_v8_compat": "rc-steam-1.0-v8",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo13loop_vo04_v9_6e2a",
+  "scheduled_action": "AULAC_VO13",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T22:24:30Z",
+  "lock_file_id": "1Oq3GYv2fivRoCjilbCO9MM6wEVjtyPaQ",
+  "baseline_result_id": "171CTbTDJ4TMpSO7dxU26pzd_Lrtaj5of",
+  "baseline_glb_id": "1IZN_2-ZzWop3lt3pYWqVwgElbo0fHelw",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_crossbowman.glb",
+      "drive_file_id": "15X3nV5dG0Uar7tNqQvXbMCpe6KhGcVCy",
+      "view_url": "https://drive.google.com/file/d/15X3nV5dG0Uar7tNqQvXbMCpe6KhGcVCy/view?usp=drivesdk",
+      "file_size_bytes": 475828,
+      "file_size_kb": 464.68,
+      "sha256": "abad07772123ecf591b7b52389cceb693ba2c2889f53c085c0a0b902f30d5ade"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO04_crossbow_qa.jpg",
+      "drive_file_id": "1r0Hg2MPxSqtAovpipUDnn0qLzjg4B0Gq",
+      "view_url": "https://drive.google.com/file/d/1r0Hg2MPxSqtAovpipUDnn0qLzjg4B0Gq/view?usp=drivesdk",
+      "file_size_bytes": 533102,
+      "dimensions": [1600, 1180],
+      "format": "JPEG_Q95"
+    }
+  ],
+  "v9_launch_polish": {
+    "target_profile": "SteamDeck_OLED_60FPS_Desktop_4K_HDR",
+    "steam_deck_oled_60fps_ready": true,
+    "desktop_4k_ready": true,
+    "hdr_srgb_calibrated": true,
+    "colorblind_safe_palette": true,
+    "metadata_tiers": ["gltf.extras", "asset.extras", "root_node.extras"],
+    "albedo_hd_calibration": "3x 512x512 JPEG Q92 subsampling=0 (Contrast 1.04x, Sharpness 1.12x)",
+    "emissive_calibration": {
+      "material": "Mat_DongSon_Bronze_Quiver",
+      "emissive_factor": [0.28, 0.205, 0.05]
+    },
+    "sockets_added": [
+      "Socket_Bolt_Flight_Origin",
+      "Socket_Bowstring_Snap_VFX",
+      "Socket_Quiver_Feather_Trail",
+      "Socket_Footstep_Dust_Ground"
+    ],
+    "total_socket_anchors": 14,
+    "total_scene_nodes": 18
+  },
+  "metrics": {
+    "triangles": 1138,
+    "indexed_vertices_uint16": 2094,
+    "draw_calls": 3,
+    "embedded_pbr_maps": 10,
+    "hd_512_maps": 4,
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "qa_units_ui_audit_pack.py v9.0.0 (VO30)",
+    "auditor_drive_id": "1YFu_nE4Ml1hXpH7RC7zDu2NUDr3N63S9",
+    "command_flags": "--tasks VO04 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --require-all --no-write",
+    "exit_code": 0,
+    "pass": 2,
+    "warn": 0,
+    "fail": 0,
+    "missing": 0,
+    "glb_pbr_v2_to_v9": "1/1",
+    "visual_inspection_verified": true
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": "2.1.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "PHASE_3_STYLIZED_PBR_V3_UPGRADE",
+  "job_id": "REFINE_PG07_v3",
+  "base_task_id": "PG07",
+  "title": "Mô hình 3D Ruộng lúa & kho thóc (L1-L3) — Stylized PBR v3.0",
+  "lane": "ASSET_BUILDING",
+  "worker_id": "pg19_a4c7",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "Chạy tự động AULAC PG19",
+  "status": "completed",
+  "version": 3,
+  "style_standard": "Stylized PBR Painterly Realism v3.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "outputs": {
+    "glb_file": {
+      "name": "bld_rice_farm_l1_l3.glb",
+      "path": "02_ASSETS_3D/buildings/bld_rice_farm_l1_l3.glb",
+      "drive_id": "1WG2Lyy3k5REEvBxeqGop6LM1bRleSMIS",
+      "view_url": "https://drive.google.com/file/d/1WG2Lyy3k5REEvBxeqGop6LM1bRleSMIS/view?usp=drivesdk",
+      "size_bytes": 349800,
+      "size_mb": 0.3336,
+      "sha256": "0403670a4c67324704447a8bd2ce1c50e9f90b7476279b76d748a5c7f9326b09"
+    },
+    "qa_contact_sheet": {
+      "name": "PG07_farm_qa.jpg",
+      "path": "04_QA_BUILDS/contact_sheets/PG07_farm_qa.jpg",
+      "drive_id": "1qk0_fAv_umoTz6DnM8lJ1iyaOVn6FrGs",
+      "view_url": "https://drive.google.com/file/d/1qk0_fAv_umoTz6DnM8lJ1iyaOVn6FrGs/view?usp=drivesdk",
+      "size_bytes": 462966,
+      "dimensions_px": [1600, 1120],
+      "format": "JPEG Q95",
+      "sha256": "99b368a1d280870c4a135bed432b35f68d6d8ce243cdf3f260cb127217c10600"
+    }
+  },
+  "qa_audit_v2": {
+    "auditor_script": "qa_buildings_env_audit_pack_v2.py",
+    "glb_status": "PASS",
+    "jpg_status": "PASS",
+    "errors": [],
+    "warnings": [],
+    "pbr_v2_score": 100,
+    "total_triangles": 2811,
+    "total_vertices": 5307,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "smooth_vertex_ratio": 0.2338,
+    "bevel_crease_compliant": true,
+    "crease_angle_deg": 38.0,
+    "shading_classification": "stylized_pbr_smooth_bevel",
+    "pivot_min_y": 0.0,
+    "pivot_center_xz": [0.0, 0.0],
+    "textures_count": 4,
+    "max_texture_px": 512,
+    "pbr_channels": {
+      "baseColor": 1,
+      "normal": 1,
+      "metallicRoughness": 1,
+      "occlusion": 1,
+      "emissive": 1
+    },
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "level_breakdown": {
+      "Level_1": {"triangles": 546, "vertices": 1069, "dimensions_m": [11.02, 3.256, 9.02], "bbox_min": [-5.51, 0.0, -4.51], "bbox_max": [5.51, 3.256, 4.51]},
+      "Level_2": {"triangles": 837, "vertices": 1593, "dimensions_m": [12.0, 4.2584, 10.0], "bbox_min": [-6.0, 0.0, -5.0], "bbox_max": [6.0, 4.2584, 5.0]},
+      "Level_3": {"triangles": 1428, "vertices": 2645, "dimensions_m": [13.0, 5.2016, 11.0], "bbox_min": [-6.5, 0.0, -5.5], "bbox_max": [6.5, 5.2016, 5.5]}
+    }
+  },
+  "upgrade_highlights_vs_v2": [
+    "Nâng độ phân giải toàn bộ PBR Atlas từ 256px lên 512x512 Pure PNG (4 bản đồ: Albedo, Normal, ORM, Emissive), bổ sung kênh Emissive đèn lồng kho thóc rực sáng ban đêm.",
+    "Hợp nhất còn đúng 3 draw calls tổng (1 primitive/node Level_1..Level_3) giúp vượt qua tiêu chuẩn tổng draw calls <= 4 của qa_buildings_env_audit_pack_v2.py với 0 lỗi, 0 cảnh báo, đạt 100/100 pbr_v2_score.",
+    "Chuẩn hóa kích thước đúng buildings_catalog.json (L1: 11x9x3.3m, L2: 12x10x4.3m, L3: 13x11x5.2m) cùng guồng nước tre thủ công, bờ ruộng kè đá cuội, Lẫm Thóc Vương Gia 2 tầng ngói Cổ Loa gắn Chim Lạc đồng và xe gỗ chở thóc.",
+    "Giảm dung lượng tệp từ 1.05 MB xuống 0.3336 MB (nhẹ hơn 68%) nhưng tăng mật độ chi tiết hình khối bo mềm (smooth_vertex_ratio=0.2338, crease <= 38 deg)."
+  ],
+  "completed_at_utc": "2026-12-17T15:14:30Z"
+}

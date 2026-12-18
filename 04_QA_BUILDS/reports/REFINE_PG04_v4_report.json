@@ -1,0 +1,43 @@
+{
+  "job_id": "REFINE_PG04_v4",
+  "task_id": "PG04",
+  "phase": "phase_2_stylized_pbr_v4",
+  "worker_id": "pg09_a3c7",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG09",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T16:56:55Z",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "deliverables": {
+    "upgraded_spec_json": {
+      "path": "01_DATA_REFS/specs/audio_sfx_spec_v4.json",
+      "drive_file_id": "1NY3d_dgYrncnovjaCDGTM8a65rrAS-gR",
+      "view_url": "https://drive.google.com/file/d/1NY3d_dgYrncnovjaCDGTM8a65rrAS-gR/view?usp=drivesdk",
+      "file_size_bytes": 123783,
+      "schema_version": "4.0.0"
+    },
+    "qa_contact_sheet_jpg": {
+      "path": "04_QA_BUILDS/contact_sheets/PG04_audio_sfx_v4_qa.jpg",
+      "drive_file_id": "1G3p6QUAx4egV3fyp0-oYpzNVyYIcDMOE",
+      "view_url": "https://drive.google.com/file/d/1G3p6QUAx4egV3fyp0-oYpzNVyYIcDMOE/view?usp=drivesdk",
+      "resolution": "1600x1050",
+      "format": "JPEG Q95",
+      "file_size_bytes": 271930
+    }
+  },
+  "qa_checks": {
+    "pbr_materials_coupled_occlusion": 8,
+    "waves_synced_to_pg03_v3": 6,
+    "total_campaign_combatants_synced": 340,
+    "bpm_range_monotonic": "88 -> 142 BPM",
+    "voice_budget_peak_range": "10 -> 24 voices (<= 24 cap)",
+    "target_integrated_lufs": -16.0,
+    "master_limiter_ceiling_dbfs": -1.0,
+    "zero_external_mp3_policy": true,
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "qa_verdict": "PASS"
+  },
+  "summary_vi": "Nâng cấp audio_sfx_spec_v3.json lên audio_sfx_spec_v4.json (Schema v4.0.0) theo chuẩn Stylized PBR Painterly Realism v2.0: tích hợp pbr_v4_dynamic_occlusion_and_acoustics cho đủ 8 vật liệu PBR chuẩn Âu Lạc (suy hao truyền âm 2.0-34.0 dB và tần số cắt LPF 920-7800 Hz), đồng bộ waves_campaign_v4_sync_telemetry với đủ 6 đợt tấn công của PG03 v3.0 (340 quân, nhịp trống đồng 88->142 BPM, giọng đồng thời 10->24 khớp DSP budget), liên kết trực tiếp code_audio_procedural.js (105 KB) và xuất ảnh kiểm định QA 1600x1050 JPEG Q95."
+}

@@ -1,0 +1,80 @@
+{
+  "task_id": "REFINE_PG21_v6",
+  "base_task_id": "PG21",
+  "asset_name": "Lũy tre làng (3 biến thể chuẩn InstancedMesh: Bamboo_Small, Bamboo_Dense, Bamboo_Border)",
+  "category": "environment_and_vfx",
+  "edition": "Stylized PBR Painterly Realism v6.0 Archival Edition",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg21_5d0b",
+  "account": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-17T18:15:15Z",
+  "status": "PASS",
+  "drive_artifacts": {
+    "asset_glb": {
+      "filename": "env_bamboo_groves.glb",
+      "file_id": "1FPBNor5TB4BZS1X9_is0QHTXgHsNLjBF",
+      "view_url": "https://drive.google.com/file/d/1FPBNor5TB4BZS1X9_is0QHTXgHsNLjBF/view?usp=drivesdk",
+      "parent_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "size_bytes": 873748,
+      "size_mb": 0.8333,
+      "sha256": "dddb605b3a352aa72e4cae39b4d22d5544867391738a3b428f2c203bf586d95a"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG21_bamboo_qa_v6.jpg",
+      "file_id": "1gy7H4y_NQqc2e6QZIkv6NLH6K_eiyA8I",
+      "view_url": "https://drive.google.com/file/d/1gy7H4y_NQqc2e6QZIkv6NLH6K_eiyA8I/view?usp=drivesdk",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1060",
+      "format": "JPEG Q95",
+      "size_bytes": 562956,
+      "sha256": "fb3920ee3269bc8650e54e3e2d9df1ecbc0ac8e78cc8bb1701bf782d356daa53"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG21_v6.lock.json",
+      "file_id": "1hcEkr01VPIAG2t6X1tovWL90es_RFLr-",
+      "view_url": "https://drive.google.com/file/d/1hcEkr01VPIAG2t6X1tovWL90es_RFLr-/view?usp=drivesdk"
+    }
+  },
+  "strict_audit": {
+    "tool": "qa_buildings_env_audit_pack.py --strict",
+    "status": "PASS",
+    "errors": [],
+    "warnings": [],
+    "node_names": ["Bamboo_Small", "Bamboo_Dense", "Bamboo_Border"],
+    "tris_by_node": {
+      "Bamboo_Small": 324,
+      "Bamboo_Dense": 550,
+      "Bamboo_Border": 621
+    },
+    "total_tris": 1495,
+    "tris_budget_max": 1500,
+    "total_verts": 2497,
+    "draw_calls": 3,
+    "draw_calls_budget_max": 3,
+    "materials_count": 1,
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "pivot_offset_xz": [0.0, 0.0],
+    "bbox_min": [-3.2442, 0.0, -2.2322],
+    "bbox_max": [3.2442, 6.085, 2.2322],
+    "pbr_maps": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "occlusionTexture",
+      "emissiveTexture"
+    ],
+    "embedded_textures_bytes": {
+      "tex_bamboo_albedo_512": 230886,
+      "tex_bamboo_normal_512": 269699,
+      "tex_bamboo_orm_512": 195751,
+      "tex_bamboo_emissive_512": 44089
+    }
+  },
+  "v5_to_v6_upgrades": [
+    "Tile 5 (Cọc gỗ lim & dây mây buộc rào): khắc khe vân gỗ dọc và cấu trúc dây mây đan chéo nướng trực tiếp vào Albedo, ORM Ambient Occlusion và Tangent Normal.",
+    "Tile 7 (Đèn lồng canh gác Đông Sơn): bổ sung 6 nan khung đồng chạm dọc và tăng cường lõi lửa vàng trắng rực (#FFF0B8) trên kênh Emissive và Albedo.",
+    "Tile 2 (Tán lá tre) & Tile 3 (Mô đất Cổ Loa): bổ sung ánh nắng hoàng hôn dịu ở phần tán trên (v < 0.38) và tăng độ sâu tiếp xúc rễ Root AO (v < 0.26) tại đỉnh mô đất."
+  ]
+}

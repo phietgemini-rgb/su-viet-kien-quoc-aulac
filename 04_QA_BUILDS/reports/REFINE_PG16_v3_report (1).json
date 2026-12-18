@@ -1,0 +1,43 @@
+{
+  "job_id": "REFINE_PG16_v3",
+  "task_id": "PG16",
+  "phase": "phase2_stylized_pbr_v3",
+  "version": 3,
+  "worker_id": "pg01_caa6",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG01",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "target_asset": "02_ASSETS_3D/buildings/bld_dyke_sluice_v3.glb",
+  "target_asset_drive_id": "1PYYBlPQwebes9IKPx2RuJGdSqriENKff",
+  "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG16_dyke_v3_qa.jpg",
+  "qa_contact_sheet_drive_id": "1j7ygwlr0aTa6RScoJPHT4zCi4f4ScRHq",
+  "qa_status": "PASS",
+  "metrics": {
+    "triangles": 3496,
+    "vertices": 6523,
+    "draw_calls_per_active_level": 3,
+    "materials_count": 3,
+    "textures_count": 10,
+    "texture_resolution": "512x512",
+    "glb_size_bytes": 979264,
+    "glb_size_mb": 0.934,
+    "qa_jpg_size_bytes": 466425,
+    "pivot_min_y": 0.0,
+    "bbox_min": [-6.0, 0.0, -3.0],
+    "bbox_max": [6.0, 5.88, 3.0],
+    "nan_inf_count": 0,
+    "levels": {
+      "Level_1": {"tris": 836, "verts": 1639},
+      "Level_2": {"tris": 992, "verts": 1851},
+      "Level_3": {"tris": 1668, "verts": 3033}
+    }
+  },
+  "upgrades_from_v2": [
+    "Elevated geometric density from 1,168 tris to 3,496 tris (within 400-3,500 tris budget) across all 3 semantic levels while preserving exact DykeSluice_Root -> Level_1/Level_2/Level_3 node hierarchy.",
+    "Added hexagonal stone cutwater bastion piers, crenellated stone parapets & merlons, sloped ashlar stone revetment with buttresses, timber revetment pilings, twin Dong Son bronze winch drums & spoked wheels, embossed bronze sunburst sluice medallion, glowing twin beacon braziers, Au Lac crimson-gold lacquer banners, and a boat-curved terracotta control pavilion with bronze ridge finials.",
+    "Generated 10 optimized 512x512 painterly PBR textures (Albedo, Normal, ORM, Emissive) across 3 shared materials (3 draw calls per active level <= 4), keeping GLB size at 0.934 MB (<= 1.5 MB).",
+    "Verified exact bottom-center pivot (0.0, 0.0, 0.0), symmetric footprint X[-6.00..6.00] Z[-3.00..3.00], 0 NaN/Inf, and Day/Dusk multi-angle QA contact sheet PASS."
+  ],
+  "finished_at_utc": "2026-12-17T15:27:10Z"
+}

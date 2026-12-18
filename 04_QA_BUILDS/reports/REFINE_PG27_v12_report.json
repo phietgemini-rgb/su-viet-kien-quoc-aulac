@@ -1,0 +1,79 @@
+{
+  "task_id": "REFINE_PG27_v12",
+  "asset_id": "PG27",
+  "worker_id": "pg27_a91c",
+  "version": "12.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism)",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-18T01:01:05Z",
+  "lock_file": {
+    "name": "REFINE_PG27_v12.lock.json",
+    "file_id": "13Y8DmI1MlYWputJ8gCoQJ5s9jbVfJ0Jm",
+    "url": "https://drive.google.com/file/d/13Y8DmI1MlYWputJ8gCoQJ5s9jbVfJ0Jm/view?usp=drivesdk"
+  },
+  "deliverables": {
+    "glb": {
+      "name": "env_coloa_heightmap.glb",
+      "file_id": "1qNdG2r20Aow8vtKe5w3zp2QJQCOJghmT",
+      "url": "https://drive.google.com/file/d/1qNdG2r20Aow8vtKe5w3zp2QJQCOJghmT/view?usp=drivesdk",
+      "size_bytes": 426976,
+      "size_kb": 416.97,
+      "delta_vs_v11_bytes": -3208,
+      "delta_vs_v11_pct": -0.75,
+      "sha256": "0fe88053d0a230d7e57039ea323d798095ed958987a1eac39930b88d2067ec9d"
+    },
+    "layout_json": {
+      "name": "env_coloa_terrain_layout.json",
+      "schema_version": "12.0.0",
+      "file_id": "1zfr1MTK6b0QNQvzT7yo5kxdvz3oP1WX7",
+      "url": "https://drive.google.com/file/d/1zfr1MTK6b0QNQvzT7yo5kxdvz3oP1WX7/view?usp=drivesdk",
+      "size_bytes": 154718,
+      "sha256": "193e92b1427f9d3389e4dacabed409385b9ddb074943122bc4c3a514d9c01afb"
+    },
+    "qa_contact_sheet": {
+      "name": "PG27_terrain_qa_v12.jpg",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "file_id": "1LntcSl7LGHvjI6_Fr1FEcowpu2V5alY7",
+      "url": "https://drive.google.com/file/d/1LntcSl7LGHvjI6_Fr1FEcowpu2V5alY7/view?usp=drivesdk",
+      "size_bytes": 426097,
+      "sha256": "f3c6abf2717121e3a6edbdd67ebde0bb452e78efde2a7eba51109bc9b1d5f5ee"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "triangles": 1490,
+    "terrain_triangles": 1458,
+    "water_triangles": 32,
+    "triangle_budget": 1500,
+    "vertices": 809,
+    "draw_calls": 2,
+    "draw_call_budget": 3,
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min_m": [-120.0, 0.0, -120.0],
+    "bbox_max_m": [120.0, 7.121, 120.0],
+    "water_y_glb_m": 0.6,
+    "water_y_world_m": 0.0,
+    "nan_or_inf_count": 0,
+    "textures_pure_24bit_lossless_png": "7/7 (<= 512px)",
+    "texture_sizes_bytes": {
+      "terrain_basecolor": 112785,
+      "terrain_normal": 100916,
+      "terrain_orm": 75956,
+      "terrain_emissive": 12127,
+      "water_basecolor": 43653,
+      "water_normal": 16659,
+      "water_orm": 13129
+    },
+    "max_normal_dev": 0.003868,
+    "max_normal_dev_limit": 0.004,
+    "night_siege_emissive_anchors": 42
+  },
+  "v12_upgrades": [
+    "Added SW Royal Bronze Foundry & Market Terrace at (-32, 34) with slag-stone apron and ember hearth markings",
+    "Added NW Sacred Shrine Altar at (-32, -34) with stepped limestone sanctuary terrace and ceremonial paving",
+    "Expanded Night Siege Emissive anchors from 38 to 42 (+2 SW Bronze Foundry furnace glows at (-28, 32) and (-36, 36); +2 NW Sacred Shrine altar braziers at (-32, -30) and (-32, -38))",
+    "Applied 3-pass 3x3 binomial bevel smooth + optimal Z-refinement keeping max_normal_dev at 0.003868 (< 0.004) while reducing GLB size by 3,208 B (-0.75%) vs v11"
+  ],
+  "visual_qa_inspection": "PASS — verified 4-panel contact sheet showing SW Bronze Foundry, NW Sacred Shrine Altar, SE Crossbow Training Yard, 4-corner bamboo groves, 42 warm Night Siege anchors, 7-texture PBR Atlas, and all green contract checks."
+}

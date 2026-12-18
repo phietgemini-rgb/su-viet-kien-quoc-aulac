@@ -1,0 +1,55 @@
+{
+  "job_id": "REFINE_PG01_v11",
+  "task_id": "PG01",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG20",
+  "worker_id": "pg20_d4e9",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASS",
+  "qa_verdict": "PASS",
+  "schema_version": "11.0.0",
+  "supersedes_version": "10.0.0",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "started_at_utc": "2026-12-18T01:18:00Z",
+  "completed_at_utc": "2026-12-18T01:20:05Z",
+  "deliverables": {
+    "spec_json": {
+      "filename": "aulac_lore_balance_v11.json",
+      "drive_file_id": "1osgFEDDxyUJr2Hryo59PzGvVMbMjh6WN",
+      "view_url": "https://drive.google.com/file/d/1osgFEDDxyUJr2Hryo59PzGvVMbMjh6WN/view?usp=drivesdk",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "bytes": 75998,
+      "sha256": "d22ac0ca4e0ddd26e1acc91ba2ea9831e5a537cd98c769f13ec341178d39a0ab"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG01_lore_balance_v11_qa.jpg",
+      "drive_file_id": "1S91Du1IL1wNYsd-sQ9IC8TvaWPech9BL",
+      "view_url": "https://drive.google.com/file/d/1S91Du1IL1wNYsd-sQ9IC8TvaWPech9BL/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95",
+      "bytes": 438384,
+      "sha256": "32c36d6a2688c02a92cf3d78c92248a108621108d6b1e0544eb3d4ab04a6a173",
+      "visually_inspected": true
+    },
+    "lock_file_id": "1EaGPupd_SxGozaMQSJLF9EED4Q43QJap"
+  },
+  "v11_upgrades": [
+    "v11_stylized_pbr_cross_spec_sync: Cross-synced with PG28 v11 (AuLacLightingV11UBO 36 uniforms / 544B / 34 vec4), PG30 v11 Triad Auditor (G1..G16 / J1..J4 / I1..I4), and PG20 v11 Armory GLB (3,497 tris, MikkTSpace VEC4)",
+    "v11_monsoon_puddle_traction_and_siege_mechanics: Gameplay combat & traction modifiers across 4 Co Loa surfaces calibrated to PG28 v11 (porosityDarken <= 0.42, wetRoughnessFloor >= 0.08, energy <= 0.95)",
+    "v11_ember_bounce_and_ballista_trail_targeting: Radiative siege ember bounce (max 8 active, 7.5m falloff, 2350K) & Cao Lo repeating crossbow flaming bolt trail targeting bonuses coupled to PG20 v11 Armory Lv1..Lv3",
+    "v11_aerial_haze_and_anisotropic_bronze_readability: Rayleigh+Mie height haze (12m falloff, 34m foreground clear, >=4.5:1 silhouette contrast across 4 presets) + Dong Son bronze anisotropic sheen (f0=[0.91, 0.72, 0.42]) faction-ID readability",
+    "v11_quantitative_economy_combat_audit: Live programmatic audit verifying 33/33 monotonic 3-tier entities (100%), 6/6 campaign wave survival margins in [1.08, 1.21] inside [1.05, 1.25], 0 NaN/Inf, 0 TODO"
+  ],
+  "qa_audit": {
+    "backward_compatibility_v1_to_v10": "100% preserved (39/39 v10 top-level keys kept, 45 total)",
+    "monotonic_3tier_entities": "33/33 (100.0%)",
+    "wave_survival_margin_range": [1.08, 1.21],
+    "wave_survival_in_band_1_05_to_1_25": true,
+    "nan_inf_count": 0,
+    "todo_placeholder_count": 0,
+    "pg30_v11_json_gates": "J1..J4 PASS",
+    "pg30_v11_jpg_gates": "I1..I4 PASS"
+  }
+}

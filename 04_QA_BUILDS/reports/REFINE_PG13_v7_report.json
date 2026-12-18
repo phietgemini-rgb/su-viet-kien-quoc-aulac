@@ -1,0 +1,84 @@
+{
+  "job_id": "REFINE_PG13_v7",
+  "task_id": "PG13",
+  "task_name": "Mô hình 3D Cổng thành & cầu rút Cổ Loa (L1-L3)",
+  "worker_id": "pg19_5e2a",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "Chạy tự động AULAC PG19",
+  "version": "v7.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "completed",
+  "qa_verdict": "PASS",
+  "qa_audit_tool": "qa_buildings_env_audit_pack_v7.py (1YW5i3lkYr_xuT7edpMWKfCTutIr7T0VL)",
+  "pbr_v7_score": 100,
+  "completed_at_utc": "2026-12-17T19:56:15Z",
+  "lock_file_id": "1bbUmkPlwsihyV-R5QGRnYz3ztm9vu-L4",
+  "baseline_v6_report_id": "1El1hDRZ8j2qO_Su045-vekFDvbgaIyF2",
+  "deliverables": {
+    "glb_file": {
+      "path": "02_ASSETS_3D/buildings/bld_gatehouse_l1_l3.glb",
+      "drive_file_id": "1DxA09QwUb56aZ2umVd0SnnvPegiWE3lP",
+      "view_url": "https://drive.google.com/file/d/1DxA09QwUb56aZ2umVd0SnnvPegiWE3lP/view?usp=drivesdk",
+      "size_bytes": 989380,
+      "size_kb": 966.19,
+      "size_mb": 0.9435,
+      "sha256": "50ba6bc744ed4f4716814be69eb4b82b272978be152449b488e02c2e0324236c"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG13_gate_qa_v7.jpg",
+      "drive_file_id": "1_-KQiaKGn9fX_VUEDn4_baLHZlTpsRVZ",
+      "view_url": "https://drive.google.com/file/d/1_-KQiaKGn9fX_VUEDn4_baLHZlTpsRVZ/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 576163,
+      "sha256": "e18d0989e02957cff29697ef3d86257e3955338d20cb0c15df7b21e3e3a7cb8c"
+    }
+  },
+  "metrics": {
+    "triangles_total": 3367,
+    "triangles_budget": "400..3500",
+    "vertices_total": 5724,
+    "draw_calls_total": 3,
+    "active_level_max_draw_calls": 1,
+    "draw_calls_budget": 4,
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "per_node": {
+      "Level_1": {"tris": 634, "verts": 1104, "dimensions_m": [9.55, 7.598, 7.241], "min_y": 0.0},
+      "Level_2": {"tris": 1220, "verts": 2043, "dimensions_m": [10.15, 11.248, 8.009], "min_y": 0.0},
+      "Level_3": {"tris": 1513, "verts": 2577, "dimensions_m": [11.054, 13.433, 8.777], "min_y": 0.0}
+    },
+    "pivot_local_per_node": [0.0, 0.0, 0.0],
+    "crease_angle_deg": 38.0,
+    "dihedral_smooth_ratio": 0.5159,
+    "unit_normal_max_dev": 0.0,
+    "degenerate_triangles": 0,
+    "tangent_present_primitives": 3,
+    "tangent_unit_max_dev": 0.0,
+    "tangent_bad_w_count": 0,
+    "tangent_frame_ok": true,
+    "oob_index_count": 0,
+    "texture_scale_ok": true,
+    "pbr_channels_present": 5,
+    "max_texture_px": 512,
+    "nan_inf_count": 0,
+    "embedded_pbr_atlas": {
+      "resolution": "512x512",
+      "maps": {
+        "albedo_bytes": 246277,
+        "albedo_format": "24-bit TrueColor PNG lossless",
+        "normal_bytes": 298341,
+        "normal_format": "24-bit TrueColor PNG lossless",
+        "orm_bytes": 135636,
+        "orm_format": "24-bit TrueColor PNG lossless",
+        "emissive_bytes": 9908
+      }
+    }
+  },
+  "v6_to_v7_upgrades_summary": [
+    "Bổ sung cặp gối bản lề đồng lớn (bronze hinge bolsters) neo chặt cầu rút vào ngưỡng cổng thành ở cả 3 cấp độ L1–L3, triệt tiêu cảm giác lơ lửng.",
+    "Thêm thanh xà răng cổng phòng thủ gỗ lim bọc đồng (portcullis teeth bar) treo ngay dưới vòm cổng chính (L2: 3 răng, L3: 4 răng) tăng chiều sâu công sự Cổ Loa.",
+    "Bổ sung chuông đồng báo hiệu kéo cầu rút treo dưới hiên trước vọng gác tầng 1 của Level 3.",
+    "Nâng cấp Albedo và ORM trong PBR Atlas 512x512 từ 8-bit quantized (v6) lên 24-bit TrueColor PNG lossless giữ trọn dải chuyển sắc painterly, đạt 100/100 QA v7.0 (đạt toàn bộ cổng cứng G7 index range & G8 texture scale)."
+  ]
+}

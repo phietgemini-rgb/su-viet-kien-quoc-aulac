@@ -1,0 +1,54 @@
+{
+  "job_id": "REFINE_PG03_v4",
+  "task_id": "PG03",
+  "phase": "phase2_stylized_pbr_v4",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "worker_id": "pg29_a4d2",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "Chạy tự động AULAC PG29",
+  "lane": "DATA_SPEC",
+  "status": "passed",
+  "completed_at_utc": "2026-12-17T17:00:35Z",
+  "previous_version_drive_id": "15VYDLla_0QsaTX-QqmcXA3kwzJ-yZdxu",
+  "deliverables": {
+    "upgraded_spec_json": {
+      "path": "01_DATA_REFS/specs/waves_campaign_aulac.json",
+      "drive_file_id": "1OMZLdG65oP1E2Ycm5zQt7kDWrnyjXzEy",
+      "view_url": "https://drive.google.com/file/d/1OMZLdG65oP1E2Ycm5zQt7kDWrnyjXzEy/view?usp=drivesdk",
+      "schema_version": "4.0.0",
+      "file_size_bytes": 147241,
+      "sha256": "43d0ba06c7a32a3fc66a443759829b42ef3fc09f2d136c32a178d840151cc522"
+    },
+    "qa_contact_sheet_jpg": {
+      "path": "04_QA_BUILDS/contact_sheets/PG03_waves_campaign_v4_qa.jpg",
+      "drive_file_id": "12tBH9v0XT_wBQvpJ1Oj_B7L3Wu3sXzeJ",
+      "view_url": "https://drive.google.com/file/d/12tBH9v0XT_wBQvpJ1Oj_B7L3Wu3sXzeJ/view?usp=drivesdk",
+      "resolution": "1600x1050",
+      "format": "JPEG Q95",
+      "file_size_bytes": 523484,
+      "sha256": "4aadf4a16ff1cb73dcb8d569796501310263dcb54e06ff23fc917dd0566f6bd7"
+    }
+  },
+  "qa_checks": {
+    "waves_verified": 6,
+    "total_campaign_combatants": 340,
+    "routes_verified_3d": 8,
+    "spawn_points_verified": 8,
+    "all_routes_within_240m_bounds": true,
+    "monotonic_combatants_w1_to_w6": true,
+    "monotonic_threat_score_w1_to_w6": true,
+    "vfx_v4_linked": true,
+    "vfx_v4_drive_id": "1Q33s9pR2ubTIW8AVY8vayj2ErmFxyl4q",
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "qa_verdict": "PASS"
+  },
+  "upgrades_from_v3": [
+    "Upgraded waves_campaign_aulac.json from Schema v3.0.0 to v4.0.0.",
+    "Linked vfx_projectiles_traps.glb v4.0 (1,398 tris, 0.8945 MB, 3 draw calls, VEC4 TANGENT, 8x 512px PBR Lossless PNG Normal & Unified ORM-AO).",
+    "Added v4_geometry_and_pacing_audit with exact 3D Euclidean arc lengths, elevation ranges, nominal speeds, and transit durations across all 8 routes.",
+    "Added v4_tangent_pbr_lighting_and_vfx_budget across all 6 waves (max active bolt instances, divine volley arcs, water caustics intensity, bronze drum emissive pulse, LOD switch distance, boss shockwave toggle).",
+    "Rendered and visually verified 1600x1050 JPEG Q95 tactical QA contact sheet showing Co Loa 3-spiral-wall map, Wave 1-6 progression, route pacing, and v4.0 VFX budget summary."
+  ]
+}

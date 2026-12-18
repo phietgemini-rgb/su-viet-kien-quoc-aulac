@@ -1,0 +1,48 @@
+{
+  "schema_version": "10.0.0",
+  "phase": "phase_10_day_one_master_v10",
+  "release_candidate": "rc-steam-1.0-v10",
+  "release_tier": "day-one-master-v10",
+  "target_platforms": [
+    "SteamDeck_OLED_60FPS",
+    "Desktop_4K_HDR"
+  ],
+  "task_id": "VO26",
+  "action": "REFINE_VO26_v10",
+  "worker_id": "vo26_v10_8d3c",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at_utc": "2026-12-17T22:47:45Z",
+  "deliverable": {
+    "path": "03_SOURCE_CODE/audio/code_audio_procedural.js",
+    "drive_file_id": "1FI8OtJvXca7xSQgnyWj3vbwW0dRAcKSl",
+    "size_bytes": 163049,
+    "lines": 3845,
+    "sha256": "83c2ab686f83a9276a5765a479efb427cd48b306d870b6232c3393afd8beb8e3",
+    "external_audio_files": 0
+  },
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/VO26_audio_qa_v10.jpg",
+    "drive_file_id": "1lofet6IZdt2glsUs-Il6TirVHuWOVqKt",
+    "dimensions_px": [1600, 1080],
+    "quality": 95,
+    "size_bytes": 337530,
+    "sha256": "07c8a7eac5426e85eeb5a7ec6dcd30eb6fff90fa4cdaedf2bc5a601b7145eedb"
+  },
+  "auditor": {
+    "script": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "version": "9.0.0",
+    "drive_file_id": "1YFu_nE4Ml1hXpH7RC7zDu2NUDr3N63S9",
+    "flags": "--tasks VO26 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --require-all --no-write",
+    "exit_code": 0,
+    "status": "PASS",
+    "warnings": 0,
+    "errors": 0
+  },
+  "upgrades_v9_to_v10": [
+    "Bo sung V10_DAY_ONE_MASTER_MANIFEST (version 10.0.0, phase_10_day_one_master_v10, rc-steam-1.0-v10, day-one-master-v10, SteamDeck_OLED_60FPS & Desktop_4K_HDR, svkq.audio.v10 <= 2048 B) dong bo voi VO23_v10 va VO30_v9.",
+    "Bo sung resolveCsmDistanceLodAudio(distanceMeters) voi 4 tang CSM Distance LOD (0-18m / 18-48m / 48-105m / 105-220m) dieu phoi gain, bo loc LPF va reverb send don dieu.",
+    "Bo sung evaluateVoiceStealingPriority() bao ve gioi han 24 giong dong thoi (khong bao gio cat giong boss / ui_alert / achievement) va estimateDayOneDspBudget(24) dat 3.82% DSP CPU (<= 4.2%, 0 B GC alloc/quantum).",
+    "Bo sung playSteamAchievementFanfare() anh xa du 15 thanh tuu Steam (ACH_01..ACH_15) sang stinger/SFX procedural (0 MP3/WAV ngoai) va runDayOneMasterSelfCheck() (9/9 PASS, FNV-1a-32 sig 098b9444).",
+    "Bao toan 100% tuong thich nguoc v3..v9, 52 SFX, 4 BGM ngu cung, 3 stingers, 4 ambience, 3 muc do kho, phuc hoi ngu dong Steam Deck va 0 ro ri khi dispose()."
+  ]
+}

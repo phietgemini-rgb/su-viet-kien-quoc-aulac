@@ -1,0 +1,88 @@
+{
+  "task_id": "REFINE_PG30_v2",
+  "base_task_id": "PG30",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "PHASE_2_STYLIZED_PBR_V2",
+  "style_contract_version": "2.0.0",
+  "worker_id": "pg04_b7e3",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T14:50:15Z",
+  "deliverables": {
+    "audit_script_v2": {
+      "filename": "qa_buildings_env_audit_pack_v2.py",
+      "drive_path": "04_QA_BUILDS/reports/qa_buildings_env_audit_pack_v2.py",
+      "file_id": "1Brsdu4ia1fG3F8nGrxqtnYZnm-b38geu",
+      "file_bytes": 50425,
+      "lines": 1188,
+      "sha256": "d23c82311b4a7aba4ea6066650a5a629fe7c9b9e40f0efd226329f491398d344",
+      "utf8_clean": true,
+      "syntax_valid": true
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v2_qa.jpg",
+      "drive_path": "04_QA_BUILDS/contact_sheets/PG30_audit_v2_qa.jpg",
+      "file_id": "1l2TNNksCfDBGdgULYXkn4IY-v46ymx2z",
+      "file_bytes": 428332,
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "sha256": "5d7819faae1e661bd355d4d741e3af35375e63b5aaaa200ff6f7eef210c716ed"
+    }
+  },
+  "upgrades_over_v1": [
+    "Auto-resolves Phase 2 dual-version filenames (_v2.glb, _v2_qa.jpg, _qa_v2.jpg) alongside canonical v1 filenames across all 30 tasks PG01..PG30.",
+    "Added smooth-vs-flat shading normal analyzer (vertex vs face normal dihedral check <= 38 deg) to automatically flag legacy flat-shaded paper-craft meshes.",
+    "Added full glTF 2.0 node hierarchy TRS/matrix world-space transform evaluation for bottom-center pivot (0.0, min_y=0.0, 0.0) validation.",
+    "Added Stylized PBR v2.0 Quality Scorecard (0..100) inspecting BaseColor, Normal, MetallicRoughness (ORM), Occlusion, and Emissive channels plus embedded PNG/JPEG resolution <= 512px.",
+    "Added Phase 2 REFINE_PG*_v2_report.json coverage tracking and self-audit for Python QA tools."
+  ],
+  "live_validation_benchmarks": {
+    "PG20_bld_armory_siege_workshop.glb": {
+      "status": "PASS",
+      "triangles": 3440,
+      "draw_calls": 4,
+      "file_mb": 0.7798,
+      "smooth_vertex_ratio": 0.1123,
+      "shading_classification": "stylized_pbr_smooth_bevel",
+      "textures_count": 3,
+      "max_texture_px": 512,
+      "pivot_min_y": 0.0,
+      "pbr_v2_score": 100
+    },
+    "PG26_env_banner_flags_aulac_v2.glb": {
+      "status": "PASS",
+      "triangles": 1470,
+      "draw_calls": 3,
+      "file_mb": 0.5702,
+      "smooth_vertex_ratio": 0.5286,
+      "shading_classification": "stylized_pbr_smooth_bevel",
+      "textures_count": 10,
+      "max_texture_px": 512,
+      "pivot_min_y": 0.0,
+      "pbr_v2_score": 100
+    },
+    "PG29_vfx_projectiles_traps.glb": {
+      "status": "PASS",
+      "triangles": 1478,
+      "draw_calls": 3,
+      "file_mb": 0.2624,
+      "smooth_vertex_ratio": 0.6766,
+      "shading_classification": "stylized_pbr_smooth_bevel",
+      "textures_count": 8,
+      "max_texture_px": 512,
+      "pivot_min_y": 0.0,
+      "pbr_v2_score": 100
+    },
+    "json_specs_checked": [
+      "PG01 aulac_lore_balance.json (PASS, UTF-8 clean)",
+      "PG02 buildings_catalog.json (PASS, UTF-8 clean)",
+      "PG03 waves_campaign_aulac.json (PASS, UTF-8 clean)"
+    ]
+  },
+  "qa_gates": {
+    "zero_nan_inf": true,
+    "utf8_clean": true,
+    "no_placeholders": true,
+    "visual_qa_attached": true
+  }
+}

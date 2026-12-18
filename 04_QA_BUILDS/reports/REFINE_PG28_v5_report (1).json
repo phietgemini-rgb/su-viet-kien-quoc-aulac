@@ -1,0 +1,38 @@
+{
+  "report_id": "REFINE_PG28_v5_report",
+  "task_id": "REFINE_PG28_v5",
+  "base_task_id": "PG28",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg06_3d9c",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "AULAC_PG06",
+  "status": "completed",
+  "qa_verdict": "PASS",
+  "completed_at_utc": "2026-12-17T17:54:00Z",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "schema_version": "5.0.0",
+  "source_v4_file_id": "1O0ANkUFneYx-mj-PbgPgOYkt004ieTev",
+  "deliverables": {
+    "asset_json": {
+      "title": "env_sky_lighting_presets_v5.json",
+      "file_id": "1rP3fuv_UtFR3l5A8m92E40EEMuiuPLqI",
+      "url": "https://drive.google.com/file/d/1rP3fuv_UtFR3l5A8m92E40EEMuiuPLqI/view?usp=drivesdk",
+      "bytes": 61730
+    },
+    "qa_contact_sheet": {
+      "title": "PG28_lighting_v5_qa.jpg",
+      "file_id": "10S1SKskg8cDQNM_8cw8Y-pADHumdRKKP",
+      "url": "https://drive.google.com/file/d/10S1SKskg8cDQNM_8cw8Y-pADHumdRKKP/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "bytes": 386032
+    }
+  },
+  "v5_upgrades_summary": [
+    "Nâng cấp schema lên 5.0.0, giữ tương thích ngược 100% với toàn bộ khóa v1–v4.",
+    "Bổ sung v5_pbr_photometry_audit cho cả 4 thời khắc Đông Sơn (Bình minh xây thành, Trưa nắng Đông Sơn, Hoàng hôn báo động, Đêm công thành): tỷ lệ Key/Fill (1.20–2.05), kiểm chứng sai số vector mặt trời/trăng 0.00°, và đối chiếu tầm nhìn sương mù (215–340m) với 3 vòng thành Cổ Loa.",
+    "Kiểm định Cook-Torrance GGX + ACES Filmic cho toàn bộ 8 nhóm vật liệu PBR (Đất nện, Gỗ lim, Ngói âm dương, Đồng Đông Sơn, Tre & Lúa, Hào Hoàng Giang, Sơn son Âu Lạc, Giáp sắt Tần) qua cả 4 thời khắc.",
+    "Bổ sung v5_pbr_lighting_runtime_pack cho Three.js ACESFilmic + PMREMGenerator IBL bake, lịch cross-fade 12–20s và hook đồng bộ chiến đấu PG01.",
+    "0 NaN/Inf, 0 TODO placeholder, kiểm định trực quan ảnh QA 1600x1080 không chồng chữ."
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "schema_version": "5.0.0",
+  "phase": "phase_5_gold_master_v5",
+  "version": "5.0.0",
+  "task_id": "VO23",
+  "title": "16 Icon vector SVG công trình & bẫy Cổ Loa (Gold Master v5.0.0)",
+  "lane": "UI_CODE_PACKAGING",
+  "owner_email": "phiet.veo01@gmail.com",
+  "worker_id": "vo23_7f2b",
+  "schedule_name": "AULAC_VO23",
+  "lock_file_id": "1rTHWJShh8phGq67WRlEwvShAAMKs3SoB",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T17:33:00Z",
+  "deliverables": [
+    {
+      "path": "03_SOURCE_CODE/ui/ui_icons_buildings_svg.json",
+      "drive_file_id": "1RoAnhNrpHUULtGRkQnBaPdsRpf5X70gj",
+      "view_url": "https://drive.google.com/file/d/1RoAnhNrpHUULtGRkQnBaPdsRpf5X70gj/view?usp=drivesdk",
+      "mime_type": "application/json",
+      "size_bytes": 372446,
+      "sha256": "67b158203c2f6c783531efa844f33595c40fb08e118a8ca09dcb03ea24776751"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO23_icons_buildings_qa_v5.jpg",
+      "drive_file_id": "1TQwQCBaM796ng-KT5U8mAieXj8k732eE",
+      "view_url": "https://drive.google.com/file/d/1TQwQCBaM796ng-KT5U8mAieXj8k732eE/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "dimensions_px": [1600, 1080],
+      "quality": 95,
+      "size_bytes": 743959
+    },
+    {
+      "path": "04_QA_BUILDS/reports/REFINE_VO23_v5_report.json",
+      "drive_file_id": "1C1oWEiqO8gxboXN9wIAnJvlbcE1shVX1",
+      "view_url": "https://drive.google.com/file/d/1C1oWEiqO8gxboXN9wIAnJvlbcE1shVX1/view?usp=drivesdk",
+      "mime_type": "application/json",
+      "size_bytes": 2224
+    }
+  ],
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v4.0.0",
+    "auditor_drive_file_id": "1KWRcvQHvxDtKWv15YJ1-B2FnJ4pUBYk_",
+    "flags": "--tasks VO23 --strict-pbr --strict-v3 --strict-v4 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0"
+  },
+  "upgrades_over_v4": [
+    "Đồng bộ 16/16 icon với mã âm thanh thực tế đã xác minh từ audio_sfx_spec_v4.json (audio_cues_v5_verified, 0 mã chưa xác minh).",
+    "Đồng bộ dữ liệu không gian & tiến độ EHP từ buildings_catalog_v4.json (10/10 công trình lõi có v5_spatial_footprint_telemetry đơn điệu + 4/4 tường/bẫy có glb_path và required_nodes).",
+    "Bổ sung v5_gold_master_sprite_atlas_manifest (lưới 4x4 cho GPU Atlas 512px/1024px, UV chuẩn hóa, symbol_id batching 1 draw-call, SHA-256 từng SVG) cùng thuộc tính SVG data-version='5.0.0' và data-atlas-cell='rXcY'.",
+    "Bổ sung chứng nhận v5_steam_gold_master_certification (Steam Deck 1280x800, WCAG AA & colorblind shape pips, song ngữ VI/EN sạch UTF-8) và bảng kiểm định True-SVG 4x-SSAA VO23_icons_buildings_qa_v5.jpg."
+  ]
+}

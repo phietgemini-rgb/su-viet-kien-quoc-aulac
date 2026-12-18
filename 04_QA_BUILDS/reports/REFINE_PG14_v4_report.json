@@ -1,0 +1,63 @@
+{
+  "job_id": "REFINE_PG14_v4",
+  "base_task_id": "PG14",
+  "title": "Nâng cấp Stylized PBR v4.0 Masterpiece — Tháp Nỏ Liên Châu Cao Lỗ (L1-L3)",
+  "worker_id": "pg14_a8f3",
+  "account": "phiet.gemini@gmail.com",
+  "phase": "PHASE_2_STYLIZED_PBR_V4",
+  "version": 4,
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1",
+  "qa_verdict": "PASS",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_crossbow_tower_l1_l3.glb",
+      "drive_file_id": "1vQcaTesOSGNO_G2-PlILp4gfnFPPEQ-c",
+      "size_bytes": 340636,
+      "file_size_kb": 332.65,
+      "sha256": "487d64d15ec3a390f6dbc4c63f3cd3110a93906f51c1eae918803f52069a5a2d"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG14_tower_v4_qa.jpg",
+      "drive_file_id": "1gcYBC3_rs-uvJhntSBRG_b-ukttQqXmr",
+      "size_bytes": 326367,
+      "sha256": "efb710fd4ec67b48ddf0e06e56fae8f01ea296a1547605134ee2b0c9bf9b538d"
+    }
+  ],
+  "metrics": {
+    "gltf_version": 2,
+    "triangles": 2989,
+    "triangles_budget": [400, 3500],
+    "vertices": 5173,
+    "per_node_triangles": {
+      "Level_1": 629,
+      "Level_2": 658,
+      "Level_3": 1088,
+      "turret": 614
+    },
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "file_size_kb": 332.65,
+    "max_file_size_kb": 1536.0,
+    "materials": ["Mat_Aulac_CrossbowTower_PBR"],
+    "nodes": ["bld_crossbow_tower_l1_l3", "Level_1", "Level_2", "Level_3", "turret"],
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y": 0.0,
+    "l3_max_y": 7.42,
+    "nan_inf_count": 0,
+    "creased_smooth_normals_deg": 38.0,
+    "pbr_atlas_px": {
+      "albedo": 512,
+      "normal": 512,
+      "orm": 512
+    }
+  },
+  "upgrade_highlights": [
+    "Nâng cấp toàn diện từ v3.0 (2.173 tris) lên Stylized PBR v4.0 Masterpiece (2.989 tris, giữ nguyên 4/4 draw calls, 332,65 KB <= 1.536 KB, 0 NaN/Inf, full 512x512 Albedo/Normal/ORM).",
+    "Level_1 (+148 tris): Bổ sung thang gỗ lim bậc đồng tựa mặt sau (-Z) và 2 thùng tên đai đồng trên sàn canh.",
+    "Level_2 (+160 tris): Bổ sung 8 con sơn gỗ lim đỡ mái sàn tầng 2 và 4 đầu đao đồng cong vút ở góc mái ngói đất nung.",
+    "Level_3 (+404 tris): Bổ sung bậc thềm đá cổng chính (+Z), 8 con sơn gỗ lim đỡ mái tầng 1, 8 đầu đao đồng trên cả 2 tầng mái chồng diêm và 4 lò lửa đồng góc đài pháo.",
+    "Turret (+104 tris): Bổ sung tầng cánh cung đồng-sừng kép (Nỏ Thần 2 tầng lực) và đai đồng gia cường đầu nòng 5 rãnh."
+  ],
+  "finished_at_utc": "2026-12-17T16:40:50Z"
+}

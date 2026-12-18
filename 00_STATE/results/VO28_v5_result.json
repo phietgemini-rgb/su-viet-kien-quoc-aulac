@@ -1,0 +1,62 @@
+{
+  "task_id": "VO28",
+  "title": "Module Minimap chiến thuật 3 vòng thành Cổ Loa (Gold Master v5.0.0)",
+  "phase": "phase_5_gold_master",
+  "version": 5,
+  "proposed_status": "ready_for_qa",
+  "worker_id": "vo28_v5_9d4e2a",
+  "owner_account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO15",
+  "completed_at": "2026-12-17T17:57:30Z",
+  "style_contract_version": "2.0.0",
+  "audit_pack_version": "4.0.0",
+  "outputs": [
+    {
+      "path": "03_SOURCE_CODE/ui/code_minimap_tactical.js",
+      "drive_file_id": "1wu_9EuT6gMi0IdZMoFfnyOGI8ehF_87Q",
+      "view_url": "https://drive.google.com/file/d/1wu_9EuT6gMi0IdZMoFfnyOGI8ehF_87Q/view?usp=drivesdk",
+      "bytes": 132717,
+      "size_kb": 129.61,
+      "lines": 3388,
+      "sha256": "7f2068b466d11566ca54a514e1a283817d5b6e0eedce70d9622c987c88c41adf"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO28_minimap_tactical_qa.jpg",
+      "drive_file_id": "1Di5TJalAg4z0S-Obb9iAPyYzHJkq4AG1",
+      "view_url": "https://drive.google.com/file/d/1Di5TJalAg4z0S-Obb9iAPyYzHJkq4AG1/view?usp=drivesdk",
+      "bytes": 407455,
+      "size_kb": 397.91,
+      "resolution": "1600x920",
+      "format": "JPEG",
+      "sha256": "d21fd1cf6e2a25d94b962e5076746ce3548f4d559d592731afe2fb513686ac95"
+    }
+  ],
+  "metrics": {
+    "version": "5.0.0",
+    "lines": 3388,
+    "chars": 129721,
+    "node_check_used": true,
+    "has_export_or_global": true,
+    "v2_palette_hits": 17,
+    "has_v2_marker": true,
+    "unit_registry_count": 18,
+    "hotkey_gamepad_bindings": 7,
+    "replay_ring_buffer_frames": 120
+  },
+  "qa_audit": {
+    "tool": "qa_units_ui_audit_pack.py v4.0.0",
+    "flags": "--tasks VO28 --strict-pbr --strict-v3 --strict-v4 --require-all",
+    "exit_code": 0,
+    "passed": 1,
+    "warnings": 0,
+    "failed": 0,
+    "node_syntax_check": "PASS",
+    "node_runtime_self_test": "PASS"
+  },
+  "upgrades_v5": [
+    "Đồng bộ V5_GOLD_MASTER_MANIFEST & V5_UNIT_FOOTPRINTS_AND_SOCKETS cho 18 loại đơn vị (VO01..VO21) theo chuẩn PBR 512px Gold Master v5.0.0.",
+    "Bổ sung bộ dự báo điểm vỡ 3 vòng thành Cổ Loa (computeColoaBreachPrediction / getBreachPrediction) tính % độ bền Thành Ngoại/Trung/Nội, ETA vỡ thành và khuyến nghị hành động song ngữ VI/EN.",
+    "Tích hợp bộ đệm tua lại chiến thuật 60 giây (Ring Buffer 120 khung: recordReplayFrame, getReplayTimeline, clearReplayTimeline).",
+    "Chuẩn hóa 7 phím tắt PC & tay cầm Steam Deck (V5_HOTKEY_AND_GAMEPAD_BINDINGS, handleGamepadAction) và hàm tự chẩn đoán getGoldMasterDiagnostics()."
+  ]
+}

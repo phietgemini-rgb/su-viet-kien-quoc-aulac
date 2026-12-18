@@ -1,0 +1,51 @@
+{
+  "schema_version": "6.0.0",
+  "task_id": "VO29",
+  "phase": "phase_6_release_candidate_v6",
+  "release_channel": "rc-steam-1.0",
+  "target_platform": "SteamDeck_60FPS",
+  "worker_id": "vo29_a3c7",
+  "account": "phiet.veo01@gmail.com",
+  "generated_at_utc": "2026-12-17T19:03:30Z",
+  "deliverable": {
+    "path": "03_SOURCE_CODE/ui/code_campaign_codex.js",
+    "drive_file_id": "1FlngfiIYMfLQ6Vl5a-jXFFt2n0yDECXh",
+    "view_url": "https://drive.google.com/file/d/1FlngfiIYMfLQ6Vl5a-jXFFt2n0yDECXh/view?usp=drivesdk",
+    "size_bytes": 281996,
+    "lines": 5577,
+    "baseline_v5_size_bytes": 269970,
+    "delta_bytes": 12026,
+    "sha256": "ea4f157bcdf0d3d999eec3ee51079212bfdce256bce114cdef7745bb543011b4"
+  },
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/VO29_campaign_codex_qa_v6.jpg",
+    "drive_file_id": "1dJ-n6aXsA2rfAEPt-T03ENagbXK2IIQB",
+    "view_url": "https://drive.google.com/file/d/1dJ-n6aXsA2rfAEPt-T03ENagbXK2IIQB/view?usp=drivesdk",
+    "resolution": "1600x1080",
+    "format": "JPEG Q95",
+    "size_bytes": 421202,
+    "sha256": "5dbcb093bbc837690e423256fa5feff03d21701b3ed022a575ca1d34d1cb7945"
+  },
+  "v6_rc_features": {
+    "release_signature_algorithm": "FNV-1a-32",
+    "release_signature": "cc272093",
+    "steam_hud_accessibility_presets": ["steam_deck_verified", "desktop_standard", "tournament_4k"],
+    "pre_init_event_queue": "3/3 flushed",
+    "adaptive_60fps_watchdog": {
+      "frame_budget_ms": 1.6,
+      "sample_p95_ms": 1.2,
+      "recommended_tier": "ULTRA"
+    },
+    "cloud_payload_bytes": 1645,
+    "cloud_payload_max_bytes": 4096,
+    "cloud_utilization_pct": 40.2,
+    "rc_self_check": "8/8 PASS (zero side effects)"
+  },
+  "automated_checks": {
+    "vo30_v6_strict_audit": "qa_units_ui_audit_pack.py v6.0.0 --tasks VO29 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0",
+    "node_syntax_check": "PASS",
+    "node_v6_rc_suite": "ALL_PASS (8/8 RC Self-Check, 0 NaN/Inf)",
+    "utf8_replacement_chars": 0
+  },
+  "overall_status": "PASS"
+}

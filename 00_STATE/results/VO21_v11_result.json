@@ -1,0 +1,65 @@
+{
+  "task_id": "VO21",
+  "refinement_version": "v11",
+  "schema_version": "11.0.0",
+  "phase": "phase_11_post_launch_v11",
+  "release_candidate": "rc-steam-1.1-v11",
+  "release_tier": "post-launch-v11",
+  "worker_id": "vo21_v11_4d9e",
+  "account": "phiet.veo01@gmail.com",
+  "submitted_at_utc": "2026-12-18T00:38:00Z",
+  "proposed_status": "ready_for_qa",
+  "lock_file_id": "1tBVUPntEaJe74HDRlSdzR9IeQ07679H-",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_sapper_torch.glb",
+      "drive_file_id": "1B80V_X-EZW0vlJT_DBFlSt80UEV3KkJi",
+      "view_url": "https://drive.google.com/file/d/1B80V_X-EZW0vlJT_DBFlSt80UEV3KkJi/view?usp=drivesdk",
+      "size_bytes": 535964,
+      "size_kb": 523.4,
+      "sha256": "c62ba1459b891aab4e5263eba9a63bcf3626c2d8df7f74926f7140a88e70c10f"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO21_qin_sapper_qa.jpg",
+      "drive_file_id": "1FX88rz66WGZHnzE6iQI6ZJOUBhrMAp1q",
+      "view_url": "https://drive.google.com/file/d/1FX88rz66WGZHnzE6iQI6ZJOUBhrMAp1q/view?usp=drivesdk",
+      "size_bytes": 325006,
+      "size_kb": 317.39,
+      "sha256": "72faf9686cee969e2a6c8cbdb363f596dd1bff92e645ec1e8dab4f1e52edf5af"
+    }
+  ],
+  "metrics": {
+    "triangles": 1139,
+    "triangle_budget": "250..1200",
+    "vertices": 1715,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "size_kb": 523.4,
+    "size_budget_kb": 600,
+    "bounds_min": [-0.4416, 0.0, -0.3679],
+    "bounds_max": [0.4515, 2.2649, 0.7947],
+    "max_nrm_unit_err": 1e-07,
+    "max_tan_dot_n": 1e-07,
+    "embedded_pbr_maps": 10,
+    "pbr_breakdown": "4x 512x512 HD (3 Albedo JPEG Q92 + 1 Emissive PNG) + 6x 256x256 PNG (Normal + ORM)",
+    "socket_count": 18,
+    "scene_nodes_total": 22,
+    "new_sockets_v11": [
+      "Socket_PhotoMode_Focus",
+      "Socket_Replay_Trail_Root"
+    ],
+    "deterministic_seed": 20261221
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v11.0.0",
+    "auditor_drive_id": "1iLtiFz1Hh3_A-Xv55saF3gLQw91Bb7xZ",
+    "flags": "--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --require-all",
+    "status": "PASS",
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2..v11: 1/1"
+  },
+  "upgrades_from_v10": [
+    "Expanded Socket_* anchors from 16 -> 18 (22 scene nodes): added Socket_PhotoMode_Focus and Socket_Replay_Trail_Root.",
+    "Applied Phase 11 Post-Launch Ultrawide HDR / Photo Mode PBR grading (UnsharpMask 130% + Cavity-AO + metallic edge-wear + warm torchlight rim-bounce + 1.10x S-curve; emissiveFactor [1.0, 0.46, 0.09]).",
+    "Embedded 3-tier Post-Launch v11.0.0 metadata (gltf.asset.extras + gltf.extras + root extras) with photo_mode_ready, replay_scrub_ready, ultrawide_hdr_ready, and full v2..v10 backward compatibility."
+  ]
+}

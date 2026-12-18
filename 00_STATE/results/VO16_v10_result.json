@@ -1,0 +1,102 @@
+{
+  "schema_version": "10.0.0",
+  "phase": "phase_10_day_one_master_v10",
+  "release_candidate": "day-one-master-v10",
+  "release_tier": "rc-steam-1.0-v10",
+  "target_profile": "SteamDeck_OLED_60FPS",
+  "target_platforms": ["SteamDeck_OLED_60FPS", "Desktop_4K_Ready"],
+  "task_id": "VO16",
+  "refine_task_id": "REFINE_VO16_v10",
+  "title": "Mô hình 3D Kỵ binh giáp sắt quân địch (enemy_qin_cavalry.glb) — Pha 10 Day-One Master v10.0.0",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo16_v10_c5e2",
+  "schedule_name": "AULAC_VO16",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T22:50:30Z",
+  "completed_at_vn": "2026-12-18T05:50:30+07:00",
+  "lock_file": {
+    "title": "REFINE_VO16_v10.lock.json",
+    "drive_file_id": "1ujyPKUwpfYW4TiGwjJprhS2vg2JOCPjr",
+    "url": "https://drive.google.com/file/d/1ujyPKUwpfYW4TiGwjJprhS2vg2JOCPjr/view?usp=drivesdk"
+  },
+  "previous_version_glb_id": "1UdEm7ToOrn-QLj5QSldTdxPZLncEpj3H",
+  "deliverables": [
+    {
+      "name": "enemy_qin_cavalry.glb",
+      "folder": "02_ASSETS_3D/units_enemy",
+      "folder_id": "1jX0SnJSgQJTvTMYsOemsngJ6Leov96jj",
+      "drive_file_id": "1nHRD8dse6Et-EdmVXXcUSgu4DxiCbhRD",
+      "url": "https://drive.google.com/file/d/1nHRD8dse6Et-EdmVXXcUSgu4DxiCbhRD/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 514596,
+      "size_kb": 502.54,
+      "sha256": "7580f59254331564a36d07f0ff23cce40266087a37a8d5bf4bdf4a36aeb6af75"
+    },
+    {
+      "name": "VO16_qin_cav_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1ZzGzg05jvjF38i9a-7UNA0GKYKnpkNIn",
+      "url": "https://drive.google.com/file/d/1ZzGzg05jvjF38i9a-7UNA0GKYKnpkNIn/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1210",
+      "format": "JPEG Q95",
+      "size_bytes": 384713,
+      "size_kb": 375.7,
+      "sha256": "9326a2fcab0f84ed10348136402e00554dbd15a0e09f2574b0f52032c4f3d177"
+    }
+  ],
+  "technical_metrics": {
+    "triangles": 1031,
+    "triangle_budget": 1200,
+    "indexed_vertices": 1917,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "crease_angle_deg": 36.0,
+    "tangent_vec4_orthonormal": true,
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0,
+    "embedded_textures_total": 10,
+    "texture_tier": "v10_day_one_master_hd_4x512_6x256",
+    "emissive_factor": [0.31, 0.18, 0.1],
+    "scene_nodes_total": 20,
+    "socket_nodes_count": 16,
+    "sockets": [
+      "Socket_Lance_Tip",
+      "Socket_Lance_Impact",
+      "Socket_Rider_Helm",
+      "Socket_Rider_Chest",
+      "Socket_Rider_Hand_R",
+      "Socket_Horse_Head",
+      "Socket_Horse_Hoof_Dust",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground",
+      "Socket_Horse_ChestImpact",
+      "Socket_Formation_WedgeAnchor",
+      "Socket_Horse_TailTrail",
+      "Socket_Banner_Mount",
+      "Socket_Horse_RearHoof_L",
+      "Socket_Horse_RearHoof_R"
+    ],
+    "steam_deck_oled_60fps_ready": true,
+    "desktop_4k_ready": true,
+    "launch_polish_v9_ready": true,
+    "day_one_master_v10_ready": true,
+    "rig_profile": "VO12_Mounted_Qin_Cavalry_v10_DayOneMaster"
+  },
+  "qa_audit": {
+    "auditor": "qa_units_ui_audit_pack.py v9.0.0",
+    "auditor_drive_file_id": "1YFu_nE4Ml1hXpH7RC7zDu2NUDr3N63S9",
+    "flags": "--tasks VO16 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "[VO30 QA] Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1 | v7: 1/1 | v8: 1/1 | v9: 1/1",
+    "visual_qa_verified": true
+  },
+  "v10_upgrades": [
+    "Mở rộng hệ điểm neo Socket_* từ 14 lên 16 socket (20 scene nodes): bổ sung Socket_Horse_RearHoof_L [0.16, 0.04, -0.76] và Socket_Horse_RearHoof_R [-0.16, 0.04, -0.76] cho VFX dấu vó/bụi đất và đồng bộ âm thanh phi nước đại",
+    "Tinh chỉnh emissiveFactor lưỡi kích kỵ lên [0.31, 0.18, 0.10] tối ưu độ tương phản vi mô trên SteamDeck OLED 60FPS và Desktop 4K",
+    "Nhúng metadata 3 tầng (gltf.asset.extras + gltf.extras + nodes[0].extras) chuẩn schema_version 10.0.0 / phase_10_day_one_master_v10 / rc-steam-1.0-v10 tương thích ngược toàn phần v2..v9",
+    "Cập nhật bảng kiểm định đa góc VO16_qin_cav_qa.jpg (1600x1210 JPEG Q95) chuẩn Pha 10 Day-One Master v10.0.0 với thanh trạng thái 2 dòng sạch sẽ"
+  ]
+}

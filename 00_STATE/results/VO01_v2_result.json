@@ -1,0 +1,73 @@
+{
+  "task_id": "REFINE_VO01_v2",
+  "base_task_id": "VO01",
+  "title": "Nâng cấp Pha 2 Stylized PBR v2.0.0 — Mô hình 3D Tướng An Dương Vương (Hero)",
+  "lane": "ASSET_UNIT_AULAC",
+  "worker_id": "vo01_v2_8b3d",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO01",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "completed_at_utc": "2026-12-17T14:17:25Z",
+  "finished_at_utc": "2026-12-17T14:17:25Z",
+  "lock_file_id": "1q02SpmfgeJ1ZNIUbUAYHIaChzeJ4ZTMK",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_hero_an_duong_vuong.glb",
+      "file_name": "char_hero_an_duong_vuong.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1BfIw-7BfWw34ZEX6WscBgLGHmoklwacN",
+      "view_url": "https://drive.google.com/file/d/1BfIw-7BfWw34ZEX6WscBgLGHmoklwacN/view?usp=drivesdk",
+      "bytes": 456200,
+      "size_kb": 445.51,
+      "sha256": "c4be472ab3151d504af9df57ffedbd6fe85d5641c27ce2ccd123207c4a6552d0"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO01_adv_qa.jpg",
+      "file_name": "VO01_adv_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1Mik28uVrAc1DxEL7LGbuI_ZcD-OXVCrC",
+      "view_url": "https://drive.google.com/file/d/1Mik28uVrAc1DxEL7LGbuI_ZcD-OXVCrC/view?usp=drivesdk",
+      "bytes": 329599,
+      "size_kb": 321.87,
+      "sha256": "134952ab93d29e109568bcfe88dae9bf9c7f5fe5479305b65989f3a9b671216a"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_magic_valid": true,
+    "gltf_version": 2,
+    "coordinate_system": "+Y_up_+Z_forward_1unit_1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.4708, 0.0, -0.5398],
+    "bounds_max": [0.4821, 2.185, 0.9591],
+    "triangles": 1186,
+    "vertices": 3558,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "smooth_crease_angle_deg": 38,
+    "pbr_materials": [
+      "Mat_PBR_DongSon_ScaleArmor_Skin",
+      "Mat_PBR_AuLac_Royal_Brocade",
+      "Mat_PBR_NoThan_KimQuy_GoldWood"
+    ],
+    "embedded_pbr_textures_count": 9,
+    "texture_spec": "9x 192x192 PNG (Albedo, Normal, ORM x 3 Dual-Zone UV Atlas materials)",
+    "scene_nodes": [
+      "Body_ScaleArmor_Helmet",
+      "Cape_AuLac_Crimson",
+      "Weapon_NoThan_KimQuy",
+      "Hero_AnDuongVuong"
+    ],
+    "vo30_strict_pbr_audit": "PASS 2/2 | WARN 0 | FAIL 0 | GLB PBR v2: 1/1",
+    "qa_contact_sheet": {
+      "format": "JPEG",
+      "quality": 95,
+      "resolution": "1600x1080",
+      "views": 6,
+      "ssaa": "2x",
+      "inline_chat_attached": true
+    }
+  },
+  "notes": "Nâng cấp hoàn tất VO01 (Tướng An Dương Vương) sang chuẩn Stylized PBR Painterly Realism v2.0.0: khối hữu cơ giáp ngực, chiến y và vòm mũ trụ chia 10 cạnh bo mượt (góc nếp <= 38 độ), áo choàng gấm đỏ lượn sóng mềm viền kim tuyến vàng, nhúng 9 bản đồ PBR 192x192 PNG tách vùng Dual-Zone UV (giáp vảy đồng Đông Sơn chạm nổi tách biệt khỏi da mặt và chiến y; vuốt rùa vàng Kim Quy tách khỏi thân nỏ gỗ lim), 1186 tris, 3 draw calls, 445.51 KB, giữ nguyên cấu trúc 4 node tương thích VO12 rig pack, vượt qua 100% kiểm định VO30 (--strict-pbr)."
+}

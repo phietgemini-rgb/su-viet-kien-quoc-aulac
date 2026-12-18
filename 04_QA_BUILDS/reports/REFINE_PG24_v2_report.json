@@ -1,0 +1,66 @@
+{
+  "job_id": "REFINE_PG24_v2",
+  "task_id": "PG24",
+  "worker_id": "pg24_9c4e",
+  "account": "phiet.gemini@gmail.com",
+  "phase": "phase2_stylized_pbr_v2",
+  "status": "completed_qa_pass",
+  "art_style_version": "2.0_stylized_pbr_painterly_realism",
+  "contract_reference": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "finished_at_utc": "2026-12-17T14:31:30Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/environment/env_wooden_boats_civil.glb",
+      "drive_file_id": "1l7WX2z6nY5ekcRBrbOmqCupnHrcvt7MM",
+      "size_bytes": 637844,
+      "sha256": "2bef058424af810eff20221494a086cbb1ca82f0a2e0f9dfe1ad3e4b8eaac14e"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG24_boats_qa.jpg",
+      "drive_file_id": "1jirjeSlFXf2Yg3S0bICGPEtA0mdfkP2_",
+      "size_bytes": 588519,
+      "sha256": "86abd1900ce1a93af14ff129cb2bba562d47f1c99916f19616be3e742c5122e2"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "magic_header_valid": true,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meter (1 unit = 1m)",
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "nodes": [
+      "Env_Wooden_Boats_Civil_Root",
+      "Boat_Fishing_Nan",
+      "Raft_Supply_Bamboo"
+    ],
+    "triangles_total": 1432,
+    "triangles_budget_max": 1500,
+    "triangles_breakdown": {
+      "Boat_Fishing_Nan": 658,
+      "Raft_Supply_Bamboo": 774
+    },
+    "vertices_total": 2033,
+    "draw_calls": 2,
+    "draw_calls_budget_max": 3,
+    "size_kb": 622.89,
+    "size_budget_kb_max": 1024.0,
+    "bbox_min_m": [-2.5681, 0.0, -2.3428],
+    "bbox_max_m": [2.96, 2.575, 2.3428],
+    "nan_inf_count": 0,
+    "smooth_normals_crease_deg": 38.0,
+    "pbr_textures_512": {
+      "albedo": "PNG 512x512 (3x3 9-tile Painterly Stylized PBR atlas, 106711 bytes)",
+      "normal": "PNG 512x512 lossless tangent-space normal map (361358 bytes)",
+      "orm": "PNG 512x512 packed AO/Roughness/Metallic (87758 bytes)",
+      "emissive": "PNG 512x512 warm oil lantern glow for Battle Dusk (5195 bytes)"
+    },
+    "qa_contact_sheet": "1600x1080 JPEG Q95 (Hero 3/4 Day, Battle Dusk Emissive Night, RTS Top-Down, Close-Up + PBR Atlas swatches)"
+  },
+  "upgrades_over_v1": [
+    "Cân bằng lại mật độ đa giác giữa Boat_Fishing_Nan (396 -> 658 tris) và Raft_Supply_Bamboo (1014 -> 774 tris), tổng 1432 tris (<= 1500 tris) với độ mượt cao hơn ở vỏ thuyền nan 2 mặt, mui lá cọ vòm có khung tre, 2 mái chèo và giỏ cá bạc.",
+    "Bổ sung hoàn chỉnh kênh Emissive 512x512 (emissiveTexture) cho đèn dầu đất nung treo mũi thuyền nan và đèn cột cờ bè tre nhằm đáp ứng chiếu sáng Battle Dusk trong ASSET_STYLE_CONTRACT.json v2.0.",
+    "Nâng cấp PBR Atlas 512x512 lên lưới 3x3 (9 vật liệu painterly: nan tre trét nhựa, lá cọ xếp lớp, gỗ lim vân nổi, ống tre già có đốt, bao lúa + chum gốm Đông Sơn, đồng thau xanh rêu verdigris, cờ sơn mài đỏ-vàng mặt trời Đông Sơn, dây mây/vảy cá, đèn lồng cam ấm).",
+    "Giảm dung lượng GLB từ 826.8 KB xuống 622.9 KB (-24.7%) dù bổ sung đủ 4 bản đồ PBR (Albedo/Normal/ORM/Emissive), giữ nguyên 2 draw calls, pivot (0,0,0) và 0 NaN/Inf."
+  ]
+}

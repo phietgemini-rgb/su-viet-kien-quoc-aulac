@@ -1,0 +1,53 @@
+{
+  "job_id": "REFINE_PG28_v9",
+  "task_id": "PG28",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg05_7c2f",
+  "schedule_name": "AULAC_PG05",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASS",
+  "schema_version": "9.0.0",
+  "supersedes_version": "8.0.0",
+  "completed_at_utc": "2026-12-17T21:49:10Z",
+  "deliverables": {
+    "asset_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "drive_file_id": "1IfHi-sucoomZamPNaxXqh1RVZaA4clUc",
+      "view_url": "https://drive.google.com/file/d/1IfHi-sucoomZamPNaxXqh1RVZaA4clUc/view?usp=drivesdk",
+      "bytes": 100296,
+      "sha256": "0e20eeed370895dcd7fd66d9e1ac0d7022eb915ae3c7bcead87199fcaaec1048"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_lighting_v9_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "11F-eDbaEqX_Es-ZhP67Jh9-Et36gFPCq",
+      "view_url": "https://drive.google.com/file/d/11F-eDbaEqX_Es-ZhP67Jh9-Et36gFPCq/view?usp=drivesdk",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95",
+      "bytes": 543129,
+      "visually_inspected": true
+    },
+    "lock_file_id": "1Jcyky14Vi8gmjGCKQ1Q4yvYd3ozDQ7_3"
+  },
+  "v9_upgrades": [
+    "volumetric_godrays_and_smoke_v9: Henyey-Greenstein single-scattering (g in [0.62, 0.78]) with half-res bilateral upsample, temporal reprojection alpha=0.90, and hard GPU raymarch cap <= 0.85 ms across all 4 presets.",
+    "pbr_shadow_cascades_csm_v9: 4-cascade PSSM logarithmic-linear splits [6, 26, 68, 145 m] (lambda=0.68, 12% blend) with world-space texel snapping (zero shimmer), PCSS contact-hardening penumbra, and Co Loa rammed-earth/thatch/bronze bias calibration.",
+    "planar_river_reflection_and_shore_foam_v9: Half-res oblique-clipped planar + PMREM sky reflection hybrid for Hoang Giang & Co Loa moat coupled with PG09/PG02/PG19, animated shore foam, and strict Schlick Fresnel energy conservation <= 0.96.",
+    "threejs_uniform_bindings_v9: AuLacLightingV9UBO extending v8 (24 uniforms / 352 B) to 28 uniforms / 416 B (26 vec4 slots, 16-byte std140-aligned) for Three.js r165+ WebGL2/WebGPU TSL."
+  ],
+  "qa_audit": {
+    "backward_compatibility_v1_to_v8": "100% preserved",
+    "nan_inf_count": 0,
+    "todo_placeholder_count": 0,
+    "ubo_uniforms": 28,
+    "ubo_bytes": 416,
+    "presets_passed": "4/4",
+    "presets_detail": {
+      "dawn_build": {"volumetricCostMs": 0.68, "hgForwardScatterPeak": 2.0483, "csmCascade0TexelWorldM": 0.072, "waterEnergySum": 0.93, "passes_v9_gate": true},
+      "noon_sun": {"volumetricCostMs": 0.62, "hgForwardScatterPeak": 1.1427, "csmCascade0TexelWorldM": 0.068, "waterEnergySum": 0.94, "passes_v9_gate": true},
+      "dusk_alert": {"volumetricCostMs": 0.71, "hgForwardScatterPeak": 2.9266, "csmCascade0TexelWorldM": 0.075, "waterEnergySum": 0.94, "passes_v9_gate": true},
+      "night_siege": {"volumetricCostMs": 0.76, "hgForwardScatterPeak": 0.8928, "csmCascade0TexelWorldM": 0.070, "waterEnergySum": 0.92, "passes_v9_gate": true}
+    }
+  }
+}

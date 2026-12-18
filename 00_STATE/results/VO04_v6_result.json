@@ -1,0 +1,88 @@
+{
+  "schema_version": "6.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO04",
+  "lock_id": "REFINE_VO04_v6",
+  "phase": "phase_6_release_candidate_v6",
+  "version": "6.0.0",
+  "worker_id": "vo04loop_v6_6e3b",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO04",
+  "completed_at_utc": "2026-12-17T18:29:35Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Xạ thủ nỏ liên châu Âu Lạc (unit_aulac_crossbowman.glb) — Release Candidate v6.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "lock_file_id": "1Mcj_VQ70KrY9hvzilbxgxHKg2bTtH4_J",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_crossbowman.glb",
+      "drive_file_id": "1tzEcYl7Ef8I5pFu50JUQYy2rhuV1suZ7",
+      "view_url": "https://drive.google.com/file/d/1tzEcYl7Ef8I5pFu50JUQYy2rhuV1suZ7/view?usp=drivesdk",
+      "bytes": 413644,
+      "size_kb": 403.95,
+      "sha256": "79044028a7e4f1547fb7e0d6eff6968ec8c3e732fff185ba54c7bbfe6e2f0751"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO04_crossbow_qa.jpg",
+      "drive_file_id": "12oTcm576x1KB4LfK-htYWfOwzHWPf6bp",
+      "view_url": "https://drive.google.com/file/d/12oTcm576x1KB4LfK-htYWfOwzHWPf6bp/view?usp=drivesdk",
+      "bytes": 249900,
+      "size_kb": 244.04,
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "sha256": "cf836caa14a73c09a1b7ab593b9ff37ebe243a08900da011aa6478440ceae91d"
+    }
+  ],
+  "metrics": {
+    "triangles": 1138,
+    "vertices_indexed": 2094,
+    "vertices_unindexed": 3414,
+    "vertex_reduction_pct": 38.7,
+    "draw_calls": 3,
+    "glb_size_kb": 403.95,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "max_normal_unit_error": 1e-07,
+    "max_tangent_dot_normal": 1e-07,
+    "texture_tier": "v5_gold_hd",
+    "pbr_textures": "4x 512x512 HD (3 Albedo JPEG Q91 + 1 Dong Son Bronze Emissive PNG MEDIANCUT L9) + 6x 256x256 PNG MEDIANCUT L9 (3 Normal + 3 ORM)",
+    "packed_textures_total": 10,
+    "occlusion_texture_wired_materials": 3,
+    "emissive_materials": 1,
+    "emissive_factor": [0.24, 0.17, 0.04],
+    "node_count": 14,
+    "socket_count": 10,
+    "socket_nodes": [
+      "Socket_Crossbow_Muzzle_VFX",
+      "Socket_Crossbow_Magazine",
+      "Socket_Crossbow_Trigger",
+      "Socket_Quiver_Reload_VFX",
+      "Socket_Hand_L_Grip",
+      "Socket_Hand_R_Grip",
+      "Socket_Head_Crest",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ],
+    "dual_gltf_asset_extras": true,
+    "steam_deck_60fps_ready": true,
+    "bounds_min": [-0.493, 0.0, -0.6026],
+    "bounds_max": [0.493, 1.793, 0.6026],
+    "dims_m": [0.986, 1.793, 1.205],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v5.0.0 (1C5BVud-cjINEtglxYhMsoNY6kiSpjKv8)",
+    "command": "--tasks VO04 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --require-all --no-write",
+    "self_test": "PASS 28/28",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1",
+    "visual_inspection": "PASS — 4 góc nhìn trực giao/phối cảnh sắc nét (nỏ liên châu gỗ-đồng, ống tên đồng Đông Sơn sau lưng, trang phục xạ thủ nhẹ viền đỏ-vàng Âu Lạc), tiêu đề v6.0.0 Release Candidate và thanh QA rõ ràng, không chồng chữ."
+  },
+  "v6_release_candidate_upgrades": [
+    "Tối ưu hóa dung lượng GLB xuống 403,95 KB (giảm 97,92 KB / 19,5% so với bản v5.0.0 501,87 KB) nhờ lượng tử hóa thích nghi MEDIANCUT + nén PNG cấp 9 cho 6 bản đồ Normal/ORM 256px và bản đồ Emissive 512px, vẫn giữ nguyên 4 bản đồ HD 512x512px (texture_tier = v5_gold_hd).",
+    "Nâng cấp cặp metadata kép asset.extras + gltf.extras lên chuẩn Release Candidate v6.0.0 (SteamDeck_60FPS, release_tier = steam_1_0_rc, liên kết đồng bộ VO12/VO21/VO22/VO24/VO25/VO26/VO27/VO28/VO29/VO30 v5) cùng đầy đủ 10 điểm neo Socket_*.",
+    "Kiểm định chặt bằng bộ kiểm định VO30 v5.0.0 (--strict-pbr --strict-v3 --strict-v4 --strict-v5 --require-all): đạt PASS 2/2, 0 WARN, 0 FAIL, GLB PBR v2/v3/v4/v5 đều đạt 1/1."
+  ]
+}

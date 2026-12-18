@@ -1,0 +1,64 @@
+{
+  "job_id": "REFINE_PG24_v7",
+  "task_id": "PG24",
+  "task_name": "Mô hình 3D Thuyền nan & bè tre dân sự (Đội 3 thuyền sông Hoàng Giang)",
+  "worker_id": "pg24_f9a1",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "Chạy tự động AULAC PG24",
+  "version": "v7",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "completed",
+  "qa_verdict": "PASS",
+  "completed_at_utc": "2026-12-17T19:25:45Z",
+  "deliverables": {
+    "glb_file": {
+      "path": "02_ASSETS_3D/environment/env_wooden_boats_civil.glb",
+      "drive_file_id": "1TKMCxsiaH86L8EKzrGAHKeNUb0D96HCf",
+      "view_url": "https://drive.google.com/file/d/1TKMCxsiaH86L8EKzrGAHKeNUb0D96HCf/view?usp=drivesdk",
+      "size_bytes": 658992,
+      "size_kb": 643.55,
+      "sha256": "05e8e6daba3c8f4a17723b6bf638711f01601d45ca0d91e12fa307db623ac3f6"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG24_boats_qa_v7.jpg",
+      "drive_file_id": "1jNlJsO0NR0YZSUHCNIbDRip1FbksNvbO",
+      "view_url": "https://drive.google.com/file/d/1jNlJsO0NR0YZSUHCNIbDRip1FbksNvbO/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 531337,
+      "sha256": "0609e157d08214c3ee576771bc89fa807d786b731d341467190f7ac0d1e13765"
+    }
+  },
+  "metrics": {
+    "triangles_total": 1492,
+    "triangles_budget": "400..1500",
+    "vertices_total": 2240,
+    "draw_calls": 3,
+    "draw_calls_budget": 3,
+    "nodes": ["Boat_Sampan_Fishing", "Raft_Bamboo_Grain", "Boat_Cargo_Skiff"],
+    "per_node": {
+      "Boat_Sampan_Fishing": {"tris": 508, "verts": 709, "min_y": 0.0},
+      "Raft_Bamboo_Grain": {"tris": 614, "verts": 982, "min_y": 0.0},
+      "Boat_Cargo_Skiff": {"tris": 370, "verts": 549, "min_y": 0.0}
+    },
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "crease_angle_deg": 38.0,
+    "tangents": "VEC4",
+    "nan_inf_count": 0,
+    "embedded_pbr_atlas": {
+      "resolution": "512x512",
+      "maps": {
+        "albedo_bytes": 106711,
+        "normal_bytes": 361358,
+        "orm_bytes": 64786,
+        "emissive_bytes": 5195
+      }
+    }
+  },
+  "v7_upgrades_summary": [
+    "Hoàn thiện đội 3 thuyền dân sự sông Hoàng Giang (Boat_Sampan_Fishing + Raft_Bamboo_Grain + Boat_Cargo_Skiff) với 1.492/1.500 tam giác và 3/3 draw calls.",
+    "Bổ sung VEC4 TANGENT chuẩn trực giao Gram-Schmidt cho toàn bộ 3 node kết hợp pháp tuyến mượt crease <= 38 độ và 4 bản đồ PBR 512x512 nhúng (Normal 24-bit lossless).",
+    "Trang bị đồng bộ 3 đèn dầu gốm Đông Sơn phát sáng Emissive trên cả 3 thuyền (mũi thuyền nan, cột cờ bè tre, lái thuyền hàng) kiểm chứng sắc nét qua 4 góc ngày/đêm/RTS."
+  ]
+}

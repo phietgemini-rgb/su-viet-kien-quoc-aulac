@@ -1,0 +1,65 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO05",
+  "phase": "phase_3_masterwork_pbr_v3",
+  "worker_id": "vo05loop_v3_9a4f",
+  "schedule_name": "AULAC_VO05",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_AULAC",
+  "title": "Mô hình 3D Chiến binh rìu chiến Đông Sơn (Masterwork Stylized PBR v3.0.0)",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "finished_at_utc": "2026-12-17T15:56:30Z",
+  "deliverables": [
+    "02_ASSETS_3D/units_aulac/unit_aulac_axeman.glb",
+    "04_QA_BUILDS/contact_sheets/VO05_axeman_qa.jpg"
+  ],
+  "deliverables_detail": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_axeman.glb",
+      "drive_file_id": "1s9gK3u9Ywr4y2ZbhQFY42F9-myyQ4b2K",
+      "folder_id": "1tiyMentcd49U6m2YU4VRQObw3YAZoKjx",
+      "mime_type": "model/gltf-binary",
+      "bytes": 197992,
+      "size_kb": 193.35,
+      "sha256": "80790fcca547d46adf5664ae5e2b2cac51e3f88ea8aa1209a53542334d0cb806",
+      "view_url": "https://drive.google.com/file/d/1s9gK3u9Ywr4y2ZbhQFY42F9-myyQ4b2K/view?usp=drivesdk"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO05_axeman_qa.jpg",
+      "drive_file_id": "1LpsdLbMsViK7yA59_NCJJw_jOj72U6Jq",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "dimensions_px": [1600, 1080],
+      "jpeg_quality": 95,
+      "bytes": 387244,
+      "sha256": "440e8b73205b6c2cd4c029cfdea11d0930ede87053bedb1cc82591522fa089c0",
+      "view_url": "https://drive.google.com/file/d/1LpsdLbMsViK7yA59_NCJJw_jOj72U6Jq/view?usp=drivesdk"
+    }
+  ],
+  "qa_checks": {
+    "audit_pack_v3_strict_cmd": "qa_units_ui_audit_pack.py --tasks VO05 --strict-pbr --strict-v3",
+    "audit_pack_v3_result": "PASS: 2 | WARN: 0 | FAIL: 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "triangles": 1168,
+    "vertices_welded": 1822,
+    "vertex_reduction_pct": 48.0,
+    "draw_calls": 3,
+    "embedded_textures": 9,
+    "texture_resolution_px": "256x256 (v3_hd)",
+    "pbr_channels": "Albedo 3/3 + Normal 3/3 + ORM 3/3 + Occlusion(AO) 3/3 + TANGENT VEC4",
+    "socket_nodes": [
+      "Socket_Axe_Cleaver_Hit",
+      "Socket_Chest_Armor_Buff",
+      "Socket_Ground_Step",
+      "Socket_Unit_HUD"
+    ],
+    "has_tactical_extras": true,
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "qa_contact_sheet_visually_inspected": true
+  },
+  "notes": "Lượt lịch hằng giờ AULAC_VO05 đã nâng cấp hoàn chỉnh VO05 (unit_aulac_axeman.glb) lên chuẩn Masterwork Stylized PBR v3.0.0: 197,992 bytes (193.35 KB), 1,168 tris, hàn đỉnh giảm 48.0% (3,504 -> 1,822 đỉnh), 3 draw calls, 9 bản đồ PBR HD 256x256 (Albedo/Normal/ORM + kênh AO occlusionTexture 3/3), TANGENT VEC4 chuẩn trực, 4 điểm neo Socket_* kèm extras chiến thuật đồng bộ VO22, PASS 100% qa_units_ui_audit_pack.py --strict-pbr --strict-v3 (0 WARN, 0 FAIL) và ảnh QA 6 góc JPEG Q95 1600x1080."
+}

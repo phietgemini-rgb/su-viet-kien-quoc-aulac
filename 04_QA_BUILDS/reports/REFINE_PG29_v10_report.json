@@ -1,0 +1,90 @@
+{
+  "job_id": "REFINE_PG29_v10",
+  "task_id": "PG29",
+  "asset_title": "Mô hình 3D Mũi tên đồng 3 cạnh, loạt Nỏ Thần & sóng nước (v10.0)",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg29_c58b",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-17T23:00:05Z",
+  "status": "PASS",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "artifacts": {
+    "glb_filename": "vfx_projectiles_traps_v10.glb",
+    "glb_drive_id": "1rtme1GpN8KvIoxaBcz3pj_4xgmxbBoYZ",
+    "glb_url": "https://drive.google.com/file/d/1rtme1GpN8KvIoxaBcz3pj_4xgmxbBoYZ/view?usp=drivesdk",
+    "glb_size_bytes": 302304,
+    "glb_size_kb": 295.22,
+    "glb_size_mb": 0.2883,
+    "glb_sha256": "84f9d7484d3c1c7474b132cbf97314253cfbcf6f9f49891bf34a89c7dc5861c5",
+    "qa_filename": "PG29_vfx_v10_qa.jpg",
+    "qa_drive_id": "1PAv-7z7sW4_4tCtXqStVHtLXE1eIDPU6",
+    "qa_url": "https://drive.google.com/file/d/1PAv-7z7sW4_4tCtXqStVHtLXE1eIDPU6/view?usp=drivesdk",
+    "qa_resolution": "1600x1040",
+    "qa_size_bytes": 534834
+  },
+  "geometry_qa": {
+    "total_triangles": 1500,
+    "budget_triangles": "150-1500",
+    "total_vertices": 1771,
+    "draw_calls": 3,
+    "budget_draw_calls": 3,
+    "required_nodes": [
+      {
+        "name": "Bolt_Bronze_3Wing",
+        "triangles": 288,
+        "vertices": 378,
+        "material": "Mat_CoLoa_Bronze_DivineVFX_v10"
+      },
+      {
+        "name": "Volley_Divine_Crossbow_5",
+        "triangles": 732,
+        "vertices": 1031,
+        "material": "Mat_CoLoa_Bronze_DivineVFX_v10"
+      },
+      {
+        "name": "Wave_Water_Bronze_Drum",
+        "triangles": 480,
+        "vertices": 362,
+        "material": "Mat_HoangGiang_NgocLu_WaterDrum_v10"
+      }
+    ],
+    "attributes": ["POSITION", "NORMAL", "TANGENT", "TEXCOORD_0"],
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-1.55, 0.0, -1.55],
+    "bbox_max": [1.55, 1.312, 1.55],
+    "nan_inf_count": 0,
+    "max_normal_unit_deviation": 1.1920928955078125e-07,
+    "max_tangent_unit_deviation": 5.960464477539063e-08
+  },
+  "pbr_textures_qa": {
+    "embedded_count": 8,
+    "resolution": "512x512",
+    "normal_encoding": "Lossless PNG (radius-2 optimal unit-length lattice quantization)",
+    "bolt_normal_png_max_dev": 0.002227,
+    "water_normal_png_max_dev": 0.002227,
+    "normal_scale": 1.24,
+    "emissive_factors": {
+      "Mat_CoLoa_Bronze_DivineVFX_v10": [1.0, 0.94, 0.50],
+      "Mat_HoangGiang_NgocLu_WaterDrum_v10": [0.98, 0.96, 0.86]
+    },
+    "texture_sizes_bytes": {
+      "bolt_albedo": 28152,
+      "bolt_normal": 39055,
+      "bolt_orm": 18130,
+      "bolt_emissive": 8178,
+      "water_albedo": 21483,
+      "water_normal": 59985,
+      "water_orm": 10893,
+      "water_emissive": 17085
+    }
+  },
+  "upgrades_over_v9": {
+    "size_delta_bytes": -17800,
+    "size_delta_pct": -5.56,
+    "normal_max_dev_v9": 0.002964,
+    "normal_max_dev_v10": 0.002227,
+    "normal_max_dev_improvement_pct": 24.87,
+    "visual_qa_inspected": true
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "6.0.0",
+  "report_type": "REFINE_V6_RELEASE_CANDIDATE",
+  "release_tier": "rc-steam-1.0",
+  "phase": "phase_6_release_candidate_v6",
+  "task_id": "VO25",
+  "refine_task_id": "REFINE_VO25_v6",
+  "lane": "UI_CODE_PACKAGING",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo25_c94a",
+  "schedule_name": "AULAC_VO25",
+  "generated_at_utc": "2026-12-17T18:43:00Z",
+  "qa_status": "PASS",
+  "deliverables": {
+    "spec_markdown": {
+      "path": "03_SOURCE_CODE/packaging/ui_steam_packaging_spec.md",
+      "drive_file_id": "108cijzGgw9qU18x44ClhtRuY-OGry89y",
+      "view_url": "https://drive.google.com/file/d/108cijzGgw9qU18x44ClhtRuY-OGry89y/view?usp=drivesdk",
+      "bytes": 93714,
+      "lines": 2322,
+      "headings": 23,
+      "sha256": "15e75a5ed3a377a562e2e8e9803e1e9bd4d67566a5c9389b037a006ae4f93d7a"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/VO25_steam_packaging_qa_v6.jpg",
+      "drive_file_id": "1-nI-kU-6wkcSz9bvVTaaw2nhllsP2Meo",
+      "view_url": "https://drive.google.com/file/d/1-nI-kU-6wkcSz9bvVTaaw2nhllsP2Meo/view?usp=drivesdk",
+      "bytes": 744003,
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 (DejaVuSans)",
+      "sha256": "00ad73d21d6aad26c15aa60bc9fb79719b081c23ac1326c016e2e2a1553de646",
+      "visual_inspection": "PASS (zero clipping, zero overlapping text, clean Vietnamese diacritics)"
+    }
+  },
+  "automated_checks": {
+    "utf8_replacement_chars": 0,
+    "placeholders_found": 0,
+    "node_syntax_check_js_blocks": {
+      "passed": 4,
+      "total": 4,
+      "status": "PASS"
+    },
+    "json_parse_blocks": {
+      "passed": 3,
+      "total": 3,
+      "status": "PASS"
+    },
+    "achievements_verified": {
+      "count": 15,
+      "range": "ACH_AULAC_01..ACH_AULAC_15",
+      "bilingual_vi_en": true,
+      "status": "PASS"
+    },
+    "vo30_v6_auditor": {
+      "auditor_drive_file_id": "1QVbSTGcV1Agd3MOxcCwjWrPiN-NnCuMW",
+      "command": "qa_units_ui_audit_pack.py v6.0.0 --tasks VO25 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all --no-write",
+      "exit_code": 0,
+      "pass": 1,
+      "warn": 0,
+      "fail": 0,
+      "missing": 0
+    }
+  },
+  "v6_release_candidate_highlights": [
+    "package.json v6.0.0 with npm run qa:v6 (--strict-v6), npm run verify:rc (--production --gold-master --release-candidate), and npm run release:rc-steam-1.0",
+    "steam:runReleaseCandidateSelfCheck / runReleaseCandidateSelfCheck() across Main, Preload, and Renderer enforcing 6.0.0 / rc-steam-1.0 invariants",
+    "steam:getCloudQuota / getCloudQuota() guarding >= 1 MB free Steam Cloud budget before atomic .staging writes",
+    "steam:getDisplayScaleProfile / getDisplayScaleProfile() syncing Steam Deck 32px & 4K 128px icon scaling with VO24_v6 SVG icon pack",
+    "verify_release_bundle.js --release-candidate outputting release_manifest_v6.json + Section 13 RC Steam 1.0 Sign-off Matrix"
+  ]
+}

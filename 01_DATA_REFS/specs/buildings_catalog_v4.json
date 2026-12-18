@@ -1,0 +1,5132 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "chapter_id": "CH01_AULAC_COLOA",
+  "chapter": "Chuong_01_Au_Lac_Co_Loa",
+  "task_id": "PG02",
+  "spec_id": "AULAC_BUILDINGS_CATALOG_L1_L3",
+  "title": "Danh mục 10 công trình Âu Lạc 3 cấp L1-L3 & Hệ thống thành lũy - công trình phụ trợ Cổ Loa",
+  "updated_at_utc": "2026-12-17T16:58:00Z",
+  "cross_spec_alignment": {
+    "lore_and_balance_ref": "01_DATA_REFS/specs/aulac_lore_balance.json",
+    "style_contract_ref": "01_DATA_REFS/architecture/ASSET_STYLE_CONTRACT.json",
+    "terrain_layout_ref": "02_ASSETS_3D/environment/env_coloa_terrain_layout.json",
+    "ui_icons_ref": "03_SOURCE_CODE/ui/ui_icons_buildings_svg.json",
+    "synchronized_100_percent_with_pg01": true,
+    "asset_style_contract_version": "2.0.0",
+    "project_config_version": "2.1.0",
+    "drive_file_refs": {
+      "ASSET_STYLE_CONTRACT_v2": "1ItsgsnG9c-Mv2Kp2UE5u4rdSviwPExv5",
+      "PROJECT_CONFIG_v2_1": "1HsWTxa2KuNdnmZ3McdSeUIZBLqlAfJJL",
+      "aulac_lore_balance_v2": "13qJjnHY4jhbVqh9pW4-Ii14fwHWRnxdW"
+    }
+  },
+  "spatial_and_glb_standards": {
+    "map_dimensions_m": [
+      240.0,
+      240.0
+    ],
+    "unit": "meter",
+    "unit_scale": 1.0,
+    "gltf_up_axis": "+Y",
+    "gltf_forward_axis": "+Z",
+    "pivot_rule": "(0.0, min_y=0.0, 0.0)",
+    "upgrade_node_convention": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "turret_node_convention": "turret",
+    "poly_budget_buildings": {
+      "tris_min": 400,
+      "tris_max": 3500,
+      "max_draw_calls": 4,
+      "max_mb": 1.5
+    },
+    "color_palette": {
+      "earth_rammed_coloa": [
+        "#B99164",
+        "#8F6A43"
+      ],
+      "thatch_and_warm_wood": [
+        "#C89B54",
+        "#7D522D",
+        "#54361E"
+      ],
+      "dong_son_bronze": [
+        "#C79A3B",
+        "#8C6824",
+        "#4A7C6F"
+      ],
+      "bamboo_and_rice": [
+        "#5E8C3E",
+        "#85AD4E",
+        "#DFB94C"
+      ],
+      "water_moat_hoang_giang": [
+        "#3B7A8C",
+        "#5EA2B0"
+      ],
+      "aulac_lacquer_red_gold": [
+        "#B33228",
+        "#D9A738",
+        "#F0E2C8"
+      ],
+      "enemy_qin_iron_crimson": [
+        "#2C303A",
+        "#5C2A35",
+        "#8E95A3"
+      ]
+    },
+    "coloa_rings_zoning": [
+      {
+        "ring_id": "RING_OUTER",
+        "name_vi": "Thành Ngoại",
+        "name_en": "Outer Spiral Rampart",
+        "historical_perimeter_m": 8000,
+        "avg_height_m": 4.5,
+        "max_height_m": 8.0,
+        "top_width_m_range": [
+          6.0,
+          12.0
+        ],
+        "base_width_m_range": [
+          20.0,
+          30.0
+        ],
+        "gameplay_map_radius_m": 105.0,
+        "tactical_role": "Tuyến phòng ngự tiền tiêu kết hợp lũy tre gai, hào nước rộng và bẫy chông cản bước xe công thành."
+      },
+      {
+        "ring_id": "RING_MIDDLE",
+        "name_vi": "Thành Trung",
+        "name_en": "Middle Polygon Rampart",
+        "historical_perimeter_m": 6500,
+        "avg_height_m": 6.0,
+        "max_height_m": 10.0,
+        "top_width_m_range": [
+          6.0,
+          12.0
+        ],
+        "base_width_m_range": [
+          22.0,
+          30.0
+        ],
+        "gates_historical": [
+          "Cửa Nam",
+          "Cửa Bắc",
+          "Cửa Đông (thủy môn nối Đầm Cả)",
+          "Cửa Tây Bắc",
+          "Cửa Tây Nam"
+        ],
+        "gameplay_map_radius_m": 68.0,
+        "tactical_role": "Vành đai kinh tế - quân sự chủ lực, bố trí tháp nỏ liên châu Cao Lỗ trên cao điểm và ụ hỏa hồi bắn chéo cánh sẻ."
+      },
+      {
+        "ring_id": "RING_INNER",
+        "name_vi": "Thành Nội",
+        "name_en": "Inner Royal Citadel",
+        "historical_perimeter_m": 1650,
+        "shape": "Hình chữ nhật cân đối, bố trí 18 ụ hỏa hồi nhô ra ngoài làm vọng gác và điểm bắn tạt sườn",
+        "avg_height_m": 5.0,
+        "top_width_m_range": [
+          6.0,
+          12.0
+        ],
+        "base_width_m_range": [
+          20.0,
+          30.0
+        ],
+        "core_monument": "Ngự triều di quy (Điện thiết triều An Dương Vương) & Kỳ đài Trống Đồng",
+        "gameplay_map_radius_m": 32.0,
+        "tactical_role": "Trái tim vương triều Âu Lạc, nơi đặt Điện An Dương Vương, Xưởng tên đồng 3 cạnh và Kỳ đài Trống Đồng Ngọc Lũ."
+      }
+    ],
+    "elevation_bonuses": {
+      "rampart_high_ground_range_mult": 1.25,
+      "rampart_high_ground_damage_mult": 1.2,
+      "moat_wading_enemy_speed_mult": 0.55,
+      "moat_wading_enemy_armor_penalty": -2,
+      "bridge_chokepoint_width_m": 6.0,
+      "map_dimensions_m": [
+        240.0,
+        240.0
+      ]
+    },
+    "art_direction_v2": {
+      "style": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords inspired — smooth beveled geometry, PBR textures, NO flat paper-like shading)",
+      "shading": "Smooth normals with sharp creased bevels (angle <= 38 deg), tactile PBR albedo/normal/roughness maps (ironwood, terracotta roof tiles, rammed earth, aged Dong Son bronze)",
+      "lighting_day": "Warm golden morning sun, soft shadows, clean vibrant foliage",
+      "lighting_night": "Deep indigo battle dusk, glowing orange torchlights, luminous bronze arrow trails",
+      "flat_papercraft_forbidden": true,
+      "packed_pbr_maps_max_px": 512,
+      "qa_preview_requirement": "Multi-angle contact sheet .jpg (JPEG Q95, <= 1600px) saved in 04_QA_BUILDS/contact_sheets AND displayed directly in chat"
+    }
+  },
+  "buildings": [
+    {
+      "building_id": "bld_palace",
+      "order_index": 1,
+      "asset_task_id": "PG05",
+      "name_vi": "Điện An Dương Vương (Ngự Triều Di Quy)",
+      "name_en": "An Duong Vuong Royal Palace",
+      "category": "CORE_CITADEL",
+      "allowed_rings": [
+        "RING_INNER"
+      ],
+      "max_instances": 1,
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_palace_l1_l3.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG05_palace_qa.jpg",
+        "required_nodes": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ],
+        "palette_groups": [
+          "aulac_lacquer_red_gold",
+          "dong_son_bronze",
+          "thatch_and_warm_wood",
+          "earth_rammed_coloa"
+        ],
+        "recommended_tris_total": 3200,
+        "v2_verified_drive_file": {
+          "file_name": "bld_palace_l1_l3_v2.glb",
+          "drive_file_id": "1THgE6FeMF9MmNnkBAf0bva7EZyQFHXIx",
+          "drive_url": "https://drive.google.com/file/d/1THgE6FeMF9MmNnkBAf0bva7EZyQFHXIx/view?usp=drivesdk",
+          "file_size_bytes": 747536,
+          "file_size_mb": 0.7129,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512",
+            "emissive_256"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_ironwood_aged",
+            "mat_terracotta_boat_tile",
+            "mat_lacquer_red_gold",
+            "mat_dong_son_bronze"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": true,
+          "night_emissive_features": "Lồng đèn son thếp vàng hiên điện, đỉnh trầm đồng và đuốc bậc tam cấp"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG05",
+          "v3_status": "completed",
+          "drive_file_id": "1pHDvOUL2WOb4Rj_E6nE_YnsgqEx-brqa",
+          "reference_file": "REFINE_PG05_v3_report.json",
+          "view_url": "https://drive.google.com/file/d/1pHDvOUL2WOb4Rj_E6nE_YnsgqEx-brqa/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Tọa lạc tại tâm điểm Thành Nội Cổ Loa (nền điện Ngự Triều Di Quy và khu Đền Thượng). Công trình kết hợp bệ đá xanh kè đất nện laterite 3 bậc tam cấp, hệ khung cột gỗ lim sơn son đai đồng thau, mái lớn cong vút hình mũi thuyền khắc trên trống đồng Ngọc Lũ. Hai đầu bờ nóc gắn tượng Chim Lạc sải cánh hướng mặt trời, chính diện treo mặt trống đồng 12 tia sáng biểu trưng quyền lực tối cao của Thục Phán An Dương Vương.",
+      "gameplay_role": "Trung tâm chỉ huy tối cao của Âu Lạc. Mở khóa trần nâng cấp L1 -> L2 -> L3 cho toàn bộ thành Cổ Loa, sinh thu nhập gốc (Lúa, Đồng, Gỗ) và giới hạn Dân mỗi bình minh, đồng thời sở hữu đội nỏ thủ Ngự Lâm tự vệ. Nếu Điện sụp đổ trong đêm, chiến dịch thất bại.",
+      "levels": [
+        {
+          "level": 1,
+          "node_name": "Level_1",
+          "tier_title_vi": "Chính Điện Gỗ Mái Thuyền Sơ Khai",
+          "dimensions_m": {
+            "width_x": 14.0,
+            "depth_z": 10.0,
+            "height_y": 7.5,
+            "footprint_area_m2": 140.0,
+            "collision_radius_m": 7.8
+          },
+          "upgrade_cost": {
+            "rice": 0,
+            "bronze": 0,
+            "wood": 0,
+            "population_required": 0
+          },
+          "dawn_production": {
+            "rice": 30,
+            "bronze": 10,
+            "wood": 25,
+            "pop_cap_bonus": 12
+          },
+          "combat_stats": {
+            "hp": 2200,
+            "armor": 6,
+            "attack_range_m": 18.0,
+            "attack_damage": 20,
+            "bolts_per_volley": 2,
+            "attack_interval_sec": 1.4,
+            "dps": 28.57,
+            "armor_penetration": 4
+          },
+          "unlocks_and_passives": [
+            "Công trình & Quân cấp 1 (L1)",
+            "Điểm hồi sinh Tướng An Dương Vương và Danh tướng Cao Lỗ"
+          ],
+          "architectural_level_detail": "Bệ nền đất nện laterite 1 cấp cao 0.9m bó đá, 6 cột gỗ lim mộc, mái tranh dày cong mũi thuyền, bậc tam cấp đá phía Nam và đôi cờ đỏ viền vàng.",
+          "pbr_visual_progression_v2": "L1: Nền đất nện bo cạnh, cột gỗ lim sẫm thớ dọc, mái tranh nứa vàng ấm độ nhám cao (0.86)"
+        },
+        {
+          "level": 2,
+          "node_name": "Level_2",
+          "tier_title_vi": "Ngự Triều Điện Chồng Diêm Đôi Chim Lạc",
+          "dimensions_m": {
+            "width_x": 15.0,
+            "depth_z": 11.0,
+            "height_y": 9.6,
+            "footprint_area_m2": 165.0,
+            "collision_radius_m": 8.4
+          },
+          "upgrade_cost": {
+            "rice": 180,
+            "bronze": 75,
+            "wood": 150,
+            "population_required": 0
+          },
+          "dawn_production": {
+            "rice": 55,
+            "bronze": 22,
+            "wood": 45,
+            "pop_cap_bonus": 22
+          },
+          "combat_stats": {
+            "hp": 3800,
+            "armor": 10,
+            "attack_range_m": 22.0,
+            "attack_damage": 25,
+            "bolts_per_volley": 3,
+            "attack_interval_sec": 1.3,
+            "dps": 57.69,
+            "armor_penetration": 6
+          },
+          "unlocks_and_passives": [
+            "Nâng cấp L2 toàn bộ thành lũy, Lò đúc đồng L2, Kỵ binh & Chiến thuyền",
+            "Hào quang Vương Quyền: +10% tốc độ đánh cho quân Âu Lạc trong bán kính 28m"
+          ],
+          "architectural_level_detail": "Bệ đá 2 bậc cao 1.5m, cột gỗ sơn đỏ son nẹp vòng đồng, hệ mái 2 tầng chồng diêm lợp ngói ống – ngói bản Cổ Loa, đỉnh bờ nóc gắn đôi tượng Chim Lạc đồng.",
+          "pbr_visual_progression_v2": "L2: Nâng cấp mái ngói đất nung cong hình thuyền, viền kèo gỗ sơn son và họa tiết trống đồng"
+        },
+        {
+          "level": 3,
+          "node_name": "Level_3",
+          "tier_title_vi": "Đại Điện Vương Đô Âu Lạc – Kim Quy Bảo Điện",
+          "dimensions_m": {
+            "width_x": 16.0,
+            "depth_z": 12.0,
+            "height_y": 11.8,
+            "footprint_area_m2": 192.0,
+            "collision_radius_m": 9.2
+          },
+          "upgrade_cost": {
+            "rice": 360,
+            "bronze": 180,
+            "wood": 280,
+            "population_required": 0
+          },
+          "dawn_production": {
+            "rice": 90,
+            "bronze": 40,
+            "wood": 75,
+            "pop_cap_bonus": 36
+          },
+          "combat_stats": {
+            "hp": 6000,
+            "armor": 15,
+            "attack_range_m": 26.0,
+            "attack_damage": 32,
+            "bolts_per_volley": 5,
+            "attack_interval_sec": 1.2,
+            "dps": 133.33,
+            "armor_penetration": 10
+          },
+          "unlocks_and_passives": [
+            "Pháo đài Nỏ Thần L3, Voi chiến Âu Lạc, Kỳ đài Trống Đồng Ngọc Lũ",
+            "Hào quang Vương Quyền tối thượng: +18% tốc độ đánh và +15% giáp trong bán kính 36m"
+          ],
+          "architectural_level_detail": "Tam cấp đá xanh chạm sóng nước cao 2.2m, 8 đại trụ sơn đỏ thếp vàng, trán mái khảm mặt trời đồng 12 tia, 4 góc đao cong vút tượng Chim Lạc đồng thau và chảo lửa đồng chầu hai bên.",
+          "pbr_visual_progression_v2": "L3: Trụ đồng thau ánh kim (metallic 0.88), bờ nóc chim Lạc thếp vàng, 4 đỉnh đuốc phát sáng ban đêm"
+        }
+      ]
+    },
+    {
+      "building_id": "bld_house",
+      "order_index": 2,
+      "asset_task_id": "PG06",
+      "name_vi": "Nhà Sàn Dân Âu Lạc",
+      "name_en": "Au Lac Stilt House",
+      "category": "CIVIC_POPULATION",
+      "allowed_rings": [
+        "RING_INNER",
+        "RING_MIDDLE",
+        "RING_OUTER"
+      ],
+      "max_instances": 6,
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_house_l1_l3.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG06_house_qa.jpg",
+        "required_nodes": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ],
+        "palette_groups": [
+          "thatch_and_warm_wood",
+          "bamboo_and_rice",
+          "dong_son_bronze"
+        ],
+        "recommended_tris_total": 1450,
+        "v2_verified_drive_file": {
+          "file_name": "bld_house_l1_l3_v2.glb",
+          "drive_file_id": "1s621nTvMLqJf4H9PXM-4Fci-6MRi25a8",
+          "drive_url": "https://drive.google.com/file/d/1s621nTvMLqJf4H9PXM-4Fci-6MRi25a8/view?usp=drivesdk",
+          "file_size_bytes": 578800,
+          "file_size_mb": 0.552,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512",
+            "emissive_256"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_ironwood_aged",
+            "mat_thatch_palm_gold",
+            "mat_terracotta_boat_tile",
+            "mat_torch_ember_emissive"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": true,
+          "night_emissive_features": "Ánh đèn dầu ấm hắt qua phên liếp và bếp lửa gầm sàn"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG06",
+          "v3_status": "completed",
+          "drive_file_id": "1mx8pt_uEODnTjxFb5w9_AZ32yk-A30Rw",
+          "reference_file": "REFINE_PG06_v3_report.json",
+          "view_url": "https://drive.google.com/file/d/1mx8pt_uEODnTjxFb5w9_AZ32yk-A30Rw/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Phục dựng chuẩn xác từ hình khắc nhà sàn mái cong trên tang trống đồng Ngọc Lũ, Hoàng Hạ và Cổ Loa: sàn tre/gỗ nâng cao trên hàng cột chống ẩm lụt đồng bằng sông Hồng, cầu thang gỗ khía bậc đặt trước hiên, mái lợp lá tranh dày võng lưng thuyền và vươn nhọn ở hai đầu hồi.",
+      "gameplay_role": "Tăng trần Dân số (Population) cho phép biên chế thêm quân thường trực, vận hành tháp nỏ, đồng thời sinh thợ đắp thành sửa chữa khẩn cấp và thu gom Gỗ + Lúa phụ trợ mỗi bình minh.",
+      "levels": [
+        {
+          "level": 1,
+          "node_name": "Level_1",
+          "tier_title_vi": "Nhà Sàn Tre Mái Tranh Đơn",
+          "dimensions_m": {
+            "width_x": 6.0,
+            "depth_z": 5.0,
+            "height_y": 4.8,
+            "footprint_area_m2": 30.0,
+            "collision_radius_m": 3.6
+          },
+          "upgrade_cost": {
+            "rice": 35,
+            "bronze": 0,
+            "wood": 40,
+            "population_required": 0
+          },
+          "dawn_production": {
+            "rice": 8,
+            "bronze": 0,
+            "wood": 14,
+            "pop_cap_bonus": 4,
+            "spawns_builders": 1
+          },
+          "combat_stats": {
+            "hp": 420,
+            "armor": 1,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0
+          },
+          "unlocks_and_passives": [
+            "Tăng +4 Dân tối đa và cử 1 thợ đắp thành (unit_aulac_villager_builder) hỗ trợ sửa tường lân cận"
+          ],
+          "architectural_level_detail": "Nhà sàn 4 cột gỗ mộc nâng sàn 1.4m, thang tre 5 bậc, mái lá tranh vàng nâu cong nhẹ.",
+          "pbr_visual_progression_v2": "L1: Nhà sàn cột tre gỗ bo mềm, mái tranh uốn cong hai đầu hồi kiểu thuyền Đông Sơn"
+        },
+        {
+          "level": 2,
+          "node_name": "Level_2",
+          "tier_title_vi": "Nhà Sàn Gỗ Lim Hiên Rộng",
+          "dimensions_m": {
+            "width_x": 6.8,
+            "depth_z": 5.6,
+            "height_y": 5.6,
+            "footprint_area_m2": 38.08,
+            "collision_radius_m": 4.0
+          },
+          "upgrade_cost": {
+            "rice": 65,
+            "bronze": 15,
+            "wood": 70,
+            "population_required": 0
+          },
+          "dawn_production": {
+            "rice": 16,
+            "bronze": 0,
+            "wood": 26,
+            "pop_cap_bonus": 7,
+            "spawns_builders": 2
+          },
+          "combat_stats": {
+            "hp": 720,
+            "armor": 2,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0
+          },
+          "unlocks_and_passives": [
+            "Tăng +7 Dân tối đa và duy trì 2 thợ đắp thành sửa công trình bị hư hại"
+          ],
+          "architectural_level_detail": "6 cột gỗ lim to, hiên gỗ có lan can con tiện, hai đầu bờ nóc chạm sừng trâu/chim gỗ, gầm sàn xếp chum vại gốm và nông cụ.",
+          "pbr_visual_progression_v2": "L2: Gia cố cột gỗ lim vuông vát cạnh, vách gỗ ghép thớ nổi Normal map và hiên phơi lúa"
+        },
+        {
+          "level": 3,
+          "node_name": "Level_3",
+          "tier_title_vi": "Nhà Sàn Lạc Hầu Mái Thuyền Chạm Đồng",
+          "dimensions_m": {
+            "width_x": 7.6,
+            "depth_z": 6.4,
+            "height_y": 6.5,
+            "footprint_area_m2": 48.64,
+            "collision_radius_m": 4.5
+          },
+          "upgrade_cost": {
+            "rice": 110,
+            "bronze": 35,
+            "wood": 120,
+            "population_required": 0
+          },
+          "dawn_production": {
+            "rice": 28,
+            "bronze": 5,
+            "wood": 42,
+            "pop_cap_bonus": 11,
+            "spawns_builders": 3
+          },
+          "combat_stats": {
+            "hp": 1150,
+            "armor": 4,
+            "attack_range_m": 14.0,
+            "attack_damage": 12,
+            "bolts_per_volley": 1,
+            "attack_interval_sec": 1.6,
+            "dps": 7.5,
+            "armor_penetration": 2
+          },
+          "unlocks_and_passives": [
+            "Tăng +11 Dân tối đa, duy trì 3 thợ đắp thành và dân binh trên hiên bắn nỏ tự vệ tầm 14m"
+          ],
+          "architectural_level_detail": "Nhà sàn lớn nối hiên đôi sơn viền đỏ son, đầu hồi gắn Chim Lạc đồng, treo đèn đuốc ban đêm và trống đồng nhỏ trước cửa.",
+          "pbr_visual_progression_v2": "L3: Mái ngói đất nung chồng diêm, lan can chạm khắc và đèn dầu ấm phát sáng khi hoàng hôn"
+        }
+      ]
+    },
+    {
+      "building_id": "bld_rice_farm",
+      "order_index": 3,
+      "asset_task_id": "PG07",
+      "name_vi": "Ruộng Lúa Nước & Kho Thóc",
+      "name_en": "Wet-Rice Paddy & Granary",
+      "category": "ECONOMY_RICE",
+      "allowed_rings": [
+        "RING_MIDDLE",
+        "RING_OUTER"
+      ],
+      "max_instances": 6,
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_rice_farm_l1_l3.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG07_farm_qa.jpg",
+        "required_nodes": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ],
+        "palette_groups": [
+          "bamboo_and_rice",
+          "water_moat_hoang_giang",
+          "thatch_and_warm_wood",
+          "earth_rammed_coloa"
+        ],
+        "recommended_tris_total": 1600,
+        "v2_verified_drive_file": {
+          "file_name": "bld_rice_farm_l1_l3_v2.glb",
+          "drive_file_id": "1euQJ5aEzBqe71rs8y-XxFlVZn3jfBB08",
+          "drive_url": "https://drive.google.com/file/d/1euQJ5aEzBqe71rs8y-XxFlVZn3jfBB08/view?usp=drivesdk",
+          "file_size_bytes": 1047164,
+          "file_size_mb": 0.9987,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_rammed_earth_coloa",
+            "mat_bamboo_living_dried",
+            "mat_ironwood_aged",
+            "mat_thatch_palm_gold"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": false,
+          "night_emissive_features": "Phản xạ mặt nước ruộng bậc thấp dịu dưới ánh trăng chạng vạng"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG07",
+          "v3_status": "completed",
+          "drive_file_id": "1rvwC9Rvclw-G-xdSExf5AnMYgzs6UPCX",
+          "reference_file": "REFINE_PG07_v3_report.json",
+          "view_url": "https://drive.google.com/file/d/1rvwC9Rvclw-G-xdSExf5AnMYgzs6UPCX/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Phản ánh thành tựu nông nghiệp lúa nước dùng lưỡi cày đồng Mả Tre Cổ Loa (96 lưỡi cày đồng tìm thấy trong trống Cổ Loa I). Thiết kế gồm các thửa ruộng bờ đất thấp ngập nước trong, rãnh mương thủy lợi dẫn nước từ hào sông Hoàng Giang, cụm lúa vàng trĩu hạt và chòi kho thóc 4 chân chống ẩm.",
+      "gameplay_role": "Trụ cột sản xuất Lúa (Rice) mỗi bình minh để chiêu mộ quân đội và nâng cấp dân cư. Nhận thêm hệ số cộng hưởng khi đặt cạnh Chợ Bến Giao Thương hoặc Đê Trị Thủy.",
+      "levels": [
+        {
+          "level": 1,
+          "node_name": "Level_1",
+          "tier_title_vi": "Ruộng Lúa Bờ Đất & Chòi Tranh",
+          "dimensions_m": {
+            "width_x": 11.0,
+            "depth_z": 9.0,
+            "height_y": 3.2,
+            "footprint_area_m2": 99.0,
+            "collision_radius_m": 6.2
+          },
+          "upgrade_cost": {
+            "rice": 30,
+            "bronze": 0,
+            "wood": 35,
+            "population_required": 1
+          },
+          "dawn_production": {
+            "rice": 32,
+            "bronze": 0,
+            "wood": 0,
+            "pop_cap_bonus": 0,
+            "payback_waves": 2.03
+          },
+          "combat_stats": {
+            "hp": 360,
+            "armor": 0,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0
+          },
+          "unlocks_and_passives": [
+            "Thu hoạch +32 Lúa mỗi bình minh khi ruộng được bảo vệ qua đêm"
+          ],
+          "architectural_level_detail": "2 thửa ruộng lúa non pha vàng có mặt nước phản chiếu, bờ đất đắp thấp và chòi canh mái lá nhỏ ở góc.",
+          "pbr_visual_progression_v2": "L1: Bờ thửa đất nện ẩm, mạ lúa xanh non pha ánh vàng và chòi canh tre nhỏ"
+        },
+        {
+          "level": 2,
+          "node_name": "Level_2",
+          "tier_title_vi": "Ruộng Lúa Mương Thủy Lợi & Kho Thóc Sàn",
+          "dimensions_m": {
+            "width_x": 12.0,
+            "depth_z": 10.0,
+            "height_y": 4.2,
+            "footprint_area_m2": 120.0,
+            "collision_radius_m": 6.8
+          },
+          "upgrade_cost": {
+            "rice": 60,
+            "bronze": 15,
+            "wood": 55,
+            "population_required": 1
+          },
+          "dawn_production": {
+            "rice": 68,
+            "bronze": 0,
+            "wood": 0,
+            "pop_cap_bonus": 0,
+            "payback_waves": 2.38
+          },
+          "combat_stats": {
+            "hp": 620,
+            "armor": 1,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0
+          },
+          "unlocks_and_passives": [
+            "Thu hoạch +68 Lúa mỗi bình minh; bùn ruộng ngập nước làm chậm 15% kỵ binh địch đi xuyên qua"
+          ],
+          "architectural_level_detail": "4 ô ruộng lúa vàng dày bông, máng mương gỗ dẫn nước ngang bờ, chòi kho thóc 4 cột sàn cao mái cong và cây rơm vàng.",
+          "pbr_visual_progression_v2": "L2: Kho thóc sàn gỗ lim chống ẩm, cọn nước tre quay và luống lúa chín vàng trĩu bông"
+        },
+        {
+          "level": 3,
+          "node_name": "Level_3",
+          "tier_title_vi": "Đại Điền Lưỡi Cày Đồng Mả Tre & Lẫm Thóc Vương Gia",
+          "dimensions_m": {
+            "width_x": 13.0,
+            "depth_z": 11.0,
+            "height_y": 5.2,
+            "footprint_area_m2": 143.0,
+            "collision_radius_m": 7.4
+          },
+          "upgrade_cost": {
+            "rice": 110,
+            "bronze": 40,
+            "wood": 90,
+            "population_required": 2
+          },
+          "dawn_production": {
+            "rice": 125,
+            "bronze": 0,
+            "wood": 0,
+            "pop_cap_bonus": 0,
+            "payback_waves": 2.65
+          },
+          "combat_stats": {
+            "hp": 980,
+            "armor": 2,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0
+          },
+          "unlocks_and_passives": [
+            "Thu hoạch +125 Lúa mỗi bình minh (+15% nếu nằm trong bán kính điều tiết nước của Đê Trị Thủy)"
+          ],
+          "architectural_level_detail": "Bờ ruộng kè đá cuội gọn nét, guồng nước tre thủ công, kho thóc vương gia mái thuyền sơn đỏ nẹp đồng và xe gỗ chở đầy thóc.",
+          "pbr_visual_progression_v2": "L3: Kho thóc mái ngói đất nung 2 tầng, mương dẫn thủy kè đá và giàn phơi lúa quy mô lớn"
+        }
+      ]
+    },
+    {
+      "building_id": "bld_bronze_foundry",
+      "order_index": 4,
+      "asset_task_id": "PG08",
+      "name_vi": "Lò Đúc Đồng Đông Sơn",
+      "name_en": "Dong Son Bronze Foundry",
+      "category": "ECONOMY_BRONZE",
+      "allowed_rings": [
+        "RING_INNER",
+        "RING_MIDDLE"
+      ],
+      "max_instances": 4,
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_bronze_foundry_l1_l3.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG08_foundry_qa.jpg",
+        "required_nodes": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ],
+        "palette_groups": [
+          "dong_son_bronze",
+          "earth_rammed_coloa",
+          "aulac_lacquer_red_gold",
+          "thatch_and_warm_wood"
+        ],
+        "recommended_tris_total": 2100,
+        "v2_verified_drive_file": {
+          "file_name": "bld_bronze_foundry_l1_l3.glb",
+          "drive_file_id": "1cNXggqao9fKu42ARa_blbF_wSqUbGrCf",
+          "drive_url": "https://drive.google.com/file/d/1cNXggqao9fKu42ARa_blbF_wSqUbGrCf/view?usp=drivesdk",
+          "file_size_bytes": 530220,
+          "file_size_mb": 0.5057,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512",
+            "emissive_256"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_rammed_earth_coloa",
+            "mat_ironwood_aged",
+            "mat_dong_son_bronze",
+            "mat_torch_ember_emissive"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": true,
+          "night_emissive_features": "Miệng lò nung đồng đỏ rực, rãnh rót đồng lỏng và than hồng phát sáng"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG08",
+          "v3_status": "completed",
+          "drive_file_id": "1C5bhDdu6VCfwVfJVQnIEHHtf8gUV104u",
+          "reference_file": "REFINE_PG08_v3_report.json",
+          "view_url": "https://drive.google.com/file/d/1C5bhDdu6VCfwVfJVQnIEHHtf8gUV104u/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Phục dựng từ quần thể lò luyện và đúc đồng cổ khai quật tại Đền Thượng Cổ Loa (2004–2007): bầu lò nung đắp đất sét chịu nhiệt màu nâu đỏ, hệ ống thổi bễ tre liên hoàn, nồi nấu đồng rực sáng sắc cam nóng chảy, bàn khuôn đá sa thạch 3 mang đúc mũi tên đồng, lưỡi giáo và phôi trống đồng.",
+      "gameplay_role": "Nguồn cung cấp Đồng (Bronze) chủ lực để nâng cấp Tháp Nỏ Liên Châu L2–L3, Xưởng tên đồng 3 cạnh, Kỳ đài Trống Đồng và vũ khí tinh nhuệ.",
+      "levels": [
+        {
+          "level": 1,
+          "node_name": "Level_1",
+          "tier_title_vi": "Lò Nung Đất Sét & Bễ Thổi Thủ Công",
+          "dimensions_m": {
+            "width_x": 7.5,
+            "depth_z": 6.5,
+            "height_y": 4.6,
+            "footprint_area_m2": 48.75,
+            "collision_radius_m": 4.5
+          },
+          "upgrade_cost": {
+            "rice": 45,
+            "bronze": 10,
+            "wood": 50,
+            "population_required": 1
+          },
+          "dawn_production": {
+            "rice": 0,
+            "bronze": 22,
+            "wood": 0,
+            "pop_cap_bonus": 0,
+            "payback_waves": 2.39
+          },
+          "combat_stats": {
+            "hp": 550,
+            "armor": 3,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0
+          },
+          "unlocks_and_passives": [
+            "Đúc +22 Đồng mỗi bình minh"
+          ],
+          "architectural_level_detail": "1 lò đất sét hình trụ vòm có cửa lửa phát sáng cam nhẹ, mái gỗ che nửa xưởng, ống thổi bễ tre và khay phôi đồng.",
+          "pbr_visual_progression_v2": "L1: Lò nung đất sét nện vát cạnh, ống bễ tre gỗ và khuôn đúc mũi tên đồng sơ khai"
+        },
+        {
+          "level": 2,
+          "node_name": "Level_2",
+          "tier_title_vi": "Xưởng Luyện Đồng Đôi & Khuôn Đá Giáo Rìu",
+          "dimensions_m": {
+            "width_x": 8.4,
+            "depth_z": 7.4,
+            "height_y": 5.6,
+            "footprint_area_m2": 62.16,
+            "collision_radius_m": 5.0
+          },
+          "upgrade_cost": {
+            "rice": 85,
+            "bronze": 30,
+            "wood": 85,
+            "population_required": 2
+          },
+          "dawn_production": {
+            "rice": 0,
+            "bronze": 48,
+            "wood": 0,
+            "pop_cap_bonus": 0,
+            "payback_waves": 2.6
+          },
+          "combat_stats": {
+            "hp": 920,
+            "armor": 5,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0
+          },
+          "unlocks_and_passives": [
+            "Đúc +48 Đồng mỗi bình minh; giảm 8% chi phí Đồng nâng cấp Tháp Nỏ trong bán kính 32m"
+          ],
+          "architectural_level_detail": "2 bầu lò nung song song, nồi rót đồng phát sáng cam, bàn khuôn đá sa thạch và giá trưng rìu lưỡi xéo – giáo đồng.",
+          "pbr_visual_progression_v2": "L2: Mái che xưởng gỗ lim chịu nhiệt, bể tôi nước và giá treo trống đồng bán thành phẩm"
+        },
+        {
+          "level": 3,
+          "node_name": "Level_3",
+          "tier_title_vi": "Đại Lò Quốc Bảo Đông Sơn – Đúc Trống Cổ Loa",
+          "dimensions_m": {
+            "width_x": 9.2,
+            "depth_z": 8.2,
+            "height_y": 6.8,
+            "footprint_area_m2": 75.44,
+            "collision_radius_m": 5.5
+          },
+          "upgrade_cost": {
+            "rice": 140,
+            "bronze": 70,
+            "wood": 130,
+            "population_required": 3
+          },
+          "dawn_production": {
+            "rice": 0,
+            "bronze": 90,
+            "wood": 0,
+            "pop_cap_bonus": 0,
+            "payback_waves": 2.78
+          },
+          "combat_stats": {
+            "hp": 1450,
+            "armor": 7,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0
+          },
+          "unlocks_and_passives": [
+            "Đúc +90 Đồng mỗi bình minh; rèn giáp đồng cộng thêm +1 giáp cho bộ binh Âu Lạc xuất trận từ Doanh trại lân cận"
+          ],
+          "architectural_level_detail": "Lò cao ốp đá – đồng patina xanh cổ kính, máng rót đồng nóng chảy rực sáng vào khuôn phôi Trống Đồng Cổ Loa đặt giữa sân xưởng.",
+          "pbr_visual_progression_v2": "L3: Lò luyện đôi cao cổ, rãnh rót đồng nóng chảy Emissive rực sáng và bệ trưng bày trống đồng"
+        }
+      ]
+    },
+    {
+      "building_id": "bld_river_dock",
+      "order_index": 5,
+      "asset_task_id": "PG09",
+      "name_vi": "Bến Thuyền Sông Hoàng Giang",
+      "name_en": "Hoang Giang River Dock",
+      "category": "ECONOMY_NAVAL",
+      "allowed_rings": [
+        "RING_OUTER"
+      ],
+      "max_instances": 3,
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_river_dock_l1_l3.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG09_dock_qa.jpg",
+        "required_nodes": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ],
+        "palette_groups": [
+          "thatch_and_warm_wood",
+          "water_moat_hoang_giang",
+          "bamboo_and_rice",
+          "aulac_lacquer_red_gold"
+        ],
+        "recommended_tris_total": 1850,
+        "v2_verified_drive_file": {
+          "file_name": "bld_river_dock_l1_l3.glb",
+          "drive_file_id": "1ZZ9BXLatdYhusgtsU_46chy3GPg3DTd4",
+          "drive_url": "https://drive.google.com/file/d/1ZZ9BXLatdYhusgtsU_46chy3GPg3DTd4/view?usp=drivesdk",
+          "file_size_bytes": 409468,
+          "file_size_mb": 0.3905,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512",
+            "emissive_256"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_ironwood_aged",
+            "mat_thatch_palm_gold",
+            "mat_dong_son_bronze",
+            "mat_torch_ember_emissive"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": true,
+          "night_emissive_features": "Đèn bão mũi cầu tàu và đuốc dẫn luồng sông Hoàng Giang ban đêm"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG09",
+          "v3_status": "completed",
+          "drive_file_id": "1qKSEQKATXQBwSAdGJOjmwKVBLdg_p7nr",
+          "reference_file": "REFINE_PG09_v3_report.json",
+          "view_url": "https://drive.google.com/file/d/1qKSEQKATXQBwSAdGJOjmwKVBLdg_p7nr/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Khai thác lợi thế thủy đạo sông Hoàng Giang (sông Thiếp) thông với sông Hồng, sông Cầu và hồ Đầm Cả bên trong Cổ Loa. Gồm cầu gỗ đóng hàng cọc lim xuống lòng sông, giàn tời trục gỗ kéo bè lâm sản, nhà bến mái thuyền cong và ụ neo Chiến thuyền mũi cong Đông Sơn.",
+      "gameplay_role": "Khai thác Gỗ (Wood) và Lúa (Rice) thương thuyền đường sông (từ L2 thu thêm Đồng mậu dịch), đồng thời cung cấp vị trí đóng và neo đậu Chiến thuyền mũi cong Đông Sơn (VO07) chặn thuyền đổ bộ quân Tần.",
+      "levels": [
+        {
+          "level": 1,
+          "node_name": "Level_1",
+          "tier_title_vi": "Bến Cọc Gỗ & Bè Tre Thượng Nguồn",
+          "dimensions_m": {
+            "width_x": 10.0,
+            "depth_z": 7.0,
+            "height_y": 3.8,
+            "footprint_area_m2": 70.0,
+            "collision_radius_m": 5.5
+          },
+          "upgrade_cost": {
+            "rice": 40,
+            "bronze": 10,
+            "wood": 60,
+            "population_required": 1
+          },
+          "dawn_production": {
+            "rice": 18,
+            "bronze": 0,
+            "wood": 28,
+            "pop_cap_bonus": 0,
+            "warboat_slots": 1
+          },
+          "combat_stats": {
+            "hp": 600,
+            "armor": 2,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0
+          },
+          "unlocks_and_passives": [
+            "Thu nhận +28 Gỗ, +18 Lúa mỗi bình minh và duy trì 1 Chiến thuyền mũi cong Đông Sơn tuần tra sông"
+          ],
+          "architectural_level_detail": "Cầu sàn ván gỗ đóng 6 cọc lim xuống nước, chồng gỗ tròn trên bến và mái tranh che hàng.",
+          "pbr_visual_progression_v2": "L1: Cầu tàu cọc gỗ lim đóng ngập nước, ván sàn ghép thớ ẩm và cọc buộc thuyền"
+        },
+        {
+          "level": 2,
+          "node_name": "Level_2",
+          "tier_title_vi": "Thương Cảng Giàn Tời & Thủy Trại Hoàng Giang",
+          "dimensions_m": {
+            "width_x": 11.5,
+            "depth_z": 8.0,
+            "height_y": 5.0,
+            "footprint_area_m2": 92.0,
+            "collision_radius_m": 6.3
+          },
+          "upgrade_cost": {
+            "rice": 80,
+            "bronze": 30,
+            "wood": 100,
+            "population_required": 2
+          },
+          "dawn_production": {
+            "rice": 36,
+            "bronze": 8,
+            "wood": 52,
+            "pop_cap_bonus": 0,
+            "warboat_slots": 2
+          },
+          "combat_stats": {
+            "hp": 1020,
+            "armor": 4,
+            "attack_range_m": 20.0,
+            "attack_damage": 18,
+            "bolts_per_volley": 1,
+            "attack_interval_sec": 1.4,
+            "dps": 12.86,
+            "armor_penetration": 4
+          },
+          "unlocks_and_passives": [
+            "Thu nhận +52 Gỗ, +36 Lúa, +8 Đồng mỗi bình minh và duy trì 2 Chiến thuyền mũi cong Đông Sơn"
+          ],
+          "architectural_level_detail": "Cầu tàu chữ T mở rộng, khung giàn tời kéo hàng, nhà kho mái cong ven sông và chòi gác bắn nỏ bảo vệ bến.",
+          "pbr_visual_progression_v2": "L2: Bổ sung cần tời hàng ròng rọc gỗ đồng, mái che bến hàng và kiện thóc buộc dây mây"
+        },
+        {
+          "level": 3,
+          "node_name": "Level_3",
+          "tier_title_vi": "Quân Cảng Đầm Cả – Đại Thủy Quân Âu Lạc",
+          "dimensions_m": {
+            "width_x": 13.0,
+            "depth_z": 9.0,
+            "height_y": 6.2,
+            "footprint_area_m2": 117.0,
+            "collision_radius_m": 7.1
+          },
+          "upgrade_cost": {
+            "rice": 135,
+            "bronze": 65,
+            "wood": 160,
+            "population_required": 3
+          },
+          "dawn_production": {
+            "rice": 65,
+            "bronze": 18,
+            "wood": 88,
+            "pop_cap_bonus": 0,
+            "warboat_slots": 3
+          },
+          "combat_stats": {
+            "hp": 1600,
+            "armor": 6,
+            "attack_range_m": 24.0,
+            "attack_damage": 24,
+            "bolts_per_volley": 2,
+            "attack_interval_sec": 1.3,
+            "dps": 36.92,
+            "armor_penetration": 6
+          },
+          "unlocks_and_passives": [
+            "Thu nhận +88 Gỗ, +65 Lúa, +18 Đồng mỗi bình minh và duy trì đội 3 Chiến thuyền mũi cong Đông Sơn Cấp 3"
+          ],
+          "architectural_level_detail": "Bến kè đá tảng kết hợp sàn gỗ lim sơn đỏ, 2 cần trục giàn tời lớn, lầu chỉ huy thủy quân cắm đại kỳ Chim Lạc và đuốc dẫn luồng.",
+          "pbr_visual_progression_v2": "L3: Bến thủy quân hai nhánh có mái ngói cong, cần cẩu trục kép và trụ đèn hiệu mũi bến"
+        }
+      ]
+    },
+    {
+      "building_id": "bld_market",
+      "order_index": 6,
+      "asset_task_id": "PG10",
+      "name_vi": "Chợ Bến Giao Thương Phong Khê",
+      "name_en": "Phong Khe Trading Market",
+      "category": "ECONOMY_TRADE",
+      "allowed_rings": [
+        "RING_MIDDLE",
+        "RING_OUTER"
+      ],
+      "max_instances": 2,
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_market_l1_l3.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG10_market_qa.jpg",
+        "required_nodes": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ],
+        "palette_groups": [
+          "aulac_lacquer_red_gold",
+          "thatch_and_warm_wood",
+          "dong_son_bronze",
+          "bamboo_and_rice"
+        ],
+        "recommended_tris_total": 1950,
+        "v2_verified_drive_file": {
+          "file_name": "bld_market_l1_l3.glb",
+          "drive_file_id": "1hli7uc2oRAqELvIw4M0PlW0yUWLKYx_S",
+          "drive_url": "https://drive.google.com/file/d/1hli7uc2oRAqELvIw4M0PlW0yUWLKYx_S/view?usp=drivesdk",
+          "file_size_bytes": 481204,
+          "file_size_mb": 0.4589,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512",
+            "emissive_256"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_ironwood_aged",
+            "mat_lacquer_red_gold",
+            "mat_thatch_palm_gold",
+            "mat_dong_son_bronze"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": true,
+          "night_emissive_features": "Dãy đèn lồng vải đỏ - vàng ấm dọc sạp giao thương Phong Khê"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG10",
+          "v3_status": "completed",
+          "drive_file_id": "1e3-nvTjWQdJCQs879SqiQ_HdkdCKlvrX",
+          "reference_file": "REFINE_PG10_v3_report.json",
+          "view_url": "https://drive.google.com/file/d/1e3-nvTjWQdJCQs879SqiQ_HdkdCKlvrX/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Tổ hợp sạp hàng mái tranh – khung tre gỗ truyền thống vùng Phong Khê – Hoàng Giang, bày bán chum vại gốm nung hoa văn thừng, dải lụa nhuộm đỏ vàng, thảo dược, gia vị và công cụ đồng trao đổi giữa đồng bằng châu thổ và miền thượng du.",
+      "gameplay_role": "Sinh lợi tức đa tài nguyên (Lúa + Đồng + Gỗ), cộng hưởng tăng % sản lượng cho các công trình kinh tế lân cận và mở tính năng đổi Lúa/Gỗ lấy Đồng theo tỷ giá ưu đãi.",
+      "levels": [
+        {
+          "level": 1,
+          "node_name": "Level_1",
+          "tier_title_vi": "Sạp Chợ Phiên Mái Tranh",
+          "dimensions_m": {
+            "width_x": 8.0,
+            "depth_z": 7.0,
+            "height_y": 4.0,
+            "footprint_area_m2": 56.0,
+            "collision_radius_m": 4.8
+          },
+          "upgrade_cost": {
+            "rice": 50,
+            "bronze": 15,
+            "wood": 55,
+            "population_required": 1
+          },
+          "dawn_production": {
+            "rice": 20,
+            "bronze": 10,
+            "wood": 18,
+            "pop_cap_bonus": 0,
+            "adjacency_bonus_pct": 10
+          },
+          "combat_stats": {
+            "hp": 480,
+            "armor": 1,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0
+          },
+          "unlocks_and_passives": [
+            "Cộng hưởng +10% sản lượng công trình kinh tế trong bán kính 28m; mở đổi 100 Lúa -> 28 Đồng, 100 Gỗ -> 30 Đồng"
+          ],
+          "architectural_level_detail": "2 sạp hàng mái tranh, chum vại gốm thô, thúng thóc và sọt gia vị.",
+          "pbr_visual_progression_v2": "L1: Sạp hàng khung tre gỗ, bạt vải thổ cẩm và thúng gạo, gốm đất nung xếp tầng"
+        },
+        {
+          "level": 2,
+          "node_name": "Level_2",
+          "tier_title_vi": "Phố Chợ Gốm Lụa Hoàng Giang",
+          "dimensions_m": {
+            "width_x": 9.0,
+            "depth_z": 8.0,
+            "height_y": 4.9,
+            "footprint_area_m2": 72.0,
+            "collision_radius_m": 5.4
+          },
+          "upgrade_cost": {
+            "rice": 95,
+            "bronze": 35,
+            "wood": 95,
+            "population_required": 2
+          },
+          "dawn_production": {
+            "rice": 42,
+            "bronze": 22,
+            "wood": 36,
+            "pop_cap_bonus": 0,
+            "adjacency_bonus_pct": 15
+          },
+          "combat_stats": {
+            "hp": 820,
+            "armor": 2,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0
+          },
+          "unlocks_and_passives": [
+            "Cộng hưởng +15% sản lượng kinh tế trong bán kính 34m; nâng tỷ giá đổi 100 Lúa -> 34 Đồng, 100 Gỗ -> 36 Đồng"
+          ],
+          "architectural_level_detail": "3 gian sạp gỗ xếp chữ L, khung căng tấm lụa đỏ và vàng nghệ, dãy chum gốm men nâu và xe kéo gỗ.",
+          "pbr_visual_progression_v2": "L2: Nhà lồng chợ mái tranh rộng, bàn cân đồng thau và cờ hiệu giao thương sơn son"
+        },
+        {
+          "level": 3,
+          "node_name": "Level_3",
+          "tier_title_vi": "Đô Thị Thương Hội Bách Việt",
+          "dimensions_m": {
+            "width_x": 10.0,
+            "depth_z": 9.0,
+            "height_y": 5.8,
+            "footprint_area_m2": 90.0,
+            "collision_radius_m": 6.0
+          },
+          "upgrade_cost": {
+            "rice": 160,
+            "bronze": 75,
+            "wood": 150,
+            "population_required": 2
+          },
+          "dawn_production": {
+            "rice": 78,
+            "bronze": 42,
+            "wood": 65,
+            "pop_cap_bonus": 0,
+            "adjacency_bonus_pct": 22
+          },
+          "combat_stats": {
+            "hp": 1280,
+            "armor": 4,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0
+          },
+          "unlocks_and_passives": [
+            "Cộng hưởng +22% sản lượng kinh tế trong bán kính 40m; tỷ giá tối ưu 100 Lúa -> 40 Đồng, 100 Gỗ -> 42 Đồng"
+          ],
+          "architectural_level_detail": "Đình chợ trung tâm mái thuyền sơn son thếp đồng, quầy lụa – hương liệu – đồ đồng mỹ nghệ và cổng chợ treo cờ hiệu Chim Lạc.",
+          "pbr_visual_progression_v2": "L3: Quần thể chợ bến mái ngói cong hình thuyền, cổng tam quan gỗ lim và đèn lồng rực sáng"
+        }
+      ]
+    },
+    {
+      "building_id": "bld_barracks",
+      "order_index": 7,
+      "asset_task_id": "PG11",
+      "name_vi": "Doanh Trại & Trường Bắn Cao Lỗ",
+      "name_en": "Cao Lo Barracks & Archery Range",
+      "category": "MILITARY_GARRISON",
+      "allowed_rings": [
+        "RING_INNER",
+        "RING_MIDDLE",
+        "RING_OUTER"
+      ],
+      "max_instances": 4,
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_barracks_l1_l3.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG11_barracks_qa.jpg",
+        "required_nodes": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ],
+        "palette_groups": [
+          "thatch_and_warm_wood",
+          "dong_son_bronze",
+          "aulac_lacquer_red_gold",
+          "earth_rammed_coloa"
+        ],
+        "recommended_tris_total": 2300,
+        "v2_verified_drive_file": {
+          "file_name": "bld_barracks_l1_l3.glb",
+          "drive_file_id": "1zjHwKzP9XA35n-YDkyOHUdRUJU29wHGW",
+          "drive_url": "https://drive.google.com/file/d/1zjHwKzP9XA35n-YDkyOHUdRUJU29wHGW/view?usp=drivesdk",
+          "file_size_bytes": 471840,
+          "file_size_mb": 0.45,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512",
+            "emissive_256"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_ironwood_aged",
+            "mat_rammed_earth_coloa",
+            "mat_lacquer_red_gold",
+            "mat_dong_son_bronze"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": true,
+          "night_emissive_features": "Bếp lửa doanh trại và cặp đuốc cổng thao trường Cao Lỗ"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG11",
+          "v3_status": "completed",
+          "drive_file_id": "13_bSLydwsF2qjSm5l9UfFhpu1yQj_UTY",
+          "reference_file": "REFINE_PG11_v3_report.json",
+          "view_url": "https://drive.google.com/file/d/13_bSLydwsF2qjSm5l9UfFhpu1yQj_UTY/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Trường huấn luyện quân chủ lực của danh tướng Cao Lỗ tại Cổ Loa. Kết cấu gồm nhà binh khung gỗ lim mái cong, giá dựng giáo đồng và rìu chiến Đông Sơn, hàng bia rơm đồng tâm tập bắn nỏ liên châu, bục điểm binh treo trống lệnh và sân đất nện tập đội hình.",
+      "gameplay_role": "Huấn luyện và tự động tái bổ sung các phân đội quân Âu Lạc (Bộ binh giáo đồng VO03, Xạ thủ nỏ liên châu VO04, Chiến binh rìu Đông Sơn VO05, Kỵ binh trinh sát VO09, Voi chiến VO06) chốt giữ tại điểm tập kết do người chơi chỉ định.",
+      "levels": [
+        {
+          "level": 1,
+          "node_name": "Level_1",
+          "tier_title_vi": "Trại Dân Binh Giáo Đồng & Trường Tập Nỏ",
+          "dimensions_m": {
+            "width_x": 10.0,
+            "depth_z": 8.5,
+            "height_y": 4.8,
+            "footprint_area_m2": 85.0,
+            "collision_radius_m": 5.8
+          },
+          "upgrade_cost": {
+            "rice": 50,
+            "bronze": 15,
+            "wood": 60,
+            "population_required": 2
+          },
+          "dawn_production": {
+            "rice": 0,
+            "bronze": 0,
+            "wood": 0,
+            "pop_cap_bonus": 0
+          },
+          "combat_stats": {
+            "hp": 750,
+            "armor": 4,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0,
+            "respawn_interval_sec": 18.0,
+            "max_squads": 1
+          },
+          "unlocks_and_passives": [
+            "Xuất 1 phân đội Cấp 1 (4 Bộ binh giáo đồng hoặc 4 Xạ thủ nỏ), tự động hồi quân mỗi 18 giây"
+          ],
+          "architectural_level_detail": "Nhà trại gỗ mái dốc, 2 bia rơm tập bắn nỏ, giá dựng 4 ngọn giáo đồng bên sân tập.",
+          "pbr_visual_progression_v2": "L1: Lán binh sĩ khung gỗ lim, giá giáo đồng, bia rơm tập bắn nỏ và hàng rào cọc tre"
+        },
+        {
+          "level": 2,
+          "node_name": "Level_2",
+          "tier_title_vi": "Doanh Trại Tinh Binh Đông Sơn",
+          "dimensions_m": {
+            "width_x": 11.0,
+            "depth_z": 9.5,
+            "height_y": 5.8,
+            "footprint_area_m2": 104.5,
+            "collision_radius_m": 6.4
+          },
+          "upgrade_cost": {
+            "rice": 95,
+            "bronze": 45,
+            "wood": 105,
+            "population_required": 3
+          },
+          "dawn_production": {
+            "rice": 0,
+            "bronze": 0,
+            "wood": 0,
+            "pop_cap_bonus": 0
+          },
+          "combat_stats": {
+            "hp": 1300,
+            "armor": 7,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0,
+            "respawn_interval_sec": 14.0,
+            "max_squads": 2
+          },
+          "unlocks_and_passives": [
+            "Duy trì 2 phân đội Cấp 2 (mở khóa Chiến binh rìu Đông Sơn phá khiên & Kỵ binh trinh sát), hồi quân mỗi 14 giây"
+          ],
+          "architectural_level_detail": "Nhà binh mái thuyền mở rộng có rào gỗ bảo vệ, 3 bia tập bắn nỏ, giá khiên gỗ viền đồng và trống lệnh đồng.",
+          "pbr_visual_progression_v2": "L2: Nhà chỉ huy mái ngói đất nung, sân tập lát đất nện phẳng và giá khiên đồng Âu Lạc"
+        },
+        {
+          "level": 3,
+          "node_name": "Level_3",
+          "tier_title_vi": "Đại Doanh Thần Cơ Cao Lỗ & Bành Voi Chiến",
+          "dimensions_m": {
+            "width_x": 12.0,
+            "depth_z": 10.5,
+            "height_y": 6.8,
+            "footprint_area_m2": 126.0,
+            "collision_radius_m": 7.0
+          },
+          "upgrade_cost": {
+            "rice": 165,
+            "bronze": 95,
+            "wood": 165,
+            "population_required": 4
+          },
+          "dawn_production": {
+            "rice": 0,
+            "bronze": 0,
+            "wood": 0,
+            "pop_cap_bonus": 0
+          },
+          "combat_stats": {
+            "hp": 2100,
+            "armor": 10,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0,
+            "respawn_interval_sec": 10.0,
+            "max_squads": 3
+          },
+          "unlocks_and_passives": [
+            "Duy trì 3 phân đội tinh nhuệ Cấp 3 hoặc biên chế Voi Chiến Âu Lạc (VO06) bành sơn đỏ, hồi quân nhanh 10 giây"
+          ],
+          "architectural_level_detail": "Đại doanh sơn đỏ nẹp đồng, cổng doanh trại treo cờ hiệu Chim Lạc, đài chỉ huy gỗ cao, khung bành voi chiến và giá nỏ liên châu.",
+          "pbr_visual_progression_v2": "L3: Doanh trại kiên cố có chòi giám sát, cờ hiệu đại quân đỏ-vàng và đài trống thúc quân"
+        }
+      ]
+    },
+    {
+      "building_id": "bld_gatehouse",
+      "order_index": 8,
+      "asset_task_id": "PG13",
+      "name_vi": "Cổng Thành Chồng Diêm & Cầu Rút",
+      "name_en": "Co Loa Gatehouse & Drawbridge",
+      "category": "DEFENSE_GATEHOUSE",
+      "allowed_rings": [
+        "RING_INNER",
+        "RING_MIDDLE",
+        "RING_OUTER"
+      ],
+      "max_instances": 5,
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_gatehouse_l1_l3.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG13_gate_qa.jpg",
+        "required_nodes": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ],
+        "palette_groups": [
+          "earth_rammed_coloa",
+          "thatch_and_warm_wood",
+          "dong_son_bronze",
+          "aulac_lacquer_red_gold"
+        ],
+        "recommended_tris_total": 2650,
+        "v2_verified_drive_file": {
+          "file_name": "bld_gatehouse_l1_l3.glb",
+          "drive_file_id": "17CeN8goQflU6oFWlDEgZ6nfLSoOkZwWW",
+          "drive_url": "https://drive.google.com/file/d/17CeN8goQflU6oFWlDEgZ6nfLSoOkZwWW/view?usp=drivesdk",
+          "file_size_bytes": 715520,
+          "file_size_mb": 0.6824,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512",
+            "emissive_256"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_rammed_earth_coloa",
+            "mat_ironwood_aged",
+            "mat_terracotta_boat_tile",
+            "mat_dong_son_bronze"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": true,
+          "night_emissive_features": "Hai đài đuốc canh cổng thành và ánh lửa lỗ châu mai ban đêm"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG13",
+          "v3_status": "v3_locked_in_progress",
+          "drive_file_id": "1AoPc6raxuoQ6-zu_OhTvaezl_Fqp2shh",
+          "reference_file": "REFINE_PG13_v3.lock.json",
+          "view_url": "https://drive.google.com/file/d/1AoPc6raxuoQ6-zu_OhTvaezl_Fqp2shh/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Trấn giữ các cửa ngõ chiến lược xuyên qua hào nước và 3 vòng lũy đất Cổ Loa. Hai bên là mố tường đất nện vát taluy kè đá cuội, chính giữa là hai cánh cửa gỗ lim đóng đinh đồng chống xe đục cổng, bên trên dựng lầu vọng gác 2 mái chồng diêm Đông Sơn, phía trước nối cầu gỗ rút qua hào.",
+      "gameplay_role": "Chốt chặn giao thông thông minh: mở lối cho quân Âu Lạc xuất kích nhưng khóa chặt đường tiến của bộ binh, kỵ binh và Xe đục cổng quân Tần; tích hợp vị trí đồn trú xạ thủ trên lầu cổng.",
+      "levels": [
+        {
+          "level": 1,
+          "node_name": "Level_1",
+          "tier_title_vi": "Cổng Gỗ Đắp Đất & Cầu Ván Hào",
+          "dimensions_m": {
+            "width_x": 9.5,
+            "depth_z": 7.5,
+            "height_y": 6.8,
+            "footprint_area_m2": 71.25,
+            "collision_radius_m": 5.4
+          },
+          "upgrade_cost": {
+            "rice": 20,
+            "bronze": 10,
+            "wood": 55,
+            "population_required": 1
+          },
+          "dawn_production": {
+            "rice": 0,
+            "bronze": 0,
+            "wood": 0,
+            "pop_cap_bonus": 0
+          },
+          "combat_stats": {
+            "hp": 1250,
+            "armor": 7,
+            "garrison_slots": 2,
+            "attack_range_m": 16.0,
+            "attack_damage": 16,
+            "bolts_per_volley": 2,
+            "attack_interval_sec": 1.35,
+            "dps": 23.7,
+            "armor_penetration": 3
+          },
+          "unlocks_and_passives": [
+            "Đồn trú 2 xạ thủ trên chòi cổng bắn phủ mặt cầu hào (tầm 16m)"
+          ],
+          "architectural_level_detail": "Hai trụ đất nện ép khung cổng gỗ lim, vọng gác mái tranh đơn và cầu ván gỗ bắc ngang hào.",
+          "pbr_visual_progression_v2": "L1: Cổng gỗ lim kẹp hai khối tường đất nện vát nghiêng, cửa gỗ đóng đinh đồng"
+        },
+        {
+          "level": 2,
+          "node_name": "Level_2",
+          "tier_title_vi": "Lầu Cổng Chồng Diêm Đai Đồng & Cầu Rút",
+          "dimensions_m": {
+            "width_x": 10.5,
+            "depth_z": 8.5,
+            "height_y": 8.6,
+            "footprint_area_m2": 89.25,
+            "collision_radius_m": 6.0
+          },
+          "upgrade_cost": {
+            "rice": 45,
+            "bronze": 35,
+            "wood": 105,
+            "population_required": 1
+          },
+          "dawn_production": {
+            "rice": 0,
+            "bronze": 0,
+            "wood": 0,
+            "pop_cap_bonus": 0
+          },
+          "combat_stats": {
+            "hp": 2350,
+            "armor": 11,
+            "garrison_slots": 4,
+            "attack_range_m": 20.0,
+            "attack_damage": 20,
+            "bolts_per_volley": 4,
+            "attack_interval_sec": 1.3,
+            "dps": 61.54,
+            "armor_penetration": 5
+          },
+          "unlocks_and_passives": [
+            "Đồn trú 4 xạ thủ trên lầu chồng diêm; cầu rút kéo lên giảm 25% sát thương từ Xe đục cổng (enemy_qin_ram)"
+          ],
+          "architectural_level_detail": "Vọng gác 2 tầng mái chồng diêm cong vút, cánh cổng nẹp đai đồng đinh tán, hệ ròng rọc tời gỗ kéo cầu rút.",
+          "pbr_visual_progression_v2": "L2: Lầu cổng chồng diêm mái ngói cong, hệ thống tời cầu rút dây thừng - xích đồng"
+        },
+        {
+          "level": 3,
+          "node_name": "Level_3",
+          "tier_title_vi": "Quan Ải Huyền Vũ Bọc Đồng & Lầu Nỏ Liên Châu",
+          "dimensions_m": {
+            "width_x": 11.5,
+            "depth_z": 9.5,
+            "height_y": 10.5,
+            "footprint_area_m2": 109.25,
+            "collision_radius_m": 6.6
+          },
+          "upgrade_cost": {
+            "rice": 90,
+            "bronze": 80,
+            "wood": 175,
+            "population_required": 2
+          },
+          "dawn_production": {
+            "rice": 0,
+            "bronze": 0,
+            "wood": 0,
+            "pop_cap_bonus": 0
+          },
+          "combat_stats": {
+            "hp": 4100,
+            "armor": 16,
+            "garrison_slots": 6,
+            "attack_range_m": 24.0,
+            "attack_damage": 24,
+            "bolts_per_volley": 6,
+            "attack_interval_sec": 1.25,
+            "dps": 115.2,
+            "armor_penetration": 8
+          },
+          "unlocks_and_passives": [
+            "Đồn trú 6 xạ thủ tinh nhuệ; cửa bọc đồng giảm 40% sát thương Xe đục cổng và phản 15 sát thương chông đồng"
+          ],
+          "architectural_level_detail": "Mố thành kè đá hộc lớn, cánh cửa bọc tấm đồng thau chạm mặt trống đồng, lầu gác 2 mái sơn son đầu đao Chim Lạc và đuốc lửa rực sáng.",
+          "pbr_visual_progression_v2": "L3: Thành lâu 2 tầng kiên cố bọc giáp đồng, ụ bắn sườn và cặp đuốc hiệu rực sáng"
+        }
+      ]
+    },
+    {
+      "building_id": "bld_crossbow_tower",
+      "order_index": 9,
+      "asset_task_id": "PG14",
+      "name_vi": "Tháp Nỏ Liên Châu Cao Lỗ",
+      "name_en": "Cao Lo Repeating Crossbow Tower",
+      "category": "DEFENSE_TOWER",
+      "allowed_rings": [
+        "RING_INNER",
+        "RING_MIDDLE",
+        "RING_OUTER"
+      ],
+      "max_instances": 10,
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_crossbow_tower_l1_l3.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG14_tower_qa.jpg",
+        "required_nodes": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ],
+        "rotatable_weapon_node": "turret",
+        "projectile_asset_ref": "02_ASSETS_3D/vfx/vfx_projectiles_traps.glb",
+        "palette_groups": [
+          "thatch_and_warm_wood",
+          "dong_son_bronze",
+          "earth_rammed_coloa",
+          "aulac_lacquer_red_gold"
+        ],
+        "recommended_tris_total": 2400,
+        "v2_verified_drive_file": {
+          "file_name": "bld_crossbow_tower_l1_l3.glb",
+          "drive_file_id": "1l_k-KH5xau5cLcrNNBFOy0UGiZ1LagUr",
+          "drive_url": "https://drive.google.com/file/d/1l_k-KH5xau5cLcrNNBFOy0UGiZ1LagUr/view?usp=drivesdk",
+          "file_size_bytes": 349256,
+          "file_size_mb": 0.3331,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512",
+            "emissive_256"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_rammed_earth_coloa",
+            "mat_ironwood_aged",
+            "mat_dong_son_bronze",
+            "mat_torch_ember_emissive"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": true,
+          "night_emissive_features": "Rãnh nạp tên đồng phát quang nhẹ và đèn hiệu đỉnh tháp nỏ"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG14",
+          "v3_status": "completed",
+          "drive_file_id": "1B56auN_FJ1UTgRMrC1ds4OdrFr8Am5SS",
+          "reference_file": "REFINE_PG14_v3_report.json",
+          "view_url": "https://drive.google.com/file/d/1B56auN_FJ1UTgRMrC1ds4OdrFr8Am5SS/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Đỉnh cao quân giới Âu Lạc gắn liền với danh tướng Cao Lỗ và lẫy Nỏ Thần Kim Quy. Đặt trên cao độ mặt thành Cổ Loa (nhận +25% tầm bắn và +20% sát thương cao điểm), phần bệ vũ khí trên đỉnh đóng gói trong node `turret` xoay 360 độ: từ chòi gỗ nỏ đơn (L1) tiến hóa lên tháp gỗ 2 tầng mái che (L2) và pháo đài Nỏ Thần đa nòng bằng đồng thau (L3) bắn chùm 5 mũi tên đồng 3 cạnh Cầu Vực.",
+      "gameplay_role": "Trụ cột hỏa lực tầm xa tiêu diệt bộ binh, kỵ binh, thuyền đổ bộ và tháp công thành địch dọc theo mê cung xoắn ốc 3 vòng thành.",
+      "levels": [
+        {
+          "level": 1,
+          "node_name": "Level_1",
+          "tier_title_vi": "Chòi Nỏ Gỗ Tiền Tiêu",
+          "dimensions_m": {
+            "width_x": 4.2,
+            "depth_z": 4.2,
+            "height_y": 6.5,
+            "footprint_area_m2": 17.64,
+            "collision_radius_m": 2.6
+          },
+          "upgrade_cost": {
+            "rice": 25,
+            "bronze": 15,
+            "wood": 45,
+            "population_required": 1
+          },
+          "dawn_production": {
+            "rice": 0,
+            "bronze": 0,
+            "wood": 0,
+            "pop_cap_bonus": 0
+          },
+          "combat_stats": {
+            "hp": 520,
+            "armor": 4,
+            "attack_range_m": 22.0,
+            "attack_damage": 22,
+            "bolts_per_volley": 1,
+            "attack_interval_sec": 1.15,
+            "dps": 19.13,
+            "armor_penetration": 4
+          },
+          "unlocks_and_passives": [
+            "Bắn điểm xạ 1 mũi tên đồng 3 cạnh mỗi 1.15s (khi đặt trên mặt thành cao nhận x1.25 tầm bắn lên 27.5m)"
+          ],
+          "architectural_level_detail": "Chòi 4 cột gỗ giằng chéo cao 6.5m, sàn đỉnh rào tre vát nhọn, node `turret` gắn giá nỏ gỗ cánh đơn.",
+          "pbr_visual_progression_v2": "L1: Chân tháp đất nện vát, khung sàn gỗ lim và nỏ đơn xoay trên node turret"
+        },
+        {
+          "level": 2,
+          "node_name": "Level_2",
+          "tier_title_vi": "Tháp Nỏ Hai Tầng Mái Gỗ",
+          "dimensions_m": {
+            "width_x": 5.0,
+            "depth_z": 5.0,
+            "height_y": 8.8,
+            "footprint_area_m2": 25.0,
+            "collision_radius_m": 3.1
+          },
+          "upgrade_cost": {
+            "rice": 55,
+            "bronze": 45,
+            "wood": 85,
+            "population_required": 1
+          },
+          "dawn_production": {
+            "rice": 0,
+            "bronze": 0,
+            "wood": 0,
+            "pop_cap_bonus": 0
+          },
+          "combat_stats": {
+            "hp": 960,
+            "armor": 7,
+            "attack_range_m": 26.0,
+            "attack_damage": 28,
+            "bolts_per_volley": 3,
+            "attack_interval_sec": 1.3,
+            "dps": 64.62,
+            "armor_penetration": 7
+          },
+          "unlocks_and_passives": [
+            "Bắn loạt 3 mũi tên đồng hình rẻ quạt (84 tổng sát thương/loạt, DPS 64.62; trên mặt thành tầm bắn đạt 32.5m)"
+          ],
+          "architectural_level_detail": "Tháp 2 tầng khung gỗ lim ốp ván chắn tên, mái gỗ cong Đông Sơn che buồng bắn, node `turret` gắn ống tên Liên Châu 3 rãnh đồng.",
+          "pbr_visual_progression_v2": "L2: Tháp cao bọc gỗ lim đinh đồng, mái che chóp thuyền và nỏ liên châu 3 rãnh"
+        },
+        {
+          "level": 3,
+          "node_name": "Level_3",
+          "tier_title_vi": "Pháo Đài Nỏ Thần Đa Nòng Đồng Thau",
+          "dimensions_m": {
+            "width_x": 5.8,
+            "depth_z": 5.8,
+            "height_y": 11.2,
+            "footprint_area_m2": 33.64,
+            "collision_radius_m": 3.6
+          },
+          "upgrade_cost": {
+            "rice": 110,
+            "bronze": 115,
+            "wood": 140,
+            "population_required": 2
+          },
+          "dawn_production": {
+            "rice": 0,
+            "bronze": 0,
+            "wood": 0,
+            "pop_cap_bonus": 0
+          },
+          "combat_stats": {
+            "hp": 1650,
+            "armor": 11,
+            "attack_range_m": 31.0,
+            "attack_damage": 38,
+            "bolts_per_volley": 5,
+            "attack_interval_sec": 1.35,
+            "dps": 140.74,
+            "armor_penetration": 11
+          },
+          "unlocks_and_passives": [
+            "Pháo đài Nỏ Thần bắn chùm 5 mũi tên đồng 3 cạnh xuyên giáp cao (190 tổng sát thương/loạt, DPS 140.74; trên mặt thành tầm bắn đạt 38.75m)"
+          ],
+          "architectural_level_detail": "Đế tháp kè đá tảng và đất nện laterite, thân tháp gỗ sơn đỏ nẹp đồng thau, node `turret` đặt cỗ máy Nỏ Thần đa nòng đúc đồng sải cánh 1.4m rực ánh kim.",
+          "pbr_visual_progression_v2": "L3: Pháo đài Nỏ Thần Cao Lỗ mạ đồng Đông Sơn, bệ xoay turret 360 độ và lửa hiệu đỉnh tháp"
+        }
+      ]
+    },
+    {
+      "building_id": "bld_armory_siege_workshop",
+      "order_index": 10,
+      "asset_task_id": "PG20",
+      "name_vi": "Xưởng Chế Tạo Tên Đồng Ba Cạnh & Khí Giới",
+      "name_en": "Tri-Blade Bronze Arrow & Siege Workshop",
+      "category": "MILITARY_TECH_WORKSHOP",
+      "allowed_rings": [
+        "RING_INNER",
+        "RING_MIDDLE"
+      ],
+      "max_instances": 2,
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_armory_siege_workshop.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG20_armory_qa.jpg",
+        "required_nodes": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ],
+        "palette_groups": [
+          "dong_son_bronze",
+          "thatch_and_warm_wood",
+          "aulac_lacquer_red_gold",
+          "earth_rammed_coloa"
+        ],
+        "recommended_tris_total": 2200,
+        "v2_verified_drive_file": {
+          "file_name": "bld_armory_siege_workshop.glb",
+          "drive_file_id": "1_bJvG8EdoCVoda-beNKllSiUzS9iQjZC",
+          "drive_url": "https://drive.google.com/file/d/1_bJvG8EdoCVoda-beNKllSiUzS9iQjZC/view?usp=drivesdk",
+          "file_size_bytes": 817648,
+          "file_size_mb": 0.7798,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512",
+            "emissive_256"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_ironwood_aged",
+            "mat_dong_son_bronze",
+            "mat_terracotta_boat_tile",
+            "mat_torch_ember_emissive"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": true,
+          "night_emissive_features": "Lò tôi mũi tên đồng 3 cạnh và bàn rèn cơ cấu lẫy nỏ phát sáng"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG20",
+          "v3_status": "v3_locked_in_progress",
+          "drive_file_id": "1sKVC0By6NOYUHnHnOAdHWXeH05KznttO",
+          "reference_file": "REFINE_PG20_v3.lock.json",
+          "view_url": "https://drive.google.com/file/d/1sKVC0By6NOYUHnHnOAdHWXeH05KznttO/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Tái hiện xưởng quân giới quy mô lớn sản xuất kho gần 10.000 mũi tên đồng 3 cạnh Cầu Vực (dài 6–11 cm, mặt cắt tam giác sắc bén kèm chuôi trụ). Công trình gồm gian xưởng gỗ mái thuyền, dãy giá lắp nỏ liên châu, các thùng/bó tên đồng 3 cạnh ánh kim và bệ lắp máy ném đá chống công thành.",
+      "gameplay_role": "Cường hóa sát thương và chỉ số xuyên giáp toàn cục cho mọi mũi tên đồng bắn ra từ Tháp Nỏ Liên Châu, Cổng Thành, Điện Chính, Xạ thủ nỏ và Tướng An Dương Vương / Cao Lỗ.",
+      "levels": [
+        {
+          "level": 1,
+          "node_name": "Level_1",
+          "tier_title_vi": "Xưởng Chuốt Tên Đồng Ba Cạnh Cầu Vực",
+          "dimensions_m": {
+            "width_x": 8.5,
+            "depth_z": 7.5,
+            "height_y": 4.8,
+            "footprint_area_m2": 63.75,
+            "collision_radius_m": 5.1
+          },
+          "upgrade_cost": {
+            "rice": 55,
+            "bronze": 40,
+            "wood": 65,
+            "population_required": 1
+          },
+          "dawn_production": {
+            "rice": 0,
+            "bronze": 0,
+            "wood": 0,
+            "pop_cap_bonus": 0
+          },
+          "combat_stats": {
+            "hp": 680,
+            "armor": 4,
+            "attack_range_m": 0.0,
+            "attack_damage": 0,
+            "bolts_per_volley": 0,
+            "attack_interval_sec": 0.0,
+            "dps": 0.0,
+            "armor_penetration": 0,
+            "global_bolt_damage_bonus_pct": 12,
+            "global_armor_pen_bonus": 2
+          },
+          "unlocks_and_passives": [
+            "Toàn bộ Tháp Nỏ & Xạ thủ nhận +12% sát thương tên đồng và +2 xuyên giáp"
+          ],
+          "architectural_level_detail": "Nhà xưởng khung gỗ, bàn đá mài rãnh 3 cạnh, 4 sọt bó mũi tên đồng và khung cân chỉnh cánh nỏ.",
+          "pbr_visual_progression_v2": "L1: Xưởng mộc - rèn mái tranh khung gỗ lim, giá cung nỏ và thùng mũi tên đồng"
+        },
+        {
+          "level": 2,
+          "node_name": "Level_2",
+          "tier_title_vi": "Quân Khí Xưởng Ống Tên Liên Châu & Bệ Máy Đá",
+          "dimensions_m": {
+            "width_x": 9.5,
+            "depth_z": 8.5,
+            "height_y": 5.8,
+            "footprint_area_m2": 80.75,
+            "collision_radius_m": 5.7
+          },
+          "upgrade_cost": {
+            "rice": 105,
+            "bronze": 85,
+            "wood": 110,
+            "population_required": 2
+          },
+          "dawn_production": {
+            "rice": 0,
+            "bronze": 0,
+            "wood": 0,
+            "pop_cap_bonus": 0
+          },
+          "combat_stats": {
+            "hp": 1150,
+            "armor": 7,
+            "attack_range_m": 30.0,
+            "attack_damage": 45,
+            "bolts_per_volley": 1,
+            "attack_interval_sec": 3.5,
+            "dps": 12.86,
+            "armor_penetration": 8,
+            "global_bolt_damage_bonus_pct": 24,
+            "global_armor_pen_bonus": 4
+          },
+          "unlocks_and_passives": [
+            "Toàn bộ Tháp Nỏ & Xạ thủ nhận +24% sát thương tên đồng và +4 xuyên giáp; bệ máy ném đá sân xưởng pháo kích xe công thành trong tầm 30m"
+          ],
+          "architectural_level_detail": "Mở rộng hiên xưởng lắp giá 6 cây nỏ liên châu đồng, ống đồng nạp tên và 1 bệ máy ném đá gỗ lim.",
+          "pbr_visual_progression_v2": "L2: Mái ngói đất nung mở rộng, bàn chế tác lẫy nỏ liên châu và lò tôi kim loại"
+        },
+        {
+          "level": 3,
+          "node_name": "Level_3",
+          "tier_title_vi": "Thần Cơ Quốc Giám – Kho Vạn Tiễn Kim Quy",
+          "dimensions_m": {
+            "width_x": 10.5,
+            "depth_z": 9.5,
+            "height_y": 6.8,
+            "footprint_area_m2": 99.75,
+            "collision_radius_m": 6.3
+          },
+          "upgrade_cost": {
+            "rice": 175,
+            "bronze": 150,
+            "wood": 170,
+            "population_required": 3
+          },
+          "dawn_production": {
+            "rice": 0,
+            "bronze": 0,
+            "wood": 0,
+            "pop_cap_bonus": 0
+          },
+          "combat_stats": {
+            "hp": 1800,
+            "armor": 10,
+            "attack_range_m": 35.0,
+            "attack_damage": 72,
+            "bolts_per_volley": 1,
+            "attack_interval_sec": 3.0,
+            "dps": 24.0,
+            "armor_penetration": 12,
+            "global_bolt_damage_bonus_pct": 38,
+            "global_armor_pen_bonus": 7
+          },
+          "unlocks_and_passives": [
+            "Toàn bộ Tháp Nỏ & Xạ thủ nhận +38% sát thương tên đồng và +7 xuyên giáp, làm tan rã đội hình Lính khiên nặng quân Tần"
+          ],
+          "architectural_level_detail": "Quân khí giám mái thuyền sơn đỏ nẹp đồng, kho vạn tiễn đồng rực sáng, máy bắn đá hạng nặng bọc đồng và phù điêu lẫy Kim Quy.",
+          "pbr_visual_progression_v2": "L3: Đại công xưởng khí giới Cao Lỗ, cẩu gỗ lắp máy bắn đá và kho tên đồng 3 cạnh ánh kim"
+        }
+      ]
+    }
+  ],
+  "companion_fortifications_and_infrastructure": [
+    {
+      "building_id": "bld_wall_straight_corner",
+      "asset_task_id": "PG12",
+      "name_vi": "Module Tường Đất Cổ Loa & Lũy Tre",
+      "name_en": "Co Loa Rammed-Earth Wall & Bamboo Palisade",
+      "category": "FORTIFICATION_WALL",
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_wall_straight_corner.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG12_wall_qa.jpg",
+        "required_nodes": [
+          "Straight_L1",
+          "Straight_L2",
+          "Straight_L3",
+          "Corner_L1",
+          "Corner_L2",
+          "Corner_L3"
+        ],
+        "v2_verified_drive_file": {
+          "file_name": "bld_wall_straight_corner.glb",
+          "drive_file_id": "1aB7fsoJBtmKRIUg9Av0Kuj1-08U2NYAq",
+          "drive_url": "https://drive.google.com/file/d/1aB7fsoJBtmKRIUg9Av0Kuj1-08U2NYAq/view?usp=drivesdk",
+          "file_size_bytes": 544972,
+          "file_size_mb": 0.5197,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_rammed_earth_coloa",
+            "mat_bamboo_living_dried",
+            "mat_ironwood_aged"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": false,
+          "night_emissive_features": "Không phát sáng chủ động; đón ánh đuốc từ cổng thành và vọng lâu lân cận"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG12",
+          "v3_status": "completed",
+          "drive_file_id": "1u-JwgzOerpieHuOvwvXf8DsY-cIRep5G",
+          "reference_file": "REFINE_PG12_v3_report.json",
+          "view_url": "https://drive.google.com/file/d/1u-JwgzOerpieHuOvwvXf8DsY-cIRep5G/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Đoạn tường thành đất nện laterite vát taluy ngoài dốc đứng, trong thoai thoải có bậc cơ động, kè đá cuội – gốm vỡ dưới chân và cắm hàng rào tre gai vát nhọn trên đỉnh phản sát thương cận chiến.",
+      "levels": [
+        {
+          "level": 1,
+          "dimensions_m": {
+            "width_x": 8.0,
+            "depth_z": 3.6,
+            "height_y": 3.5
+          },
+          "upgrade_cost": {
+            "rice": 0,
+            "bronze": 0,
+            "wood": 25
+          },
+          "combat_stats": {
+            "hp": 900,
+            "armor": 6,
+            "thorn_reflect_damage": 5,
+            "attack_range_m": 0.0
+          },
+          "pbr_visual_progression_v2": "Module tường đất nện Cổ Loa phân lớp địa tầng rõ nét, vát cạnh <= 38 deg kết hợp lũy tre gai và hàng rào gỗ lim"
+        },
+        {
+          "level": 2,
+          "dimensions_m": {
+            "width_x": 8.0,
+            "depth_z": 4.2,
+            "height_y": 4.4
+          },
+          "upgrade_cost": {
+            "rice": 15,
+            "bronze": 10,
+            "wood": 50
+          },
+          "combat_stats": {
+            "hp": 1750,
+            "armor": 10,
+            "thorn_reflect_damage": 10,
+            "attack_range_m": 0.0
+          },
+          "pbr_visual_progression_v2": "Module tường đất nện Cổ Loa phân lớp địa tầng rõ nét, vát cạnh <= 38 deg kết hợp lũy tre gai và hàng rào gỗ lim"
+        },
+        {
+          "level": 3,
+          "dimensions_m": {
+            "width_x": 8.0,
+            "depth_z": 4.8,
+            "height_y": 5.2
+          },
+          "upgrade_cost": {
+            "rice": 30,
+            "bronze": 30,
+            "wood": 90
+          },
+          "combat_stats": {
+            "hp": 3100,
+            "armor": 15,
+            "thorn_reflect_damage": 18,
+            "attack_range_m": 0.0
+          },
+          "pbr_visual_progression_v2": "Module tường đất nện Cổ Loa phân lớp địa tầng rõ nét, vát cạnh <= 38 deg kết hợp lũy tre gai và hàng rào gỗ lim"
+        }
+      ]
+    },
+    {
+      "building_id": "bld_watchtower_bell",
+      "asset_task_id": "PG15",
+      "name_vi": "Vọng Lâu Trống Đồng & Đèn Hiệu",
+      "name_en": "Bronze Drum Signal Watchtower",
+      "category": "RECON_SIGNAL_TOWER",
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_watchtower_bell.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG15_watchtower_qa.jpg",
+        "required_nodes": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ],
+        "v2_verified_drive_file": {
+          "file_name": "bld_watchtower_bell.glb",
+          "drive_file_id": "1u-kcFo2cfhgApZei3o8MwhCaFL8oZQRu",
+          "drive_url": "https://drive.google.com/file/d/1u-kcFo2cfhgApZei3o8MwhCaFL8oZQRu/view?usp=drivesdk",
+          "file_size_bytes": 627876,
+          "file_size_mb": 0.5988,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512",
+            "emissive_256"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_ironwood_aged",
+            "mat_dong_son_bronze",
+            "mat_terracotta_boat_tile",
+            "mat_torch_ember_emissive"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": true,
+          "night_emissive_features": "Bếp lửa hiệu đỉnh vọng lâu rực sáng cảnh báo tầm xa ban đêm"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG15",
+          "v3_status": "completed",
+          "drive_file_id": "1m9qAhdvWxCCKds6aBnP9HdIfdk95PsL6",
+          "reference_file": "REFINE_PG15_v3_report.json",
+          "view_url": "https://drive.google.com/file/d/1m9qAhdvWxCCKds6aBnP9HdIfdk95PsL6/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Tháp canh cao dựng bằng 4 trụ gỗ lim thon cao treo trống đồng cảnh giới và chảo lửa dẫn đường ban đêm, giúp mở rộng tầm nhìn xuyên sương đêm và tăng tầm bắn cho Tháp Nỏ lân cận.",
+      "levels": [
+        {
+          "level": 1,
+          "dimensions_m": {
+            "width_x": 4.0,
+            "depth_z": 4.0,
+            "height_y": 9.5
+          },
+          "upgrade_cost": {
+            "rice": 20,
+            "bronze": 15,
+            "wood": 40
+          },
+          "combat_stats": {
+            "hp": 420,
+            "armor": 3,
+            "vision_range_m": 38.0,
+            "nearby_tower_range_bonus_pct": 10
+          },
+          "pbr_visual_progression_v2": "Vọng lâu gỗ lim cao vút, treo trống đồng báo hiệu ánh kim patina và đài lửa hiệu Emissive trên đỉnh"
+        },
+        {
+          "level": 2,
+          "dimensions_m": {
+            "width_x": 4.4,
+            "depth_z": 4.4,
+            "height_y": 11.0
+          },
+          "upgrade_cost": {
+            "rice": 45,
+            "bronze": 35,
+            "wood": 75
+          },
+          "combat_stats": {
+            "hp": 760,
+            "armor": 5,
+            "vision_range_m": 48.0,
+            "nearby_tower_range_bonus_pct": 16
+          },
+          "pbr_visual_progression_v2": "Vọng lâu gỗ lim cao vút, treo trống đồng báo hiệu ánh kim patina và đài lửa hiệu Emissive trên đỉnh"
+        },
+        {
+          "level": 3,
+          "dimensions_m": {
+            "width_x": 4.8,
+            "depth_z": 4.8,
+            "height_y": 12.5
+          },
+          "upgrade_cost": {
+            "rice": 85,
+            "bronze": 65,
+            "wood": 120
+          },
+          "combat_stats": {
+            "hp": 1200,
+            "armor": 8,
+            "vision_range_m": 60.0,
+            "nearby_tower_range_bonus_pct": 22
+          },
+          "pbr_visual_progression_v2": "Vọng lâu gỗ lim cao vút, treo trống đồng báo hiệu ánh kim patina và đài lửa hiệu Emissive trên đỉnh"
+        }
+      ]
+    },
+    {
+      "building_id": "bld_dyke_sluice",
+      "asset_task_id": "PG16",
+      "name_vi": "Đê Trị Thủy & Cống Hào Nước",
+      "name_en": "Hoang Giang Water-Control Dyke & Sluice",
+      "category": "HYDRO_FORTIFICATION",
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_dyke_sluice.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG16_dyke_qa.jpg",
+        "required_nodes": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ],
+        "v2_verified_drive_file": {
+          "file_name": "bld_dyke_sluice.glb",
+          "drive_file_id": "1EihCqhgk_w9Gzwhif37pI0Hkx8eUet_Q",
+          "drive_url": "https://drive.google.com/file/d/1EihCqhgk_w9Gzwhif37pI0Hkx8eUet_Q/view?usp=drivesdk",
+          "file_size_bytes": 553956,
+          "file_size_mb": 0.5283,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_rammed_earth_coloa",
+            "mat_ironwood_aged",
+            "mat_dong_son_bronze"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": false,
+          "night_emissive_features": "Bề mặt gỗ ẩm độ nhám thấp (0.35) bắt ánh trăng và ánh đuốc mặt hào"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG16",
+          "v3_status": "completed",
+          "drive_file_id": "1YVTIiPQecHYul8jPQ-h5sopODsPvRwQ2",
+          "reference_file": "REFINE_PG16_v3_report.json",
+          "view_url": "https://drive.google.com/file/d/1YVTIiPQecHYul8jPQ-h5sopODsPvRwQ2/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Đoạn đê kè đá tảng và khung cống gỗ điều tiết mực nước từ sông Hoàng Giang vào hệ thống hào xoắn ốc Cổ Loa, vừa dâng nước làm chậm quân địch lội hào vừa tưới tiêu tăng năng suất Ruộng Lúa.",
+      "levels": [
+        {
+          "level": 1,
+          "dimensions_m": {
+            "width_x": 10.0,
+            "depth_z": 5.0,
+            "height_y": 3.4
+          },
+          "upgrade_cost": {
+            "rice": 25,
+            "bronze": 10,
+            "wood": 45
+          },
+          "combat_stats": {
+            "hp": 700,
+            "armor": 5,
+            "extra_moat_slow_pct": 15,
+            "irrigated_rice_bonus_pct": 10
+          },
+          "pbr_visual_progression_v2": "Đê đất nện kè đá cuội bo mềm, cửa phai gỗ lim ghép mộng và trục tời đóng mở bằng đồng thau"
+        },
+        {
+          "level": 2,
+          "dimensions_m": {
+            "width_x": 11.0,
+            "depth_z": 5.5,
+            "height_y": 4.0
+          },
+          "upgrade_cost": {
+            "rice": 55,
+            "bronze": 25,
+            "wood": 85
+          },
+          "combat_stats": {
+            "hp": 1250,
+            "armor": 8,
+            "extra_moat_slow_pct": 25,
+            "irrigated_rice_bonus_pct": 15
+          },
+          "pbr_visual_progression_v2": "Đê đất nện kè đá cuội bo mềm, cửa phai gỗ lim ghép mộng và trục tời đóng mở bằng đồng thau"
+        },
+        {
+          "level": 3,
+          "dimensions_m": {
+            "width_x": 12.0,
+            "depth_z": 6.0,
+            "height_y": 4.6
+          },
+          "upgrade_cost": {
+            "rice": 95,
+            "bronze": 50,
+            "wood": 140
+          },
+          "combat_stats": {
+            "hp": 1950,
+            "armor": 12,
+            "extra_moat_slow_pct": 35,
+            "irrigated_rice_bonus_pct": 22
+          },
+          "pbr_visual_progression_v2": "Đê đất nện kè đá cuội bo mềm, cửa phai gỗ lim ghép mộng và trục tời đóng mở bằng đồng thau"
+        }
+      ]
+    },
+    {
+      "building_id": "bld_trap_stakes_caltrops",
+      "asset_task_id": "PG17",
+      "name_vi": "Bẫy Chông Tre, Cọc Gỗ Ngầm & Bàn Chông Đồng",
+      "name_en": "Bamboo Pit Stakes, River Piles & Bronze Caltrops",
+      "category": "TACTICAL_TRAP",
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_trap_stakes_caltrops.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG17_traps_qa.jpg",
+        "required_nodes": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ],
+        "v2_verified_drive_file": {
+          "file_name": "bld_trap_stakes_caltrops.glb",
+          "drive_file_id": "1NJGW5T4HdF41K9OIgHVUWg-uFvAWNdYL",
+          "drive_url": "https://drive.google.com/file/d/1NJGW5T4HdF41K9OIgHVUWg-uFvAWNdYL/view?usp=drivesdk",
+          "file_size_bytes": 703900,
+          "file_size_mb": 0.6713,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_bamboo_living_dried",
+            "mat_ironwood_aged",
+            "mat_dong_son_bronze",
+            "mat_rammed_earth_coloa"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": false,
+          "night_emissive_features": "Mũi chông đồng bắt sáng nhẹ dưới ánh trăng tạo tín hiệu thị giác cho người chơi"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG17",
+          "v3_status": "completed",
+          "drive_file_id": "1TduVXPi7Hli0-ODa9yeeQn8Ad9wz9fUL",
+          "reference_file": "REFINE_PG17_v3_report.json",
+          "view_url": "https://drive.google.com/file/d/1TduVXPi7Hli0-ODa9yeeQn8Ad9wz9fUL/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Hệ thống bẫy 3 cấp đặt tại đường hẹp, lòng hào và bến đổ bộ: hầm chông tre vát nhọn (L1), cọc gỗ lim bịt đồng cắm ngầm dưới nước (L2) và bàn chông đồng 3 cạnh phá giáp (L3).",
+      "levels": [
+        {
+          "level": 1,
+          "variant_name": "Hầm chông tre vát nhọn",
+          "dimensions_m": {
+            "width_x": 4.0,
+            "depth_z": 4.0,
+            "height_y": 1.2
+          },
+          "upgrade_cost": {
+            "rice": 0,
+            "bronze": 0,
+            "wood": 20
+          },
+          "combat_stats": {
+            "charges": 6,
+            "damage_per_trigger": 48,
+            "slow_pct": 35,
+            "slow_duration_sec": 3.0
+          },
+          "pbr_visual_progression_v2": "Cụm chông tre vót nhọn vát cạnh, cọc gỗ ngầm và bàn chông đồng 3 cạnh gỉ xanh patina"
+        },
+        {
+          "level": 2,
+          "variant_name": "Cọc gỗ lim bịt đồng lòng hào/cửa",
+          "dimensions_m": {
+            "width_x": 4.5,
+            "depth_z": 4.5,
+            "height_y": 2.0
+          },
+          "upgrade_cost": {
+            "rice": 10,
+            "bronze": 15,
+            "wood": 35
+          },
+          "combat_stats": {
+            "charges": 10,
+            "damage_per_trigger": 88,
+            "slow_pct": 45,
+            "slow_duration_sec": 4.0
+          },
+          "pbr_visual_progression_v2": "Cụm chông tre vót nhọn vát cạnh, cọc gỗ ngầm và bàn chông đồng 3 cạnh gỉ xanh patina"
+        },
+        {
+          "level": 3,
+          "variant_name": "Bàn chông đồng 3 cạnh phá giáp",
+          "dimensions_m": {
+            "width_x": 4.5,
+            "depth_z": 4.5,
+            "height_y": 1.5
+          },
+          "upgrade_cost": {
+            "rice": 20,
+            "bronze": 40,
+            "wood": 45
+          },
+          "combat_stats": {
+            "charges": 15,
+            "damage_per_trigger": 145,
+            "slow_pct": 55,
+            "slow_duration_sec": 5.0,
+            "armor_shred": 4
+          },
+          "pbr_visual_progression_v2": "Cụm chông tre vót nhọn vát cạnh, cọc gỗ ngầm và bàn chông đồng 3 cạnh gỉ xanh patina"
+        }
+      ]
+    },
+    {
+      "building_id": "bld_bridge_wooden_stone",
+      "asset_task_id": "PG18",
+      "name_vi": "Cầu Gỗ & Cầu Đá Nối Ba Vòng Thành",
+      "name_en": "Wooden & Stone Moat Crossing Bridge",
+      "category": "INFRASTRUCTURE_CHOKEPOINT",
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_bridge_wooden_stone.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG18_bridge_qa.jpg",
+        "required_nodes": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ],
+        "v2_verified_drive_file": {
+          "file_name": "bld_bridge_wooden_stone.glb",
+          "drive_file_id": "1UVuv43PgyMvA8-3MZcL5qSHD3HFIy82x",
+          "drive_url": "https://drive.google.com/file/d/1UVuv43PgyMvA8-3MZcL5qSHD3HFIy82x/view?usp=drivesdk",
+          "file_size_bytes": 538352,
+          "file_size_mb": 0.5134,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512",
+            "emissive_256"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_ironwood_aged",
+            "mat_rammed_earth_coloa",
+            "mat_dong_son_bronze",
+            "mat_torch_ember_emissive"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": true,
+          "night_emissive_features": "Trụ đèn đuốc hai đầu cầu dẫn lối qua hào nước Cổ Loa"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG18",
+          "v3_status": "completed",
+          "drive_file_id": "1X5cdkZFB_O-2AOQ_Jk1cL_-ynh1yAO6w",
+          "reference_file": "REFINE_PG18_v3_report.json",
+          "view_url": "https://drive.google.com/file/d/1X5cdkZFB_O-2AOQ_Jk1cL_-ynh1yAO6w/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Cầu vượt hào kích thước chuẩn dài 14.0m, rộng 6.0m (khớp bridge_chokepoint_width_m = 6.0m) nối các vòng Thành Ngoại – Thành Trung – Thành Nội, có lan can gỗ và đầu trụ cột chạm khắc Chim Lạc.",
+      "levels": [
+        {
+          "level": 1,
+          "dimensions_m": {
+            "width_x": 6.0,
+            "depth_z": 14.0,
+            "height_y": 2.6
+          },
+          "upgrade_cost": {
+            "rice": 15,
+            "bronze": 0,
+            "wood": 40
+          },
+          "combat_stats": {
+            "hp": 650,
+            "armor": 4,
+            "ally_move_speed_bonus_pct": 10
+          },
+          "pbr_visual_progression_v2": "Cầu vòm gỗ lim - mố đá kè chắc chắn, mặt ván ghép bo cạnh và lan can chốt đồng Đông Sơn"
+        },
+        {
+          "level": 2,
+          "dimensions_m": {
+            "width_x": 6.0,
+            "depth_z": 14.0,
+            "height_y": 3.0
+          },
+          "upgrade_cost": {
+            "rice": 30,
+            "bronze": 15,
+            "wood": 75
+          },
+          "combat_stats": {
+            "hp": 1200,
+            "armor": 8,
+            "ally_move_speed_bonus_pct": 18
+          },
+          "pbr_visual_progression_v2": "Cầu vòm gỗ lim - mố đá kè chắc chắn, mặt ván ghép bo cạnh và lan can chốt đồng Đông Sơn"
+        },
+        {
+          "level": 3,
+          "dimensions_m": {
+            "width_x": 6.0,
+            "depth_z": 14.0,
+            "height_y": 3.4
+          },
+          "upgrade_cost": {
+            "rice": 60,
+            "bronze": 35,
+            "wood": 120
+          },
+          "combat_stats": {
+            "hp": 2000,
+            "armor": 12,
+            "ally_move_speed_bonus_pct": 25
+          },
+          "pbr_visual_progression_v2": "Cầu vòm gỗ lim - mố đá kè chắc chắn, mặt ván ghép bo cạnh và lan can chốt đồng Đông Sơn"
+        }
+      ]
+    },
+    {
+      "building_id": "bld_shrine_bronze_drum",
+      "asset_task_id": "PG19",
+      "name_vi": "Kỳ Đài Trống Đồng Ngọc Lũ Hero",
+      "name_en": "Ngoc Lu Bronze Drum Hero Shrine",
+      "category": "HERO_MONUMENT",
+      "glb_asset": {
+        "path": "02_ASSETS_3D/buildings/bld_shrine_bronze_drum.glb",
+        "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG19_shrine_qa.jpg",
+        "required_nodes": [
+          "Level_1",
+          "Level_2",
+          "Level_3"
+        ],
+        "v2_verified_drive_file": {
+          "file_name": "bld_shrine_bronze_drum.glb",
+          "drive_file_id": "1NQEEmD9MXSwtHWfIA9I65Q9rBPyzhxPJ",
+          "drive_url": "https://drive.google.com/file/d/1NQEEmD9MXSwtHWfIA9I65Q9rBPyzhxPJ/view?usp=drivesdk",
+          "file_size_bytes": 932576,
+          "file_size_mb": 0.8894,
+          "within_1_5_mb_budget": true,
+          "pbr_v2_compliant": true
+        },
+        "stylized_pbr_v2_spec": {
+          "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+          "flat_papercraft_forbidden": true,
+          "packed_pbr_maps": [
+            "albedo_512",
+            "normal_512",
+            "orm_512",
+            "emissive_256"
+          ],
+          "max_texture_px": 512,
+          "material_slots": [
+            "mat_dong_son_bronze",
+            "mat_lacquer_red_gold",
+            "mat_rammed_earth_coloa",
+            "mat_torch_ember_emissive"
+          ],
+          "draw_calls_budget_max": 4,
+          "night_emissive_enabled": true,
+          "night_emissive_features": "Hào quang vàng ấm từ đỉnh trầm và mặt trời 14 tia trên Trống Đồng Ngọc Lũ"
+        },
+        "v3_wave_ref": {
+          "task_id": "PG19",
+          "v3_status": "completed",
+          "drive_file_id": "14sGYqSartfUP3JGfCeSX4fH_VABtVDPA",
+          "reference_file": "REFINE_PG19_v3_report.json",
+          "view_url": "https://drive.google.com/file/d/14sGYqSartfUP3JGfCeSX4fH_VABtVDPA/view?usp=drivesdk"
+        },
+        "stylized_pbr_v3_spec": {
+          "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+          "smooth_normals_crease_deg": 38.0,
+          "packed_pbr_max_px": 512,
+          "pivot_rule": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "ao_grounding_strength": 0.85,
+          "normal_scale_range": [
+            1.0,
+            1.2
+          ],
+          "dusk_emissive_supported": true,
+          "anti_papercraft_enforced": true
+        }
+      },
+      "architectural_description_dong_son_coloa": "Đài thờ mặt trời 12 cánh lát đá đồng tâm đặt trong Thành Nội/Thành Trung, chính giữa treo Trống Đồng Ngọc Lũ – Cổ Loa phóng đại trên giá gỗ sơn son, phát hào quang tăng sĩ khí toàn quân và giảm hồi chiêu kỹ năng Trống Đồng [E].",
+      "levels": [
+        {
+          "level": 1,
+          "dimensions_m": {
+            "width_x": 7.0,
+            "depth_z": 7.0,
+            "height_y": 5.2
+          },
+          "upgrade_cost": {
+            "rice": 70,
+            "bronze": 60,
+            "wood": 60
+          },
+          "combat_stats": {
+            "hp": 850,
+            "armor": 5,
+            "global_morale_damage_pct": 8,
+            "skill_e_cooldown_reduction_pct": 12
+          },
+          "pbr_visual_progression_v2": "Kỳ đài 3 bậc đất nện ốp đá, đặt Trống Đồng Ngọc Lũ cỡ lớn chạm nổi mặt trời 14 tia ánh kim cao"
+        },
+        {
+          "level": 2,
+          "dimensions_m": {
+            "width_x": 7.8,
+            "depth_z": 7.8,
+            "height_y": 6.0
+          },
+          "upgrade_cost": {
+            "rice": 130,
+            "bronze": 120,
+            "wood": 100
+          },
+          "combat_stats": {
+            "hp": 1450,
+            "armor": 8,
+            "global_morale_damage_pct": 16,
+            "skill_e_cooldown_reduction_pct": 22
+          },
+          "pbr_visual_progression_v2": "Kỳ đài 3 bậc đất nện ốp đá, đặt Trống Đồng Ngọc Lũ cỡ lớn chạm nổi mặt trời 14 tia ánh kim cao"
+        },
+        {
+          "level": 3,
+          "dimensions_m": {
+            "width_x": 8.5,
+            "depth_z": 8.5,
+            "height_y": 6.8
+          },
+          "upgrade_cost": {
+            "rice": 220,
+            "bronze": 210,
+            "wood": 160
+          },
+          "combat_stats": {
+            "hp": 2400,
+            "armor": 12,
+            "global_morale_damage_pct": 25,
+            "skill_e_cooldown_reduction_pct": 35
+          },
+          "pbr_visual_progression_v2": "Kỳ đài 3 bậc đất nện ốp đá, đặt Trống Đồng Ngọc Lũ cỡ lớn chạm nổi mặt trời 14 tia ánh kim cao"
+        }
+      ]
+    }
+  ],
+  "qa_summary": {
+    "core_buildings_count": 10,
+    "core_building_tiers_count": 30,
+    "companion_structures_count": 6,
+    "total_pg05_to_pg20_glb_assets_mapped": 16,
+    "synchronized_with_pg01_sha256": "3fac08bd5d8a5d5bd9616fee3194c5f97ab4911a8bd10c5513794b3fe2c7b63b",
+    "monotonic_l1_to_l3_verified": true,
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "schema_version": "2.0.0",
+    "stylized_pbr_v2_compliant": true,
+    "pbr_materials_defined": 8,
+    "all_16_glb_assets_mapped_to_v2_drive_files": true,
+    "max_verified_glb_size_mb": 0.9987,
+    "all_under_1_5_mb_budget": true,
+    "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG02_buildings_catalog_v2_qa.jpg",
+    "verified_at_utc": "2026-12-17T14:58:41Z"
+  },
+  "refined_by": {
+    "worker_id": "pg06_7f2b",
+    "schedule_name": "AULAC_PG06",
+    "account": "phiet.gemini@gmail.com",
+    "phase": "phase_2_stylized_pbr_v4",
+    "previous_v3_worker": "pg16_c7a2",
+    "style_contract_version": "2.0.0",
+    "project_config_version": "2.1.0"
+  },
+  "pbr_material_library_v2": [
+    {
+      "material_id": "mat_ironwood_aged",
+      "name_vi": "Gỗ Lim Âu Lạc Già",
+      "palette_group": "thatch_and_warm_wood",
+      "albedo_hex": [
+        "#7D522D",
+        "#54361E"
+      ],
+      "metallic_range": [
+        0.0,
+        0.05
+      ],
+      "roughness_range": [
+        0.62,
+        0.78
+      ],
+      "normal_strength": 0.85,
+      "ao_cavity_strength": 0.7,
+      "texture_resolution_px": 512,
+      "usage": "Cột kèo, dầm sàn, cửa thành, cầu tàu, khung tháp nỏ"
+    },
+    {
+      "material_id": "mat_terracotta_boat_tile",
+      "name_vi": "Ngói Đất Nung Cong Hình Thuyền",
+      "palette_group": "aulac_lacquer_red_gold",
+      "albedo_hex": [
+        "#B33228",
+        "#8F4A32"
+      ],
+      "metallic_range": [
+        0.0,
+        0.02
+      ],
+      "roughness_range": [
+        0.58,
+        0.74
+      ],
+      "normal_strength": 0.9,
+      "ao_cavity_strength": 0.75,
+      "texture_resolution_px": 512,
+      "usage": "Mái điện L2-L3, lầu cổng chồng diêm, chợ bến, xưởng khí giới"
+    },
+    {
+      "material_id": "mat_thatch_palm_gold",
+      "name_vi": "Tranh Nứa & Cỏ Tranh Vàng Ấm",
+      "palette_group": "thatch_and_warm_wood",
+      "albedo_hex": [
+        "#C89B54",
+        "#9E773B"
+      ],
+      "metallic_range": [
+        0.0,
+        0.0
+      ],
+      "roughness_range": [
+        0.82,
+        0.94
+      ],
+      "normal_strength": 0.95,
+      "ao_cavity_strength": 0.8,
+      "texture_resolution_px": 512,
+      "usage": "Mái nhà sàn L1-L2, chòi ruộng, sạp chợ sơ khai, bến sông L1"
+    },
+    {
+      "material_id": "mat_rammed_earth_coloa",
+      "name_vi": "Đất Nện Cổ Loa Phân Lớp",
+      "palette_group": "earth_rammed_coloa",
+      "albedo_hex": [
+        "#B99164",
+        "#8F6A43"
+      ],
+      "metallic_range": [
+        0.0,
+        0.0
+      ],
+      "roughness_range": [
+        0.8,
+        0.92
+      ],
+      "normal_strength": 0.92,
+      "ao_cavity_strength": 0.78,
+      "texture_resolution_px": 512,
+      "usage": "Nền điện, tường thành 3 vòng, mố cầu, chân tháp, đê trị thủy"
+    },
+    {
+      "material_id": "mat_dong_son_bronze",
+      "name_vi": "Đồng Thau Đông Sơn & Patina Cổ",
+      "palette_group": "dong_son_bronze",
+      "albedo_hex": [
+        "#C79A3B",
+        "#8C6824",
+        "#4A7C6F"
+      ],
+      "metallic_range": [
+        0.78,
+        0.92
+      ],
+      "roughness_range": [
+        0.24,
+        0.44
+      ],
+      "normal_strength": 0.8,
+      "ao_cavity_strength": 0.65,
+      "texture_resolution_px": 512,
+      "usage": "Trống đồng Ngọc Lũ, lẫy nỏ liên châu, đỉnh đồng, đinh tán cổng thành"
+    },
+    {
+      "material_id": "mat_lacquer_red_gold",
+      "name_vi": "Sơn Son Thếp Vàng Âu Lạc",
+      "palette_group": "aulac_lacquer_red_gold",
+      "albedo_hex": [
+        "#B33228",
+        "#D9A738",
+        "#F0E2C8"
+      ],
+      "metallic_range": [
+        0.15,
+        0.85
+      ],
+      "roughness_range": [
+        0.22,
+        0.38
+      ],
+      "normal_strength": 0.6,
+      "ao_cavity_strength": 0.55,
+      "texture_resolution_px": 512,
+      "usage": "Biểu trưng hoàng gia Điện An Dương Vương, cờ đại quân, kỳ đài"
+    },
+    {
+      "material_id": "mat_bamboo_living_dried",
+      "name_vi": "Tre Gai Cổ Loa & Cọc Tre",
+      "palette_group": "bamboo_and_rice",
+      "albedo_hex": [
+        "#5E8C3E",
+        "#85AD4E",
+        "#DFB94C"
+      ],
+      "metallic_range": [
+        0.0,
+        0.0
+      ],
+      "roughness_range": [
+        0.55,
+        0.76
+      ],
+      "normal_strength": 0.75,
+      "ao_cavity_strength": 0.65,
+      "texture_resolution_px": 512,
+      "usage": "Lũy tre gai, bẫy chông tre, cọn nước, giàn phơi lúa, hàng rào trại"
+    },
+    {
+      "material_id": "mat_torch_ember_emissive",
+      "name_vi": "Ánh Đuốc, Lò Đồng & Đèn Hiệu Đêm",
+      "palette_group": "aulac_lacquer_red_gold",
+      "albedo_hex": [
+        "#FF8C24",
+        "#FFB84D"
+      ],
+      "metallic_range": [
+        0.0,
+        0.0
+      ],
+      "roughness_range": [
+        0.3,
+        0.5
+      ],
+      "normal_strength": 0.4,
+      "ao_cavity_strength": 0.0,
+      "emissive_intensity_range": [
+        1.8,
+        3.5
+      ],
+      "texture_resolution_px": 256,
+      "usage": "Đuốc cổng thành, lò đúc đồng, đèn lồng chợ, lửa hiệu vọng lâu"
+    }
+  ],
+  "pbr_material_library_v3": [
+    {
+      "material_id": "mat_ironwood_aged",
+      "name_vi": "Gỗ Lim Âu Lạc Già",
+      "palette_group": "thatch_and_warm_wood",
+      "albedo_hex": [
+        "#7D522D",
+        "#54361E"
+      ],
+      "metallic_range": [
+        0.0,
+        0.05
+      ],
+      "roughness_range": [
+        0.62,
+        0.78
+      ],
+      "normal_strength": 0.85,
+      "ao_cavity_strength": 0.7,
+      "texture_resolution_px": 512,
+      "usage": "Cột kèo, dầm sàn, cửa thành, cầu tàu, khung tháp nỏ",
+      "normal_strength_v3": 1.0,
+      "ao_cavity_strength_v3": 0.82,
+      "crease_angle_max_deg": 38.0,
+      "dusk_emissive_ready": false
+    },
+    {
+      "material_id": "mat_terracotta_boat_tile",
+      "name_vi": "Ngói Đất Nung Cong Hình Thuyền",
+      "palette_group": "aulac_lacquer_red_gold",
+      "albedo_hex": [
+        "#B33228",
+        "#8F4A32"
+      ],
+      "metallic_range": [
+        0.0,
+        0.02
+      ],
+      "roughness_range": [
+        0.58,
+        0.74
+      ],
+      "normal_strength": 0.9,
+      "ao_cavity_strength": 0.75,
+      "texture_resolution_px": 512,
+      "usage": "Mái điện L2-L3, lầu cổng chồng diêm, chợ bến, xưởng khí giới",
+      "normal_strength_v3": 1.05,
+      "ao_cavity_strength_v3": 0.87,
+      "crease_angle_max_deg": 38.0,
+      "dusk_emissive_ready": false
+    },
+    {
+      "material_id": "mat_thatch_palm_gold",
+      "name_vi": "Tranh Nứa & Cỏ Tranh Vàng Ấm",
+      "palette_group": "thatch_and_warm_wood",
+      "albedo_hex": [
+        "#C89B54",
+        "#9E773B"
+      ],
+      "metallic_range": [
+        0.0,
+        0.0
+      ],
+      "roughness_range": [
+        0.82,
+        0.94
+      ],
+      "normal_strength": 0.95,
+      "ao_cavity_strength": 0.8,
+      "texture_resolution_px": 512,
+      "usage": "Mái nhà sàn L1-L2, chòi ruộng, sạp chợ sơ khai, bến sông L1",
+      "normal_strength_v3": 1.1,
+      "ao_cavity_strength_v3": 0.92,
+      "crease_angle_max_deg": 38.0,
+      "dusk_emissive_ready": false
+    },
+    {
+      "material_id": "mat_rammed_earth_coloa",
+      "name_vi": "Đất Nện Cổ Loa Phân Lớp",
+      "palette_group": "earth_rammed_coloa",
+      "albedo_hex": [
+        "#B99164",
+        "#8F6A43"
+      ],
+      "metallic_range": [
+        0.0,
+        0.0
+      ],
+      "roughness_range": [
+        0.8,
+        0.92
+      ],
+      "normal_strength": 0.92,
+      "ao_cavity_strength": 0.78,
+      "texture_resolution_px": 512,
+      "usage": "Nền điện, tường thành 3 vòng, mố cầu, chân tháp, đê trị thủy",
+      "normal_strength_v3": 1.07,
+      "ao_cavity_strength_v3": 0.9,
+      "crease_angle_max_deg": 38.0,
+      "dusk_emissive_ready": false
+    },
+    {
+      "material_id": "mat_dong_son_bronze",
+      "name_vi": "Đồng Thau Đông Sơn & Patina Cổ",
+      "palette_group": "dong_son_bronze",
+      "albedo_hex": [
+        "#C79A3B",
+        "#8C6824",
+        "#4A7C6F"
+      ],
+      "metallic_range": [
+        0.78,
+        0.92
+      ],
+      "roughness_range": [
+        0.24,
+        0.44
+      ],
+      "normal_strength": 0.8,
+      "ao_cavity_strength": 0.65,
+      "texture_resolution_px": 512,
+      "usage": "Trống đồng Ngọc Lũ, lẫy nỏ liên châu, đỉnh đồng, đinh tán cổng thành",
+      "normal_strength_v3": 0.95,
+      "ao_cavity_strength_v3": 0.77,
+      "crease_angle_max_deg": 38.0,
+      "dusk_emissive_ready": true
+    },
+    {
+      "material_id": "mat_lacquer_red_gold",
+      "name_vi": "Sơn Son Thếp Vàng Âu Lạc",
+      "palette_group": "aulac_lacquer_red_gold",
+      "albedo_hex": [
+        "#B33228",
+        "#D9A738",
+        "#F0E2C8"
+      ],
+      "metallic_range": [
+        0.15,
+        0.85
+      ],
+      "roughness_range": [
+        0.22,
+        0.38
+      ],
+      "normal_strength": 0.6,
+      "ao_cavity_strength": 0.55,
+      "texture_resolution_px": 512,
+      "usage": "Biểu trưng hoàng gia Điện An Dương Vương, cờ đại quân, kỳ đài",
+      "normal_strength_v3": 0.75,
+      "ao_cavity_strength_v3": 0.67,
+      "crease_angle_max_deg": 38.0,
+      "dusk_emissive_ready": true
+    },
+    {
+      "material_id": "mat_bamboo_living_dried",
+      "name_vi": "Tre Gai Cổ Loa & Cọc Tre",
+      "palette_group": "bamboo_and_rice",
+      "albedo_hex": [
+        "#5E8C3E",
+        "#85AD4E",
+        "#DFB94C"
+      ],
+      "metallic_range": [
+        0.0,
+        0.0
+      ],
+      "roughness_range": [
+        0.55,
+        0.76
+      ],
+      "normal_strength": 0.75,
+      "ao_cavity_strength": 0.65,
+      "texture_resolution_px": 512,
+      "usage": "Lũy tre gai, bẫy chông tre, cọn nước, giàn phơi lúa, hàng rào trại",
+      "normal_strength_v3": 0.9,
+      "ao_cavity_strength_v3": 0.77,
+      "crease_angle_max_deg": 38.0,
+      "dusk_emissive_ready": false
+    },
+    {
+      "material_id": "mat_torch_ember_emissive",
+      "name_vi": "Ánh Đuốc, Lò Đồng & Đèn Hiệu Đêm",
+      "palette_group": "aulac_lacquer_red_gold",
+      "albedo_hex": [
+        "#FF8C24",
+        "#FFB84D"
+      ],
+      "metallic_range": [
+        0.0,
+        0.0
+      ],
+      "roughness_range": [
+        0.3,
+        0.5
+      ],
+      "normal_strength": 0.4,
+      "ao_cavity_strength": 0.0,
+      "emissive_intensity_range": [
+        1.8,
+        3.5
+      ],
+      "texture_resolution_px": 256,
+      "usage": "Đuốc cổng thành, lò đúc đồng, đèn lồng chợ, lửa hiệu vọng lâu",
+      "normal_strength_v3": 0.55,
+      "ao_cavity_strength_v3": 0.12,
+      "crease_angle_max_deg": 38.0,
+      "dusk_emissive_ready": true
+    }
+  ],
+  "qa_summary_v3": {
+    "core_buildings": 10,
+    "core_tiers_l1_l3": 30,
+    "companion_structures": 6,
+    "total_mapped_assets": 16,
+    "v3_reports_completed_mapped": 14,
+    "v3_locks_in_progress": 2,
+    "pbr_materials_v3": 8,
+    "max_verified_glb_size_mb": 0.9987,
+    "budget_cap_mb": 1.5,
+    "all_under_1_5_mb_budget": true,
+    "monotonic_hp_l1_to_l3": true,
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "anti_papercraft_enforced": true,
+    "qa_verdict": "PASS"
+  },
+  "v4_spatial_and_footprint_telemetry": {
+    "computed_at_utc": "2026-12-17T16:58:00Z",
+    "worker_id": "pg06_7f2b",
+    "core_buildings_count": 10,
+    "core_tiers_count": 30,
+    "companion_structures_count": 6,
+    "all_monotonic_ehp_pass": true,
+    "all_monotonic_height_pass": true,
+    "buildings_telemetry": [
+      {
+        "building_id": "bld_palace",
+        "asset_task_id": "PG05",
+        "name_vi": "Điện An Dương Vương (Ngự Triều Di Quy)",
+        "monotonic_ehp_pass": true,
+        "monotonic_height_pass": true,
+        "l1_to_l3_ehp_gain_x": 4.05,
+        "l1_to_l3_height_gain_m": 4.3,
+        "tiers": [
+          {
+            "level": 1,
+            "node_name": "Level_1",
+            "width_x_m": 14.0,
+            "depth_z_m": 10.0,
+            "height_y_m": 7.5,
+            "footprint_area_m2": 140.0,
+            "collision_radius_m": 7.8,
+            "ehp": 3256.0,
+            "ehp_per_m2": 23.3,
+            "dps": 28.57,
+            "weighted_cost": 0.0
+          },
+          {
+            "level": 2,
+            "node_name": "Level_2",
+            "width_x_m": 15.0,
+            "depth_z_m": 11.0,
+            "height_y_m": 9.6,
+            "footprint_area_m2": 165.0,
+            "collision_radius_m": 8.4,
+            "ehp": 6840.0,
+            "ehp_per_m2": 41.5,
+            "dps": 57.69,
+            "weighted_cost": 525.0
+          },
+          {
+            "level": 3,
+            "node_name": "Level_3",
+            "width_x_m": 16.0,
+            "depth_z_m": 12.0,
+            "height_y_m": 11.8,
+            "footprint_area_m2": 192.0,
+            "collision_radius_m": 9.2,
+            "ehp": 13200.0,
+            "ehp_per_m2": 68.8,
+            "dps": 133.33,
+            "weighted_cost": 1100.0
+          }
+        ]
+      },
+      {
+        "building_id": "bld_house",
+        "asset_task_id": "PG06",
+        "name_vi": "Nhà Sàn Dân Âu Lạc",
+        "monotonic_ehp_pass": true,
+        "monotonic_height_pass": true,
+        "l1_to_l3_ehp_gain_x": 3.35,
+        "l1_to_l3_height_gain_m": 1.7,
+        "tiers": [
+          {
+            "level": 1,
+            "node_name": "Level_1",
+            "width_x_m": 6.0,
+            "depth_z_m": 5.0,
+            "height_y_m": 4.8,
+            "footprint_area_m2": 30.0,
+            "collision_radius_m": 3.6,
+            "ehp": 453.6,
+            "ehp_per_m2": 15.1,
+            "dps": 0.0,
+            "weighted_cost": 79.0
+          },
+          {
+            "level": 2,
+            "node_name": "Level_2",
+            "width_x_m": 6.8,
+            "depth_z_m": 5.6,
+            "height_y_m": 5.6,
+            "footprint_area_m2": 38.1,
+            "collision_radius_m": 4.0,
+            "ehp": 835.2,
+            "ehp_per_m2": 21.9,
+            "dps": 0.0,
+            "weighted_cost": 178.0
+          },
+          {
+            "level": 3,
+            "node_name": "Level_3",
+            "width_x_m": 7.6,
+            "depth_z_m": 6.4,
+            "height_y_m": 6.5,
+            "footprint_area_m2": 48.6,
+            "collision_radius_m": 4.5,
+            "ehp": 1518.0,
+            "ehp_per_m2": 31.2,
+            "dps": 7.5,
+            "weighted_cost": 326.0
+          }
+        ]
+      },
+      {
+        "building_id": "bld_rice_farm",
+        "asset_task_id": "PG07",
+        "name_vi": "Ruộng Lúa Nước & Kho Thóc",
+        "monotonic_ehp_pass": true,
+        "monotonic_height_pass": true,
+        "l1_to_l3_ehp_gain_x": 3.16,
+        "l1_to_l3_height_gain_m": 2.0,
+        "tiers": [
+          {
+            "level": 1,
+            "node_name": "Level_1",
+            "width_x_m": 11.0,
+            "depth_z_m": 9.0,
+            "height_y_m": 3.2,
+            "footprint_area_m2": 99.0,
+            "collision_radius_m": 6.2,
+            "ehp": 360.0,
+            "ehp_per_m2": 3.6,
+            "dps": 0.0,
+            "weighted_cost": 68.5
+          },
+          {
+            "level": 2,
+            "node_name": "Level_2",
+            "width_x_m": 12.0,
+            "depth_z_m": 10.0,
+            "height_y_m": 4.2,
+            "footprint_area_m2": 120.0,
+            "collision_radius_m": 6.8,
+            "ehp": 669.6,
+            "ehp_per_m2": 5.6,
+            "dps": 0.0,
+            "weighted_cost": 156.5
+          },
+          {
+            "level": 3,
+            "node_name": "Level_3",
+            "width_x_m": 13.0,
+            "depth_z_m": 11.0,
+            "height_y_m": 5.2,
+            "footprint_area_m2": 143.0,
+            "collision_radius_m": 7.4,
+            "ehp": 1136.8,
+            "ehp_per_m2": 7.9,
+            "dps": 0.0,
+            "weighted_cost": 305.0
+          }
+        ]
+      },
+      {
+        "building_id": "bld_bronze_foundry",
+        "asset_task_id": "PG08",
+        "name_vi": "Lò Đúc Đồng Đông Sơn",
+        "monotonic_ehp_pass": true,
+        "monotonic_height_pass": true,
+        "l1_to_l3_ehp_gain_x": 3.32,
+        "l1_to_l3_height_gain_m": 2.2,
+        "tiers": [
+          {
+            "level": 1,
+            "node_name": "Level_1",
+            "width_x_m": 7.5,
+            "depth_z_m": 6.5,
+            "height_y_m": 4.6,
+            "footprint_area_m2": 48.8,
+            "collision_radius_m": 4.5,
+            "ehp": 682.0,
+            "ehp_per_m2": 14.0,
+            "dps": 0.0,
+            "weighted_cost": 124.0
+          },
+          {
+            "level": 2,
+            "node_name": "Level_2",
+            "width_x_m": 8.4,
+            "depth_z_m": 7.4,
+            "height_y_m": 5.6,
+            "footprint_area_m2": 62.2,
+            "collision_radius_m": 5.0,
+            "ehp": 1288.0,
+            "ehp_per_m2": 20.7,
+            "dps": 0.0,
+            "weighted_cost": 250.5
+          },
+          {
+            "level": 3,
+            "node_name": "Level_3",
+            "width_x_m": 9.2,
+            "depth_z_m": 8.2,
+            "height_y_m": 6.8,
+            "footprint_area_m2": 75.4,
+            "collision_radius_m": 5.5,
+            "ehp": 2262.0,
+            "ehp_per_m2": 30.0,
+            "dps": 0.0,
+            "weighted_cost": 451.0
+          }
+        ]
+      },
+      {
+        "building_id": "bld_river_dock",
+        "asset_task_id": "PG09",
+        "name_vi": "Bến Thuyền Sông Hoàng Giang",
+        "monotonic_ehp_pass": true,
+        "monotonic_height_pass": true,
+        "l1_to_l3_ehp_gain_x": 3.4,
+        "l1_to_l3_height_gain_m": 2.4,
+        "tiers": [
+          {
+            "level": 1,
+            "node_name": "Level_1",
+            "width_x_m": 10.0,
+            "depth_z_m": 7.0,
+            "height_y_m": 3.8,
+            "footprint_area_m2": 70.0,
+            "collision_radius_m": 5.5,
+            "ehp": 696.0,
+            "ehp_per_m2": 9.9,
+            "dps": 0.0,
+            "weighted_cost": 130.0
+          },
+          {
+            "level": 2,
+            "node_name": "Level_2",
+            "width_x_m": 11.5,
+            "depth_z_m": 8.0,
+            "height_y_m": 5.0,
+            "footprint_area_m2": 92.0,
+            "collision_radius_m": 6.3,
+            "ehp": 1346.4,
+            "ehp_per_m2": 14.6,
+            "dps": 12.86,
+            "weighted_cost": 262.0
+          },
+          {
+            "level": 3,
+            "node_name": "Level_3",
+            "width_x_m": 13.0,
+            "depth_z_m": 9.0,
+            "height_y_m": 6.2,
+            "footprint_area_m2": 117.0,
+            "collision_radius_m": 7.1,
+            "ehp": 2368.0,
+            "ehp_per_m2": 20.2,
+            "dps": 36.92,
+            "weighted_cost": 467.0
+          }
+        ]
+      },
+      {
+        "building_id": "bld_market",
+        "asset_task_id": "PG10",
+        "name_vi": "Chợ Bến Giao Thương Phong Khê",
+        "monotonic_ehp_pass": true,
+        "monotonic_height_pass": true,
+        "l1_to_l3_ehp_gain_x": 3.26,
+        "l1_to_l3_height_gain_m": 1.8,
+        "tiers": [
+          {
+            "level": 1,
+            "node_name": "Level_1",
+            "width_x_m": 8.0,
+            "depth_z_m": 7.0,
+            "height_y_m": 4.0,
+            "footprint_area_m2": 56.0,
+            "collision_radius_m": 4.8,
+            "ehp": 518.4,
+            "ehp_per_m2": 9.3,
+            "dps": 0.0,
+            "weighted_cost": 146.5
+          },
+          {
+            "level": 2,
+            "node_name": "Level_2",
+            "width_x_m": 9.0,
+            "depth_z_m": 8.0,
+            "height_y_m": 4.9,
+            "footprint_area_m2": 72.0,
+            "collision_radius_m": 5.4,
+            "ehp": 951.2,
+            "ehp_per_m2": 13.2,
+            "dps": 0.0,
+            "weighted_cost": 283.5
+          },
+          {
+            "level": 3,
+            "node_name": "Level_3",
+            "width_x_m": 10.0,
+            "depth_z_m": 9.0,
+            "height_y_m": 5.8,
+            "footprint_area_m2": 90.0,
+            "collision_radius_m": 6.0,
+            "ehp": 1689.6,
+            "ehp_per_m2": 18.8,
+            "dps": 0.0,
+            "weighted_cost": 505.0
+          }
+        ]
+      },
+      {
+        "building_id": "bld_barracks",
+        "asset_task_id": "PG11",
+        "name_vi": "Doanh Trại & Trường Bắn Cao Lỗ",
+        "monotonic_ehp_pass": true,
+        "monotonic_height_pass": true,
+        "l1_to_l3_ehp_gain_x": 3.82,
+        "l1_to_l3_height_gain_m": 2.0,
+        "tiers": [
+          {
+            "level": 1,
+            "node_name": "Level_1",
+            "width_x_m": 10.0,
+            "depth_z_m": 8.5,
+            "height_y_m": 4.8,
+            "footprint_area_m2": 85.0,
+            "collision_radius_m": 5.8,
+            "ehp": 990.0,
+            "ehp_per_m2": 11.6,
+            "dps": 0.0,
+            "weighted_cost": 152.0
+          },
+          {
+            "level": 2,
+            "node_name": "Level_2",
+            "width_x_m": 11.0,
+            "depth_z_m": 9.5,
+            "height_y_m": 5.8,
+            "footprint_area_m2": 104.5,
+            "collision_radius_m": 6.4,
+            "ehp": 2028.0,
+            "ehp_per_m2": 19.4,
+            "dps": 0.0,
+            "weighted_cost": 318.5
+          },
+          {
+            "level": 3,
+            "node_name": "Level_3",
+            "width_x_m": 12.0,
+            "depth_z_m": 10.5,
+            "height_y_m": 6.8,
+            "footprint_area_m2": 126.0,
+            "collision_radius_m": 7.0,
+            "ehp": 3780.0,
+            "ehp_per_m2": 30.0,
+            "dps": 0.0,
+            "weighted_cost": 574.5
+          }
+        ]
+      },
+      {
+        "building_id": "bld_gatehouse",
+        "asset_task_id": "PG13",
+        "name_vi": "Cổng Thành Chồng Diêm & Cầu Rút",
+        "monotonic_ehp_pass": true,
+        "monotonic_height_pass": true,
+        "l1_to_l3_ehp_gain_x": 4.79,
+        "l1_to_l3_height_gain_m": 3.7,
+        "tiers": [
+          {
+            "level": 1,
+            "node_name": "Level_1",
+            "width_x_m": 9.5,
+            "depth_z_m": 7.5,
+            "height_y_m": 6.8,
+            "footprint_area_m2": 71.2,
+            "collision_radius_m": 5.4,
+            "ehp": 1950.0,
+            "ehp_per_m2": 27.4,
+            "dps": 23.7,
+            "weighted_cost": 104.5
+          },
+          {
+            "level": 2,
+            "node_name": "Level_2",
+            "width_x_m": 10.5,
+            "depth_z_m": 8.5,
+            "height_y_m": 8.6,
+            "footprint_area_m2": 89.2,
+            "collision_radius_m": 6.0,
+            "ehp": 4418.0,
+            "ehp_per_m2": 49.5,
+            "dps": 61.54,
+            "weighted_cost": 244.5
+          },
+          {
+            "level": 3,
+            "node_name": "Level_3",
+            "width_x_m": 11.5,
+            "depth_z_m": 9.5,
+            "height_y_m": 10.5,
+            "footprint_area_m2": 109.2,
+            "collision_radius_m": 6.6,
+            "ehp": 9348.0,
+            "ehp_per_m2": 85.6,
+            "dps": 115.2,
+            "weighted_cost": 474.5
+          }
+        ]
+      },
+      {
+        "building_id": "bld_crossbow_tower",
+        "asset_task_id": "PG14",
+        "name_vi": "Tháp Nỏ Liên Châu Cao Lỗ",
+        "monotonic_ehp_pass": true,
+        "monotonic_height_pass": true,
+        "l1_to_l3_ehp_gain_x": 4.52,
+        "l1_to_l3_height_gain_m": 4.7,
+        "tiers": [
+          {
+            "level": 1,
+            "node_name": "Level_1",
+            "width_x_m": 4.2,
+            "depth_z_m": 4.2,
+            "height_y_m": 6.5,
+            "footprint_area_m2": 17.6,
+            "collision_radius_m": 2.6,
+            "ehp": 686.4,
+            "ehp_per_m2": 38.9,
+            "dps": 19.13,
+            "weighted_cost": 110.5
+          },
+          {
+            "level": 2,
+            "node_name": "Level_2",
+            "width_x_m": 5.0,
+            "depth_z_m": 5.0,
+            "height_y_m": 8.8,
+            "footprint_area_m2": 25.0,
+            "collision_radius_m": 3.1,
+            "ehp": 1497.6,
+            "ehp_per_m2": 59.9,
+            "dps": 64.62,
+            "weighted_cost": 256.5
+          },
+          {
+            "level": 3,
+            "node_name": "Level_3",
+            "width_x_m": 5.8,
+            "depth_z_m": 5.8,
+            "height_y_m": 11.2,
+            "footprint_area_m2": 33.6,
+            "collision_radius_m": 3.6,
+            "ehp": 3102.0,
+            "ehp_per_m2": 92.2,
+            "dps": 140.74,
+            "weighted_cost": 540.0
+          }
+        ]
+      },
+      {
+        "building_id": "bld_armory_siege_workshop",
+        "asset_task_id": "PG20",
+        "name_vi": "Xưởng Chế Tạo Tên Đồng Ba Cạnh & Khí Giới",
+        "monotonic_ehp_pass": true,
+        "monotonic_height_pass": true,
+        "l1_to_l3_ehp_gain_x": 3.61,
+        "l1_to_l3_height_gain_m": 2.0,
+        "tiers": [
+          {
+            "level": 1,
+            "node_name": "Level_1",
+            "width_x_m": 8.5,
+            "depth_z_m": 7.5,
+            "height_y_m": 4.8,
+            "footprint_area_m2": 63.8,
+            "collision_radius_m": 5.1,
+            "ehp": 897.6,
+            "ehp_per_m2": 14.1,
+            "dps": 0.0,
+            "weighted_cost": 222.5
+          },
+          {
+            "level": 2,
+            "node_name": "Level_2",
+            "width_x_m": 9.5,
+            "depth_z_m": 8.5,
+            "height_y_m": 5.8,
+            "footprint_area_m2": 80.8,
+            "collision_radius_m": 5.7,
+            "ehp": 1794.0,
+            "ehp_per_m2": 22.2,
+            "dps": 12.86,
+            "weighted_cost": 430.0
+          },
+          {
+            "level": 3,
+            "node_name": "Level_3",
+            "width_x_m": 10.5,
+            "depth_z_m": 9.5,
+            "height_y_m": 6.8,
+            "footprint_area_m2": 99.8,
+            "collision_radius_m": 6.3,
+            "ehp": 3240.0,
+            "ehp_per_m2": 32.5,
+            "dps": 24.0,
+            "weighted_cost": 722.0
+          }
+        ]
+      }
+    ]
+  },
+  "v4_live_asset_sync_manifest": {
+    "synced_at_utc": "2026-12-17T16:58:00Z",
+    "total_mapped_assets": 16,
+    "v4_completed_mapped": 14,
+    "assets": [
+      {
+        "building_id": "bld_palace",
+        "task_ref": "PG05",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_palace_l1_l3.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG05_palace_qa.jpg",
+          "required_nodes": [
+            "Level_1",
+            "Level_2",
+            "Level_3"
+          ],
+          "palette_groups": [
+            "aulac_lacquer_red_gold",
+            "dong_son_bronze",
+            "thatch_and_warm_wood",
+            "earth_rammed_coloa"
+          ],
+          "recommended_tris_total": 3200,
+          "v2_verified_drive_file": {
+            "file_name": "bld_palace_l1_l3_v2.glb",
+            "drive_file_id": "1THgE6FeMF9MmNnkBAf0bva7EZyQFHXIx",
+            "drive_url": "https://drive.google.com/file/d/1THgE6FeMF9MmNnkBAf0bva7EZyQFHXIx/view?usp=drivesdk",
+            "file_size_bytes": 747536,
+            "file_size_mb": 0.7129,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512",
+              "emissive_256"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_ironwood_aged",
+              "mat_terracotta_boat_tile",
+              "mat_lacquer_red_gold",
+              "mat_dong_son_bronze"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": true,
+            "night_emissive_features": "Lồng đèn son thếp vàng hiên điện, đỉnh trầm đồng và đuốc bậc tam cấp"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG05",
+            "v3_status": "completed",
+            "drive_file_id": "1pHDvOUL2WOb4Rj_E6nE_YnsgqEx-brqa",
+            "reference_file": "REFINE_PG05_v3_report.json",
+            "view_url": "https://drive.google.com/file/d/1pHDvOUL2WOb4Rj_E6nE_YnsgqEx-brqa/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v4_completed"
+      },
+      {
+        "building_id": "bld_house",
+        "task_ref": "PG06",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_house_l1_l3.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG06_house_qa.jpg",
+          "required_nodes": [
+            "Level_1",
+            "Level_2",
+            "Level_3"
+          ],
+          "palette_groups": [
+            "thatch_and_warm_wood",
+            "bamboo_and_rice",
+            "dong_son_bronze"
+          ],
+          "recommended_tris_total": 1450,
+          "v2_verified_drive_file": {
+            "file_name": "bld_house_l1_l3_v2.glb",
+            "drive_file_id": "1s621nTvMLqJf4H9PXM-4Fci-6MRi25a8",
+            "drive_url": "https://drive.google.com/file/d/1s621nTvMLqJf4H9PXM-4Fci-6MRi25a8/view?usp=drivesdk",
+            "file_size_bytes": 578800,
+            "file_size_mb": 0.552,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512",
+              "emissive_256"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_ironwood_aged",
+              "mat_thatch_palm_gold",
+              "mat_terracotta_boat_tile",
+              "mat_torch_ember_emissive"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": true,
+            "night_emissive_features": "Ánh đèn dầu ấm hắt qua phên liếp và bếp lửa gầm sàn"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG06",
+            "v3_status": "completed",
+            "drive_file_id": "1mx8pt_uEODnTjxFb5w9_AZ32yk-A30Rw",
+            "reference_file": "REFINE_PG06_v3_report.json",
+            "view_url": "https://drive.google.com/file/d/1mx8pt_uEODnTjxFb5w9_AZ32yk-A30Rw/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v4_completed"
+      },
+      {
+        "building_id": "bld_rice_farm",
+        "task_ref": "PG07",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_rice_farm_l1_l3.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG07_farm_qa.jpg",
+          "required_nodes": [
+            "Level_1",
+            "Level_2",
+            "Level_3"
+          ],
+          "palette_groups": [
+            "bamboo_and_rice",
+            "water_moat_hoang_giang",
+            "thatch_and_warm_wood",
+            "earth_rammed_coloa"
+          ],
+          "recommended_tris_total": 1600,
+          "v2_verified_drive_file": {
+            "file_name": "bld_rice_farm_l1_l3_v2.glb",
+            "drive_file_id": "1euQJ5aEzBqe71rs8y-XxFlVZn3jfBB08",
+            "drive_url": "https://drive.google.com/file/d/1euQJ5aEzBqe71rs8y-XxFlVZn3jfBB08/view?usp=drivesdk",
+            "file_size_bytes": 1047164,
+            "file_size_mb": 0.9987,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_rammed_earth_coloa",
+              "mat_bamboo_living_dried",
+              "mat_ironwood_aged",
+              "mat_thatch_palm_gold"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": false,
+            "night_emissive_features": "Phản xạ mặt nước ruộng bậc thấp dịu dưới ánh trăng chạng vạng"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG07",
+            "v3_status": "completed",
+            "drive_file_id": "1rvwC9Rvclw-G-xdSExf5AnMYgzs6UPCX",
+            "reference_file": "REFINE_PG07_v3_report.json",
+            "view_url": "https://drive.google.com/file/d/1rvwC9Rvclw-G-xdSExf5AnMYgzs6UPCX/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v4_completed"
+      },
+      {
+        "building_id": "bld_bronze_foundry",
+        "task_ref": "PG08",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_bronze_foundry_l1_l3.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG08_foundry_qa.jpg",
+          "required_nodes": [
+            "Level_1",
+            "Level_2",
+            "Level_3"
+          ],
+          "palette_groups": [
+            "dong_son_bronze",
+            "earth_rammed_coloa",
+            "aulac_lacquer_red_gold",
+            "thatch_and_warm_wood"
+          ],
+          "recommended_tris_total": 2100,
+          "v2_verified_drive_file": {
+            "file_name": "bld_bronze_foundry_l1_l3.glb",
+            "drive_file_id": "1cNXggqao9fKu42ARa_blbF_wSqUbGrCf",
+            "drive_url": "https://drive.google.com/file/d/1cNXggqao9fKu42ARa_blbF_wSqUbGrCf/view?usp=drivesdk",
+            "file_size_bytes": 530220,
+            "file_size_mb": 0.5057,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512",
+              "emissive_256"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_rammed_earth_coloa",
+              "mat_ironwood_aged",
+              "mat_dong_son_bronze",
+              "mat_torch_ember_emissive"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": true,
+            "night_emissive_features": "Miệng lò nung đồng đỏ rực, rãnh rót đồng lỏng và than hồng phát sáng"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG08",
+            "v3_status": "completed",
+            "drive_file_id": "1C5bhDdu6VCfwVfJVQnIEHHtf8gUV104u",
+            "reference_file": "REFINE_PG08_v3_report.json",
+            "view_url": "https://drive.google.com/file/d/1C5bhDdu6VCfwVfJVQnIEHHtf8gUV104u/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v4_completed"
+      },
+      {
+        "building_id": "bld_river_dock",
+        "task_ref": "PG09",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_river_dock_l1_l3.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG09_dock_qa.jpg",
+          "required_nodes": [
+            "Level_1",
+            "Level_2",
+            "Level_3"
+          ],
+          "palette_groups": [
+            "thatch_and_warm_wood",
+            "water_moat_hoang_giang",
+            "bamboo_and_rice",
+            "aulac_lacquer_red_gold"
+          ],
+          "recommended_tris_total": 1850,
+          "v2_verified_drive_file": {
+            "file_name": "bld_river_dock_l1_l3.glb",
+            "drive_file_id": "1ZZ9BXLatdYhusgtsU_46chy3GPg3DTd4",
+            "drive_url": "https://drive.google.com/file/d/1ZZ9BXLatdYhusgtsU_46chy3GPg3DTd4/view?usp=drivesdk",
+            "file_size_bytes": 409468,
+            "file_size_mb": 0.3905,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512",
+              "emissive_256"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_ironwood_aged",
+              "mat_thatch_palm_gold",
+              "mat_dong_son_bronze",
+              "mat_torch_ember_emissive"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": true,
+            "night_emissive_features": "Đèn bão mũi cầu tàu và đuốc dẫn luồng sông Hoàng Giang ban đêm"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG09",
+            "v3_status": "completed",
+            "drive_file_id": "1qKSEQKATXQBwSAdGJOjmwKVBLdg_p7nr",
+            "reference_file": "REFINE_PG09_v3_report.json",
+            "view_url": "https://drive.google.com/file/d/1qKSEQKATXQBwSAdGJOjmwKVBLdg_p7nr/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v4_completed"
+      },
+      {
+        "building_id": "bld_market",
+        "task_ref": "PG10",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_market_l1_l3.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG10_market_qa.jpg",
+          "required_nodes": [
+            "Level_1",
+            "Level_2",
+            "Level_3"
+          ],
+          "palette_groups": [
+            "aulac_lacquer_red_gold",
+            "thatch_and_warm_wood",
+            "dong_son_bronze",
+            "bamboo_and_rice"
+          ],
+          "recommended_tris_total": 1950,
+          "v2_verified_drive_file": {
+            "file_name": "bld_market_l1_l3.glb",
+            "drive_file_id": "1hli7uc2oRAqELvIw4M0PlW0yUWLKYx_S",
+            "drive_url": "https://drive.google.com/file/d/1hli7uc2oRAqELvIw4M0PlW0yUWLKYx_S/view?usp=drivesdk",
+            "file_size_bytes": 481204,
+            "file_size_mb": 0.4589,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512",
+              "emissive_256"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_ironwood_aged",
+              "mat_lacquer_red_gold",
+              "mat_thatch_palm_gold",
+              "mat_dong_son_bronze"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": true,
+            "night_emissive_features": "Dãy đèn lồng vải đỏ - vàng ấm dọc sạp giao thương Phong Khê"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG10",
+            "v3_status": "completed",
+            "drive_file_id": "1e3-nvTjWQdJCQs879SqiQ_HdkdCKlvrX",
+            "reference_file": "REFINE_PG10_v3_report.json",
+            "view_url": "https://drive.google.com/file/d/1e3-nvTjWQdJCQs879SqiQ_HdkdCKlvrX/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v3_verified_pending_v4"
+      },
+      {
+        "building_id": "bld_barracks",
+        "task_ref": "PG11",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_barracks_l1_l3.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG11_barracks_qa.jpg",
+          "required_nodes": [
+            "Level_1",
+            "Level_2",
+            "Level_3"
+          ],
+          "palette_groups": [
+            "thatch_and_warm_wood",
+            "dong_son_bronze",
+            "aulac_lacquer_red_gold",
+            "earth_rammed_coloa"
+          ],
+          "recommended_tris_total": 2300,
+          "v2_verified_drive_file": {
+            "file_name": "bld_barracks_l1_l3.glb",
+            "drive_file_id": "1zjHwKzP9XA35n-YDkyOHUdRUJU29wHGW",
+            "drive_url": "https://drive.google.com/file/d/1zjHwKzP9XA35n-YDkyOHUdRUJU29wHGW/view?usp=drivesdk",
+            "file_size_bytes": 471840,
+            "file_size_mb": 0.45,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512",
+              "emissive_256"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_ironwood_aged",
+              "mat_rammed_earth_coloa",
+              "mat_lacquer_red_gold",
+              "mat_dong_son_bronze"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": true,
+            "night_emissive_features": "Bếp lửa doanh trại và cặp đuốc cổng thao trường Cao Lỗ"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG11",
+            "v3_status": "completed",
+            "drive_file_id": "13_bSLydwsF2qjSm5l9UfFhpu1yQj_UTY",
+            "reference_file": "REFINE_PG11_v3_report.json",
+            "view_url": "https://drive.google.com/file/d/13_bSLydwsF2qjSm5l9UfFhpu1yQj_UTY/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v4_completed"
+      },
+      {
+        "building_id": "bld_gatehouse",
+        "task_ref": "PG13",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_gatehouse_l1_l3.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG13_gate_qa.jpg",
+          "required_nodes": [
+            "Level_1",
+            "Level_2",
+            "Level_3"
+          ],
+          "palette_groups": [
+            "earth_rammed_coloa",
+            "thatch_and_warm_wood",
+            "dong_son_bronze",
+            "aulac_lacquer_red_gold"
+          ],
+          "recommended_tris_total": 2650,
+          "v2_verified_drive_file": {
+            "file_name": "bld_gatehouse_l1_l3.glb",
+            "drive_file_id": "17CeN8goQflU6oFWlDEgZ6nfLSoOkZwWW",
+            "drive_url": "https://drive.google.com/file/d/17CeN8goQflU6oFWlDEgZ6nfLSoOkZwWW/view?usp=drivesdk",
+            "file_size_bytes": 715520,
+            "file_size_mb": 0.6824,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512",
+              "emissive_256"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_rammed_earth_coloa",
+              "mat_ironwood_aged",
+              "mat_terracotta_boat_tile",
+              "mat_dong_son_bronze"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": true,
+            "night_emissive_features": "Hai đài đuốc canh cổng thành và ánh lửa lỗ châu mai ban đêm"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG13",
+            "v3_status": "v3_locked_in_progress",
+            "drive_file_id": "1AoPc6raxuoQ6-zu_OhTvaezl_Fqp2shh",
+            "reference_file": "REFINE_PG13_v3.lock.json",
+            "view_url": "https://drive.google.com/file/d/1AoPc6raxuoQ6-zu_OhTvaezl_Fqp2shh/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v3_verified_pending_v4"
+      },
+      {
+        "building_id": "bld_crossbow_tower",
+        "task_ref": "PG14",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_crossbow_tower_l1_l3.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG14_tower_qa.jpg",
+          "required_nodes": [
+            "Level_1",
+            "Level_2",
+            "Level_3"
+          ],
+          "rotatable_weapon_node": "turret",
+          "projectile_asset_ref": "02_ASSETS_3D/vfx/vfx_projectiles_traps.glb",
+          "palette_groups": [
+            "thatch_and_warm_wood",
+            "dong_son_bronze",
+            "earth_rammed_coloa",
+            "aulac_lacquer_red_gold"
+          ],
+          "recommended_tris_total": 2400,
+          "v2_verified_drive_file": {
+            "file_name": "bld_crossbow_tower_l1_l3.glb",
+            "drive_file_id": "1l_k-KH5xau5cLcrNNBFOy0UGiZ1LagUr",
+            "drive_url": "https://drive.google.com/file/d/1l_k-KH5xau5cLcrNNBFOy0UGiZ1LagUr/view?usp=drivesdk",
+            "file_size_bytes": 349256,
+            "file_size_mb": 0.3331,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512",
+              "emissive_256"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_rammed_earth_coloa",
+              "mat_ironwood_aged",
+              "mat_dong_son_bronze",
+              "mat_torch_ember_emissive"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": true,
+            "night_emissive_features": "Rãnh nạp tên đồng phát quang nhẹ và đèn hiệu đỉnh tháp nỏ"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG14",
+            "v3_status": "completed",
+            "drive_file_id": "1B56auN_FJ1UTgRMrC1ds4OdrFr8Am5SS",
+            "reference_file": "REFINE_PG14_v3_report.json",
+            "view_url": "https://drive.google.com/file/d/1B56auN_FJ1UTgRMrC1ds4OdrFr8Am5SS/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v4_completed"
+      },
+      {
+        "building_id": "bld_armory_siege_workshop",
+        "task_ref": "PG20",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_armory_siege_workshop.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG20_armory_qa.jpg",
+          "required_nodes": [
+            "Level_1",
+            "Level_2",
+            "Level_3"
+          ],
+          "palette_groups": [
+            "dong_son_bronze",
+            "thatch_and_warm_wood",
+            "aulac_lacquer_red_gold",
+            "earth_rammed_coloa"
+          ],
+          "recommended_tris_total": 2200,
+          "v2_verified_drive_file": {
+            "file_name": "bld_armory_siege_workshop.glb",
+            "drive_file_id": "1_bJvG8EdoCVoda-beNKllSiUzS9iQjZC",
+            "drive_url": "https://drive.google.com/file/d/1_bJvG8EdoCVoda-beNKllSiUzS9iQjZC/view?usp=drivesdk",
+            "file_size_bytes": 817648,
+            "file_size_mb": 0.7798,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512",
+              "emissive_256"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_ironwood_aged",
+              "mat_dong_son_bronze",
+              "mat_terracotta_boat_tile",
+              "mat_torch_ember_emissive"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": true,
+            "night_emissive_features": "Lò tôi mũi tên đồng 3 cạnh và bàn rèn cơ cấu lẫy nỏ phát sáng"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG20",
+            "v3_status": "v3_locked_in_progress",
+            "drive_file_id": "1sKVC0By6NOYUHnHnOAdHWXeH05KznttO",
+            "reference_file": "REFINE_PG20_v3.lock.json",
+            "view_url": "https://drive.google.com/file/d/1sKVC0By6NOYUHnHnOAdHWXeH05KznttO/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v4_completed"
+      },
+      {
+        "building_id": "bld_wall_straight_corner",
+        "task_ref": "PG12",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_wall_straight_corner.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG12_wall_qa.jpg",
+          "required_nodes": [
+            "Straight_L1",
+            "Straight_L2",
+            "Straight_L3",
+            "Corner_L1",
+            "Corner_L2",
+            "Corner_L3"
+          ],
+          "v2_verified_drive_file": {
+            "file_name": "bld_wall_straight_corner.glb",
+            "drive_file_id": "1aB7fsoJBtmKRIUg9Av0Kuj1-08U2NYAq",
+            "drive_url": "https://drive.google.com/file/d/1aB7fsoJBtmKRIUg9Av0Kuj1-08U2NYAq/view?usp=drivesdk",
+            "file_size_bytes": 544972,
+            "file_size_mb": 0.5197,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_rammed_earth_coloa",
+              "mat_bamboo_living_dried",
+              "mat_ironwood_aged"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": false,
+            "night_emissive_features": "Không phát sáng chủ động; đón ánh đuốc từ cổng thành và vọng lâu lân cận"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG12",
+            "v3_status": "completed",
+            "drive_file_id": "1u-JwgzOerpieHuOvwvXf8DsY-cIRep5G",
+            "reference_file": "REFINE_PG12_v3_report.json",
+            "view_url": "https://drive.google.com/file/d/1u-JwgzOerpieHuOvwvXf8DsY-cIRep5G/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v4_completed"
+      },
+      {
+        "building_id": "bld_watchtower_bell",
+        "task_ref": "PG15",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_watchtower_bell.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG15_watchtower_qa.jpg",
+          "required_nodes": [
+            "Level_1",
+            "Level_2",
+            "Level_3"
+          ],
+          "v2_verified_drive_file": {
+            "file_name": "bld_watchtower_bell.glb",
+            "drive_file_id": "1u-kcFo2cfhgApZei3o8MwhCaFL8oZQRu",
+            "drive_url": "https://drive.google.com/file/d/1u-kcFo2cfhgApZei3o8MwhCaFL8oZQRu/view?usp=drivesdk",
+            "file_size_bytes": 627876,
+            "file_size_mb": 0.5988,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512",
+              "emissive_256"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_ironwood_aged",
+              "mat_dong_son_bronze",
+              "mat_terracotta_boat_tile",
+              "mat_torch_ember_emissive"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": true,
+            "night_emissive_features": "Bếp lửa hiệu đỉnh vọng lâu rực sáng cảnh báo tầm xa ban đêm"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG15",
+            "v3_status": "completed",
+            "drive_file_id": "1m9qAhdvWxCCKds6aBnP9HdIfdk95PsL6",
+            "reference_file": "REFINE_PG15_v3_report.json",
+            "view_url": "https://drive.google.com/file/d/1m9qAhdvWxCCKds6aBnP9HdIfdk95PsL6/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v4_completed"
+      },
+      {
+        "building_id": "bld_dyke_sluice",
+        "task_ref": "PG16",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_dyke_sluice.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG16_dyke_qa.jpg",
+          "required_nodes": [
+            "Level_1",
+            "Level_2",
+            "Level_3"
+          ],
+          "v2_verified_drive_file": {
+            "file_name": "bld_dyke_sluice.glb",
+            "drive_file_id": "1EihCqhgk_w9Gzwhif37pI0Hkx8eUet_Q",
+            "drive_url": "https://drive.google.com/file/d/1EihCqhgk_w9Gzwhif37pI0Hkx8eUet_Q/view?usp=drivesdk",
+            "file_size_bytes": 553956,
+            "file_size_mb": 0.5283,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_rammed_earth_coloa",
+              "mat_ironwood_aged",
+              "mat_dong_son_bronze"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": false,
+            "night_emissive_features": "Bề mặt gỗ ẩm độ nhám thấp (0.35) bắt ánh trăng và ánh đuốc mặt hào"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG16",
+            "v3_status": "completed",
+            "drive_file_id": "1YVTIiPQecHYul8jPQ-h5sopODsPvRwQ2",
+            "reference_file": "REFINE_PG16_v3_report.json",
+            "view_url": "https://drive.google.com/file/d/1YVTIiPQecHYul8jPQ-h5sopODsPvRwQ2/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v4_completed"
+      },
+      {
+        "building_id": "bld_trap_stakes_caltrops",
+        "task_ref": "PG17",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_trap_stakes_caltrops.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG17_traps_qa.jpg",
+          "required_nodes": [
+            "Level_1",
+            "Level_2",
+            "Level_3"
+          ],
+          "v2_verified_drive_file": {
+            "file_name": "bld_trap_stakes_caltrops.glb",
+            "drive_file_id": "1NJGW5T4HdF41K9OIgHVUWg-uFvAWNdYL",
+            "drive_url": "https://drive.google.com/file/d/1NJGW5T4HdF41K9OIgHVUWg-uFvAWNdYL/view?usp=drivesdk",
+            "file_size_bytes": 703900,
+            "file_size_mb": 0.6713,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_bamboo_living_dried",
+              "mat_ironwood_aged",
+              "mat_dong_son_bronze",
+              "mat_rammed_earth_coloa"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": false,
+            "night_emissive_features": "Mũi chông đồng bắt sáng nhẹ dưới ánh trăng tạo tín hiệu thị giác cho người chơi"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG17",
+            "v3_status": "completed",
+            "drive_file_id": "1TduVXPi7Hli0-ODa9yeeQn8Ad9wz9fUL",
+            "reference_file": "REFINE_PG17_v3_report.json",
+            "view_url": "https://drive.google.com/file/d/1TduVXPi7Hli0-ODa9yeeQn8Ad9wz9fUL/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v4_completed"
+      },
+      {
+        "building_id": "bld_bridge_wooden_stone",
+        "task_ref": "PG18",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_bridge_wooden_stone.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG18_bridge_qa.jpg",
+          "required_nodes": [
+            "Level_1",
+            "Level_2",
+            "Level_3"
+          ],
+          "v2_verified_drive_file": {
+            "file_name": "bld_bridge_wooden_stone.glb",
+            "drive_file_id": "1UVuv43PgyMvA8-3MZcL5qSHD3HFIy82x",
+            "drive_url": "https://drive.google.com/file/d/1UVuv43PgyMvA8-3MZcL5qSHD3HFIy82x/view?usp=drivesdk",
+            "file_size_bytes": 538352,
+            "file_size_mb": 0.5134,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512",
+              "emissive_256"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_ironwood_aged",
+              "mat_rammed_earth_coloa",
+              "mat_dong_son_bronze",
+              "mat_torch_ember_emissive"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": true,
+            "night_emissive_features": "Trụ đèn đuốc hai đầu cầu dẫn lối qua hào nước Cổ Loa"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG18",
+            "v3_status": "completed",
+            "drive_file_id": "1X5cdkZFB_O-2AOQ_Jk1cL_-ynh1yAO6w",
+            "reference_file": "REFINE_PG18_v3_report.json",
+            "view_url": "https://drive.google.com/file/d/1X5cdkZFB_O-2AOQ_Jk1cL_-ynh1yAO6w/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v4_completed"
+      },
+      {
+        "building_id": "bld_shrine_bronze_drum",
+        "task_ref": "PG19",
+        "glb_asset": {
+          "path": "02_ASSETS_3D/buildings/bld_shrine_bronze_drum.glb",
+          "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG19_shrine_qa.jpg",
+          "required_nodes": [
+            "Level_1",
+            "Level_2",
+            "Level_3"
+          ],
+          "v2_verified_drive_file": {
+            "file_name": "bld_shrine_bronze_drum.glb",
+            "drive_file_id": "1NQEEmD9MXSwtHWfIA9I65Q9rBPyzhxPJ",
+            "drive_url": "https://drive.google.com/file/d/1NQEEmD9MXSwtHWfIA9I65Q9rBPyzhxPJ/view?usp=drivesdk",
+            "file_size_bytes": 932576,
+            "file_size_mb": 0.8894,
+            "within_1_5_mb_budget": true,
+            "pbr_v2_compliant": true
+          },
+          "stylized_pbr_v2_spec": {
+            "shading_mode": "smooth_normals_creased_bevels_lte_38deg",
+            "flat_papercraft_forbidden": true,
+            "packed_pbr_maps": [
+              "albedo_512",
+              "normal_512",
+              "orm_512",
+              "emissive_256"
+            ],
+            "max_texture_px": 512,
+            "material_slots": [
+              "mat_dong_son_bronze",
+              "mat_lacquer_red_gold",
+              "mat_rammed_earth_coloa",
+              "mat_torch_ember_emissive"
+            ],
+            "draw_calls_budget_max": 4,
+            "night_emissive_enabled": true,
+            "night_emissive_features": "Hào quang vàng ấm từ đỉnh trầm và mặt trời 14 tia trên Trống Đồng Ngọc Lũ"
+          },
+          "v3_wave_ref": {
+            "task_id": "PG19",
+            "v3_status": "completed",
+            "drive_file_id": "14sGYqSartfUP3JGfCeSX4fH_VABtVDPA",
+            "reference_file": "REFINE_PG19_v3_report.json",
+            "view_url": "https://drive.google.com/file/d/14sGYqSartfUP3JGfCeSX4fH_VABtVDPA/view?usp=drivesdk"
+          },
+          "stylized_pbr_v3_spec": {
+            "style": "Stylized PBR Painterly Realism v3.0 (AoE IV / Manor Lords)",
+            "smooth_normals_crease_deg": 38.0,
+            "packed_pbr_max_px": 512,
+            "pivot_rule": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "ao_grounding_strength": 0.85,
+            "normal_scale_range": [
+              1.0,
+              1.2
+            ],
+            "dusk_emissive_supported": true,
+            "anti_papercraft_enforced": true
+          }
+        },
+        "live_v4_status": "v4_completed"
+      }
+    ]
+  },
+  "qa_summary_v4": {
+    "schema_version": "4.0.0",
+    "core_buildings": 10,
+    "core_tiers_l1_l3": 30,
+    "companion_structures": 6,
+    "total_mapped_assets": 16,
+    "v4_completed_mapped": 14,
+    "all_monotonic_ehp_pass": true,
+    "all_monotonic_height_pass": true,
+    "zero_nan_inf": true,
+    "utf8_clean": true,
+    "zero_todo_placeholders": true,
+    "backward_compatible_with": [
+      "1.0.0",
+      "2.0.0",
+      "3.0.0"
+    ]
+  }
+}

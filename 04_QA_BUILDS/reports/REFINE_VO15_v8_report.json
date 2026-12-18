@@ -1,0 +1,73 @@
+{
+  "report_id": "REFINE_VO15_v8_report",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO15",
+  "refine_task_id": "REFINE_VO15_v8",
+  "asset_name": "enemy_qin_archer.glb",
+  "schema_version": "8.0.0",
+  "phase": "phase_8_steam_launch_final_v8",
+  "release_candidate": "rc-steam-1.0-v8",
+  "target_profile": "SteamDeck_OLED_60FPS",
+  "worker_id": "vo28_a4c2",
+  "schedule_name": "AULAC_VO28",
+  "account": "phiet.veo01@gmail.com",
+  "generated_utc": "2026-12-17T21:08:40Z",
+  "qa_status": "PASS",
+  "auditor": {
+    "tool": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "version": "VO30 v7.0.0",
+    "auditor_drive_id": "133RRVpxontvOIVOrd-us-7h536-1SDUx",
+    "flags": ["--tasks", "VO15", "--strict-pbr", "--strict-v3", "--strict-v4", "--strict-v5", "--strict-v6", "--strict-v7", "--require-all", "--no-write"],
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1 | v7: 1/1"
+  },
+  "v8_steam_final_upgrades": [
+    "Mở rộng hệ điểm neo từ 10 lên đầy đủ 12 nút Socket_* (16 scene nodes): bổ sung Socket_Torso_ChestImpact cho VFX trúng giáp ngực và Socket_Formation_VolleyAnchor đồng bộ đội hình bắn loạt VO22.",
+    "Nhúng metadata 3 tầng chuẩn Pha 8 Steam 1.0 Final v8.0.0 (gltf.extras + gltf.asset.extras + root node) gồm rc-steam-1.0-v8, SteamDeck_OLED_60FPS, desktop_4k_ready, colorblind_safe_palette, rig_profile VO12_Humanoid_Qin_Archer_v8_Final và tương thích ngược v7/v6.",
+    "Bảo toàn khối hình học chỉ mục hóa (858 tris, 1.458 đỉnh indexed, 3 draw calls, crease 35°, Gram-Schmidt TANGENT VEC4) và 10 bản đồ PBR HD Painterly Filmic S-Curve (3x 512 Albedo JPEG Q92 + 1x 512 Emissive PNG + 6x 256 Normal/ORM PNG) ở mức 585,63 KB (<= 600 KB).",
+    "Đạt PASS 100% trên VO30 v7.0.0 (--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --require-all): PASS 2/2, 0 WARN, 0 FAIL."
+  ],
+  "metrics": {
+    "file_size_bytes": 599684,
+    "file_size_kb": 585.63,
+    "budget_kb_max": 600.0,
+    "sha256": "cf482c1294c25432f7a8e3f0537ee98741acb6dde48f45b82dfd4b46665f4bcd",
+    "triangles": 858,
+    "vertices_indexed": 1458,
+    "draw_calls": 3,
+    "scene_nodes_total": 16,
+    "socket_nodes_count": 12,
+    "socket_nodes": [
+      "Socket_Bow_Grip",
+      "Socket_Bow_Tip_Top",
+      "Socket_Bow_Tip_Bot",
+      "Socket_Arrow_Nock",
+      "Socket_Arrow_Muzzle",
+      "Socket_Quiver_Back",
+      "Socket_Unit_Head",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground",
+      "Socket_Torso_ChestImpact",
+      "Socket_Formation_VolleyAnchor"
+    ],
+    "embedded_textures": 10,
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "artifacts": {
+    "glb": {
+      "file_id": "1rn1BgSY4XCjw95Azpzl3UtwbW-RQaOTw",
+      "url": "https://drive.google.com/file/d/1rn1BgSY4XCjw95Azpzl3UtwbW-RQaOTw/view?usp=drivesdk",
+      "bytes": 599684,
+      "sha256": "cf482c1294c25432f7a8e3f0537ee98741acb6dde48f45b82dfd4b46665f4bcd"
+    },
+    "qa_contact_sheet": {
+      "file_id": "1IEbGh0rQ7StnH_C35BhJFtT91zO5K3Tw",
+      "url": "https://drive.google.com/file/d/1IEbGh0rQ7StnH_C35BhJFtT91zO5K3Tw/view?usp=drivesdk",
+      "resolution": "1600x1200",
+      "bytes": 325577,
+      "sha256": "07d578a5b1f5f0df32bd00478c879449ec7b991f75b0aef8d7ec4471348883e7"
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "job_id": "REFINE_PG17_v3",
+  "base_task_id": "PG17",
+  "title": "Mô hình 3D Bẫy chông tre & cọc gỗ ngầm (Stylized PBR v3.0 + Night-Siege Emissive)",
+  "lane": "ASSET_BUILDING",
+  "phase": "PHASE_2_STYLIZED_PBR_V3",
+  "version": 3,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE IV / Manor Lords)",
+  "worker_id": "pg13_02e8",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "started_at_utc": "2026-12-17T15:23:30Z",
+  "finished_at_utc": "2026-12-17T15:26:30Z",
+  "lock_file_id": "14Dg2xxvCMz83RXQQoVB84ZSq4OhxDL8S",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_trap_stakes_caltrops.glb",
+      "drive_file_id": "1Rz1O4E6VUXRu5Jp-apORN0VaFFcYiWy0",
+      "drive_url": "https://drive.google.com/file/d/1Rz1O4E6VUXRu5Jp-apORN0VaFFcYiWy0/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 848036,
+      "sha256": "7e9d27e0fdf3f61d6996fb6f099ebc802049a868ed98bfb3901c55163ebdd2b9"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG17_traps_qa.jpg",
+      "drive_file_id": "1dEGqQ5JEeTobz057UhgCIJuPiITLfrPz",
+      "drive_url": "https://drive.google.com/file/d/1dEGqQ5JEeTobz057UhgCIJuPiITLfrPz/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "size_bytes": 318934,
+      "sha256": "d8cd454d633655f57121b3dab6d77bd97623c3799d6ed36aeb49b9ea18cd25eb",
+      "resolution": "1600x1080"
+    }
+  ],
+  "metrics": {
+    "gltf_version": "2.0",
+    "total_triangles": 3484,
+    "triangle_budget_min": 400,
+    "triangle_budget_max": 3500,
+    "total_vertices": 4460,
+    "draw_calls": 3,
+    "draw_calls_per_active_level": 1,
+    "draw_call_budget_max": 4,
+    "file_size_kb": 828.2,
+    "file_size_budget_kb": 1536.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y": 0.0,
+    "nan_or_inf_count": 0,
+    "smooth_crease_angle_deg": 38.0,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "scale_unit": "1 unit = 1m",
+    "node_names": [
+      "bld_trap_stakes_caltrops",
+      "Level_1",
+      "Level_2",
+      "Level_3",
+      "Trap_Bamboo_Pit",
+      "Trap_River_Stakes",
+      "Trap_Bronze_Caltrops"
+    ],
+    "per_level": {
+      "Level_1": {
+        "semantic_node": "Trap_Bamboo_Pit",
+        "triangles": 1110,
+        "vertices": 1427,
+        "bbox_min": [-1.868, 0.0, -1.977],
+        "bbox_max": [2.136, 1.168, 1.789]
+      },
+      "Level_2": {
+        "semantic_node": "Trap_River_Stakes",
+        "triangles": 1040,
+        "vertices": 1240,
+        "bbox_min": [-2.095, 0.0, -2.059],
+        "bbox_max": [2.448, 1.872, 2.214]
+      },
+      "Level_3": {
+        "semantic_node": "Trap_Bronze_Caltrops",
+        "triangles": 1334,
+        "vertices": 1793,
+        "bbox_min": [-2.18, 0.0, -2.052],
+        "bbox_max": [2.401, 1.52, 2.32]
+      }
+    },
+    "pbr_channels": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "occlusionTexture",
+      "emissiveTexture"
+    ],
+    "texture_max_resolution_px": 512
+  },
+  "qa_checks": {
+    "budget_pass": true,
+    "pivot_grounded": true,
+    "smooth_bevel_normals": true,
+    "night_siege_emissive_verified": true,
+    "contact_sheet_visual_verified": true
+  },
+  "notes": "Nâng cấp PG17 từ v2 lên Stylized PBR v3.0 (3.484/3.500 tris, 3/4 DC): tăng mật độ hình khối chạm khắc và chi tiết thực địa cho cả 3 cấp độ (Level_1 hầm đất nện Cổ Loa + 14 mũi chông tre có đốt vát nhọn + 2 tấm phên ngụy trang mở cánh + 2 cọc tiêu sơn son; Level_2 lòng bãi bồi ngập nước Hoàng Giang bóng gương + 3 tảng đá neo + 9 cọc gỗ lim nghiêng +Z bịt mũi giáo đồng Đông Sơn gỉ xanh; Level_3 2 bàn chông gỗ lim đai đồng cắm 20 mũi đồng/sắt 3 cạnh Cầu Vực + 9 chông 4 chấu + 2 cọc tiêu gắn chậu nhựa thông phát sáng Emissive màn công thành đêm)."
+}

@@ -1,0 +1,88 @@
+{
+  "schema_version": "6.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO11",
+  "lock_id": "REFINE_VO11_v6",
+  "phase": "phase_6_release_candidate",
+  "release_candidate": "rc-steam-1.0",
+  "target_profile": "SteamDeck_60FPS",
+  "worker_id": "vo12loop_v6_8c2a",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO12",
+  "completed_at_utc": "2026-12-17T19:13:45Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Hiệu kỳ thủ Chim Lạc — Release Candidate v6.0.0",
+  "style_contract_version": "2.0.0",
+  "lock_file_id": "1mOPMaOetiG9PH-fJUxz-sh2LlXbF9mIu",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_bannerman.glb",
+      "drive_file_id": "16278VCxk4wC3-OxLKiQjYoaPTjDemrAS",
+      "view_url": "https://drive.google.com/file/d/16278VCxk4wC3-OxLKiQjYoaPTjDemrAS/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 599672,
+      "size_kb": 585.62,
+      "sha256": "8d3967fa9814200673b0d96b52a00a1f3b4ec826144bd1b3f7d715365edb7cae"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO11_bannerman_qa.jpg",
+      "drive_file_id": "1C2EF38Mu4zedwfnEffifz6T8M42oxXbq",
+      "view_url": "https://drive.google.com/file/d/1C2EF38Mu4zedwfnEffifz6T8M42oxXbq/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "size_bytes": 308895,
+      "size_kb": 301.66,
+      "sha256": "7b85333802b6c065855dafcf5d9c508dd3f27c8afd9e3acbebf770da5a23774f"
+    }
+  ],
+  "metrics": {
+    "triangles": 1184,
+    "vertices_indexed": 1997,
+    "draw_calls": 3,
+    "glb_size_kb": 585.62,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "max_normal_unit_error": 6e-08,
+    "max_tangent_dot_normal": 7e-08,
+    "texture_tier": "v6_rc_hd_4x512_6x256",
+    "pbr_textures": "4x 512x512 HD (3 Albedo + 1 Gold Chim Lac Emissive PNG) + 6x 256x256 PNG (3 Normal + 3 ORM)",
+    "packed_textures_total": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.28, 0.21, 0.045],
+    "node_count": 14,
+    "socket_count": 10,
+    "socket_nodes": [
+      "Socket_Banner_Finial_Aura",
+      "Socket_Banner_Cloth_Flutter",
+      "Socket_Banner_Crossbar_L",
+      "Socket_Banner_Crossbar_R",
+      "Socket_Hand_R_StaffGrip",
+      "Socket_Hand_L_ShieldGrip",
+      "Socket_Head_Helm",
+      "Socket_Bannerman_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ],
+    "dual_gltf_asset_extras": true,
+    "steam_deck_60fps_ready": true,
+    "bounds_min": [-0.7813, 0.0, -0.3242],
+    "bounds_max": [0.5165, 3.9213, 0.4594],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v6.0.0",
+    "auditor_drive_file_id": "1QVbSTGcV1Agd3MOxcCwjWrPiN-NnCuMW",
+    "command": "--tasks VO11 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1",
+    "visual_inspection": "PASS — 6 góc chiếu (Trước/Sau/Hero 3-4/Trái/Phải/Trên xuống) 1600x1200 JPEG Q95 sắc nét cùng dải 10 bản đồ PBR 512px/256px sạch sẽ, không chồng lấp nhãn."
+  },
+  "v6_release_candidate_upgrades": [
+    "Bổ sung metadata kép chuẩn Release Candidate v6.0.0 tại cả gltf.extras lẫn gltf.asset.extras (và đồng bộ root node extras): schema_version 6.0.0, phase_6_release_candidate, rc-steam-1.0, SteamDeck_60FPS, steam_deck_60fps_ready: true.",
+    "Giữ nguyên khối nhị phân hình học đã tối ưu chỉ mục hóa (1.184 tris, 1.997 đỉnh, 3 draw calls), 10 bản đồ PBR HD (4x 512x512 + 6x 256x256 PNG) và 10 điểm neo Socket_* trong dung lượng 585,62 KB (<= 600 KB).",
+    "Kết xuất mới bảng ảnh QA 6 góc 2x-SSAA + dải 10 bản đồ PBR (VO11_bannerman_qa.jpg, 1600x1200 JPEG Q95), đã chỉnh nhãn ngắn gọn không chồng chữ.",
+    "Vượt kiểm định VO30 v6.0.0 với toàn bộ cờ chặt nhất (--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all): PASS 2/2, 0 WARN, 0 FAIL."
+  ]
+}

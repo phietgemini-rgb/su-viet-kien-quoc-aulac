@@ -1,0 +1,76 @@
+{
+  "schema_version": "11.0.0",
+  "phase": "phase_11_post_launch_v11",
+  "release_candidate": "rc-steam-1.1-v11",
+  "release_tier": "post-launch-v11",
+  "post_launch_v11_ready": true,
+  "day_one_master_v10_ready": true,
+  "task_id": "VO20",
+  "title": "Mô hình 3D Chủ tướng địch (Boss Đợt cuối) — Post-Launch v11.0.0",
+  "owner": "phiet.veo01@gmail.com",
+  "worker_id": "vo20_9f2b",
+  "schedule_name": "AULAC_VO20",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-18T00:15:30Z",
+  "target_profiles": [
+    "SteamDeck_OLED_90Hz_60Hz",
+    "Desktop_4K_Ready",
+    "Ultrawide_21_9_HDR",
+    "PhotoMode_ReplayScrub"
+  ],
+  "desktop_4k_ready": true,
+  "ultrawide_21_9_hdr_ready": true,
+  "photomode_replay_scrub_ready": true,
+  "colorblind_safe_palette": true,
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_general_boss.glb",
+      "drive_file_id": "1Wikg5_v4uGozGEfDrgg02pB_E1d-Rr_U",
+      "drive_url": "https://drive.google.com/file/d/1Wikg5_v4uGozGEfDrgg02pB_E1d-Rr_U/view?usp=drivesdk",
+      "size_bytes": 534444,
+      "size_kb": 521.92,
+      "sha256": "33bac3983e40b52a6613a5ba3e36004faca956d3d5d5c217b607b2ae08a85472"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO20_qin_boss_qa_v11.jpg",
+      "drive_file_id": "1rTrA05Heth11HJU6NQdiUmw_5pmhv6iu",
+      "drive_url": "https://drive.google.com/file/d/1rTrA05Heth11HJU6NQdiUmw_5pmhv6iu/view?usp=drivesdk",
+      "size_bytes": 365134,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95",
+      "sha256": "de4f647854587844b8cb6619d0802c0e8ab50f82c43b82bd322b60e3572afc3c"
+    }
+  ],
+  "technical_metrics": {
+    "gltf_version": 2,
+    "triangles": 1108,
+    "triangle_budget": "250..1200",
+    "vertices_indexed": 1367,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "bounds_min": [-0.6822, 0.0, -0.7177],
+    "bounds_max": [0.7915, 3.4124, 0.9221],
+    "scale_multiplier": 1.4,
+    "max_normal_unit_error": 6e-08,
+    "max_tangent_dot_normal": 9e-08,
+    "embedded_textures": 10,
+    "hd_textures_512px": 4,
+    "pbr_textures_256px": 6,
+    "socket_anchors": 18,
+    "scene_nodes": 22,
+    "metadata_tiers": ["gltf.extras", "gltf.asset.extras", "root_node.extras"]
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v10.0.0",
+    "auditor_drive_id": "1AW8mUo56qoyE5rnTb5JevIZhqLjp8PWH",
+    "flags": "--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --require-all",
+    "summary": "PASS: 2/2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2..v10: 1/1",
+    "visual_inspection": "Verified 6-angle 2x-SSAA contact sheet + 10 PBR thumbnails + 18 non-overlapping socket labels via view_file."
+  },
+  "changelog_v11": [
+    "Upgraded 3-tier gltf/asset/root extras to Post-Launch v11.0.0 (phase_11_post_launch_v11, rc-steam-1.1-v11, post-launch-v11) with full v10 compatibility.",
+    "Added Socket_Camera_KillCam and Socket_Deck_Replay_Focus (18 total Socket_* anchors, 22 scene nodes) plus post_launch_camera_hooks (HDR 280 nits, PhotoMode orbit center).",
+    "Declared 4-platform target profiles: SteamDeck_OLED_90Hz_60Hz, Desktop_4K_Ready, Ultrawide_21_9_HDR, PhotoMode_ReplayScrub.",
+    "Rendered updated 1600x1200 JPEG Q95 contact sheet VO20_qin_boss_qa_v11.jpg displaying all 18 non-overlapping socket callouts."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "task_id": "REFINE_VO17_v2",
+  "base_task_id": "VO17",
+  "title": "Nâng cấp Pha 2 Stylized PBR v2.0.0 — Mô hình 3D Xe công thành đục cổng quân Tần",
+  "lane": "ASSET_UNIT_ENEMY",
+  "worker_id": "vo17p2_c94e",
+  "schedule_name": "AULAC_VO02",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "submitted_at_utc": "2026-12-17T14:15:30Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_ram.glb",
+      "file_name": "enemy_qin_ram.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1XhrjUp6B-FS7LMXoS6h37fXAW6xqum8g",
+      "view_url": "https://drive.google.com/file/d/1XhrjUp6B-FS7LMXoS6h37fXAW6xqum8g/view?usp=drivesdk",
+      "bytes": 309228,
+      "size_kb": 301.98,
+      "sha256": "9c048bae142cae875361a3f06f9b260f12f13a2312c3023c01f99d7acae5a4a5"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO17_qin_ram_qa.jpg",
+      "file_name": "VO17_qin_ram_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "12WT0vBa2BV8bxUQvvUpW1r1HYEJoe9ZV",
+      "view_url": "https://drive.google.com/file/d/12WT0vBa2BV8bxUQvvUpW1r1HYEJoe9ZV/view?usp=drivesdk",
+      "bytes": 347723,
+      "resolution": "1600x1060",
+      "jpeg_quality": 95,
+      "sha256": "d99c6220a3805d7009abac255e104d4e67ef1047d1329c88d91e9ff2f128a95d"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": 2,
+    "magic_valid": true,
+    "triangles": 1198,
+    "triangle_budget": "250..1200",
+    "vertices": 3594,
+    "draw_calls": 3,
+    "draw_call_budget": "<= 3",
+    "size_kb": 301.98,
+    "size_budget_kb": 614.4,
+    "nan_or_inf_count": 0,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-1.2058, 0.0, -1.9027],
+    "bounds_max": [1.2058, 3.34, 2.36],
+    "dimensions_m": {
+      "width": 2.412,
+      "height": 3.34,
+      "length": 4.263
+    },
+    "pbr_textures": "9x 192x192 PNG (Albedo, Normal, ORM x 3 materials: Mat_Qin_Siege_Roof_Timber, Mat_Qin_Wheels_IronRimmed, Mat_Qin_Ram_Beam_CastIron)",
+    "normal_crease_angle_deg": 38,
+    "vo30_strict_pbr_audit": "PASS 2/2 files, WARN 0, FAIL 0, GLB PBR v2: 1/1",
+    "scene_nodes": [
+      "enemy_qin_ram",
+      "Frame_Roof_Shield",
+      "Wheels_4x_IronRimmed",
+      "Ram_Beam_IronHead"
+    ]
+  },
+  "notes": "Pha 2 nâng cấp toàn diện VO17 (enemy_qin_ram.glb) lên chuẩn Stylized PBR Painterly Realism v2.0.0: nhúng 9 bản đồ PBR 192x192 PNG (Albedo/Normal/ORM) cho 3 vật liệu, làm mượt pháp tuyến theo góc nếp <= 38 độ, nâng 4 bánh xe công thành lên 12 cạnh tròn mượt bọc vành sắt đinh tán + mặt gỗ nan hoa hướng tâm + chụp moay-ơ thép mài xước, khung dầm gỗ ghép ván, mái chữ A & 6 tấm khiên hông bọc da sống đỏ thẫm quân Tần khâu chéo tán đinh sắt chống tên lửa, cờ hiệu quân Tần trên đỉnh mái, thân gỗ đục cổng 10 cạnh bo mượt treo 4 xích sắt và đầu sắt đúc đinh tán kèm vòng cổ đồng tối + mũi nêm thép & cặp sừng thép hướng +Z. Đã chạy qa_units_ui_audit_pack.py --strict-pbr đạt PASS tuyệt đối (0 WARN, 0 FAIL)."
+}

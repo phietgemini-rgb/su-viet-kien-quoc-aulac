@@ -1,0 +1,51 @@
+{
+  "job_id": "REFINE_PG18_v2",
+  "task_id": "PG18",
+  "worker_id": "pg18_4e9b",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "target_asset": "02_ASSETS_3D/buildings/bld_bridge_wooden_stone.glb",
+  "target_asset_drive_id": "1UVuv43PgyMvA8-3MZcL5qSHD3HFIy82x",
+  "target_asset_sha256": "09e0dcd1b25f14c04fd66b3ed2d72e85c24f21a6eefc99e4ada28b52d70bf30a",
+  "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG18_bridge_qa.jpg",
+  "qa_contact_sheet_drive_id": "1LQwb1KIu94Ch0Z2wgGBZjwha7dDJXh6P",
+  "qa_contact_sheet_sha256": "d07abc04388cb93e0a852e125176df8a2135f51f458e92466566c962341c2148",
+  "qa_status": "PASS",
+  "metrics": {
+    "triangles": 3402,
+    "poly_budget": "400..3500",
+    "vertices": 6467,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "textures_count": 13,
+    "texture_resolution": "512x512",
+    "pbr_channels": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "occlusionTexture",
+      "emissiveTexture"
+    ],
+    "glb_size_bytes": 538352,
+    "glb_size_mb": 0.5134,
+    "qa_jpg_size_bytes": 676309,
+    "qa_jpg_resolution": "1600x1040",
+    "pivot_min_y": 0.0,
+    "pivot_offset_xz": [0.0, 0.0],
+    "dimensions_m": [6.0, 7.7297, 14.0],
+    "bbox_min": [-3.0, 0.0, -7.0],
+    "bbox_max": [3.0, 7.7297, 7.0],
+    "smooth_crease_deg": 38.0,
+    "nan_inf_count": 0,
+    "non_unit_normals": 0
+  },
+  "upgrades_from_v1": [
+    "Upgraded all embedded PBR maps from 256x256 (12 maps, no AO/Emissive) to 13x 512x512 Painterly PBR maps (Albedo, Normal, Packed ORM with glTF occlusionTexture + metallicRoughnessTexture, and 512x512 Emissive).",
+    "Eliminated the floating canopy roof defect in v1 by adding physical ironwood king-posts (tru tron), transverse tie-beams (cau dau), diagonal roof rafters (keo mai), longitudinal purlins, knee-braces, and carved red-gold lacquer gable tympanum panels.",
+    "Upgraded 3 barrel-vaulted Co Loa laterite/sandstone arches with raised carved keystones, stepped submerged masonry plinths with waterline moss patina, and symmetric 60-degree triangular V-cutwaters holding exact 6.00m x 14.00m footprint.",
+    "Refined 8 symmetric Dong Son Chim Lac bronze finials on lotus-drum pedestals, added embossed bronze drum sun-medallions, bronze column collar bands, and 4 hanging glowing bronze moat-watch lanterns.",
+    "Preserved exact glTF 2.0 semantic node hierarchy (bld_bridge_wooden_stone_Root -> Stone_Abutments_And_Piers, Ironwood_Deck_And_Railings, DongSon_Bronze_ChimLac_Finials, AuLac_Terracotta_Canopy_And_Lacquer) within 3,402 tris (<=3,500) and 0.513 MB (<=1.5 MB)."
+  ],
+  "finished_at_utc": "2026-12-17T14:28:15Z"
+}

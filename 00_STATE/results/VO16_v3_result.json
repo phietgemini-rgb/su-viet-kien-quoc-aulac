@@ -1,0 +1,57 @@
+{
+  "task_id": "VO16",
+  "phase": "phase_3_masterwork_v3",
+  "schema_version": "3.0.0",
+  "worker_id": "vo16_c7e3",
+  "schedule_name": "AULAC_VO16",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_ENEMY",
+  "title": "Mô hình 3D Kỵ binh giáp sắt quân địch — Masterwork Stylized PBR v3.0.0",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "completed_at": "2026-12-17T16:07:30Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_cavalry.glb",
+      "drive_file_id": "1ViXDFy5VLY8xeKtvJrmom2ty7RfXaflG",
+      "view_url": "https://drive.google.com/file/d/1ViXDFy5VLY8xeKtvJrmom2ty7RfXaflG/view?usp=drivesdk",
+      "size_bytes": 156208
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO16_qin_cav_qa.jpg",
+      "drive_file_id": "1PwlA3RMpwiGIdm41JeHxyeExFPTgivqw",
+      "view_url": "https://drive.google.com/file/d/1PwlA3RMpwiGIdm41JeHxyeExFPTgivqw/view?usp=drivesdk",
+      "size_bytes": 293612
+    }
+  ],
+  "metrics": {
+    "triangles": 870,
+    "vertices": 1234,
+    "draw_calls": 3,
+    "file_size_kb": 152.55,
+    "height_m": 2.46,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.4753, 0.0, -1.6869],
+    "bounds_max": [0.4753, 2.4601, 1.6869],
+    "crease_angle_deg": 36.0,
+    "tangent_vec4_orthonormal": true,
+    "socket_anchors": [
+      "Socket_Weapon_Tip",
+      "Socket_Hit_Center",
+      "Socket_Hoof_Dust_FR",
+      "Socket_Hoof_Dust_RL",
+      "Socket_Banner_Crest"
+    ],
+    "pbr_textures": {
+      "resolution": "256x256",
+      "materials": [
+        "Mat_Qin_DarkWarhorse_Barding (Albedo + Normal + ORM)",
+        "Mat_Qin_Cavalry_BlackIron (Albedo + Normal + ORM)",
+        "Mat_Qin_Halberd_Crimson (Albedo + Normal + ORM + emissiveFactor [0.015, 0.005, 0.005])"
+      ]
+    },
+    "zero_nan_inf": true,
+    "qa_audit_strict_v3": "PASS (Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | GLB PBR v2: 1/1 | v3: 1/1)"
+  },
+  "notes": "Hoàn tất nâng cấp Pha 3 Masterwork Stylized PBR v3.0.0 cho nhiệm vụ trọng tâm VO16 (enemy_qin_cavalry.glb): ngựa chiến cao lớn màu tối trang bị giáp mặt chanfron & giáp ngực peytral sắt đen, yên đỏ thẫm viền đồng; kỵ binh giáp vảy lamellar đen cầm kích kỵ Chiến Quốc (mũi giáo + lưỡi qua móc ngang + tua đỏ thẫm). Tích hợp TANGENT VEC4 trực chuẩn Gram-Schmidt, 5 điểm neo Socket_* và tactical extras liên-module cho VFX VO27 & Audio VO26, đạt 100% PASS qa_units_ui_audit_pack.py --strict-pbr --strict-v3."
+}

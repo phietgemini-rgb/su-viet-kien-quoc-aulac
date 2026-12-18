@@ -1,0 +1,87 @@
+{
+  "schema_version": "6.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO01",
+  "lock_id": "REFINE_VO01_v6",
+  "phase": "phase_6_release_candidate_v6",
+  "version": "6.0.0",
+  "worker_id": "vo01loop_v6_7d4e",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO01",
+  "completed_at_utc": "2026-12-17T18:23:10Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Tướng An Dương Vương (Hero) — Release Candidate v6.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "lock_file_id": "1CJEABv5l49B40wvAYdxaiBkpiNEC2RrZ",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_hero_an_duong_vuong.glb",
+      "drive_file_id": "1gI00LbpJeFwOClxcqqQ7JLEf1DQVy2HH",
+      "view_url": "https://drive.google.com/file/d/1gI00LbpJeFwOClxcqqQ7JLEf1DQVy2HH/view?usp=drivesdk",
+      "bytes": 535300,
+      "size_kb": 522.75,
+      "sha256": "cbde24e571da1170df1dc052b5fd083d4304ad9fff949ea35483bcc4094979fe"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO01_adv_qa_v6.jpg",
+      "drive_file_id": "1GA4Y6srGQYRescQ-9hDlguGVpmUruAmc",
+      "view_url": "https://drive.google.com/file/d/1GA4Y6srGQYRescQ-9hDlguGVpmUruAmc/view?usp=drivesdk",
+      "bytes": 384963,
+      "size_kb": 375.94,
+      "resolution": "1600x1210",
+      "jpeg_quality": 95,
+      "sha256": "c33880edb7a8b7742ce18d71f0c55b02625d725b8cad35dc771a04e3e03d5770"
+    }
+  ],
+  "metrics": {
+    "triangles": 1186,
+    "tris_per_mesh": {
+      "Body_ScaleArmor_Helmet": 790,
+      "Cape_AuLac_Crimson": 168,
+      "Weapon_NoThan_KimQuy": 228
+    },
+    "vertices_indexed": 2089,
+    "draw_calls": 3,
+    "glb_size_kb": 522.75,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "texture_tier": "v5_gold_hd",
+    "pbr_textures": "4x 512x512 HD (3 Albedo JPEG Q91 + 1 Kim Quy Emissive PNG) + 6x 256x256 PNG (3 Normal + 3 ORM)",
+    "packed_textures_total": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.28, 0.2, 0.04],
+    "node_count": 14,
+    "socket_count": 10,
+    "socket_nodes": [
+      "Socket_NoThan_Muzzle",
+      "Socket_KimQuy_Trigger",
+      "Socket_Head_Helm",
+      "Socket_Cape_Clasp",
+      "Socket_Back_Quiver",
+      "Socket_Crown_Banner",
+      "Socket_Hero_Ground",
+      "Socket_Command_AuraRing",
+      "Socket_LeftHand_Grip",
+      "Socket_Unit_Audio"
+    ],
+    "dual_gltf_asset_extras": true,
+    "steam_deck_60fps_ready": true,
+    "bounds_min": [-0.4708, 0.0, -0.5398],
+    "bounds_max": [0.4821, 2.185, 0.9591],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v5.0.0 (1C5BVud-cjINEtglxYhMsoNY6kiSpjKv8)",
+    "command": "--tasks VO01 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --require-all --no-write",
+    "self_test": "PASS 28/28",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1",
+    "visual_inspection": "PASS — 6 góc 2x-SSAA sắc nét (giáp vảy đồng Đông Sơn, mũ trụ chim Lạc, áo choàng gấm đỏ, Nỏ Thần Kim Quy), dải 10 bản đồ PBR ALB512/NRM256/ORM256/EMIS512 rõ ràng không chồng chữ."
+  },
+  "v6_release_candidate_upgrades": [
+    "Tối ưu hóa dung lượng GLB xuống 522,75 KB (giảm 65,24 KB so với bản v5 587,99 KB) nhờ lượng tử hóa thích nghi MEDIANCUT + nén PNG cấp 9 trên 6 bản đồ Normal/ORM 256px và Emissive 512px, vẫn giữ nguyên 4 bản đồ HD 512x512px (texture_tier = v5_gold_hd).",
+    "Nâng cấp hệ thống neo chiến thuật lên đầy đủ 10 điểm Socket_* (bổ sung Socket_Command_AuraRing, Socket_LeftHand_Grip và Socket_Unit_Audio) kèm cặp metadata kép gltf.extras + asset.extras (schema_version 6.0.0, SteamDeck_60FPS, đồng bộ VO12/VO22/VO25/VO26/VO27/VO28/VO29/VO30 v5).",
+    "Kiểm định chặt đầu tiên trên VO01 bằng bộ kiểm định VO30 v5.0.0 (--strict-pbr --strict-v3 --strict-v4 --strict-v5 --require-all): đạt PASS 2/2, 0 WARN, 0 FAIL, pbr_v5_ready = true."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "task_id": "VO10",
+  "refinement_id": "REFINE_VO10_v10",
+  "phase": "phase_10_day_one_master_v10",
+  "schema_version": "10.0.0",
+  "release_candidate": "rc-steam-1.0-v10",
+  "release_tier": "day-one-master-v10",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo10loop_v10_3f8e",
+  "completed_at_utc": "2026-12-17T22:26:45Z",
+  "proposed_status": "ready_for_qa",
+  "style_contract_version": "2.0.0",
+  "target_profile": "SteamDeck_OLED_60FPS_Desktop_4K_HDR",
+  "deliverables": [
+    {
+      "name": "unit_aulac_drummer_buff.glb",
+      "drive_folder": "02_ASSETS_3D/units_aulac",
+      "drive_file_id": "1qPPGj6bTUEa13bwUwyMzWCuH8w3zVUm5",
+      "drive_url": "https://drive.google.com/file/d/1qPPGj6bTUEa13bwUwyMzWCuH8w3zVUm5/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 512880,
+      "size_kb": 500.86,
+      "sha256": "ba79a6d7e1fc34b043347b22941e70cab8444c802c8d1c69b8e40ebae86df3a3"
+    },
+    {
+      "name": "VO10_drummer_qa_v10.jpg",
+      "drive_folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1Ls0OeYozLNyJXG5e50yhwirWUvZVL6Fw",
+      "drive_url": "https://drive.google.com/file/d/1Ls0OeYozLNyJXG5e50yhwirWUvZVL6Fw/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "size_bytes": 470059,
+      "size_kb": 459.04,
+      "sha256": "8538085b4c6b479f2dcc29614a9dbe2db56730d9061ba3a80f1d5f5fc87dfb91"
+    }
+  ],
+  "geometry_and_pbr_metrics": {
+    "gltf_version": "2.0",
+    "triangles": 1168,
+    "vertices_indexed": 2158,
+    "draw_calls": 3,
+    "packed_textures": 10,
+    "texture_layout": "4x 512x512 HD JPEG (3 Albedo + 1 Dong Son Sun Emissive) + 6x 256x256 lossless PNG (Normal + ORM)",
+    "emissive_factor_bronze": [0.36, 0.27, 0.065],
+    "scene_nodes_total": 20,
+    "socket_nodes_count": 16,
+    "socket_nodes": [
+      "Socket_Drum_Hit_Center",
+      "Socket_Hand_R_Stick",
+      "Socket_Hand_L_Stick",
+      "Socket_Banner_Left",
+      "Socket_Banner_Right",
+      "Socket_Head_Helm",
+      "Socket_Unit_HUD",
+      "Socket_Morale_AuraRing",
+      "Socket_Unit_Ground",
+      "Socket_Unit_Audio",
+      "Socket_Drum_Shockwave_Rim",
+      "Socket_Formation_BuffAnchor",
+      "Socket_Drum_Sling_Strap",
+      "Socket_Harmonic_Pulse_Top",
+      "Socket_Banner_Wind_Tip",
+      "Socket_Morale_Beacon_Sky"
+    ],
+    "max_tangent_normal_dot": 0.0,
+    "nan_inf_count": 0,
+    "bounds_min_m": [-0.3918, 0.0, -0.6271],
+    "bounds_max_m": [0.3918, 2.0565, 0.6271],
+    "pivot": [0.0, 0.0, 0.0],
+    "morale_aura_radius_m": 14.5
+  },
+  "v10_upgrades": [
+    "Single-pass Day-One Master v10.0.0 painterly S-curve + HDR/OLED contrast grading on 4x 512x512 HD maps (clean source from v6 to avoid double JPEG compression).",
+    "Expanded to 16 Socket_* child nodes (20 scene nodes total): added Socket_Banner_Wind_Tip and Socket_Morale_Beacon_Sky on top of v9's 14 sockets.",
+    "Triple-tier metadata sync (asset.extras, gltf.extras, root node extras) with v10.0.0 schema and backward-compatible v7/v8/v9 markers.",
+    "Rendered 1600x1200 2x-SSAA 6-angle + 10-map PBR QA contact sheet (JPEG Q95) and verified visually."
+  ],
+  "qa_audit": {
+    "auditor": "qa_units_ui_audit_pack.py v9.0.0 (1YFu_nE4Ml1hXpH7RC7zDu2NUDr3N63S9)",
+    "flags": "--tasks VO10 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1 | v7: 1/1 | v8: 1/1 | v9: 1/1",
+    "visual_qa_verified": true
+  },
+  "lock_file_id": "1YGbThbFhD97mjLDw840nSbzoFEZk2qA8",
+  "previous_result_id": "13QzxnvRxw8gdojSWeS1mYCcM4zneBMT2"
+}

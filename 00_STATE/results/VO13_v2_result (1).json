@@ -1,0 +1,79 @@
+{
+  "task_id": "REFINE_VO13_v2",
+  "base_task_id": "VO13",
+  "title": "Nâng cấp Pha 2 Stylized PBR v2.0.0 — Mô hình 3D Bộ binh giáo quân Tần/Triệu",
+  "lane": "ASSET_UNIT_ENEMY",
+  "worker_id": "vo13_v2_6d2f",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO11",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "completed_at_utc": "2026-12-17T14:22:50Z",
+  "lock_file_id": "1LlWZVeaJFtlyq_x0YF31MLqPW-EKxI9g",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_infantry.glb",
+      "file_name": "enemy_qin_infantry.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1zTewQ8EVLODcQRqz9mjIfNVbf7JV--I9",
+      "view_url": "https://drive.google.com/file/d/1zTewQ8EVLODcQRqz9mjIfNVbf7JV--I9/view?usp=drivesdk",
+      "bytes": 168816,
+      "size_kb": 164.86,
+      "sha256": "f57cb1fdb6f95e760de360ae1a736091fab8d0b76ff3703af1606e2667cde9e1"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO13_qin_infantry_qa.jpg",
+      "file_name": "VO13_qin_infantry_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1vtbWYOir8c7IvhHQug2k07_Oj6hRHaJC",
+      "view_url": "https://drive.google.com/file/d/1vtbWYOir8c7IvhHQug2k07_Oj6hRHaJC/view?usp=drivesdk",
+      "bytes": 373760,
+      "size_kb": 365.0,
+      "sha256": "46870e8b9b9af1d8a38f0ed936773cf86b129dfec3786625c207940c958ef020"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_magic_valid": true,
+    "gltf_version": 2,
+    "coordinate_system": "+Y_up_+Z_forward_1unit_1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.38831, 0.0, -0.80927],
+    "bounds_max": [0.39545, 1.94954, 0.73108],
+    "triangles": 1188,
+    "vertices": 2255,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "smooth_crease_angle_deg": 38,
+    "pbr_materials": [
+      "Mat_PBR_Qin_CrimsonCloth_Skin",
+      "Mat_PBR_Qin_Lamellar_DarkIron",
+      "Mat_PBR_Qin_ForgedSteel_Ji"
+    ],
+    "embedded_pbr_textures_count": 9,
+    "texture_spec": "Albedo 256x256 JPEG Q92 + Normal 192x192 PNG + ORM 192x192 PNG per material",
+    "scene_nodes": [
+      "enemy_qin_infantry_root",
+      "Body_Qin_Infantry_PBR",
+      "Armor_Lamellar_Iron_PBR",
+      "Weapon_Qin_Ji_PBR"
+    ],
+    "qa_contact_sheet": {
+      "format": "JPEG",
+      "quality": 95,
+      "resolution": "1600x1060",
+      "views": 6,
+      "ssaa": "2x",
+      "inline_chat_attached": true
+    },
+    "budget_compliance": {
+      "tris_range": "250..1200",
+      "tris_pass": true,
+      "draw_calls_max": 3,
+      "draw_calls_pass": true,
+      "size_max_mb": 0.6,
+      "size_pass": true
+    }
+  },
+  "notes": "Nâng cấp hoàn tất VO13 Bộ binh giáo quân Tần/Triệu sang chuẩn Stylized PBR Painterly Realism v2.0.0: bổ sung phiến hộ tâm sắt vát cạnh, khóa đai lưng và khâu cổ trường kích; tính pháp tuyến bo mượt góc gãy <= 38 độ trên lưới đỉnh dùng chung (2.255 đỉnh / 1.188 tam giác); nhúng 9 bản đồ PBR (vải chiến đỏ thẫm Binh Mã Dũng #5C2A35, giáp phiến sắt đen khâu dây #2C303A có normal vảy giáp nổi và AO khe giáp, thép rèn trường kích chữ T #8E95A3); 3 draw calls, 164.86 KB, pivot tâm đáy (0,0,0), 0 NaN/Inf, kèm ảnh kiểm định 6 góc nhìn PBR 2x-SSAA JPEG Q95."
+}

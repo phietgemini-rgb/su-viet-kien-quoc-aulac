@@ -1,0 +1,68 @@
+{
+  "job_id": "REFINE_PG30_v8",
+  "base_asset_id": "PG30",
+  "asset_name": "qa_buildings_env_audit_pack_v8.py",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG14",
+  "worker_id": "pg14_5c2f",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "status": "COMPLETED_PASS",
+  "started_at_utc": "2026-12-17T20:50:40Z",
+  "completed_at_utc": "2026-12-17T20:53:50Z",
+  "baseline_v7": {
+    "report_id": "1TC3JfbubXFTcGlI7JI_HEFF0simEHM_V",
+    "script_id": "1YW5i3lkYr_xuT7edpMWKfCTutIr7T0VL",
+    "qa_image_id": "1XR48rOit1PZZKZFFzraHRzLY6KZN2bjR",
+    "hard_gates": "G1..G8",
+    "self_tests": "7/7"
+  },
+  "deliverables": {
+    "script": {
+      "file_name": "qa_buildings_env_audit_pack_v8.py",
+      "drive_file_id": "11x8aQ7zwgYPMrQTIYVWKY3t8iQ5AN-Ll",
+      "view_url": "https://drive.google.com/file/d/11x8aQ7zwgYPMrQTIYVWKY3t8iQ5AN-Ll/view?usp=drivesdk",
+      "size_bytes": 37862,
+      "line_count": 851,
+      "sha256": "dd161791c074cee1deb07991d514818a8d7a95376105d605b4af8c714eafacc0",
+      "py_compile_ok": true
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG30_audit_v8_qa.jpg",
+      "drive_file_id": "10BFG2Nos8VxVegLwEhg6CbB3wQLeRKHv",
+      "view_url": "https://drive.google.com/file/d/10BFG2Nos8VxVegLwEhg6CbB3wQLeRKHv/view?usp=drivesdk",
+      "size_bytes": 479569,
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "sha256": "6593fa54c15ec4e8ea4b456fa21cb8d4f1eccd068e36222f94ed821bec2ced5e"
+    },
+    "lock_file_id": "124222ZSzEPYx8o9lgph078uYeuVBxEvA"
+  },
+  "v8_upgrades": [
+    "Multi-version resolver extended to v8 -> v7 -> v6 -> v5 -> v4 -> v3 -> v2 -> v1 with delimiter-safe regex",
+    "Hard Gate G9 (UV Bounds & TEXCOORD_0): verifies TEXCOORD_0 on all PBR primitives, 0 NaN/Inf UVs, and safe tiling bounds [-4.0, 4.0]",
+    "Hard Gate G10 (Multi-Tier & Node Integrity): verifies required Level_1..Level_3 + turret nodes (PG14) and non-empty scene hierarchy",
+    "Self-test suite expanded from 7/7 to 9/9 deterministic binary GLB unit fixtures (+case_8_fail_uv_oob, +case_9_fail_missing_turret_node)",
+    "Built-in 1600x1040 JPEG Q95 executive QA dashboard renderer"
+  ],
+  "verification": {
+    "self_test_passed": "9/9",
+    "resolver_v8_ok": true,
+    "live_glb_sample": {
+      "asset_id": "PG18",
+      "file_name": "bld_bridge_wooden_stone.glb (v7)",
+      "size_bytes": 538640,
+      "sha256": "1509992804338eb8974bc27ca7806b42a704128f070200d991375ebb7cf57277",
+      "triangles": 2892,
+      "vertices": 5142,
+      "draw_calls": 2,
+      "max_texture_px": 512,
+      "smooth_normal_ratio_pct": 57.8,
+      "nan_inf_count": 0,
+      "oob_index_count": 0,
+      "uv_oob_count": 0,
+      "gates_passed": "10/10",
+      "pbr_v8_score": 100.0
+    }
+  }
+}

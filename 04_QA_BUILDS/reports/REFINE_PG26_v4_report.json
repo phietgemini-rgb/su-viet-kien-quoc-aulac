@@ -1,0 +1,66 @@
+{
+  "report_id": "REFINE_PG26_v4",
+  "task_id": "PG26",
+  "phase": 4,
+  "worker_id": "pg16_e2f4",
+  "schedule_name": "Chạy tự động AULAC PG16",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed_qa_ready",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "art_direction": "Stylized PBR Painterly Realism v4.0 Apex (Age of Empires IV / Manor Lords)",
+  "source_v3": {
+    "path": "02_ASSETS_3D/environment/env_banner_flags_aulac_v3.glb",
+    "drive_file_id": "1CdgutoN9UgJKqd9xksbiPDeuIx4zYQx_",
+    "size_bytes": 519440
+  },
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/environment/env_banner_flags_aulac_v4.glb",
+      "drive_file_id": "1mQ3OrIKW0Awfh31akgkLjQap3joK-9P8",
+      "view_url": "https://drive.google.com/file/d/1mQ3OrIKW0Awfh31akgkLjQap3joK-9P8/view?usp=drivesdk",
+      "size_bytes": 419700,
+      "size_kb": 409.86,
+      "sha256": "e83be454331d4f2fd15f1be5cfb0eb21be7ffe3066ea4b324792f8aec4771a29"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG26_flags_v4_qa.jpg",
+      "drive_file_id": "1-bZJ0koPY4mR3L_3X1PynwTmRx0pKOV_",
+      "view_url": "https://drive.google.com/file/d/1-bZJ0koPY4mR3L_3X1PynwTmRx0pKOV_/view?usp=drivesdk",
+      "size_bytes": 294903,
+      "sha256": "e870d411577c24f7509cc2961d8637b58fa864e9e1f60c65de9148ee219a856e"
+    }
+  ],
+  "metrics": {
+    "gltf_version": 2,
+    "triangles": 1160,
+    "poly_budget_environment": "150-1500",
+    "vertices": 870,
+    "materials_count": 1,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "size_bytes": 419700,
+    "v3_size_bytes": 519440,
+    "size_delta_bytes": -99740,
+    "size_reduction_pct": -19.2,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-3.0262, 0.0, -0.42],
+    "bbox_max": [2.74, 4.6, 0.42],
+    "nan_inf_count": 0,
+    "non_unit_vertex_normals": 0,
+    "normal_map_max_dev_before": 0.01118,
+    "normal_map_max_dev_after": 0.0,
+    "nodes_preserved": [
+      "env_banner_flags_aulac",
+      "Banner_Aulac_Standard",
+      "Banner_Aulac_Pennant",
+      "Banner_Enemy_Warning"
+    ]
+  },
+  "v4_upgrades": [
+    "Tái chuẩn hóa đơn vị 100% vector trên Normal Map 512x512 (giảm max_dev từ 0.01118 xuống 0.00000, scale 1.15) và toàn bộ vertex normals (0 non-unit normals).",
+    "Tăng cường độ tương phản/ấm màu AoE4 trên Albedo 512x512, bổ sung micro-cavity AO lên kênh R của ORM 512x512, tăng cường ánh lửa brazier & viền vàng Emissive (emissiveFactor [1.0, 0.86, 0.56]) cho cảnh hoàng hôn/đêm công thành.",
+    "Tối ưu dung lượng GLB v4 xuống 419,700 bytes (409.9 KB — nhẹ hơn v3 -99,740 bytes / -19.2%, dưới rất xa ngưỡng 1.0 MB) trong khi giữ nguyên 1 material / 3 instancable draw calls."
+  ],
+  "finished_at_utc": "2026-12-17T16:47:05Z"
+}

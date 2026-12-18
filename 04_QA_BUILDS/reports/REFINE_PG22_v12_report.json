@@ -1,0 +1,79 @@
+{
+  "job_id": "REFINE_PG22_v12",
+  "task_id": "PG22",
+  "version": "v12.0",
+  "phase": "PHASE_12_STYLIZED_PBR_V12",
+  "status": "completed",
+  "qa_status": "PASS",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg22_44be",
+  "completed_at_utc": "2026-12-18T00:26:40Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "outputs": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_banyan_ancient_trees.glb",
+      "file_id": "1TiDOx3L96ZFJaLandFBduH5FSpJi0SD4",
+      "view_url": "https://drive.google.com/file/d/1TiDOx3L96ZFJaLandFBduH5FSpJi0SD4/view?usp=drivesdk",
+      "bytes": 919948,
+      "sha256": "3d8acccde43d05c37a6325a6bd2bef8e1c5e2cc1d1be6f828da83d69c93e05d3"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG22_trees_v12_qa.jpg",
+      "file_id": "1UmMDH7wx13geD1U7ifk0JMRWrO-RCN-i",
+      "view_url": "https://drive.google.com/file/d/1UmMDH7wx13geD1U7ifk0JMRWrO-RCN-i/view?usp=drivesdk",
+      "bytes": 648809,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "sha256": "142f03e224091d03c03121fc66f90d8354ce1ea42ca2b7f7df89172cd9a7a2bf"
+    }
+  },
+  "metrics": {
+    "total_triangles": 1492,
+    "triangle_budget": "150..1500",
+    "total_vertices": 2417,
+    "draw_calls": 3,
+    "draw_call_budget": "<= 3",
+    "materials": 1,
+    "textures_embedded": 4,
+    "texture_maps": {
+      "albedo_512": "512x512 sRGB PNG (264,368 B)",
+      "normal_512": "512x512 Tangent-Space PNG (368,988 B)",
+      "orm_512": "512x512 Packed AO/Roughness/Metallic PNG (152,315 B)",
+      "emissive_256": "256x256 Night Siege Shrine Ember & Firefly PNG (4,439 B)"
+    },
+    "file_size_budget_bytes": 1048576,
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "crease_angle_deg": 35.0,
+    "nan_inf_count": 0,
+    "unit_normals_verified": true,
+    "tangents_vec4_verified": true,
+    "nodes": {
+      "Tree_Banyan_Ancient": {
+        "triangles": 445,
+        "vertices": 696,
+        "bounds_m": [7.076, 7.494, 6.423],
+        "pivot_min_y": 0.0,
+        "scene_translation": [0.0, 0.0, 0.0]
+      },
+      "Tree_Kapok_Red": {
+        "triangles": 679,
+        "vertices": 1078,
+        "bounds_m": [6.042, 9.497, 5.912],
+        "pivot_min_y": 0.0,
+        "scene_translation": [8.4, 0.0, -1.2]
+      },
+      "Reeds_Riverbank": {
+        "triangles": 368,
+        "vertices": 643,
+        "bounds_m": [1.869, 2.423, 1.636],
+        "pivot_min_y": 0.0,
+        "scene_translation": [3.9, 0.0, 4.4]
+      }
+    }
+  },
+  "upgrades_from_v11": [
+    "Added weathered gray-ochre bark lichen highlights (#B6A684) along upper trunk ridges in the 512px Albedo atlas for aged painterly depth on ancient Banyan and Kapok trunks.",
+    "Sharpened riverbank reed blade value contrast (#2E4F22 inner creases vs #7DA84C sunlit ridges) so Reeds_Riverbank reads clearly against both grass terrain and Hoang Giang moat water.",
+    "Warmed the Night Siege shrine ember & firefly emissive core (#FFD676) while preserving canonical v1 node names, exact (0,0,0) pivots, 1,492 tris (<=1,500), 3 draw calls, 898.4 KB (<=1.0 MB), and 0 NaN/Inf."
+  ]
+}

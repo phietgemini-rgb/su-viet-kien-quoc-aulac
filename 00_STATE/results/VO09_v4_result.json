@@ -1,0 +1,99 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO09",
+  "lock_id": "REFINE_VO09_v4",
+  "phase": "phase4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo09loop_v4_3b8f",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO09",
+  "completed_at_utc": "2026-12-17T16:53:00Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Kỵ binh trinh sát Âu Lạc — Masterwork Integration v4.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "audit_pack_version": "3.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "lock_file_id": "1kUIjGHswaKVgVUX6pIXRy-K_rbgFa9O6",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_cavalry_scout.glb",
+      "drive_file_id": "1n6o9KFvgdYE06XjDDN5QNjt40gPQEiqA",
+      "view_url": "https://drive.google.com/file/d/1n6o9KFvgdYE06XjDDN5QNjt40gPQEiqA/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "bytes": 334452,
+      "size_kb": 326.61,
+      "sha256": "fca7f14136572f01227130ae396f1fbd214edd8ef12a89f38ae6e005d54458f5"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO09_cavalry_qa.jpg",
+      "drive_file_id": "1j4yyPJHZ4tL5mQEAeTmWoH7pd2rFt7gp",
+      "view_url": "https://drive.google.com/file/d/1j4yyPJHZ4tL5mQEAeTmWoH7pd2rFt7gp/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "bytes": 315894,
+      "size_kb": 308.49,
+      "resolution": "1600x1060",
+      "jpeg_quality": 95,
+      "sha256": "aad5d99fe37075c593ff3d28a8ccf7f77b6e46515f15b510434bab5d2eb67c81"
+    }
+  ],
+  "metrics": {
+    "gltf_version": 2,
+    "triangles": 1093,
+    "indexed_vertices": 1790,
+    "unindexed_vertices": 3279,
+    "vertex_reduction_pct": 45.4,
+    "draw_calls": 3,
+    "glb_size_kb": 326.61,
+    "crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "zero_tangent_count": 0,
+    "invalid_tangent_w_count": 0,
+    "embedded_textures": 10,
+    "min_texture_px": 256,
+    "max_texture_px": 256,
+    "texture_tier": "v3_hd",
+    "pbr_channels": {
+      "albedo_materials": 3,
+      "normal_materials": 3,
+      "orm_materials": 3,
+      "ao_materials": 3,
+      "emissive_materials": 2,
+      "full_triplet_materials": 3,
+      "score": "3/3"
+    },
+    "emissive_factors": {
+      "Mat_PBR_DongSon_Bronze_Gear": [0.22, 0.16, 0.05],
+      "Mat_PBR_AuLac_Lacquer_Attire": [0.08, 0.06, 0.02]
+    },
+    "socket_nodes": [
+      "Socket_Spear_Tip_VFX",
+      "Socket_Horn_Mouth_VFX",
+      "Socket_Hand_R_Grip",
+      "Socket_Hand_L_Grip",
+      "Socket_Hoof_Front_Dust",
+      "Socket_Hoof_Rear_Dust",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-0.4084, 0.0, -0.9338],
+    "bounds_max": [0.4084, 1.9955, 0.9338],
+    "pivot": [0.0, 0.0, 0.0],
+    "pivot_xz_offset_m": 0.0,
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--tasks VO09 --strict-pbr --strict-v3 --require-all)",
+    "exit_code": 0,
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "visual_inspection": "PASS — 5 góc PBR/Wireframe + Panel 6 hiển thị 10 bản đồ PBR 256px (+Emissive) và 8 điểm neo Socket_* sắc nét."
+  },
+  "v4_upgrades": [
+    "Bổ sung bản đồ Emissive 256x256 PNG không mất dữ liệu cho họa tiết mặt trời Đông Sơn & cạnh mũi giáo đồng (emissiveFactor [0.22, 0.16, 0.05] trên Mat_PBR_DongSon_Bronze_Gear và [0.08, 0.06, 0.02] trên Mat_PBR_AuLac_Lacquer_Attire), nâng tổng lên 10 bản đồ 256px HD PBR mà vẫn giữ dung lượng 326,61 KB (<= 614,4 KB).",
+    "Mở rộng hệ thống điểm neo lên đủ 8 node Socket_* (Spear_Tip_VFX, Horn_Mouth_VFX, Hand_R_Grip, Hand_L_Grip, Hoof_Front_Dust, Hoof_Rear_Dust, Unit_Audio, Unit_HUD) bám sát tọa độ hình học thực tế.",
+    "Nhúng siêu dữ liệu chiến thuật gltf.extras đồng bộ hai tầng (asset.extras + unit_aulac_cavalry_scout_root.extras) kết nối trực tiếp VO12, VO22, VO24, VO26, VO27, VO28 và VO29.",
+    "Đạt chứng nhận PASS 100% trên VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all) với 0 WARN, 0 FAIL."
+  ]
+}

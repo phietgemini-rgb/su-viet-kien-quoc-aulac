@@ -1,0 +1,79 @@
+{
+  "schema_version": "5.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO10",
+  "lock_id": "REFINE_VO10_v5",
+  "phase": "phase_5_gold_master_v5",
+  "version": "5.0.0",
+  "worker_id": "vo10loop_v5_6a2f",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO10",
+  "completed_at_utc": "2026-12-17T17:21:45Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Đội trống đồng cổ vũ Âu Lạc — Gold Master v5.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_drummer_buff.glb",
+      "drive_file_id": "1de2cNmpUfOEFa87IY2zk3F-GpoGEnX4j",
+      "folder_id": "1tiyMentcd49U6m2YU4VRQObw3YAZoKjx",
+      "view_url": "https://drive.google.com/file/d/1de2cNmpUfOEFa87IY2zk3F-GpoGEnX4j/view?usp=drivesdk",
+      "bytes": 599632,
+      "size_kb": 585.58,
+      "sha256": "a9045f4267015ea01dc0cb085139205c67138876ea3ecff2c3c105c84bbb6848"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO10_drummer_qa_v5.jpg",
+      "drive_file_id": "1QrcGhOpS-NP3-3vjR0B6uzga5s3CW9JF",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/1QrcGhOpS-NP3-3vjR0B6uzga5s3CW9JF/view?usp=drivesdk",
+      "bytes": 463725,
+      "size_kb": 452.86,
+      "resolution": "1600x1180",
+      "jpeg_quality": 95,
+      "sha256": "dbe8d648040325e52087f20de760b7283943f306752c2e179f45df80ca2e6c18"
+    }
+  ],
+  "metrics": {
+    "triangles": 1168,
+    "vertices": 3504,
+    "draw_calls": 3,
+    "glb_size_kb": 585.58,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "4x 512x512 HD (3 Albedo + 1 Dong Son Sun Emissive) + 6x 256x256 Lossless PNG Normal/ORM",
+    "packed_textures_total": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.30, 0.22, 0.05],
+    "node_count": 13,
+    "socket_nodes": [
+      "Socket_Drum_Hit_Center",
+      "Socket_Hand_R_Stick",
+      "Socket_Hand_L_Stick",
+      "Socket_Banner_Left",
+      "Socket_Banner_Right",
+      "Socket_Head_Helm",
+      "Socket_Unit_HUD",
+      "Socket_Morale_AuraRing",
+      "Socket_Unit_Ground"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-0.3918, 0.0, -0.6271],
+    "bounds_max": [0.3918, 2.0565, 0.6271],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v4.0.0 (--strict-pbr --strict-v3 --strict-v4 --require-all)",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1",
+    "visual_inspection": "PASS — 6 góc 2x-SSAA sắc nét kèm dải 10 bản đồ PBR 512px/256px căn giữa sạch không chồng chữ."
+  },
+  "v5_gold_master_upgrades": [
+    "Nâng 4 bản đồ chủ chốt (3 Albedo + 1 Emissive Mặt Trời Đông Sơn) lên 512x512px HD và giữ 6 bản đồ Normal/ORM 256x256px PNG trong tổng dung lượng 585,58 KB (<= 600 KB).",
+    "Mở rộng từ 6 lên 9 điểm neo Socket_* (thêm Socket_Head_Helm, Socket_Morale_AuraRing, Socket_Unit_Ground) kèm siêu dữ liệu Gold Master v5.0.0 đồng bộ VO12/VO21/VO22/VO24/VO26/VO27/VO28/VO29/VO30.",
+    "Chuẩn hóa góc bo mượt 36.0° cùng thuộc tính TANGENT VEC4 trực chuẩn Gram-Schmidt (w = +-1.0) cho cả 3 primitive vật liệu PBR.",
+    "Đạt PASS 100% (2/2, 0 WARN, 0 FAIL, EXIT 0) trên bộ kiểm định VO30 v4.0.0 với đầy đủ cờ --strict-pbr --strict-v3 --strict-v4 --require-all."
+  ]
+}

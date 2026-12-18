@@ -1,0 +1,3981 @@
+{
+  "schema_version": "11.0.0",
+  "asset_id": "env_sky_lighting_presets",
+  "task_id": "PG28",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "chapter": "Chuong_01_Au_Lac_Co_Loa",
+  "art_style": "Stylized PBR Painterly Realism v10.0 (Age of Empires IV / Manor Lords — Wind-Synced Foliage SSS, 3-Octave Torch Flicker, Biome Color-Grade Zones, Tactical AO/Rim & AuLacLightingV10UBO)",
+  "generated_by_worker": "pg14_b4e7",
+  "generated_at_utc": "2026-12-18T00:50:00Z",
+  "coordinate_system": {
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meter",
+    "map_extent_m": {
+      "width": 240.0,
+      "depth": 240.0,
+      "min": [
+        -120.0,
+        0.0,
+        -120.0
+      ],
+      "max": [
+        120.0,
+        60.0,
+        120.0
+      ]
+    }
+  },
+  "threejs_renderer_baseline": {
+    "min_revision": "r128",
+    "toneMapping": "THREE.ACESFilmicToneMapping",
+    "outputEncoding": "THREE.sRGBEncoding",
+    "physicallyCorrectLights": true,
+    "shadowMap": {
+      "enabled": true,
+      "type": "THREE.PCFSoftShadowMap",
+      "autoUpdate": true
+    },
+    "antialias": true,
+    "recommended_revision": "r160+",
+    "outputColorSpace": "THREE.SRGBColorSpace",
+    "useLegacyLights": false,
+    "pmrem_generator": {
+      "enabled": true,
+      "cubeResolution": 256,
+      "source": "procedural_dong_son_sky_dome",
+      "sigma": 0.04
+    },
+    "csm_shadows": {
+      "enabled": true,
+      "cascades": 3,
+      "maxFar": 220.0,
+      "mode": "practical",
+      "splitLambda": 0.65,
+      "lightMargin": 25.0
+    },
+    "webgl2_webgpu_compatibility": {
+      "preferredBackend": "WebGL2",
+      "webgpuReady": true,
+      "msaaSamples": 4,
+      "toneMappingAlgorithm": "ACESFilmic_Narkowicz_2015",
+      "maxActivePointLightsPerFrame": 12,
+      "instancedEmissiveSupport": true,
+      "shadowNormalOffsetScale": 1.0,
+      "envMapCompression": "HalfFloatType"
+    }
+  },
+  "palette_contract_v2_reference": {
+    "earth_rammed_coloa": [
+      "#B99164",
+      "#8F6A43"
+    ],
+    "thatch_and_warm_wood": [
+      "#C89B54",
+      "#7D522D",
+      "#54361E"
+    ],
+    "dong_son_bronze": [
+      "#C79A3B",
+      "#8C6824",
+      "#4A7C6F"
+    ],
+    "bamboo_and_rice": [
+      "#5E8C3E",
+      "#85AD4E",
+      "#DFB94C"
+    ],
+    "water_moat_hoang_giang": [
+      "#3B7A8C",
+      "#5EA2B0"
+    ],
+    "aulac_lacquer_red_gold": [
+      "#B33228",
+      "#D9A738",
+      "#F0E2C8"
+    ],
+    "enemy_qin_iron_crimson": [
+      "#2C303A",
+      "#5C2A35",
+      "#8E95A3"
+    ]
+  },
+  "cycle_order": [
+    "dawn_build",
+    "noon_sun",
+    "dusk_alert",
+    "night_siege"
+  ],
+  "transition_config": {
+    "default_blend_seconds": 6.5,
+    "combat_alert_blend_seconds": 3.5,
+    "easing": "cubicInOut",
+    "interpolated_channels": [
+      "sky_dome.zenithColor",
+      "sky_dome.midSkyColor",
+      "sky_dome.horizonColor",
+      "sky_dome.groundBounceColor",
+      "fog.color",
+      "fog.density",
+      "directional_primary.color",
+      "directional_primary.intensity",
+      "directional_primary.position",
+      "directional_rim_fill.color",
+      "directional_rim_fill.intensity",
+      "hemisphere_light.skyColor",
+      "hemisphere_light.groundColor",
+      "hemisphere_light.intensity",
+      "ambient_light.color",
+      "ambient_light.intensity",
+      "renderer.toneMappingExposure",
+      "water_hoang_giang.shallowColor",
+      "water_hoang_giang.deepColor",
+      "emissive_multipliers",
+      "sky_scattering.turbidity",
+      "sky_scattering.rayleigh",
+      "aerial_perspective_height_fog.density",
+      "ibl_environment.envMapIntensity",
+      "post_processing.bloom.strength",
+      "volumetric_god_rays.density",
+      "volumetric_god_rays.intensity",
+      "cloud_shadow_gobo.opacity",
+      "cloud_shadow_gobo.speedMps",
+      "pmrem_ibl_calibration.specularIntensity",
+      "foliage_subsurface_scattering.translucencyColor",
+      "foliage_subsurface_scattering.thicknessFactor",
+      "water_caustics_ssr.causticIntensity",
+      "rts_tactical_rim_boost.allyRimIntensity",
+      "rts_tactical_rim_boost.enemyRimIntensity",
+      "lut_color_grading_v4.vibrance"
+    ]
+  },
+  "pbr_material_calibration": {
+    "earth_rammed_coloa": {
+      "roughness_range": [
+        0.84,
+        0.95
+      ],
+      "metalness": 0.0,
+      "envMapIntensity": 0.45
+    },
+    "ironwood_lim": {
+      "roughness_range": [
+        0.62,
+        0.78
+      ],
+      "metalness": 0.0,
+      "envMapIntensity": 0.6
+    },
+    "terracotta_boat_tiles": {
+      "roughness_range": [
+        0.58,
+        0.74
+      ],
+      "metalness": 0.02,
+      "envMapIntensity": 0.72
+    },
+    "dong_son_bronze": {
+      "roughness_range": [
+        0.24,
+        0.42
+      ],
+      "metalness": 0.88,
+      "envMapIntensity": 1.25
+    },
+    "bamboo_foliage_rice": {
+      "roughness_range": [
+        0.55,
+        0.72
+      ],
+      "metalness": 0.0,
+      "envMapIntensity": 0.55
+    },
+    "water_moat_hoang_giang": {
+      "roughness_range": [
+        0.08,
+        0.18
+      ],
+      "metalness": 0.12,
+      "envMapIntensity": 1.35
+    },
+    "aulac_lacquer_red_gold": {
+      "roughness_range": [
+        0.28,
+        0.46
+      ],
+      "metalness": 0.18,
+      "gold_trim_metalness": 0.86,
+      "clearcoat": 0.35,
+      "clearcoatRoughness": 0.25,
+      "envMapIntensity": 1.05
+    },
+    "enemy_qin_iron_crimson": {
+      "roughness_range": [
+        0.36,
+        0.64
+      ],
+      "metalness": 0.78,
+      "cloth_roughness": 0.82,
+      "envMapIntensity": 0.92
+    }
+  },
+  "presets": {
+    "dawn_build": {
+      "id": "dawn_build",
+      "name_vi": "Bình minh xây thành",
+      "name_en": "Golden Dawn — Citadel Construction",
+      "gameplay_phase": "build_economy",
+      "time_of_day_24h": "06:15",
+      "mood_summary_vi": "Ánh nắng sớm vàng mật ấm áp xiên thấp qua 3 vòng thành Cổ Loa, sương mỏng ven sông Hoàng Giang, bóng đổ mềm tôn khối bo cạnh gỗ lim và mái ngói thuyền.",
+      "renderer": {
+        "toneMappingExposure": 1.08,
+        "clearColor": "#E8C391"
+      },
+      "sky_dome": {
+        "zenithColor": "#4D7DA8",
+        "midSkyColor": "#A5C4D4",
+        "horizonColor": "#F4C58D",
+        "groundBounceColor": "#8C6F4E",
+        "sunDiscColor": "#FFE7B3",
+        "sunDiscIntensity": 2.4,
+        "sunGlowRadiusDeg": 18.0,
+        "cloudTintColor": "#FCE2BE",
+        "cloudOpacity": 0.55,
+        "starsOpacity": 0.0
+      },
+      "fog": {
+        "type": "THREE.FogExp2",
+        "color": "#E5C69C",
+        "density": 0.0028,
+        "linearFallback": {
+          "near": 65.0,
+          "far": 270.0
+        }
+      },
+      "directional_primary": {
+        "name": "Sun_Dawn_Key",
+        "color": "#FFD296",
+        "intensity": 2.65,
+        "azimuthDeg": 72.0,
+        "elevationDeg": 24.0,
+        "position": [
+          130.325,
+          61.01,
+          42.345
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "castShadow": true,
+        "shadow": {
+          "mapSize": [
+            2048,
+            2048
+          ],
+          "bias": -0.00035,
+          "normalBias": 0.035,
+          "radius": 2.8,
+          "camera": {
+            "left": -135.0,
+            "right": 135.0,
+            "top": 135.0,
+            "bottom": -135.0,
+            "near": 10.0,
+            "far": 360.0
+          }
+        },
+        "shadow_cascades": {
+          "splitsM": [
+            32.0,
+            96.0,
+            220.0
+          ],
+          "mapSizePerCascade": 2048,
+          "softnessRadius": 2.8,
+          "normalBias": 0.032
+        }
+      },
+      "directional_rim_fill": {
+        "name": "Sky_Dawn_RimFill",
+        "color": "#89B7DB",
+        "intensity": 0.65,
+        "azimuthDeg": 252.0,
+        "elevationDeg": 32.0,
+        "position": [
+          -96.785,
+          63.59,
+          -31.447
+        ],
+        "castShadow": false
+      },
+      "hemisphere_light": {
+        "skyColor": "#BCE0F5",
+        "groundColor": "#9C7850",
+        "intensity": 0.92
+      },
+      "ambient_light": {
+        "color": "#F2DFC4",
+        "intensity": 0.24
+      },
+      "ibl_environment": {
+        "envMapIntensity": 0.85,
+        "bronzeSpecularBoost": 1.15,
+        "shadowLiftColor": "#5E6E82",
+        "sh_irradiance_rgb": {
+          "zenithLinearRGB": [
+            0.24,
+            0.42,
+            0.66
+          ],
+          "equatorLinearRGB": [
+            0.92,
+            0.68,
+            0.42
+          ],
+          "nadirLinearRGB": [
+            0.34,
+            0.24,
+            0.14
+          ]
+        }
+      },
+      "water_hoang_giang": {
+        "shallowColor": "#5EA2B0",
+        "deepColor": "#336A7A",
+        "specularColor": "#FFE0A8",
+        "sunReflectionIntensity": 0.95,
+        "fresnelPower": 3.4,
+        "foamTint": "#F7E9D2",
+        "waveAmplitudeM": 0.06
+      },
+      "point_lights_dynamic": {
+        "village_torches": {
+          "enabled": false,
+          "color": "#FF9B42",
+          "intensity": 0.0,
+          "distance": 12.0,
+          "decay": 2.0,
+          "flickerAmplitude": 0.0,
+          "flickerSpeedHz": 0.0
+        },
+        "watchtower_braziers": {
+          "enabled": true,
+          "color": "#FF9436",
+          "intensity": 1.2,
+          "distance": 14.0,
+          "decay": 2.0,
+          "flickerAmplitude": 0.12,
+          "flickerSpeedHz": 4.2
+        },
+        "bronze_foundry_furnace": {
+          "enabled": true,
+          "color": "#FF6A1A",
+          "intensity": 2.4,
+          "distance": 16.0,
+          "decay": 2.0
+        },
+        "magic_crossbow_l3_glow": {
+          "enabled": true,
+          "color": "#F2C654",
+          "intensity": 0.8,
+          "distance": 10.0,
+          "decay": 2.0
+        },
+        "palace_ceremonial_lanterns": {
+          "enabled": true,
+          "color": "#FFB85C",
+          "intensity": 1.1,
+          "distance": 11.0,
+          "decay": 2.0,
+          "flickerAmplitude": 0.08,
+          "flickerSpeedHz": 3.4
+        },
+        "enemy_qin_siege_torches": {
+          "enabled": false,
+          "color": "#E64B2E",
+          "intensity": 0.0,
+          "distance": 12.0,
+          "decay": 2.0,
+          "flickerAmplitude": 0.0,
+          "flickerSpeedHz": 0.0
+        }
+      },
+      "emissive_multipliers": {
+        "torchFlame": 0.2,
+        "brazierCoal": 0.55,
+        "foundryMoltenBronze": 1.1,
+        "magicCrossbowArrowTrail": 0.85,
+        "bronzeDrumRune": 0.45,
+        "enemyQinTorch": 0.2,
+        "harborNavigationLantern": 0.95
+      },
+      "post_processing": {
+        "bloom": {
+          "enabled": true,
+          "threshold": 0.88,
+          "strength": 0.34,
+          "radius": 0.45
+        },
+        "vignette": {
+          "intensity": 0.14,
+          "color": "#261C12"
+        },
+        "colorGrading": {
+          "saturation": 1.06,
+          "contrast": 1.03,
+          "temperatureShiftK": 320,
+          "shadowTint": "#43536B",
+          "highlightTint": "#FFF0D4"
+        }
+      },
+      "audio_sync_hint": "pentatonic_morning_flute_and_hammers",
+      "sky_scattering": {
+        "turbidity": 5.8,
+        "rayleigh": 2.4,
+        "mieCoefficient": 0.0085,
+        "mieDirectionalG": 0.84,
+        "sunAngularRadiusDeg": 1.35
+      },
+      "aerial_perspective_height_fog": {
+        "enabled": true,
+        "color": "#EED3A8",
+        "baseHeightM": 0.5,
+        "falloffRate": 0.085,
+        "density": 0.0042,
+        "riverMoatMistBoost": 1.45
+      },
+      "rts_readability_metrics": {
+        "minUnitSilhouetteContrastRatio": 4.6,
+        "bronzeRimHighlightLux": 3.1,
+        "shadowLuminanceFloor": 0.16,
+        "allyVsEnemyColorSeparationDeltaE": 38.5
+      },
+      "volumetric_god_rays": {
+        "enabled": true,
+        "color": "#FFD99B",
+        "density": 0.52,
+        "weight": 0.38,
+        "decay": 0.94,
+        "exposure": 0.42,
+        "numSamples": 48,
+        "intensity": 0.68,
+        "shaftAngleDeg": 24.0,
+        "maxDistanceM": 180.0
+      },
+      "cloud_shadow_gobo": {
+        "enabled": true,
+        "texturePattern": "procedural_cumulus_soft_512",
+        "worldScaleM": 165.0,
+        "opacity": 0.16,
+        "windDirectionXZ": [
+          0.82,
+          0.57
+        ],
+        "speedMps": 2.4,
+        "softness": 0.72,
+        "tintColor": "#6B7C8E"
+      },
+      "pmrem_ibl_calibration": {
+        "diffuseIntensity": 0.88,
+        "specularIntensity": 0.96,
+        "bronzeRimGain": 1.18,
+        "waterReflectionGain": 1.05,
+        "groundBounceTint": "#A8845B"
+      },
+      "aces_luminance_audit": {
+        "rammedEarthAcesLum": 0.4715,
+        "aulacLacquerAcesLum": 0.1921,
+        "dongSonBronzeAcesLum": 0.4817,
+        "qinIronAcesLum": 0.0202,
+        "aulacVsEarthContrast": 2.15,
+        "qinVsEarthContrast": 7.43,
+        "bronzeVsQinContrast": 7.58,
+        "aulacVsQinAcesDeltaE": 79.0,
+        "passesRtsReadabilityGate": true
+      },
+      "foliage_subsurface_scattering": {
+        "enabled": true,
+        "translucencyColor": "#B8CC5A",
+        "riceGlowTint": "#F0CA62",
+        "backscatterPower": 3.2,
+        "thicknessFactor": 0.62,
+        "windSwayAmplitudeM": 0.14,
+        "windFrequencyHz": 0.65,
+        "specularSheen": 0.24
+      },
+      "water_caustics_ssr": {
+        "enabled": true,
+        "causticIntensity": 0.48,
+        "causticScaleM": 4.2,
+        "causticSpeedMps": 0.45,
+        "causticTint": "#FFE4B0",
+        "ssrMaxDistanceM": 45.0,
+        "ssrRoughnessCutoff": 0.22,
+        "shorelineFoamWidthM": 0.85,
+        "subsurfaceWaterTint": "#4D949E"
+      },
+      "rts_tactical_rim_boost": {
+        "enabled": true,
+        "allyRimColor": "#FFE08A",
+        "allyRimIntensity": 0.36,
+        "enemyRimColor": "#D66B6B",
+        "enemyRimIntensity": 0.32,
+        "fresnelExponent": 3.0,
+        "selectionRingEmissiveGain": 1.15,
+        "minimapBrightnessScale": 1.02
+      },
+      "lut_color_grading_v4": {
+        "lutPresetId": "dongson_dawn_warm_honey_32",
+        "lutSize": 32,
+        "liftRGB": [
+          0.008,
+          0.004,
+          0.012
+        ],
+        "gammaRGB": [
+          1.03,
+          1.01,
+          0.98
+        ],
+        "gainRGB": [
+          1.06,
+          1.02,
+          0.95
+        ],
+        "filmicToeStrength": 0.18,
+        "filmicShoulderStrength": 0.26,
+        "vibrance": 1.1
+      },
+      "v4_tone_curve_audit": {
+        "stopsLuminance": {
+          "in_0.05": 0.0586,
+          "in_0.18": 0.3071,
+          "in_0.50": 0.6645,
+          "in_1.00": 0.8457,
+          "in_2.50": 0.9707
+        },
+        "highlightHeadroomPreserved": true,
+        "shadowDetailPreserved": true,
+        "passesV4PbrGate": true
+      },
+      "ssao_contact_grounding_v5": {
+        "gtaoIntensity": 0.62,
+        "gtaoRadiusM": 1.3,
+        "contactShadowStrength": 0.58,
+        "occlusionTint": "#4F463B",
+        "normalBias": 0.024
+      },
+      "weather_response_v5": {
+        "clear_delta": {
+          "effectiveFogDensity": 0.0028,
+          "effectiveSunIntensity": 2.65,
+          "effectiveRammedEarthRoughness": 0.84,
+          "effectiveMoatSpecularBoost": 1.052
+        },
+        "misty_river_dawn": {
+          "effectiveFogDensity": 0.00434,
+          "effectiveSunIntensity": 2.226,
+          "effectiveRammedEarthRoughness": 0.739,
+          "effectiveMoatSpecularBoost": 1.156
+        },
+        "pre_storm_squall": {
+          "effectiveFogDensity": 0.00482,
+          "effectiveSunIntensity": 1.643,
+          "effectiveRammedEarthRoughness": 0.538,
+          "effectiveMoatSpecularBoost": 1.442
+        },
+        "siege_smoke_ash": {
+          "effectiveFogDensity": 0.00518,
+          "effectiveSunIntensity": 1.855,
+          "effectiveRammedEarthRoughness": 0.806,
+          "effectiveMoatSpecularBoost": 1.078
+        }
+      },
+      "v5_accessibility_and_weather_audit": {
+        "aulacLacquerVsQinDeltaE_Normal": 52.03,
+        "aulacLacquerVsQinDeltaE_Deuteranopia": 40.91,
+        "aulacLacquerVsQinDeltaE_Tritanopia": 57.53,
+        "aulacGoldTrimVsQinDeltaE_Deuteranopia": 63.82,
+        "wcagGoldTrimVsQinContrast": 4.63,
+        "wcagEarthVsQinContrast": 3.96,
+        "minRequiredDeltaE": 25.0,
+        "passesColorblindRtsGate": true
+      },
+      "emissive_beacon_response_v6": {
+        "harborNavigationLantern": {
+          "intensity": 0.95,
+          "color": "#FFB84D",
+          "bloomThresholdNits": 0.85,
+          "haloScatterPx": 6.5
+        },
+        "bronzeDrumAltarFlame": {
+          "intensity": 1.15,
+          "color": "#FF9838",
+          "bloomThresholdNits": 0.82,
+          "haloScatterPx": 7.5
+        },
+        "palaceCeremonialBrazier": {
+          "intensity": 0.85,
+          "color": "#FFA640",
+          "bloomThresholdNits": 0.88,
+          "haloScatterPx": 5.5
+        },
+        "watchtowerSiegeFire": {
+          "intensity": 0.7,
+          "color": "#FF7A2E",
+          "bloomThresholdNits": 0.9,
+          "haloScatterPx": 5.0
+        },
+        "noThanGoldenVolley": {
+          "intensity": 1.4,
+          "color": "#FFE066",
+          "bloomThresholdNits": 0.78,
+          "haloScatterPx": 8.0
+        },
+        "acesHeadroomStops": 2.4,
+        "nightVsCurrentRatio": 2.65
+      },
+      "micro_detail_wetness_v6": {
+        "hoangGiangWaterlineMossBandM": 0.65,
+        "stonePierRoughnessWetScale": 0.74,
+        "ironwoodPlankRoughnessWetScale": 0.8,
+        "rammedEarthDampDarken": 0.88,
+        "clearcoatWetness": 0.28,
+        "puddleReflectivity": 0.34,
+        "mossAlbedoSaturationBoost": 1.12
+      },
+      "fog_of_war_preset_v7": {
+        "shroudTintHex": "#8E7E68",
+        "unexploredTintHex": "#4C443A",
+        "visionEdgeGlowHex": "#F5CF94",
+        "shroudLuminanceScale": 0.54,
+        "unexploredLuminanceScale": 0.24,
+        "shroudDesaturation": 0.58,
+        "shroudTintAndSat": [
+          0.557,
+          0.494,
+          0.408,
+          0.42
+        ]
+      },
+      "gi_sh_bounce_v7": {
+        "shL0Rgb": [
+          0.1882,
+          0.2184,
+          0.2377
+        ],
+        "shL1VerticalRgb": [
+          0.0502,
+          0.1642,
+          0.2452
+        ],
+        "shL0BounceRgbAndGain": [
+          0.1882,
+          0.2184,
+          0.2377,
+          0.34
+        ],
+        "rammedEarthBounceGain": 0.34,
+        "waterCausticBounceGain": 0.22
+      },
+      "v7_fow_and_combat_readability_audit": {
+        "activeVisionLuminance": 0.4131,
+        "exploredShroudLuminance": 0.2329,
+        "unexploredVeilLuminance": 0.0841,
+        "activeToShroudRatio": 1.77,
+        "shroudToUnexploredRatio": 2.77,
+        "peakCombatFlashAcesMax": 0.959,
+        "acesSafeCeiling": 0.985,
+        "passesV7TacticalGate": true
+      },
+      "auto_exposure_preset_v8": {
+        "minEV": -0.55,
+        "maxEV": 0.45,
+        "targetEV": 0.0,
+        "evSwingSpan": 1.0,
+        "speedUpEvPerSec": 2.8,
+        "speedDownEvPerSec": 1.4,
+        "uboVec4": [
+          -0.55,
+          0.45,
+          2.8,
+          1.4
+        ]
+      },
+      "water_silt_sss_v8": {
+        "siltTintHex": "#7A947E",
+        "sssScatterGain": 0.44,
+        "siltTintAndGain": [
+          0.478,
+          0.58,
+          0.494,
+          0.44
+        ]
+      },
+      "canopy_dapple_preset_v8": {
+        "dappleShadowStrength": 0.34,
+        "cloudShadowOpacity": 0.245,
+        "sunAngleStretch": 1.45
+      },
+      "v8_exposure_and_brdf_audit": {
+        "evSwingSpan": 1.0,
+        "maxBrdfEnergySum": 0.95,
+        "clearcoatBronzeAcesPeak": 0.9483,
+        "dappleStrength": 0.34,
+        "passes_v8_gate": true
+      },
+      "volumetric_preset_v9": {
+        "scatterDensity": 0.022,
+        "henyeyGreensteinG": 0.74,
+        "shaftIntensity": 0.68,
+        "maxScatterDistM": 118.0,
+        "shaftTintHex": "#FFD49B",
+        "estimatedCostMs": 0.68
+      },
+      "csm_cascade_preset_v9": {
+        "splitsM": [
+          6.0,
+          26.0,
+          68.0,
+          145.0
+        ],
+        "lightAngularRadiusDeg": 0.85,
+        "depthBias": -0.00035,
+        "normalBiasM": 0.028,
+        "penumbraScale": 1.18,
+        "cascadeBlendFrac": 0.12,
+        "cascade0TexelWorldM": 0.072
+      },
+      "river_reflection_preset_v9": {
+        "planarWeight": 0.62,
+        "siltTurbidity": 0.44,
+        "shoreFoamThreshold": 0.34,
+        "rippleSpeed": 0.52,
+        "reflectionTintHex": "#E8B986",
+        "energyConservationSum": 0.93
+      },
+      "v9_atmosphere_csm_water_audit": {
+        "volumetricCostMs": 0.68,
+        "hgForwardScatterPeak": 2.0483,
+        "csmCascade0TexelWorldM": 0.072,
+        "waterEnergySum": 0.93,
+        "passes_v9_gate": true
+      },
+      "v10_wind_flicker_biome_preset": {
+        "foliageSssGain": 0.56,
+        "windStrength": 0.28,
+        "torchFlickerVariancePct": 6.5,
+        "contactAoStrength": 0.38,
+        "tacticalRimIntensity": 0.34
+      },
+      "v10_wind_flicker_biome_audit": {
+        "torchFlickerVariancePct": 6.5,
+        "rimContrastGain": 1.25,
+        "acesPeakMax": 0.9469,
+        "uboAligned480": true,
+        "passes_v10_gate": true
+      },
+      "v11_monsoon_ember_haze_preset": {
+        "puddleCoverage": 0.24,
+        "rippleFreqHz": 0.45,
+        "porosityDarken": 0.18,
+        "wetRoughnessFloor": 0.14,
+        "emberBounceIntensity": 0.42,
+        "bounceRadiusM": 4.5,
+        "boltTrailGlow": 0.35,
+        "activeBounceBudget": 4,
+        "valleyMistDensity": 0.036,
+        "heightFalloffM": 11.5,
+        "horizonScatterGain": 0.72,
+        "tacticalClearDistM": 36.0,
+        "bronzeSheenGain": 0.78,
+        "patinaBias": 0.24,
+        "terracottaFresnel": 0.16
+      },
+      "v11_monsoon_ember_haze_audit": {
+        "acesPeakMax": 0.9496,
+        "energyConservationSum": 0.93,
+        "tacticalContrastRatio": 5.4,
+        "uboAligned544": true,
+        "passes_v11_gate": true
+      }
+    },
+    "noon_sun": {
+      "id": "noon_sun",
+      "name_vi": "Trưa nắng Đông Sơn",
+      "name_en": "High Noon — Radiant Red River Delta",
+      "gameplay_phase": "expand_fortify",
+      "time_of_day_24h": "12:30",
+      "mood_summary_vi": "Nắng trưa nhiệt đới trong trẻo góc cao, độ tương phản rõ nét giúp người chơi đọc địa hình 3 vòng thành, lũy tre xanh mướt, đồng thau ánh kim và mặt hào xanh ngọc.",
+      "renderer": {
+        "toneMappingExposure": 1.02,
+        "clearColor": "#8EC5E8"
+      },
+      "sky_dome": {
+        "zenithColor": "#286DB3",
+        "midSkyColor": "#63A9DC",
+        "horizonColor": "#C6E3F2",
+        "groundBounceColor": "#A88B63",
+        "sunDiscColor": "#FFFDF2",
+        "sunDiscIntensity": 2.9,
+        "sunGlowRadiusDeg": 12.0,
+        "cloudTintColor": "#FFFFFF",
+        "cloudOpacity": 0.42,
+        "starsOpacity": 0.0
+      },
+      "fog": {
+        "type": "THREE.FogExp2",
+        "color": "#C2DFEE",
+        "density": 0.0014,
+        "linearFallback": {
+          "near": 95.0,
+          "far": 340.0
+        }
+      },
+      "directional_primary": {
+        "name": "Sun_Noon_Key",
+        "color": "#FFF6E3",
+        "intensity": 3.25,
+        "azimuthDeg": 148.0,
+        "elevationDeg": 64.0,
+        "position": [
+          34.845,
+          134.819,
+          -55.764
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "castShadow": true,
+        "shadow": {
+          "mapSize": [
+            2048,
+            2048
+          ],
+          "bias": -0.0003,
+          "normalBias": 0.03,
+          "radius": 2.0,
+          "camera": {
+            "left": -135.0,
+            "right": 135.0,
+            "top": 135.0,
+            "bottom": -135.0,
+            "near": 10.0,
+            "far": 360.0
+          }
+        },
+        "shadow_cascades": {
+          "splitsM": [
+            35.0,
+            105.0,
+            230.0
+          ],
+          "mapSizePerCascade": 2048,
+          "softnessRadius": 2.0,
+          "normalBias": 0.028
+        }
+      },
+      "directional_rim_fill": {
+        "name": "Sky_Noon_BounceFill",
+        "color": "#A3D2F5",
+        "intensity": 0.78,
+        "azimuthDeg": 328.0,
+        "elevationDeg": 38.0,
+        "position": [
+          -50.11,
+          73.879,
+          80.193
+        ],
+        "castShadow": false
+      },
+      "hemisphere_light": {
+        "skyColor": "#AED8F7",
+        "groundColor": "#9E8259",
+        "intensity": 1.05
+      },
+      "ambient_light": {
+        "color": "#EDF4FA",
+        "intensity": 0.28
+      },
+      "ibl_environment": {
+        "envMapIntensity": 1.0,
+        "bronzeSpecularBoost": 1.3,
+        "shadowLiftColor": "#516B85",
+        "sh_irradiance_rgb": {
+          "zenithLinearRGB": [
+            0.16,
+            0.46,
+            0.84
+          ],
+          "equatorLinearRGB": [
+            0.76,
+            0.86,
+            0.94
+          ],
+          "nadirLinearRGB": [
+            0.42,
+            0.34,
+            0.22
+          ]
+        }
+      },
+      "water_hoang_giang": {
+        "shallowColor": "#5EA2B0",
+        "deepColor": "#2E6A7D",
+        "specularColor": "#FFFFFF",
+        "sunReflectionIntensity": 1.15,
+        "fresnelPower": 3.0,
+        "foamTint": "#F5FAFC",
+        "waveAmplitudeM": 0.08
+      },
+      "point_lights_dynamic": {
+        "village_torches": {
+          "enabled": false,
+          "color": "#FF9B42",
+          "intensity": 0.0,
+          "distance": 10.0,
+          "decay": 2.0,
+          "flickerAmplitude": 0.0,
+          "flickerSpeedHz": 0.0
+        },
+        "watchtower_braziers": {
+          "enabled": false,
+          "color": "#FF8C2E",
+          "intensity": 0.0,
+          "distance": 12.0,
+          "decay": 2.0,
+          "flickerAmplitude": 0.0,
+          "flickerSpeedHz": 0.0
+        },
+        "bronze_foundry_furnace": {
+          "enabled": true,
+          "color": "#FF6A1A",
+          "intensity": 2.0,
+          "distance": 14.0,
+          "decay": 2.0
+        },
+        "magic_crossbow_l3_glow": {
+          "enabled": true,
+          "color": "#F5CA5B",
+          "intensity": 0.6,
+          "distance": 9.0,
+          "decay": 2.0
+        },
+        "palace_ceremonial_lanterns": {
+          "enabled": false,
+          "color": "#FFBE66",
+          "intensity": 0.0,
+          "distance": 10.0,
+          "decay": 2.0,
+          "flickerAmplitude": 0.0,
+          "flickerSpeedHz": 0.0
+        },
+        "enemy_qin_siege_torches": {
+          "enabled": false,
+          "color": "#E64B2E",
+          "intensity": 0.0,
+          "distance": 12.0,
+          "decay": 2.0,
+          "flickerAmplitude": 0.0,
+          "flickerSpeedHz": 0.0
+        }
+      },
+      "emissive_multipliers": {
+        "torchFlame": 0.05,
+        "brazierCoal": 0.25,
+        "foundryMoltenBronze": 0.95,
+        "magicCrossbowArrowTrail": 0.75,
+        "bronzeDrumRune": 0.35,
+        "enemyQinTorch": 0.1,
+        "harborNavigationLantern": 0.35
+      },
+      "post_processing": {
+        "bloom": {
+          "enabled": true,
+          "threshold": 0.92,
+          "strength": 0.22,
+          "radius": 0.35
+        },
+        "vignette": {
+          "intensity": 0.1,
+          "color": "#1A2229"
+        },
+        "colorGrading": {
+          "saturation": 1.08,
+          "contrast": 1.05,
+          "temperatureShiftK": 80,
+          "shadowTint": "#3F5973",
+          "highlightTint": "#FFFDF5"
+        }
+      },
+      "audio_sync_hint": "daytime_citadel_bustle_and_river_breeze",
+      "sky_scattering": {
+        "turbidity": 2.6,
+        "rayleigh": 1.35,
+        "mieCoefficient": 0.0042,
+        "mieDirectionalG": 0.76,
+        "sunAngularRadiusDeg": 0.95
+      },
+      "aerial_perspective_height_fog": {
+        "enabled": true,
+        "color": "#CAE4F2",
+        "baseHeightM": 0.0,
+        "falloffRate": 0.045,
+        "density": 0.0016,
+        "riverMoatMistBoost": 1.1
+      },
+      "rts_readability_metrics": {
+        "minUnitSilhouetteContrastRatio": 5.4,
+        "bronzeRimHighlightLux": 4.2,
+        "shadowLuminanceFloor": 0.19,
+        "allyVsEnemyColorSeparationDeltaE": 44.2
+      },
+      "volumetric_god_rays": {
+        "enabled": true,
+        "color": "#FFF6DC",
+        "density": 0.22,
+        "weight": 0.2,
+        "decay": 0.92,
+        "exposure": 0.24,
+        "numSamples": 32,
+        "intensity": 0.28,
+        "shaftAngleDeg": 64.0,
+        "maxDistanceM": 210.0
+      },
+      "cloud_shadow_gobo": {
+        "enabled": true,
+        "texturePattern": "procedural_cumulus_delta_512",
+        "worldScaleM": 190.0,
+        "opacity": 0.22,
+        "windDirectionXZ": [
+          0.71,
+          0.7
+        ],
+        "speedMps": 3.6,
+        "softness": 0.64,
+        "tintColor": "#536E85"
+      },
+      "pmrem_ibl_calibration": {
+        "diffuseIntensity": 1.02,
+        "specularIntensity": 1.12,
+        "bronzeRimGain": 1.32,
+        "waterReflectionGain": 1.22,
+        "groundBounceTint": "#B5956B"
+      },
+      "aces_luminance_audit": {
+        "rammedEarthAcesLum": 0.6372,
+        "aulacLacquerAcesLum": 0.2536,
+        "dongSonBronzeAcesLum": 0.5983,
+        "qinIronAcesLum": 0.0374,
+        "aulacVsEarthContrast": 2.26,
+        "qinVsEarthContrast": 7.86,
+        "bronzeVsQinContrast": 7.42,
+        "aulacVsQinAcesDeltaE": 73.31,
+        "passesRtsReadabilityGate": true
+      },
+      "foliage_subsurface_scattering": {
+        "enabled": true,
+        "translucencyColor": "#96C44E",
+        "riceGlowTint": "#EBC44B",
+        "backscatterPower": 2.4,
+        "thicknessFactor": 0.48,
+        "windSwayAmplitudeM": 0.18,
+        "windFrequencyHz": 0.85,
+        "specularSheen": 0.3
+      },
+      "water_caustics_ssr": {
+        "enabled": true,
+        "causticIntensity": 0.72,
+        "causticScaleM": 3.6,
+        "causticSpeedMps": 0.62,
+        "causticTint": "#D9F7FF",
+        "ssrMaxDistanceM": 55.0,
+        "ssrRoughnessCutoff": 0.2,
+        "shorelineFoamWidthM": 0.95,
+        "subsurfaceWaterTint": "#3F8E9E"
+      },
+      "rts_tactical_rim_boost": {
+        "enabled": true,
+        "allyRimColor": "#FFF0B3",
+        "allyRimIntensity": 0.28,
+        "enemyRimColor": "#C45A6A",
+        "enemyRimIntensity": 0.28,
+        "fresnelExponent": 3.2,
+        "selectionRingEmissiveGain": 1.25,
+        "minimapBrightnessScale": 1.0
+      },
+      "lut_color_grading_v4": {
+        "lutPresetId": "dongson_noon_crisp_delta_32",
+        "lutSize": 32,
+        "liftRGB": [
+          0.002,
+          0.005,
+          0.01
+        ],
+        "gammaRGB": [
+          1.0,
+          1.01,
+          1.01
+        ],
+        "gainRGB": [
+          1.02,
+          1.02,
+          1.0
+        ],
+        "filmicToeStrength": 0.14,
+        "filmicShoulderStrength": 0.24,
+        "vibrance": 1.12
+      },
+      "v4_tone_curve_audit": {
+        "stopsLuminance": {
+          "in_0.05": 0.0525,
+          "in_0.18": 0.2855,
+          "in_0.50": 0.6412,
+          "in_1.00": 0.8289,
+          "in_2.50": 0.9624
+        },
+        "highlightHeadroomPreserved": true,
+        "shadowDetailPreserved": true,
+        "passesV4PbrGate": true
+      },
+      "ssao_contact_grounding_v5": {
+        "gtaoIntensity": 0.72,
+        "gtaoRadiusM": 1.25,
+        "contactShadowStrength": 0.68,
+        "occlusionTint": "#3F4A4C",
+        "normalBias": 0.02
+      },
+      "weather_response_v5": {
+        "clear_delta": {
+          "effectiveFogDensity": 0.0014,
+          "effectiveSunIntensity": 3.25,
+          "effectiveRammedEarthRoughness": 0.84,
+          "effectiveMoatSpecularBoost": 1.052
+        },
+        "misty_river_dawn": {
+          "effectiveFogDensity": 0.00217,
+          "effectiveSunIntensity": 2.73,
+          "effectiveRammedEarthRoughness": 0.739,
+          "effectiveMoatSpecularBoost": 1.156
+        },
+        "pre_storm_squall": {
+          "effectiveFogDensity": 0.00241,
+          "effectiveSunIntensity": 2.015,
+          "effectiveRammedEarthRoughness": 0.538,
+          "effectiveMoatSpecularBoost": 1.442
+        },
+        "siege_smoke_ash": {
+          "effectiveFogDensity": 0.00259,
+          "effectiveSunIntensity": 2.275,
+          "effectiveRammedEarthRoughness": 0.806,
+          "effectiveMoatSpecularBoost": 1.078
+        }
+      },
+      "v5_accessibility_and_weather_audit": {
+        "aulacLacquerVsQinDeltaE_Normal": 48.82,
+        "aulacLacquerVsQinDeltaE_Deuteranopia": 39.08,
+        "aulacLacquerVsQinDeltaE_Tritanopia": 57.36,
+        "aulacGoldTrimVsQinDeltaE_Deuteranopia": 66.96,
+        "wcagGoldTrimVsQinContrast": 4.39,
+        "wcagEarthVsQinContrast": 3.82,
+        "minRequiredDeltaE": 25.0,
+        "passesColorblindRtsGate": true
+      },
+      "emissive_beacon_response_v6": {
+        "harborNavigationLantern": {
+          "intensity": 0.35,
+          "color": "#FFCA6B",
+          "bloomThresholdNits": 0.96,
+          "haloScatterPx": 3.0
+        },
+        "bronzeDrumAltarFlame": {
+          "intensity": 0.65,
+          "color": "#FFA447",
+          "bloomThresholdNits": 0.92,
+          "haloScatterPx": 4.2
+        },
+        "palaceCeremonialBrazier": {
+          "intensity": 0.45,
+          "color": "#FFB052",
+          "bloomThresholdNits": 0.95,
+          "haloScatterPx": 3.5
+        },
+        "watchtowerSiegeFire": {
+          "intensity": 0.4,
+          "color": "#FF8C3B",
+          "bloomThresholdNits": 0.96,
+          "haloScatterPx": 3.2
+        },
+        "noThanGoldenVolley": {
+          "intensity": 1.15,
+          "color": "#FFF08A",
+          "bloomThresholdNits": 0.86,
+          "haloScatterPx": 6.0
+        },
+        "acesHeadroomStops": 3.1,
+        "nightVsCurrentRatio": 4.8
+      },
+      "micro_detail_wetness_v6": {
+        "hoangGiangWaterlineMossBandM": 0.5,
+        "stonePierRoughnessWetScale": 0.84,
+        "ironwoodPlankRoughnessWetScale": 0.9,
+        "rammedEarthDampDarken": 0.94,
+        "clearcoatWetness": 0.14,
+        "puddleReflectivity": 0.2,
+        "mossAlbedoSaturationBoost": 1.05
+      },
+      "fog_of_war_preset_v7": {
+        "shroudTintHex": "#7A898C",
+        "unexploredTintHex": "#3F494D",
+        "visionEdgeGlowHex": "#FFF2CC",
+        "shroudLuminanceScale": 0.48,
+        "unexploredLuminanceScale": 0.24,
+        "shroudDesaturation": 0.58,
+        "shroudTintAndSat": [
+          0.478,
+          0.537,
+          0.549,
+          0.42
+        ]
+      },
+      "gi_sh_bounce_v7": {
+        "shL0Rgb": [
+          0.1949,
+          0.241,
+          0.2805
+        ],
+        "shL1VerticalRgb": [
+          0.0273,
+          0.1557,
+          0.279
+        ],
+        "shL0BounceRgbAndGain": [
+          0.1949,
+          0.241,
+          0.2805,
+          0.34
+        ],
+        "rammedEarthBounceGain": 0.34,
+        "waterCausticBounceGain": 0.22
+      },
+      "v7_fow_and_combat_readability_audit": {
+        "activeVisionLuminance": 0.5321,
+        "exploredShroudLuminance": 0.291,
+        "unexploredVeilLuminance": 0.1266,
+        "activeToShroudRatio": 1.83,
+        "shroudToUnexploredRatio": 2.3,
+        "peakCombatFlashAcesMax": 0.961,
+        "acesSafeCeiling": 0.985,
+        "passesV7TacticalGate": true
+      },
+      "auto_exposure_preset_v8": {
+        "minEV": -0.4,
+        "maxEV": 0.65,
+        "targetEV": 0.12,
+        "evSwingSpan": 1.05,
+        "speedUpEvPerSec": 2.8,
+        "speedDownEvPerSec": 1.4,
+        "uboVec4": [
+          -0.4,
+          0.65,
+          2.8,
+          1.4
+        ]
+      },
+      "water_silt_sss_v8": {
+        "siltTintHex": "#6D8A78",
+        "sssScatterGain": 0.52,
+        "siltTintAndGain": [
+          0.427,
+          0.541,
+          0.471,
+          0.52
+        ]
+      },
+      "canopy_dapple_preset_v8": {
+        "dappleShadowStrength": 0.46,
+        "cloudShadowOpacity": 0.331,
+        "sunAngleStretch": 1.05
+      },
+      "v8_exposure_and_brdf_audit": {
+        "evSwingSpan": 1.05,
+        "maxBrdfEnergySum": 0.95,
+        "clearcoatBronzeAcesPeak": 0.9609,
+        "dappleStrength": 0.46,
+        "passes_v8_gate": true
+      },
+      "volumetric_preset_v9": {
+        "scatterDensity": 0.011,
+        "henyeyGreensteinG": 0.66,
+        "shaftIntensity": 0.38,
+        "maxScatterDistM": 135.0,
+        "shaftTintHex": "#FFF5DE",
+        "estimatedCostMs": 0.62
+      },
+      "csm_cascade_preset_v9": {
+        "splitsM": [
+          6.0,
+          26.0,
+          68.0,
+          145.0
+        ],
+        "lightAngularRadiusDeg": 0.53,
+        "depthBias": -0.0003,
+        "normalBiasM": 0.022,
+        "penumbraScale": 0.82,
+        "cascadeBlendFrac": 0.12,
+        "cascade0TexelWorldM": 0.068
+      },
+      "river_reflection_preset_v9": {
+        "planarWeight": 0.56,
+        "siltTurbidity": 0.52,
+        "shoreFoamThreshold": 0.38,
+        "rippleSpeed": 0.68,
+        "reflectionTintHex": "#B9D4DC",
+        "energyConservationSum": 0.94
+      },
+      "v9_atmosphere_csm_water_audit": {
+        "volumetricCostMs": 0.62,
+        "hgForwardScatterPeak": 1.1427,
+        "csmCascade0TexelWorldM": 0.068,
+        "waterEnergySum": 0.94,
+        "passes_v9_gate": true
+      },
+      "v10_wind_flicker_biome_preset": {
+        "foliageSssGain": 0.62,
+        "windStrength": 0.36,
+        "torchFlickerVariancePct": 3.0,
+        "contactAoStrength": 0.44,
+        "tacticalRimIntensity": 0.26
+      },
+      "v10_wind_flicker_biome_audit": {
+        "torchFlickerVariancePct": 3.0,
+        "rimContrastGain": 1.2,
+        "acesPeakMax": 0.9548,
+        "uboAligned480": true,
+        "passes_v10_gate": true
+      },
+      "v11_monsoon_ember_haze_preset": {
+        "puddleCoverage": 0.06,
+        "rippleFreqHz": 0.15,
+        "porosityDarken": 0.08,
+        "wetRoughnessFloor": 0.18,
+        "emberBounceIntensity": 0.28,
+        "bounceRadiusM": 3.5,
+        "boltTrailGlow": 0.25,
+        "activeBounceBudget": 4,
+        "valleyMistDensity": 0.014,
+        "heightFalloffM": 14.0,
+        "horizonScatterGain": 0.48,
+        "tacticalClearDistM": 42.0,
+        "bronzeSheenGain": 0.86,
+        "patinaBias": 0.22,
+        "terracottaFresnel": 0.18
+      },
+      "v11_monsoon_ember_haze_audit": {
+        "acesPeakMax": 0.9598,
+        "energyConservationSum": 0.94,
+        "tacticalContrastRatio": 6.2,
+        "uboAligned544": true,
+        "passes_v11_gate": true
+      }
+    },
+    "dusk_alert": {
+      "id": "dusk_alert",
+      "name_vi": "Hoàng hôn báo động",
+      "name_en": "Crimson Dusk — Enemy March Warning",
+      "gameplay_phase": "wave_warning",
+      "time_of_day_24h": "17:45",
+      "mood_summary_vi": "Chiều tà đỏ cam kịch tính trước giờ giặc Tần/Triệu áp sát, bóng thành kéo dài, chảo lửa vọng lâu và đuốc thành Cổ Loa bắt đầu rực sáng báo động.",
+      "renderer": {
+        "toneMappingExposure": 1.04,
+        "clearColor": "#C46B47"
+      },
+      "sky_dome": {
+        "zenithColor": "#2D3154",
+        "midSkyColor": "#8F4A52",
+        "horizonColor": "#E87F43",
+        "groundBounceColor": "#5E3B2B",
+        "sunDiscColor": "#FF8C42",
+        "sunDiscIntensity": 2.6,
+        "sunGlowRadiusDeg": 24.0,
+        "cloudTintColor": "#F29C6B",
+        "cloudOpacity": 0.68,
+        "starsOpacity": 0.22
+      },
+      "fog": {
+        "type": "THREE.FogExp2",
+        "color": "#BA6E4E",
+        "density": 0.0034,
+        "linearFallback": {
+          "near": 55.0,
+          "far": 240.0
+        }
+      },
+      "directional_primary": {
+        "name": "Sun_Dusk_AlertKey",
+        "color": "#FF8E47",
+        "intensity": 2.45,
+        "azimuthDeg": 284.0,
+        "elevationDeg": 15.0,
+        "position": [
+          -140.585,
+          38.823,
+          35.052
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "castShadow": true,
+        "shadow": {
+          "mapSize": [
+            2048,
+            2048
+          ],
+          "bias": -0.0004,
+          "normalBias": 0.04,
+          "radius": 3.2,
+          "camera": {
+            "left": -135.0,
+            "right": 135.0,
+            "top": 135.0,
+            "bottom": -135.0,
+            "near": 10.0,
+            "far": 360.0
+          }
+        },
+        "shadow_cascades": {
+          "splitsM": [
+            30.0,
+            92.0,
+            215.0
+          ],
+          "mapSizePerCascade": 2048,
+          "softnessRadius": 3.2,
+          "normalBias": 0.038
+        }
+      },
+      "directional_rim_fill": {
+        "name": "Twilight_Indigo_RimFill",
+        "color": "#6472A8",
+        "intensity": 0.72,
+        "azimuthDeg": 104.0,
+        "elevationDeg": 28.0,
+        "position": [
+          102.806,
+          56.337,
+          -25.633
+        ],
+        "castShadow": false
+      },
+      "hemisphere_light": {
+        "skyColor": "#C47068",
+        "groundColor": "#4F372A",
+        "intensity": 0.78
+      },
+      "ambient_light": {
+        "color": "#78505C",
+        "intensity": 0.22
+      },
+      "ibl_environment": {
+        "envMapIntensity": 0.75,
+        "bronzeSpecularBoost": 1.25,
+        "shadowLiftColor": "#3A3654",
+        "sh_irradiance_rgb": {
+          "zenithLinearRGB": [
+            0.12,
+            0.13,
+            0.28
+          ],
+          "equatorLinearRGB": [
+            0.88,
+            0.36,
+            0.18
+          ],
+          "nadirLinearRGB": [
+            0.22,
+            0.12,
+            0.09
+          ]
+        }
+      },
+      "water_hoang_giang": {
+        "shallowColor": "#596E7A",
+        "deepColor": "#283B4A",
+        "specularColor": "#FF9B54",
+        "sunReflectionIntensity": 1.25,
+        "fresnelPower": 3.8,
+        "foamTint": "#E8B695",
+        "waveAmplitudeM": 0.09
+      },
+      "point_lights_dynamic": {
+        "village_torches": {
+          "enabled": true,
+          "color": "#FF9133",
+          "intensity": 3.2,
+          "distance": 16.0,
+          "decay": 2.0,
+          "flickerAmplitude": 0.16,
+          "flickerSpeedHz": 5.5
+        },
+        "watchtower_braziers": {
+          "enabled": true,
+          "color": "#FF7B24",
+          "intensity": 5.4,
+          "distance": 24.0,
+          "decay": 1.9,
+          "flickerAmplitude": 0.2,
+          "flickerSpeedHz": 4.8
+        },
+        "bronze_foundry_furnace": {
+          "enabled": true,
+          "color": "#FF5B14",
+          "intensity": 3.8,
+          "distance": 18.0,
+          "decay": 2.0
+        },
+        "magic_crossbow_l3_glow": {
+          "enabled": true,
+          "color": "#F7C348",
+          "intensity": 2.1,
+          "distance": 14.0,
+          "decay": 2.0
+        },
+        "palace_ceremonial_lanterns": {
+          "enabled": true,
+          "color": "#FFAA3D",
+          "intensity": 3.8,
+          "distance": 16.0,
+          "decay": 1.95,
+          "flickerAmplitude": 0.14,
+          "flickerSpeedHz": 4.5
+        },
+        "enemy_qin_siege_torches": {
+          "enabled": true,
+          "color": "#FF4824",
+          "intensity": 4.2,
+          "distance": 18.0,
+          "decay": 1.95,
+          "flickerAmplitude": 0.2,
+          "flickerSpeedHz": 6.0
+        }
+      },
+      "emissive_multipliers": {
+        "torchFlame": 1.35,
+        "brazierCoal": 1.6,
+        "foundryMoltenBronze": 1.5,
+        "magicCrossbowArrowTrail": 1.45,
+        "bronzeDrumRune": 1.15,
+        "enemyQinTorch": 1.4,
+        "harborNavigationLantern": 1.95
+      },
+      "post_processing": {
+        "bloom": {
+          "enabled": true,
+          "threshold": 0.76,
+          "strength": 0.52,
+          "radius": 0.58
+        },
+        "vignette": {
+          "intensity": 0.24,
+          "color": "#1E1216"
+        },
+        "colorGrading": {
+          "saturation": 1.12,
+          "contrast": 1.09,
+          "temperatureShiftK": 540,
+          "shadowTint": "#312C4A",
+          "highlightTint": "#FFB980"
+        }
+      },
+      "audio_sync_hint": "warning_bronze_horn_tu_va_and_drum_roll",
+      "sky_scattering": {
+        "turbidity": 8.4,
+        "rayleigh": 3.4,
+        "mieCoefficient": 0.014,
+        "mieDirectionalG": 0.89,
+        "sunAngularRadiusDeg": 1.65
+      },
+      "aerial_perspective_height_fog": {
+        "enabled": true,
+        "color": "#C4704D",
+        "baseHeightM": 1.0,
+        "falloffRate": 0.072,
+        "density": 0.0048,
+        "riverMoatMistBoost": 1.35
+      },
+      "rts_readability_metrics": {
+        "minUnitSilhouetteContrastRatio": 4.4,
+        "bronzeRimHighlightLux": 3.6,
+        "shadowLuminanceFloor": 0.11,
+        "allyVsEnemyColorSeparationDeltaE": 35.8
+      },
+      "volumetric_god_rays": {
+        "enabled": true,
+        "color": "#FF9852",
+        "density": 0.64,
+        "weight": 0.44,
+        "decay": 0.95,
+        "exposure": 0.48,
+        "numSamples": 48,
+        "intensity": 0.78,
+        "shaftAngleDeg": 15.0,
+        "maxDistanceM": 175.0
+      },
+      "cloud_shadow_gobo": {
+        "enabled": true,
+        "texturePattern": "procedural_stratus_storm_512",
+        "worldScaleM": 150.0,
+        "opacity": 0.24,
+        "windDirectionXZ": [
+          -0.88,
+          0.47
+        ],
+        "speedMps": 4.8,
+        "softness": 0.58,
+        "tintColor": "#45344E"
+      },
+      "pmrem_ibl_calibration": {
+        "diffuseIntensity": 0.76,
+        "specularIntensity": 0.92,
+        "bronzeRimGain": 1.28,
+        "waterReflectionGain": 1.18,
+        "groundBounceTint": "#6B4332"
+      },
+      "aces_luminance_audit": {
+        "rammedEarthAcesLum": 0.2198,
+        "aulacLacquerAcesLum": 0.1465,
+        "dongSonBronzeAcesLum": 0.2655,
+        "qinIronAcesLum": 0.0085,
+        "aulacVsEarthContrast": 1.37,
+        "qinVsEarthContrast": 4.61,
+        "bronzeVsQinContrast": 5.39,
+        "aulacVsQinAcesDeltaE": 78.82,
+        "passesRtsReadabilityGate": true
+      },
+      "foliage_subsurface_scattering": {
+        "enabled": true,
+        "translucencyColor": "#C9853B",
+        "riceGlowTint": "#F29C44",
+        "backscatterPower": 3.8,
+        "thicknessFactor": 0.74,
+        "windSwayAmplitudeM": 0.24,
+        "windFrequencyHz": 1.15,
+        "specularSheen": 0.22
+      },
+      "water_caustics_ssr": {
+        "enabled": true,
+        "causticIntensity": 0.42,
+        "causticScaleM": 4.8,
+        "causticSpeedMps": 0.74,
+        "causticTint": "#FFA861",
+        "ssrMaxDistanceM": 50.0,
+        "ssrRoughnessCutoff": 0.24,
+        "shorelineFoamWidthM": 1.05,
+        "subsurfaceWaterTint": "#435966"
+      },
+      "rts_tactical_rim_boost": {
+        "enabled": true,
+        "allyRimColor": "#FFC252",
+        "allyRimIntensity": 0.52,
+        "enemyRimColor": "#FF5C4D",
+        "enemyRimIntensity": 0.48,
+        "fresnelExponent": 2.6,
+        "selectionRingEmissiveGain": 1.35,
+        "minimapBrightnessScale": 1.08
+      },
+      "lut_color_grading_v4": {
+        "lutPresetId": "dongson_dusk_crimson_alert_32",
+        "lutSize": 32,
+        "liftRGB": [
+          0.01,
+          0.004,
+          0.016
+        ],
+        "gammaRGB": [
+          1.05,
+          0.98,
+          0.96
+        ],
+        "gainRGB": [
+          1.09,
+          0.98,
+          0.92
+        ],
+        "filmicToeStrength": 0.22,
+        "filmicShoulderStrength": 0.3,
+        "vibrance": 1.15
+      },
+      "v4_tone_curve_audit": {
+        "stopsLuminance": {
+          "in_0.05": 0.0524,
+          "in_0.18": 0.2823,
+          "in_0.50": 0.6319,
+          "in_1.00": 0.8151,
+          "in_2.50": 0.9378
+        },
+        "highlightHeadroomPreserved": true,
+        "shadowDetailPreserved": true,
+        "passesV4PbrGate": true
+      },
+      "ssao_contact_grounding_v5": {
+        "gtaoIntensity": 0.66,
+        "gtaoRadiusM": 1.4,
+        "contactShadowStrength": 0.62,
+        "occlusionTint": "#3D2B2F",
+        "normalBias": 0.025
+      },
+      "weather_response_v5": {
+        "clear_delta": {
+          "effectiveFogDensity": 0.0034,
+          "effectiveSunIntensity": 2.45,
+          "effectiveRammedEarthRoughness": 0.84,
+          "effectiveMoatSpecularBoost": 1.052
+        },
+        "misty_river_dawn": {
+          "effectiveFogDensity": 0.00527,
+          "effectiveSunIntensity": 2.058,
+          "effectiveRammedEarthRoughness": 0.739,
+          "effectiveMoatSpecularBoost": 1.156
+        },
+        "pre_storm_squall": {
+          "effectiveFogDensity": 0.00585,
+          "effectiveSunIntensity": 1.519,
+          "effectiveRammedEarthRoughness": 0.538,
+          "effectiveMoatSpecularBoost": 1.442
+        },
+        "siege_smoke_ash": {
+          "effectiveFogDensity": 0.00629,
+          "effectiveSunIntensity": 1.715,
+          "effectiveRammedEarthRoughness": 0.806,
+          "effectiveMoatSpecularBoost": 1.078
+        }
+      },
+      "v5_accessibility_and_weather_audit": {
+        "aulacLacquerVsQinDeltaE_Normal": 53.57,
+        "aulacLacquerVsQinDeltaE_Deuteranopia": 41.01,
+        "aulacLacquerVsQinDeltaE_Tritanopia": 56.49,
+        "aulacGoldTrimVsQinDeltaE_Deuteranopia": 53.16,
+        "wcagGoldTrimVsQinContrast": 3.79,
+        "wcagEarthVsQinContrast": 2.88,
+        "minRequiredDeltaE": 25.0,
+        "passesColorblindRtsGate": true
+      },
+      "emissive_beacon_response_v6": {
+        "harborNavigationLantern": {
+          "intensity": 1.95,
+          "color": "#FFA93A",
+          "bloomThresholdNits": 0.72,
+          "haloScatterPx": 10.5
+        },
+        "bronzeDrumAltarFlame": {
+          "intensity": 2.1,
+          "color": "#FF8224",
+          "bloomThresholdNits": 0.7,
+          "haloScatterPx": 11.5
+        },
+        "palaceCeremonialBrazier": {
+          "intensity": 1.8,
+          "color": "#FF9430",
+          "bloomThresholdNits": 0.74,
+          "haloScatterPx": 9.5
+        },
+        "watchtowerSiegeFire": {
+          "intensity": 2.05,
+          "color": "#FF641F",
+          "bloomThresholdNits": 0.7,
+          "haloScatterPx": 12.0
+        },
+        "noThanGoldenVolley": {
+          "intensity": 2.25,
+          "color": "#FFD84D",
+          "bloomThresholdNits": 0.68,
+          "haloScatterPx": 12.5
+        },
+        "acesHeadroomStops": 2.1,
+        "nightVsCurrentRatio": 1.38
+      },
+      "micro_detail_wetness_v6": {
+        "hoangGiangWaterlineMossBandM": 0.68,
+        "stonePierRoughnessWetScale": 0.72,
+        "ironwoodPlankRoughnessWetScale": 0.78,
+        "rammedEarthDampDarken": 0.86,
+        "clearcoatWetness": 0.32,
+        "puddleReflectivity": 0.4,
+        "mossAlbedoSaturationBoost": 1.14
+      },
+      "fog_of_war_preset_v7": {
+        "shroudTintHex": "#6B4E52",
+        "unexploredTintHex": "#322429",
+        "visionEdgeGlowHex": "#F29C58",
+        "shroudLuminanceScale": 0.54,
+        "unexploredLuminanceScale": 0.24,
+        "shroudDesaturation": 0.58,
+        "shroudTintAndSat": [
+          0.42,
+          0.306,
+          0.322,
+          0.42
+        ]
+      },
+      "gi_sh_bounce_v7": {
+        "shL0Rgb": [
+          0.1268,
+          0.0398,
+          0.0324
+        ],
+        "shL1VerticalRgb": [
+          0.1183,
+          0.0309,
+          0.0288
+        ],
+        "shL0BounceRgbAndGain": [
+          0.1268,
+          0.0398,
+          0.0324,
+          0.34
+        ],
+        "rammedEarthBounceGain": 0.34,
+        "waterCausticBounceGain": 0.22
+      },
+      "v7_fow_and_combat_readability_audit": {
+        "activeVisionLuminance": 0.196,
+        "exploredShroudLuminance": 0.1101,
+        "unexploredVeilLuminance": 0.0412,
+        "activeToShroudRatio": 1.78,
+        "shroudToUnexploredRatio": 2.67,
+        "peakCombatFlashAcesMax": 0.9566,
+        "acesSafeCeiling": 0.985,
+        "passesV7TacticalGate": true
+      },
+      "auto_exposure_preset_v8": {
+        "minEV": -0.75,
+        "maxEV": 0.35,
+        "targetEV": -0.18,
+        "evSwingSpan": 1.1,
+        "speedUpEvPerSec": 2.8,
+        "speedDownEvPerSec": 1.4,
+        "uboVec4": [
+          -0.75,
+          0.35,
+          2.8,
+          1.4
+        ]
+      },
+      "water_silt_sss_v8": {
+        "siltTintHex": "#7D7466",
+        "sssScatterGain": 0.38,
+        "siltTintAndGain": [
+          0.49,
+          0.455,
+          0.4,
+          0.38
+        ]
+      },
+      "canopy_dapple_preset_v8": {
+        "dappleShadowStrength": 0.32,
+        "cloudShadowOpacity": 0.23,
+        "sunAngleStretch": 1.45
+      },
+      "v8_exposure_and_brdf_audit": {
+        "evSwingSpan": 1.1,
+        "maxBrdfEnergySum": 0.95,
+        "clearcoatBronzeAcesPeak": 0.9377,
+        "dappleStrength": 0.32,
+        "passes_v8_gate": true
+      },
+      "volumetric_preset_v9": {
+        "scatterDensity": 0.026,
+        "henyeyGreensteinG": 0.78,
+        "shaftIntensity": 0.76,
+        "maxScatterDistM": 112.0,
+        "shaftTintHex": "#FF9852",
+        "estimatedCostMs": 0.71
+      },
+      "csm_cascade_preset_v9": {
+        "splitsM": [
+          6.0,
+          26.0,
+          68.0,
+          145.0
+        ],
+        "lightAngularRadiusDeg": 0.95,
+        "depthBias": -0.00038,
+        "normalBiasM": 0.03,
+        "penumbraScale": 1.28,
+        "cascadeBlendFrac": 0.12,
+        "cascade0TexelWorldM": 0.075
+      },
+      "river_reflection_preset_v9": {
+        "planarWeight": 0.68,
+        "siltTurbidity": 0.46,
+        "shoreFoamThreshold": 0.32,
+        "rippleSpeed": 0.58,
+        "reflectionTintHex": "#E38B59",
+        "energyConservationSum": 0.94
+      },
+      "v9_atmosphere_csm_water_audit": {
+        "volumetricCostMs": 0.71,
+        "hgForwardScatterPeak": 2.9266,
+        "csmCascade0TexelWorldM": 0.075,
+        "waterEnergySum": 0.94,
+        "passes_v9_gate": true
+      },
+      "v10_wind_flicker_biome_preset": {
+        "foliageSssGain": 0.48,
+        "windStrength": 0.48,
+        "torchFlickerVariancePct": 10.5,
+        "contactAoStrength": 0.42,
+        "tacticalRimIntensity": 0.46
+      },
+      "v10_wind_flicker_biome_audit": {
+        "torchFlickerVariancePct": 10.5,
+        "rimContrastGain": 1.34,
+        "acesPeakMax": 0.9392,
+        "uboAligned480": true,
+        "passes_v10_gate": true
+      },
+      "v11_monsoon_ember_haze_preset": {
+        "puddleCoverage": 0.46,
+        "rippleFreqHz": 1.35,
+        "porosityDarken": 0.3,
+        "wetRoughnessFloor": 0.1,
+        "emberBounceIntensity": 1.45,
+        "bounceRadiusM": 6.2,
+        "boltTrailGlow": 1.15,
+        "activeBounceBudget": 6,
+        "valleyMistDensity": 0.028,
+        "heightFalloffM": 10.5,
+        "horizonScatterGain": 0.84,
+        "tacticalClearDistM": 35.0,
+        "bronzeSheenGain": 0.82,
+        "patinaBias": 0.25,
+        "terracottaFresnel": 0.17
+      },
+      "v11_monsoon_ember_haze_audit": {
+        "acesPeakMax": 0.9524,
+        "energyConservationSum": 0.94,
+        "tacticalContrastRatio": 5.1,
+        "uboAligned544": true,
+        "passes_v11_gate": true
+      }
+    },
+    "night_siege": {
+      "id": "night_siege",
+      "name_vi": "Đêm công thành",
+      "name_en": "Indigo Night — Siege of Co Loa",
+      "gameplay_phase": "night_combat",
+      "time_of_day_24h": "22:30",
+      "mood_summary_vi": "Màn đêm chàm sâu chuẩn Đông Sơn, ánh trăng bạc tạo viền sáng sắc nét cho chiến binh và tháp canh, nổi bật ánh đuốc cam rực và luồng tên Nỏ Thần ánh kim.",
+      "renderer": {
+        "toneMappingExposure": 1.14,
+        "clearColor": "#111A30"
+      },
+      "sky_dome": {
+        "zenithColor": "#0A1024",
+        "midSkyColor": "#162447",
+        "horizonColor": "#273C63",
+        "groundBounceColor": "#161B29",
+        "sunDiscColor": "#D6E6FF",
+        "sunDiscIntensity": 1.45,
+        "sunGlowRadiusDeg": 14.0,
+        "cloudTintColor": "#2C3F63",
+        "cloudOpacity": 0.35,
+        "starsOpacity": 0.88
+      },
+      "fog": {
+        "type": "THREE.FogExp2",
+        "color": "#192642",
+        "density": 0.0038,
+        "linearFallback": {
+          "near": 45.0,
+          "far": 215.0
+        }
+      },
+      "directional_primary": {
+        "name": "Moon_Night_SiegeKey",
+        "color": "#94B8F0",
+        "intensity": 1.15,
+        "azimuthDeg": 218.0,
+        "elevationDeg": 42.0,
+        "position": [
+          -68.629,
+          100.37,
+          -87.841
+        ],
+        "target": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "castShadow": true,
+        "shadow": {
+          "mapSize": [
+            2048,
+            2048
+          ],
+          "bias": -0.00035,
+          "normalBias": 0.035,
+          "radius": 3.5,
+          "camera": {
+            "left": -135.0,
+            "right": 135.0,
+            "top": 135.0,
+            "bottom": -135.0,
+            "near": 10.0,
+            "far": 360.0
+          }
+        },
+        "shadow_cascades": {
+          "splitsM": [
+            28.0,
+            88.0,
+            200.0
+          ],
+          "mapSizePerCascade": 2048,
+          "softnessRadius": 3.5,
+          "normalBias": 0.035
+        }
+      },
+      "directional_rim_fill": {
+        "name": "BattleFire_Warm_RimFill",
+        "color": "#FF8C40",
+        "intensity": 0.42,
+        "azimuthDeg": 38.0,
+        "elevationDeg": 18.0,
+        "position": [
+          70.263,
+          37.082,
+          89.933
+        ],
+        "castShadow": false
+      },
+      "hemisphere_light": {
+        "skyColor": "#334D80",
+        "groundColor": "#261E1C",
+        "intensity": 0.56
+      },
+      "ambient_light": {
+        "color": "#263659",
+        "intensity": 0.26
+      },
+      "ibl_environment": {
+        "envMapIntensity": 0.52,
+        "bronzeSpecularBoost": 1.45,
+        "shadowLiftColor": "#1A2540",
+        "sh_irradiance_rgb": {
+          "zenithLinearRGB": [
+            0.025,
+            0.045,
+            0.12
+          ],
+          "equatorLinearRGB": [
+            0.08,
+            0.14,
+            0.28
+          ],
+          "nadirLinearRGB": [
+            0.05,
+            0.04,
+            0.06
+          ]
+        }
+      },
+      "water_hoang_giang": {
+        "shallowColor": "#254A5C",
+        "deepColor": "#102333",
+        "specularColor": "#A8CCFF",
+        "sunReflectionIntensity": 0.85,
+        "fresnelPower": 4.2,
+        "foamTint": "#6B88A8",
+        "waveAmplitudeM": 0.1
+      },
+      "point_lights_dynamic": {
+        "village_torches": {
+          "enabled": true,
+          "color": "#FF8E2B",
+          "intensity": 6.8,
+          "distance": 22.0,
+          "decay": 1.85,
+          "flickerAmplitude": 0.22,
+          "flickerSpeedHz": 6.4
+        },
+        "watchtower_braziers": {
+          "enabled": true,
+          "color": "#FF761A",
+          "intensity": 9.5,
+          "distance": 32.0,
+          "decay": 1.8,
+          "flickerAmplitude": 0.25,
+          "flickerSpeedHz": 5.2
+        },
+        "bronze_foundry_furnace": {
+          "enabled": true,
+          "color": "#FF550D",
+          "intensity": 5.5,
+          "distance": 22.0,
+          "decay": 1.9
+        },
+        "magic_crossbow_l3_glow": {
+          "enabled": true,
+          "color": "#FFD452",
+          "intensity": 4.6,
+          "distance": 18.0,
+          "decay": 1.85
+        },
+        "palace_ceremonial_lanterns": {
+          "enabled": true,
+          "color": "#FFA630",
+          "intensity": 6.4,
+          "distance": 22.0,
+          "decay": 1.85,
+          "flickerAmplitude": 0.18,
+          "flickerSpeedHz": 5.0
+        },
+        "enemy_qin_siege_torches": {
+          "enabled": true,
+          "color": "#FF3D1F",
+          "intensity": 7.2,
+          "distance": 24.0,
+          "decay": 1.85,
+          "flickerAmplitude": 0.24,
+          "flickerSpeedHz": 6.8
+        }
+      },
+      "emissive_multipliers": {
+        "torchFlame": 2.4,
+        "brazierCoal": 2.65,
+        "foundryMoltenBronze": 2.2,
+        "magicCrossbowArrowTrail": 2.8,
+        "bronzeDrumRune": 2.1,
+        "enemyQinTorch": 2.35,
+        "harborNavigationLantern": 2.85
+      },
+      "post_processing": {
+        "bloom": {
+          "enabled": true,
+          "threshold": 0.62,
+          "strength": 0.78,
+          "radius": 0.7
+        },
+        "vignette": {
+          "intensity": 0.34,
+          "color": "#070B17"
+        },
+        "colorGrading": {
+          "saturation": 1.05,
+          "contrast": 1.12,
+          "temperatureShiftK": -480,
+          "shadowTint": "#152242",
+          "highlightTint": "#FFC98A"
+        }
+      },
+      "audio_sync_hint": "night_battle_bronze_drums_and_crossbow_volleys",
+      "sky_scattering": {
+        "turbidity": 1.8,
+        "rayleigh": 0.65,
+        "mieCoefficient": 0.0055,
+        "mieDirectionalG": 0.78,
+        "sunAngularRadiusDeg": 1.1
+      },
+      "aerial_perspective_height_fog": {
+        "enabled": true,
+        "color": "#192A4C",
+        "baseHeightM": 0.8,
+        "falloffRate": 0.08,
+        "density": 0.0052,
+        "riverMoatMistBoost": 1.55
+      },
+      "rts_readability_metrics": {
+        "minUnitSilhouetteContrastRatio": 4.8,
+        "bronzeRimHighlightLux": 4.5,
+        "shadowLuminanceFloor": 0.075,
+        "allyVsEnemyColorSeparationDeltaE": 41.0
+      },
+      "volumetric_god_rays": {
+        "enabled": true,
+        "color": "#7EA6E6",
+        "density": 0.36,
+        "weight": 0.28,
+        "decay": 0.93,
+        "exposure": 0.3,
+        "numSamples": 40,
+        "intensity": 0.44,
+        "shaftAngleDeg": 42.0,
+        "maxDistanceM": 160.0
+      },
+      "cloud_shadow_gobo": {
+        "enabled": true,
+        "texturePattern": "procedural_night_drift_512",
+        "worldScaleM": 180.0,
+        "opacity": 0.14,
+        "windDirectionXZ": [
+          -0.6,
+          -0.8
+        ],
+        "speedMps": 3.1,
+        "softness": 0.8,
+        "tintColor": "#0E172E"
+      },
+      "pmrem_ibl_calibration": {
+        "diffuseIntensity": 0.54,
+        "specularIntensity": 0.86,
+        "bronzeRimGain": 1.48,
+        "waterReflectionGain": 0.95,
+        "groundBounceTint": "#262124"
+      },
+      "aces_luminance_audit": {
+        "rammedEarthAcesLum": 0.1871,
+        "aulacLacquerAcesLum": 0.0862,
+        "dongSonBronzeAcesLum": 0.2119,
+        "qinIronAcesLum": 0.0059,
+        "aulacVsEarthContrast": 1.74,
+        "qinVsEarthContrast": 4.24,
+        "bronzeVsQinContrast": 4.68,
+        "aulacVsQinAcesDeltaE": 67.33,
+        "passesRtsReadabilityGate": true
+      },
+      "foliage_subsurface_scattering": {
+        "enabled": true,
+        "translucencyColor": "#355C6E",
+        "riceGlowTint": "#5E6E78",
+        "backscatterPower": 2.8,
+        "thicknessFactor": 0.32,
+        "windSwayAmplitudeM": 0.22,
+        "windFrequencyHz": 1.05,
+        "specularSheen": 0.18
+      },
+      "water_caustics_ssr": {
+        "enabled": true,
+        "causticIntensity": 0.34,
+        "causticScaleM": 5.2,
+        "causticSpeedMps": 0.68,
+        "causticTint": "#8AB8FF",
+        "ssrMaxDistanceM": 60.0,
+        "ssrRoughnessCutoff": 0.26,
+        "shorelineFoamWidthM": 0.9,
+        "subsurfaceWaterTint": "#1B3B52"
+      },
+      "rts_tactical_rim_boost": {
+        "enabled": true,
+        "allyRimColor": "#FFD970",
+        "allyRimIntensity": 0.68,
+        "enemyRimColor": "#FF4D38",
+        "enemyRimIntensity": 0.62,
+        "fresnelExponent": 2.2,
+        "selectionRingEmissiveGain": 1.55,
+        "minimapBrightnessScale": 1.18
+      },
+      "lut_color_grading_v4": {
+        "lutPresetId": "dongson_night_indigo_siege_32",
+        "lutSize": 32,
+        "liftRGB": [
+          0.006,
+          0.01,
+          0.024
+        ],
+        "gammaRGB": [
+          0.97,
+          1.0,
+          1.06
+        ],
+        "gainRGB": [
+          1.06,
+          1.01,
+          1.04
+        ],
+        "filmicToeStrength": 0.25,
+        "filmicShoulderStrength": 0.28,
+        "vibrance": 1.08
+      },
+      "v4_tone_curve_audit": {
+        "stopsLuminance": {
+          "in_0.05": 0.0655,
+          "in_0.18": 0.3241,
+          "in_0.50": 0.6823,
+          "in_1.00": 0.859,
+          "in_2.50": 0.9779
+        },
+        "highlightHeadroomPreserved": true,
+        "shadowDetailPreserved": true,
+        "passesV4PbrGate": true
+      },
+      "ssao_contact_grounding_v5": {
+        "gtaoIntensity": 0.54,
+        "gtaoRadiusM": 1.5,
+        "contactShadowStrength": 0.52,
+        "occlusionTint": "#182030",
+        "normalBias": 0.028,
+        "nightSiegeTorchReadabilityFill": {
+          "enabled": true,
+          "torchBounceColor": "#FF9B3D",
+          "torchBounceIntensity": 0.85,
+          "tacticalRimWarmBoost": 0.32,
+          "purpose": "Guarantees Au Lac vs Qin colorblind-safe ΔE >= 25.0 under moonlight without washing out night atmosphere."
+        }
+      },
+      "weather_response_v5": {
+        "clear_delta": {
+          "effectiveFogDensity": 0.0038,
+          "effectiveSunIntensity": 1.15,
+          "effectiveRammedEarthRoughness": 0.84,
+          "effectiveMoatSpecularBoost": 1.052
+        },
+        "misty_river_dawn": {
+          "effectiveFogDensity": 0.00589,
+          "effectiveSunIntensity": 0.966,
+          "effectiveRammedEarthRoughness": 0.739,
+          "effectiveMoatSpecularBoost": 1.156
+        },
+        "pre_storm_squall": {
+          "effectiveFogDensity": 0.00654,
+          "effectiveSunIntensity": 0.713,
+          "effectiveRammedEarthRoughness": 0.538,
+          "effectiveMoatSpecularBoost": 1.442
+        },
+        "siege_smoke_ash": {
+          "effectiveFogDensity": 0.00703,
+          "effectiveSunIntensity": 0.805,
+          "effectiveRammedEarthRoughness": 0.806,
+          "effectiveMoatSpecularBoost": 1.078
+        }
+      },
+      "v5_accessibility_and_weather_audit": {
+        "aulacLacquerVsQinDeltaE_Normal": 38.02,
+        "aulacLacquerVsQinDeltaE_Deuteranopia": 29.79,
+        "aulacLacquerVsQinDeltaE_Tritanopia": 44.75,
+        "aulacGoldTrimVsQinDeltaE_Deuteranopia": 52.84,
+        "wcagGoldTrimVsQinContrast": 3.56,
+        "wcagEarthVsQinContrast": 2.29,
+        "minRequiredDeltaE": 25.0,
+        "passesColorblindRtsGate": true
+      },
+      "emissive_beacon_response_v6": {
+        "harborNavigationLantern": {
+          "intensity": 2.85,
+          "color": "#FFB342",
+          "bloomThresholdNits": 0.58,
+          "haloScatterPx": 15.0
+        },
+        "bronzeDrumAltarFlame": {
+          "intensity": 3.05,
+          "color": "#FF8C2B",
+          "bloomThresholdNits": 0.56,
+          "haloScatterPx": 16.5
+        },
+        "palaceCeremonialBrazier": {
+          "intensity": 2.6,
+          "color": "#FF9D38",
+          "bloomThresholdNits": 0.6,
+          "haloScatterPx": 14.0
+        },
+        "watchtowerSiegeFire": {
+          "intensity": 3.2,
+          "color": "#FF5B1A",
+          "bloomThresholdNits": 0.55,
+          "haloScatterPx": 18.0
+        },
+        "noThanGoldenVolley": {
+          "intensity": 3.45,
+          "color": "#FFE46B",
+          "bloomThresholdNits": 0.54,
+          "haloScatterPx": 17.5
+        },
+        "acesHeadroomStops": 1.85,
+        "nightVsCurrentRatio": 1.0
+      },
+      "micro_detail_wetness_v6": {
+        "hoangGiangWaterlineMossBandM": 0.72,
+        "stonePierRoughnessWetScale": 0.66,
+        "ironwoodPlankRoughnessWetScale": 0.74,
+        "rammedEarthDampDarken": 0.82,
+        "clearcoatWetness": 0.38,
+        "puddleReflectivity": 0.48,
+        "mossAlbedoSaturationBoost": 1.16
+      },
+      "fog_of_war_preset_v7": {
+        "shroudTintHex": "#263348",
+        "unexploredTintHex": "#121824",
+        "visionEdgeGlowHex": "#7FA9DE",
+        "shroudLuminanceScale": 0.54,
+        "unexploredLuminanceScale": 0.24,
+        "shroudDesaturation": 0.58,
+        "shroudTintAndSat": [
+          0.149,
+          0.2,
+          0.282,
+          0.42
+        ]
+      },
+      "gi_sh_bounce_v7": {
+        "shL0Rgb": [
+          0.0072,
+          0.0125,
+          0.0333
+        ],
+        "shL1VerticalRgb": [
+          0.0025,
+          0.011,
+          0.0366
+        ],
+        "shL0BounceRgbAndGain": [
+          0.0072,
+          0.0125,
+          0.0333,
+          0.34
+        ],
+        "rammedEarthBounceGain": 0.34,
+        "waterCausticBounceGain": 0.22
+      },
+      "v7_fow_and_combat_readability_audit": {
+        "activeVisionLuminance": 0.0687,
+        "exploredShroudLuminance": 0.0262,
+        "unexploredVeilLuminance": 0.0074,
+        "activeToShroudRatio": 2.62,
+        "shroudToUnexploredRatio": 3.54,
+        "peakCombatFlashAcesMax": 0.9402,
+        "acesSafeCeiling": 0.985,
+        "passesV7TacticalGate": true
+      },
+      "auto_exposure_preset_v8": {
+        "minEV": -1.05,
+        "maxEV": 0.15,
+        "targetEV": -0.45,
+        "evSwingSpan": 1.2,
+        "speedUpEvPerSec": 2.8,
+        "speedDownEvPerSec": 1.4,
+        "uboVec4": [
+          -1.05,
+          0.15,
+          2.8,
+          1.4
+        ]
+      },
+      "water_silt_sss_v8": {
+        "siltTintHex": "#335463",
+        "sssScatterGain": 0.26,
+        "siltTintAndGain": [
+          0.2,
+          0.329,
+          0.388,
+          0.26
+        ]
+      },
+      "canopy_dapple_preset_v8": {
+        "dappleShadowStrength": 0.18,
+        "cloudShadowOpacity": 0.13,
+        "sunAngleStretch": 1.05
+      },
+      "v8_exposure_and_brdf_audit": {
+        "evSwingSpan": 1.2,
+        "maxBrdfEnergySum": 0.95,
+        "clearcoatBronzeAcesPeak": 0.696,
+        "dappleStrength": 0.18,
+        "passes_v8_gate": true
+      },
+      "volumetric_preset_v9": {
+        "scatterDensity": 0.031,
+        "henyeyGreensteinG": 0.62,
+        "shaftIntensity": 0.58,
+        "maxScatterDistM": 96.0,
+        "shaftTintHex": "#6B8FC7",
+        "siegeSmokeBoost": 1.35,
+        "estimatedCostMs": 0.76
+      },
+      "csm_cascade_preset_v9": {
+        "splitsM": [
+          6.0,
+          24.0,
+          62.0,
+          130.0
+        ],
+        "lightAngularRadiusDeg": 1.15,
+        "depthBias": -0.0004,
+        "normalBiasM": 0.032,
+        "penumbraScale": 1.42,
+        "cascadeBlendFrac": 0.14,
+        "cascade0TexelWorldM": 0.07
+      },
+      "river_reflection_preset_v9": {
+        "planarWeight": 0.74,
+        "siltTurbidity": 0.36,
+        "shoreFoamThreshold": 0.28,
+        "rippleSpeed": 0.46,
+        "reflectionTintHex": "#425E8A",
+        "brazierEmissiveMirrorGain": 1.45,
+        "energyConservationSum": 0.92
+      },
+      "v9_atmosphere_csm_water_audit": {
+        "volumetricCostMs": 0.76,
+        "hgForwardScatterPeak": 0.8928,
+        "csmCascade0TexelWorldM": 0.07,
+        "waterEnergySum": 0.92,
+        "passes_v9_gate": true
+      },
+      "v10_wind_flicker_biome_preset": {
+        "foliageSssGain": 0.28,
+        "windStrength": 0.54,
+        "torchFlickerVariancePct": 12.8,
+        "contactAoStrength": 0.46,
+        "tacticalRimIntensity": 0.58
+      },
+      "v10_wind_flicker_biome_audit": {
+        "torchFlickerVariancePct": 12.8,
+        "rimContrastGain": 1.44,
+        "acesPeakMax": 0.909,
+        "uboAligned480": true,
+        "passes_v10_gate": true
+      },
+      "v11_monsoon_ember_haze_preset": {
+        "puddleCoverage": 0.68,
+        "rippleFreqHz": 2.4,
+        "porosityDarken": 0.39,
+        "wetRoughnessFloor": 0.08,
+        "emberBounceIntensity": 2.45,
+        "bounceRadiusM": 7.5,
+        "boltTrailGlow": 1.85,
+        "activeBounceBudget": 8,
+        "valleyMistDensity": 0.032,
+        "heightFalloffM": 9.8,
+        "horizonScatterGain": 0.62,
+        "tacticalClearDistM": 34.0,
+        "bronzeSheenGain": 0.74,
+        "patinaBias": 0.26,
+        "terracottaFresnel": 0.15
+      },
+      "v11_monsoon_ember_haze_audit": {
+        "acesPeakMax": 0.9342,
+        "energyConservationSum": 0.95,
+        "tacticalContrastRatio": 4.8,
+        "uboAligned544": true,
+        "passes_v11_gate": true
+      }
+    }
+  },
+  "refinement_job_id": "REFINE_PG28_v11",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "coloa_zonal_overrides": {
+    "description_vi": "Tinh chỉnh vi mô phơi sáng, sương mù độ cao và mật độ đuốc theo 3 vòng thành ốc Cổ Loa & hào sông Hoàng Giang (bản đồ 240x240m).",
+    "center_world_xz": [
+      0.0,
+      0.0
+    ],
+    "zones": {
+      "noi_thanh_inner_citadel": {
+        "label_vi": "Nội Thành (Điện An Dương Vương & Đền Nỏ Thần)",
+        "radiusRangeM": [
+          0.0,
+          42.0
+        ],
+        "exposureOffset": 0.04,
+        "fogDensityMultiplier": 0.78,
+        "fogHeightBoostM": -0.4,
+        "torchPoolPriority": 1,
+        "bronzeSpecularGain": 1.12,
+        "ambientOcclusionBias": 0.92
+      },
+      "trung_thanh_middle_ring": {
+        "label_vi": "Trung Thành (Doanh trại Lạc Việt & Lò đúc đồng)",
+        "radiusRangeM": [
+          42.0,
+          82.0
+        ],
+        "exposureOffset": 0.0,
+        "fogDensityMultiplier": 1.0,
+        "fogHeightBoostM": 0.0,
+        "torchPoolPriority": 2,
+        "bronzeSpecularGain": 1.0,
+        "ambientOcclusionBias": 1.0
+      },
+      "ngoai_thanh_outer_rampart": {
+        "label_vi": "Ngoại Thành (Lũy đất đầm, Vọng lâu & Lũy tre)",
+        "radiusRangeM": [
+          82.0,
+          114.0
+        ],
+        "exposureOffset": -0.02,
+        "fogDensityMultiplier": 1.18,
+        "fogHeightBoostM": 0.6,
+        "torchPoolPriority": 2,
+        "bronzeSpecularGain": 0.96,
+        "ambientOcclusionBias": 1.06
+      },
+      "hao_hoang_giang_moat": {
+        "label_vi": "Hào Sông Hoàng Giang & Cửa Ngõ Công Thành",
+        "radiusRangeM": [
+          114.0,
+          169.7
+        ],
+        "exposureOffset": -0.03,
+        "fogDensityMultiplier": 1.42,
+        "fogHeightBoostM": 1.35,
+        "torchPoolPriority": 3,
+        "waterCausticBoost": 1.25,
+        "ambientOcclusionBias": 1.08
+      }
+    }
+  },
+  "light_pooling_budget": {
+    "targetFps": 60,
+    "maxSimultaneousPointLights": 12,
+    "maxShadowCastingDirectionalLights": 1,
+    "cullDistanceM": 95.0,
+    "fadeStartDistanceM": 70.0,
+    "flickerModel": "dual_sine_harmonic_organic",
+    "flickerFormula": "I(t) = I0 * (1.0 + A * (0.65 * sin(2*pi*f*t + phi) + 0.35 * sin(3.7*pi*f*t + 1.9*phi)))",
+    "categoryBudgets": {
+      "watchtower_braziers": {
+        "maxActive": 4,
+        "priority": 1,
+        "castShadow": false
+      },
+      "palace_ceremonial_lanterns": {
+        "maxActive": 2,
+        "priority": 1,
+        "castShadow": false
+      },
+      "magic_crossbow_l3_glow": {
+        "maxActive": 1,
+        "priority": 1,
+        "castShadow": false
+      },
+      "bronze_foundry_furnace": {
+        "maxActive": 1,
+        "priority": 2,
+        "castShadow": false
+      },
+      "village_torches": {
+        "maxActive": 2,
+        "priority": 3,
+        "castShadow": false
+      },
+      "enemy_qin_siege_torches": {
+        "maxActive": 2,
+        "priority": 2,
+        "castShadow": false
+      }
+    }
+  },
+  "siege_event_modulators": {
+    "no_than_golden_volley": {
+      "label_vi": "Loạt bắn Nỏ Thần Kim Quy",
+      "blendInSeconds": 0.18,
+      "holdSeconds": 1.15,
+      "blendOutSeconds": 0.85,
+      "exposureDelta": 0.14,
+      "bloomStrengthDelta": 0.32,
+      "bloomThresholdDelta": -0.1,
+      "tintColor": "#FFE078",
+      "pointLightFlashIntensity": 6.5,
+      "fogDensityMultiplier": 0.92,
+      "audioSyncCue": "sfx_no_than_golden_volley"
+    },
+    "dong_son_bronze_drum_pulse": {
+      "label_vi": "Sóng âm Trống Đồng thúc quân",
+      "blendInSeconds": 0.25,
+      "holdSeconds": 0.9,
+      "blendOutSeconds": 1.2,
+      "exposureDelta": 0.08,
+      "bloomStrengthDelta": 0.2,
+      "bloomThresholdDelta": -0.06,
+      "tintColor": "#D9A738",
+      "pointLightFlashIntensity": 3.8,
+      "fogDensityMultiplier": 0.96,
+      "audioSyncCue": "sfx_bronze_drum_war_pulse"
+    },
+    "qin_fire_arrow_barrage": {
+      "label_vi": "Mưa hỏa tiễn quân Tần",
+      "blendInSeconds": 0.4,
+      "holdSeconds": 2.4,
+      "blendOutSeconds": 1.6,
+      "exposureDelta": -0.04,
+      "bloomStrengthDelta": 0.28,
+      "bloomThresholdDelta": -0.08,
+      "tintColor": "#FF5628",
+      "pointLightFlashIntensity": 5.2,
+      "fogDensityMultiplier": 1.18,
+      "audioSyncCue": "sfx_qin_fire_arrows_impact"
+    },
+    "hong_ha_monsoon_mist": {
+      "label_vi": "Sương mù sông Hồng tràn hào",
+      "blendInSeconds": 4.0,
+      "holdSeconds": 18.0,
+      "blendOutSeconds": 5.0,
+      "exposureDelta": -0.06,
+      "bloomStrengthDelta": -0.08,
+      "bloomThresholdDelta": 0.05,
+      "tintColor": "#98B8C4",
+      "pointLightFlashIntensity": 0.0,
+      "fogDensityMultiplier": 1.55,
+      "audioSyncCue": "amb_hong_ha_mist_wind"
+    }
+  },
+  "gpu_quality_tiers": {
+    "low_mobile_webgl2": {
+      "label_vi": "Thấp (Mobile / GPU tích hợp)",
+      "targetFps": 60,
+      "dprScale": 0.75,
+      "csmCascades": 1,
+      "shadowMapSize": 1024,
+      "pmremResolution": 128,
+      "maxPointLights": 4,
+      "volumetricGodRays": false,
+      "cloudShadowGobo": false,
+      "waterCaustics": false,
+      "waterSSR": false,
+      "lut3DEnabled": false
+    },
+    "medium_balanced": {
+      "label_vi": "Trung bình (Cân bằng RTS)",
+      "targetFps": 60,
+      "dprScale": 1.0,
+      "csmCascades": 2,
+      "shadowMapSize": 2048,
+      "pmremResolution": 256,
+      "maxPointLights": 8,
+      "volumetricGodRays": true,
+      "godRaySamples": 24,
+      "cloudShadowGobo": true,
+      "waterCaustics": true,
+      "waterSSR": false,
+      "lut3DEnabled": true
+    },
+    "high_desktop_pbr": {
+      "label_vi": "Cao (Chuẩn Stylized PBR Desktop)",
+      "targetFps": 60,
+      "dprScale": 1.5,
+      "csmCascades": 3,
+      "shadowMapSize": 2048,
+      "pmremResolution": 256,
+      "maxPointLights": 12,
+      "volumetricGodRays": true,
+      "godRaySamples": 48,
+      "cloudShadowGobo": true,
+      "waterCaustics": true,
+      "waterSSR": true,
+      "lut3DEnabled": true
+    },
+    "ultra_webgpu_cinematic": {
+      "label_vi": "Cực đại (WebGPU Điện ảnh 4K)",
+      "targetFps": 60,
+      "dprScale": 2.0,
+      "csmCascades": 4,
+      "shadowMapSize": 4096,
+      "pmremResolution": 512,
+      "maxPointLights": 16,
+      "volumetricGodRays": true,
+      "godRaySamples": 64,
+      "cloudShadowGobo": true,
+      "waterCaustics": true,
+      "waterSSR": true,
+      "lut3DEnabled": true
+    }
+  },
+  "continuous_tod_keyframes": [
+    {
+      "hour24": 5.5,
+      "time_label": "05:30",
+      "anchorPreset": "dawn_build",
+      "horizonHex": "#D99E78",
+      "exposure": 1.05,
+      "godRayWeight": 0.48
+    },
+    {
+      "hour24": 6.25,
+      "time_label": "06:15",
+      "anchorPreset": "dawn_build",
+      "horizonHex": "#F4C58D",
+      "exposure": 1.08,
+      "godRayWeight": 0.68
+    },
+    {
+      "hour24": 9.5,
+      "time_label": "09:30",
+      "anchorPreset": "noon_sun",
+      "horizonHex": "#D6E3DC",
+      "exposure": 1.04,
+      "godRayWeight": 0.42
+    },
+    {
+      "hour24": 12.5,
+      "time_label": "12:30",
+      "anchorPreset": "noon_sun",
+      "horizonHex": "#C6E3F2",
+      "exposure": 1.02,
+      "godRayWeight": 0.28
+    },
+    {
+      "hour24": 15.75,
+      "time_label": "15:45",
+      "anchorPreset": "dusk_alert",
+      "horizonHex": "#E3B888",
+      "exposure": 1.03,
+      "godRayWeight": 0.54
+    },
+    {
+      "hour24": 17.75,
+      "time_label": "17:45",
+      "anchorPreset": "dusk_alert",
+      "horizonHex": "#E87F43",
+      "exposure": 1.04,
+      "godRayWeight": 0.78
+    },
+    {
+      "hour24": 19.5,
+      "time_label": "19:30",
+      "anchorPreset": "night_siege",
+      "horizonHex": "#4D456B",
+      "exposure": 1.1,
+      "godRayWeight": 0.36
+    },
+    {
+      "hour24": 22.5,
+      "time_label": "22:30",
+      "anchorPreset": "night_siege",
+      "horizonHex": "#273C63",
+      "exposure": 1.14,
+      "godRayWeight": 0.44
+    }
+  ],
+  "supersedes_version": "10.0.0",
+  "weather_state_matrix_v5": {
+    "schema_version": "5.0.0",
+    "blend_duration_sec": 6.5,
+    "easing": "cubicInOut",
+    "states": {
+      "clear_delta": {
+        "name_vi": "Nắng Hanh Đồng Bằng Sông Hồng",
+        "name_en": "Clear Red River Delta",
+        "fogDensityMultiplier": 1.0,
+        "sunIntensityMultiplier": 1.0,
+        "hemisphereIntensityMultiplier": 1.0,
+        "wetnessRoughnessScale": 1.0,
+        "puddleReflectivity": 0.08,
+        "cloudOpacityDelta": 0.0,
+        "windVectorMps": [
+          2.4,
+          0.0,
+          1.1
+        ],
+        "particleLighting": {
+          "type": "pollen_dust_motes",
+          "emissiveBoost": 0.25,
+          "scatterColor": "#FFF0CE",
+          "densityPer100m2": 18
+        }
+      },
+      "misty_river_dawn": {
+        "name_vi": "Sương Mù Hào Hoàng Giang",
+        "name_en": "Misty Hoang Giang Riverbank",
+        "fogDensityMultiplier": 1.55,
+        "sunIntensityMultiplier": 0.84,
+        "hemisphereIntensityMultiplier": 1.12,
+        "wetnessRoughnessScale": 0.88,
+        "puddleReflectivity": 0.24,
+        "cloudOpacityDelta": 0.14,
+        "windVectorMps": [
+          1.2,
+          0.0,
+          0.8
+        ],
+        "particleLighting": {
+          "type": "low_ground_mist_wisps",
+          "emissiveBoost": 0.18,
+          "scatterColor": "#DCE8EC",
+          "densityPer100m2": 42
+        }
+      },
+      "pre_storm_squall": {
+        "name_vi": "Mây Dông Sắp Mưa Nhiệt Đới",
+        "name_en": "Pre-Storm Tropical Squall",
+        "fogDensityMultiplier": 1.72,
+        "sunIntensityMultiplier": 0.62,
+        "hemisphereIntensityMultiplier": 1.24,
+        "wetnessRoughnessScale": 0.64,
+        "puddleReflectivity": 0.68,
+        "cloudOpacityDelta": 0.32,
+        "windVectorMps": [
+          7.8,
+          -0.4,
+          4.2
+        ],
+        "particleLighting": {
+          "type": "angled_rain_streaks",
+          "emissiveBoost": 0.35,
+          "scatterColor": "#B9D0DE",
+          "densityPer100m2": 140
+        }
+      },
+      "siege_smoke_ash": {
+        "name_vi": "Khói Lửa Công Thành Cổ Loa",
+        "name_en": "Co Loa Siege Smoke & Ash",
+        "fogDensityMultiplier": 1.85,
+        "sunIntensityMultiplier": 0.7,
+        "hemisphereIntensityMultiplier": 0.92,
+        "wetnessRoughnessScale": 0.96,
+        "puddleReflectivity": 0.12,
+        "cloudOpacityDelta": 0.28,
+        "windVectorMps": [
+          5.1,
+          0.6,
+          -2.9
+        ],
+        "particleLighting": {
+          "type": "glowing_embers_and_ash",
+          "emissiveBoost": 1.65,
+          "scatterColor": "#FF8B3D",
+          "densityPer100m2": 95
+        }
+      }
+    }
+  },
+  "ssao_contact_shadows_v5": {
+    "algorithm": "GTAO_GroundTruthAmbientOcclusion_Plus_ScreenSpaceContactShadows",
+    "purpose": "Ground units, bamboo palisades, and rammed-earth ramparts firmly onto Co Loa terrain without muddy dark halos (Age of Empires IV / Manor Lords readability).",
+    "tier_profiles": {
+      "ultra": {
+        "gtaoSamples": 16,
+        "gtaoRadiusM": 1.45,
+        "contactShadowSteps": 8,
+        "contactShadowRayLengthM": 0.85,
+        "halfResBilateral": false,
+        "estimatedGpuCostMs": 0.85
+      },
+      "high": {
+        "gtaoSamples": 12,
+        "gtaoRadiusM": 1.35,
+        "contactShadowSteps": 6,
+        "contactShadowRayLengthM": 0.72,
+        "halfResBilateral": true,
+        "estimatedGpuCostMs": 0.55
+      },
+      "medium": {
+        "gtaoSamples": 8,
+        "gtaoRadiusM": 1.15,
+        "contactShadowSteps": 4,
+        "contactShadowRayLengthM": 0.55,
+        "halfResBilateral": true,
+        "estimatedGpuCostMs": 0.34
+      },
+      "low": {
+        "gtaoSamples": 0,
+        "gtaoRadiusM": 0.0,
+        "contactShadowSteps": 0,
+        "contactShadowRayLengthM": 0.0,
+        "halfResBilateral": true,
+        "fallbackBlobShadowOpacity": 0.42,
+        "estimatedGpuCostMs": 0.08
+      }
+    }
+  },
+  "threejs_uniform_bindings_v5": {
+    "target_engine": "Three.js r160+ (WebGL2 UBO / WebGPU WGSL std140 aligned)",
+    "ubo_block_name": "AuLacAtmosphereUBO_v5",
+    "total_uniforms": 12,
+    "total_ubo_bytes": 208,
+    "std140_aligned": true,
+    "bindings": [
+      {
+        "name": "uSunDirection",
+        "glslType": "vec3",
+        "bytes": 16,
+        "cadence": "perFrame",
+        "sourcePath": "presets.<id>.directional_primary.position"
+      },
+      {
+        "name": "uSunColorIntensity",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "onPresetChange",
+        "sourcePath": "presets.<id>.directional_primary.{color,intensity}"
+      },
+      {
+        "name": "uHemiSkyGround",
+        "glslType": "mat2x4",
+        "bytes": 32,
+        "cadence": "onPresetChange",
+        "sourcePath": "presets.<id>.hemisphere_light"
+      },
+      {
+        "name": "uFogHeightParams",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "onWeatherChange",
+        "sourcePath": "presets.<id>.aerial_perspective_height_fog"
+      },
+      {
+        "name": "uWeatherWetnessParams",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "onWeatherChange",
+        "sourcePath": "weather_state_matrix_v5.states.<w>"
+      },
+      {
+        "name": "uWindVectorAndTime",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "perFrame",
+        "sourcePath": "weather_state_matrix_v5.states.<w>.windVectorMps"
+      },
+      {
+        "name": "uFoliageSSSParams",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "onPresetChange",
+        "sourcePath": "presets.<id>.foliage_subsurface_scattering"
+      },
+      {
+        "name": "uWaterCausticsSSR",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "perFrame",
+        "sourcePath": "presets.<id>.water_caustics_ssr"
+      },
+      {
+        "name": "uTacticalRimBoost",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "onPresetChange",
+        "sourcePath": "presets.<id>.rts_tactical_rim_boost"
+      },
+      {
+        "name": "uGtaoContactParams",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "onPresetChange",
+        "sourcePath": "presets.<id>.ssao_contact_grounding_v5"
+      },
+      {
+        "name": "uLut3DWeightAndExposure",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "onPresetChange",
+        "sourcePath": "presets.<id>.lut_color_grading_v4"
+      },
+      {
+        "name": "uTorchFlickerPhase",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "perFrame",
+        "sourcePath": "light_pooling_budget.flicker_curve"
+      }
+    ]
+  },
+  "camera_altitude_lod_lighting_v6": {
+    "description_vi": "Điều chỉnh ánh sáng, đổ bóng, sương mù và viền chiến thuật thích ứng theo độ cao camera RTS (18m cận chiến -> 42m tiêu chuẩn -> 85m toàn cảnh thành Cổ Loa).",
+    "tiers": {
+      "tactical_closeup_18m": {
+        "cameraHeightM": 18.0,
+        "shadowNormalBias": 0.018,
+        "fogStartMultiplier": 1.15,
+        "rimLightBoost": 1.0,
+        "normalDetailScale": 1.18,
+        "aoRadiusM": 0.85
+      },
+      "standard_rts_42m": {
+        "cameraHeightM": 42.0,
+        "shadowNormalBias": 0.028,
+        "fogStartMultiplier": 1.0,
+        "rimLightBoost": 1.18,
+        "normalDetailScale": 1.0,
+        "aoRadiusM": 1.35
+      },
+      "strategic_overview_85m": {
+        "cameraHeightM": 85.0,
+        "shadowNormalBias": 0.045,
+        "fogStartMultiplier": 0.86,
+        "rimLightBoost": 1.38,
+        "normalDetailScale": 0.82,
+        "aoRadiusM": 2.1
+      }
+    }
+  },
+  "weather_wetness_shader_curves_v6": {
+    "clear_breeze": {
+      "label_vi": "Gió nhẹ trời quang",
+      "roughnessScale": 0.96,
+      "clearcoat": 0.08,
+      "puddleCoverage": 0.05,
+      "mossBoost": 1.02,
+      "fogDensityScale": 1.0
+    },
+    "monsoon_drizzle": {
+      "label_vi": "Mưa phùn sông Hồng",
+      "roughnessScale": 0.62,
+      "clearcoat": 0.48,
+      "puddleCoverage": 0.42,
+      "mossBoost": 1.22,
+      "fogDensityScale": 1.45
+    },
+    "river_mist": {
+      "label_vi": "Sương mù Hoàng Giang",
+      "roughnessScale": 0.76,
+      "clearcoat": 0.26,
+      "puddleCoverage": 0.18,
+      "mossBoost": 1.14,
+      "fogDensityScale": 1.85
+    },
+    "siege_ash_squall": {
+      "label_vi": "Bão bụi & tàn lửa công thành",
+      "roughnessScale": 0.88,
+      "clearcoat": 0.12,
+      "puddleCoverage": 0.08,
+      "mossBoost": 0.92,
+      "fogDensityScale": 1.65
+    }
+  },
+  "colorblind_and_hdr_telemetry_v6": {
+    "normalVision": {
+      "aulacGoldVsQinIronContrastRatio": 5.99,
+      "aulacRedVsQinIronContrastRatio": 2.14,
+      "qinIronVsRammedEarthContrastRatio": 4.59,
+      "aulacGoldVsHoangGiangContrastRatio": 2.19
+    },
+    "cvdSimulations": {
+      "protanopia": {
+        "aulacGoldVsQinIronContrastRatio": 5.42,
+        "aulacGoldVsQinIronDeltaE": 42.86,
+        "aulacGoldVsHoangGiangContrastRatio": 1.86,
+        "qinIronVsRammedEarthContrastRatio": 4.23,
+        "rtsReadabilityStatus": "PASS"
+      },
+      "deuteranopia": {
+        "aulacGoldVsQinIronContrastRatio": 6.36,
+        "aulacGoldVsQinIronDeltaE": 47.27,
+        "aulacGoldVsHoangGiangContrastRatio": 2.43,
+        "qinIronVsRammedEarthContrastRatio": 4.81,
+        "rtsReadabilityStatus": "PASS"
+      },
+      "tritanopia": {
+        "aulacGoldVsQinIronContrastRatio": 5.9,
+        "aulacGoldVsQinIronDeltaE": 52.16,
+        "aulacGoldVsHoangGiangContrastRatio": 2.14,
+        "qinIronVsRammedEarthContrastRatio": 4.54,
+        "rtsReadabilityStatus": "PASS"
+      }
+    },
+    "nanInfCheck": "PASS (0 NaN / 0 Inf)",
+    "pbrEnergyConservation": "PASS (dielectric F0=0.04, metallic bronze F0=#C79A3B, ACES Filmic)"
+  },
+  "threejs_uniform_bindings_v6": {
+    "target_engine": "Three.js r165+ WebGL2 / WebGPU TSL",
+    "ubo_block_name": "AuLacLightingV6UBO",
+    "total_uniforms": 16,
+    "total_ubo_bytes": 224,
+    "std140_aligned": true,
+    "added_v6_bindings": [
+      {
+        "name": "uHarborLanternEmissiveScale",
+        "glslType": "float",
+        "std140Bytes": 4,
+        "sourcePath": "presets.<id>.emissive_beacon_response_v6.harborNavigationLantern.intensity"
+      },
+      {
+        "name": "uBeaconBloomThresholdNits",
+        "glslType": "float",
+        "std140Bytes": 4,
+        "sourcePath": "presets.<id>.emissive_beacon_response_v6.harborNavigationLantern.bloomThresholdNits"
+      },
+      {
+        "name": "uWaterlineWetnessClearcoat",
+        "glslType": "float",
+        "std140Bytes": 4,
+        "sourcePath": "presets.<id>.micro_detail_wetness_v6.clearcoatWetness"
+      },
+      {
+        "name": "uCameraAltitudeRimBoost",
+        "glslType": "float",
+        "std140Bytes": 4,
+        "sourcePath": "camera_altitude_lod_lighting_v6.tiers.<tier>.rimLightBoost"
+      }
+    ]
+  },
+  "fog_of_war_lighting_v7": {
+    "schema_version": "7.0.0",
+    "edgeFeatherM": 6.5,
+    "parchmentNoiseScale": 0.045,
+    "visionTransitionSpeed": 3.8,
+    "states": {
+      "active_vision": {
+        "luminanceScale": 1.0,
+        "saturationScale": 1.0,
+        "veilOpacity": 0.0,
+        "rimHighlightBoost": 1.0
+      },
+      "explored_shroud": {
+        "luminanceScale": 0.54,
+        "saturationScale": 0.42,
+        "veilOpacity": 0.44,
+        "rimHighlightBoost": 0.25
+      },
+      "unexplored_veil": {
+        "luminanceScale": 0.24,
+        "saturationScale": 0.18,
+        "veilOpacity": 0.86,
+        "rimHighlightBoost": 0.0
+      }
+    }
+  },
+  "combat_vfx_light_injection_v7": {
+    "schema_version": "7.0.0",
+    "maxTransientCombatLights": 6,
+    "priorityEvictionPolicy": "highest_intensity_nearest_camera",
+    "acesPeakClampRadiance": 4.2,
+    "events": {
+      "no_than_golden_barrage": {
+        "name_vi": "Nỏ Thần Liên Châu — Loạt Tên Vàng",
+        "color": "#FFD15C",
+        "peakIntensity": 2.4,
+        "radiusM": 16.0,
+        "attackMs": 45,
+        "decayMs": 680,
+        "exposureCompensation": -0.06,
+        "bloomBoost": 1.45
+      },
+      "dong_son_war_drum_pulse": {
+        "name_vi": "Trống Đồng Xung Trận — Sóng Khí Thế",
+        "color": "#E8A23A",
+        "peakIntensity": 1.55,
+        "radiusM": 22.0,
+        "attackMs": 80,
+        "decayMs": 820,
+        "exposureCompensation": -0.02,
+        "bloomBoost": 1.2
+      },
+      "siege_ram_fire_impact": {
+        "name_vi": "Xe Công Thành Hỏa Công Va Chạm",
+        "color": "#FF6A2B",
+        "peakIntensity": 2.85,
+        "radiusM": 18.5,
+        "attackMs": 30,
+        "decayMs": 950,
+        "exposureCompensation": -0.08,
+        "bloomBoost": 1.6
+      },
+      "hoang_giang_river_ambush_flare": {
+        "name_vi": "Pháo Hiệu Bến Sông Hoàng Giang",
+        "color": "#FF9E44",
+        "peakIntensity": 1.9,
+        "radiusM": 28.0,
+        "attackMs": 60,
+        "decayMs": 1150,
+        "exposureCompensation": -0.04,
+        "bloomBoost": 1.35
+      }
+    }
+  },
+  "co_loa_gi_probe_grid_v7": {
+    "schema_version": "7.0.0",
+    "encoding": "L2_SphericalHarmonics_9RGB",
+    "gridSpacingM": 18.0,
+    "verticalLayers": 2,
+    "blendCadence": "onPresetOrWeatherChange",
+    "zones": {
+      "outer_rammed_earth_ring": {
+        "dominantBounce": "#B99164",
+        "bounceGain": 0.34,
+        "skyVisibility": 0.88
+      },
+      "middle_moat_and_bamboo_belt": {
+        "dominantBounce": "#5E8C3E",
+        "bounceGain": 0.28,
+        "skyVisibility": 0.72
+      },
+      "inner_palace_courtyard": {
+        "dominantBounce": "#C89B54",
+        "bounceGain": 0.38,
+        "skyVisibility": 0.82
+      },
+      "hoang_giang_harbor_dock": {
+        "dominantBounce": "#3B7A8C",
+        "bounceGain": 0.31,
+        "skyVisibility": 0.94
+      }
+    }
+  },
+  "threejs_uniform_bindings_v7": {
+    "target_engine": "Three.js r160+ (WebGL2 UBO / WebGPU WGSL std140 aligned)",
+    "ubo_block_name": "AuLacLightingV7UBO",
+    "extends_ubo": "AuLacLightingV6UBO",
+    "total_uniforms": 20,
+    "total_ubo_bytes": 288,
+    "std140_aligned": true,
+    "bindings": [
+      {
+        "name": "uFowShroudTintAndSat",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "onPresetChange",
+        "sourcePath": "presets.<id>.fog_of_war_preset_v7.shroudTintAndSat"
+      },
+      {
+        "name": "uFowEdgeFeatherParams",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "onPresetChange",
+        "sourcePath": "fog_of_war_lighting_v7.{edgeFeatherM,parchmentNoiseScale}"
+      },
+      {
+        "name": "uCombatFlashColorDecay",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "perFrame",
+        "sourcePath": "combat_vfx_light_injection_v7.events.<e>"
+      },
+      {
+        "name": "uGiProbeBounceScale",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "onPresetChange",
+        "sourcePath": "presets.<id>.gi_sh_bounce_v7.shL0BounceRgbAndGain"
+      }
+    ]
+  },
+  "auto_exposure_adaptation_v8": {
+    "schema_version": "8.0.0",
+    "histogramBins": 64,
+    "logLuminanceMin": -6.0,
+    "logLuminanceMax": 4.0,
+    "lowPercentile": 0.15,
+    "highPercentile": 0.92,
+    "keyValueTarget": 0.18,
+    "speedUpEvPerSec": 2.8,
+    "speedDownEvPerSec": 1.4,
+    "cameraPanDamping": 0.65,
+    "waterGlintRejectionWeight": 0.35,
+    "maxAllowedEvSwing": 1.25
+  },
+  "material_brdf_overrides_v8": {
+    "schema_version": "8.0.0",
+    "brdfModel": "GGX_MultiScatter_Clearcoat_Anisotropic",
+    "energyConservationCap": 1.0,
+    "classes": {
+      "dong_son_cast_bronze_patina": {
+        "name_vi": "Đồng Đúc Đông Sơn Phủ Gỉ Xanh",
+        "baseHex": "#C79A3B",
+        "patinaHex": "#4A7C6F",
+        "metalness": 0.86,
+        "roughness": 0.34,
+        "f0": 0.78,
+        "clearcoat": 0.0,
+        "anisotropy": 0.18,
+        "patinaCreviceBoost": 0.38,
+        "diffuseEnergy": 0.14,
+        "specularEnergy": 0.81,
+        "totalEnergySum": 0.95,
+        "energyConservingPass": true
+      },
+      "lacquered_war_shield_clearcoat": {
+        "name_vi": "Khiên Sơn Son Thếp Vàng Âu Lạc",
+        "baseHex": "#B33228",
+        "accentHex": "#D9A738",
+        "metalness": 0.08,
+        "roughness": 0.42,
+        "f0": 0.04,
+        "clearcoat": 0.85,
+        "clearcoatRoughness": 0.16,
+        "anisotropy": 0.05,
+        "diffuseEnergy": 0.54,
+        "specularEnergy": 0.41,
+        "totalEnergySum": 0.95,
+        "energyConservingPass": true
+      },
+      "woven_bamboo_anisotropic": {
+        "name_vi": "Tre Đan & Mái Tranh Cổ Loa",
+        "baseHex": "#5E8C3E",
+        "accentHex": "#85AD4E",
+        "metalness": 0.0,
+        "roughness": 0.58,
+        "f0": 0.04,
+        "clearcoat": 0.0,
+        "anisotropy": 0.62,
+        "anisotropyRotationDeg": 90.0,
+        "sheenWeight": 0.24,
+        "diffuseEnergy": 0.68,
+        "specularEnergy": 0.26,
+        "totalEnergySum": 0.94,
+        "energyConservingPass": true
+      },
+      "wet_rammed_earth_porosity": {
+        "name_vi": "Thành Đất Nện Cổ Loa (Ẩm Sương/Mưa)",
+        "baseHex": "#B99164",
+        "darkHex": "#8F6A43",
+        "metalness": 0.0,
+        "roughness": 0.84,
+        "wetRoughnessMin": 0.26,
+        "porosity": 0.54,
+        "wetDarkenFactor": 0.68,
+        "f0": 0.035,
+        "clearcoat": 0.18,
+        "diffuseEnergy": 0.72,
+        "specularEnergy": 0.22,
+        "totalEnergySum": 0.94,
+        "energyConservingPass": true
+      },
+      "hoang_giang_silt_water_sss": {
+        "name_vi": "Nước Sông Hoàng Giang Phù Sa SSS",
+        "baseHex": "#3B7A8C",
+        "siltTintHex": "#6D8A78",
+        "metalness": 0.0,
+        "roughness": 0.12,
+        "ior": 1.333,
+        "f0": 0.02,
+        "sssScatterGain": 0.46,
+        "clearcoat": 0.92,
+        "diffuseEnergy": 0.38,
+        "specularEnergy": 0.56,
+        "totalEnergySum": 0.94,
+        "energyConservingPass": true
+      }
+    }
+  },
+  "canopy_dapple_and_cloud_shadows_v8": {
+    "schema_version": "8.0.0",
+    "cloudGoboWorldScaleM": 140.0,
+    "canopyDappleWorldScaleM": 9.5,
+    "windCouplingFactor": 0.85,
+    "altitudeLodFadeStartM": 42.0,
+    "altitudeLodFadeEndM": 88.0,
+    "scrollVelocityByWeather": {
+      "clear_delta_breeze": {
+        "cloudUVPerSec": [
+          0.0035,
+          0.0018
+        ],
+        "dappleUVPerSec": [
+          0.014,
+          0.008
+        ],
+        "contrast": 0.34
+      },
+      "morning_river_mist": {
+        "cloudUVPerSec": [
+          0.002,
+          0.0012
+        ],
+        "dappleUVPerSec": [
+          0.009,
+          0.005
+        ],
+        "contrast": 0.22
+      },
+      "monsoon_squall_rain": {
+        "cloudUVPerSec": [
+          0.011,
+          0.0065
+        ],
+        "dappleUVPerSec": [
+          0.036,
+          0.022
+        ],
+        "contrast": 0.42
+      },
+      "siege_ember_smoke": {
+        "cloudUVPerSec": [
+          0.0068,
+          0.003
+        ],
+        "dappleUVPerSec": [
+          0.024,
+          0.011
+        ],
+        "contrast": 0.38
+      }
+    }
+  },
+  "threejs_uniform_bindings_v8": {
+    "target_engine": "Three.js r165+ (WebGL2 UBO / WebGPU TSL & WGSL std140 aligned)",
+    "ubo_block_name": "AuLacLightingV8UBO",
+    "extends_ubo": "AuLacLightingV7UBO",
+    "total_uniforms": 24,
+    "total_ubo_bytes": 352,
+    "std140_aligned": true,
+    "bindings": [
+      {
+        "name": "uFowShroudTintAndSat",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "onPresetChange",
+        "sourcePath": "presets.<id>.fog_of_war_preset_v7.shroudTintAndSat"
+      },
+      {
+        "name": "uFowEdgeFeatherParams",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "onPresetChange",
+        "sourcePath": "fog_of_war_lighting_v7.{edgeFeatherM,parchmentNoiseScale}"
+      },
+      {
+        "name": "uCombatFlashColorDecay",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "perFrame",
+        "sourcePath": "combat_vfx_light_injection_v7.events.<e>"
+      },
+      {
+        "name": "uGiProbeBounceScale",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "onPresetChange",
+        "sourcePath": "presets.<id>.gi_sh_bounce_v7.shL0BounceRgbAndGain"
+      },
+      {
+        "name": "uAutoExposureBoundsAndSpeed",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "perFrame",
+        "sourcePath": "presets.<id>.auto_exposure_preset_v8.{minEV,maxEV,speedUp,speedDown}"
+      },
+      {
+        "name": "uClearcoatBronzeBrdfParams",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "onPresetChange",
+        "sourcePath": "material_brdf_overrides_v8.classes.{clearcoat,patinaCreviceBoost,anisotropy,porosity}"
+      },
+      {
+        "name": "uCanopyDappleScrollAndScale",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "perFrame",
+        "sourcePath": "canopy_dapple_and_cloud_shadows_v8.{scrollUV,worldScaleM,contrast}"
+      },
+      {
+        "name": "uWaterSiltScatterTint",
+        "glslType": "vec4",
+        "bytes": 16,
+        "cadence": "onPresetChange",
+        "sourcePath": "presets.<id>.water_silt_sss_v8.siltTintAndGain"
+      }
+    ]
+  },
+  "volumetric_godrays_and_smoke_v9": {
+    "schema_module": "volumetric_godrays_and_smoke_v9",
+    "phase_model": "Henyey-Greenstein single-scattering with dual-lobe siege smoke override",
+    "resolution_scale": 0.5,
+    "temporal_reprojection_alpha": 0.9,
+    "bilateral_depth_upsample": true,
+    "blue_noise_jitter": true,
+    "max_frame_budget_ms": 0.85,
+    "gpu_tier_steps": {
+      "low_integrated": {
+        "marchSteps": 6,
+        "enabled": false,
+        "fallback": "screen_space_radial_shaft"
+      },
+      "medium_webgl2": {
+        "marchSteps": 10,
+        "enabled": true,
+        "estimatedCostMs": 0.54
+      },
+      "high_desktop": {
+        "marchSteps": 14,
+        "enabled": true,
+        "estimatedCostMs": 0.72
+      },
+      "ultra_webgpu": {
+        "marchSteps": 16,
+        "enabled": true,
+        "estimatedCostMs": 0.81
+      }
+    },
+    "siege_smoke_coupling": {
+      "coupled_with_module": "siege_event_modulators",
+      "smoke_anisotropy_g": 0.48,
+      "ember_scatter_tint_hex": "#FF8E3C",
+      "max_extinction_clamp": 0.42
+    }
+  },
+  "pbr_shadow_cascades_csm_v9": {
+    "schema_module": "pbr_shadow_cascades_csm_v9",
+    "cascade_count": 4,
+    "split_scheme": "Practical Logarithmic-Linear Blend (PSSM)",
+    "practical_lambda": 0.68,
+    "near_plane_m": 0.5,
+    "far_shadow_distance_m": 145.0,
+    "cascade_splits_m": [
+      6.0,
+      26.0,
+      68.0,
+      145.0
+    ],
+    "cascade_overlap_blend_fraction": 0.12,
+    "texel_snapping_enabled": true,
+    "anti_shimmer_world_quantization": "texelSize = (2.0 * frustumRadius) / shadowMapResolution",
+    "atlas_resolution_by_tier": {
+      "low_integrated": 1024,
+      "medium_webgl2": 2048,
+      "high_desktop": 2048,
+      "ultra_webgpu": 4096
+    },
+    "pcss_filter_taps": {
+      "blockerSearch": 8,
+      "pcfSamples": 16
+    },
+    "material_bias_calibration": {
+      "rammed_earth_battlements": {
+        "depthBias": -0.00035,
+        "normalBiasM": 0.028
+      },
+      "thatched_stilt_roofs": {
+        "depthBias": -0.00042,
+        "normalBiasM": 0.032
+      },
+      "dong_son_bronze_props": {
+        "depthBias": -0.00025,
+        "normalBiasM": 0.018
+      }
+    }
+  },
+  "planar_river_reflection_and_shore_foam_v9": {
+    "schema_module": "planar_river_reflection_and_shore_foam_v9",
+    "reflection_strategy": "Half-res Oblique-Clipped Planar Reflection blended with PMREM Sky Cubemap",
+    "fresnel_f0": 0.02,
+    "max_energy_conservation_sum": 0.96,
+    "planar_resolution_scale": 0.5,
+    "oblique_clip_bias_m": 0.04,
+    "coupled_assets": [
+      "PG09_bld_river_dock_l1_l3",
+      "PG02_env_coloa_moat_ring",
+      "PG19_bld_shrine_bronze_drum"
+    ],
+    "flow_map_shore_foam": {
+      "flow_speed_mps": 0.65,
+      "shore_depth_fade_m": 0.85,
+      "piling_wake_intensity": 0.72,
+      "foam_albedo_hex": "#E6DEC8",
+      "foam_roughness": 0.84
+    }
+  },
+  "threejs_uniform_bindings_v9": {
+    "ubo_struct_name": "AuLacLightingV9UBO",
+    "extends_ubo": "AuLacLightingV8UBO",
+    "std140_aligned": true,
+    "alignment_bytes": 16,
+    "total_uniforms": 28,
+    "total_bytes": 416,
+    "vec4_slots": 26,
+    "target_runtime": "Three.js r165+ WebGL2 / WebGPU TSL",
+    "inherited_v8_uniforms_count": 24,
+    "inherited_v8_bytes": 352,
+    "added_v9_uniforms": [
+      {
+        "name": "uVolumetricScatteringV9",
+        "glsl_type": "vec4",
+        "byte_offset": 352,
+        "byte_size": 16,
+        "packing": "x=scatterDensity, y=henyeyGreensteinG, z=shaftIntensity, w=maxScatterDistM"
+      },
+      {
+        "name": "uCsmCascadeSplitsV9",
+        "glsl_type": "vec4",
+        "byte_offset": 368,
+        "byte_size": 16,
+        "packing": "x=split0_m, y=split1_m, z=split2_m, w=split3_m"
+      },
+      {
+        "name": "uCsmBiasAndPenumbraV9",
+        "glsl_type": "vec4",
+        "byte_offset": 384,
+        "byte_size": 16,
+        "packing": "x=depthBias, y=normalBiasM, z=penumbraScale, w=cascadeBlendFrac"
+      },
+      {
+        "name": "uRiverReflectionV9",
+        "glsl_type": "vec4",
+        "byte_offset": 400,
+        "byte_size": 16,
+        "packing": "x=planarWeight, y=siltTurbidity, z=shoreFoamThreshold, w=rippleSpeed"
+      }
+    ],
+    "tsl_node_snippet": "const uboV9 = uniformArray(new Float32Array(104), 'vec4'); // 26 vec4 = 416 B std140"
+  },
+  "supersedes_v9_file_id": "1IfHi-sucoomZamPNaxXqh1RVZaA4clUc",
+  "foliage_wind_sss_v10": {
+    "schema_version": "10.0.0",
+    "windDirectionDeg": 122.0,
+    "secondaryHarmonicRatio": 0.42,
+    "backlitSssPower": 3.4,
+    "profiles": {
+      "clear_delta_breeze": {
+        "windStrength": 0.34,
+        "gustFreqHz": 0.28,
+        "sssTranslucency": 0.58,
+        "bendDamping": 0.72
+      },
+      "morning_river_mist": {
+        "windStrength": 0.22,
+        "gustFreqHz": 0.19,
+        "sssTranslucency": 0.44,
+        "bendDamping": 0.8
+      },
+      "monsoon_squall_rain": {
+        "windStrength": 0.86,
+        "gustFreqHz": 0.64,
+        "sssTranslucency": 0.3,
+        "bendDamping": 0.48
+      },
+      "siege_ember_smoke": {
+        "windStrength": 0.52,
+        "gustFreqHz": 0.42,
+        "sssTranslucency": 0.36,
+        "bendDamping": 0.62
+      }
+    }
+  },
+  "torch_braziers_harmonic_flicker_v10": {
+    "schema_version": "10.0.0",
+    "octaves": [
+      {
+        "freqHz": 1.35,
+        "weight": 0.55
+      },
+      {
+        "freqHz": 2.85,
+        "weight": 0.3
+      },
+      {
+        "freqHz": 5.1,
+        "weight": 0.15
+      }
+    ],
+    "antiStrobeClampPct": 14.0,
+    "colorTempShiftMinK": 2150,
+    "colorTempShiftMaxK": 2680,
+    "emitters": {
+      "watchtower_brazier": {
+        "baseIntensity": 1.65,
+        "flickerAmp": 0.12,
+        "radiusM": 15.0,
+        "colorHex": "#FF9838"
+      },
+      "inner_palace_lantern": {
+        "baseIntensity": 1.15,
+        "flickerAmp": 0.08,
+        "radiusM": 11.5,
+        "colorHex": "#FFB85C"
+      },
+      "siege_fire_arrow_cluster": {
+        "baseIntensity": 2.1,
+        "flickerAmp": 0.14,
+        "radiusM": 12.0,
+        "colorHex": "#FF6A2B"
+      }
+    }
+  },
+  "biome_color_grading_zones_v10": {
+    "schema_version": "10.0.0",
+    "blendSmoothDistanceM": 22.0,
+    "zones": {
+      "co_loa_rammed_earth_core": {
+        "tintHex": "#B99164",
+        "warmShift": 0.14,
+        "satBoost": 1.05,
+        "contrast": 1.04
+      },
+      "hoang_giang_moat_belt": {
+        "tintHex": "#3B7A8C",
+        "coolShift": 0.18,
+        "satBoost": 1.08,
+        "contrast": 1.03
+      },
+      "rice_paddy_terraces": {
+        "tintHex": "#85AD4E",
+        "goldBoost": 0.16,
+        "satBoost": 1.1,
+        "contrast": 1.02
+      },
+      "qin_siege_encampment": {
+        "tintHex": "#5C2A35",
+        "crimsonShift": 0.15,
+        "satBoost": 0.94,
+        "contrast": 1.08
+      }
+    }
+  },
+  "tactical_contact_ao_and_rim_v10": {
+    "schema_version": "10.0.0",
+    "aoMethod": "GTAO_HalfRes_Stylized",
+    "aoRadiusM": 1.65,
+    "aoStrength": 0.42,
+    "rimFadeStartM": 24.0,
+    "rimFadeEndM": 78.0,
+    "aulacFactionRimHex": "#F2C96B",
+    "qinFactionRimHex": "#C85A6C"
+  },
+  "threejs_uniform_bindings_v10": {
+    "ubo_struct_name": "AuLacLightingV10UBO",
+    "extends_ubo": "AuLacLightingV9UBO",
+    "std140_aligned": true,
+    "alignment_bytes": 16,
+    "total_uniforms": 32,
+    "total_bytes": 480,
+    "vec4_slots": 30,
+    "target_runtime": "Three.js r165+ WebGL2 / WebGPU TSL",
+    "inherited_v9_uniforms_count": 28,
+    "inherited_v9_bytes": 416,
+    "added_v10_uniforms": [
+      {
+        "name": "uWindSwayAndFoliageSssV10",
+        "glsl_type": "vec4",
+        "byte_offset": 416,
+        "byte_size": 16,
+        "packing": "x=windStrength, y=gustFreqHz, z=sssTranslucency, w=bendDamping"
+      },
+      {
+        "name": "uTorchFlickerHarmonicsV10",
+        "glsl_type": "vec4",
+        "byte_offset": 432,
+        "byte_size": 16,
+        "packing": "x=baseIntensity, y=flickerAmp, z=harmonicFreqHz, w=warmShiftKelvin"
+      },
+      {
+        "name": "uBiomeColorGradeBlendV10",
+        "glsl_type": "vec4",
+        "byte_offset": 448,
+        "byte_size": 16,
+        "packing": "x=moatCoolTint, y=rampartWarmTint, z=riceGoldBoost, w=blendSmoothM"
+      },
+      {
+        "name": "uTacticalAoAndRimBudgetV10",
+        "glsl_type": "vec4",
+        "byte_offset": 464,
+        "byte_size": 16,
+        "packing": "x=aoRadiusM, y=aoStrength, z=rimIntensity, w=rimFadeDistM"
+      }
+    ],
+    "tsl_node_snippet": "const uboV10 = uniformArray(new Float32Array(120), 'vec4'); // 30 vec4 = 480 B std140"
+  },
+  "supersedes_v10_file_id": "1Bqx_40Y7Ln8qBWtjwXZbv0ojgBvlrFJ5",
+  "monsoon_rain_puddles_and_ripples_v11": {
+    "schema_version": "11.0.0",
+    "region_climate": "Red River Delta Subtropical Monsoon (Co Loa Citadel)",
+    "puddle_height_mask_channel": "terrain_splat_alpha_and_ao",
+    "porosity_darken_max": 0.42,
+    "wet_roughness_floor": 0.08,
+    "ripple_ring_layers": 3,
+    "ripple_normal_strength_max": 0.34,
+    "energy_conservation_cap": 0.95,
+    "surface_profiles": {
+      "rammed_earth_rampart": {
+        "porosity": 0.38,
+        "puddleMaskBias": 0.14,
+        "dryRoughness": 0.84,
+        "wetRoughness": 0.16
+      },
+      "blue_stone_flagstone": {
+        "porosity": 0.24,
+        "puddleMaskBias": 0.22,
+        "dryRoughness": 0.72,
+        "wetRoughness": 0.09
+      },
+      "ironwood_timber_deck": {
+        "porosity": 0.31,
+        "puddleMaskBias": 0.1,
+        "dryRoughness": 0.68,
+        "wetRoughness": 0.14
+      },
+      "terracotta_boat_roof": {
+        "porosity": 0.28,
+        "puddleMaskBias": 0.04,
+        "dryRoughness": 0.64,
+        "wetRoughness": 0.18
+      }
+    }
+  },
+  "siege_ember_bounces_and_ballista_trails_v11": {
+    "schema_version": "11.0.0",
+    "coupled_assets": [
+      "PG14_bld_crossbow_tower_l1_l3",
+      "PG21_vfx_crossbow_volley",
+      "PG22_vfx_siege_fire"
+    ],
+    "max_active_dynamic_bounces": 8,
+    "bounce_falloff_model": "inverse_square_windowed_karis",
+    "bounce_radius_max_m": 7.5,
+    "bolt_trail_color_temp_k": 2350,
+    "bolt_trail_hex": "#FF9E3D",
+    "ember_ground_bounce_hex": "#E86A28",
+    "aces_headroom_clamp": 0.955,
+    "gpu_tier_bounce_caps": {
+      "low": 2,
+      "medium": 4,
+      "high": 6,
+      "ultra": 8
+    }
+  },
+  "aerial_perspective_height_haze_v11": {
+    "schema_version": "11.0.0",
+    "model": "dual_layer_rayleigh_mie_exponential_height",
+    "riverbed_datum_y_m": 0.0,
+    "valley_mist_height_falloff_m": 12.0,
+    "citadel_rampart_horizon_start_m": 58.0,
+    "tactical_foreground_clear_radius_m": 34.0,
+    "min_unit_silhouette_contrast_ratio": 4.5,
+    "sun_inscatter_anisotropy_g": 0.76
+  },
+  "bronze_patina_and_terracotta_sheen_v11": {
+    "schema_version": "11.0.0",
+    "dong_son_bronze_f0_rgb": [
+      0.91,
+      0.72,
+      0.42
+    ],
+    "verdigris_patina_tint_hex": "#5E8B7E",
+    "patina_roughness_bias": 0.24,
+    "anisotropic_highlight_stretch": 0.32,
+    "terracotta_sheen_tint_hex": "#C86A42",
+    "terracotta_grazing_fresnel": 0.18,
+    "max_brdf_energy_sum": 0.95
+  },
+  "threejs_uniform_bindings_v11": {
+    "ubo_struct_name": "AuLacLightingV11UBO",
+    "extends_ubo": "AuLacLightingV10UBO",
+    "std140_aligned": true,
+    "alignment_bytes": 16,
+    "total_uniforms": 36,
+    "total_bytes": 544,
+    "vec4_slots": 34,
+    "target_runtime": "Three.js r165+ WebGL2 / WebGPU TSL",
+    "inherited_v10_uniforms_count": 32,
+    "inherited_v10_bytes": 480,
+    "added_v11_uniforms": [
+      {
+        "name": "uMonsoonPuddleAndRippleV11",
+        "glsl_type": "vec4",
+        "byte_offset": 480,
+        "byte_size": 16,
+        "packing": "x=puddleCoverage, y=rippleFreqHz, z=porosityDarken, w=wetRoughnessFloor"
+      },
+      {
+        "name": "uSiegeEmberBounceV11",
+        "glsl_type": "vec4",
+        "byte_offset": 496,
+        "byte_size": 16,
+        "packing": "x=emberBounceIntensity, y=bounceRadiusM, z=boltTrailGlow, w=activeBounceBudget"
+      },
+      {
+        "name": "uAerialHeightHazeV11",
+        "glsl_type": "vec4",
+        "byte_offset": 512,
+        "byte_size": 16,
+        "packing": "x=valleyMistDensity, y=heightFalloffM, z=horizonScatterGain, w=tacticalClearDistM"
+      },
+      {
+        "name": "uBronzeTerracottaSheenV11",
+        "glsl_type": "vec4",
+        "byte_offset": 528,
+        "byte_size": 16,
+        "packing": "x=bronzeSheenGain, y=patinaBias, z=terracottaFresnel, w=acesHeadroomClamp"
+      }
+    ],
+    "tsl_node_snippet": "const uboV11 = uniformArray(new Float32Array(136), 'vec4'); // 34 vec4 = 544 B std140"
+  }
+}

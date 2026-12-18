@@ -1,0 +1,46 @@
+{
+  "schema_version": "8.0.0",
+  "phase": "phase_8_steam_1_0_final_v8",
+  "release_tier": "rc-steam-1.0-v8",
+  "target_profile": "SteamDeck_OLED_60FPS",
+  "task_id": "VO23",
+  "action": "REFINE_VO23_v8",
+  "worker_id": "vo23_c5f1",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at_utc": "2026-12-17T20:45:30Z",
+  "deliverable": {
+    "path": "03_SOURCE_CODE/ui/ui_icons_buildings_svg.json",
+    "size_bytes": 410759,
+    "sha256": "402900dd70627c788c307c6a01490af859e6a6cfa130468a0bbf88b26567cbe3",
+    "icon_count": 16,
+    "svg_gradient_shaders": 176
+  },
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/VO23_icons_buildings_qa_v8.jpg",
+    "dimensions_px": [
+      1600,
+      1120
+    ],
+    "quality": 95,
+    "size_bytes": 816498,
+    "sha256": "563e3ea0ab20e6e1a5d92e99ac39abcc88a2ff774a89d390325393a660530ea9",
+    "renderer": "PyCairo 4x-SSAA True-SVG + PIL (OLED True-Black Contrast Verified)"
+  },
+  "auditor": {
+    "script": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "version": "7.0.0",
+    "drive_file_id": "133RRVpxontvOIVOrd-us-7h536-1SDUx",
+    "flags": "--tasks VO23 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --require-all --no-write",
+    "exit_code": 0,
+    "status": "PASS",
+    "warnings": 0,
+    "errors": 0
+  },
+  "upgrades_v7_to_v8": [
+    "Đồng bộ trực tiếp với buildings_catalog_v7.json (v7_fow_vision_and_gi_probe_integration + v7_siege_survival_and_ttk_matrix + v7_live_asset_sync_manifest): nhúng bán kính tầm nhìn FoW L1/L2/L3, vai trò trinh sát, vùng GI Probe, sự kiện ánh sáng chiến đấu và TTK Wave 1 vào v8_steam_final_fow_and_oled_meta cho 16/16 icon.",
+    "Đồng bộ audio_sfx_spec_v7.json (fog_of_war_audio_attenuation_v7: edge_feather_meters=6.5m, update_rate_hz=15Hz) cùng bộ tiêu chuẩn hiển thị SteamDeck_OLED_60FPS (HDR 203 nits paper white, chống lưu ảnh idle opacity 0.92, tương phản nền đen OLED).",
+    "Cập nhật toàn bộ 16 thẻ <svg> lên data-version='8.0.0' data-release-tier='rc-steam-1.0-v8' (16/16 XML hợp lệ, 176 gradient SVG, 0 '#' thô trong RFC-3986 Data-URI) và giữ tương thích ngược 100% v1..v7.",
+    "Vượt qua kiểm định VO30 qa_units_ui_audit_pack.py v7.0.0 với toàn bộ cờ nghiêm ngặt (--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --require-all): PASS 1/1, 0 lỗi, 0 cảnh báo.",
+    "Xuất bảng kiểm định True-SVG 4x-SSAA VO23_icons_buildings_qa_v8.jpg (1600x1120 JPEG Q95) hiển thị 4 trạng thái (Normal 92px, Hover 64px, Disabled 64px, OLED Deck 32px) kèm tầm nhìn FoW L1-L3, vùng GI Probe và TTK."
+  ]
+}

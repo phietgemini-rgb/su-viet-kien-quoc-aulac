@@ -1,0 +1,77 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO21",
+  "lock_id": "REFINE_VO21_v3",
+  "phase": "phase_3_masterwork_pbr_v3",
+  "worker_id": "vo21_v3_c7e4",
+  "schedule_name": "AULAC_VO21",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_ENEMY",
+  "title": "Nâng cấp Pha 3 Masterwork Stylized PBR v3.0.0 — Mô hình 3D Công binh đuốc đốt bẫy quân Tần",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "finished_at_utc": "2026-12-17T15:35:40Z",
+  "lock_file_id": "1_0JhsR0HVdKnHYEM2J3vKP1j4OdOzoB3",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_sapper_torch.glb",
+      "file_name": "enemy_qin_sapper_torch.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1yw5eSZ86bXXUAycwOH4lmxO6wmSEFi3m",
+      "view_url": "https://drive.google.com/file/d/1yw5eSZ86bXXUAycwOH4lmxO6wmSEFi3m/view?usp=drivesdk",
+      "bytes": 301412,
+      "size_kb": 294.35,
+      "sha256": "72d22eb65655a926816dc44c14075af15a52cab95061a0e93eecf1e145382763"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO21_qin_sapper_qa.jpg",
+      "file_name": "VO21_qin_sapper_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1YAt6Q0XBIPqHmhmAgexQxaLYIC-m7X2I",
+      "view_url": "https://drive.google.com/file/d/1YAt6Q0XBIPqHmhmAgexQxaLYIC-m7X2I/view?usp=drivesdk",
+      "bytes": 283675,
+      "size_kb": 277.03,
+      "resolution": "1600x1180",
+      "jpeg_quality": 95,
+      "sha256": "d96d56171de5f00470c67f04b0cab6f0d1942c04220ad632a5d6157f7afe6d3c"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "gltf_magic_valid": true,
+    "coordinate_system": "+Y_up_+Z_forward_1unit_1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.4416, 0.0, -0.3679],
+    "bounds_max": [0.4515, 2.2649, 0.7947],
+    "triangles": 1139,
+    "vertices": 1691,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "smooth_crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "embedded_pbr_textures_count": 9,
+    "texture_spec": "9x 256x256 (Albedo JPEG Q92 + Normal PNG lossless + ORM PNG lossless with full AO/Roughness/Metallic per material)",
+    "materials": [
+      "Mat_PBR_QinSapper_IronArmor_AxeHead",
+      "Mat_PBR_QinSapper_Attire_Wood_OilJar",
+      "Mat_PBR_QinSapper_Torch_Fire_Embers"
+    ],
+    "emissive_torch_fire": [0.72, 0.28, 0.05],
+    "scene_nodes": [
+      "enemy_qin_sapper_torch_root",
+      "QinSapper_IronArmor_AxeHead",
+      "QinSapper_Attire_Wood_OilJar",
+      "QinSapper_Torch_Fire_Embers",
+      "Socket_Torch_Flame",
+      "Socket_Axe_Impact",
+      "Socket_Unit_Audio",
+      "Socket_Unit_Ground"
+    ],
+    "vo30_v2_strict_pbr_audit": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1",
+    "qa_contact_sheet_visually_inspected": true
+  },
+  "notes": "Hoàn tất nâng cấp Pha 3 (v3.0.0 Masterwork) cho Công binh đuốc đốt bẫy quân Tần (VO21): nhúng trọn bộ 9 bản đồ PBR 256x256 (Albedo JPEG Q92 + Normal & ORM PNG không mất dữ liệu kèm đủ kênh occlusionTexture trên cả 3 vật liệu, giáp sắt Tần vảy cá tán đinh đồng, lưỡi rìu phá lũy tre thép mài cạnh kèm mỏ nhọn sau, bình gốm dầu hắc sau lưng có dây thừng buộc, ngọn đuốc lửa đa lưỡi phát sáng ban đêm kèm tia lửa tàn bay), tối ưu lưới indexed 1.139 tris / 1.691 đỉnh (3 draw calls, 294,35 KB), pháp tuyến mượt tách gãy <=38 độ, TANGENT VEC4 trực chuẩn Gram-Schmidt, gắn 4 node socket liên-module (VFX VO27, Audio VO26, HUD VO28), vượt qua 100% kiểm định VO30 v2.0.0 --strict-pbr (PASS 2/2, 0 WARN, 0 FAIL) và đính kèm ảnh QA 6 góc + dải 9 bản đồ PBR 1600x1180 JPEG Q95."
+}

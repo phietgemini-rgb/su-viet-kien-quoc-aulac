@@ -1,0 +1,60 @@
+{
+  "job_id": "REFINE_PG01_v10",
+  "task_id": "PG01",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg20_9e3c",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG20",
+  "status": "COMPLETED_QA_PASS",
+  "schema_version": "10.0.0",
+  "supersedes_version": "9.0.0",
+  "completed_at_utc": "2026-12-17T23:06:50Z",
+  "lock_file_id": "1xsyKEsN1JFWYQokKSo7n4LkhjJlUeXjg",
+  "baseline_v9_ref": {
+    "spec_file_id": "1jIvf0msT5G9vONEm07EnYtcL4Z_07-Id",
+    "report_file_id": "1GGNSPbYYJNSGOSP7adtqygqqSeWGljQe"
+  },
+  "deliverables": {
+    "asset_json": {
+      "filename": "aulac_lore_balance_v10.json",
+      "drive_file_id": "1gBXvrhk4yJKo_GAbtdNztOvQLFmY3SAf",
+      "view_url": "https://drive.google.com/file/d/1gBXvrhk4yJKo_GAbtdNztOvQLFmY3SAf/view?usp=drivesdk",
+      "bytes": 70232,
+      "sha256": "a7df7cd3542b34fff9cb4bf2219d29ce267d33a90420224ba755e6166ddc97da"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG01_lore_balance_v10_qa.jpg",
+      "drive_file_id": "1onf9F5enuuhteJYRIZbd9CGEJNOiuBCH",
+      "view_url": "https://drive.google.com/file/d/1onf9F5enuuhteJYRIZbd9CGEJNOiuBCH/view?usp=drivesdk",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95",
+      "bytes": 291524,
+      "sha256": "b5829a3a882728f34db658bbcfce6dfb9ea3217d05419d5139d3abba1042da38",
+      "visually_inspected": true
+    }
+  },
+  "v10_upgrades": [
+    "v10_stylized_pbr_cross_spec_sync: synced with PG28 v10 (AuLacLightingV10UBO 32 uniforms / 480 B / 30 vec4), PG20 v10 (bld_armory_siege_workshop_v10.glb, 3489 tris, MikkTSpace VEC4 tangents max ortho_err 5.96e-08, normal max_dev 0.005351), PG02 v9, and live 17/30 Phase v10 PG fleet telemetry.",
+    "v10_foliage_wind_sss_and_ambush_mechanics: linked 4 wind-synced bamboo/rice SSS profiles (windDir 122 deg, backlit power 3.4) to Lac Viet archer stealth (+5%..+18%) and Qin cavalry mud/bamboo slow (-10%..-14%).",
+    "v10_harmonic_torch_flicker_and_night_readability: mapped 3-octave anti-strobe harmonic flame flicker (1.35/2.85/5.10 Hz, max 12.8% <= 14.0% cap, 2150K-2680K) and GTAO half-res contact AO + faction rim-light pop (Au Lac #F2C96B vs Qin #C85A6C, 1.20x-1.44x).",
+    "v10_micro_climate_lut_zones_and_siege_logistics: calibrated 4 Red River Delta micro-climate LUT zones (22.0m smooth blend) with repair throughput (108-132 HP/s), Bronze Drum 24m-26m morale aura, and L3 wall hold duration (64.5s-78.2s)."
+  ],
+  "qa_audit": {
+    "overall_status": "PASS",
+    "backward_compatible_v1_to_v9": true,
+    "v9_keys_preserved": 33,
+    "v10_total_top_keys": 39,
+    "total_3tier_entities": 33,
+    "monotonic_pass_count": 33,
+    "monotonic_pass_rate_pct": 100.0,
+    "wave_count": 6,
+    "survival_margins": [1.21, 1.12, 1.14, 1.08, 1.08, 1.08],
+    "survival_margins_in_band_1_05_to_1_25": true,
+    "pg28_v10_ubo_bytes": 480,
+    "pg28_v10_flicker_under_14pct": true,
+    "pg20_v10_triangles": 3489,
+    "pg20_v10_normal_max_dev": 0.005351,
+    "nan_inf_count": 0,
+    "utf8_clean": true
+  }
+}

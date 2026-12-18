@@ -1,0 +1,103 @@
+{
+  "job_id": "REFINE_PG05_v6",
+  "task_id": "PG05",
+  "asset_name": "Điện An Dương Vương (L1-L3)",
+  "category": "buildings",
+  "version": "6.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg23_9c87",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG23",
+  "status": "PASSED",
+  "completed_at_utc": "2026-12-17T18:43:35Z",
+  "previous_version": {
+    "version": "5.0",
+    "report_file_id": "1YLbFfgj1ucgsZkmvQE4rZ6tt3PJeDYYo",
+    "glb_file_id": "1V3YYR4K-mzVfe8LhdNCWMNaTRofS1HGG",
+    "file_size_bytes": 802972,
+    "triangles": 2424,
+    "vertices": 6052
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v6.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "file_id": "1Qe4V1_h-62-lgkgHHqp0iNtNomyNwthf",
+      "view_url": "https://drive.google.com/file/d/1Qe4V1_h-62-lgkgHHqp0iNtNomyNwthf/view?usp=drivesdk",
+      "file_size_bytes": 922748,
+      "file_size_kb": 901.12,
+      "sha256": "13f9da32abfd0b3fa6c62bd07acacfd0fc7d701f3c5b4d992fe2a25fc0b4aae7"
+    },
+    "contact_sheet": {
+      "filename": "PG05_palace_v6_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "file_id": "1IQ8Qk_31HsglTJV_6m6oF5_-i2vXqXb8",
+      "view_url": "https://drive.google.com/file/d/1IQ8Qk_31HsglTJV_6m6oF5_-i2vXqXb8/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "file_size_bytes": 885393,
+      "sha256": "3b0c9aad16c87ba9e55fd055f2aa2c06b698d88b07a6a2861c96b198228ea6e7"
+    }
+  },
+  "upgrades_v5_to_v6": [
+    "Re-indexed 12/12 primitives from UINT32 (5125) to compact UINT16 (5123) and welded coincident vertices with <= 38.0 deg creased smooth normals, reducing total vertices from 6,052 to 5,772 (-280 verts) while adding +576 triangles of hero silhouette details.",
+    "Computed and packed explicit VEC4 TANGENT attributes on all 12/12 primitives for engine-consistent PBR normal mapping.",
+    "Added ceremonial Dong Son bronze braziers with glowing emissive ember cones on beveled laterite plinths across Level_1, Level_2, and Level_3 while preserving exact node hierarchy and grounded pivot (min_y = 0.0).",
+    "Unit-renormalized all 4 lossless 512x512 PNG normal maps (~2x tighter max_dev: 0.004423–0.006031 vs 0.010000–0.012239 in v5) and assigned semantic image names to all 13 packed PBR textures."
+  ],
+  "geometry_and_pbr_metrics": {
+    "total_triangles": 3000,
+    "triangle_budget": "400-3500",
+    "total_vertices": 5772,
+    "draw_calls_per_level": 4,
+    "max_draw_calls_budget": 4,
+    "index_component_type": "UINT16 (5123) — 12/12 primitives",
+    "tangent_attribute": "VEC4 — 12/12 primitives",
+    "crease_angle_deg": 38.0,
+    "nan_or_inf_count": 0,
+    "required_nodes_preserved": ["Level_1", "Level_2", "Level_3"],
+    "levels": {
+      "Level_1": {
+        "triangles": 602,
+        "vertices": 1145,
+        "draw_calls": 4,
+        "bbox_min": [-3.575, 0.0, -3.104],
+        "bbox_max": [3.575, 5.531, 3.15]
+      },
+      "Level_2": {
+        "triangles": 960,
+        "vertices": 1848,
+        "draw_calls": 4,
+        "bbox_min": [-4.489, 0.0, -3.249],
+        "bbox_max": [4.489, 8.575, 3.95]
+      },
+      "Level_3": {
+        "triangles": 1438,
+        "vertices": 2779,
+        "draw_calls": 4,
+        "bbox_min": [-5.236, 0.0, -3.648],
+        "bbox_max": [5.236, 11.748, 4.825]
+      }
+    },
+    "textures": {
+      "count": 13,
+      "resolution": "512x512",
+      "semantic_named": true,
+      "normal_map_max_dev": {
+        "img_stone_laterite_normal": 0.005536,
+        "img_ironwood_roof_normal": 0.005474,
+        "img_dongson_bronze_normal": 0.006031,
+        "img_lacquer_glow_normal": 0.004423
+      }
+    }
+  },
+  "qa_checks": {
+    "gltf_2_0_binary_valid": true,
+    "pivot_bottom_center_grounded": true,
+    "budget_poly_pass": true,
+    "budget_filesize_pass": true,
+    "budget_drawcalls_pass": true,
+    "visual_inspection_6_panels_pass": true
+  }
+}

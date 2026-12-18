@@ -1,0 +1,48 @@
+{
+  "job_id": "REFINE_PG01_v2",
+  "task_id": "PG01",
+  "phase": "phase_2_stylized_pbr_v2",
+  "target_version": "2.0",
+  "schema_version": "2.1.0",
+  "style_contract_version": "2.0.0",
+  "worker_id": "pg26_9c4e",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T14:54:15Z",
+  "selection_reason": "Wave 1 hoan tat 30/30, REFINE_PG26_v2 da hoan thanh, REFINE_PG05..PG29_v2 da hoan thanh va REFINE_PG30_v2 dang khoa -> quet tuan tu chon PG01 (aulac_lore_balance.json).",
+  "deliverables": {
+    "spec_json": {
+      "path": "01_DATA_REFS/specs/aulac_lore_balance.json",
+      "drive_file_id": "13qJjnHY4jhbVqh9pW4-Ii14fwHWRnxdW",
+      "drive_url": "https://drive.google.com/file/d/13qJjnHY4jhbVqh9pW4-Ii14fwHWRnxdW/view?usp=drivesdk",
+      "size_bytes": 81973,
+      "sha256_prefix": "e6a295fe1ec9a609"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG01_lore_balance_v2_qa.jpg",
+      "drive_file_id": "1wywpxINc10NVqFdIzsTKa3eT7g4dmCxJ",
+      "drive_url": "https://drive.google.com/file/d/1wywpxINc10NVqFdIzsTKa3eT7g4dmCxJ/view?usp=drivesdk",
+      "dimensions": "1500x1000",
+      "format": "JPEG Q95",
+      "size_bytes": 307763,
+      "sha256_prefix": "16a3e29079b6e8ef"
+    }
+  },
+  "qa_checks": {
+    "v1_backward_compatibility_100pct": true,
+    "verified_3_tier_entities_count": 33,
+    "monotonic_scaling_l1_l2_l3_pass": true,
+    "style_contract_v2_palette_synced": true,
+    "pg28_time_of_day_lighting_synced": true,
+    "zero_nan_inf_pass": true,
+    "zero_utf8_replacement_pass": true,
+    "zero_todo_placeholder_pass": true,
+    "visual_qa_board_verified_pass": true
+  },
+  "upgrade_highlights": [
+    "Nang cap schema_version tu 1.0.0 len 2.1.0, dong bo ASSET_STYLE_CONTRACT.json v2.0.0 va PROJECT_CONFIG.json v2.1.0.",
+    "Bo sung stylized_pbr_v2_lore_material_bindings anh xa 7 nhom bang mau Dong Son & 6 nhom vat lieu lich su (roughness/metallic/patina).",
+    "Bo sung time_of_day_lighting_combat_modifiers dong bo 4 pha anh sang (Binh minh, Ban ngay, Hoang hon, Dem cong thanh) voi PG28.",
+    "Kiem dinh toan hoc 33/33 thuc the 3 cap (2 Tuong, 9 Quan Au Lac, 9 Quan Tan, 7 Phong thu, 6 Kinh te), xuat bang anh QA 4 bieu do 1500x1000 JPEG Q95."
+  ]
+}

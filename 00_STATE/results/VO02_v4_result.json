@@ -1,0 +1,74 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO02",
+  "lock_id": "REFINE_VO02_v4",
+  "phase": "phase_4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo02p4_b9d4",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO02",
+  "completed_at_utc": "2026-12-17T16:16:00Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Danh tướng Cao Lỗ (Tướng chế nỏ) — Masterwork Stylized PBR v4.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_hero_cao_lo.glb",
+      "drive_file_id": "1hxEZTl8zWDF-TdFxG_67FYzX5sC0GEs2",
+      "view_url": "https://drive.google.com/file/d/1hxEZTl8zWDF-TdFxG_67FYzX5sC0GEs2/view?usp=drivesdk",
+      "bytes": 431684,
+      "size_kb": 421.57,
+      "sha256": "c13cc90a877a2198083db754d6cd2649ccd68dea277c093fa1cf69e1f1718ed0"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO02_caolo_qa.jpg",
+      "drive_file_id": "1tVj28cluD57E53aHK5Mf5bSZFOFmRP0P",
+      "view_url": "https://drive.google.com/file/d/1tVj28cluD57E53aHK5Mf5bSZFOFmRP0P/view?usp=drivesdk",
+      "bytes": 333784,
+      "resolution": "1600x1060",
+      "sha256": "90b0ab41f8e2604d6e8b9a273ad8eeadbf863541ad915fb467ca2cc000d68719"
+    }
+  ],
+  "metrics": {
+    "triangles": 1152,
+    "vertices": 3456,
+    "draw_calls": 3,
+    "glb_size_kb": 421.57,
+    "crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "9x 256x256 HD PBR (Albedo JPEG Q93 + Normal PNG + ORM PNG) + 1x 256x256 Kim Quy Emissive PNG",
+    "emissive_materials": 1,
+    "emissive_factor": [0.24, 0.17, 0.04],
+    "socket_nodes": [
+      "Socket_Crossbow_Muzzle",
+      "Socket_Crossbow_Trigger",
+      "Socket_Scroll_Center",
+      "Socket_Head_Helm",
+      "Socket_Back_Quiver",
+      "Socket_Unit_HUD"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-0.6346, 0.0, -0.3487],
+    "bounds_max": [0.5848, 2.0238, 0.9915],
+    "dimensions_m": {
+      "width": 1.219,
+      "height": 2.024,
+      "length": 1.34
+    },
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all)",
+    "summary": "PASS 2/2 | WARN 0 | FAIL 0 | MISSING 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "visual_inspection": "PASS — 6 góc nhìn 2x-SSAA sắc nét, ánh kim emissive nhẹ trên Lẫy Nỏ Thần Cơ Kim Quy, 9 bản đồ PBR HD 256px rõ nét."
+  },
+  "v4_upgrades": [
+    "Bổ sung 6 điểm neo Socket_* (Crossbow_Muzzle, Crossbow_Trigger, Scroll_Center, Head_Helm, Back_Quiver, Unit_HUD) liên kết trực tiếp với rig VO12, âm thanh VO26, VFX VO27 và HUD VO21/VO24.",
+    "Nhúng khối siêu dữ liệu chiến thuật gltf.extras (tại asset.extras và root node) khai báo rig_profile, vfx_hooks, audio_hooks và tọa độ socket_anchors.",
+    "Bổ sung bản đồ Emissive 256px + emissiveFactor [0.24, 0.17, 0.04] chuẩn [0..1] tạo ánh kim vàng ấm trên Lẫy Nỏ Thần Cơ Kim Quy.",
+    "Đạt chứng nhận PASS 100% trên bộ kiểm định VO30 v3.0.0 với cả hai cờ --strict-pbr và --strict-v3 (0 WARN, 0 FAIL)."
+  ]
+}

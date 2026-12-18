@@ -1,0 +1,97 @@
+{
+  "task_id": "VO16",
+  "phase": 4,
+  "version": "4.0.0",
+  "standard": "Masterwork Integration PBR v4.0.0",
+  "title": "Mô hình 3D Kỵ binh giáp sắt quân địch (Enemy Qin Heavy Cavalry)",
+  "workstream": "ASSET_UNIT_ENEMY",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo16_v4_9b2e",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T16:44:10Z",
+  "lock_file": {
+    "title": "REFINE_VO16_v4.lock.json",
+    "drive_file_id": "1EOIXSK9Iml7Xtj4d3VJl6y660ZuDyDLC"
+  },
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_cavalry.glb",
+      "drive_file_id": "1DyrBm57XpodBmBXk7qOg4SDUR4-pN4WP",
+      "view_url": "https://drive.google.com/file/d/1DyrBm57XpodBmBXk7qOg4SDUR4-pN4WP/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 304676,
+      "size_kb": 297.54,
+      "sha256": "118ffbcfff67d4897350d794485a7e88e1c81b385167df5af11f25d3f4973844"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO16_qin_cav_qa.jpg",
+      "drive_file_id": "1EoJ0ClBD-vvexS26UQQ4aXOxgBG-_yXh",
+      "view_url": "https://drive.google.com/file/d/1EoJ0ClBD-vvexS26UQQ4aXOxgBG-_yXh/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "size_bytes": 328814,
+      "size_kb": 321.11,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "sha256": "0841111b4cb57f2b6d1ece05a6cc4c608a95777c7a3e42450ead688446195546"
+    }
+  ],
+  "geometry_and_pbr_metrics": {
+    "total_triangles": 1024,
+    "triangle_budget": "250..1200",
+    "total_vertices": 1483,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "meshes": [
+      {
+        "name": "Qin_DarkWarhorse_Barding",
+        "triangles": 460,
+        "vertices": 628
+      },
+      {
+        "name": "Qin_Cavalry_BlackIron",
+        "triangles": 358,
+        "vertices": 558
+      },
+      {
+        "name": "Qin_Halberd_Crimson",
+        "triangles": 206,
+        "vertices": 297
+      }
+    ],
+    "crease_angle_deg": 36.0,
+    "tangent_vec4": "Gram-Schmidt orthonormal (w = +/-1.0)",
+    "bounds_min": [-0.4853, 0.0, -1.7069],
+    "bounds_max": [0.4853, 2.4828, 1.7069],
+    "dimensions_m": {
+      "width": 0.971,
+      "height": 2.483,
+      "length": 3.414
+    },
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0,
+    "textures_count": 10,
+    "texture_resolution": "256x256",
+    "texture_breakdown": "3x Albedo (JPEG Q92) + 3x Normal (PNG) + 3x ORM (JPEG Q92) + 1x Halberd Emissive (PNG, emissiveFactor [0.22, 0.05, 0.04])",
+    "sockets": [
+      "Socket_Halberd_Tip",
+      "Socket_Halberd_Grip",
+      "Socket_Hoof_Dust_FR",
+      "Socket_Hoof_Dust_RL",
+      "Socket_Mount_Center",
+      "Socket_Unit_HUD"
+    ],
+    "integration_extras": [
+      "VO12_rig_sync",
+      "VO22_formation_ai",
+      "VO26_audio_hooks",
+      "VO27_vfx_sockets",
+      "VO28_hud_minimap"
+    ]
+  },
+  "qa_audit": {
+    "script": "qa_units_ui_audit_pack_v3.py",
+    "command_flags": "--tasks VO16 --strict-pbr --strict-v3 --require-all",
+    "exit_code": 0,
+    "summary": "[VO30 QA] Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1"
+  }
+}

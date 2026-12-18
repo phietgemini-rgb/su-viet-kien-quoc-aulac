@@ -1,0 +1,90 @@
+{
+  "schema_version": "9.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "phase_9_launch_polish_v9",
+  "release_candidate": "rc-steam-1.0-v9",
+  "release_tier": "launch-polish-v9",
+  "target_profile": "SteamDeck_OLED_60FPS_Desktop_4K_HDR",
+  "target_platforms": ["SteamDeck_OLED_60FPS", "Desktop_4K_Ready"],
+  "deterministic_seed": 20261219,
+  "task_id": "VO18",
+  "refine_task_id": "REFINE_VO18_v9",
+  "title": "Mô hình 3D Tháp công thành gỗ quân Tần (enemy_qin_siege_tower.glb) — Pha 9 Launch Polish v9.0.0",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo21_vo18_v9_3e9b",
+  "schedule_name": "AULAC_VO21",
+  "lock_file_id": "12wz0ONKdA-mgW-SYoOhpjGiS8SsXNC7J",
+  "previous_version_glb_id": "1mPhyoH4qowLDWsjugoPkG906r8g8XFG_",
+  "completed_at_utc": "2026-12-17T22:15:00Z",
+  "proposed_status": "ready_for_qa",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_siege_tower.glb",
+      "drive_file_id": "1xQg-mgkuN2zVGxSBPJpvJztR3UsjEKrF",
+      "view_url": "https://drive.google.com/file/d/1xQg-mgkuN2zVGxSBPJpvJztR3UsjEKrF/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 507272,
+      "size_kb": 495.38,
+      "sha256": "be1ed77239bc1ea1998c67c957bd2d1ecef9bdd70f2d6944b31cb40cdc1c5a27"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO18_qin_tower_qa.jpg",
+      "drive_file_id": "1y9gk2k4HdjqItbWn7IyRRQjPyBr3mJ4u",
+      "view_url": "https://drive.google.com/file/d/1y9gk2k4HdjqItbWn7IyRRQjPyBr3mJ4u/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95",
+      "size_bytes": 405754,
+      "size_kb": 396.24,
+      "sha256": "a3cd7d1c513fe8fe346b1099b14612cb38569248a7de1537821e677c14f518fc"
+    }
+  ],
+  "metrics": {
+    "triangles": 1026,
+    "triangle_budget": 1200,
+    "indexed_vertices": 1972,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "bounds_min": [-1.61, 0.0, -2.69],
+    "bounds_max": [1.61, 7.82, 2.69],
+    "pivot": [0.0, 0.0, 0.0],
+    "max_nrm_unit_err": 1e-07,
+    "max_tan_dot_n": 0.0,
+    "nan_inf_count": 0,
+    "embedded_pbr_maps": 10,
+    "pbr_texture_tier": "v9_launch_polish_hd_4x512_6x256",
+    "emissive_factor": [0.98, 0.45, 0.13],
+    "scene_nodes_total": 18,
+    "socket_count": 14,
+    "new_sockets_v9": ["Socket_Brazier_Light", "Socket_Siege_Crew_Push"],
+    "sockets": [
+      "Socket_Bridge_Pivot",
+      "Socket_Bridge_Landing",
+      "Socket_Wheel_FL",
+      "Socket_Wheel_FR",
+      "Socket_Wheel_RL",
+      "Socket_Wheel_RR",
+      "Socket_Deck_Archer_L",
+      "Socket_Deck_Archer_R",
+      "Socket_Brazier_Top",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground",
+      "Socket_Brazier_Light",
+      "Socket_Siege_Crew_Push"
+    ]
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v8.0.0",
+    "auditor_drive_id": "1x1FAnzvamjCplqUJG_iM6UnV9OyH6hVf",
+    "flags": "--tasks VO18 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "[VO30 QA] Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1 | v7: 1/1 | v8: 1/1",
+    "visual_qa_verified": true
+  },
+  "v9_upgrades": [
+    "Mở rộng hệ điểm neo Socket_* từ 12 lên 14 nút (18 scene nodes): bổ sung Socket_Brazier_Light [0.0, 7.22, 0.67] tách nguồn đèn điểm khỏi cụm lửa đỉnh tháp và Socket_Siege_Crew_Push [0.0, 1.15, -1.65] đồng bộ kíp đẩy công thành VO12/VO22 v9",
+    "Tinh chỉnh PBR Launch Polish v9.0.0 HDR-sRGB (UnsharpMask 130% + warm brazier rim-bounce + S-curve 1.06x) trên 3 bản đồ Albedo 512x512 HD và tăng cường lõi lửa Emissive 512x512 PNG (emissiveFactor [0.98, 0.45, 0.13]) trong dung lượng 495.38 KB (<= 600 KB)",
+    "Nhúng metadata 3 tầng Phase 9 (gltf.asset.extras + gltf.extras + Root_Qin_Siege_Tower.extras) chuẩn rc-steam-1.0-v9 / seed 20261219 / SteamDeck_OLED_60FPS + Desktop_4K_Ready, vượt qua VO30 v8.0.0 --strict-v8 (PASS 2/2, 0 WARN, 0 FAIL)"
+  ]
+}

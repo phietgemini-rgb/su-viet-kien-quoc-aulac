@@ -1,0 +1,46 @@
+{
+  "job_id": "REFINE_PG28_v2",
+  "base_task_id": "PG28",
+  "worker_id": "pg05_26e4",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_ENV_QA",
+  "title": "Preset ánh sáng 4 thời khắc Đông Sơn (Stylized PBR Painterly Realism v2.0)",
+  "status": "completed_qa_verified",
+  "schema_version": "2.1.0",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "completed_at_utc": "2026-12-17T14:48:30Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/environment/env_sky_lighting_presets.json",
+      "drive_file_id": "1tSUZ25S6zF0NBrXJMz41B5TQESUW-vIJ",
+      "view_url": "https://drive.google.com/file/d/1tSUZ25S6zF0NBrXJMz41B5TQESUW-vIJ/view?usp=drivesdk",
+      "size_bytes": 29456,
+      "sha256": "196b3c83831f47b945e2a6cf15ebb635064bc8f1b980ece51f68c9f86e6ec9b6",
+      "mime_type": "application/json"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG28_lighting_v2_qa.jpg",
+      "drive_file_id": "1LGaBWu7lzaurMqxaTEoeToryRv7iAZ87",
+      "view_url": "https://drive.google.com/file/d/1LGaBWu7lzaurMqxaTEoeToryRv7iAZ87/view?usp=drivesdk",
+      "size_bytes": 555960,
+      "sha256": "39e25d0454fbf7bc1c9a217cd3ba186dfed24660c01e7ab1dc35767267c6536c",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1160"
+    }
+  ],
+  "v2_upgrades_summary": [
+    "Tương thích ngược 100% khóa JSON v1 (dawn_build, noon_sun, dusk_alert, night_siege) đồng thời bổ sung Three.js r160+ SRGBColorSpace, useLegacyLights=false và cấu hình PMREMGenerator 256px cho phản xạ đồng thau.",
+    "Hoàn thiện đủ 8 nhóm pbr_material_calibration (bổ sung aulac_lacquer_red_gold và enemy_qin_iron_crimson) khớp trọn bộ 7 bảng màu ASSET_STYLE_CONTRACT.json v2.0.",
+    "Bổ sung 3-Split Cascaded Shadow Maps (CSM), tham số tán xạ bầu trời (sky_scattering), sương mù tầng thấp ven hào Hoàng Giang (aerial_perspective_height_fog), vector cầu điều hòa IBL (sh_irradiance_rgb), đèn lồng cung điện + đuốc công thành quân Tần và chỉ số độ tương phản RTS (rts_readability_metrics).",
+    "Xuất ảnh kiểm định PBR 3D thực tế PG28_lighting_v2_qa.jpg (1600x1160 JPEG Q95) render trực tiếp từ thông số JSON lên Kỳ đài Trống Đồng Ngọc Lũ + 4 cầu hiệu chuẩn vật liệu (Stone, Wood, Lacquer, Bronze)."
+  ],
+  "verification": {
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "backward_compatible_v1_keys": true,
+    "presets_count": 4,
+    "pbr_material_groups": 8,
+    "qa_image_visually_verified": true
+  }
+}

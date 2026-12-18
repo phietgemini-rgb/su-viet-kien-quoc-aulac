@@ -1,0 +1,57 @@
+{
+  "report_id": "REFINE_PG27_v11_report",
+  "task_id": "REFINE_PG27_v11",
+  "asset_id": "PG27",
+  "worker_id": "pg27_5e2a",
+  "account": "phiet.gemini@gmail.com",
+  "phase": "Stylized_PBR_v11.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-18T00:07:00Z",
+  "status": "PASS",
+  "deliverables": {
+    "env_coloa_heightmap.glb": {
+      "drive_id": "1N9hWtcz2_XcjxXK5Fi0qkim70xfwCvJf",
+      "view_url": "https://drive.google.com/file/d/1N9hWtcz2_XcjxXK5Fi0qkim70xfwCvJf/view?usp=drivesdk",
+      "bytes": 430184,
+      "kb": 420.1,
+      "delta_vs_v10_bytes": -8224,
+      "sha256": "37a0a4e7928458f4575a0acee09bbbb01a4ea6b4c2765c9b23ad0affc84e8bf7"
+    },
+    "env_coloa_terrain_layout.json": {
+      "drive_id": "1AjKoi3osmSAIS3vV9p9Rkg7dZl-dMXxB",
+      "view_url": "https://drive.google.com/file/d/1AjKoi3osmSAIS3vV9p9Rkg7dZl-dMXxB/view?usp=drivesdk",
+      "schema_version": "11.0.0",
+      "bytes": 148387,
+      "sha256": "b87aa79eebccb920f53eae0e0655bab1bbb2a3074ae225ece0afb57aa10009cf"
+    },
+    "PG27_terrain_qa_v11.jpg": {
+      "drive_id": "1oo7_H52nSMumdo2u6pzW_DwLUMDAeNiR",
+      "view_url": "https://drive.google.com/file/d/1oo7_H52nSMumdo2u6pzW_DwLUMDAeNiR/view?usp=drivesdk",
+      "resolution": "1600x1040",
+      "bytes": 424998,
+      "sha256": "4bc1e9a5477980a28b308485641806bc0ddb582dbbc4a7a35acd183738e06ea0"
+    }
+  },
+  "qa_metrics": {
+    "triangles_total": 1490,
+    "triangles_terrain": 1458,
+    "triangles_water": 32,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "budget_triangles_max": 1500,
+    "budget_draw_calls_max": 3,
+    "budget_glb_bytes_max": 1048576,
+    "textures_pure_24bit_png": "7/7",
+    "max_normal_dev": 0.003868,
+    "nan_inf_count": 0,
+    "water_level_glb_y_m": 0.6,
+    "water_level_world_y_m": 0.0,
+    "night_siege_emissive_anchors": 38
+  },
+  "v11_upgrades": [
+    "Added the Imperial Crossbow Training Yard (Bai Tap No Lien Chau) at (32, 34) with compacted ochre sand, shooting lane markings, and bronze target rings.",
+    "Added 4-quadrant dark-emerald bamboo grove framing (R > 116m) and cut-stone moat revetment coping (#B8A990) along inner moat cardinal crossings.",
+    "Expanded Night Siege Emissive from 34 to 38 warm anchors (+2 Archery Training Yard braziers, +2 Inner-Ring Watch-Torches).",
+    "Applied 2-pass 3x3 binomial bevel smoothing before optimal Z-refinement normal quantization (max_dev=0.003868), reducing GLB size by -8,224 B (-1.9%) vs v10 (420.10 KB vs 428.13 KB) with 7/7 pure 24-bit Lossless PNGs."
+  ]
+}

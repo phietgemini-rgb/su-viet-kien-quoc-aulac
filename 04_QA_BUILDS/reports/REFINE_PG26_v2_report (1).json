@@ -1,0 +1,71 @@
+{
+  "report_id": "REFINE_PG26_v2",
+  "task_id": "PG26",
+  "phase": 2,
+  "worker_id": "pg16_b4e9",
+  "schedule_name": "Chạy tự động AULAC PG16",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed_qa_ready",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "art_direction": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords)",
+  "source_v1": {
+    "path": "02_ASSETS_3D/environment/env_banner_flags_aulac.glb",
+    "drive_file_id": "1vqT5VJ_xpLDSyswdpbr7TOXR-Kri24G2",
+    "size_bytes": 768868
+  },
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/environment/env_banner_flags_aulac_v2.glb",
+      "drive_file_id": "1pU2KqJuofFKSYKKAfchBPzgd4_UUj2Bf",
+      "view_url": "https://drive.google.com/file/d/1pU2KqJuofFKSYKKAfchBPzgd4_UUj2Bf/view?usp=drivesdk",
+      "size_bytes": 597852,
+      "size_kb": 583.84,
+      "sha256": "886fe2fead9be27ef1d40f4cc2204fae91af82723886d9e20aacc058ceeb73f9"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG26_flags_qa_v2.jpg",
+      "drive_file_id": "1RfZEvDO3fefoj9Cy0Y9gfb9paGvWtFgj",
+      "view_url": "https://drive.google.com/file/d/1RfZEvDO3fefoj9Cy0Y9gfb9paGvWtFgj/view?usp=drivesdk",
+      "size_bytes": 296046,
+      "sha256": "29b675020422f7bbeab902c148d316aa99536791eb31f277ce6a1f439a5863ac"
+    }
+  ],
+  "metrics": {
+    "gltf_version": 2,
+    "triangles": 1470,
+    "poly_budget_environment": "150-1500",
+    "vertices": 1314,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "size_mb": 0.57,
+    "max_mb": 1.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-3.4864, 0.0, -0.52],
+    "bbox_max": [3.4864, 5.22, 0.52],
+    "nan_inf_count": 0,
+    "crease_angle_deg": 38.0,
+    "textures_count": 10,
+    "texture_max_dim_px": 512,
+    "has_emissive_map": true,
+    "nodes_preserved": [
+      "env_banner_flags_aulac",
+      "Banner_Aulac_Standard",
+      "Banner_Aulac_Pennant",
+      "Banner_Enemy_Warning"
+    ],
+    "materials": [
+      "Mat_Ironwood_Stone",
+      "Mat_DongSon_Bronze",
+      "Mat_Lacquer_Silk_Banners"
+    ]
+  },
+  "upgrades_applied": [
+    "Nâng cấp Albedo Mat_Ironwood_Stone từ 256px lên 512px (thớ gỗ lim ấm #482C18–#A27244 có khe ghép, bệ đất nện Cổ Loa phân tầng #7C5C3A–#CAA476 + rêu nhẹ & AO chân đế), Normal scale 1.15, AO strength 0.85.",
+    "Nâng cấp Albedo Mat_DongSon_Bronze từ 256px lên 512px (đồng Đông Sơn gò búa #8C6824–#C79A3B kèm patina xanh đồng #4A7C6F tự nhiên ở hõm), Metallic 0.42–0.96, Roughness 0.22–0.66, Normal scale 1.05, AO strength 0.85.",
+    "Tinh chỉnh Mat_Lacquer_Silk_Banners 512px dệt lụa sơn mài đỏ–vàng Đông Sơn & cờ cảnh báo sắt–đỏ thẫm có nếp gấp ánh sáng mềm, bổ sung Emissive map 256px (emissiveFactor [0.32, 0.24, 0.14]) nổi bật hoa văn vàng và chữ V cảnh báo lúc hoàng hôn/đêm công thành.",
+    "Tính lại smooth normals theo diện tích có ngưỡng crease angle <= 38°, bảo toàn cấu trúc node gốc và pivot tâm đáy (0.0, 0.0, 0.0), 0 NaN/Inf.",
+    "Tối ưu dung lượng GLB xuống 583.8 KB (giảm 171 KB so với v1 750.8 KB dù tăng độ phân giải Albedo và thêm Emissive map)."
+  ],
+  "finished_at_utc": "2026-12-17T14:45:10Z"
+}

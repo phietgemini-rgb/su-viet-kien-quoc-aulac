@@ -1,0 +1,66 @@
+{
+  "job_id": "REFINE_PG05_v5",
+  "base_task_id": "PG05",
+  "worker_id": "pg07_c3b7",
+  "owner_slot": "PG07",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_BUILDING",
+  "title": "Mô hình 3D Điện An Dương Vương (L1–L3) — Stylized PBR Painterly Realism v5.0",
+  "status": "completed_qa_verified",
+  "version": 5,
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "completed_at_utc": "2026-12-17T17:50:55Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_palace_l1_l3_v5.glb",
+      "drive_file_id": "1V3YYR4K-mzVfe8LhdNCWMNaTRofS1HGG",
+      "view_url": "https://drive.google.com/file/d/1V3YYR4K-mzVfe8LhdNCWMNaTRofS1HGG/view?usp=drivesdk",
+      "size_bytes": 802972,
+      "sha256": "bed5ee32a058682c9fb35745ef378b50e3172f9ce88f29b6e4e7c5e297885fc8",
+      "mime_type": "model/gltf-binary"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG05_palace_v5_qa.jpg",
+      "drive_file_id": "16tGafMGdON_Zt_Rdg-aMEI4g4gwzTc6U",
+      "view_url": "https://drive.google.com/file/d/16tGafMGdON_Zt_Rdg-aMEI4g4gwzTc6U/view?usp=drivesdk",
+      "size_bytes": 467326,
+      "sha256": "80e0dddbfea0a941096c4fdeef229f4b2cb5e94fee3411da99ed5f76e73ef10e",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1080"
+    }
+  ],
+  "geometry_and_pbr_metrics": {
+    "total_tris": 2424,
+    "per_level": {
+      "Level_1": { "tris": 410, "draw_calls": 4 },
+      "Level_2": { "tris": 768, "draw_calls": 4 },
+      "Level_3": { "tris": 1246, "draw_calls": 4 }
+    },
+    "total_verts": 6052,
+    "materials_count": 4,
+    "embedded_textures_count": 13,
+    "texture_resolution_px": 512,
+    "pbr_sets": [
+      "Mat_StoneLaterite (Albedo/Normal/ORM)",
+      "Mat_IronwoodRoof (Albedo/Normal/ORM)",
+      "Mat_DongSonBronze (Albedo/Normal/ORM)",
+      "Mat_LacquerGlow (Albedo/Normal/ORM/Emissive)"
+    ],
+    "required_nodes_present": ["Level_1", "Level_2", "Level_3"],
+    "pivot_grounded_min_y_zero": true,
+    "zero_nan_inf": true
+  },
+  "v5_upgrades_over_v4": [
+    "Tách từ 1 atlas 512px dùng chung (4 textures ở v4) sang 4 bộ vật liệu Stylized PBR 512x512 độc lập (13 embedded textures gồm Albedo/Normal/ORM + Emissive).",
+    "Giảm 41.6% số đỉnh dư (10,371 -> 6,052 verts) và gọn nhẹ hơn trong ngân sách tam giác (3,457 -> 2,424 tris), đảm bảo <= 4 draw calls/cấp độ và 784.2 KB (<= 1.5 MB).",
+    "Sửa chuẩn hướng pháp tuyến outward-facing trên mái cong hình thuyền Đông Sơn (bắt sáng đất nung rõ nét, không tối mặt trái), nâng nổi thanh bờ nóc và cặp tượng Chim Lạc đồng thau ở cả 3 cấp độ L1–L3.",
+    "Hoàn thiện hiệu ứng phát sáng Đêm công thành (Night Siege Emissive) trên đỉnh đồng, đèn lồng và cửa sổ tầng mái vương điện L3."
+  ],
+  "verification": {
+    "gltf2_magic_valid": true,
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "qa_image_visually_verified": true
+  }
+}

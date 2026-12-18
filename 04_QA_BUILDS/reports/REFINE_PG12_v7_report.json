@@ -1,0 +1,89 @@
+{
+  "task_id": "REFINE_PG12_v7",
+  "base_task_id": "PG12",
+  "asset_name": "Thành đất nện Cổ Loa thẳng & góc 3 cấp (Level_1..Level_3: Straight_L1..L3, Corner_L1..L3)",
+  "category": "buildings",
+  "edition": "Stylized PBR Painterly Realism v7.0 Sovereign Edition",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg21_4c7e",
+  "account": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-17T20:10:45Z",
+  "status": "PASS",
+  "drive_artifacts": {
+    "asset_glb": {
+      "filename": "bld_wall_straight_corner.glb",
+      "file_id": "1LF7nu61anMfB1iE7ci-IhugrgvK5gyW4",
+      "view_url": "https://drive.google.com/file/d/1LF7nu61anMfB1iE7ci-IhugrgvK5gyW4/view?usp=drivesdk",
+      "parent_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 1102716,
+      "size_mb": 1.0516,
+      "sha256": "a2f3a77dc95be4ecfb10cffd6570a551f9bd3f9e9db597860efb20525416a51d"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG12_wall_qa_v7.jpg",
+      "file_id": "1qx7W0ERFax_fshqL5Vy9tJ0VvjOu55HB",
+      "view_url": "https://drive.google.com/file/d/1qx7W0ERFax_fshqL5Vy9tJ0VvjOu55HB/view?usp=drivesdk",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1060",
+      "format": "JPEG Q95",
+      "size_bytes": 588270,
+      "sha256": "c0ce71e58939c7e889d1d989e9b7a93ba9af83eb992351d37ad7aa25294a4377"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG12_v7.lock.json",
+      "file_id": "10gLbQCwFhqh9SFcAaovkRBpp7Geh98Jw",
+      "view_url": "https://drive.google.com/file/d/10gLbQCwFhqh9SFcAaovkRBpp7Geh98Jw/view?usp=drivesdk"
+    }
+  },
+  "strict_audit": {
+    "tool": "qa_buildings_env_audit_pack_v7.py",
+    "status": "PASS",
+    "issues": [],
+    "warnings": [],
+    "pbr_v7_score": 100,
+    "pbr_v6_score": 100,
+    "pbr_v5_score": 100,
+    "pbr_v4_score": 100,
+    "material_factors_valid": true,
+    "tangent_frame_ok": true,
+    "tangent_present_primitives": 6,
+    "tangent_unit_max_dev": 0.0,
+    "active_level_max_draw_calls": 2,
+    "draw_calls_by_level": {
+      "Level_1": 2,
+      "Level_2": 2,
+      "Level_3": 2
+    },
+    "total_tris": 1576,
+    "tris_budget_range": [400, 3500],
+    "total_verts": 4728,
+    "materials_count": 1,
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "degenerate_triangles": 0,
+    "uv_oob_count": 0,
+    "pivot_min_y": 0.0,
+    "center_xz": [0.0, 0.0],
+    "bbox_min": [-3.12, 0.0, -2.475],
+    "bbox_max": [3.12, 6.82, 2.475],
+    "pbr_maps": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "occlusionTexture",
+      "emissiveTexture"
+    ],
+    "embedded_textures_bytes": {
+      "PG12_atlas_albedo_v7": 409497,
+      "PG12_atlas_normal_v7": 195870,
+      "PG12_atlas_orm_v7": 218240,
+      "PG12_atlas_emissive_v7": 35326
+    }
+  },
+  "v6_to_v7_upgrades": [
+    "Khắc phục triệt để 2 lỗi FAIL của bản v6 trên bộ kiểm định v7: chuẩn hóa emissiveFactor về [1.0, 0.72, 0.35] (material_factors_valid = true) và tổ chức phân cấp 3 tầng Level_1..Level_3 (active_level_max_draw_calls = 2/4) giữ trọn 6 biến thể Straight_L1..L3 và Corner_L1..L3.",
+    "Bổ sung đầy đủ thuộc tính TANGENT VEC4 chuẩn đơn vị cho 6/6 primitive (tangent_unit_max_dev = 0.0) và chuyển toàn bộ 4 bản đồ PBR 512x512 sang PNG không nén mất dữ liệu (0 JPEG artifacts).",
+    "Nâng cấp mỹ thuật Stylized PBR v7.0: phân tầng đất nện Cổ Loa, khớp buộc lạt lũy tre, khe ván gỗ lim, mái ngói đất nung nung lò, kè đá đục sâu AO, khiên đồng Đông Sơn 14 tia khắc nổi phủ rỉ đồng xanh verdigris và lõi lửa Emissive gác đêm."
+  ]
+}

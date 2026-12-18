@@ -1,0 +1,69 @@
+{
+  "schema_version": "10.0.0",
+  "phase": "phase_10_day_one_master_v10",
+  "release_candidate": "rc-steam-1.0-v10",
+  "release_tier": "day-one-master-v10",
+  "day_one_master_v10_ready": true,
+  "task_id": "VO20",
+  "title": "Mô hình 3D Chủ tướng địch (Boss Đợt cuối) — Day-One Master v10.0.0",
+  "owner": "phiet.veo01@gmail.com",
+  "worker_id": "vo20_7c3f",
+  "schedule_name": "AULAC_VO20",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T23:25:30Z",
+  "target_profiles": ["SteamDeck_OLED_60FPS", "Desktop_4K_Ready"],
+  "desktop_4k_ready": true,
+  "colorblind_safe_palette": true,
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_general_boss.glb",
+      "drive_file_id": "1hFcWJhfhOOZ247K3HO4mZOek_BwW4Q89",
+      "drive_url": "https://drive.google.com/file/d/1hFcWJhfhOOZ247K3HO4mZOek_BwW4Q89/view?usp=drivesdk",
+      "size_bytes": 533052,
+      "size_kb": 520.56,
+      "sha256": "9084b7cf1c10e58f6c54839fe9b2c775f9440025bccb18e82de2cce48081274f"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO20_qin_boss_qa_v10.jpg",
+      "drive_file_id": "1hXS1WxQNv9cGaFtlMDD_tmSNXuW4rK9O",
+      "drive_url": "https://drive.google.com/file/d/1hXS1WxQNv9cGaFtlMDD_tmSNXuW4rK9O/view?usp=drivesdk",
+      "size_bytes": 363134,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95",
+      "sha256": "50b2367fef6d902db812507d46dd5ddba0289f025fe5e792263ef4502f966555"
+    }
+  ],
+  "technical_metrics": {
+    "gltf_version": 2,
+    "triangles": 1108,
+    "triangle_budget": "250..1200",
+    "vertices_indexed": 1367,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "bounds_min": [-0.6822, 0.0, -0.7177],
+    "bounds_max": [0.7915, 3.4124, 0.9221],
+    "scale_multiplier": 1.4,
+    "max_normal_unit_error": 6e-08,
+    "max_tangent_dot_normal": 9e-08,
+    "embedded_textures": 10,
+    "hd_textures_512px": 4,
+    "pbr_textures_256px": 6,
+    "socket_anchors": 16,
+    "scene_nodes": 20,
+    "metadata_tiers": ["gltf.extras", "gltf.asset.extras", "root_node.extras"]
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v10.0.0",
+    "auditor_drive_id": "1AW8mUo56qoyE5rnTb5JevIZhqLjp8PWH",
+    "self_test": "48/48 PASS",
+    "flags": "--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --require-all",
+    "summary": "PASS: 2/2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2..v10: 1/1",
+    "visual_inspection": "Verified 6-angle 2x-SSAA contact sheet + 10 PBR thumbnails + 16 non-overlapping socket labels via view_file."
+  },
+  "changelog_v10": [
+    "Upgraded 3-tier gltf/asset/root extras to Day-One Master v10.0.0 (phase_10_day_one_master_v10, rc-steam-1.0-v10, day-one-master-v10, day_one_master_v10_ready: true).",
+    "Added Socket_Shoulder_L and Socket_Shoulder_R (16 total Socket_* anchors, 20 scene nodes) wired into vfx_hooks for Boss pauldron impact/aura VFX.",
+    "Added day_one_telemetry hooks (boss_phase_thresholds [0.66, 0.33], enrage_vfx_socket, cinematic_intro_focus, steam_achievement_hook ACH_DEFEAT_QIN_GENERAL_CH1).",
+    "Rendered updated 1600x1200 JPEG Q95 contact sheet VO20_qin_boss_qa_v10.jpg displaying all 16 non-overlapping socket callouts."
+  ]
+}

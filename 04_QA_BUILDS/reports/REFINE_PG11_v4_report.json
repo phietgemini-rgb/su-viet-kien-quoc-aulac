@@ -1,0 +1,66 @@
+{
+  "job_id": "REFINE_PG11_v4",
+  "base_task_id": "PG11",
+  "phase": "PHASE_2_STYLIZED_PBR_UPGRADE",
+  "version": 4,
+  "lane": "ASSET_BUILDING",
+  "worker_id": "pg11_c259",
+  "owner_account": "phiet.gemini@gmail.com",
+  "schedule_name": "AULAC_PG11",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE4 / Manor Lords)",
+  "status": "completed",
+  "qa_verdict": "PASS",
+  "started_at_utc": "2026-12-17T16:22:08Z",
+  "completed_at_utc": "2026-12-17T16:22:45Z",
+  "supersedes_report_id": "13_bSLydwsF2qjSm5l9UfFhpu1yQj_UTY",
+  "outputs": {
+    "glb": {
+      "filename": "bld_barracks_l1_l3.glb",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_file_id": "1868AhV4PblTvYq1iLDceUjNSZhS5b-VW",
+      "view_url": "https://drive.google.com/file/d/1868AhV4PblTvYq1iLDceUjNSZhS5b-VW/view?usp=drivesdk",
+      "size_bytes": 887908,
+      "size_kb": 867.1,
+      "sha256": "43ff34d5b15e73b1df7188ec5603ff478a164fb13523c55dae8b94ec22ed7055"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG11_barracks_qa_v4.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1jJFlbMNoVOnvaBp5AoyNkUASuTK9zIVc",
+      "view_url": "https://drive.google.com/file/d/1jJFlbMNoVOnvaBp5AoyNkUASuTK9zIVc/view?usp=drivesdk",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 466260,
+      "sha256": "5ddb6d5d172cc6439cc5f7340a88b1147c99029e270f0fcefb8f8ef0a1ea57c2"
+    }
+  },
+  "qa_metrics": {
+    "gltf_magic": "glTF v2",
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "nodes": ["bld_barracks_l1_l3_root", "Level_1", "Level_2", "Level_3"],
+    "total_triangles": 3449,
+    "triangle_budget_max": 3500,
+    "total_vertices": 10347,
+    "draw_calls": 3,
+    "draw_call_budget_max": 4,
+    "materials": [
+      "Mat_Barracks_Architecture_PBR",
+      "Mat_Barracks_DongSon_Bronze_PBR",
+      "Mat_Barracks_Torch_Emissive_PBR"
+    ],
+    "atlas_resolution": "512x512 (Albedo sRGB, Tangent Normal Linear strength 3.2, ORM Linear)",
+    "shading": "Smooth beveled normals (crease <= 38 deg) + VEC4 tangents",
+    "nan_or_inf_count": 0,
+    "levels": {
+      "Level_1": {"triangles": 759, "vertices": 2277, "dimensions_m": [6.193, 3.74, 5.0], "min_y": 0.0},
+      "Level_2": {"triangles": 1182, "vertices": 3546, "dimensions_m": [7.477, 4.51, 6.012], "min_y": 0.0},
+      "Level_3": {"triangles": 1508, "vertices": 4524, "dimensions_m": [8.698, 6.42, 6.88], "min_y": 0.0}
+    }
+  },
+  "upgrade_notes": [
+    "Bổ sung bậc tam cấp đá và ngưỡng cửa hiên (+Z) cho cả 3 cấp độ L1–L3, cùng hệ thống con sơn gỗ lim đỡ mái cong hình thuyền (eave brackets).",
+    "Hoàn thiện đọc hình sân tập từ góc top-down RTS: thêm thanh gỗ vạch bắn nỏ (firing line), mốc đá đo cự ly đội hình và các thùng gỗ đai đồng đựng tên nỏ (quiver barrels).",
+    "Bổ sung cặp trụ đá đỉnh đồng chắn cổng Học viện Cao Lỗ (L3) cùng hòm gỗ đựng đầu mũi giáo đồng dự phòng cạnh Trống Đồng Ngọc Lũ.",
+    "Tăng cường độ sắc nét Normal Map (strength 2.8 -> 3.2), tối ưu ngân sách tam giác lên 3.449/3.500 tris (98,5% budget), 867,1 KB (<= 1,5 MB), 3/4 draw calls, 0 NaN/Inf."
+  ]
+}

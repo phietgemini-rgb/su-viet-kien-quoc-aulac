@@ -1,0 +1,33 @@
+{
+  "schema_version": "9.0.0",
+  "report_type": "REFINE_V9_LAUNCH_POLISH",
+  "report_id": "REFINE_VO26_v9_report",
+  "task_id": "VO26",
+  "phase": "phase_9_launch_polish_v9",
+  "version": "9.0.0",
+  "release_tier": "launch-polish-v9",
+  "target_platforms": ["SteamDeck_OLED_60FPS", "Desktop_4K_Ready"],
+  "worker_id": "vo26_v9_5a1e",
+  "account": "phiet.veo01@gmail.com",
+  "timestamp_utc": "2026-12-17T21:37:38Z",
+  "qa_status": "PASS",
+  "v9_launch_polish_highlights": [
+    "Added V9_LAUNCH_POLISH_MANIFEST (version 9.0.0, launch-polish-v9, steamCloudSchema svkq.audio.v9, -14.0 LUFS / -1.0 dBTP ceiling / -6.0 dB max alert ducking).",
+    "Added setDifficultyAudioProfile(tier) synchronizing 3 difficulty tiers with VO23_v9 (STORY_HISTORICAL 0.75x, STANDARD_AULAC 1.00x, LEGENDARY_CO_LOA 1.35x) to scale war-drum tension, alert ducking depth, and Boss Trieu Da aura gain.",
+    "Added handleAudioContextInterruption(reason) and recoverFromAudioContextLoss() for Steam Deck sleep/resume and audio output hot-swap, preserving and restoring active BGM track and pending cue queue.",
+    "Added getLaunchPolishHeadroomReport() verifying -14 LUFS loudness target, -1.0 dBTP true-peak safety, and alert ducking headroom.",
+    "Added runLaunchPolishSelfCheck() passing 8/8 checks across v5..v9 invariants, Steam Cloud schema svkq.audio.v9 (490 / 2048 B), and FNV-1a-32 v9 signature (907e0452).",
+    "Verified with VO30 qa_units_ui_audit_pack.py v8.0.0 using all 7 strict flags (--strict-pbr through --strict-v8 --require-all): PASS 1/1, 0 WARN, 0 FAIL."
+  ],
+  "deliverables": {
+    "code_audio_procedural_js_id": "1cDq-QySWQXMyVPKYFSP7gnme3Dc9JmL_",
+    "code_audio_procedural_js_url": "https://drive.google.com/file/d/1cDq-QySWQXMyVPKYFSP7gnme3Dc9JmL_/view?usp=drivesdk",
+    "qa_contact_sheet_id": "1xjjFJs8l1i_0Ye1K0UWEjcQ9qB3cBIb9",
+    "qa_contact_sheet_url": "https://drive.google.com/file/d/1xjjFJs8l1i_0Ye1K0UWEjcQ9qB3cBIb9/view?usp=drivesdk"
+  },
+  "sha256": "50b3d4e086836c31342f095ac08807c0a42c67d84e84478b366ca8459b8f5807",
+  "bytes": 153568,
+  "lines": 3635,
+  "auditor_summary": "[VO30 QA] Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0",
+  "runtime_summary": "VO26_V9_LAUNCH_POLISH_ALL_PASS (8/8 self-check, 3 difficulty tiers, sleep/resume recovery OK, -1.0 dBTP headroom compliant, Sig 907e0452, svkq.audio.v9 490/2048 B, 52 SFX, dispose zero-leak)"
+}

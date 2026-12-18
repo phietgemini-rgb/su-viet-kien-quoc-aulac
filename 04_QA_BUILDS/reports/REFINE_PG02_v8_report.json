@@ -1,0 +1,67 @@
+{
+  "job_id": "REFINE_PG02_v8",
+  "task_id": "PG02",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg01_b586",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG01",
+  "completed_at_utc": "2026-12-17T21:23:40Z",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1",
+  "schema_version": "8.0.0",
+  "supersedes_version": "7.0.0",
+  "qa_status": "PASS",
+  "qa_score": 100,
+  "lock_file_id": "1WW8SUPRJ8nVLZpNtTPipicVUHb-2ZVuU",
+  "baseline_v7_ref": {
+    "spec_file_id": "1M63Gkpf8RtD9IkH4uSl114N9miS9P47h",
+    "report_file_id": "1Q0TSWGropQJN0WMmuxFVrxm88stahwTK"
+  },
+  "deliverables": {
+    "spec_json": {
+      "path": "01_DATA_REFS/specs/buildings_catalog_v8.json",
+      "file_id": "1p20xPi1qp41TsU_1dQGrSYy5pB0DOJ87",
+      "view_url": "https://drive.google.com/file/d/1p20xPi1qp41TsU_1dQGrSYy5pB0DOJ87/view?usp=drivesdk",
+      "bytes": 292952,
+      "sha256": "0ee70f732fccdd26aae620aebc864af8ae6f29e4eaca177e4ac926e085cd0f5b"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG02_buildings_catalog_v8_qa.jpg",
+      "file_id": "1oaUAqEhF2IQPeGYrOcX67fqELwZANL08",
+      "view_url": "https://drive.google.com/file/d/1oaUAqEhF2IQPeGYrOcX67fqELwZANL08/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "bytes": 277070,
+      "jpeg_quality": 95,
+      "sha256": "8a5391419b22e6306d5d5ffe18ccd599098ae01a0eb4f0a5c34697ae3feaa392"
+    }
+  },
+  "qa_checks": {
+    "verdict": "PASS",
+    "backward_compatibility_v1_to_v7": true,
+    "v7_keys_preserved": 32,
+    "v8_total_top_keys": 37,
+    "core_buildings_count": 10,
+    "core_tiers_l1_l3_count": 30,
+    "companion_structures_count": 6,
+    "all_monotonic_ehp_pass": true,
+    "all_monotonic_height_pass": true,
+    "all_monotonic_vision_pass": true,
+    "all_monotonic_cumulative_cost_pass": true,
+    "v8_or_higher_mapped_assets": 15,
+    "v9_mapped_assets": 1,
+    "v7_queued_mapped_assets": 1,
+    "v8_completion_pct": 93.75,
+    "pg28_v8_brdf_classes_bound": 5,
+    "pg30_v8_hard_gates_aligned": 10,
+    "zero_nan_inf": true,
+    "zero_todo_placeholders": true,
+    "utf8_clean": true,
+    "visual_qa_inspected": true
+  },
+  "v8_upgrade_highlights": [
+    "Nâng cấp schema_version 7.0.0 -> 8.0.0, bảo toàn 100% 32 khóa gốc v1..v7 trên 10 công trình chính (30 cấp L1–L3) và 6 công trình phụ trợ Cổ Loa.",
+    "Đồng bộ v8_live_asset_sync_manifest lên 15/16 tài sản PG05..PG20 đạt v8+ (93.75%, gồm PG15 đã lên v9, chỉ còn PG12 ở hàng đợi v7), liên kết chéo trực tiếp với PG01 v8, PG03 v8, PG28 v8 và PG30 v8.",
+    "Bổ sung v8_pbr_brdf_and_exposure_binding gắn 16/16 công trình vào 5 lớp BRDF bảo toàn năng lượng (<= 0.95), AuLacLightingV8UBO (24 uniforms / 352 B std140), auto-exposure <= 1.25 EV và bóng tán tre/mây 42m–88m của PG28 v8.",
+    "Bổ sung v8_difficulty_tier_siege_resilience tính TTK sống sót L3 theo 3 bậc độ khó PG03 v8 (Story 0.75x / Standard 1.00x / Legendary 1.35x) và ma trận v8_pg30_10_gate_compliance_matrix (G1..G10, 9/9 self-test)."
+  ]
+}

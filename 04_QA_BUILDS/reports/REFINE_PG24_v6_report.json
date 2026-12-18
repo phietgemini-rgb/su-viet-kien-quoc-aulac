@@ -1,0 +1,86 @@
+{
+  "job_id": "REFINE_PG24_v6",
+  "task_id": "PG24",
+  "version": "v6",
+  "task_title": "Mô hình 3D Thuyền gỗ dân sự & bè tre sông Hoàng Giang",
+  "lane": "ASSET_ENVIRONMENT",
+  "phase": "Pha 2 — Stylized PBR v6.0 (Unified ORM 5-Channel PBR Atlas + Night-Siege Emissive)",
+  "worker_id": "pg03_f50e",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_id": "110d757e-1e35-43a6-8724-1877c4b3e151",
+  "schedule_name": "Chạy tự động AULAC PG03",
+  "completed_at_utc": "2026-12-17T18:40:40Z",
+  "status": "PASS",
+  "style_contract_version": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1",
+  "lock_file_id": "1Gn7JMlrBQDVxOT1iWTul6XctMwpt7gWs",
+  "asset": {
+    "filename": "env_wooden_boats_civil.glb",
+    "drive_file_id": "1XMlubjSaBKsiSQrtF78XjVG31-GqKYhW",
+    "drive_view_url": "https://drive.google.com/file/d/1XMlubjSaBKsiSQrtF78XjVG31-GqKYhW/view?usp=drivesdk",
+    "folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+    "size_bytes": 624816,
+    "size_kb": 610.17,
+    "sha256": "083e49dde0305e57da0e071849f5304c3681f1af447bc18c6d596375bce09bac",
+    "total_tris": 1479,
+    "budget_max_tris": 1500,
+    "total_verts": 2399,
+    "draw_calls": 3,
+    "budget_max_draw_calls": 3,
+    "dimensions_m": [7.73, 2.53, 5.33],
+    "bbox_min": [-3.865, 0.0, -2.665],
+    "bbox_max": [3.865, 2.53, 2.665],
+    "pivot": [0.0, 0.0, 0.0],
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "has_nan_inf": false,
+    "crease_smooth_deg": 38.0,
+    "node_tris": {
+      "Boat_Sampan_Fishing": 461,
+      "Raft_Bamboo_Grain": 567,
+      "Boat_Cargo_Skiff": 451
+    },
+    "pbr_atlas_5ch_unified_orm": {
+      "resolution": "512x512",
+      "tiles": 8,
+      "textures_count": 4,
+      "maps": [
+        "Albedo (256c MedianCut PNG)",
+        "Sobel Unit Normal (24-bit Lossless PNG)",
+        "Packed ORM: R=Occlusion, G=Roughness, B=Metallic (256c PNG)",
+        "Emissive Lanterns (256c PNG)"
+      ],
+      "emissive_factor": [1.0, 0.86, 0.52],
+      "occlusion_strength": 0.9
+    }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG24_boats_v6_qa.jpg",
+    "drive_file_id": "1XZzqZKLmgqqfk-NaTcgwe_URIErJv-AF",
+    "drive_view_url": "https://drive.google.com/file/d/1XZzqZKLmgqqfk-NaTcgwe_URIErJv-AF/view?usp=drivesdk",
+    "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+    "format": "JPEG Q95",
+    "resolution": "1600x1080",
+    "size_bytes": 415456,
+    "sha256": "0c3635ad680b315ba96451d2f9fc4adb8290f737325933c7f9db9c8b17feb9c6",
+    "panels": [
+      "1. Hero 3/4 Trước-Phải: Đội thuyền nan, bè tre lương thực & thuyền hàng (Daytime)",
+      "2. Cận cảnh Trước-Trái: Thuyền nan mui cong, giỏ cá & bè tre 7 cây (Daytime)",
+      "3. Góc 3/4 Phía Sau: Thuyền gỗ lim, bánh lái, chum gốm & cờ đuôi nheo (Daytime)",
+      "4. Night-Siege Emissive: Đèn dầu đồng Đông Sơn rực sáng trên sông đêm"
+    ]
+  },
+  "qa_checks": {
+    "tris_budget_400_1500": true,
+    "draw_calls_le_3": true,
+    "file_size_le_1_5_mb": true,
+    "pivot_bottom_center": true,
+    "zero_nan_inf": true,
+    "unified_orm_5ch_pbr_512": true,
+    "visual_inspection_passed": true
+  },
+  "upgrades_vs_v5": [
+    "Nâng gấp đôi mật độ hình khối bo cong mượt (673 -> 1.479 tris <= 1.500) cho thân thuyền nan trát dầu rái, mui tre đan cong, bè tre 7 cây buộc mây, bao thóc, chum gốm và thuyền gỗ lim chở hàng có mũi đồng Đông Sơn & bánh lái.",
+    "Hợp nhất 1 vật liệu Unified PBR v6.0 (4 ảnh 512x512: Albedo, Sobel Unit Normal lossless, Packed ORM [AO/Roughness/Metallic], Emissive Lanterns) giúp giữ trọn 5 kênh PBR chỉ với 610,17 KB và 3/3 draw calls.",
+    "Bổ sung góc kiểm định Night-Siege Emissive 1600x1080 Q95 chứng thực 3 đèn dầu đồng Đông Sơn rực sáng trên mặt sông Hoàng Giang ban đêm."
+  ]
+}

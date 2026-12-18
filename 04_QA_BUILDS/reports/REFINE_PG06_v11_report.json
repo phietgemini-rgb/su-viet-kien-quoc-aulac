@@ -1,0 +1,94 @@
+{
+  "task_id": "REFINE_PG06_v11",
+  "base_task_id": "PG06",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG18",
+  "worker_id": "pg18_9c2b",
+  "account": "phiet.gemini@gmail.com",
+  "version": "v11.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at": "2026-12-18T00:54:15Z",
+  "status": "PASS",
+  "qa_score": 100,
+  "deliverables": {
+    "glb_model": {
+      "filename": "bld_house_l1_l3_v11.glb",
+      "drive_file_id": "1y4ziwejdy2HdnjX10Y5-xdjqtR_0wJc7",
+      "drive_url": "https://drive.google.com/file/d/1y4ziwejdy2HdnjX10Y5-xdjqtR_0wJc7/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "file_size_bytes": 541844,
+      "file_size_kb": 529.14,
+      "delta_size_vs_v10_pct": -41.62,
+      "sha256": "b43b4ee68114b32b2a65ad507aa7a1bc48e72073f4a5fcc1adc7e2807258b253"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG06_house_v11_qa.jpg",
+      "drive_file_id": "1TUxLgtcXIVRwCwDaGZRf4iXdo43ec6YA",
+      "drive_url": "https://drive.google.com/file/d/1TUxLgtcXIVRwCwDaGZRf4iXdo43ec6YA/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1060",
+      "file_size_bytes": 359223,
+      "panels": 6,
+      "inline_displayed": true
+    },
+    "lock_file": {
+      "filename": "REFINE_PG06_v11.lock.json",
+      "drive_file_id": "1OVfnrbOhh3B52rY-zYSdjatYpNMy76eQ",
+      "drive_url": "https://drive.google.com/file/d/1OVfnrbOhh3B52rY-zYSdjatYpNMy76eQ/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "canonical_hierarchy": [
+      "HouseAuLac_Root",
+      "HouseAuLac_Root/Level_1/House_Stilt_Thatch_L1",
+      "HouseAuLac_Root/Level_2/House_LimWood_Veranda_L2",
+      "HouseAuLac_Root/Level_3/House_Noble_LacHau_L3"
+    ],
+    "total_triangles": 2112,
+    "triangle_budget": "400-3500",
+    "total_vertices": 4322,
+    "index_type": "UINT16",
+    "draw_calls_per_level": 1,
+    "total_draw_calls": 3,
+    "materials_count": 1,
+    "material_name": "mat_aulac_house_l1_l3_pbr_v11",
+    "textures": {
+      "format": "Pure Lossless PNG (4x 512x512, 8-tile 4x2 unified atlas, 0 JPEG)",
+      "channels": ["baseColor", "normal", "occlusionRoughnessMetallic", "emissive"],
+      "bytes": {
+        "tex_house_albedo_v11": 126658,
+        "tex_house_normal_v11": 119795,
+        "tex_house_orm_v11": 57138,
+        "tex_house_emissive_v11": 13943
+      }
+    },
+    "normal_map_max_dev": 0.00479,
+    "normal_map_mean_z": 0.9886,
+    "orm_ao_mean": 190.3,
+    "orm_rough_mean": 165.4,
+    "tangents": "Orthonormal MikkTSpace VEC4 TANGENT (max_ortho_err: 1.26e-7, 62-deg crease smoothing)",
+    "level_breakdown": {
+      "Level_1": {"node": "House_Stilt_Thatch_L1", "triangles": 592, "vertices": 1196, "draw_calls": 1, "min_y": 0.0, "max_y": 5.14},
+      "Level_2": {"node": "House_LimWood_Veranda_L2", "triangles": 594, "vertices": 1200, "draw_calls": 1, "min_y": 0.0, "max_y": 5.4376},
+      "Level_3": {"node": "House_Noble_LacHau_L3", "triangles": 926, "vertices": 1926, "draw_calls": 1, "min_y": 0.0, "max_y": 7.2196}
+    },
+    "bounding_box_m": {
+      "min": [-3.8076, 0.0, -2.82],
+      "max": [3.8076, 7.2196, 3.4]
+    },
+    "integrity_checks": {
+      "min_y_grounded": 0.0,
+      "nan_or_inf_count": 0,
+      "oob_indices_count": 0,
+      "uv_oob_count": 0,
+      "ridge_beam_z_fighting": "NONE"
+    }
+  },
+  "v11_upgrades_over_v10": [
+    "Giam 41.6% dung luong GLB (529.1 KB vs 906.4 KB o v10) trong khi van giu 100% 4 kenh Pure Lossless PNG 512x512 (0 JPEG) va 1 Draw Call moi cap (3 DC tong).",
+    "Nang cap chi tiet kien truc & storytelling Lac Viet cho ca 3 cap (2,112 tris / 3,500): L1 bo sung chan tang da, cau thang go khia, chum dat nung & cuoi duoi gam san, dau dao sung trau; L2 bo sung nen da ong bac thang, hien go lim son son thep vang, mai che phu & co Lac Viet; L3 Phu De Lac Hau 2 tang mai chong diem mu thuyen, lu huong dong Dong Son, hoa van Mat Troi Dong Son & Chim Lac dau dao.",
+    "Tang do sau Cavity AO (orm_ao_mean: 190.3) va chuan hoa Normal Map chat che (normal_map_max_dev: 0.00479, MikkTSpace TANGENT max_ortho_err: 1.26e-7).",
+    "Mo rong contact sheet kiem dinh tu 4 goc len 6 goc (1600x1060 JPEG Q92) gom L1/L2/L3 Hero Daylight, Progression Lineup, RTS Gameplay Top-Down Read va Night Siege PG28."
+  ]
+}

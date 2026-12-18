@@ -1,0 +1,85 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "report_id": "REFINE_PG20_v8",
+  "task_id": "PG20",
+  "phase": "phase_8_stylized_pbr_v8",
+  "target_version": "8.0",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg20_3e8a",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG20",
+  "status": "completed",
+  "qa_verdict": "PASS",
+  "completed_at_utc": "2026-12-17T20:20:50Z",
+  "asset_title": "Mô hình 3D Xưởng chế tạo tên đồng 3 cạnh & bệ lắp máy ném đá (Stylized PBR v8.0)",
+  "lane": "ASSET_BUILDING",
+  "lock_file_id": "1or-ojgeAwW2lMLlL5cB5mqlXOJOTS3GN",
+  "supersedes_v7_report_id": "1GtOT8GYpPznezutteEoxn4nSNETyyZQL",
+  "outputs": {
+    "glb": {
+      "filename": "bld_armory_siege_workshop.glb",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_file_id": "1Uw0ytt0F72LCqwk0u2Ndn4FNbcJqf5KQ",
+      "view_url": "https://drive.google.com/file/d/1Uw0ytt0F72LCqwk0u2Ndn4FNbcJqf5KQ/view?usp=drivesdk",
+      "size_bytes": 738892,
+      "size_kb": 721.57,
+      "size_mb": 0.7047,
+      "sha256": "b9f925106a4a3c99eab15e84675c1013ba3c35bfcb825e4eb51bb12d7e8cd4a8"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG20_armory_v8_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "15MM37Ww3EU4VgAjqpxa7jDb8rtys22Xp",
+      "view_url": "https://drive.google.com/file/d/15MM37Ww3EU4VgAjqpxa7jDb8rtys22Xp/view?usp=drivesdk",
+      "resolution": "1600x1020",
+      "format": "JPEG Q95",
+      "size_bytes": 328079,
+      "sha256": "5832631153cb4ad6c2fc2a3e1d602a7380cdcf23867d7eb5ee76e4d30807e69f"
+    }
+  },
+  "metrics": {
+    "format": "glTF 2.0 binary (.glb)",
+    "gltf_magic_valid": true,
+    "coordinate_system": "+Y up / +Z forward, 1 unit = 1m",
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "bbox_min": [-4.615, 0.0, -3.0125],
+    "bbox_max": [4.615, 6.16, 3.0125],
+    "dimensions_m": [9.23, 6.16, 6.025],
+    "nan_inf_count": 0,
+    "max_normal_dev": 0.0,
+    "smooth_vertex_ratio": 0.7022,
+    "crease_angle_deg": 38.0,
+    "explicit_vec4_tangents": true,
+    "triangles_total": 3492,
+    "triangles_budget": "400..3500",
+    "vertices_total": 5246,
+    "materials_count": 1,
+    "draw_calls": 4,
+    "embedded_textures_count": 4,
+    "texture_resolution_px": 512,
+    "sobel_normal_strength": 3.30,
+    "ao_strength": 0.94,
+    "night_emissive_boost": 2.25,
+    "pbr_maps": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "occlusionTexture",
+      "emissiveTexture"
+    ],
+    "hierarchy": "PG20_Armory_Siege_Workshop_Root -> [Armory_Foundation_Plinth, Armory_Main_Hall, Bronze_Forge_And_Arrows, Siege_Catapult_Yard]",
+    "node_triangles": {
+      "Armory_Foundation_Plinth": 252,
+      "Armory_Main_Hall": 1248,
+      "Bronze_Forge_And_Arrows": 960,
+      "Siege_Catapult_Yard": 1032
+    }
+  },
+  "v7_to_v8_upgrades": [
+    "Bổ sung thanh giằng chéo mái hiên gỗ lim kiểu kiến trúc AoE IV / Manor Lords trong Armory_Main_Hall (+24 tris), ống bễ thổi lò & muôi rót đồng nóng chảy trong Bronze_Forge_And_Arrows (+24 tris), và cụm ròng rọc tời đồng treo trên khung chữ A tại Siege_Catapult_Yard (+12 tris), đưa tổng đa giác lên sát trần tối ưu 3.492/3.500 tris (4 DC / 1 Material).",
+    "Nâng độ sâu Sobel tangent-space Normal Map (3.10 -> 3.30), tăng độ sâu hốc tối ORM-AO (0.90 -> 0.94) và cường độ phát sáng Emissive Đêm công thành (2.15 -> 2.25) trên bộ 4x512px PNG PBR Atlas.",
+    "Duy trì tỷ lệ đỉnh bo mềm <=38° đạt 70,22%, sai số pháp tuyến đơn vị 0,000000, VEC4 TANGENT chuẩn Gram-Schmidt, tâm đáy (0.0, 0.0, 0.0) và 0 lỗi NaN/Inf."
+  ]
+}

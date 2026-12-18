@@ -1,0 +1,79 @@
+{
+  "schema_version": "10.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "phase_10_day_one_master_v10",
+  "release_candidate": "rc-steam-1.0-v10",
+  "release_tier": "day-one-master-v10",
+  "target_profile": "SteamDeck_OLED_60FPS_Desktop_4K_HDR",
+  "task_id": "VO11",
+  "result_id": "VO11_v10",
+  "title": "Mô hình 3D Hiệu kỳ thủ Chim Lạc (unit_aulac_bannerman.glb) — Day-One Master v10.0.0",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo11loop_v10_6a2c",
+  "schedule_name": "AULAC_VO11",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T22:31:45Z",
+  "lock_file": {
+    "filename": "REFINE_VO11_v10.lock.json",
+    "drive_id": "1_GGfcYnPxhVVJz9iFXpREZKm59bOcLkZ"
+  },
+  "outputs": [
+    {
+      "role": "asset_3d_glb",
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_bannerman.glb",
+      "drive_id": "1oZCA9nErjETT2CMZXWQTQ4GiHxlMjfjb",
+      "view_url": "https://drive.google.com/file/d/1oZCA9nErjETT2CMZXWQTQ4GiHxlMjfjb/view?usp=drivesdk",
+      "size_bytes": 597492,
+      "size_kb": 583.49,
+      "sha256": "a8450993ced78c213f504bf59a64eea081a3334474b27b7743ca24ef47027983"
+    },
+    {
+      "role": "qa_contact_sheet_jpg",
+      "path": "04_QA_BUILDS/contact_sheets/VO11_bannerman_qa.jpg",
+      "drive_id": "1vwmn164dNnXMmm1_GpI45pKj4crWyDi0",
+      "view_url": "https://drive.google.com/file/d/1vwmn164dNnXMmm1_GpI45pKj4crWyDi0/view?usp=drivesdk",
+      "size_bytes": 304544,
+      "size_kb": 297.41,
+      "resolution": "1600x1200",
+      "format": "JPEG_Q95",
+      "sha256": "399505c3e2414a27e4ce780467afc19ff61ce112172e533be270c921ec5ad322"
+    }
+  ],
+  "geometry_and_pbr_metrics": {
+    "triangles": 1184,
+    "triangle_budget_max": 1200,
+    "vertices_indexed": 1997,
+    "draw_calls": 3,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "nan_inf_count": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.7813, 0.0, -0.3242],
+    "bounds_max": [0.5165, 3.9213, 0.4594],
+    "scene_nodes": 20,
+    "socket_count": 16,
+    "new_v10_sockets": [
+      "Socket_Banner_Tail_L",
+      "Socket_Banner_Tail_R",
+      "Socket_Morale_AuraRing",
+      "Socket_Morale_Beacon_Sky",
+      "Socket_Formation_BuffAnchor",
+      "Socket_Shield_Emblem_VFX"
+    ],
+    "pbr_maps_total": 10,
+    "pbr_tier": "v10_day_one_master_hd_4x512_6x256",
+    "single_pass_albedo_source": "unit_aulac_bannerman_v6.glb",
+    "emissive_factor_chim_lac": [0.33, 0.24, 0.055],
+    "triple_tier_extras_synced": true,
+    "compat_releases": ["rc-steam-1.0-v7", "rc-steam-1.0-v8", "rc-steam-1.0-v9"]
+  },
+  "qa_verification": {
+    "auditor_script": "qa_units_ui_audit_pack.py",
+    "auditor_version": "9.0.0",
+    "auditor_drive_id": "1YFu_nE4Ml1hXpH7RC7zDu2NUDr3N63S9",
+    "flags": "--tasks VO11 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --require-all --no-write",
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2..v9: 1/1",
+    "visual_qa_inspected": true,
+    "visual_qa_status": "PASS"
+  }
+}

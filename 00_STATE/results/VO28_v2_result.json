@@ -1,0 +1,42 @@
+{
+  "task_id": "VO28",
+  "phase": "phase_2_refine_v2",
+  "version": 2,
+  "assigned_account": "phiet.veo01@gmail.com",
+  "worker_id": "vo28_v2_9f4b2c",
+  "completed_at_utc": "2026-12-17T14:55:35Z",
+  "proposed_status": "ready_for_qa",
+  "style_contract_version": "2.0.0",
+  "render_style": "Stylized PBR Painterly Realism",
+  "deliverables": [
+    {
+      "path": "03_SOURCE_CODE/ui/code_minimap_tactical.js",
+      "drive_file_id": "1bWz3t4A6Xh_JkQ3X0ux8sgONFauh8TZW",
+      "drive_url": "https://drive.google.com/file/d/1bWz3t4A6Xh_JkQ3X0ux8sgONFauh8TZW/view?usp=drivesdk",
+      "size_bytes": 75269,
+      "lines": 2035,
+      "module_version": "2.0.0"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO28_minimap_tactical_qa.jpg",
+      "drive_file_id": "1wKuY8ClSXF2QckyDy3hp4L6hIUSXYERm",
+      "drive_url": "https://drive.google.com/file/d/1wKuY8ClSXF2QckyDy3hp4L6hIUSXYERm/view?usp=drivesdk",
+      "size_bytes": 413657,
+      "resolution": "1600x920",
+      "format": "JPEG Q95"
+    }
+  ],
+  "upgrades_v2": [
+    "Đồng bộ bảng màu ASSET_STYLE_CONTRACT.json v2.0.0 (Stylized PBR Painterly Realism) cho cả 3 pha ánh sáng: Ngày (day), Hoàng hôn (dusk), Đêm (night).",
+    "Nâng cấp lớp địa hình offscreen cache 60 FPS với đổ bóng địa hình Tây Bắc (hillshade 315 độ), lũy đất nện Cổ Loa vát gờ sáng/bóng, rãnh ruộng lúa, bọt sóng Hoàng Giang & Đầm Cả, hoa văn Trống Đồng và thước tỉ lệ 50m.",
+    "Bổ sung lớp Threat Heatmap áp lực giao tranh quanh cụm quân địch/Boss, cảnh báo nhấp nháy cổng thành nguy kịch (<50% HP) và Auto-Ping khi địch đột nhập Thành Nội.",
+    "Hỗ trợ chuyển đổi song ngữ Việt/Anh (I18N VI/EN) trực tiếp trên thanh công cụ HUD, đồng bộ với module Bách Khoa Sử Việt VO29."
+  ],
+  "qa_verification": {
+    "node_syntax_check": "PASS",
+    "node_headless_unit_tests": "PASS (304 draw ops, 3 phases, threatPeak=2.2, breachedGates=1, autoPing=1, bilingual VI/EN)",
+    "vo30_qa_audit_pack": "PASS 1/1 (0 WARN, 0 FAIL, 0 MISSING)",
+    "utf8_clean": true,
+    "zero_todo_or_truncation": true
+  }
+}

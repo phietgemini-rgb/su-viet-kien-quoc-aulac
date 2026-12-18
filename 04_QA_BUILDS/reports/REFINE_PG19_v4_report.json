@@ -1,0 +1,100 @@
+{
+  "report_id": "REFINE_PG19_v4_report",
+  "task_id": "REFINE_PG19_v4",
+  "base_task_id": "PG19",
+  "asset_name": "Kỳ đài Trống Đồng Ngọc Lũ Hero",
+  "lane": "ASSET_BUILDING",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism v4.0 — AoE IV / Manor Lords)",
+  "worker_id": "pg19_f7b2",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at": "2026-12-17T16:20:20Z",
+  "lock_file_id": "1FQ29JGEzPWbbiDHZVKH51AI3idFhguvW",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_shrine_bronze_drum.glb",
+      "drive_file_id": "1KMMj286DTHPkacNQdLTRLkRwcRnix3cy",
+      "view_url": "https://drive.google.com/file/d/1KMMj286DTHPkacNQdLTRLkRwcRnix3cy/view?usp=drivesdk",
+      "size_bytes": 392976,
+      "size_mb": 0.3748,
+      "sha256": "ed946fdece170d0f74c0cf85cfafcc45d2171f5b18ce4842fc9588fde2cc86f9"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG19_shrine_qa.jpg",
+      "drive_file_id": "1DScOc5Ood2332AYaewJrrGSRQZ0hdUL9",
+      "view_url": "https://drive.google.com/file/d/1DScOc5Ood2332AYaewJrrGSRQZ0hdUL9/view?usp=drivesdk",
+      "size_bytes": 456046,
+      "resolution": "1600x1120",
+      "format": "JPEG Q95",
+      "sha256": "8255201496801208bf172c119642cf3b7e8632d6ff88af468bedb68f518f26aa"
+    }
+  },
+  "baseline_v3_comparison": {
+    "v3_report_id": "14sGYqSartfUP3JGfCeSX4fH_VABtVDPA",
+    "v3_glb_id": "1bGvQZWMHSbHCyV77_RQ6Fc7AkKlNuees",
+    "v3_size_bytes": 542532,
+    "v4_size_bytes": 392976,
+    "size_delta_bytes": -149556,
+    "size_delta_pct": -27.57,
+    "v3_triangles": 3498,
+    "v4_triangles": 3120,
+    "v3_textures_count": 14,
+    "v4_textures_count": 4,
+    "key_upgrades": [
+      "Hợp nhất toàn bộ 14 texture rời của v3 thành 1 PBR Atlas duy nhất (4x 512x512 Pure PNG: Albedo/Normal/ORM/Emissive) giúp giảm 27,57% dung lượng tệp xuống 0,3748 MB",
+      "Bổ sung TANGENT VEC4 tường minh cho 100% 4 primitive, chuẩn hóa pháp tuyến đơn vị (max_dev = 0.0) và bo cạnh mềm creased bevel <= 38 độ",
+      "Cấu trúc phân cấp 4 node ngữ nghĩa dưới Shrine_Bronze_Drum_Root với đài tam cấp bát giác, tứ trụ sơn son đỉnh chim Lạc, trống đồng Ngọc Lũ có 4 tượng cóc và vầng mặt trời 12 cánh + 4 đỉnh lửa emissive"
+    ]
+  },
+  "qa_audit_v3": {
+    "auditor": "qa_buildings_env_audit_pack_v3.py",
+    "pbr_v3_score": 100,
+    "breakdown": {
+      "geometry_bevel_30": 30,
+      "pbr_atlas_palette_30": 30,
+      "pivot_coords_20": 20,
+      "budget_drawcalls_20": 20
+    },
+    "issues": [],
+    "warnings": [],
+    "metrics": {
+      "triangles": 3120,
+      "vertices": 4506,
+      "draw_calls": 4,
+      "materials_count": 1,
+      "material_name": "Mat_Aulac_ShrineBronzeDrum_PBR_Atlas_v4",
+      "textures_count": 4,
+      "all_textures_pot": true,
+      "texture_sizes_bytes": {
+        "albedo_512": 41504,
+        "normal_512": 74956,
+        "orm_512": 23266,
+        "emissive_512": 12832
+      },
+      "pbr_channels": ["base_color", "normal", "metallic_roughness", "occlusion", "emissive"],
+      "zero_nan_inf": true,
+      "degenerate_triangles": 0,
+      "unit_normal_max_dev": 0.0,
+      "explicit_vec4_tangents": true,
+      "crease_angle_deg": 38.0,
+      "smooth_vertex_ratio": 0.6231,
+      "dihedral_shared_edges": 4324,
+      "dihedral_smooth_ratio": 0.7169,
+      "dihedral_crease_ratio": 0.2831,
+      "shading_classification": "stylized_pbr_smooth_bevel",
+      "pivot_min_y": 0.0,
+      "center_xz": [0.0, 0.0],
+      "bbox_min": [-4.84, 0.0, -4.84],
+      "bbox_max": [4.84, 6.1591, 4.84],
+      "nodes": {
+        "root": "Shrine_Bronze_Drum_Root",
+        "children": [
+          {"name": "Stone_RammedEarth_Podium", "triangles": 540, "vertices": 876},
+          {"name": "Ironwood_Lacquer_Cradle_Pillars", "triangles": 892, "vertices": 1340},
+          {"name": "DongSon_Bronze_Drum_SunAltar", "triangles": 1176, "vertices": 1568},
+          {"name": "Sacred_Brazier_Flames_SunEmissive", "triangles": 512, "vertices": 722}
+        ]
+      }
+    }
+  }
+}

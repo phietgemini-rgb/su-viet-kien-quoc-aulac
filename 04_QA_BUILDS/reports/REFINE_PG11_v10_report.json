@@ -1,0 +1,81 @@
+{
+  "job_id": "REFINE_PG11_v10",
+  "base_task_id": "PG11",
+  "title": "Nâng cấp Stylized PBR v10.0 — Doanh trại & Trường bắn Cao Lỗ (L1–L3)",
+  "phase": "PHASE_2_STYLIZED_PBR_UPGRADE",
+  "lane": "ASSET_BUILDING",
+  "version": 10,
+  "worker_id": "pg11_ebbe",
+  "schedule_id": "8b561aee-451c-4953-ab57-af9a4ce11db9",
+  "started_at_utc": "2026-12-17T22:05:45Z",
+  "completed_at_utc": "2026-12-17T22:06:15Z",
+  "status": "COMPLETED",
+  "qa_verdict": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "supersedes_report_id": "1nMBFU7pY8MXHb3oViZHBbmZ8Y8iXiPun",
+  "lock_file_id": "168smc6BZp5KQ2bLK2PRMtlWdKFTWUgZq",
+  "deliverables": {
+    "glb_asset": {
+      "filename": "bld_barracks_l1_l3.glb",
+      "drive_file_id": "1dSCf9NDY4E0rPzjWygDj0Q1NqPJrDjCV",
+      "view_url": "https://drive.google.com/file/d/1dSCf9NDY4E0rPzjWygDj0Q1NqPJrDjCV/view?usp=drivesdk",
+      "size_bytes": 895840,
+      "size_kb": 874.8,
+      "sha256": "ec9d2881ead3b529c1e3846a15d218140b94c4887365f509410ed3afa6c9a79c"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG11_barracks_qa_v10.jpg",
+      "drive_file_id": "1P7dsKvGlYIjtg1pEvU6F1i0nDjq4p1-h",
+      "view_url": "https://drive.google.com/file/d/1P7dsKvGlYIjtg1pEvU6F1i0nDjq4p1-h/view?usp=drivesdk",
+      "size_bytes": 513111,
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95",
+      "sha256": "54abb90dfc302d91447a2229fe0661d3aca93619e8cc77cda284624cb762dbb7"
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "gltf_magic_valid": true,
+    "axes": "+Y up, +Z forward, 1 unit = 1m",
+    "nodes": ["bld_barracks_l1_l3_root", "Level_1", "Level_2", "Level_3"],
+    "total_tris": 3485,
+    "budget_max_tris": 3500,
+    "total_verts": 10455,
+    "draw_calls": 3,
+    "budget_max_draw_calls": 4,
+    "materials": [
+      "Mat_Barracks_Architecture_PBR",
+      "Mat_Barracks_DongSon_Bronze_PBR",
+      "Mat_Barracks_Torch_Emissive_PBR"
+    ],
+    "pbr_atlas_resolution": "512x512",
+    "nan_inf_count": 0,
+    "levels": {
+      "Level_1": {
+        "tris": 725,
+        "verts": 2175,
+        "dims_m": [6.391, 3.76, 5.082],
+        "pivot_min_y": 0.0
+      },
+      "Level_2": {
+        "tris": 1200,
+        "verts": 3600,
+        "dims_m": [7.722, 4.52, 6.111],
+        "pivot_min_y": 0.0
+      },
+      "Level_3": {
+        "tris": 1560,
+        "verts": 4680,
+        "dims_m": [8.99, 6.46, 6.992],
+        "pivot_min_y": 0.0
+      }
+    }
+  },
+  "upgrade_notes": [
+    "Bổ sung máng/lu nước gỗ doanh trại (Timber Courtyard Rainwater Trough) đặt bên hông nhà chính đồng bộ trên cả 3 cấp độ (L1–L3).",
+    "Bổ sung cặp chóp đầu đao đồng thau Đông Sơn (Twin Dong Son Bronze Roof Finial Caps) ở hai đầu hồi mái Level 3.",
+    "Bổ sung dải đá bó vỉa sân chính (Entry Stone Curb Runner) trước bậc thềm doanh trại Level 3.",
+    "Tăng cường độ nổi PBR Normal Map từ 4.2 lên 4.3 trên bộ texture atlas 512x512 đóng gói và tối ưu đa giác đạt 3.485/3.500 tris."
+  ]
+}

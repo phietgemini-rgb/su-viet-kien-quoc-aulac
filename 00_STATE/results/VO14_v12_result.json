@@ -1,0 +1,74 @@
+{
+  "schema_version": "12.0.0",
+  "phase": "phase_12_definitive_edition_v12",
+  "release_tier": "definitive-edition-v12",
+  "release_candidate": "rc-steam-1.2-v12",
+  "target_platforms": ["SteamDeck_OLED_120Hz", "Desktop_4K_Ready", "Ultrawide_21_9_HDR"],
+  "task_id": "VO14",
+  "refine_task_id": "REFINE_VO14_v12",
+  "title": "Mô hình 3D Lính khiên nặng quân Tần (enemy_qin_shieldbearer.glb) — Pha 12 Definitive Edition v12.0.0",
+  "lane": "3D_UNITS_ENEMY",
+  "owner": "phiet.veo01@gmail.com",
+  "worker_id": "vo14_loop_v12_8c4e",
+  "schedule_name": "AULAC_VO14",
+  "lock_file_id": "1DumekALYv-ti4tCMYYznTladGcoJmQBp",
+  "previous_version_glb_id": "1Vg-PmA4jg429Uvqjoyl5x5kjM-5I3N1y",
+  "completed_at_utc": "2026-12-18T01:51:40Z",
+  "proposed_status": "ready_for_qa",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_shieldbearer.glb",
+      "file_id": "1D_Iu2dXHGaKP_tlMTIfoRO1j90Wv5LEC",
+      "view_url": "https://drive.google.com/file/d/1D_Iu2dXHGaKP_tlMTIfoRO1j90Wv5LEC/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 395080,
+      "size_kb": 385.82,
+      "sha256": "145ba8b2948623a1390563157c7d4bf623885d350572e5748abfffa2488c7b76",
+      "metrics": {
+        "triangles": 1200,
+        "tris_per_mesh": {
+          "Qin_Warrior_Lamellar_Body_PBR": 738,
+          "Qin_Tower_Shield_IronWood_PBR": 326,
+          "Qin_ShortSword_Fittings_PBR": 136
+        },
+        "vertices_indexed": 2155,
+        "weld_ratio_pct": 59.9,
+        "draw_calls": 3,
+        "crease_angle_deg": 36.0,
+        "max_normal_unit_error": 3.8e-08,
+        "max_tangent_dot_normal": 4e-08,
+        "embedded_pbr_maps": 10,
+        "texture_tier": "v12_definitive_hd_4x512_q95_6x256",
+        "socket_count": 20,
+        "scene_nodes_total": 24,
+        "dimensions_m": { "width": 0.943, "height": 2.025, "depth": 1.326 },
+        "pivot": [0.0, 0.0, 0.0]
+      }
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO14_qin_shield_qa_v12.jpg",
+      "file_id": "1uZgDy6cmhxvBriqbHZzKr95HHNEBBe1C",
+      "view_url": "https://drive.google.com/file/d/1uZgDy6cmhxvBriqbHZzKr95HHNEBBe1C/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "size_bytes": 594099,
+      "size_kb": 580.17,
+      "sha256": "a62d883f976bb34b1e0d9df78cb7571885809127e01a50d0ac886185e47b901c"
+    }
+  ],
+  "v12_upgrades": [
+    "Bổ sung Đỉnh đồng mũ trụ chỉ huy Tần vát nón (+12 tris -> 738 tris thân giáp; đạt đúng trần 1.200 / 1.200 tris với 2.155 đỉnh hàn chỉ mục hóa và 3 draw calls)",
+    "Mở rộng hệ điểm neo lên 20 Socket_* (24 scene nodes): thêm Socket_Mod_AccessorySlot (Steam Workshop Mod API 1.2.0) và Socket_Coop_TeamTintBadge (Co-Op 2P Team-Tint trên mặt đại khiên)",
+    "Nhúng metadata 3 tầng (gltf.extras + asset.extras + root node extras) chuẩn schema_version 12.0.0 / phase_12_definitive_edition_v12 / rc-steam-1.2-v12, tương thích ngược toàn phần v2..v11",
+    "Xuất ảnh QA 6 góc + 10 bản đồ PBR nhúng VO14_qin_shield_qa_v12.jpg (1600x1200 JPEG Q95) và đã duyệt trực quan đạt chuẩn"
+  ],
+  "verification": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v12.0.0",
+    "auditor_file_id": "1-2OTN5yzwG013VvQhkTSASHASjmF6HEe",
+    "flags": "--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --strict-v12 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1 | v7: 1/1 | v8: 1/1 | v9: 1/1 | v10: 1/1 | v11: 1/1 | v12: 1/1",
+    "visual_qa_verified": true
+  }
+}

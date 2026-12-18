@@ -1,0 +1,58 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO29",
+  "phase": "phase_2_stylized_pbr_v2",
+  "version": 2,
+  "worker_id": "vo19_b74e",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO19",
+  "title": "Module Bách Khoa Sử Việt song ngữ Việt/Anh (Pha 2 v2.0.0)",
+  "lane": "UI_CODE_PACKAGING",
+  "proposed_status": "ready_for_qa",
+  "style_contract_version": "2.0.0",
+  "module_version": "2.0.0",
+  "render_style": "Stylized PBR Painterly Realism",
+  "lock_file_id": "14qY9ImYpoha9knp908XX4AgVg7I1PTzn",
+  "completed_at_utc": "2026-12-17T15:09:20Z",
+  "deliverables": [
+    {
+      "path": "03_SOURCE_CODE/ui/code_campaign_codex.js",
+      "file_name": "code_campaign_codex.js",
+      "drive_file_id": "1jFhHkNAg9GlQ3JskaM5oJpYu7Tcva03g",
+      "drive_url": "https://drive.google.com/file/d/1jFhHkNAg9GlQ3JskaM5oJpYu7Tcva03g/view?usp=drivesdk",
+      "folder_id": "17Nh9EEXqIBkOC_JZsVKcE9m0gpqFtIMx",
+      "mime_type": "application/javascript",
+      "size_bytes": 174626,
+      "lines": 3434,
+      "sha256": "1ab0d45a06b95a3bbcaaa17ac4ddfad2f531ad52aae9448176ad8920f4a036dd"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO29_campaign_codex_qa.jpg",
+      "file_name": "VO29_campaign_codex_qa.jpg",
+      "drive_file_id": "1vv1GeYRfCigNKvf4tGR5-D0dZ49a11Cd",
+      "drive_url": "https://drive.google.com/file/d/1vv1GeYRfCigNKvf4tGR5-D0dZ49a11Cd/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "dimensions": "1600x960",
+      "jpeg_quality": 95,
+      "size_bytes": 391452,
+      "sha256": "af2dd894816d2e5195698e1a7fdd550021f8940a8a73ea0b683854e0d2042793"
+    }
+  ],
+  "upgrades_and_fixes": [
+    "Đồng bộ 100% bảng màu ASSET_STYLE_CONTRACT.json v2.0.0 (Stylized PBR Painterly Realism) cùng 3 pha ánh sáng Ngày (day) / Hoàng hôn (dusk) / Đêm (night) và cầu nối syncWithMinimap(VO28).",
+    "Khắc phục lỗi mất bộ gõ tiếng Việt (IME composition) khi tìm kiếm bằng cơ chế cập nhật từng phần _renderListAndDetail(), giữ nguyên phần tử input.",
+    "Mở rộng chỉ mục tìm kiếm sang trường architecture (kiến trúc & chất liệu) và stats kèm chấm điểm ưu tiên kết quả (title > tags > body).",
+    "Hiển thị trực tiếp biểu tượng SVG từ VO23/VO24 kèm bộ lọc làm sạch XSS sanitizeInlineSvg(), huy hiệu Mặt Trời Đông Sơn 12 tia và thẻ Hồ Sơ Chất Liệu PBR v2.0.0.",
+    "Bổ sung bảng Ma Trận Khắc Chế 16 cặp song ngữ VI/EN (getCounterMatrixTable), điều hướng phím (ArrowUp/ArrowDown, /, Alt+L, Esc), getTelemetry() và dọn sạch listener khi dispose()/re-init()."
+  ],
+  "qa_checks": {
+    "utf8_clean": true,
+    "zero_todo_or_placeholder": true,
+    "node_syntax_check": "PASS",
+    "unit_tests_headless_dom": "PASS (46/46 bilingual entries, 16 counter matchups, 3 lighting phases, IME partial render, XSS SVG sanitizer, 0 leaked keydown listeners)",
+    "qa_image_displayed_in_chat": true
+  },
+  "notes": "Hoàn tất nâng cấp Pha 2 v2.0.0 cho VO29 (code_campaign_codex.js) chuẩn Stylized PBR Painterly Realism, kiểm định Node.js v18.20.4 đạt 100% và xuất ảnh kiểm định JPEG Q95 1600x960."
+}

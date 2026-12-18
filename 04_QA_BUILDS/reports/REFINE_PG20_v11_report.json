@@ -1,0 +1,75 @@
+{
+  "task_id": "REFINE_PG20_v11",
+  "base_task_id": "PG20",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG20",
+  "worker_id": "pg20_b74d",
+  "owner": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "config_version": "PROJECT_CONFIG.json v2.1",
+  "completed_at": "2026-12-18T00:21:10Z",
+  "status": "PASS",
+  "lock_file_id": "1vBr_txiFKJ7gJCzK4lVg-jghsCffkTV3",
+  "upgraded_from": {
+    "version": "v10",
+    "glb_drive_file_id": "1zgaDnXg_6_OmKICMr8Qr0A_R7WI6-b-X",
+    "report_drive_file_id": "1OfvfRK52jazjEx3vdhV1nwRUTuLkc8HY"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_armory_siege_workshop_v11.glb",
+      "drive_folder": "02_ASSETS_3D/buildings",
+      "drive_file_id": "1MzE51ZC6hQP34AxkjGkRm79rP6kQDziN",
+      "view_url": "https://drive.google.com/file/d/1MzE51ZC6hQP34AxkjGkRm79rP6kQDziN/view?usp=drivesdk",
+      "size_bytes": 954216,
+      "delta_vs_v10_bytes": -1480,
+      "sha256": "bde50222dd89ebc036573843109196ffcf75d19aea05630a301497bc842a338c"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG20_armory_v11_qa.jpg",
+      "drive_folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1L14g9yXo-xPOgarnpYmZ7lM_zy90IGMc",
+      "view_url": "https://drive.google.com/file/d/1L14g9yXo-xPOgarnpYmZ7lM_zy90IGMc/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 301393,
+      "sha256": "fa833452690f844c3b5aa5a67219b05bd14f5793b9016bb80a92bde312538a7b",
+      "visually_inspected": true
+    }
+  },
+  "v11_upgrades": [
+    "Optimal 8-bit unit-length Normal Map re-normalization reducing max_dev nearly 2x from 0.005351 to 0.002964 (min_z=0.8039) on 512x512 Pure Lossless PNG.",
+    "Calibrated Albedo & ORM for strict BRDF energy cap <= 0.95 (sync PG28 v10 / PG01 v10), deeper cavity AO (occlusionTexture.strength = 0.94), and zero dark-noise emissive bleed (emissiveFactor = [1.0, 0.86, 0.56]).",
+    "Added grounded Dong Son bronze front threshold inspection plates (+2/+2/+4 = +8 tris, total 3,497 tris <= 3,500 budget) with re-orthonormalized MikkTSpace VEC4 tangents (max ortho_err 4.47e-08 < 1e-5).",
+    "Lossless PNG optimization reduced binary GLB size by -1,480 B vs v10 (954,216 B / 931.85 KB <= 1.5 MB) while maintaining 4x 512x512 Pure Lossless PNG (0 JPEG)."
+  ],
+  "technical_audit": {
+    "gltf_binary_valid": true,
+    "axes_and_units": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y": 0.0,
+    "nan_inf_errors": 0,
+    "node_names": ["Level_1", "Level_2", "Level_3"],
+    "total_triangles": 3497,
+    "total_vertices": 7013,
+    "polycount_budget": "400-3500",
+    "size_limit_bytes": 1572864,
+    "materials": 1,
+    "draw_calls_per_level": 1,
+    "double_sided": false,
+    "tangents": "Explicit MikkTSpace VEC4 (max ortho_err 4.47e-08 < 1e-5)",
+    "packed_textures": {
+      "count": 4,
+      "resolution": "512x512",
+      "format": "Pure Lossless PNG",
+      "maps": ["Albedo", "Normal", "ORM", "Emissive"],
+      "normal_max_dev": 0.002964,
+      "normal_min_z": 0.8039
+    },
+    "levels": {
+      "Level_1": {"triangles": 774, "vertices": 1551, "min_y": 0.0},
+      "Level_2": {"triangles": 1148, "vertices": 2303, "min_y": 0.0},
+      "Level_3": {"triangles": 1575, "vertices": 3159, "min_y": 0.0}
+    }
+  }
+}

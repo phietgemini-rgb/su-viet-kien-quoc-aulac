@@ -1,0 +1,90 @@
+{
+  "schema_version": "5.0.0",
+  "phase": "phase_5_gold_master",
+  "task_id": "VO07",
+  "refinement_id": "REFINE_VO07_v5",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo07_v5_6e4c",
+  "schedule_name": "AULAC_VO07",
+  "completed_at_utc": "2026-12-17T18:07:40Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Chiến thuyền mũi cong Đông Sơn (Âu Lạc Warboat — Gold Master v5.0.0)",
+  "lock_file_id": "1LQZ5IrQN4tmCImJ2TQvC19B59Ni41ZTZ",
+  "deliverables": [
+    {
+      "file_name": "unit_aulac_warboat.glb",
+      "rel_path": "02_ASSETS_3D/units_aulac/unit_aulac_warboat.glb",
+      "drive_file_id": "1_d2uQ-GJDQgm0Um5WdGgIZ8bxOAUGP3h",
+      "view_url": "https://drive.google.com/file/d/1_d2uQ-GJDQgm0Um5WdGgIZ8bxOAUGP3h/view?usp=drivesdk",
+      "size_bytes": 625584,
+      "size_kb": 610.92,
+      "sha256": "40f5ff2e9fd328641f67b2e65637fb1f1e34fbf5b3655aaf4022276b97b05f75"
+    },
+    {
+      "file_name": "VO07_warboat_qa.jpg",
+      "rel_path": "04_QA_BUILDS/contact_sheets/VO07_warboat_qa.jpg",
+      "drive_file_id": "1V7Ntz9a5QBqueF5o9bnQCAhCCs07calV",
+      "view_url": "https://drive.google.com/file/d/1V7Ntz9a5QBqueF5o9bnQCAhCCs07calV/view?usp=drivesdk",
+      "size_bytes": 329185,
+      "size_kb": 321.47,
+      "resolution": "1600x1080",
+      "sha256": "0a786ebbc369752e22e1d76382cdb5e54a72dbf421138d52911dfd7de56ac558"
+    }
+  ],
+  "v5_upgrades": [
+    "Upgraded 3 PBR Albedo atlases to 512x512 HD (JPEG Q84) and added 512x512 lossless PNG Emissive Dong Son Sun-Star & Chim Lac accents (emissiveFactor [0.22, 0.14, 0.04]) paired with 6x 256x256 lossless PNG Normal + ORM/AO maps (10 embedded textures total, 610.92 KB <= 614.4 KB).",
+    "Expanded tactical rigging to 10 Socket_* glTF nodes (Socket_Crossbow_Muzzle, Socket_Turret_Pivot, Socket_Bow_Prow_VFX, Socket_Bow_Wake, Socket_Stern_Wake, Socket_Oar_Splash_L, Socket_Oar_Splash_R, Socket_War_Drum_Audio, Socket_Banner_Flag_VFX, Socket_Unit_HUD) plus dual-level Gold Master v5.0.0 extras.",
+    "Preserved smooth crease <= 36 deg welded indexed geometry (1,107 tris, 2,318 verts, 3 draw calls), MikkTSpace-compatible TANGENT VEC4 (0 invalid), pivot (0, 0, 0), and 0 NaN/Inf.",
+    "Re-rendered 6-view 2x-SSAA PBR QA contact sheet (1600x1080 JPEG Q95) and verified visually with zero clipping or seam artifacts."
+  ],
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v4.0.0",
+    "auditor_drive_file_id": "1KWRcvQHvxDtKWv15YJ1-B2FnJ4pUBYk_",
+    "flags": "--tasks VO07 --strict-pbr --strict-v3 --strict-v4 --require-all",
+    "summary": {
+      "tasks": 1,
+      "files": 2,
+      "passed": 2,
+      "warnings": 0,
+      "failed": 0,
+      "missing": 0,
+      "glb_pbr_v2_ready": true,
+      "glb_pbr_v3_ready": true,
+      "glb_pbr_v4_ready": true
+    },
+    "glb_metrics": {
+      "gltf_version": 2,
+      "triangles": 1107,
+      "vertices": 2318,
+      "draw_calls": 3,
+      "indexed_primitives": 3,
+      "unindexed_primitives": 0,
+      "nan_inf_count": 0,
+      "zero_normal_count": 0,
+      "non_unit_normal_count": 0,
+      "has_tangents": true,
+      "zero_tangent_count": 0,
+      "invalid_tangent_w_count": 0,
+      "bounds_min_m": [-1.8119, 0.0, -3.98],
+      "bounds_max_m": [1.8119, 2.64, 3.98],
+      "dimensions_m": [3.624, 2.64, 7.96],
+      "pivot_xz_offset_m": 0.0,
+      "embedded_textures": 10,
+      "min_texture_px": 256,
+      "max_texture_px": 512,
+      "texture_tier": "v4_hd",
+      "pbr_channels": {
+        "albedo_materials": 3,
+        "normal_materials": 3,
+        "orm_materials": 3,
+        "ao_materials": 3,
+        "emissive_materials": 1,
+        "full_triplet_materials": 3,
+        "score": "3/3"
+      },
+      "socket_nodes_count": 10,
+      "extras_socket_count": 20,
+      "total_socket_anchors": 30
+    }
+  }
+}

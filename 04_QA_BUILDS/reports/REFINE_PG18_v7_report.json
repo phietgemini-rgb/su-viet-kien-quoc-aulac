@@ -1,0 +1,75 @@
+{
+  "job_id": "REFINE_PG18_v7",
+  "task_id": "PG18",
+  "version": "v7.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg14_3e8a",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG14",
+  "status": "PASS",
+  "qa_verdict": "PASS",
+  "qa_score": 100,
+  "completed_at_utc": "2026-12-17T19:42:10Z",
+  "asset_title": "Mô hình 3D Cầu gỗ & cầu đá nối 3 vòng thành Cổ Loa",
+  "previous_baseline": {
+    "job_id": "REFINE_PG18_v6",
+    "report_drive_id": "1zpodHVvEVgqTCF1rAfrFlGm2VWsV4Wxw",
+    "total_tris": 3080,
+    "total_verts": 5550,
+    "smooth_vertex_ratio": 0.1201,
+    "size_bytes": 505932
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_bridge_wooden_stone.glb",
+      "drive_id": "1nr_DnzTe7j6x4hcdI51HdCPnHqUu3qoz",
+      "drive_url": "https://drive.google.com/file/d/1nr_DnzTe7j6x4hcdI51HdCPnHqUu3qoz/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 538640,
+      "size_kb": 526.02,
+      "sha256": "1509992804338eb8974bc27ca7806b42a704128f070200d991375ebb7cf57277"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG18_bridge_v7_qa.jpg",
+      "drive_id": "1O6pXiaeYbW7rODA0JV0RC_Jno9_g9wGD",
+      "drive_url": "https://drive.google.com/file/d/1O6pXiaeYbW7rODA0JV0RC_Jno9_g9wGD/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1040",
+      "size_bytes": 488065,
+      "format": "JPEG Q95 (4-panel Hero/Night/RTS/Triple-Arch Profile)",
+      "sha256": "11264a8d49192004c7d9dda35a8ea549aad119c51202c2dc4f46fa4afc1f11a4"
+    },
+    "lock_file_id": "1cjgv6dq6iPNwTMy8qIPAcfdZTpISt7WP"
+  },
+  "metrics": {
+    "coordinate_system": "glTF 2.0 (+Y up, +Z forward, 1 unit = 1m)",
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-7.2, 0.0, -7.0],
+    "bbox_max": [7.77, 4.5408, 7.0],
+    "per_variant_footprint_m": "14.0 x 6.0",
+    "nodes": ["Bridge_Root", "Bridge_Wooden", "Bridge_Stone"],
+    "wooden_tris": 1560,
+    "wooden_verts": 2876,
+    "stone_tris": 1332,
+    "stone_verts": 2266,
+    "total_tris": 2892,
+    "triangle_budget": "<= 3000",
+    "total_verts": 5142,
+    "index_type": "UINT16",
+    "total_draw_calls": 2,
+    "materials": 1,
+    "material_name": "mat_coloa_bridge_unified_pbr_v7",
+    "atlas_resolution": "512x512",
+    "atlas_channels": ["Albedo", "Tangent-Space Normal (strength 3.5)", "ORM (AO 0.94/Roughness/Metallic)", "Night-Siege Emissive"],
+    "crease_angle_deg": 38.0,
+    "smooth_vertex_ratio": 0.7669,
+    "non_unit_normals": 0,
+    "nan_inf_count": 0
+  },
+  "upgrades_vs_v6": [
+    "Đưa tổng số tam giác từ 3,080 (vượt trần 3,000) xuống 2,892 tris (-188 tris) và giảm số đỉnh từ 5,550 xuống 5,142 verts (-408 verts) dùng chỉ số UINT16, giữ nguyên 2 draw calls và phân cấp 3 node (Bridge_Root, Bridge_Wooden, Bridge_Stone).",
+    "Tăng vọt tỷ lệ smooth shading từ 12.01% lên 76.69% (góc gãy <= 38 độ) cho trụ gỗ lim tròn, 3 nhịp vòm cuốn đá, trụ chắn sóng mũi thuyền và lan can uốn vòm mượt mà.",
+    "Nâng cấp bộ 4 bản đồ PBR 512x512 (Normal strength 3.5, phù điêu đồng Đông Sơn 12 tia sắc nét, 16 đèn lồng mái ngói đất nung phát sáng emissive ban đêm)."
+  ]
+}

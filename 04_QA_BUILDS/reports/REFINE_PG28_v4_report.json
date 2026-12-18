@@ -1,0 +1,60 @@
+{
+  "job_id": "REFINE_PG28_v4",
+  "task_id": "PG28",
+  "title_vi": "Preset ánh sáng 4 thời khắc Đông Sơn (Stylized PBR Painterly Realism v4.0)",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg28_9a3f",
+  "account": "phiet.gemini@gmail.com",
+  "version": 4,
+  "schema_version": "4.0.0",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "proposed_status": "ready_for_qa",
+  "qa_status": "PASS",
+  "completed_at_utc": "2026-12-17T16:13:50Z",
+  "supersedes_report": {
+    "job_id": "REFINE_PG28_v3",
+    "file_id": "1JQyV0dPssBmS-o1G_cPfGXWrbAO_eSvi",
+    "asset_file_id": "19_Wh4ztWzp8--8lAHaTeTSpI9O4KSSci"
+  },
+  "deliverables": {
+    "lighting_presets_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_folder": "02_ASSETS_3D/environment",
+      "drive_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "file_id": "1O0ANkUFneYx-mj-PbgPgOYkt004ieTev",
+      "view_url": "https://drive.google.com/file/d/1O0ANkUFneYx-mj-PbgPgOYkt004ieTev/view?usp=drivesdk",
+      "size_bytes": 50249,
+      "sha256": "8df1c28135388c2833d33829c30aa7da6fc030d4dc76063e8af98bd8125fc7d8",
+      "encoding": "UTF-8",
+      "nan_inf_count": 0
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG28_lighting_v4_qa.jpg",
+      "drive_folder": "04_QA_BUILDS/contact_sheets",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "file_id": "1aQyNMOU7ZO1K6QU_MCbSo9I5kDyqMAVr",
+      "view_url": "https://drive.google.com/file/d/1aQyNMOU7ZO1K6QU_MCbSo9I5kDyqMAVr/view?usp=drivesdk",
+      "dimensions_px": [1600, 1200],
+      "jpeg_quality": 95,
+      "size_bytes": 613776,
+      "sha256": "6a01dd2bc81cf167891d9d840e6fdbcdc1908a069257d8f8479edf3f17286ae9",
+      "visual_inspection": "PASS — 4 Stylized PBR v4 scenes with bamboo foliage SSS, Hoàng Giang water caustics, 6 GGX PBR spheres with tactical ally/enemy rim boost, 5-stop ACES+LUT tone curves, 4-tier GPU quality matrix, and 8-keyframe 24h continuous horizon gradient verified with zero text overlap."
+    }
+  },
+  "v4_upgrade_highlights": [
+    "100% backward-compatible with v1, v2, and v3 keys across dawn_build, noon_sun, dusk_alert, night_siege.",
+    "Added 4-Tier Adaptive GPU Quality Scaling (gpu_quality_tiers: low_mobile_webgl2, medium_balanced, high_desktop_pbr, ultra_webgpu_cinematic) for guaranteed 60fps RTS scalability.",
+    "Added 8-Keyframe Continuous 24h Time-of-Day Interpolation Table (continuous_tod_keyframes from 05:30 to 22:30) enabling seamless real-time Dong Son day-night progression.",
+    "Added per-preset Foliage & Bamboo Subsurface Scattering (foliage_subsurface_scattering) with wind sway and warm translucency for Co Loa bamboo groves & rice paddies.",
+    "Added per-preset Hoàng Giang Water Caustics & SSR Reflection parameters (water_caustics_ssr).",
+    "Added per-preset RTS Tactical Unit Rim-Light Boost (rts_tactical_rim_boost) enhancing Aulac vs Qin silhouette clarity at Dusk & Night.",
+    "Added per-preset 32³ 3D LUT Color Grading Profile (lut_color_grading_v4) and verified 5-stop ACES+LUT Tone Curve Audit (v4_tone_curve_audit: 4/4 PASS with shadow detail > 0.02 and HDR headroom < 0.995)."
+  ],
+  "v4_tone_curve_audit_summary": {
+    "dawn_build": {"in_0.05": 0.0586, "in_0.18": 0.3071, "in_0.50": 0.6645, "in_1.00": 0.8457, "in_2.50": 0.9707, "passesV4PbrGate": true},
+    "noon_sun": {"in_0.05": 0.0525, "in_0.18": 0.2855, "in_0.50": 0.6412, "in_1.00": 0.8289, "in_2.50": 0.9624, "passesV4PbrGate": true},
+    "dusk_alert": {"in_0.05": 0.0524, "in_0.18": 0.2823, "in_0.50": 0.6319, "in_1.00": 0.8151, "in_2.50": 0.9378, "passesV4PbrGate": true},
+    "night_siege": {"in_0.05": 0.0655, "in_0.18": 0.3241, "in_0.50": 0.6823, "in_1.00": 0.859, "in_2.50": 0.9779, "passesV4PbrGate": true}
+  }
+}

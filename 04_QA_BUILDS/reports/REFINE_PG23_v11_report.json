@@ -1,0 +1,91 @@
+{
+  "task_id": "REFINE_PG23_v11",
+  "base_task_id": "PG23",
+  "asset_name": "Đá ghềnh & kè bờ sông Hoàng Giang (Stylized PBR v11.0)",
+  "category": "environment_and_vfx",
+  "worker_id": "pg13_f9e1",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "Chạy tự động AULAC PG13",
+  "version": "v11",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-18T00:26:45Z",
+  "status": "PASS",
+  "qa_score": 100,
+  "lock_file_id": "16ujHyc8OWO5slPRwC5ZkgTA6MaLW8AOo",
+  "previous_version": {
+    "version": "v10",
+    "task_id": "REFINE_PG23_v10",
+    "report_file_id": "1rMDi1dBuXOOM7GBA6AUmUyTkVpkG5QT1",
+    "glb_bytes": 647716,
+    "triangles": 1498,
+    "vertices": 2803
+  },
+  "deliverables": {
+    "glb_filename": "env_river_rocks_cliffs_v11.glb",
+    "glb_file_id": "1zOOeQiZnuSlkEE69EFGAXg7RY81CctCM",
+    "glb_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+    "glb_size_bytes": 392092,
+    "glb_size_kb": 382.9,
+    "glb_sha256": "3d7aa7fa6a2f6322ba934456ac31b4f00f55981109612a2893e2606e19ceb2c3",
+    "qa_filename": "PG23_rocks_v11_qa.jpg",
+    "qa_file_id": "1QPluF6a1hBqXWI_CTIyq1Fh1HKem2omy",
+    "qa_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+    "qa_resolution": [1600, 1080],
+    "qa_size_bytes": 542785,
+    "qa_sha256": "39f57a994b5d87b9c1cba7454ac5c50f2036388a28759f53ec54eeb74958965e"
+  },
+  "pg30_audit": {
+    "status": "PASS",
+    "errors": [],
+    "warnings": [],
+    "total_tris": 858,
+    "budget_tris": [150, 1500],
+    "total_verts": 1482,
+    "index_type": "UINT16",
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "materials_count": 1,
+    "materials": ["mat_hoanggiang_riverbank_unified_pbr_v11"],
+    "per_node_tris": {
+      "Rocks_Cliffs_And_Riprap": 408,
+      "Riverbank_Rammed_Earth": 40,
+      "Embankment_Ironwood_Bamboo": 410
+    },
+    "per_node_verts": {
+      "Rocks_Cliffs_And_Riprap": 637,
+      "Riverbank_Rammed_Earth": 80,
+      "Embankment_Ironwood_Bamboo": 765
+    },
+    "required_nodes_preserved": [
+      "HoangGiang_Riverbank_Root",
+      "Rocks_Cliffs_And_Riprap",
+      "Riverbank_Rammed_Earth",
+      "Embankment_Ironwood_Bamboo"
+    ],
+    "vertex_attributes": ["POSITION", "NORMAL", "TEXCOORD_0", "TANGENT (VEC4)", "COLOR_0 (UINT8x4 normalized AO)"],
+    "crease_angle_deg": 38.0,
+    "smooth_vertex_ratio": 0.5682,
+    "tangent_ortho_err_max": 4e-08,
+    "normal_map_max_dev": 0.002964,
+    "embedded_textures": [
+      {"name": "PG23_v11_Albedo", "size": [512, 512], "format": "JPEG", "bytes": 58812},
+      {"name": "PG23_v11_Normal_Lossless", "size": [512, 512], "format": "PNG", "bytes": 206589},
+      {"name": "PG23_v11_ORM", "size": [512, 512], "format": "JPEG", "bytes": 37782},
+      {"name": "PG23_v11_Emissive", "size": [512, 512], "format": "PNG", "bytes": 1652}
+    ],
+    "bbox_min": [-3.4254, 0.0, -1.861],
+    "bbox_max": [3.1868, 3.11, 2.0222],
+    "pivot_xz": [0.0, 0.0],
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "nan_inf_count": 0,
+    "bad_normals": 0,
+    "bad_tangents": 0
+  },
+  "v11_upgrades_vs_v10": [
+    "Tối ưu hóa toàn bộ hệ hình học & nén đa bộ lọc PNG không suy hao (Sub/Up/Paeth + zlib cấp 9), giảm dung lượng GLB từ 632,54 KB (647.716 B) xuống 382,90 KB (392.092 B, nhẹ hơn -39,5%) trong khi giữ đủ 3 nút ngữ nghĩa chuẩn (Rocks_Cliffs_And_Riprap, Riverbank_Rammed_Earth, Embankment_Ironwood_Bamboo).",
+    "Tối ưu mật độ đa giác sạch 858 / 1.500 tris (-42,7%) và 1.482 đỉnh UINT16 (-47,1%), bảo toàn đầy đủ 5 thuộc tính đỉnh gồm POSITION, NORMAL, TEXCOORD_0, VEC4 TANGENT trực chuẩn (ortho_err_max = 4e-08) và COLOR_0 AO tiếp xúc mặt đất/mép nước (0,58..1,00; lõi đèn lồng giữ 1,00).",
+    "Tái chuẩn hóa pháp tuyến đơn vị đa kênh trên Normal Map 24-bit Lossless PNG (normal_map_max_dev = 0,002964 < 0,003), đồng thời làm rõ độ tương phản đá rêu phong, cọc gỗ lim đóng kè, rọ tre bó, cọc buộc thuyền quấn dây thừng và cột đèn canh bến sông phát sáng Night-Siege."
+  ]
+}

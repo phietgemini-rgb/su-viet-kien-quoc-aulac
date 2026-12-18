@@ -1,0 +1,79 @@
+{
+  "job_id": "REFINE_PG22_v4",
+  "task_id": "PG22",
+  "version": "v4.0",
+  "phase": "PHASE_4_STYLIZED_PBR_V4",
+  "status": "completed",
+  "qa_status": "PASS",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg22_3ead",
+  "completed_at_utc": "2026-12-17T16:32:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "outputs": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_banyan_ancient_trees.glb",
+      "file_id": "19ref0cXiWPegc3g3802-oHzbb7I_UVMr",
+      "view_url": "https://drive.google.com/file/d/19ref0cXiWPegc3g3802-oHzbb7I_UVMr/view?usp=drivesdk",
+      "bytes": 876900,
+      "sha256": "733fbf4eabc5cf569903b58b2d59c0927129bbe3b804418300c633c94a81fc95"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG22_trees_v4_qa.jpg",
+      "file_id": "15dssCHDpWAt7jk1msrX3XL8KN53PyCTG",
+      "view_url": "https://drive.google.com/file/d/15dssCHDpWAt7jk1msrX3XL8KN53PyCTG/view?usp=drivesdk",
+      "bytes": 638007,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "sha256": "2797f56d73b1f8f46cc3df75e5a58195fa08bdba150b0b7dea97b3e5a9ac8881"
+    }
+  },
+  "metrics": {
+    "total_triangles": 1482,
+    "triangle_budget": "150..1500",
+    "total_vertices": 2398,
+    "draw_calls": 3,
+    "draw_call_budget": "<= 3",
+    "materials": 1,
+    "textures_embedded": 4,
+    "texture_maps": {
+      "albedo_512": "512x512 sRGB PNG (251,260 B)",
+      "normal_512": "512x512 Tangent-Space PNG (345,098 B)",
+      "orm_512": "512x512 Packed AO/Roughness/Metallic PNG (147,237 B)",
+      "emissive_256": "256x256 Night Siege Shrine Ember PNG (4,439 B)"
+    },
+    "file_size_budget_bytes": 1048576,
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "crease_angle_deg": 35.0,
+    "nan_inf_count": 0,
+    "unit_normals_verified": true,
+    "tangents_vec4_verified": true,
+    "nodes": {
+      "Tree_Banyan_Ancient": {
+        "triangles": 435,
+        "vertices": 676,
+        "bounds_m": [7.076, 7.494, 6.423],
+        "pivot_min_y": 0.0,
+        "scene_translation": [0.0, 0.0, 0.0]
+      },
+      "Tree_Kapok_Red": {
+        "triangles": 679,
+        "vertices": 1079,
+        "bounds_m": [6.042, 9.497, 5.912],
+        "pivot_min_y": 0.0,
+        "scene_translation": [8.4, 0.0, -1.2]
+      },
+      "Reeds_Riverbank": {
+        "triangles": 368,
+        "vertices": 643,
+        "bounds_m": [1.869, 2.423, 1.636],
+        "pivot_min_y": 0.0,
+        "scene_translation": [3.9, 0.0, 4.4]
+      }
+    }
+  },
+  "upgrades_from_v3": [
+    "Applied radial hemispherical foliage normal transfer (AoE IV / Manor Lords painterly cloud shading) across Banyan canopy domes, Kapok green foliage pads, and crimson blossom crowns — completely eliminating the flat underside shading patch seen in v3.",
+    "Expanded underside dome curvature (flatten_bottom increased from 0.40 to 0.68 on Banyan and 0.35 to 0.62 on Kapok) and boosted sunlit painterly leaf gradient for richer silhouette volume.",
+    "Enlarged Kapok lacquer-red blossom crowns (+12% volume) for instant RTS top-down readability in both daylight and Night Siege modes while keeping canonical node names, exact (0,0,0) pivots, 1,482 tris (<=1,500), 3 draw calls, and 856.3 KB (<=1.0 MB)."
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "job_id": "REFINE_PG16_v2",
+  "task_id": "PG16",
+  "worker_id": "pg15_c4e9",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "target_asset": "02_ASSETS_3D/buildings/bld_dyke_sluice.glb",
+  "target_asset_drive_id": "1EihCqhgk_w9Gzwhif37pI0Hkx8eUet_Q",
+  "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG16_dyke_qa.jpg",
+  "qa_contact_sheet_drive_id": "1CESR-F8uacbYVoZbbsl9Jv9cnzlZ5VNc",
+  "qa_status": "PASS",
+  "metrics": {
+    "triangles": 1168,
+    "vertices": 2192,
+    "draw_calls": 3,
+    "textures_count": 10,
+    "texture_resolution": "512x512",
+    "glb_size_bytes": 553956,
+    "glb_size_mb": 0.528,
+    "pivot_min_y": 0.0,
+    "bbox_min": [-6.0, 0.0, -3.0],
+    "bbox_max": [6.0, 4.678, 3.0],
+    "nan_inf_count": 0,
+    "levels": {
+      "Level_1": {"tris": 288, "verts": 576},
+      "Level_2": {"tris": 376, "verts": 716},
+      "Level_3": {"tris": 504, "verts": 900}
+    }
+  },
+  "upgrades_from_v1": [
+    "Rebuilt all 3 semantic levels (Level_1, Level_2, Level_3) to crisp Stylized PBR Painterly Realism v2.0 with clean beveled silhouettes and compact 1,168 total tris (3/4 draw calls).",
+    "Packed 10 crisp 512x512 PNG PBR maps (Albedo/Normal/ORM/Emissive) across 3 atlases: mossy ashlar stone/rammed earth, wet aged ironwood/Dong Son bronze/torch glow, and Hoang Giang moat water/terracotta canopy.",
+    "Added Level_2 twin bronze winch drums & stone parapet crests, and Level_3 Dong Son terracotta control canopy with twin glowing beacon braziers.",
+    "Verified exact symmetric bottom-center pivot (0.0, 0.0, 0.0), BBox X[-6.00..6.00], Y[0.00..4.68], Z[-3.00..3.00], 0 NaN/Inf."
+  ],
+  "finished_at_utc": "2026-12-17T14:29:55Z"
+}

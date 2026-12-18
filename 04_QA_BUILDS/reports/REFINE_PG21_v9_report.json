@@ -1,0 +1,59 @@
+{
+  "job_id": "REFINE_PG21_v9",
+  "task_id": "PG21",
+  "asset_name": "env_bamboo_groves.glb",
+  "category": "environment",
+  "worker_id": "pg21_9c4f",
+  "schedule_name": "Chạy tự động AULAC PG21",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at": "2026-12-17T22:11:50Z",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "audit_pack_version": "8.0.0",
+  "status": "PASS",
+  "pbr_v8_score": 100.0,
+  "gates_passed": "10/10",
+  "issues": [],
+  "warnings": [],
+  "outputs": {
+    "glb_file_id": "1tYta4j5f8Vh73lFP9GMHDAYtWY8NIbFA",
+    "glb_view_url": "https://drive.google.com/file/d/1tYta4j5f8Vh73lFP9GMHDAYtWY8NIbFA/view?usp=drivesdk",
+    "glb_size_bytes": 902424,
+    "glb_sha256": "0be022e730f57702a672d33230eb280dc2d792d27977f48abab3208edabc402e",
+    "qa_image_file_id": "1xp-C0V4u4mCU9Ti8M1Ay7YJW9qfnpr0D",
+    "qa_image_view_url": "https://drive.google.com/file/d/1xp-C0V4u4mCU9Ti8M1Ay7YJW9qfnpr0D/view?usp=drivesdk",
+    "qa_image_size_bytes": 485620,
+    "qa_image_sha256": "873fc512738f31c528c9eac900f5d75df588db2abb89d4c2150fb7344dd22fb1",
+    "lock_file_id": "1zAbr7Sr91Ay383oezggp61-ZmeD_bd1D"
+  },
+  "metrics": {
+    "triangles_total": 1234,
+    "active_level_triangles": 1234,
+    "vertices_total": 911,
+    "smooth_normal_ratio_pct": 93.63,
+    "draw_calls_total": 3,
+    "active_level_draw_calls": 3,
+    "materials_count": 1,
+    "textures_count": 4,
+    "max_texture_px": 512,
+    "texture_format": "4x 512x512 Pure Lossless PNG (Albedo, Normal, ORM, Emissive)",
+    "tangent_vec4_primitives": "3/3",
+    "nan_inf_count": 0,
+    "oob_index_count": 0,
+    "uv_oob_count": 0,
+    "bbox_min": [-5.8781, 0.0, -1.9615],
+    "bbox_max": [7.1724, 5.96, 2.1267],
+    "node_names": [
+      "Bamboo_Small",
+      "Bamboo_Dense",
+      "Bamboo_Border",
+      "Aulac_Bamboo_Groves_v9_Root"
+    ]
+  },
+  "upgrades_v8_to_v9": [
+    "Added Gram-Schmidt orthogonal unit-length TANGENT VEC4 on all 3/3 InstancedMesh primitives (Bamboo_Small, Bamboo_Dense, Bamboo_Border)",
+    "Upgraded 4x 512x512 Pure Lossless PNG PBR atlas with sunlit waxy bamboo culm fibers, crisp nodal shadow AO rings, and dew-dappled roughness modulation",
+    "Refined unit-length renormalized normal map along vertical fibers and internodal rings (normalTexture.scale = 1.05, occlusionTexture.strength = 0.92)",
+    "Added subtle dusk firefly bioluminescent motes in the Emissive map (all material factors strictly in [0.0, 1.0])"
+  ]
+}

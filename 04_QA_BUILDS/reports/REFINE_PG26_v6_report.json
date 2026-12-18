@@ -1,0 +1,67 @@
+{
+  "job_id": "REFINE_PG26_v6",
+  "source_task_id": "PG26",
+  "phase": "PHASE_6_STYLIZED_PBR_V6",
+  "version": 6,
+  "worker_id": "pg16_4d8b",
+  "account": "phiet.gemini@gmail.com",
+  "art_style_version": "6.0_stylized_pbr_painterly_realism",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "status": "completed_ready_for_qa",
+  "finished_at_utc": "2026-12-17T18:37:05Z",
+  "selection_reason": "Wave 5 v5 đã hoàn tất 30/30; Pha 6 v6 đang triển khai, PG26 chưa có khóa/báo cáo v6 nên Worker PG16 nâng cấp env_banner_flags_aulac_v5.glb lên Stylized PBR v6.0.",
+  "source_v5": {
+    "drive_file_id": "1jrmxOWsmPchig6eOYGf3WCSmvhz_fPQX",
+    "size_bytes": 614652
+  },
+  "deliverables": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_banner_flags_aulac_v6.glb",
+      "drive_file_id": "1xcNMoci4yaCjP0NaJRLH1uuMfR27qmmk",
+      "drive_url": "https://drive.google.com/file/d/1xcNMoci4yaCjP0NaJRLH1uuMfR27qmmk/view?usp=drivesdk",
+      "size_bytes": 557428,
+      "size_kb": 544.36,
+      "delta_vs_v5_bytes": -57224,
+      "delta_vs_v5_pct": -9.31,
+      "sha256": "1b8518a2f184de74113e42eb49f8ce1dde69b3261c02da40fba4c733f397c317"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG26_flags_v6_qa.jpg",
+      "drive_file_id": "1mHGUZYjzRVc1k_2VYdZ8181EnGKiyVW2",
+      "drive_url": "https://drive.google.com/file/d/1mHGUZYjzRVc1k_2VYdZ8181EnGKiyVW2/view?usp=drivesdk",
+      "dimensions": "1600x1040",
+      "format": "JPEG Q95",
+      "size_bytes": 324778,
+      "sha256": "2dc9dd6ddb03ad47dd91c56abc79d659dcfa6e51d0e3a18b7a9c3e1aa46fd309"
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "magic_header_valid": true,
+    "nodes_preserved": [
+      "env_banner_flags_aulac",
+      "Banner_Aulac_Standard",
+      "Banner_Aulac_Pennant",
+      "Banner_Enemy_Warning"
+    ],
+    "material_name": "Mat_Aulac_Banners_PBR_v6",
+    "triangles": 1448,
+    "poly_budget_environment": "150-1500",
+    "vertices": 1102,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "size_budget_pass": true,
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0,
+    "non_unit_vertex_normals": 0,
+    "max_tangent_unit_deviation": 5.96e-08,
+    "normal_map_max_dev_before": 0.00572,
+    "normal_map_max_dev_after": 0.005353,
+    "normal_texture_scale": 1.18,
+    "orm_format": "image/png (lossless, 158,212 B, micro-cavity slope AO)",
+    "emissive_factor": [1.0, 0.9, 0.6],
+    "qa_contact_sheet_jpeg_q95": "1600x1040 JPEG Q95"
+  },
+  "upgrade_summary": "Nâng cấp PG26 (env_banner_flags_aulac_v6.glb) lên Stylized PBR Painterly Realism v6.0: tái chuẩn hóa đơn vị Normal PNG 512px (max_dev 0.005720 -> 0.005353, scale = 1.18), giữ nguyên ORM PNG không suy hao (0% lem kênh chroma, bổ sung micro-cavity AO theo độ dốc pháp tuyến), tăng tương phản/độ ấm Albedo & ánh lửa Emissive ban đêm ([1.0, 0.90, 0.60]), giảm dung lượng tổng xuống 557.428 byte (-57.224 byte / -9.31% so với v5), giữ nguyên 1.448 tris, 1.102 verts, 1 Material / 3 Instancable DC, MikkTSpace TANGENT, 0 NaN/Inf."
+}

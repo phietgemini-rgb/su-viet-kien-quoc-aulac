@@ -1,0 +1,79 @@
+{
+  "job_id": "REFINE_PG29_v4",
+  "task_id": "PG29",
+  "phase": "phase2_stylized_pbr_v4",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "worker_id": "pg29_c83e",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_ENV_QA",
+  "status": "passed",
+  "completed_at_utc": "2026-12-17T16:15:30Z",
+  "upgrades_from_v3": [
+    "Added orthogonalized VEC4 TANGENT attributes on all 3 primitives (max unit deviation 5.96e-08) for artifact-free tangent-space normal mapping in Three.js/WebGL.",
+    "Upgraded Bolt_Bronze_3Wing (248 tris) with 10-segment beveled bronze socket collar, sawtooth (rang cua) engraved bands, and crimson sinew binding wraps.",
+    "Upgraded Volley_Divine_Crossbow_5 (700 tris) with dual-layer golden aerodynamic shockwave arcs (primary leading crescent + secondary trailing slipstream aura).",
+    "Upgraded Wave_Water_Bronze_Drum (450 tris) to 30 radial segments with raised 14-ray Ngoc Lu sun-hub relief, concentric Lac Bird bronze ring, and river caustics.",
+    "Upgraded QA contact sheet rasterizer to apply full tangent-space normal mapping from the 512px lossless PNG normal maps."
+  ],
+  "deliverables": {
+    "glb": {
+      "path": "02_ASSETS_3D/vfx/vfx_projectiles_traps.glb",
+      "drive_file_id": "1Q33s9pR2ubTIW8AVY8vayj2ErmFxyl4q",
+      "drive_url": "https://drive.google.com/file/d/1Q33s9pR2ubTIW8AVY8vayj2ErmFxyl4q/view?usp=drivesdk",
+      "size_bytes": 937920,
+      "size_mb": 0.8945,
+      "sha256": "7e0aea264ce5aacf1aeee5ba56fa28f35af4822493c98190fe030ae4becd20eb"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG29_vfx_v4_qa.jpg",
+      "drive_file_id": "118d6vEaq-dOouaggrImrRZQXXJgKdJ5Z",
+      "drive_url": "https://drive.google.com/file/d/118d6vEaq-dOouaggrImrRZQXXJgKdJ5Z/view?usp=drivesdk",
+      "resolution": "1600x1040",
+      "size_bytes": 614986,
+      "sha256": "a1fe709f4256115f787a00a564fb5984e64fcb0574656b25069e9d40e4d36ce1"
+    }
+  },
+  "qa_metrics": {
+    "format": "glTF 2.0 binary (.glb)",
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "total_triangles": 1398,
+    "triangle_budget": "150-1500",
+    "total_vertices": 1846,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "crease_angle_deg": 38.0,
+    "vertex_attributes": ["POSITION", "NORMAL", "TANGENT", "TEXCOORD_0"],
+    "max_normal_unit_deviation": 1.19e-07,
+    "max_tangent_unit_deviation": 5.96e-08,
+    "pbr_textures_embedded": 8,
+    "texture_resolution_max_px": 512,
+    "lossless_png_maps": ["Bolt/Volley Normal", "Bolt/Volley ORM-AO", "Water/Drum Normal", "Water/Drum ORM-AO"],
+    "nan_inf_count": 0,
+    "degenerate_triangles": 0,
+    "nodes": {
+      "Bolt_Bronze_3Wing": {
+        "tris": 248,
+        "verts": 258,
+        "pivot": [0.0, 0.0, 0.0],
+        "bbox_min": [-0.0565, 0.0, -0.555],
+        "bbox_max": [0.0565, 0.1039, 0.555]
+      },
+      "Volley_Divine_Crossbow_5": {
+        "tris": 700,
+        "verts": 1020,
+        "pivot": [0.0, 0.0, 0.0],
+        "bbox_min": [-0.664, 0.0, -0.7857],
+        "bbox_max": [0.664, 0.5949, 0.7857]
+      },
+      "Wave_Water_Bronze_Drum": {
+        "tris": 450,
+        "verts": 568,
+        "pivot": [0.0, 0.0, 0.0],
+        "bbox_min": [-1.8228, 0.0, -1.8217],
+        "bbox_max": [1.8228, 0.1688, 1.8217]
+      }
+    }
+  }
+}

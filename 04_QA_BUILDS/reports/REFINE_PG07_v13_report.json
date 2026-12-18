@@ -1,0 +1,84 @@
+{
+  "job_id": "REFINE_PG07_v13",
+  "base_task_id": "PG07",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "owner_slot": "AULAC_PG07",
+  "worker_id": "pg07_9a3f",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "version": "v13.0",
+  "status": "PASSED",
+  "completed_at_utc": "2026-12-18T02:00:00Z",
+  "asset_name": "Mô hình 3D Ruộng lúa & kho thóc Cổ Loa L1–L3 (Stylized PBR Painterly Realism v13.0)",
+  "hierarchy": {
+    "root": "bld_rice_farm_l1_l3_Root",
+    "levels": ["Level_1", "Level_2", "Level_3"]
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_rice_farm_l1_l3_v13.glb",
+      "drive_file_id": "1DeKdCyD5VxBQ3tDVu4mkVNcu4GEcdZi0",
+      "view_url": "https://drive.google.com/file/d/1DeKdCyD5VxBQ3tDVu4mkVNcu4GEcdZi0/view?usp=drivesdk",
+      "size_bytes": 718640,
+      "sha256": "790c9b485395298fda61ea28ee27f1a66030b08f049818324731287a1440d65f"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG07_farm_v13_qa.jpg",
+      "drive_file_id": "1T7tdc4nrJ1c6vovSBGzcIBXGR3iLij8p",
+      "view_url": "https://drive.google.com/file/d/1T7tdc4nrJ1c6vovSBGzcIBXGR3iLij8p/view?usp=drivesdk",
+      "size_bytes": 577393,
+      "sha256": "0b32b7d9d4e297a29570a4a87126f5fc00a2dbbb8adbd241c50e774be4105c61",
+      "visual_qa_verified": true
+    }
+  },
+  "previous_baseline": {
+    "job_id": "REFINE_PG07_v12",
+    "glb_file_id": "1TpP-d6fLRsOcqgUK4257T-uLYr0-re7f",
+    "glb_view_url": "https://drive.google.com/file/d/1TpP-d6fLRsOcqgUK4257T-uLYr0-re7f/view?usp=drivesdk",
+    "report_file_id": "1Nv59TtADqmj3tuXYJ_I1qJIN7j0w01vY",
+    "size_bytes": 690692,
+    "total_tris": 3200
+  },
+  "metrics": {
+    "total_tris": 3464,
+    "total_verts": 10392,
+    "materials": 4,
+    "embedded_textures": 13,
+    "texture_resolution": "512x512",
+    "max_draw_calls_per_level": 4,
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "budget_checks": {
+      "tris_400_to_3500": true,
+      "draw_calls_lte_4_per_level": true,
+      "glb_size_lte_1_5mb": true,
+      "textures_lte_512px": true
+    },
+    "per_level": {
+      "Level_1": {
+        "tris": 634,
+        "verts": 1902,
+        "draw_calls": 4,
+        "dimensions_m": [5.6, 3.176, 5.52]
+      },
+      "Level_2": {
+        "tris": 938,
+        "verts": 2814,
+        "draw_calls": 4,
+        "dimensions_m": [5.6, 4.72, 5.75]
+      },
+      "Level_3": {
+        "tris": 1892,
+        "verts": 5676,
+        "draw_calls": 4,
+        "dimensions_m": [5.66, 6.26, 5.9]
+      }
+    }
+  },
+  "v13_upgrades": [
+    "Level 1: Bổ sung cổng tre đơn sơ đầu cầu gỗ và cặp bó rơm lúa chín thu hoạch xếp ven bờ ruộng (+66 tris).",
+    "Level 2: Bổ sung cặp đỉnh đồng Đông Sơn thu nhỏ hai đầu bờ nóc mái tầng 2 (nâng đỉnh lên 4.72m) và giàn tre phơi lúa hai tầng tại sân phơi (+76 tris).",
+    "Level 3: Bổ sung cổng chào nghi lễ khung gỗ lim lợp ngói âm dương đất nung có chóp đồng ngay đầu cầu đá cùng cặp chậu sen đồng đặt hai bên bậc tam cấp đá ong (+122 tris).",
+    "PBR v13.0: Tăng cường độ sắc nét bản đồ Normal Map (strength 5.1) cho ngói đất nung và kết cấu gỗ lim, đạt 3,464 tam giác sát trần tối ưu (<= 3,500), 4 draw calls/level, dung lượng 701.8 KB."
+  ]
+}

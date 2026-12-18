@@ -1,0 +1,57 @@
+{
+  "schema_version": "5.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO12",
+  "lock_id": "REFINE_VO12_v5",
+  "phase": "phase_5_gold_master_v5",
+  "version": "5.0.0",
+  "worker_id": "vo11loop_vo12v5_7f3a",
+  "schedule_name": "AULAC_VO11",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_AULAC",
+  "title": "Nâng cấp Gold Master v5.0.0 — Bộ tham số animation procedural 13 trạng thái, chuẩn hóa 200 điểm neo Socket_* (10/đơn vị) & Tích hợp đa module (VO22..VO29)",
+  "proposed_status": "ready_for_qa",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "lock_file_id": "1jDbb6G173JuYFBRnU7mZvrSC0AVEivPD",
+  "finished_at_utc": "2026-12-17T18:15:10Z",
+  "deliverables": [
+    {
+      "role": "primary_json",
+      "path": "02_ASSETS_3D/units_aulac/char_rig_pose_pack_aulac.json",
+      "drive_file_id": "1LyxyhfndhEMvtW4jyVutuzHTCxgJO9T_",
+      "folder_id": "1tiyMentcd49U6m2YU4VRQObw3YAZoKjx",
+      "view_url": "https://drive.google.com/file/d/1LyxyhfndhEMvtW4jyVutuzHTCxgJO9T_/view?usp=drivesdk",
+      "bytes": 196683,
+      "size_kb": 192.07,
+      "sha256": "890709173d7c5ba00d76720373ad7d1dcbc836fe6ad80cb84d092dc3599c5a5b"
+    },
+    {
+      "role": "qa_contact_sheet",
+      "path": "04_QA_BUILDS/contact_sheets/VO12_pose_pack_v5_qa.jpg",
+      "drive_file_id": "1gXPZe3-4fzPA3gCesj4CTrKJXP-5wsWb",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/1gXPZe3-4fzPA3gCesj4CTrKJXP-5wsWb/view?usp=drivesdk",
+      "bytes": 413502,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "sha256": "6312e350b2eafc66c257b3699533493c6c74013843c76bbe12cb675502961b57"
+    }
+  ],
+  "v5_upgrades": [
+    "Bổ sung 2 trạng thái hiệp đồng chiến thuật Gold Master v5.0.0 trong tactical_state_extensions_v5 (nâng tổng số lên 13 trạng thái): BANNER_DRUM_HARMONIC_SURGE (132 BPM, bán kính hào quang 14.5m, xung đồng Chim Lạc 0.26) và RIVER_AMPHIBIOUS_VOLLEY_BRACE (116 BPM, ổn định sóng sông Hoàng Giang 7.2m & giật bắn loạt).",
+    "Thêm pbr_v5_gold_master_shader_contract hỗ trợ kiến trúc 10 bản đồ PBR Gold Master (4x 512px HD Albedo/Emissive + 6x 256px PNG Normal/ORM), thuộc tính instancing aInstanceGoldMasterV5 không cấp phát GC và chuẩn hóa tiếp tuyến Gram-Schmidt trực chuẩn (max |T·N| < 1e-4).",
+    "Mở rộng v5_gold_master_socket_registry lên đúng 200 điểm neo Socket_* (20 đơn vị x 10 Socket_*, gồm 11 đơn vị Âu Lạc và 9 đơn vị Tần), đồng bộ hoàn chỉnh 8 module v5.0.0 (VO22..VO29) trong v5_gold_master_integration_bus.",
+    "Nâng chuẩn Steam Deck 1280x800 @ 60 FPS lên 1.000 đơn vị instanced đồng thời (600 Âu Lạc + 400 Tần) với 4 tầng LOD thích ứng (1.94 ms <= 2.20 ms CPU, 0 GC/frame, <= 60 draw calls) và kiểm chứng số học 520/520 ma trận 4x4 (det 0.9802..1.0240, 0 NaN/Inf)."
+  ],
+  "qa_verification": {
+    "vo30_audit_strict_v4": "PASS 1/1 (0 errors, 0 warnings)",
+    "tested_matrices_count": 520,
+    "states_verified": 13,
+    "alive_normalized_det_range": [0.9802, 1.0240],
+    "total_sockets_registered": 200,
+    "nan_inf_count": 0,
+    "utf8_clean": true,
+    "visual_qa_inspected": true
+  }
+}

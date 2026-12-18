@@ -1,0 +1,42 @@
+{
+  "task_id": "VO30",
+  "title": "Bộ kiểm định tự động 30 asset & module nhóm VO (Stylized PBR v2.0.0)",
+  "lane": "UI_CODE_PACKAGING",
+  "phase": "phase_2_stylized_pbr_v2",
+  "worker_id": "vo09loop_v2_7c4e",
+  "schedule_name": "AULAC_VO09",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "finished_at_utc": "2026-12-17T15:11:15Z",
+  "deliverables": [
+    {
+      "path": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+      "file_id": "1BGymnBfTaPgNqoNofHu7qE861dVy45Kh",
+      "view_url": "https://drive.google.com/file/d/1BGymnBfTaPgNqoNofHu7qE861dVy45Kh/view?usp=drivesdk",
+      "bytes": 74017,
+      "lines": 1833,
+      "sha256": "a3c2c9062df8b570a3bd1168ab4910691a141e81a1e3b3d8fe1dc264ad66d300"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO30_qa_audit_pack_qa.jpg",
+      "file_id": "1qd5EjQ0dYcQVc_zLJep1uNTG10nl9PgL",
+      "view_url": "https://drive.google.com/file/d/1qd5EjQ0dYcQVc_zLJep1uNTG10nl9PgL/view?usp=drivesdk",
+      "bytes": 652390,
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "sha256": "0abb584e63684ed6b860562f4250347889117014f6a7be4a58d90916c7b45da5"
+    }
+  ],
+  "qa_metrics": {
+    "py_compile_ok": true,
+    "utf8_clean_zero_ufffd": true,
+    "external_dependencies": 0,
+    "self_test_passed": "12/12 (GLB Pha 1, GLB pivot/tris/NaN fail, JPEG SOF0, PNG-as-JPG reject, JS + v2 palette, JS syntax fail, JSON 16-SVG, GLB PBR v2 3/3 strict pass, GLB missing PBR strict fail, Texture >512px fail, Zero-length NORMAL fail, 00_STATE Phase 1+2 Zero-Overlap tracker)",
+    "live_strict_pbr_audit": "EXIT 0 | Tasks: 4 (VO09, VO14, VO22, VO30) | Files: 6/6 PASS | WARN: 0 | FAIL: 0 | GLB PBR v2: 2/2 (VO09 1093 tris 9 tex 3/3, VO14 1092 tris 9 tex 3/3)",
+    "covered_tasks": "VO01..VO30 (30/30 tasks + Phase 1 & Phase 2 00_STATE results/locks)"
+  },
+  "notes": "Nâng cấp toàn diện qa_units_ui_audit_pack.py lên phiên bản 2.0.0 theo ASSET_STYLE_CONTRACT.json v2.0.0: bổ sung kiểm tra chất lượng vector pháp tuyến đơn vị (0.95..1.05, chặn vector 0), kiểm định đủ 3 kênh vật liệu PBR (baseColorTexture + normalTexture + metallicRoughnessTexture + occlusionTexture), kiểm tra lệch tâm ngang X/Z, nhận diện bảng màu Đông Sơn/Tần v2.0.0 trong mã nguồn JS, theo dõi song song trạng thái 00_STATE Pha 1 và Pha 2 Zero-Overlap (tỉ lệ hoàn thành %), mở rộng bộ tự kiểm thử từ 7/7 lên 12/12 ca và đính kèm ảnh bảng QA VO30_qa_audit_pack_qa.jpg chuẩn JPEG Q95."
+}

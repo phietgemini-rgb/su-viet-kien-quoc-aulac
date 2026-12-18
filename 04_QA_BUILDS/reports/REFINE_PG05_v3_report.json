@@ -1,0 +1,84 @@
+{
+  "report_id": "REFINE_PG05_v3",
+  "task_id": "PG05",
+  "phase": "phase_2_stylized_pbr_v3",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg07_8c3a",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG07",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T15:06:30Z",
+  "asset_title": "Mô hình 3D Điện An Dương Vương (L1-L3) — Stylized PBR v3.0",
+  "lane": "ASSET_BUILDING",
+  "outputs": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v3.glb",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_file_id": "1dq3aOgWfL34RLhYl8zqLZEFF9XFm9d5n",
+      "view_url": "https://drive.google.com/file/d/1dq3aOgWfL34RLhYl8zqLZEFF9XFm9d5n/view?usp=drivesdk",
+      "size_bytes": 619260,
+      "sha256": "998bd76e46c81c21960062ea5744783bf82c0c86e284a0d5f5e516bb1301e70d"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_v3_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1SeHHVVNgfqoGFT3-kOheDLLha81NPSI3",
+      "view_url": "https://drive.google.com/file/d/1SeHHVVNgfqoGFT3-kOheDLLha81NPSI3/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "size_bytes": 706116,
+      "sha256": "45ebf5f02a42e53fb934c5120905326bbe4e873a66f62430e11fc49b4f8bfc83"
+    }
+  },
+  "metrics": {
+    "format": "glTF 2.0 binary (.glb)",
+    "coordinate_system": "+Y up / +Z forward, 1 unit = 1m",
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "triangles_total": 2950,
+    "triangles_budget": "400..3500",
+    "vertices_total": 5147,
+    "materials_count": 4,
+    "draw_calls_per_level_max": 4,
+    "embedded_textures_count": 13,
+    "texture_resolution_px": 512,
+    "crease_angle_deg": 38.0,
+    "hierarchy": "bld_palace_l1_l3_root -> [Level_1, Level_2, Level_3]",
+    "levels": {
+      "Level_1": {
+        "tris": 668,
+        "verts": 1239,
+        "bbox_min": [-6.35, 0.0, -4.41],
+        "bbox_max": [6.35, 8.594, 5.4],
+        "dimensions_m": [12.7, 8.594, 9.81]
+      },
+      "Level_2": {
+        "tris": 876,
+        "verts": 1569,
+        "bbox_min": [-7.35, 0.0, -5.3],
+        "bbox_max": [7.35, 12.27, 7.2],
+        "dimensions_m": [14.7, 12.27, 12.5]
+      },
+      "Level_3": {
+        "tris": 1406,
+        "verts": 2339,
+        "bbox_min": [-7.85, 0.0, -6.1],
+        "bbox_max": [7.85, 15.176, 8.1],
+        "dimensions_m": [15.7, 15.176, 14.2]
+      }
+    }
+  },
+  "v2_to_v3_upgrades": {
+    "baseline_v2_report_id": "1LYBmP5wJjy2FJpeXQDg6Nr8cjqqWQ2G9",
+    "baseline_v2_glb_id": "1THgE6FeMF9MmNnkBAf0bva7EZyQFHXIx",
+    "baseline_v2_size_bytes": 747536,
+    "baseline_v2_tris": 3202,
+    "key_improvements": [
+      "Nâng cấp từ 1 atlas 512px chia 4 góc (256px/vật liệu) ở v2 lên 4 bộ vật liệu PBR 512x512 độc lập (RammedEarth_Stone, Ironwood_Lacquer, Terracotta_Roof, Bronze_Emissive) với 13 bản đồ kết cấu nhúng gồm Albedo/Normal/ORM + Emissive",
+      "Bổ sung bản đồ Emissive phát sáng đêm cho đỉnh lửa hoàng gia, cửa chính điện và tầng cổ diêm (xác minh ở góc Night Battle Dusk)",
+      "Hoàn thiện kiến trúc Hoàng Thành 3 tầng mái cong hình thuyền có chiều dày mái hắt (soffit), đôi gian Tả Vu - Hữu Vu, pháo đài góc thành, tế đàn Trống Đồng Ngọc Lũ tiền sảnh và tượng Chim Lạc trên nóc mái",
+      "Giảm dung lượng GLB từ 747.536 B xuống 619.260 B (-17,2%) và tối ưu tổng lưới xuống 2.950 tris (<= 3.500) đạt 100% chuẩn ASSET_STYLE_CONTRACT.json v2.0"
+    ]
+  },
+  "qa_verdict": "PASS"
+}

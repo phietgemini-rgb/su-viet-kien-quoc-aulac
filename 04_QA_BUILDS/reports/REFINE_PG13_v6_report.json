@@ -1,0 +1,64 @@
+{
+  "job_id": "REFINE_PG13_v6",
+  "task_id": "PG13",
+  "task_name": "Mô hình 3D Cổng thành & cầu rút (L1-L3)",
+  "worker_id": "pg24_7b83",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "Chạy tự động AULAC PG24",
+  "version": "v6",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "completed",
+  "qa_verdict": "PASS",
+  "completed_at_utc": "2026-12-17T18:53:20Z",
+  "deliverables": {
+    "glb_file": {
+      "path": "02_ASSETS_3D/buildings/bld_gatehouse_l1_l3.glb",
+      "drive_file_id": "1zWvVYAjR_VWPGce02bvSuHoBcRZYI-kg",
+      "view_url": "https://drive.google.com/file/d/1zWvVYAjR_VWPGce02bvSuHoBcRZYI-kg/view?usp=drivesdk",
+      "size_bytes": 735728,
+      "size_kb": 718.48,
+      "sha256": "6f57da8d5fcda3cff1787c84820e37db846cfc2e157b7ea8cb6735ad06853cf0"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG13_gate_qa_v6.jpg",
+      "drive_file_id": "11-XIni9jqdAyEUfmjykpyWFkuqkPqYzu",
+      "view_url": "https://drive.google.com/file/d/11-XIni9jqdAyEUfmjykpyWFkuqkPqYzu/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 572917,
+      "sha256": "8e287a374c569d94bbf155b0c8bb9070d65c4d8cd9d7adfd801d310536dc10c4"
+    }
+  },
+  "metrics": {
+    "triangles_total": 3163,
+    "triangles_budget": "400..3500",
+    "vertices_total": 5326,
+    "draw_calls": 3,
+    "draw_calls_budget": 4,
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "per_node": {
+      "Level_1": {"tris": 614, "verts": 1064, "dimensions_m": [9.55, 7.598, 7.241], "min_y": 0.0},
+      "Level_2": {"tris": 1152, "verts": 1907, "dimensions_m": [10.15, 11.248, 8.009], "min_y": 0.0},
+      "Level_3": {"tris": 1397, "verts": 2355, "dimensions_m": [11.054, 13.433, 8.777], "min_y": 0.0}
+    },
+    "pivot_local_per_node": [0.0, 0.0, 0.0],
+    "crease_angle_deg": 38.0,
+    "tangents": "VEC4",
+    "nan_inf_count": 0,
+    "embedded_pbr_atlas": {
+      "resolution": "512x512",
+      "maps": {
+        "albedo_bytes": 95496,
+        "normal_bytes": 298341,
+        "orm_bytes": 53097,
+        "emissive_bytes": 9908
+      }
+    }
+  },
+  "v6_upgrades_summary": [
+    "Bổ sung hàng rào cọc gỗ lim vót nhọn đặt xiên phòng thủ dọc bờ hào trước chân lũy (L1: 2 cọc/bên, L2–L3: 3 cọc/bên) tăng chất công sự Cổ Loa.",
+    "Thêm hệ cần trục gỗ lim vươn ngang cùng ròng rọc tời bằng đồng phía trên cổng vòm (L2–L3) liên kết trực quan với xích kéo cầu rút.",
+    "Bổ sung cặp đèn lồng canh gác khung đồng phát sáng Emissive treo dưới góc mái vọng gác tầng dưới của Level 3, làm nổi bật bóng dáng hoàng thành ban đêm."
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO14",
+  "refine_id": "REFINE_VO14_v4",
+  "title": "Mô hình 3D Lính khiên nặng quân Tần (Masterwork Integration v4.0.0)",
+  "lane": "ASSET_UNIT_ENEMY",
+  "phase": "phase_4_masterwork_integration",
+  "version": 4,
+  "proposed_status": "ready_for_qa",
+  "worker_id": "vo14_loop_v4_e7b1",
+  "owner_account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO14",
+  "completed_at": "2026-12-17T16:49:30Z",
+  "style_contract_version": "2.0.0",
+  "audit_pack_version": "3.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_shieldbearer.glb",
+      "drive_file_id": "1weZlGcCX-TeSWWK-pNe1mUWhGy09T2PT",
+      "view_url": "https://drive.google.com/file/d/1weZlGcCX-TeSWWK-pNe1mUWhGy09T2PT/view?usp=drivesdk",
+      "bytes": 236376,
+      "size_kb": 230.84,
+      "sha256": "cf9266abc7330e0a6766e901511f2e71c497e5975dc1d97f43e94a7b355f25e2"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO14_qin_shield_qa_v4.jpg",
+      "drive_file_id": "1gBnEZfwp-emgxrHdFu9lH1EUZNsZXDKz",
+      "view_url": "https://drive.google.com/file/d/1gBnEZfwp-emgxrHdFu9lH1EUZNsZXDKz/view?usp=drivesdk",
+      "bytes": 540218,
+      "size_kb": 527.56,
+      "resolution": "1600x1200",
+      "format": "JPEG",
+      "jpeg_quality": 95,
+      "sha256": "416f6b7c515df28b08123e873c5489a4a75f71b1208e661a6118e128f117a20a"
+    }
+  ],
+  "metrics": {
+    "gltf_version": 2,
+    "triangles": 708,
+    "vertices": 2124,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "has_tangents": true,
+    "zero_tangent_count": 0,
+    "invalid_tangent_w_count": 0,
+    "embedded_textures": 9,
+    "min_texture_px": 256,
+    "max_texture_px": 256,
+    "texture_tier": "v3_hd",
+    "pbr_channels": {
+      "albedo_materials": 3,
+      "normal_materials": 3,
+      "orm_materials": 3,
+      "ao_materials": 3,
+      "emissive_materials": 2,
+      "full_triplet_materials": 3,
+      "score": "3/3"
+    },
+    "socket_nodes": [
+      "Socket_Shield_Impact",
+      "Socket_Sword_Tip",
+      "Socket_Weapon_Hand",
+      "Socket_Hit_VFX",
+      "Socket_HUD_Overhead",
+      "Socket_Ground_Ring"
+    ],
+    "has_tactical_extras": true,
+    "bounds_m": {
+      "width": 0.941,
+      "height": 1.98,
+      "depth": 1.315,
+      "min_y": 0.0,
+      "pivot_xz_offset": 0.0
+    }
+  },
+  "qa_audit": {
+    "tool": "qa_units_ui_audit_pack.py v3.0.0",
+    "flags": "--tasks VO14 --strict-pbr --strict-v3 --require-all",
+    "exit_code": 0,
+    "passed": 2,
+    "warnings": 0,
+    "failed": 0,
+    "glb_pbr_v2_ready": true,
+    "glb_pbr_v3_ready": true
+  },
+  "upgrades_v4": [
+    "Nâng cấp toàn bộ 9 bản đồ PBR nhúng (Albedo/Normal/ORM) lên chuẩn 256x256 HD (texture_tier=v3_hd), giữ dung lượng gọn 230.84 KB (<= 614.4 KB).",
+    "Bổ sung thuộc tính TANGENT VEC4 trực chuẩn Gram-Schmidt (unit xyz, handedness w in {-1, +1}) cho mọi primitive cùng kênh emissiveFactor hợp lệ [0..1].",
+    "Bổ sung giáp bả vai 2 tầng, vạt giáp đùi trước/sau, núm khiên đồng 10 cạnh, gắn đủ 6 node Socket_* liên-module và siêu dữ liệu gltf.extras đồng bộ VO12/VO22/VO26/VO27/VO28/VO10."
+  ]
+}

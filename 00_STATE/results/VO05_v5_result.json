@@ -1,0 +1,81 @@
+{
+  "schema_version": "5.0.0",
+  "phase": "phase_5_gold_master_v5",
+  "version": "5.0.0",
+  "task_id": "VO05",
+  "title": "Mô hình 3D Chiến binh rìu chiến Đông Sơn (Gold Master v5.0.0)",
+  "lane": "ASSET_UNIT_AULAC",
+  "owner_email": "phiet.veo01@gmail.com",
+  "worker_id": "vo12loop_v5_7e3b",
+  "schedule_name": "AULAC_VO12",
+  "lock_file_id": "14X0m8_lBOsYAdCP9iAq0dvH7lAUrOB9p",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T17:31:00Z",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_axeman.glb",
+      "drive_file_id": "1e1jp2vSLUrLaXkD1dO_o3qkmsFQPVVym",
+      "view_url": "https://drive.google.com/file/d/1e1jp2vSLUrLaXkD1dO_o3qkmsFQPVVym/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 588128,
+      "size_kb": 574.34,
+      "sha256": "e5d2f9cc686f5c86af75d17841402dbddace69ef3bf9f984454694a903739ebf"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO05_axeman_qa.jpg",
+      "drive_file_id": "1Ti571teVc9cQ0or8vv_c3UZgHuNZuyJV",
+      "view_url": "https://drive.google.com/file/d/1Ti571teVc9cQ0or8vv_c3UZgHuNZuyJV/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1200",
+      "quality": 95,
+      "size_bytes": 466691,
+      "size_kb": 455.75,
+      "sha256": "325e2cefe1f43ea1230ad49a790435adbaad828e15d9e24f690dd1aa84d4bd5d"
+    }
+  ],
+  "metrics": {
+    "triangles": 1136,
+    "triangle_budget": "250..1200",
+    "vertices_indexed": 1575,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "size_budget_kb": 600,
+    "crease_angle_deg": 36.0,
+    "max_normal_unit_error": 5.96e-08,
+    "max_tangent_dot_normal": 6.15e-08,
+    "nan_inf_count": 0,
+    "axes": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.3804, 0.0, -0.215],
+    "bounds_max": [0.5475, 1.965, 1.1006],
+    "embedded_pbr_maps": 10,
+    "pbr_map_tier": "4x 512x512 HD (3 Albedo JPEG Q91 + 1 Honed Bronze Edge Emissive PNG lossless) + 6x 256x256 PNG lossless (3 Normal + 3 ORM)",
+    "emissive_factor": [0.22, 0.16, 0.04],
+    "socket_count": 10,
+    "sockets": [
+      "Socket_Axe_Blade_Tip",
+      "Socket_Axe_Impact",
+      "Socket_Buckler_Impact",
+      "Socket_Helm_Crest",
+      "Socket_Chest_Medallion",
+      "Socket_Hand_L_Grip",
+      "Socket_Hand_R_Grip",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ]
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v4.0.0",
+    "auditor_drive_file_id": "1KWRcvQHvxDtKWv15YJ1-B2FnJ4pUBYk_",
+    "flags": "--tasks VO05 --strict-pbr --strict-v3 --strict-v4 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1"
+  },
+  "upgrades_over_v4": [
+    "Nâng cấp 4 bản đồ PBR trọng yếu (3 Albedo 512px JPEG Q91 + 1 bản đồ Emissive lưỡi rìu đồng sắc bén 512px PNG lossless) kết hợp 6 bản đồ Normal & ORM 256px PNG lossless trong tổng dung lượng 574.34 KB (<= 600 KB).",
+    "Hoàn thiện hình khối rìu lưỡi xéo Đông Sơn bất đối xứng đặc trưng hướng về trước +Z (rot_x +42 độ), giáp ngực đồng Đông Sơn khắc mặt trời nổi và khiên tròn giáp chiến tay trái.",
+    "Gắn đủ 10 điểm neo Socket_* liên-module (VFX VO27, Audio VO26, Rig VO12, HUD VO24/VO28) cùng gltf.extras schema_version 5.0.0 Gold Master và xác minh trực giao Gram-Schmidt (max |T.N| = 6.15e-8).",
+    "Xuất bảng kiểm định QA 1600x1200 JPEG Q95 hiển thị 6 góc 2x-SSAA và đầy đủ dải 10 bản đồ PBR kèm nhãn độ phân giải."
+  ]
+}

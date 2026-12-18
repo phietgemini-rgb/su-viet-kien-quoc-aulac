@@ -1,0 +1,87 @@
+{
+  "schema_version": "5.0.0",
+  "phase": "phase_5_gold_master_v5",
+  "version": "5.0.0",
+  "task_id": "VO04",
+  "lock_id": "REFINE_VO04_v5",
+  "title": "Mô hình 3D Xạ thủ nỏ liên châu Âu Lạc (Gold Master v5.0.0)",
+  "lane": "ASSET_UNIT_AULAC",
+  "owner_email": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO04",
+  "worker_id": "vo04loop_v5_9d4a",
+  "lock_file_id": "1cxsCrdL_PRI1AIWDFBOnFt0oxx-0e0ZV",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T17:29:05Z",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_crossbowman.glb",
+      "drive_file_id": "1kvtQgRLf6_JQwM6DKwcMhfo4rk-yEcr8",
+      "view_url": "https://drive.google.com/file/d/1kvtQgRLf6_JQwM6DKwcMhfo4rk-yEcr8/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 513912,
+      "size_kb": 501.87,
+      "sha256": "8a5212e648be0b2b389169c5f619c4555dc7d3c8995cab77a7296efd45f00b18"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO04_crossbow_qa.jpg",
+      "drive_file_id": "1DQQmzDOAeFmbsaE4oQAqtWas-FvCthbV",
+      "view_url": "https://drive.google.com/file/d/1DQQmzDOAeFmbsaE4oQAqtWas-FvCthbV/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1080",
+      "quality": 95,
+      "size_bytes": 246260,
+      "size_kb": 240.49,
+      "sha256": "7888b42ac2b57423154d5863b5d1c949c89aaf818cd5eecd59d4da13e869435e"
+    }
+  ],
+  "metrics": {
+    "triangles": 1138,
+    "triangle_budget": "250..1200",
+    "vertices_indexed": 2094,
+    "vertices_unindexed": 3414,
+    "vertex_reduction_pct": 38.7,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "size_budget_kb": 600,
+    "crease_angle_deg": 36.0,
+    "max_normal_unit_error": 1e-07,
+    "max_tangent_dot_normal": 1e-07,
+    "nan_inf_count": 0,
+    "axes": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.493, 0.0, -0.6026],
+    "bounds_max": [0.493, 1.793, 0.6026],
+    "dimensions_m": [0.986, 1.793, 1.205],
+    "embedded_pbr_maps": 10,
+    "pbr_map_tier": "4x 512x512 HD (3 Albedo JPEG Q91 + 1 Dong Son Bronze Sun Emissive PNG lossless) + 6x 256x256 PNG lossless (3 Normal + 3 ORM)",
+    "occlusion_texture_wired_materials": 3,
+    "emissive_materials": 1,
+    "emissive_factor": [0.24, 0.17, 0.04],
+    "socket_count": 10,
+    "sockets": [
+      "Socket_Crossbow_Muzzle_VFX",
+      "Socket_Crossbow_Magazine",
+      "Socket_Crossbow_Trigger",
+      "Socket_Quiver_Reload_VFX",
+      "Socket_Hand_L_Grip",
+      "Socket_Hand_R_Grip",
+      "Socket_Head_Crest",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ]
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v4.0.0",
+    "auditor_drive_file_id": "1KWRcvQHvxDtKWv15YJ1-B2FnJ4pUBYk_",
+    "flags": "--tasks VO04 --strict-pbr --strict-v3 --strict-v4 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1"
+  },
+  "upgrades_over_v4": [
+    "Nâng cấp 4 bản đồ PBR trọng yếu (3 Albedo JPEG Q91 + 1 Emissive ánh đồng Đông Sơn PNG không mất dữ liệu, emissiveFactor [0.24, 0.17, 0.04]) lên độ phân giải 512x512px HD, giữ 6 bản đồ Normal & ORM 256x256px PNG lossless kèm occlusionTexture đủ 3/3 vật liệu trong tổng dung lượng 501,87 KB (<= 600 KB).",
+    "Mở rộng hệ thống lên 10 điểm neo Socket_* chiến thuật (Muzzle/Magazine/Trigger/Quiver/Hand_L/Hand_R/Head_Crest/Audio/HUD/Ground) và cập nhật gltf.extras schema_version 5.0.0 liên kết đồng bộ VO12, VO22, VO26, VO27 và VO21/VO24.",
+    "Chuẩn hóa toán học trực giao Gram-Schmidt TANGENT VEC4 (max |T.N| = 1.0e-7, max_normal_unit_error = 1.0e-7), hàn đỉnh indexed uint16 giảm 38,7% đỉnh (2.094/3.414 đỉnh), góc gãy mượt <= 36,0 độ, 0 NaN/Inf.",
+    "Đạt PASS 2/2 tuyệt đối qua bộ kiểm định VO30 v4.0.0 (--strict-pbr --strict-v3 --strict-v4 --require-all) và kiểm tra trực quan ảnh QA đa góc 1600x1080 JPEG Q95."
+  ]
+}

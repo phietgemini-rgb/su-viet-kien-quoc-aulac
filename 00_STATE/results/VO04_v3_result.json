@@ -1,0 +1,91 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO04",
+  "lock_id": "REFINE_VO04_v3",
+  "phase": "phase3_masterwork_pbr_v3",
+  "worker_id": "vo04loop_v3_8c4e",
+  "schedule_name": "AULAC_VO04",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_AULAC",
+  "title": "Nâng cấp Pha 3 Masterwork Stylized PBR v3.0.0 — Mô hình 3D Xạ thủ nỏ liên châu Âu Lạc",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "finished_at_utc": "2026-12-17T15:39:35Z",
+  "lock_file_id": "1D2wwA9I62PHTaeR7mWF5iXEV0krX-oR9",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_crossbowman.glb",
+      "file_name": "unit_aulac_crossbowman.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1TJnkC11WvV3_4nOEALz-DpWciMteUylg",
+      "view_url": "https://drive.google.com/file/d/1TJnkC11WvV3_4nOEALz-DpWciMteUylg/view?usp=drivesdk",
+      "bytes": 425736,
+      "size_kb": 415.76,
+      "sha256": "dd4f53d3aaceb7ba0def6e4718e3e7b7f4a13673a1d91e8756835baefb1cbf6b"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO04_crossbow_qa.jpg",
+      "file_name": "VO04_crossbow_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1-2pu9HouVgB3oKMJc4tpMi6LOgWyEO3k",
+      "view_url": "https://drive.google.com/file/d/1-2pu9HouVgB3oKMJc4tpMi6LOgWyEO3k/view?usp=drivesdk",
+      "bytes": 246861,
+      "size_kb": 241.08,
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "sha256": "50fe5c37665f76fceeef03f32db17cffdca5cd188050d5f347a3d662421cd0fa"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "gltf_magic_valid": true,
+    "coordinate_system": "+Y_up_+Z_forward_1unit_1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.493, 0.0, -0.6026],
+    "bounds_max": [0.493, 1.793, 0.6026],
+    "dimensions_m": [0.986, 1.793, 1.205],
+    "triangles": 1138,
+    "triangle_budget_max": 1200,
+    "indexed_vertices": 2111,
+    "unindexed_vertices": 3414,
+    "vertex_reduction_pct": 38.2,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "smooth_crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "occlusion_texture_wired_materials": 3,
+    "embedded_pbr_maps": {
+      "resolution": "256x256 (9 maps)",
+      "albedo_jpg_q92_256_kb": 30.84,
+      "normal_png_lossless_256_kb": 231.3,
+      "orm_png_lossless_256_kb": 42.43
+    },
+    "materials": [
+      "Mat_Aulac_Archer_Linen",
+      "Mat_DongSon_Bronze_Quiver",
+      "Mat_Ironwood_Crossbow"
+    ],
+    "scene_nodes": [
+      "unit_aulac_crossbowman",
+      "Body_Tunic_Head",
+      "BronzeArmor_Quiver_Arrows",
+      "RepeatingCrossbow_Wood",
+      "Socket_Crossbow_Muzzle_VFX",
+      "Socket_Quiver_Reload_VFX",
+      "Socket_Crossbowman_Audio",
+      "Socket_Unit_Ground"
+    ],
+    "sockets": {
+      "Socket_Crossbow_Muzzle_VFX": [0.0, 1.298, 0.6051],
+      "Socket_Quiver_Reload_VFX": [0.1578, 1.4791, -0.4225],
+      "Socket_Crossbowman_Audio": [0.0, 1.15, 0.0],
+      "Socket_Unit_Ground": [0.0, 0.0, 0.0]
+    },
+    "official_audit_pack_strict_pbr": "PASS 2/2 (WARN: 0, FAIL: 0, GLB PBR v2: 1/1)",
+    "qa_contact_sheet_visually_inspected": true
+  },
+  "notes": "Hoàn tất nâng cấp Pha 3 Masterwork Stylized PBR v3.0.0 cho Xạ thủ nỏ liên châu Âu Lạc (VO04): hàn đỉnh indexed uint16 giảm 38,2% đỉnh (2.111/3.414 đỉnh), bổ sung thuộc tính TANGENT (VEC4) đầy đủ cho cả 3 lưới, nâng 9 bản đồ PBR lên 256px (Albedo JPEG Q92, Normal & ORM PNG không mất dữ liệu) kèm occlusionTexture nối đủ 3/3 vật liệu; bổ sung hộ tất đồng Đông Sơn, hộ uyển tay phải, dải thắt lưng đỏ, vành bảo vệ cò nỏ Cổ Loa, thanh gài hộp tiếp tên và mũi tên đồng thứ hai nạp sẵn (1.138/1.200 tris, 3 draw calls, 415,76 KB); gắn 4 socket liên-module (VFX/Audio/Ground), đạt PASS 2/2 qua qa_units_ui_audit_pack.py --strict-pbr và đã kiểm định trực quan ảnh QA đa góc 1600x1080 JPEG Q95 không chạm biên."
+}

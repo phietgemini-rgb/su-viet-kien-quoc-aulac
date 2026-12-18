@@ -1,0 +1,66 @@
+{
+  "task_id": "VO27",
+  "refinement_task_id": "REFINE_VO27_v8",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "phase_8_steam_final_v8",
+  "version": "8.0.0",
+  "release_channel": "rc-steam-1.0-v8",
+  "hardware_profile": "SteamDeck_OLED_60FPS",
+  "worker_id": "vo27_c4e2",
+  "account": "phiet.veo01@gmail.com",
+  "audited_at_utc": "2026-12-17T20:50:40Z",
+  "deliverables": {
+    "source_js": {
+      "path": "03_SOURCE_CODE/vfx/code_vfx_particles.js",
+      "file_id": "1adDqhQxBgRwWfvDDd8tfk_hgwc5BtgBs",
+      "bytes": 149810,
+      "lines": 4154,
+      "sha256": "6fd38725d305889cf5070ee7c4e270db2c0b164cebef32767027f43805ddbd5c"
+    },
+    "contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/VO27_vfx_particles_qa_v8.jpg",
+      "file_id": "1PzcAgKvW4mPIE9BIBfIlUDzLHNcRdKza",
+      "dimensions": "1600x1080",
+      "bytes": 350830,
+      "sha256": "64b7cbdd35d1b2e4a7a207eb7ee3133c656bc57782e63bdc81d8cea90dd06a4d"
+    }
+  },
+  "verification": {
+    "node_syntax_check": "PASS (exit 0)",
+    "utf8_clean": true,
+    "placeholder_count": 0,
+    "self_check_v8": {
+      "passed": true,
+      "passed_count": 16,
+      "total_count": 16,
+      "v8_signature": "c7ea6814",
+      "v7_signature": "fa6f3387",
+      "v6_signature": "287e864e",
+      "cloud_schema": "svkq.vfx.v8",
+      "cloud_bytes": 137
+    },
+    "siege_600f_5wave_telemetry": {
+      "deterministic_seed": 20261218,
+      "waves_tested": 5,
+      "unit_range": "44..212 + Boss_TrieuDa",
+      "peak_active_particles": 429,
+      "peak_frame_ms": 14.12,
+      "p95_frame_ms": 13.96,
+      "frame_budget_ms": 16.67,
+      "fixed_draw_calls": 4,
+      "nan_inf_count": 0,
+      "dispose_zero_leak": true
+    },
+    "vo30_audit_pack_v7": {
+      "script_version": "7.0.0",
+      "script_file_id": "133RRVpxontvOIVOrd-us-7h536-1SDUx",
+      "flags": "--tasks VO27 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --require-all --no-write",
+      "exit_code": 0,
+      "pass": 1,
+      "warn": 0,
+      "fail": 0,
+      "missing": 0
+    }
+  },
+  "verdict": "PASS"
+}

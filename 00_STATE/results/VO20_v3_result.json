@@ -1,0 +1,82 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO20",
+  "phase": "phase_3_masterwork_pbr_v3",
+  "worker_id": "vo20loop_v3_7e4a",
+  "schedule_name": "AULAC_VO20",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_ENEMY",
+  "title": "Nâng cấp v3.0.0 Masterwork Stylized PBR Mô hình 3D Chủ tướng địch (Boss Đợt cuối)",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "lock_file_id": "1GX1nLzhhiOvJS7lWgmZ2b8UHW-lb7YJ_",
+  "finished_at_utc": "2026-12-17T15:29:00Z",
+  "deliverables": [
+    "02_ASSETS_3D/units_enemy/enemy_qin_general_boss.glb",
+    "04_QA_BUILDS/contact_sheets/VO20_qin_boss_qa_v3.jpg"
+  ],
+  "deliverables_detail": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_general_boss.glb",
+      "drive_file_id": "1EM8ZvmSGK8CXI3ZcMHfn-k4tAy6f9x2q",
+      "folder_id": "1jX0SnJSgQJTvTMYsOemsngJ6Leov96jj",
+      "mime_type": "model/gltf-binary",
+      "bytes": 539532,
+      "size_kb": 526.89,
+      "sha256": "e6eb1e1b57e7101d6a6747dda0fdbe5569245138f2e3052a398e530eb42c87ab",
+      "view_url": "https://drive.google.com/file/d/1EM8ZvmSGK8CXI3ZcMHfn-k4tAy6f9x2q/view?usp=drivesdk"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO20_qin_boss_qa_v3.jpg",
+      "drive_file_id": "18X-YiYcJiNUBxpt0M8mEt1-0rX2WsnPU",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "dimensions_px": [1600, 1200],
+      "jpeg_quality": 95,
+      "bytes": 361586,
+      "sha256": "3b113e9c3ce2ed787c7c45bf52469ed101aab4473d733dbc115dfabf2c9318e6",
+      "view_url": "https://drive.google.com/file/d/18X-YiYcJiNUBxpt0M8mEt1-0rX2WsnPU/view?usp=drivesdk"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "total_tris": 1108,
+    "tris_budget": "250..1200",
+    "total_vertices": 3324,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "packed_pbr_textures": 9,
+    "pbr_texture_resolution": "208x208px (Albedo/Normal/ORM x 3 Materials)",
+    "crease_angle_deg": 38.0,
+    "emissive_guandao_fuller": [0.16, 0.03, 0.02],
+    "node_count": 8,
+    "core_nodes": [
+      "enemy_qin_general_boss",
+      "Boss_DarkIron_LamellarArmor",
+      "Boss_CrimsonCape_Plumes",
+      "Boss_GreatGuandao_Blade"
+    ],
+    "socket_nodes_added": [
+      "Socket_Guandao_SlashTip",
+      "Socket_Boss_AuraCore",
+      "Socket_Boss_BannerHUD",
+      "Socket_Boss_Ground"
+    ],
+    "bounds_m": {
+      "min_x": -0.6822,
+      "max_x": 0.7915,
+      "min_y": 0.0,
+      "max_y": 3.4124,
+      "min_z": -0.7177,
+      "max_z": 0.9221
+    },
+    "pivot_bottom_center_ok": true,
+    "zero_nan_inf": true,
+    "vo30_v2_strict_pbr_audit": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1",
+    "qa_contact_sheet_visually_inspected": true
+  },
+  "notes": "Hoàn tất nâng cấp Pha 3 (v3.0.0 Masterwork) cho Chủ tướng địch Boss Đợt cuối (VO20) sau khi xác nhận 30/30 Pha 1 và 30/30 Pha 2 đã xong: dựng hình khối vóc dáng scale 1.4x (cao 3.41m tới mũi đại đao), giáp vảy sắt đen Tần (#2C303A) viền đồng đỏ thẫm kèm gương hộ tâm nổi, mũ chiến lông trĩ, áo choàng chiến bào đỏ thẫm lượn nếp 3D và đại đao lưỡi bán nguyệt cầm chắc tay phải với ánh emissive nhẹ rãnh huyết. Tích hợp 9 bản đồ PBR 208x208px, 4 node socket liên-module (VFX/Audio/HUD/Ground), giữ đúng 3 draw calls, 1108 tris, 526.89 KB, đạt 2/2 PASS (0 WARN, 0 FAIL) với bộ kiểm định VO30 v2.0.0 --strict-pbr và đính kèm bảng ảnh kiểm định 6 góc + dải PBR JPEG Q95."
+}

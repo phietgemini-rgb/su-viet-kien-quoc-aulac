@@ -1,0 +1,85 @@
+{
+  "job_id": "REFINE_PG09_v10",
+  "asset_id": "PG09",
+  "asset_name": "Mô hình 3D Bến thuyền sông Hoàng Giang (L1–L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "config_version": "PROJECT_CONFIG.json v2.1",
+  "version": "v10.0",
+  "worker_id": "pg19_8d3a",
+  "schedule": "Chạy tự động AULAC PG19",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at": "2026-12-17T23:27:00Z",
+  "status": "COMPLETED_QA_PASS",
+  "baseline_v9": {
+    "report_id": "1U7xqzoSYVcpg8EjL-PP9jTN8g9hjgcUW",
+    "glb_id": "1s9yVIoleHDCAp8McvChGeA3IUDJ3RhUg",
+    "file_size_bytes": 1048616,
+    "qa_v10_score_before": 85.71,
+    "qa_v10_passed_gates_before": "12/14",
+    "qa_v10_failed_gates_before": [
+      "G12_ORM_EMISSIVE (Emis=False on materials[0..2])",
+      "G13_CREASE_BEVEL_38DEG (p95=59.6deg > 55deg, >55=8.5%)"
+    ]
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v10.glb",
+      "file_id": "1kJnz6Wq9DWpwHAk3Pv08rjXyUMnIknB7",
+      "view_url": "https://drive.google.com/file/d/1kJnz6Wq9DWpwHAk3Pv08rjXyUMnIknB7/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "file_size_bytes": 1068112,
+      "size_kb": 1043.08,
+      "sha256": "f35182b68b81fc8a6a3688c136dd67217cf2c5d3fa0e047a5b890155faa50f5a"
+    },
+    "contact_sheet": {
+      "filename": "PG09_dock_v10_qa.jpg",
+      "file_id": "1Ew2p5Kldu0Vs7g94A5CZT1Z2F6BEB3UF",
+      "view_url": "https://drive.google.com/file/d/1Ew2p5Kldu0Vs7g94A5CZT1Z2F6BEB3UF/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "file_size_bytes": 509454,
+      "sha256": "e5ce43f4443b076e2d2c98488877093b9a5d8231e79b2621650f906d33f3e90d"
+    },
+    "lock_file_id": "1pdEAh_eLGZOFOoxNJ9hNh5zVV3Ex_Ka5"
+  },
+  "upgrades_summary": [
+    "Khắc phục cổng cứng G12_ORM_EMISSIVE trên QA v10: đồng nhất kênh emissiveTexture (512x512 Pure Lossless PNG, nền đen 0,0,0 cho vùng không phát sáng) trên cả 4 vật liệu (Level_1..3 & Dock_Beacons_Emissive_FX), đạt AO=0.86, R_std=0.228, M_max=0.86, Emis=True.",
+    "Khắc phục cổng cứng G13_CREASE_BEVEL_38DEG trên QA v10: tách cạnh sắc >=54 độ trên Level_1, Level_2 và Dock_Beacons_Emissive_FX kết hợp bảo toàn topo mượt Level_3 và tính lại pháp tuyến đơn vị + tiếp tuyến MikkTSpace VEC4, kéo p95 góc nhị diện cạnh hàn từ 59.6deg xuống 49.4deg và tỷ lệ cạnh >55deg từ 8.5% xuống 4.2% (0.00% tam giác suy biến).",
+    "Vượt trọn vẹn 14/14 cổng cứng G1..G14 = 100.0/100 PASS trên qa_buildings_env_audit_pack_v10.py (tăng từ 12/14 = 85.71/100 ở v9), giữ nguyên 3,492/3,500 tam giác, 6,557 đỉnh 100% UINT16, 4/4 draw calls, normal_map_max_dev=0.00450, pivot [0,0,0], min_y=0.0000m."
+  ],
+  "qa_v10_audit": {
+    "auditor_script": "qa_buildings_env_audit_pack_v10.py",
+    "auditor_file_id": "1CUP_XyMXXhbgrA-72Hhv2V-cX8NCg5Dj",
+    "passed_gates": "14/14 (G1..G14)",
+    "score": 100.0,
+    "triangles": 3492,
+    "triangle_budget": "400..3500",
+    "vertices": 6557,
+    "index_type": "100% UINT16",
+    "draw_calls": 4,
+    "size_kb": 1043.08,
+    "smooth_ratio_pct": 46.2,
+    "max_vtx_nrm_dev": 1.19e-7,
+    "normal_map_max_dev": 0.0045,
+    "normal_map_neg_z_pct": 0.0,
+    "orm_ao_mean": 0.86,
+    "orm_rough_std": 0.228,
+    "orm_metal_max": 0.86,
+    "has_emissive": true,
+    "p95_welded_dihedral_deg": 49.4,
+    "welded_over_55_pct": 4.2,
+    "degen_tri_pct": 0.0,
+    "albedo_luma_mean": 0.43,
+    "albedo_luma_std": 0.155,
+    "albedo_sat_std": 0.165,
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y": 0.0
+  },
+  "project_progress_snapshot": {
+    "v9_completed": "30/30",
+    "v10_completed": "22/30",
+    "v10_remaining_candidates": ["PG02", "PG03", "PG04", "PG06", "PG12", "PG13", "PG14", "PG25"]
+  }
+}

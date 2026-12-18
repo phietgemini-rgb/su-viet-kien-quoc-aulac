@@ -1,0 +1,40 @@
+{
+  "job_id": "REFINE_PG28_v6",
+  "base_task_id": "PG28",
+  "worker_id": "pg05_7e4a",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v6.0)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "asset_name": "Preset ánh sáng, bầu trời & thời tiết 4 thời khắc Đông Sơn (v6.0)",
+  "asset_file": "env_sky_lighting_presets.json",
+  "schema_version": "6.0.0",
+  "supersedes_version": "5.0.0",
+  "completed_at_utc": "2026-12-17T18:48:31Z",
+  "status": "completed",
+  "deliverables": {
+    "json_spec": {
+      "file_name": "env_sky_lighting_presets.json",
+      "drive_file_id": "13ZXsVPk48-moWDXarmXwYjhi-Ob7D2qN",
+      "drive_url": "https://drive.google.com/file/d/13ZXsVPk48-moWDXarmXwYjhi-Ob7D2qN/view?usp=drivesdk",
+      "size_bytes": 73246,
+      "sha256": "dd7498eb131e91de1139bfe3dec1d6cb9530114a3388f883c5ee5a243652b968"
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG28_lighting_v6_qa.jpg",
+      "drive_file_id": "10Ee4PzaXLUuza8imWd3LlLnfWqu-8s7F",
+      "drive_url": "https://drive.google.com/file/d/10Ee4PzaXLUuza8imWd3LlLnfWqu-8s7F/view?usp=drivesdk",
+      "resolution": "1600x1160",
+      "size_bytes": 412754,
+      "sha256": "aa3056ac63a13e166ffff66100427f732d0f6cafce39eefea187e10f858ba911"
+    }
+  },
+  "v6_upgrades": [
+    "Added per-preset emissive_beacon_response_v6 calibrated for v5/v6 hero assets (harborNavigationLantern, bronzeDrumAltarFlame, palaceCeremonialBrazier, watchtowerSiegeFire, noThanGoldenVolley) with HDR bloom thresholds and halo scatter radii",
+    "Added per-preset micro_detail_wetness_v6 and global weather_wetness_shader_curves_v6 (roughness compression, clearcoat wetness, puddle reflectivity, Hoàng Giang waterline moss saturation across 4 Red River Delta weather states)",
+    "Added camera_altitude_lod_lighting_v6 (18m tactical closeup, 42m standard RTS, 85m strategic overview) for AoE IV / Manor Lords silhouette & fog readability",
+    "Added mathematically computed colorblind_and_hdr_telemetry_v6 (Normal 5.99:1, Protanopia 5.42:1, Deuteranopia 6.36:1, Tritanopia 5.90:1 — all PASS >= 4.5:1 WCAG AA)",
+    "Extended Three.js UBO to AuLacLightingV6UBO (16 uniforms, 224 bytes std140-aligned), 100% backward-compatible with v5 keys, 0 NaN/Inf"
+  ],
+  "qa_status": "PASS",
+  "inline_preview_displayed": true
+}

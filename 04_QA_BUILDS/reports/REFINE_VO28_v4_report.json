@@ -1,0 +1,57 @@
+{
+  "task_id": "VO28",
+  "title": "Module Minimap chiến thuật 3 vòng thành Cổ Loa (Masterwork Integration HUD v4.0.0)",
+  "phase": "phase_4_masterwork_integration_v4",
+  "version": "4.0.0",
+  "worker_id": "vo28_e9b3",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at_utc": "2026-12-17T16:49:25Z",
+  "style_contract": {
+    "version": "2.0.0",
+    "style": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords inspired)",
+    "palette_hits": "17/17"
+  },
+  "artifacts": {
+    "source_code": {
+      "path": "03_SOURCE_CODE/ui/code_minimap_tactical.js",
+      "drive_file_id": "1F2JK1GursG6QV0GeKdHubs0f4DawKDwc",
+      "view_url": "https://drive.google.com/file/d/1F2JK1GursG6QV0GeKdHubs0f4DawKDwc/view?usp=drivesdk",
+      "bytes": 116460,
+      "lines": 3086,
+      "sha256": "6e607fa61dfc70960d54b95d8f1c5970e804a5235f384b28924e49ba9cc348a2",
+      "encoding": "utf-8"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/VO28_minimap_tactical_qa_v4.jpg",
+      "drive_file_id": "1eAgiIQR6tr2RHf8KlMjrtBB1-Nivhi8f",
+      "view_url": "https://drive.google.com/file/d/1eAgiIQR6tr2RHf8KlMjrtBB1-Nivhi8f/view?usp=drivesdk",
+      "bytes": 690372,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95 (2x-SSAA)"
+    }
+  },
+  "v4_masterwork_upgrades": [
+    "V4_UNIT_FOOTPRINTS_AND_SOCKETS registry synced with VO22_v4 / VO13..VO21 (Assault Boat 7.2m, Boss 1.9m, Siege 3.4m, Infantry/Sapper 1.15m)",
+    "250-Unit Spatial LOD Batching (lodMode: full -> batched_250 above 140 units) sustaining 60 FPS target with 10Hz threat grid & 30Hz VFX pulse sampling",
+    "Wave Director Integration API (setWaveDirectorState): perimeter ETA countdown badges across 4 cardinal sectors + 3-ring Co Loa integrity bars",
+    "Gamepad / Steam Deck Quick-Focus Ring (focusSector, cycleThreatSector, getSectorTelemetry) + full backward compatibility with v2/v3 APIs"
+  ],
+  "verification": {
+    "node_syntax_check": "PASS",
+    "node_runtime_stress_test": {
+      "status": "PASS",
+      "normal_frame_lod": "full",
+      "stress_frame_units": 261,
+      "stress_frame_lod": "batched_250",
+      "render_ms_avg": 3.398
+    },
+    "vo30_audit_cli": {
+      "command": "qa_units_ui_audit_pack.py --tasks VO28 --strict-pbr --strict-v3 --require-all --no-write",
+      "exit_code": 0,
+      "summary": "[VO30 QA] Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0"
+    },
+    "zero_todo_zero_ellipsis": true,
+    "visual_qa_inspected": true
+  },
+  "status": "PASS"
+}

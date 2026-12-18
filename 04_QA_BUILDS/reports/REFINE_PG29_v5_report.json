@@ -1,0 +1,82 @@
+{
+  "job_id": "REFINE_PG29_v5",
+  "source_task_id": "PG29",
+  "phase": "PHASE_5_STYLIZED_PBR_V5",
+  "version": 5,
+  "worker_id": "pg16_9c4a",
+  "account": "phiet.gemini@gmail.com",
+  "art_style_version": "5.0_stylized_pbr_painterly_realism",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "status": "completed_ready_for_qa",
+  "finished_at_utc": "2026-12-17T17:56:05Z",
+  "selection_reason": "Wave 1 30/30, Pha 2 v2 30/30 & Pha 3 v3 30/30 đã hoàn tất; Wave 5 v5 đang mở rộng, PG29 chưa có khóa/báo cáo v5 nên Worker PG16 nâng cấp vfx_projectiles_traps.glb từ v4 lên Stylized PBR v5.0.",
+  "source_v4": {
+    "drive_file_id": "1Q33s9pR2ubTIW8AVY8vayj2ErmFxyl4q",
+    "size_bytes": 937920
+  },
+  "deliverables": {
+    "glb": {
+      "path": "02_ASSETS_3D/vfx/vfx_projectiles_traps_v5.glb",
+      "drive_file_id": "1Sr5Z71jkIxohyLu-Zb9PIrTMnASmuGRr",
+      "drive_url": "https://drive.google.com/file/d/1Sr5Z71jkIxohyLu-Zb9PIrTMnASmuGRr/view?usp=drivesdk",
+      "size_bytes": 675428,
+      "size_kb": 659.6,
+      "delta_vs_v4_bytes": -262492,
+      "delta_vs_v4_pct": -27.99,
+      "sha256": "f2ea673f90afa34dda787977674297a363ddac4fb163db42d974ab42139c0cf9"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG29_vfx_v5_qa.jpg",
+      "drive_file_id": "1lQrrs_TJY1-_3CoHhADOQSwYp__I5wT7",
+      "drive_url": "https://drive.google.com/file/d/1lQrrs_TJY1-_3CoHhADOQSwYp__I5wT7/view?usp=drivesdk",
+      "dimensions": "1600x1040",
+      "format": "JPEG Q95",
+      "size_bytes": 319142,
+      "sha256": "4f1e0b374f7622c0609ca816f02ef59a6bb7469cefe9c8af56ae3dd071cd1a39"
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "magic_header_valid": true,
+    "nodes": [
+      "Bolt_Bronze_3Wing",
+      "Volley_Divine_Crossbow_5",
+      "Wave_Water_Bronze_Drum"
+    ],
+    "materials": [
+      "mat_dong_son_bolt_pbr_v5",
+      "mat_divine_volley_pbr_v5",
+      "mat_water_drum_wave_pbr_v5"
+    ],
+    "total_triangles": 1398,
+    "triangle_budget": "150-1500",
+    "total_vertices": 1846,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "size_budget_pass": true,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0,
+    "max_normal_unit_deviation": 1.19e-07,
+    "max_tangent_unit_deviation": 5.96e-08,
+    "normal_map_renormalization": {
+      "img1_bolt_normal": {
+        "before_max_dev": 0.010311,
+        "after_max_dev": 0.004423
+      },
+      "img5_water_normal": {
+        "before_max_dev": 0.010435,
+        "after_max_dev": 0.004485
+      }
+    },
+    "normal_texture_scale": 1.12,
+    "emissive_factors": {
+      "mat_divine_volley_pbr_v5": [1.0, 0.88, 0.40],
+      "mat_water_drum_wave_pbr_v5": [0.94, 0.92, 0.78]
+    },
+    "embedded_textures_count": 8,
+    "texture_resolution_max_px": 512,
+    "qa_contact_sheet_jpeg_q95": "1600x1040 JPEG Q95"
+  },
+  "upgrade_summary": "Nâng cấp PG29 (vfx_projectiles_traps_v5.glb) lên Stylized PBR Painterly Realism v5.0: tái chuẩn hóa đơn vị 2/2 bản đồ Normal PNG 512px (giảm max_dev từ 0.010311 -> 0.004423 và 0.010435 -> 0.004485, đạt < 0.01), tăng tương phản/bão hòa Albedo + micro-cavity AO trong ORM nén JPEG Q90, nâng sáng Emissive ban đêm (normalTexture.scale = 1.12), giảm dung lượng GLB xuống 675.428 byte (-262.492 byte / -27.99% so với v4), giữ nguyên 1.398 tris, 1.846 verts, 3 DC, pivot (0,0,0), 0 NaN/Inf."
+}

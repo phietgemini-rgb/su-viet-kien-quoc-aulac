@@ -1,0 +1,53 @@
+{
+  "job_id": "REFINE_PG02_v4",
+  "task_id": "PG02",
+  "phase": "phase_2_stylized_pbr_v4",
+  "target_version": "4.0",
+  "schema_version": "4.0.0",
+  "style_contract_version": "2.0.0",
+  "worker_id": "pg06_7f2b",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T16:58:15Z",
+  "selection_reason": "Wave 1 hoan tat 30/30, v2 hoan tat 30/30, v3 hoan tat 30/30; trong hang doi v4 cac muc PG01/PG04/PG10 dang khoa duoi 45 phut, chon tiep muc PG02 chua co REFINE_PG02_v4_report.json.",
+  "deliverables": {
+    "spec_json": {
+      "path": "01_DATA_REFS/specs/buildings_catalog_v4.json",
+      "drive_file_id": "1-RWISzT1fLjvL_opgWxNWxj6A02QGoSF",
+      "view_url": "https://drive.google.com/file/d/1-RWISzT1fLjvL_opgWxNWxj6A02QGoSF/view?usp=drivesdk",
+      "size_bytes": 185114,
+      "size_kb": 180.8,
+      "sha256": "6b64286b5a3e17ad854c4b722ae52eef02aed8cfe3b404b044a10c0ed29046bd"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG02_buildings_catalog_v4_qa.jpg",
+      "drive_file_id": "1oaRBpMXo99DGps04uIapKI87lMKeHHzZ",
+      "view_url": "https://drive.google.com/file/d/1oaRBpMXo99DGps04uIapKI87lMKeHHzZ/view?usp=drivesdk",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 468135,
+      "size_kb": 457.2,
+      "sha256": "e61283f9119aa307b0ac358d5a0fe8a2cae35e0528aae39730a24f73287adbc8"
+    }
+  },
+  "qa_checks": {
+    "verdict": "PASS",
+    "backward_compatibility_v1_v2_v3": true,
+    "core_buildings_count": 10,
+    "core_tiers_l1_l3_count": 30,
+    "companion_structures_count": 6,
+    "all_monotonic_ehp_pass": true,
+    "all_monotonic_height_pass": true,
+    "v4_completed_mapped_assets": 14,
+    "total_mapped_assets": 16,
+    "zero_nan_inf": true,
+    "utf8_clean": true,
+    "zero_todo_placeholders": true
+  },
+  "v4_upgrade_highlights": [
+    "Nang cap schema_version tu 3.0.0 len 4.0.0, giu nguyen 100% khoa tuong thich nguoc v1.0.0 / v2.0.0 / v3.0.0.",
+    "Bo sung v4_spatial_and_footprint_telemetry do luong dien tich chiem dat, ban kinh va cham, chieu cao +Y, mat do EHP/m2, DPS va chi phi nang cap cho toan bo 30 cap cong trinh cot loi.",
+    "Bo sung v4_live_asset_sync_manifest dong bo trang thai v4 thuc te cua 14/16 tai san PG05..PG20 tren Google Drive.",
+    "Ket xuat bang anh QA 4 bieu do 1600x1080 JPEG Q95 (footprint, chieu cao RTS, EHP log-scale, phan tan chi phi vs EHP)."
+  ]
+}

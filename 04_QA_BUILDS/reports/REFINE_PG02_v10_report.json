@@ -1,0 +1,69 @@
+{
+  "job_id": "REFINE_PG02_v10",
+  "task_id": "PG02",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg05_6f3a",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG05",
+  "completed_at_utc": "2026-12-17T23:32:00Z",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1",
+  "schema_version": "10.0.0",
+  "supersedes_version": "9.0.0",
+  "qa_status": "PASS",
+  "qa_score": 100,
+  "lock_file_id": "14mpgrey6umIDYqDZCoDCu4Zd9bGJJiIz",
+  "baseline_v9_ref": {
+    "spec_file_id": "18O_Vcf6k0FlbpbuRh2x_uSuXQ2q4cdcn",
+    "report_file_id": "12s1rKlZ_oTsQtktWqo6ljGbISiotzVIk"
+  },
+  "deliverables": {
+    "spec_json": {
+      "path": "01_DATA_REFS/specs/buildings_catalog_v10.json",
+      "file_id": "1UF2YGwE_Nw8COEpfM-_xYvssX7BYDJkA",
+      "view_url": "https://drive.google.com/file/d/1UF2YGwE_Nw8COEpfM-_xYvssX7BYDJkA/view?usp=drivesdk",
+      "bytes": 334625,
+      "sha256": "17ac2b09622e5759efc7266cb67273a013251d0bc9433b42cc6d8d7481732601"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG02_buildings_catalog_v10_qa.jpg",
+      "file_id": "1NXfE84MuUoQZn_9A2NT33cufeYVUJPKA",
+      "view_url": "https://drive.google.com/file/d/1NXfE84MuUoQZn_9A2NT33cufeYVUJPKA/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "bytes": 344523,
+      "jpeg_quality": 95,
+      "sha256": "e6c6dc536fd825e3295bac07bfe3a28576de9fa0fb43d6c26888d9f9f8ad24c5"
+    }
+  },
+  "qa_checks": {
+    "verdict": "PASS",
+    "backward_compatibility_v1_to_v9": true,
+    "v9_keys_preserved": 43,
+    "v10_total_top_keys": 49,
+    "core_buildings_count": 10,
+    "core_tiers_l1_l3_count": 30,
+    "companion_structures_count": 6,
+    "all_monotonic_ehp_pass": true,
+    "all_monotonic_height_pass": true,
+    "all_monotonic_vision_pass": true,
+    "all_monotonic_cumulative_cost_pass": true,
+    "pg05_to_pg20_v10_plus_count": 12,
+    "pg05_to_pg20_v10_plus_completion_pct": 75.0,
+    "pg05_to_pg20_v9_plus_completion_pct": 100.0,
+    "v11_lead_assets": ["PG11", "PG15"],
+    "pg28_v10_ubo_bytes": 480,
+    "max_torch_flicker_pct": 12.8,
+    "pg30_v10_glb_hard_gates": 14,
+    "pg30_v10_json_gates": "4/4 PASS",
+    "zero_nan_inf": true,
+    "zero_todo_placeholders": true,
+    "utf8_clean": true,
+    "visual_qa_inspected": true
+  },
+  "v10_upgrade_highlights": [
+    "Nâng cấp schema_version 9.0.0 -> 10.0.0, bảo toàn 100% 43/43 khóa v1..v9 và mở rộng lên 49 khóa trên 10 công trình chính (30 cấp L1–L3) và 6 công trình phụ trợ Cổ Loa.",
+    "Đồng bộ v10_live_asset_sync_manifest với 12/16 tài sản PG05..PG20 đã đạt v10+ (75,0%, dẫn đầu là PG11 v11 và PG15 v11; 16/16 đạt v9+), liên kết chéo PG01 v10, PG28 v10, PG30 v10, PG19 v10 và PG20 v10.",
+    "Bổ sung v10_lighting_ubo_and_night_readability_matrix gắn 16 công trình vào AuLacLightingV10UBO (32 uniforms / 480 B std140): lửa đuốc 3 quãng chống chớp <=12,8% (trần 14%), GTAO nửa phân giải, rim-light phe phái (#F2C96B vs #C85A6C, 1,20x–1,44x) và gió lá SSS 122°.",
+    "Bổ sung v10_pg30_14_gate_glb_and_json_compliance (G1..G14, J1..J4) và v10_micro_climate_lut_and_siege_repair_logistics mô phỏng thời gian trụ công thành L3 trước enemy_qin_ram 146,12 DPS trên 4 vùng vi khí hậu LUT (hòa trộn 22m) có và không có tổ thợ sửa (108–132 HP/s)."
+  ]
+}

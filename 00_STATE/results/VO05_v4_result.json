@@ -1,0 +1,80 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO05",
+  "lock_id": "REFINE_VO05_v4",
+  "phase": "phase_4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo05loop_v4_3d8b",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO05",
+  "completed_at_utc": "2026-12-17T16:54:10Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Chiến binh rìu chiến Đông Sơn — Masterwork Integration v4.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_axeman.glb",
+      "drive_file_id": "15ilYwZlC8XcsxZ6aYqn4LRdNdHVBkgEi",
+      "view_url": "https://drive.google.com/file/d/15ilYwZlC8XcsxZ6aYqn4LRdNdHVBkgEi/view?usp=drivesdk",
+      "bytes": 342344,
+      "size_kb": 334.32,
+      "sha256": "b1d16efd23daed1db70aa56dc78bcf24fe3594dabe333f6aca6734187972d957"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO05_axeman_qa.jpg",
+      "drive_file_id": "1otxp9we2tz-WQ_tzTne2zOAUZdvjG2KB",
+      "view_url": "https://drive.google.com/file/d/1otxp9we2tz-WQ_tzTne2zOAUZdvjG2KB/view?usp=drivesdk",
+      "bytes": 459577,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "sha256": "fb6ad303846e25d2188eec4dce5429f06d698f63d9a41f18ed337e00b932985d"
+    }
+  ],
+  "metrics": {
+    "triangles": 1168,
+    "vertices_indexed": 1822,
+    "vertex_reduction_pct": 48.0,
+    "draw_calls": 3,
+    "glb_size_kb": 334.32,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "9x 256x256 HD PBR (Albedo JPEG Q94 + Normal PNG + ORM+AO PNG) + 1x 256x256 Dong Son Axe Emissive PNG",
+    "packed_textures_total": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.24, 0.16, 0.04],
+    "node_count": 10,
+    "core_nodes_vo12_compat": [
+      "unit_aulac_axeman_root",
+      "Axeman_DongSon_Bronze_Armor",
+      "Axeman_Warrior_Body_Attire",
+      "Axeman_Pediform_DongSon_Axe"
+    ],
+    "socket_nodes": [
+      "Socket_Axe_Cleaver_Hit",
+      "Socket_Axe_Handle_Grip",
+      "Socket_Shield_Buckler_Block",
+      "Socket_Chest_Armor_Buff",
+      "Socket_Ground_Step",
+      "Socket_Unit_HUD"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-0.4997, 0.0, -0.2583],
+    "bounds_max": [0.6034, 2.1296, 1.4289],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all)",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "visual_inspection": "PASS — 6 góc 2x-SSAA sắc nét, dải 10 bản đồ PBR+Emissive 256px rõ ràng không cắt chữ, không chồng lấn."
+  },
+  "v4_upgrades": [
+    "Siết góc nếp mượt crease <= 36°, tính TANGENT VEC4 trực chuẩn và hàn đỉnh chỉ mục giảm 48,0% (3.504 -> 1.822 đỉnh).",
+    "Nâng trọn bộ 10 bản đồ HD 256x256 (3 Albedo JPEG Q94 + 3 Normal PNG + 3 ORM+AO PNG + 1 Axe Emissive PNG kèm emissiveFactor [0.24, 0.16, 0.04]) gọn 334,32 KB (<= 600 KB).",
+    "Mở rộng 6 điểm neo Socket_* (Axe_Cleaver_Hit, Axe_Handle_Grip, Shield_Buckler_Block, Chest_Armor_Buff, Ground_Step, Unit_HUD) kèm extras tích hợp chéo VO12/VO22/VO24/VO26/VO28/VO29.",
+    "PASS 100% (2/2, 0 WARN, 0 FAIL) với VO30 v3.0.0 --strict-pbr --strict-v3 --require-all."
+  ]
+}

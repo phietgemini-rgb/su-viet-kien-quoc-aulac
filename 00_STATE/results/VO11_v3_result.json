@@ -1,0 +1,77 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO11",
+  "lock_id": "REFINE_VO11_v3",
+  "phase": "phase_3_masterwork_pbr_v3",
+  "worker_id": "vo11_v3_8a4c",
+  "schedule_name": "AULAC_VO11",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_AULAC",
+  "title": "Nâng cấp Pha 3 Masterwork Stylized PBR v3.0.0 — Mô hình 3D Hiệu kỳ thủ Chim Lạc",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "finished_at_utc": "2026-12-17T15:29:10Z",
+  "lock_file_id": "1nmEw2-6ITGNyw7R65Hzhajqo1h5BrYss",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_bannerman.glb",
+      "file_name": "unit_aulac_bannerman.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1nhzC6o-jRW3uROiN9v4he9bgbOXqakR2",
+      "view_url": "https://drive.google.com/file/d/1nhzC6o-jRW3uROiN9v4he9bgbOXqakR2/view?usp=drivesdk",
+      "bytes": 510300,
+      "size_kb": 498.34,
+      "sha256": "2bba5f6522bb135cd8136789f05fc94fe14a2d186d2ab720229eb9a5b4888bdf"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO11_bannerman_qa.jpg",
+      "file_name": "VO11_bannerman_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1Y0HZi0qDz9eERSD_h-B7qFj4mf95dTb8",
+      "view_url": "https://drive.google.com/file/d/1Y0HZi0qDz9eERSD_h-B7qFj4mf95dTb8/view?usp=drivesdk",
+      "bytes": 514889,
+      "size_kb": 502.82,
+      "resolution": "1600x1180",
+      "jpeg_quality": 95,
+      "sha256": "37619f9199b6b91363bcd8b040f24d3b42331f950357406ab2befba73f5b274d"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "gltf_magic_valid": true,
+    "coordinate_system": "+Y_up_+Z_forward_1unit_1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.7813, 0.0, -0.3242],
+    "bounds_max": [0.5165, 3.9213, 0.4594],
+    "triangles": 1184,
+    "vertices": 1932,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "smooth_crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "embedded_pbr_textures_count": 9,
+    "texture_spec": "9x 256x256 (Albedo JPEG Q92 + Normal PNG lossless + ORM PNG lossless with full AO/Roughness/Metallic per material)",
+    "materials": [
+      "Mat_PBR_Bannerman_DongSon_Bronze_Armor_Finial",
+      "Mat_PBR_Bannerman_Warrior_Attire_Staff",
+      "Mat_PBR_Bannerman_AuLac_ChimLac_GreatBanner"
+    ],
+    "emissive_great_banner": [0.055, 0.038, 0.008],
+    "scene_nodes": [
+      "unit_aulac_bannerman_root",
+      "Bannerman_DongSon_Bronze_Armor_Finial",
+      "Bannerman_Warrior_Attire_Staff",
+      "Bannerman_AuLac_ChimLac_GreatBanner",
+      "Socket_Banner_Finial_Aura",
+      "Socket_Banner_Cloth_Flutter",
+      "Socket_Bannerman_Audio",
+      "Socket_Unit_Ground"
+    ],
+    "vo30_v2_strict_pbr_audit": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1",
+    "qa_contact_sheet_visually_inspected": true
+  },
+  "notes": "Hoàn tất nâng cấp Pha 3 (v3.0.0 Masterwork) cho Hiệu kỳ thủ Chim Lạc (VO11): nâng toàn bộ 9 bản đồ PBR lên 256x256 (chuyển Normal & ORM sang PNG không mất dữ liệu để khử nhiễu nén JPEG và bổ sung đủ kênh occlusionTexture trên cả 3 vật liệu, thêm gỉ xanh đồng Đông Sơn #4A7C6F, chỉ thêu kim tuyến nổi & ánh phát sáng nhẹ ban đêm trên đại kỳ), bổ sung 2 vòng đồng nạm cán cờ + đai giữ cán cờ ở thắt lưng (+48 tris -> 1184 tris, tối ưu lưới indexed còn 1932 đỉnh), tính chuẩn TANGENT VEC4 trực chuẩn Gram-Schmidt, gắn 4 node socket liên-module (VFX VO27, Audio VO26, HUD VO28), vượt qua 100% kiểm định VO30 v2.0.0 --strict-pbr (PASS 2/2, 0 WARN, 0 FAIL) và đính kèm ảnh QA 6 góc + dải 9 bản đồ PBR JPEG Q95."
+}

@@ -1,0 +1,68 @@
+{
+  "report_id": "REFINE_PG04_v9_report",
+  "refine_id": "REFINE_PG04_v9",
+  "task_id": "PG04",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg01_523d",
+  "owner_account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG01",
+  "status": "PASS",
+  "qa_score": 100,
+  "completed_utc": "2026-12-17T22:08:15Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism + PG28 v9 Volumetric Godrays/CSM 4-Cascade/Planar Water Audio Sync + PG02 v8 16-Structure BRDF Coupling)",
+  "baseline_v8_ref": {
+    "spec_file_id": "1b-X8c03Dip3uJLi04MydQ9Db0ipBhvFe",
+    "report_file_id": "1SLBSFNRWQUCbnJZXmolaSxwoTzaP5T31"
+  },
+  "lock_file_id": "1N8aJTEayf_rDd0vlClH4hzXNfQYdloF6",
+  "deliverables": {
+    "spec_json": {
+      "title": "audio_sfx_spec_v9.json",
+      "folder_path": "01_DATA_REFS/specs/audio_sfx_spec_v9.json",
+      "drive_file_id": "1dqupysJb4AeaUuQ4Vmtz-r1BPIorCkLs",
+      "view_url": "https://drive.google.com/file/d/1dqupysJb4AeaUuQ4Vmtz-r1BPIorCkLs/view?usp=drivesdk",
+      "size_bytes": 59800,
+      "sha256": "49fd1a72e6aefa61ff7547c8915a001bf40737a1610c7e5c0d8479e16f7eeefe",
+      "schema_version": "9.0.0"
+    },
+    "qa_contact_sheet": {
+      "title": "PG04_audio_v9_qa.jpg",
+      "folder_path": "04_QA_BUILDS/contact_sheets/PG04_audio_v9_qa.jpg",
+      "drive_file_id": "1H36EjFGPpzxphK-A6xcwH7Gy7USRZt6Y",
+      "view_url": "https://drive.google.com/file/d/1H36EjFGPpzxphK-A6xcwH7Gy7USRZt6Y/view?usp=drivesdk",
+      "format": "JPEG Q95",
+      "dimensions": [1600, 1080],
+      "size_bytes": 300215,
+      "sha256": "f475c91f3df6d9b47f46887811dd7476de4f25cdb0aaca626ad1c8b607a6f4a4"
+    }
+  },
+  "qa_metrics": {
+    "zero_external_mp3_dependencies": true,
+    "sample_rate_hz": 48000,
+    "max_concurrent_voices": 24,
+    "dsp_cpu_budget_pct": 4.2,
+    "gc_alloc_bytes_per_quantum": 0,
+    "target_integrated_lufs": -16.0,
+    "peak_ceiling_dbtp": -1.0,
+    "pentatonic_scales_count": 7,
+    "motifs_count": 12,
+    "dynamic_music_states_count": 8,
+    "sfx_and_instrument_presets_count": 26,
+    "pbr_material_impact_profiles_count": 14,
+    "acoustic_reverb_zones_count": 6,
+    "vo26_runtime_hooks_count": 24,
+    "v8_keys_preserved": 25,
+    "v9_total_top_keys": 28,
+    "hard_gates_passed": "10/10 (A1..A10)",
+    "utf8_clean_verified": true,
+    "nan_inf_count": 0,
+    "placeholder_count": 0,
+    "visual_qa_inspected": true
+  },
+  "v9_upgrades_summary": [
+    "Mở rộng 7 thang âm Ngũ cung (+phong_khe_hoa_binh_ban_chieu), 12 motif (+csm_shadow_dusk_sentry, +hoang_giang_shore_foam_lullaby) và 8 trạng thái nhạc động (+DAWN_RECOVERY).",
+    "Bổ sung 4 preset SFX/nhạc cụ (22 -> 26): Sáo Mèo vọng lâu, bọt sóng Hoàng Giang đồng bộ phản chiếu planar v9, khánh tre sân Điện và tiếng tên xé khói volumetric HG.",
+    "Mở rộng 14 vật liệu âm học PBR v2.0 (+khiên sơn mài clearcoat, +lũy tre khô rỗng), 6 vùng Reverb IR (+đai tre ngoại vi CSM Cascade 2 RT60 0.78s) và 24 runtime hooks VO26.",
+    "Tích hợp 3 khối chuyên sâu v9 tương thích ngược 100% 25 khóa v8: csm_distance_lod_audio_scaler_v9 ([6, 26, 68, 145 m]), volumetric_and_water_reflection_audio_v9 (đồng bộ HG peak & LPF khí quyển PG28 v9) và v9_dsp_stability_and_qa_gates (10/10 cổng A1..A10, CPU <= 4.2%, 0 GC alloc)."
+  ]
+}

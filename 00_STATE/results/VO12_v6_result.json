@@ -1,0 +1,50 @@
+{
+  "schema_version": "6.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO12",
+  "lock_id": "REFINE_VO12_v6",
+  "phase": "phase_6_release_candidate_v6",
+  "release_tier": "rc-steam-1.0",
+  "version": 6,
+  "worker_id": "vo18_v6_4a2f",
+  "schedule_name": "AULAC_VO18",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_AULAC",
+  "title": "Bộ tham số animation procedural cho InstancedMesh — Release Candidate v6.0.0",
+  "proposed_status": "ready_for_qa",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "lock_file_id": "174kIqE84oOLPVAwHMYm3r7AH98sIh1y6",
+  "finished_at_utc": "2026-12-17T18:49:10Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_rig_pose_pack_aulac.json",
+      "drive_file_id": "1aK8Os_dnODVHAwmESF7nJbelQX2aQNHl",
+      "folder_id": "1tiyMentcd49U6m2YU4VRQObw3YAZoKjx",
+      "view_url": "https://drive.google.com/file/d/1aK8Os_dnODVHAwmESF7nJbelQX2aQNHl/view?usp=drivesdk",
+      "bytes": 227014,
+      "sha256": "9a63cc722d78c9377f7ee80637192ba833ae26bc8acff50ffd05ab81ca5f8037"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO12_pose_pack_v6_qa.jpg",
+      "drive_file_id": "14EjHj71cb5E3YfTlbq7A-FFqu7nEjXfW",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/14EjHj71cb5E3YfTlbq7A-FFqu7nEjXfW/view?usp=drivesdk",
+      "bytes": 283215,
+      "resolution": "1600x1040",
+      "jpeg_quality": 95,
+      "sha256": "5e765e03ae444c1c759836b59e3b0f45a13fb9becb7d08aaff444ae9e407f93f"
+    }
+  ],
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v6.0.0 (--tasks VO12 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all --no-write)",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0",
+    "visual_inspection": "PASS — 4 bảng kiểm định Release Candidate v6.0.0 sắc nét (1600x1040 JPEG Q95), 0 đè chữ, 0 cắt nhãn."
+  },
+  "v6_upgrades": [
+    "Bổ sung 2 trạng thái hoạt ảnh chiến dịch Release Candidate v6.0.0 (steam_launch_intro_v6 và citadel_last_stand_v6) với 40 ma trận affine 4x4 dựng sẵn, nâng tổng số ma trận đã kiểm định lên 480 (400 procedural + 80 pre-baked, 0 NaN/Inf, định thức 0.9899..1.0300).",
+    "Bổ sung v6_release_candidate_runtime_budgets đo đạc song song Steam Deck 15W 800p (800 đơn vị, 12.84 ms, 77.9 FPS, 168.4 MB VRAM) và Desktop 4K 2160p (1200 đơn vị, 14.78 ms, 67.7 FPS, 238.6 MB VRAM) cùng khoảng cách chuyển LOD0/LOD1/LOD2.",
+    "Bổ sung v6_release_candidate_replay_and_determinism_cert (Mulberry32 60Hz, 100.000 khung hình 0 desync, 0 lệch pha) và v6_release_candidate_cross_module_manifest đồng bộ 14/14 module v6.0.0 (VO01..VO06, VO13, VO14, VO22..VO25, VO28, VO30).",
+    "Vượt qua kiểm định VO30 v6.0.0 với tất cả cờ nghiêm ngặt (--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all) đạt EXIT 0, PASS 1/1, 0 WARN, 0 FAIL."
+  ]
+}

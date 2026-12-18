@@ -1,0 +1,83 @@
+{
+  "job_id": "REFINE_PG25_v4",
+  "task_id": "PG25",
+  "phase": "phase_4_stylized_pbr_v4_production",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg25_4a8c",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "qa_verdict": "PASS",
+  "completed_at_utc": "2026-12-17T16:45:30Z",
+  "asset_summary": {
+    "title": "Mô hình 3D Đạo cụ làng cổ & đèn đuốc ban đêm (Production v4.0)",
+    "lane": "ASSET_ENV_QA",
+    "style": "Stylized PBR Painterly Realism v4.0 (Age of Empires IV / Manor Lords)",
+    "props_included": [
+      "Prop_Village_Stone_Well (Giếng đá làng cổ bát giác rêu phong, bậc đá bước chân, mái tranh cong thuyền Đông Sơn gắn đầu đao Chim Lạc đồng, tay quay ròng rọc & xô gỗ)",
+      "Prop_Night_Torch_Stand (Cột đuốc đứng ban đêm bệ đá, vải sơn mài viền vàng, chảo đồng búa gò patinated & ngọn lửa Emissive đa lưỡi bay theo gió)",
+      "Prop_Golden_Haystack (Đống rơm vàng lớp tranh thủ công kèm đai tre, bó rơm phụ tựa chân & cào gỗ)",
+      "Prop_Ironwood_Handcart (Xe kéo gỗ lim 2 bánh nan hoa trục đồng, thùng vát cạnh & 2 bao thóc vải bố)",
+      "Prop_Ceramic_Water_Jars (Cụm 3 chum nước gốm men Đông Sơn họa tiết răng cưa vàng đồng, mặt nước lấp lánh & gáo tre)"
+    ]
+  },
+  "deliverables": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_village_props.glb",
+      "file_id": "1Am_0W9k5O_YpimyeRfJ00Qp2v-kRss-r",
+      "view_url": "https://drive.google.com/file/d/1Am_0W9k5O_YpimyeRfJ00Qp2v-kRss-r/view?usp=drivesdk",
+      "file_size_bytes": 813944,
+      "size_kb": 794.87,
+      "size_mb": 0.7762,
+      "sha256": "4eec42e128ba7d0c9f63ff014f14589afa3915483172ed53af0739713a5644ea"
+    },
+    "contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG25_props_qa.jpg",
+      "file_id": "1JkUDl5DU4WhJLgAAXYUHavxDXsv5vtUg",
+      "view_url": "https://drive.google.com/file/d/1JkUDl5DU4WhJLgAAXYUHavxDXsv5vtUg/view?usp=drivesdk",
+      "resolution": "1600x1020",
+      "jpeg_quality": 95,
+      "file_size_bytes": 454040
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "glb_magic_valid": true,
+    "triangles": 1486,
+    "triangle_budget": "150..1500",
+    "welded_vertices": 2464,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "materials": 3,
+    "embedded_textures": 4,
+    "texture_maps": [
+      "Atlas_Albedo_512 (sRGB v4.0)",
+      "Atlas_Normal_512 (Tangent-Space Linear, strength 3.2)",
+      "Atlas_ORM_512 (AO/Roughness/Metallic Linear, occlusion 0.94/0.90)",
+      "Atlas_Emissive_512 (Incandescent Night Torch Flame & Embers)"
+    ],
+    "crease_angle_deg": 38.0,
+    "has_tangents_vec4": true,
+    "nan_inf_count": 0,
+    "pivot_bottom_center_ok": true,
+    "bounds_min": [-2.3276, 0.0, -1.9459],
+    "bounds_max": [2.3276, 2.9262, 1.9459],
+    "dimensions_m": [4.655, 2.926, 3.892],
+    "nodes": [
+      "Env_Village_Props_Root",
+      "Props_WoodStoneStraw",
+      "Props_BronzeCeramicWater",
+      "Props_NightTorch_Emissive",
+      "Prop_Village_Stone_Well",
+      "Prop_Night_Torch_Stand",
+      "Prop_Golden_Haystack",
+      "Prop_Ironwood_Handcart",
+      "Prop_Ceramic_Water_Jars"
+    ]
+  },
+  "upgrades_over_v3": [
+    "Tăng cường độ sâu nổi Normal Map (strength 3.0 -> 3.2) và độ tương phản hốc tối AO (0.92 -> 0.94 cho gỗ/đá/rơm, 0.88 -> 0.90 cho đồng/gốm)",
+    "Làm mới hạt nhiễu thủ công trên cả 8 ô UV của Atlas PBR 512x512 để tăng tính painterly tự nhiên cho sản phẩm Production v4.0",
+    "Cân bằng ánh sáng đêm và bóng tiếp đất trên ảnh kiểm định đa góc 1600x1020 Q95, đảm bảo giữ nguyên toàn bộ cấu trúc node, anchor và socket PointLight"
+  ]
+}

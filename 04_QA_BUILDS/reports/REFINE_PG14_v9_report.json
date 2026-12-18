@@ -1,0 +1,73 @@
+{
+  "task_id": "REFINE_PG14_v9",
+  "base_task_id": "PG14",
+  "asset_name": "Tháp Nỏ Liên Châu Cao Lỗ (L1-L3)",
+  "category": "buildings",
+  "worker_id": "pg13_a8c4",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "Chạy tự động AULAC PG13",
+  "version": "v9.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-17T22:23:30Z",
+  "status": "PASS",
+  "qa_score": 100,
+  "lock_file_id": "11fcKPaqJxYJzU9g8uMaO0Pa9gm3bhtn2",
+  "previous_baseline": {
+    "task_id": "REFINE_PG14_v8",
+    "report_drive_id": "1_7ChHPNLjh5qKXFhkIjkWg1rxITosjw9",
+    "total_tris": 1698,
+    "total_verts": 5094,
+    "draw_calls": 4,
+    "materials": 4,
+    "glb_size_bytes": 671796
+  },
+  "deliverables": {
+    "glb_filename": "bld_crossbow_tower_l1_l3.glb",
+    "glb_drive_id": "1SOzGu4-xSngdRCUlHxXyALADkopZW02X",
+    "glb_drive_url": "https://drive.google.com/file/d/1SOzGu4-xSngdRCUlHxXyALADkopZW02X/view?usp=drivesdk",
+    "glb_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+    "glb_size_bytes": 467116,
+    "glb_size_kb": 456.17,
+    "glb_sha256": "70adf389e65d9646d2c3b6f881546f8ab7ef07be551ccbe36fd3b6b842ac07b6",
+    "qa_filename": "PG14_tower_qa.jpg",
+    "qa_drive_id": "1cYaib1uV0KDeL7b1iYJF1Leb5n8z-Xw_",
+    "qa_drive_url": "https://drive.google.com/file/d/1cYaib1uV0KDeL7b1iYJF1Leb5n8z-Xw_/view?usp=drivesdk",
+    "qa_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+    "qa_resolution": [1600, 1080],
+    "qa_size_bytes": 480193,
+    "qa_sha256": "327e13de20cde8259febb41c2c49c2d920c363937bf5b84224ab4aa827ca0f21"
+  },
+  "metrics": {
+    "coordinate_system": "glTF 2.0 (+Y up, +Z forward, 1 unit = 1m)",
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-8.3305, 0.0, -2.425],
+    "bbox_max": [9.2155, 8.45, 2.505],
+    "total_tris": 1350,
+    "budget_tris": [400, 3500],
+    "total_verts": 2629,
+    "index_type": "UINT16",
+    "draw_calls": 3,
+    "max_draw_calls": 4,
+    "materials": 1,
+    "material_name": "mat_aulac_crossbow_tower_unified_pbr_v9",
+    "per_level": {
+      "Level_1": {"tris": 396, "verts": 768},
+      "Level_2": {"tris": 376, "verts": 738},
+      "Level_3": {"tris": 578, "verts": 1123}
+    },
+    "crease_angle_deg": 38.0,
+    "smooth_vertex_ratio": 0.6859,
+    "non_unit_normals": 0,
+    "non_unit_tangents": 0,
+    "tangent_ortho_err_max": 6e-08,
+    "normal_map_format": "image/png (24-bit lossless)",
+    "normal_map_max_dev": 0.006209,
+    "nan_inf_count": 0
+  },
+  "v9_upgrades_vs_v8": [
+    "Hợp nhất 4 vật liệu rời rạc thành 1 vật liệu duy nhất (mat_aulac_crossbow_tower_unified_pbr_v9), giảm draw calls từ 4 xuống 3 (1 DC mỗi tầng Level_1..Level_3).",
+    "Chuyển từ đỉnh rời rạc (5,094 verts) sang lưới chỉ số UINT16 tối ưu mượt góc gãy <= 38 độ (2,629 verts, -48.4%; 1,350 tris, -20.5%), tích hợp thuộc tính tiếp tuyến trực chuẩn VEC4 TANGENT (tangent_ortho_err_max = 6.0e-08, 0 non-unit normals/tangents).",
+    "Giảm dung lượng GLB từ 656.05 KB xuống 456.17 KB (-199.88 KB / -30.5%) trong khi giữ nguyên Atlas PBR 512x512 24-bit True-Color đủ 4 kênh (Albedo, Normal PNG lossless max_dev=0.006209, ORM, Night-Siege Emissive)."
+  ]
+}

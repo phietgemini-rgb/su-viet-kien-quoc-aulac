@@ -1,0 +1,105 @@
+{
+  "schema_version": "2.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "job_id": "REFINE_PG17_v2",
+  "task_id": "PG17",
+  "phase": "PHASE_2_STYLIZED_PBR_UPGRADE",
+  "version": 2,
+  "worker_id": "pg17_9c4e",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "status": "completed_ready_for_qa",
+  "started_at_utc": "2026-12-17T14:14:15Z",
+  "finished_at_utc": "2026-12-17T14:30:05Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_trap_stakes_caltrops.glb",
+      "drive_file_id": "1NJGW5T4HdF41K9OIgHVUWg-uFvAWNdYL",
+      "view_url": "https://drive.google.com/file/d/1NJGW5T4HdF41K9OIgHVUWg-uFvAWNdYL/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 703900,
+      "sha256": "0cf405d053d2f1d8f8cf5bba1d8cece13afbe9c5bb4711c43b2d5ba274030862"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG17_traps_qa.jpg",
+      "drive_file_id": "1_hPuPeRWkbKqk_qiQ1rlDxt3uY9n0vcC",
+      "view_url": "https://drive.google.com/file/d/1_hPuPeRWkbKqk_qiQ1rlDxt3uY9n0vcC/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "size_bytes": 589202,
+      "resolution": "1600x1080",
+      "sha256": "c18735460184faa77e3b24e1cbb05b53cbbfdafadde22efb642a6ec28d94c2a6"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "binary_magic_valid": true,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit": "meter (1 unit = 1m)",
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "pivot_offset_xz": [0.0, 0.0],
+    "bbox_min": [-2.24, 0.0, -2.24],
+    "bbox_max": [2.24, 2.0, 2.24],
+    "total_triangles": 2987,
+    "poly_budget_range": [400, 3500],
+    "total_vertices": 4940,
+    "draw_calls": 3,
+    "draw_calls_per_active_level": 1,
+    "max_draw_calls": 4,
+    "glb_size_bytes": 703900,
+    "glb_size_mb": 0.6713,
+    "max_size_mb": 1.5,
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "smooth_crease_angle_deg": 38.0,
+    "node_names": [
+      "bld_trap_stakes_caltrops",
+      "Level_1",
+      "Level_2",
+      "Level_3",
+      "Trap_Bamboo_Pit",
+      "Trap_River_Stakes",
+      "Trap_Bronze_Caltrops"
+    ],
+    "per_level": {
+      "Level_1": {
+        "semantic_node": "Trap_Bamboo_Pit",
+        "triangles": 1116,
+        "vertices": 1680,
+        "dimensions_m": [3.96, 1.2, 3.96],
+        "bbox_min": [-1.98, 0.0, -1.98],
+        "bbox_max": [1.98, 1.2, 1.98]
+      },
+      "Level_2": {
+        "semantic_node": "Trap_River_Stakes",
+        "triangles": 939,
+        "vertices": 1454,
+        "dimensions_m": [4.48, 2.0, 4.48],
+        "bbox_min": [-2.24, 0.0, -2.24],
+        "bbox_max": [2.24, 2.0, 2.24]
+      },
+      "Level_3": {
+        "semantic_node": "Trap_Bronze_Caltrops",
+        "triangles": 932,
+        "vertices": 1806,
+        "dimensions_m": [4.48, 1.5, 4.48],
+        "bbox_min": [-2.24, 0.0, -2.24],
+        "bbox_max": [2.24, 1.5, 2.24]
+      }
+    },
+    "pbr_atlas_px": 512,
+    "embedded_pbr_maps": [
+      "tex_traps_albedo_512 (PNG 512x512 sRGB)",
+      "tex_traps_normal_512 (PNG 512x512 tangent-space)",
+      "tex_traps_orm_512 (PNG 512x512 AO/Roughness/Metallic)",
+      "tex_traps_emissive_512 (PNG 512x512 night-wave resin ember glow)"
+    ],
+    "pg30_official_audit": "PASS (0 errors, 0 warnings)"
+  },
+  "upgrades_from_v1": [
+    "Khôi phục và chuẩn hóa cây phân cấp node 3 cấp độ chuẩn buildings_catalog.json (bld_trap_stakes_caltrops -> Level_1/Trap_Bamboo_Pit, Level_2/Trap_River_Stakes, Level_3/Trap_Bronze_Caltrops), tách riêng 3 mesh độc lập đặt đúng tâm pivot đáy (0.0, 0.0, 0.0) thay vì gộp chết 1 mesh lệch tâm và để rỗng node con như bản v1.",
+    "Nâng cấp toàn diện bộ vật liệu từ 256x256 không có Occlusion/Emissive lên Unified 512x512 Packed PBR Atlas 8 vùng chất liệu (Albedo + Tangent-Space Normal + ORM AO/Roughness/Metallic + Emissive) đồng thời tối ưu dung lượng nhẹ hơn v1 -122,5 KB (703.900 B vs 826.396 B) và giảm draw calls xuống 3 tổng / 1 DC mỗi cấp độ.",
+    "Dựng hình học bo cạnh mềm smooth normals tách nếp <= 38 độ chuẩn Age of Empires IV / Manor Lords: Level_1 hầm đất nện Cổ Loa khoét lòng tối sâu kèm khung gỗ lim buộc mây, 2 tấm phên ngụy trang đan lóng mốt và 12 mũi chông tre có đốt vát chéo lộ thớ ngà; Level_2 bãi bồi đá cuội & mặt nước sông Hoàng Giang bóng gương với 7 cọc gỗ lim ngầm nghiêng +Z bịt mũi đồng thau Đông Sơn gỉ xanh; Level_3 cụm 2 bàn chông gỗ lim đai đồng cắm 18 mũi đồng/sắt 3 cạnh Cầu Vực, 7 chông sắt/đồng 4 chấu rải mặt đất và 2 cọc tiêu sơn son thếp vàng gắn chén nhựa thông phát sáng ban đêm."
+  ]
+}

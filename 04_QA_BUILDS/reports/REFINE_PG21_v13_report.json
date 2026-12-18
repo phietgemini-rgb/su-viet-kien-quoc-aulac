@@ -1,0 +1,102 @@
+{
+  "job_id": "REFINE_PG21_v13",
+  "task_id": "PG21",
+  "version": "v13.0",
+  "worker_id": "pg21_f3a9",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "category": "environment",
+  "asset_name": "env_bamboo_groves.glb",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism)",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-18T01:22:30Z",
+  "deliverables": {
+    "glb_file_id": "1rNTpUef3GYRhtQ9-wH8VDVkOMxi4Lzgj",
+    "glb_view_url": "https://drive.google.com/file/d/1rNTpUef3GYRhtQ9-wH8VDVkOMxi4Lzgj/view?usp=drivesdk",
+    "glb_size_bytes": 1011928,
+    "glb_sha256": "957ede2e96d0ccefe845002916170771f2eff3d64fd856b5a26121a7c9c01362",
+    "qa_sheet_file_id": "1MNcB6AYkC9ePczbg15WOUT2cXZEa69mi",
+    "qa_sheet_view_url": "https://drive.google.com/file/d/1MNcB6AYkC9ePczbg15WOUT2cXZEa69mi/view?usp=drivesdk",
+    "qa_sheet_size_bytes": 589782,
+    "qa_sheet_resolution": "1600x1060",
+    "qa_sheet_sha256": "ab05603908a5e95d98fe86b21ed4bd68001e8b225822e00806f9635487eef4ce",
+    "lock_file_id": "1XB19UdSFgit0VmJon8Gsa7zco9XdGcgk"
+  },
+  "geometry_and_pbr_metrics": {
+    "node_names": ["Bamboo_Small", "Bamboo_Dense", "Bamboo_Border", "Aulac_Bamboo_Groves_v13_Root"],
+    "triangles": 1448,
+    "vertices": 2079,
+    "draw_calls": 3,
+    "max_texture_px": 512,
+    "textures_pure_lossless_png_bytes": {
+      "albedo_512": 320720,
+      "normal_512": 351673,
+      "orm_512": 211681,
+      "emissive_512": 15191
+    },
+    "tangent_vec4_primitives": "3/3",
+    "smooth_normal_ratio_pct": 66.91,
+    "max_vtx_nrm_dev": 1.19e-7,
+    "min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "bbox_span_x_m": 13.197,
+    "bbox_height_y_m": 6.25,
+    "bbox_span_z_m": 4.646,
+    "nan_inf_count": 0,
+    "oob_index_count": 0,
+    "uv_oob_count": 0,
+    "unaligned_bv_count": 0,
+    "oob_bv_count": 0,
+    "orphan_image_count": 0
+  },
+  "audit_results": {
+    "qa_buildings_env_audit_pack_v11": {
+      "script_id": "1D5R-9hpP_7YIrXXHTmu_AKBDmpKXVsJC",
+      "glb_hard_gates": "16/16 PASS",
+      "glb_score": 100.0,
+      "jpg_hard_gates": "4/4 PASS",
+      "jpg_score": 100.0,
+      "G11_LOSSLESS_NORMAL": {
+        "format": "PNG",
+        "max_dev": 0.00358,
+        "negZ_pct": 0.0
+      },
+      "G12_ORM_EMISSIVE": {
+        "AO": 0.837,
+        "R_std": 0.215,
+        "M_max": 0.0,
+        "Emis": true
+      },
+      "G13_CREASE_BEVEL_38DEG": {
+        "p95_welded_dihedral_deg": 16.64,
+        "gt_38_deg_pct": 0.0,
+        "gt_55_deg_pct": 0.0,
+        "degen_tri_pct": 0.0
+      },
+      "G14_ALBEDO_PAINTERLY": {
+        "L_mean": 0.3581,
+        "L_std": 0.1234,
+        "S_std": 0.0458
+      },
+      "G15_PIVOT_XZ_SCALE": {
+        "pivot_xz_offset_m": 0.0,
+        "height_y_m": 6.25
+      },
+      "G16_GLTF_PACKING": {
+        "unaligned_bv_count": 0,
+        "oob_bv_count": 0,
+        "orphan_image_count": 0
+      }
+    },
+    "qa_buildings_env_audit_pack_v10": {
+      "script_id": "1CUP_XyMXXhbgrA-72Hhv2V-cX8NCg5Dj",
+      "hard_gates": "14/14 PASS",
+      "score": 100.0
+    }
+  },
+  "upgrades_from_v12": [
+    "Applied quadrant-aware Co Loa village painterly Albedo harmonization: sunlit sage-jade culm ridges & ochre internode rings, deeper inner canopy frond shadows vs sunlit tips (L_std 0.1220 -> 0.1234), and Co Loa warm laterite-loam mound soil.",
+    "Calibrated ORM roughness by material quadrant: velvety painterly matte canopy leaves (0.56..0.74), waxy bamboo culm internodes (0.30..0.48), matte laterite-loam soil (0.78..0.94), expanding R_std from 0.2033 to 0.2152 (M_max = 0.00).",
+    "Tightened 512x512 Pure Lossless PNG Normal map unit-length calibration (max_dev 0.00368 -> 0.00358, negZ = 0.00%) and applied bit-exact adaptive 5-filter PNG compression reducing total GLB size by -14,532 B (1,002.40 KB -> 988.21 KB <= 1,024 KB) while passing 16/16 GLB + 4/4 JPG on Audit Pack v11.0."
+  ]
+}

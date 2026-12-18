@@ -1,0 +1,90 @@
+{
+  "job_id": "REFINE_PG14_v10",
+  "base_job_id": "PG14",
+  "version": "v10.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG14",
+  "worker_id": "pg14_9d6a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-17T23:27:10Z",
+  "completed_at_utc": "2026-12-17T23:29:30Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR - Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "auditor": "qa_buildings_env_audit_pack_v8.py (PG30 v8, 10 Hard Gates G1-G10)",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3.glb",
+      "drive_file_id": "1p_YOQnOP4-uzfbFmVbZpPzn3WwyQvIGZ",
+      "view_url": "https://drive.google.com/file/d/1p_YOQnOP4-uzfbFmVbZpPzn3WwyQvIGZ/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "bytes": 621180,
+      "sha256": "2eb1304a15a0bef1116bc638658201d313a78d111958f916edb3fb5c0c663f42"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG14_tower_v10_qa.jpg",
+      "drive_file_id": "1vV3XTSWKD5am0cPnwutCMpgstTHqHg33",
+      "view_url": "https://drive.google.com/file/d/1vV3XTSWKD5am0cPnwutCMpgstTHqHg33/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1040",
+      "bytes": 388306,
+      "sha256": "25642c5c766d1fb12a35923bc864c97b926b7eb41ed80cdeec45441e53ed31d3"
+    },
+    "lock_file_id": "1sBuquPVQPAQLX5p93vem_8CVclrGR9B0"
+  },
+  "baseline_v9_comparison": {
+    "v9_report_id": "1sM-0r-fhfpANIuAzmWohY06DU_hTBDhu",
+    "v9_glb_id": "1SOzGu4-xSngdRCUlHxXyALADkopZW02X",
+    "v9_triangles": 1350,
+    "v10_triangles": 2776,
+    "v10_active_level_triangles": 1552,
+    "v9_vertices": 2629,
+    "v10_vertices": 1507,
+    "v9_smooth_normal_ratio_pct": 68.59,
+    "v10_smooth_normal_ratio_pct": 99.6,
+    "v9_turret_node": "MISSING (merged into level meshes)",
+    "v10_turret_node": "RESTORED (independent 360-deg rotatable 'turret' node, 576 tris)"
+  },
+  "qa_audit_v8": {
+    "passed": true,
+    "pbr_v8_score": 100.0,
+    "gates_passed": "10/10 (G1-G10)",
+    "failed_gates": [],
+    "triangles": 2776,
+    "active_level_triangles": 1552,
+    "vertices": 1507,
+    "index_type": "UINT16",
+    "draw_calls": 4,
+    "active_level_draw_calls": 2,
+    "smooth_normal_ratio_pct": 99.6,
+    "max_texture_px": 512,
+    "pbr_channels": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "emissiveTexture"
+    ],
+    "bbox_min": [-2.964, 0.0, -2.964],
+    "bbox_max": [2.964, 8.36, 2.964],
+    "pivot": [0.0, 0.0, 0.0],
+    "node_names": [
+      "CrossbowTower_Root",
+      "Level_1",
+      "Level_2",
+      "Level_3",
+      "turret"
+    ],
+    "per_node_triangles": {
+      "Level_1": 640,
+      "Level_2": 584,
+      "Level_3": 976,
+      "turret": 576
+    }
+  },
+  "key_upgrades_v10": [
+    "Restored independent 360-degree rotatable 'turret' node (576 tris) under CrossbowTower_Root, passing PG30 v8 Hard Gate G10.",
+    "Increased smooth shared-vertex ratio from 68.59% (v9) to 99.60% (v10) while reducing total vertex count from 2,629 to 1,507 (UINT16).",
+    "Upgraded 3-tier Au Lac architectural progression (L1 earthen/ironwood stilt tower, L2 blue-stone & terracotta canopy, L3 double boat-roof citadel tower with emissive night-siege lanterns).",
+    "Packed 512x512 4-channel Stylized PBR atlas (Albedo, Normal, ORM, Emissive) in unified material with 2 active draw calls per tier."
+  ]
+}

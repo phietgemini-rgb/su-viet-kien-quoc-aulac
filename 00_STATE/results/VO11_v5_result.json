@@ -1,0 +1,89 @@
+{
+  "schema_version": "5.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO11",
+  "lock_id": "REFINE_VO11_v5",
+  "lock_file_id": "10RmgLHTNR3Afz68rtktWHA3KWeqecVoq",
+  "phase": "phase_5_gold_master_v5",
+  "version": "5.0.0",
+  "worker_id": "vo11p5_4a9e",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO11",
+  "completed_at_utc": "2026-12-17T17:32:50Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Hiệu kỳ thủ Chim Lạc — Gold Master v5.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_bannerman.glb",
+      "drive_file_id": "1i1iYXHcnt2FjOYJuDHw3vNTsDbxzZFc5",
+      "view_url": "https://drive.google.com/file/d/1i1iYXHcnt2FjOYJuDHw3vNTsDbxzZFc5/view?usp=drivesdk",
+      "bytes": 597768,
+      "size_kb": 583.76,
+      "sha256": "2f7b78d63505a8d9046fcd728843d24e7fb7edbc9df8b1abd35e67e450be98e6"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO11_bannerman_qa.jpg",
+      "drive_file_id": "1f7vVQSpiv8U3lX7VG99IArNZBoplW46W",
+      "view_url": "https://drive.google.com/file/d/1f7vVQSpiv8U3lX7VG99IArNZBoplW46W/view?usp=drivesdk",
+      "bytes": 513083,
+      "resolution": "1600x1180",
+      "jpeg_quality": 95,
+      "sha256": "b011bfbbb62b5f417a8f1e99bdad48afc4346036c75e1b008f9f71bada752ab2"
+    }
+  ],
+  "metrics": {
+    "triangles": 1184,
+    "vertices_indexed": 1997,
+    "indexed_primitives": 3,
+    "unindexed_primitives": 0,
+    "draw_calls": 3,
+    "glb_size_kb": 583.76,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "max_normal_unit_error": 6e-08,
+    "max_tangent_dot_normal": 7e-08,
+    "pbr_textures": "4x 512x512 HD (3 Albedo JPEG + 1 Gold Chim Lac Emissive PNG) + 6x 256x256 Lossless PNG (3 Normal + 3 ORM)",
+    "packed_textures_total": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.28, 0.21, 0.045],
+    "socket_count": 10,
+    "socket_nodes": [
+      "Socket_Banner_Finial_Aura",
+      "Socket_Banner_Cloth_Flutter",
+      "Socket_Banner_Crossbar_L",
+      "Socket_Banner_Crossbar_R",
+      "Socket_Hand_R_StaffGrip",
+      "Socket_Hand_L_ShieldGrip",
+      "Socket_Head_Helm",
+      "Socket_Bannerman_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-0.7813, 0.0, -0.3242],
+    "bounds_max": [0.5165, 3.9213, 0.4594],
+    "dimensions_m": {
+      "width": 1.298,
+      "height": 3.921,
+      "length": 0.784
+    },
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v4.0.0",
+    "auditor_drive_file_id": "1KWRcvQHvxDtKWv15YJ1-B2FnJ4pUBYk_",
+    "flags": "--tasks VO11 --strict-pbr --strict-v3 --strict-v4 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "PASS 2/2 | WARN 0 | FAIL 0 | MISSING 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1",
+    "visual_inspection": "PASS — 6 góc 2x-SSAA sắc nét, đại kỳ 512px HD đỏ-vàng cao 3.92m phát sáng kim tuyến Mặt trời Đông Sơn & Chim Lạc, dải 10 bản đồ 512/256px sạch không cắt chữ."
+  },
+  "v5_gold_master_upgrades": [
+    "Nâng 4 bản đồ chủ chốt (3 Albedo + 1 Emissive Mặt trời Đông Sơn & Chim Lạc) lên 512x512px HD và giữ 6 bản đồ Normal/ORM 256x256px PNG không mất dữ liệu trong tổng dung lượng 583.76 KB (<= 600 KB).",
+    "Siết góc nếp mượt crease <= 36.0°, xác minh toán học pháp tuyến đơn vị (max_err 6e-8) và TANGENT VEC4 trực giao hai lượt Gram-Schmidt (max |T.N| = 7e-8), 3/3 primitive indexed UINT16.",
+    "Mở rộng từ 7 lên 10 điểm neo Socket_* (bổ sung Hand_R_StaffGrip, Hand_L_ShieldGrip, Head_Helm) kèm siêu dữ liệu Gold Master v5.0.0 (lod_profile 60 FPS Steam Deck, VO12/VO26/VO27/VO28/VO29).",
+    "Đạt chứng nhận PASS 100% (2/2, 0 WARN, 0 FAIL, v4: 1/1) trên bộ kiểm định VO30 v4.0.0 với đầy đủ cờ --strict-pbr --strict-v3 --strict-v4 --require-all."
+  ]
+}

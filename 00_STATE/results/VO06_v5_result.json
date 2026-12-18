@@ -1,0 +1,91 @@
+{
+  "schema_version": "5.0.0",
+  "phase": "phase_5_gold_master_v5",
+  "version": "5.0.0",
+  "task_id": "VO06",
+  "title": "Mô hình 3D Voi chiến Âu Lạc (Gold Master v5.0.0)",
+  "lane": "ASSET_UNIT_AULAC",
+  "owner_email": "phiet.veo01@gmail.com",
+  "worker_id": "vo06_v5_6a4c",
+  "schedule_name": "AULAC_VO06",
+  "lock_file_id": "1wyCv4ZQSCLvJmv11nxx_9ZqFwWpPVuXf",
+  "proposed_status": "ready_for_qa",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "completed_at_utc": "2026-12-17T18:05:25Z",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_war_elephant.glb",
+      "drive_file_id": "1_JnrjDGJbOtE5MZV10CCHNZbnQPWvS5e",
+      "view_url": "https://drive.google.com/file/d/1_JnrjDGJbOtE5MZV10CCHNZbnQPWvS5e/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 545576,
+      "size_kb": 532.79,
+      "sha256": "cf6369b4a67edce681bb9f800be360879a44a34dbe49d2b4e7c32e08784b8266"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO06_elephant_qa.jpg",
+      "drive_file_id": "13qYf8y2d7y0-a_OTgKaiWvFlInqW2rwW",
+      "view_url": "https://drive.google.com/file/d/13qYf8y2d7y0-a_OTgKaiWvFlInqW2rwW/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1100",
+      "quality": 95,
+      "size_bytes": 515878,
+      "size_kb": 503.79,
+      "sha256": "e4b1675d3aa339fa91624d9e6e0e484f7b53cef803ebbd6fff77afbdfb161f8c"
+    }
+  ],
+  "metrics": {
+    "triangles": 1186,
+    "triangle_budget": "250..1200",
+    "vertices_indexed": 2249,
+    "vertex_weld_reduction_pct": 36.8,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "indexed_primitives": 3,
+    "unindexed_primitives": 0,
+    "size_budget_kb": 600,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "zero_tangent_count": 0,
+    "invalid_tangent_w_count": 0,
+    "nan_inf_count": 0,
+    "axes": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "pivot_xz_offset_m": 0.0,
+    "bounds_min": [-1.038, 0.0, -2.2748],
+    "bounds_max": [1.038, 4.3, 2.2748],
+    "embedded_pbr_maps": 10,
+    "texture_tier": "v4_hd",
+    "pbr_map_tier": "4x 512x512 HD (3 Albedo JPEG Q91 + 1 Dong Son 14-Ray Sun-Star Emissive PNG) + 6x 256x256 PNG (3 Normal + 3 ORM)",
+    "emissive_materials": 2,
+    "emissive_factors": {
+      "Mat_DongSon_Bronze_Gold_PBR": [0.22, 0.16, 0.05],
+      "Mat_AuLac_Lacquer_Wood_PBR": [0.06, 0.04, 0.01]
+    },
+    "socket_count": 10,
+    "sockets": [
+      "Socket_Ground_Aura",
+      "Socket_Mahout_Seat",
+      "Socket_Howdah_Center",
+      "Socket_Howdah_Banner_L",
+      "Socket_Howdah_Banner_R",
+      "Socket_Tusk_Charge_L",
+      "Socket_Tusk_Charge_R",
+      "Socket_Trunk_Trumpet_VFX",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD"
+    ]
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v4.0.0",
+    "auditor_drive_file_id": "1KWRcvQHvxDtKWv15YJ1-B2FnJ4pUBYk_",
+    "flags": "--tasks VO06 --strict-pbr --strict-v3 --strict-v4 --require-all",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1"
+  },
+  "upgrades_over_v4": [
+    "Nâng cấp 4 bản đồ PBR trọng yếu lên độ phân giải HD 512x512 (3 Albedo JPEG Q91 24-bit + 1 bản đồ Emissive mặt trời Đông Sơn 14 tia 512px PNG) kết hợp 6 bản đồ Normal & ORM 256px PNG và 2 vật liệu emissiveFactor chuẩn [0..1] trong tổng dung lượng gọn 532,79 KB (<= 600 KB).",
+    "Mở rộng hệ thống điểm neo lên đủ 10 node Socket_* liên-module (thêm Socket_Trunk_Trumpet_VFX tại đầu vòi và Socket_Unit_Audio tại tâm âm thanh 3D) kèm gltf.extras hai tầng Gold Master v5.0.0 đồng bộ VO12/VO22/VO24/VO25/VO26/VO27/VO28/VO29.",
+    "Bảo toàn lưới hàn đỉnh indexed giảm 36,8% (2.249 đỉnh, 1.186 tris, 3 draw calls, crease <= 36°), TANGENT VEC4 trực chuẩn Gram-Schmidt (0 lỗi) và đạt PASS 100% trên VO30 v4.0.0 --strict-pbr --strict-v3 --strict-v4 --require-all (0 WARN, 0 FAIL)."
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "report_id": "REFINE_PG04_v11_report",
+  "refine_id": "REFINE_PG04_v11",
+  "job_id": "REFINE_PG04_v11",
+  "task_id": "PG04",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg14_7e3c",
+  "owner_account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG14",
+  "status": "PASS",
+  "qa_score": 100,
+  "started_utc": "2026-12-18T01:32:45Z",
+  "completed_utc": "2026-12-18T01:34:45Z",
+  "wave_milestone": "Closes 30/30 (100%) PG01..PG30 at Wave v11",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism + PG28 v11 544B UBO Monsoon Puddles/Siege Embers/Aerial Haze/Bronze Patina + PG14 Turret 360-deg)",
+  "baseline_v10_ref": {
+    "spec_file_id": "14R0vEoT8T5DvY4m8RyuRmkCwzEx3V2Pn",
+    "report_file_id": "1yLsNTIRH-1LUOpNNqOrdgDkN2cBq3aBe"
+  },
+  "lock_file_id": "1dRL7OR_C8igG9lyyi15DFLLcJIEK0cVx",
+  "deliverables": {
+    "spec_json": {
+      "title": "audio_sfx_spec_v11.json",
+      "folder_path": "01_DATA_REFS/specs/audio_sfx_spec_v11.json",
+      "drive_file_id": "1Q0DbBijUp7dRqS2jamy6XN3VG60aUF9n",
+      "view_url": "https://drive.google.com/file/d/1Q0DbBijUp7dRqS2jamy6XN3VG60aUF9n/view?usp=drivesdk",
+      "size_bytes": 79095,
+      "sha256": "fc384729dad5618ba1b379926a0c793581d20aacbb030ec5542569046535f54a",
+      "schema_version": "11.0.0"
+    },
+    "qa_contact_sheet": {
+      "title": "PG04_audio_v11_qa.jpg",
+      "folder_path": "04_QA_BUILDS/contact_sheets/PG04_audio_v11_qa.jpg",
+      "drive_file_id": "1T8-dwEKzMPqIUq4ZJ12h1f0qSYC3xiB5",
+      "view_url": "https://drive.google.com/file/d/1T8-dwEKzMPqIUq4ZJ12h1f0qSYC3xiB5/view?usp=drivesdk",
+      "format": "JPEG Q95",
+      "dimensions": [1600, 1080],
+      "size_bytes": 372175,
+      "sha256": "651c192c40930fe6bad97693f198892930c87e8a55e2867d46944756c204c70b"
+    }
+  },
+  "qa_metrics": {
+    "zero_external_mp3_dependencies": true,
+    "sample_rate_hz": 48000,
+    "max_concurrent_voices": 24,
+    "dsp_cpu_budget_pct": 3.8,
+    "gc_alloc_bytes_per_quantum": 0,
+    "target_integrated_lufs": -16.0,
+    "measured_master_lufs": -16.34,
+    "peak_ceiling_dbtp": -1.0,
+    "measured_peak_dbtp": -5.21,
+    "pentatonic_scales_count": 9,
+    "motifs_count": 16,
+    "dynamic_music_states_count": 10,
+    "sfx_and_instrument_presets_count": 34,
+    "pbr_material_impact_profiles_count": 18,
+    "vo26_runtime_hooks_count": 32,
+    "v10_keys_preserved": 32,
+    "v11_total_top_keys": 36,
+    "hard_gates_passed": "14/14 (A1..A14)",
+    "utf8_clean_verified": true,
+    "nan_inf_count": 0,
+    "placeholder_count": 0,
+    "visual_qa_inspected": true
+  },
+  "v11_upgrades_summary": [
+    "Khép kín 30/30 (100%) nhóm PG01..PG30 ở Wave v11; bảo toàn 100% 32/32 khóa v1..v10 và mở rộng lên 36 khóa cấp cao (Schema 11.0.0, 79.095 B).",
+    "Mở rộng 9 thang âm Ngũ cung (+song_hong_mua_giong_cong_thanh), 16 motif (+monsoon_puddle_rain_ostinato, +cao_lo_turret_fire_volley_fanfare) và 10 trạng thái nhạc động (+MONSOON_SIEGE_STORM).",
+    "Bổ sung 4 preset SFX Web Audio thuần thủ tục (30 -> 34): mưa gió mùa rơi trên vũng nước PG28 v11, tàn lửa công thành nảy đá ướt (tối đa 8 voice), bánh răng gỗ lim xoay 360 độ turret PG14 và chiêng đồng Đông Sơn cổ.",
+    "Mở rộng 18 vật liệu PBR (+đá xanh đọng nước mưa, +đồng thau gỉ đồng Đông Sơn), 32 VO26 runtime hooks và siết 14/14 cổng DSP A1..A14 (48 kHz, CPU <= 3.8% tại 24 voices, đo thực tế -16.34 LUFS / -5.21 dBTP, 0% clipping)."
+  ]
+}

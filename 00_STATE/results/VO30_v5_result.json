@@ -1,0 +1,52 @@
+{
+  "schema_version": "5.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "phase_5_gold_master",
+  "task_id": "VO30",
+  "refinement_id": "REFINE_VO30_v5",
+  "version": 5,
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo19_f42c",
+  "schedule_name": "AULAC_VO19",
+  "completed_at_utc": "2026-12-17T18:19:35Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Bộ kiểm định tự động 30 asset & module nhóm VO (Gold Master v5.0.0 — Steam 1.0 Audit Pack)",
+  "workstream": "UI_CODE_PACKAGING",
+  "style_contract_version": "2.0.0",
+  "lock_file_id": "18cTIWIBTelU1yB7jnakBw8x1wn3tfNir",
+  "deliverables": [
+    {
+      "file_name": "qa_units_ui_audit_pack.py",
+      "rel_path": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+      "drive_file_id": "1C5BVud-cjINEtglxYhMsoNY6kiSpjKv8",
+      "view_url": "https://drive.google.com/file/d/1C5BVud-cjINEtglxYhMsoNY6kiSpjKv8/view?usp=drivesdk",
+      "size_bytes": 107829,
+      "size_kb": 105.3,
+      "lines": 2387,
+      "sha256": "ac3574f8f421ba485e9d7e5e9deb506721ac1381195a91041669fd01ded0b872"
+    },
+    {
+      "file_name": "VO30_audit_pack_v5_qa.jpg",
+      "rel_path": "04_QA_BUILDS/contact_sheets/VO30_audit_pack_v5_qa.jpg",
+      "drive_file_id": "13UczRhpLlTK8E4bqM-Gdc6gNO1tKfV9c",
+      "view_url": "https://drive.google.com/file/d/13UczRhpLlTK8E4bqM-Gdc6gNO1tKfV9c/view?usp=drivesdk",
+      "size_bytes": 424465,
+      "size_kb": 414.52,
+      "resolution": "1600x1060",
+      "jpeg_quality": 95,
+      "sha256": "8439a39528a8d25d5d7e363aa697849e77109211feb5e71a5981f95094e45966"
+    }
+  ],
+  "v5_upgrades": [
+    "Nâng cấp SCHEMA_VERSION & AUDIT_PACK_VERSION lên 5.0.0 và bổ sung cờ CLI --strict-v5 (giữ tương thích ngược 100% với --strict-pbr, --strict-v3, --strict-v4, --require-all).",
+    "Bổ sung cổng kiểm định GLB Gold Master v5.0.0 (pbr_v5_ready): yêu cầu đủ mọi cổng v2/v3/v4, tối thiểu 9 bản đồ PBR HD (>= 256px, nhận diện tầng v5_gold_hd 512px/256px), bắt buộc có occlusionTexture (AO) + kênh emissive PBR + tối thiểu 6 điểm neo Socket_*/extras + metadata chiến thuật gltf.extras/asset.extras.",
+    "Mở rộng audit_js và audit_json với tham số strict_v5 kiểm tra dấu chuẩn Gold Master v5.0.0 (runGoldMasterSelfCheck / schema_version 5.x) và bổ sung theo dõi trạng thái Pha 5 (VOxx_v5_result.json, REFINE_VOxx_v5.lock/released.json, phase5_completion_pct) trong audit_state_records & báo cáo Markdown.",
+    "Mở rộng bộ tự kiểm thử nội bộ --self-test từ 24/24 lên 28/28 ca PASS 100% (bao gồm kiểm thử âm tính GLB v4 bị chặn dưới --strict-v5, JS v5, và 00_STATE Pha 5) cùng kiểm định hồi quy thực tế trên VO18 đạt PASS 0 lỗi / 0 cảnh báo."
+  ],
+  "qa_audit": {
+    "self_test": "PASS 28/28 (exit_code=0)",
+    "python_ast_utf8_check": "PASS (2387 lines, 0 UTF-8 errors, 0 warnings)",
+    "live_glb_v5_regression": "PASS (enemy_qin_siege_tower.glb under --strict-pbr --strict-v3 --strict-v4 --strict-v5: pbr_v5_ready=true, 0 errors, 0 warnings)",
+    "qa_image_audit": "PASS (1600x1060 JPEG Q95, 414.52 KB, 0 errors, 0 warnings)"
+  }
+}

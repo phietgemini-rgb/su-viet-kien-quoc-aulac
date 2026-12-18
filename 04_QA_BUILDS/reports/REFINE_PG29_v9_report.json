@@ -1,0 +1,68 @@
+{
+  "job_id": "REFINE_PG29_v9",
+  "task_id": "PG29",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg29_a63f",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "qa_verdict": "PASS",
+  "completed_at_utc": "2026-12-17T22:12:00Z",
+  "lock_file_id": "1sY3YUFbYszxj28kRljTZYUtsnPVhOHon",
+  "supersedes_v8_report_id": "14nFILbkOpyWjkWBjDNdBdWUIt9OFfWOT",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "deliverables": {
+    "glb": {
+      "filename": "vfx_projectiles_traps_v9.glb",
+      "drive_id": "1rlNtxXCgiCuSeHlRVyC4wX7xSeiBzrXc",
+      "url": "https://drive.google.com/file/d/1rlNtxXCgiCuSeHlRVyC4wX7xSeiBzrXc/view?usp=drivesdk",
+      "size_bytes": 320104,
+      "size_kb": 312.6,
+      "size_mb": 0.3053,
+      "sha256": "d8aac8adb50bd646c826b07b9044e59eecd599f89309b5425b8b9ceec7af7fad"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG29_vfx_v9_qa.jpg",
+      "drive_id": "1xw6kwGc72l82y-iSoRSpe1s9g_1mfMxf",
+      "url": "https://drive.google.com/file/d/1xw6kwGc72l82y-iSoRSpe1s9g_1mfMxf/view?usp=drivesdk",
+      "resolution": "1600x1040",
+      "size_bytes": 534882
+    }
+  },
+  "metrics": {
+    "total_triangles": 1500,
+    "triangle_budget": "150-1500",
+    "total_vertices": 1771,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "nodes": {
+      "Bolt_Bronze_3Wing": {"tris": 288, "verts": 378},
+      "Volley_Divine_Crossbow_5": {"tris": 732, "verts": 1031},
+      "Wave_Water_Bronze_Drum": {"tris": 480, "verts": 362}
+    },
+    "attributes": ["POSITION", "NORMAL", "TANGENT", "TEXCOORD_0"],
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-1.55, 0.0, -1.55],
+    "bbox_max": [1.55, 1.312, 1.55],
+    "nan_inf_count": 0,
+    "max_normal_unit_deviation": 1.192e-07,
+    "max_tangent_unit_deviation": 5.960e-08,
+    "textures_count": 8,
+    "texture_resolution": "512x512",
+    "normal_png_max_dev": {
+      "img1_bolt_normal": 0.002964,
+      "img5_water_normal": 0.002964
+    },
+    "normal_scale": 1.22,
+    "emissive_factors": {
+      "Mat_CoLoa_Bronze_DivineVFX_v9": [1.0, 0.93, 0.48],
+      "Mat_HoangGiang_NgocLu_WaterDrum_v9": [0.98, 0.96, 0.85]
+    }
+  },
+  "improvements_over_v8": [
+    "Chạm trần ngân sách hoàn hảo 1.500/1.500 tris (so với 824 tris ở bản v8 trên Drive), đủ 3/3 Draw Calls và đầy đủ 3 node Three.js bắt buộc kèm VEC4 TANGENT.",
+    "Bổ sung vòng xung kích đuôi kép trên Bolt_Bronze_3Wing (288 tris) và hào quang đầu nòng vàng 8 tris cho mũi dẫn đầu trên Volley_Divine_Crossbow_5 (732 tris).",
+    "Lượng tử hóa pháp tuyến 27 lân cận (Lossless PNG) giảm max_dev xuống 0,002964 (< 0,0030), tiêm micro-cavity slope AO vào ORM và tăng cường sắc nét Albedo/Emissive đêm.",
+    "Dung lượng chỉ 320.104 B (312,60 KB) — nhẹ hơn 47,5% so với bản v8 (609.428 B) và nhẹ hơn 5,2% so với bản v7 (337.572 B)."
+  ]
+}

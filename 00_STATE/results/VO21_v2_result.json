@@ -1,0 +1,47 @@
+{
+  "task_id": "VO21",
+  "phase": "phase2_stylized_pbr_v2",
+  "title": "Mô hình 3D Công binh đuốc đốt bẫy (Stylized PBR Painterly Realism v2.0.0)",
+  "lane": "ASSET_UNIT_ENEMY",
+  "worker_id": "vo17_8f3a",
+  "schedule": "AULAC_VO17",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "contract_version": "2.0.0",
+  "completed_at": "2026-12-17T21:46:20+07:00",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_sapper_torch.glb",
+      "file_id": "1G2qMj7cZ5msY_6zFrWLge--0JnJxYXrt",
+      "view_url": "https://drive.google.com/file/d/1G2qMj7cZ5msY_6zFrWLge--0JnJxYXrt/view?usp=drivesdk",
+      "size_bytes": 156084
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO21_qin_sapper_qa.jpg",
+      "file_id": "1A7tQhV5KZ022He3QOuJ6DtYbCXu2pvXD",
+      "view_url": "https://drive.google.com/file/d/1A7tQhV5KZ022He3QOuJ6DtYbCXu2pvXD/view?usp=drivesdk",
+      "size_bytes": 175193
+    }
+  ],
+  "qa_audit": {
+    "script": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py --strict-pbr",
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "gltf_version": 2,
+    "triangles": 1177,
+    "vertices": 1623,
+    "draw_calls": 2,
+    "size_kb": 152.43,
+    "nan_inf_count": 0,
+    "pivot_min_y": 0.0,
+    "bounds_min_m": [-0.4068, 0.0, -0.3404],
+    "bounds_max_m": [0.4142, 2.1716, 0.7498],
+    "crease_angle_deg": 36.0,
+    "embedded_textures": 5,
+    "texture_resolution_max_px": 512,
+    "pbr_v2_ready": true
+  },
+  "notes": "Nâng cấp VO21 Công binh đuốc đốt bẫy lên chuẩn Stylized PBR Painterly Realism v2.0.0: giáp vảy sắt Tần (#2C303A) smooth normals góc gãy 36°, mũ sắt chỏm lông đỏ thẫm (#5C2A35), bầu dầu/túi mồi lửa da nâu (#7D522D) & khóa đồng (#C79A3B), rìu phá chướng ngại vật lưỡi thép vát cạnh (#8E95A3), đuốc lửa 2 tầng có vật liệu emissive phát sáng riêng. Nhúng đủ 5 bản đồ PBR (Albedo/Normal/ORM 512px + Flame Albedo/Emissive 256px). Đạt PASS 100% --strict-pbr (0 lỗi, 0 cảnh báo)."
+}

@@ -1,0 +1,95 @@
+{
+  "report_id": "REFINE_VO27_v12_report",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO27",
+  "lane": "UI_CODE_PACKAGING",
+  "phase": "phase_12_definitive_edition_v12",
+  "version": "12.0.0",
+  "release_channel": "rc-steam-1.2-v12",
+  "release_tier": "definitive-edition-v12",
+  "worker_id": "vo27_e41f",
+  "account": "phiet.veo01@gmail.com",
+  "generated_at_utc": "2026-12-18T01:50:40Z",
+  "verdict": "PASS",
+  "deliverables": {
+    "source_module": {
+      "path": "03_SOURCE_CODE/vfx/code_vfx_particles.js",
+      "drive_file_id": "1hC6zf2NFfDxdlKQKh0ooNRk0o23uA88H",
+      "drive_url": "https://drive.google.com/file/d/1hC6zf2NFfDxdlKQKh0ooNRk0o23uA88H/view?usp=drivesdk",
+      "global_export": "window.SVKQ_VFX_EXT",
+      "engine_target": "Three.js r128",
+      "size_bytes": 209734,
+      "line_count": 5485,
+      "sha256": "5b0bc6ac581c4d37718679b338e92060ebbee02001baf495390b1766c7d15ff6"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/VO27_vfx_particles_qa_v12.jpg",
+      "drive_file_id": "1oVshH6soAKBE5g_vv_f-_OU65VXtmbEw",
+      "drive_url": "https://drive.google.com/file/d/1oVshH6soAKBE5g_vv_f-_OU65VXtmbEw/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 400823,
+      "sha256": "2a0ab476a6b5ffd22761ea97ecf57bee72b8620c0983d0e086774ab7e64e477d",
+      "visual_inspection": "PASS (0 clipping, 0 overlap)"
+    }
+  },
+  "verification": {
+    "node_syntax_check": "PASS",
+    "vo30_v12_audit_pack": {
+      "auditor_file": "qa_units_ui_audit_pack.py (v12.0.0)",
+      "auditor_drive_id": "1-2OTN5yzwG013VvQhkTSASHASjmF6HEe",
+      "flags": "--tasks VO27 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --strict-v12 --require-all --no-write",
+      "exit_code": 0,
+      "summary": "Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0"
+    },
+    "self_check": {
+      "method": "runDefinitiveEditionSelfCheck()",
+      "passed": 30,
+      "total": 30,
+      "inherits": {
+        "v11_post_launch": "26/26",
+        "v10_day1": "24/24",
+        "v9_launch": "20/20",
+        "v8_final": "16/16",
+        "v7_painterly": "12/12",
+        "v6_rc": "8/8"
+      }
+    },
+    "signatures_fnv1a32": {
+      "v12": "1332ebea",
+      "v11": "74cb4ec8",
+      "v10": "ae373027"
+    },
+    "workshop_mod_api": {
+      "version": "1.2.0",
+      "sandboxed_json_presets": true,
+      "zero_arbitrary_code": true
+    },
+    "coop_2p_team_tint": {
+      "p1_aulac_gold": "#D4A843",
+      "p2_lacviet_jade": "#2E8B7D",
+      "enemy_trieuda_crimson": "#B83A2D",
+      "min_contrast_ratio": 4.5
+    },
+    "steam_cloud": {
+      "schema": "svkq.vfx.v12",
+      "payload_bytes": 209,
+      "max_bytes": 2048,
+      "auto_migration_from": ["svkq.vfx.v11", "svkq.vfx.v10", "svkq.vfx.v9", "svkq.vfx.v8"]
+    },
+    "benchmark_720f_6wave": {
+      "seed": 20261228,
+      "total_units_simulated": 1080,
+      "p95_steam_deck_oled_90hz_ms": 10.17,
+      "budget_90hz_ms": 11.11,
+      "p95_steam_deck_oled_60hz_ms": 14.41,
+      "budget_60hz_ms": 16.67,
+      "p95_desktop_4k_hdr_ms": 9.69,
+      "p95_ultrawide_21_9_hdr_ms": 10.68,
+      "fixed_gpu_draw_calls": 4,
+      "min_unit_sockets_v12": 20,
+      "nan_inf_count": 0,
+      "dispose_zero_leak": true
+    }
+  }
+}

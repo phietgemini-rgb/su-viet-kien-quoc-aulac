@@ -1,0 +1,77 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO20",
+  "lock_id": "REFINE_VO20_v4",
+  "phase": "phase_4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo20p4_c8e2",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO20",
+  "completed_at_utc": "2026-12-17T16:20:30Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Chủ tướng địch (Boss Đợt cuối) — Masterwork Integration PBR v4.0.0",
+  "workstream": "ASSET_UNIT_ENEMY",
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "lock_file_id": "1ST0ZHnDo2l71lq8eK1D5JBLiGnwJmU79",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_general_boss.glb",
+      "drive_file_id": "1DUcXvMKLAaPRHRezm8K59UO_1wqyrwqT",
+      "view_url": "https://drive.google.com/file/d/1DUcXvMKLAaPRHRezm8K59UO_1wqyrwqT/view?usp=drivesdk",
+      "bytes": 554608,
+      "size_kb": 541.61,
+      "sha256": "3085753a7b58f6cb583d098d2a84c2ee2e37bc309a46726212a60dd3d92ee7fb"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO20_qin_boss_qa_v4.jpg",
+      "drive_file_id": "1uv_KxutnZiE3AosTV8I-tDsN4QRQNEUo",
+      "view_url": "https://drive.google.com/file/d/1uv_KxutnZiE3AosTV8I-tDsN4QRQNEUo/view?usp=drivesdk",
+      "bytes": 348673,
+      "resolution": "1600x1200",
+      "sha256": "48240d5b7dffe496c3c8954d992c1fff981e75002f30f1d0307d663d71df5629"
+    }
+  ],
+  "metrics": {
+    "triangles": 1108,
+    "vertices": 3324,
+    "draw_calls": 3,
+    "glb_size_kb": 541.61,
+    "crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "9x 256x256 HD PBR (Albedo JPEG Q93 + Normal PNG + ORM PNG) + 1x 256x256 Guandao Emissive PNG",
+    "emissive_materials": 1,
+    "emissive_factor": [0.28, 0.06, 0.04],
+    "socket_nodes": [
+      "Socket_Guandao_SlashTip",
+      "Socket_Guandao_Grip",
+      "Socket_Boss_AuraCore",
+      "Socket_Boss_HeadHelm",
+      "Socket_Boss_Ground",
+      "Socket_Unit_HUD"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-0.6822, 0.0, -0.7177],
+    "bounds_max": [0.7915, 3.4124, 0.9221],
+    "dimensions_m": {
+      "width": 1.474,
+      "height": 3.412,
+      "length": 1.64
+    },
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all)",
+    "summary": "PASS 2/2 | WARN 0 | FAIL 0 | MISSING 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "visual_inspection": "PASS — 6 góc nhìn 2x-SSAA sắc nét, giáp vảy sắt đen viền đồng đỏ thẫm, áo choàng đỏ lượn nếp, đại đao phát sáng rãnh huyết nhẹ, 6 điểm neo Socket_* và dải 10 bản đồ HD 256px rõ nét."
+  },
+  "v4_upgrades": [
+    "Nâng toàn bộ 9 bản đồ PBR lên độ phân giải HD 256x256px (Albedo JPEG Q93 + Normal/ORM PNG tối ưu) và bổ sung bản đồ Emissive 256px riêng cho hoa văn rãnh huyết & cổ rồng Đại Đao (emissiveFactor [0.28, 0.06, 0.04]).",
+    "Tính toán và nhúng đầy đủ thuộc tính TANGENT VEC4 (Gram-Schmidt orthogonalized + handedness +/-1.0) cho cả 3 mesh primitive.",
+    "Bổ sung 6 điểm neo Socket_* (Guandao_SlashTip, Guandao_Grip, Boss_AuraCore, Boss_HeadHelm, Boss_Ground, Unit_HUD) liên kết trực tiếp với rig VO12, âm thanh VO26, VFX VO27 và HUD VO21/VO24/VO28.",
+    "Nhúng khối siêu dữ liệu chiến thuật gltf.extras tại cả asset.extras và root node khai báo rig_profile, vfx_hooks, audio_hooks, hud_profile và socket_anchors.",
+    "Đạt chứng nhận PASS 100% trên bộ kiểm định VO30 v3.0.0 với cả hai cờ --strict-pbr và --strict-v3 (0 WARN, 0 FAIL)."
+  ]
+}

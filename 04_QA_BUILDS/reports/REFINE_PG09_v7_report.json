@@ -1,0 +1,80 @@
+{
+  "task_id": "REFINE_PG09_v7",
+  "base_task_id": "PG09",
+  "asset_name": "Mô hình 3D Bến thuyền sông Hoàng Giang (L1-L3)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE4 / Manor Lords)",
+  "worker_id": "pg09_6f1a",
+  "schedule_id": "AULAC_PG09",
+  "status": "COMPLETED_QA_PASS",
+  "completed_at": "2026-12-17T20:15:15Z",
+  "source_v6": {
+    "glb_file_id": "1fSrPsz5tgNz6IhSxvzYlO_a5SbQBwZ4t",
+    "report_file_id": "1mKSipFNqpLzLjNfAtA_taVoGLalRfzaQ",
+    "tris": 2798,
+    "verts": 8394,
+    "glb_size_bytes": 904844,
+    "normal_map_max_dev": 0.01268,
+    "orm_ao_mean": 242.7,
+    "has_tangent": false
+  },
+  "deliverables_v7": {
+    "glb": {
+      "title": "bld_river_dock_l1_l3_v7.glb",
+      "file_id": "1h3ClwBaZl6sfGjwVyIRyusc_XHmP0VGl",
+      "view_url": "https://drive.google.com/file/d/1h3ClwBaZl6sfGjwVyIRyusc_XHmP0VGl/view?usp=drivesdk",
+      "size_bytes": 1054056,
+      "size_kb": 1029.35,
+      "size_mb": 1.0052,
+      "sha256": "d6f49ff8f5adf153021f5c83f5777d3b953fdcd2c73acf333f68150ab61440bf"
+    },
+    "qa_contact_sheet": {
+      "title": "PG09_dock_v7_qa.jpg",
+      "file_id": "1b3NVDAEhfcNCF8nNcSp1gAIpL_limq3B",
+      "view_url": "https://drive.google.com/file/d/1b3NVDAEhfcNCF8nNcSp1gAIpL_limq3B/view?usp=drivesdk",
+      "resolution": "1600x1060",
+      "format": "JPEG Q95",
+      "size_bytes": 629859
+    },
+    "lock_file_id": "1BJ6hhBx2x31ESvsRaOc2K91-2GsjzNaW"
+  },
+  "qa_metrics_v7": {
+    "total_tris": 3468,
+    "tri_budget": "400-3500",
+    "delta_tris_vs_v6": 670,
+    "total_verts": 6131,
+    "delta_verts_vs_v6": -2263,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "has_explicit_mikktspace_tangent": true,
+    "max_tangent_ortho_err": 1.5e-07,
+    "non_unit_normals": 0,
+    "non_unit_tangents": 0,
+    "nan_inf_count": 0,
+    "bbox_min": [-9.8486, 0.0, -4.205],
+    "bbox_max": [9.8486, 7.0411, 4.205],
+    "pivot": [0.0, 0.0, 0.0],
+    "gltf_core_spec_compliant": true,
+    "textures_512px_pure_png": {
+      "PG09_Atlas_Albedo_v7": 265447,
+      "PG09_Atlas_Normal_v7": 283526,
+      "PG09_Atlas_ORM_v7": 164188,
+      "PG09_Atlas_Emissive_v7": 19741
+    },
+    "normal_map_max_dev": 0.00548,
+    "normal_map_mean_z": 0.9203,
+    "orm_ao_mean": 222.6,
+    "orm_rough_mean": 166.3,
+    "meshes": [
+      {"node": "Level_1", "v6_tris": 419, "v7_tris": 537, "v7_verts": 920, "flat_tris_pct": 52.3},
+      {"node": "Level_2", "v6_tris": 798, "v7_tris": 1020, "v7_verts": 1786, "flat_tris_pct": 40.4},
+      {"node": "Level_3", "v6_tris": 1401, "v7_tris": 1683, "v7_verts": 2997, "flat_tris_pct": 37.3},
+      {"node": "Dock_Beacons_Emissive_FX", "v6_tris": 180, "v7_tris": 228, "v7_verts": 428, "flat_tris_pct": 47.4}
+    ]
+  },
+  "v7_upgrades_summary": [
+    "Added explicit MikkTSpace orthonormal TANGENT (VEC4, ortho_err <= 1.5e-7) to all 4 meshes (absent in v6).",
+    "Welded vertices with <= 62 deg crease smooth-normal clustering across UV seams, reducing vertex count by -2,263 (-27.0%) and slashing flat-shaded triangles (L2: 71.9%->40.4%, L3: 74.9%->37.3%, Beacons: 100%->47.4%).",
+    "Added +670 tris of grounded Au Lac river-dock props (bronze-capped mooring bollards, woven rope coil, lim-wood cargo crates & pallet, Dong Son bronze-hooped trade barrels, ceremonial red-gold lacquer pennant banner, and L2/L3 pier-edge navigation lanterns + emissive flame cores).",
+    "Unit-renormalized 512x512 Pure Lossless PNG Normal Map (max_dev 0.01268 -> 0.00548, 2.31x tighter), deepened ORM micro-cavity AO (242.7 -> 222.6), and enhanced painterly Albedo warmth & Emissive night beacon glow."
+  ]
+}

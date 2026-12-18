@@ -1,0 +1,68 @@
+{
+  "job_id": "REFINE_PG21_v5",
+  "task_id": "PG21",
+  "version": "v5",
+  "style_standard": "Stylized PBR Painterly Realism v5.0 Zenith Edition (ASSET_STYLE_CONTRACT.json v2.0.0 / PROJECT_CONFIG.json v2.1.0)",
+  "worker_id": "pg21_abd3",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-17T17:26:50Z",
+  "status": "PASS",
+  "audit_tool": "qa_buildings_env_audit_pack.py (--strict)",
+  "audit_summary": {
+    "status": "PASS",
+    "errors": [],
+    "warnings": []
+  },
+  "asset": {
+    "path": "02_ASSETS_3D/environment/env_bamboo_groves.glb",
+    "drive_file_id": "1iuaqKFpZV7Npx6Kys2LanJCaHx6QoqLs",
+    "drive_url": "https://drive.google.com/file/d/1iuaqKFpZV7Npx6Kys2LanJCaHx6QoqLs/view?usp=drivesdk",
+    "size_bytes": 586728,
+    "size_kb": 572.98,
+    "size_mb": 0.5595,
+    "sha256": "74768fa68e59a9d86c5541eaea9b8bb3706a7cdc0e37c700f8dbe546ed104b1c",
+    "category": "environment_and_vfx",
+    "node_names": ["Bamboo_Small", "Bamboo_Dense", "Bamboo_Border"],
+    "variant_tris": {
+      "Bamboo_Small": 324,
+      "Bamboo_Dense": 550,
+      "Bamboo_Border": 621
+    },
+    "total_tris": 1495,
+    "poly_budget_max": 1500,
+    "total_verts": 2497,
+    "draw_calls": 3,
+    "draw_call_budget_max": 3,
+    "materials_count": 1,
+    "embedded_images_count": 4,
+    "embedded_image_dimensions": [[512, 512], [512, 512], [512, 512], [512, 512]],
+    "pbr_maps": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "occlusionTexture",
+      "emissiveTexture"
+    ],
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "smooth_normals_crease_deg": 38.0,
+    "pivot_offset_xz": [0.0, 0.0],
+    "bbox_min": [-3.2442, 0.0, -2.2322],
+    "bbox_max": [3.2442, 6.085, 2.2322]
+  },
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/PG21_bamboo_qa_v5.jpg",
+    "drive_file_id": "1HmO0Biq2HXLgtTezlBA33yUHjGlHPnzx",
+    "drive_url": "https://drive.google.com/file/d/1HmO0Biq2HXLgtTezlBA33yUHjGlHPnzx/view?usp=drivesdk",
+    "dimensions": [1600, 1060],
+    "format": "JPEG Q95",
+    "size_bytes": 585465,
+    "sha256": "4e61c4d2666634bdc8d6e68f48c6546a03ff23f5366b03ef0c946b5dd2db85ce",
+    "displayed_inline": true
+  },
+  "upgrades_v4_to_v5": [
+    "Added grounded culm-to-crown ambient occlusion gradients and warm Dong Son golden-hour patina across both young emerald (Tile 0) and mature golden ivory (Tile 1) bamboo culms, plus tighter waxy nodal specular highlights (roughness lowered by 0.04-0.05 on nodal rings).",
+    "Boosted tangent-space normal relief strength from 2.4 to 2.9 so bamboo nodal rings, ironwood grain, rattan lashings, and the mossy Hoang Giang basalt boulder read with crisp Age of Empires IV / Manor Lords surface depth.",
+    "Optimized final GLB file size down to 573.0 KB (586,728 bytes) — 44% under the 1.0 MB ceiling — while preserving 1,495/1,500 tris, 3/3 draw calls, exact (0.0, 0.0, 0.0) local pivots, and 100% PASS (0 errors, 0 warnings) on strict PG30 QA audit."
+  ]
+}

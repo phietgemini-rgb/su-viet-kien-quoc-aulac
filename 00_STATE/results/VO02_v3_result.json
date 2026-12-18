@@ -1,0 +1,67 @@
+{
+  "task_id": "VO02",
+  "lock_id": "REFINE_VO02_v3",
+  "phase": 3,
+  "version": 3,
+  "worker_id": "vo02p3_e5b2",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO02",
+  "completed_at_utc": "2026-12-17T15:23:00Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Danh tướng Cao Lỗ (Tướng chế nỏ) — Stylized PBR v3.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_hero_cao_lo.glb",
+      "drive_file_id": "1ux-K_KLs5Fr6s4GAhQTHwTDTtLqe0rlv",
+      "view_url": "https://drive.google.com/file/d/1ux-K_KLs5Fr6s4GAhQTHwTDTtLqe0rlv/view?usp=drivesdk",
+      "bytes": 421000,
+      "size_kb": 411.13,
+      "sha256": "aaf964d18ad02f2423c6f7e36e986ed4d93ea47636a0c56c71663f43d8be0f8f"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO02_caolo_qa.jpg",
+      "drive_file_id": "18YerGMNNcyxBO7T8DiVjNorr1QkQpzcR",
+      "view_url": "https://drive.google.com/file/d/18YerGMNNcyxBO7T8DiVjNorr1QkQpzcR/view?usp=drivesdk",
+      "bytes": 331610,
+      "resolution": "1600x1060",
+      "sha256": "6e6113278d5943a95c89ab8b94271b7e090dc6f9d30e3b417ec70bffba9a2b16"
+    }
+  ],
+  "metrics": {
+    "triangles": 1152,
+    "vertices": 3456,
+    "draw_calls": 3,
+    "glb_size_kb": 411.13,
+    "crease_angle_deg": 38.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "9x 256x256 (Albedo JPEG Q92 + Normal PNG + ORM PNG)",
+    "bounds_min": [-0.6346, 0.0, -0.3487],
+    "bounds_max": [0.5848, 2.0238, 0.9915],
+    "dimensions_m": {
+      "width": 1.219,
+      "height": 2.024,
+      "length": 1.34
+    },
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0,
+    "scene_nodes": [
+      "char_hero_cao_lo",
+      "Body_BronzeLeather_Armor",
+      "Weapon_DaiNo_LienChau",
+      "Prop_BanDo_CoLoa"
+    ]
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v2.0.0 (--strict-pbr --require-all)",
+    "summary": "PASS 2/2 | WARN 0 | FAIL 0 | MISSING 0 | GLB PBR v2: 1/1",
+    "visual_inspection": "PASS — 6 góc nhìn 2x-SSAA sắc nét cùng 9 bản đồ PBR 256px hiển thị rõ giáp đồng-da Đông Sơn, Đại Nỏ Liên Châu và cuộn bản đồ 3 vòng thành Cổ Loa."
+  },
+  "v3_upgrades": [
+    "Nâng độ phân giải 9 bản đồ PBR từ 192px lên 256x256 (Albedo JPEG Q92 + Normal PNG + ORM PNG) với họa tiết Mặt Trời 16 tia, vành răng cưa, đinh tán da và bản đồ 3 vòng Cổ Loa kèm 2 hào nước.",
+    "Bổ sung thuộc tính TANGENT (VEC4) trực chuẩn Gram-Schmidt cho toàn bộ 3 mesh để normal mapping không gian tiếp tuyến hiển thị chuẩn trên Three.js.",
+    "Nâng thân giáp ngực & đầu tướng quân lên 10 cạnh mượt, thêm cổ áo giáp đồng (gorget), 3 mũi tên dự phòng trong ống tên, và cánh cung đồng cong 3 đoạn mượt.",
+    "Xuất ảnh QA 6 góc nhìn (gồm góc cận cảnh ngực-nỏ-bản đồ) render 2x-SSAA + lọc song tuyến."
+  ]
+}

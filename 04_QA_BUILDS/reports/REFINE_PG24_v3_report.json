@@ -1,0 +1,82 @@
+{
+  "job_id": "REFINE_PG24_v3",
+  "base_task_id": "PG24",
+  "worker_id": "pg17_7c2e",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "Chạy tự động AULAC PG17",
+  "lane": "ASSET_ENV_QA",
+  "title": "Mô hình 3D Thuyền nan & bè tre dân sự (Stylized PBR Painterly Realism v3.0)",
+  "status": "completed_qa_verified",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "completed_at_utc": "2026-12-17T15:46:30Z",
+  "selection_reason": "Toan bo 30/30 vong v2 da hoan tat; PG18/PG20 dang bi khoa v3; quet tuan tu nhom uu tien PG18..PG26 chon PG24 (env_wooden_boats_civil.glb) chua co REFINE_PG24_v3_report.json va chua bi khoa.",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/environment/env_wooden_boats_civil.glb",
+      "drive_file_id": "1CmnbvrKE6ZEWr9nPcCo9xvJfQNk8pLi5",
+      "view_url": "https://drive.google.com/file/d/1CmnbvrKE6ZEWr9nPcCo9xvJfQNk8pLi5/view?usp=drivesdk",
+      "size_bytes": 694820,
+      "size_kb": 678.54,
+      "sha256": "9d128727a62ced315b03edd2c5ef3e9441a67255b2d1d35182f149aa3f12dce6",
+      "mime_type": "model/gltf-binary"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG24_boats_qa.jpg",
+      "drive_file_id": "13h_l6Bn3xU2X8y0D8aR10ZfYege41DBK",
+      "view_url": "https://drive.google.com/file/d/13h_l6Bn3xU2X8y0D8aR10ZfYege41DBK/view?usp=drivesdk",
+      "size_bytes": 363524,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "geometry_and_pbr_metrics": {
+    "total_tris": 1480,
+    "tris_budget_max": 1500,
+    "tris_by_node": {
+      "Boat_Fishing_Nan": 492,
+      "Raft_Supply_Bamboo": 860,
+      "River_Lanterns_Emissive_FX": 128
+    },
+    "total_verts": 2606,
+    "draw_calls": 3,
+    "draw_calls_max": 3,
+    "materials_count": 3,
+    "embedded_images_count": 4,
+    "texture_resolution_px": 512,
+    "pbr_maps": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "occlusionTexture",
+      "emissiveTexture"
+    ],
+    "smooth_crease_angle_deg": 38.0,
+    "bbox_min_m": [-2.4495, 0.0, -2.2426],
+    "bbox_max_m": [2.4495, 2.68, 2.2426],
+    "pivot_offset_xz": [0.0, 0.0],
+    "pivot_grounded_min_y_zero": true,
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "node_hierarchy": [
+      "Env_Wooden_Boats_Civil_Root",
+      "Boat_Fishing_Nan",
+      "Raft_Supply_Bamboo",
+      "River_Lanterns_Emissive_FX"
+    ]
+  },
+  "v3_upgrades_summary": [
+    "Nang cap len 3/3 draw calls chuyen biet (Mat_Boat_Fishing_Nan_PBR, Mat_Raft_Supply_Bamboo_PBR, Mat_River_Lantern_Emissive_PBR) bo sung node River_Lanterns_Emissive_FX (128 tris) cho 2 den dau dat nung treo mui thuyen/cot co va chao lua nho dan duong ban dem dong bo PG28 Battle Dusk & Night Siege.",
+    "Toi uu mat do luoi sat tran 1,480 / 1,500 tris (+48 tris so voi v2) voi vo thuyen nan 2 mat uon cong, mui la co vom 2 mat, 2 mai cheo go lim, 7 ong tre gia uon cong mui be, 3 bao thoc, 2 chum gom Dong Son, hom luong thao boc dong va co phuon son mai do-vang mat troi 12 canh.",
+    "Tich hop tron bo 4 ban do PBR 512x512 (Albedo 3x3 painterly, Tangent-Space Normal Map, Packed ORM, Emissive cam am) voi 0 NaN/Inf, 0 non-unit normals, pivot tam day tuyet doi (0.0, 0.0, 0.0) va dat PG30 audit_glb_file PASS 0 errors / 0 warnings.",
+    "Xuat anh kiem dinh 4 goc + 4 mau PBR Atlas PG24_boats_qa.jpg (1600x1080 JPEG Q95) render 2x supersampled gom Daylight, Night Siege Emissive, RTS Top-Down va Close-Up."
+  ],
+  "verification": {
+    "pg30_audit_status": "PASS",
+    "errors_count": 0,
+    "warnings_count": 0,
+    "qa_image_visually_verified": true
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "task_id": "REFINE_PG21_v7",
+  "base_task_id": "PG21",
+  "asset_name": "Lũy tre làng (3 biến thể chuẩn InstancedMesh: Bamboo_Small, Bamboo_Dense, Bamboo_Border)",
+  "category": "environment_and_vfx",
+  "edition": "Stylized PBR Painterly Realism v7.0 Sovereign Edition",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg21_9f2a",
+  "account": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-17T19:20:40Z",
+  "status": "PASS",
+  "drive_artifacts": {
+    "asset_glb": {
+      "filename": "env_bamboo_groves.glb",
+      "file_id": "1BK5hGjht7UJTNZhXizRAfeYKwGnzhUc8",
+      "view_url": "https://drive.google.com/file/d/1BK5hGjht7UJTNZhXizRAfeYKwGnzhUc8/view?usp=drivesdk",
+      "parent_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "size_bytes": 1034872,
+      "size_mb": 0.9869,
+      "sha256": "db1be5d67e10eec3a07d871c2dd9305f7042eff0309a5c33281661bb81eb0e12"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG21_bamboo_qa_v7.jpg",
+      "file_id": "1GmqmzhgAeEg8wA1FTPFuxjJQNbCRUdiW",
+      "view_url": "https://drive.google.com/file/d/1GmqmzhgAeEg8wA1FTPFuxjJQNbCRUdiW/view?usp=drivesdk",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1060",
+      "format": "JPEG Q95",
+      "size_bytes": 567041,
+      "sha256": "71605b68daa66086adc232d71140d336bcc11a899bf4772563c3ab31acda5b8f"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG21_v7.lock.json",
+      "file_id": "18eL7mJXVZFDKnVWpgpznxx7r6lSpUrSn",
+      "view_url": "https://drive.google.com/file/d/18eL7mJXVZFDKnVWpgpznxx7r6lSpUrSn/view?usp=drivesdk"
+    }
+  },
+  "strict_audit": {
+    "tools": [
+      "qa_buildings_env_audit_pack_v6.py",
+      "qa_buildings_env_audit_pack.py --strict"
+    ],
+    "status": "PASS",
+    "errors": [],
+    "warnings": [],
+    "pbr_v6_score": 100,
+    "tangent_frame_ok": true,
+    "tangent_present_primitives": 3,
+    "tangent_unit_max_dev": 0.0,
+    "node_names": ["Bamboo_Small", "Bamboo_Dense", "Bamboo_Border"],
+    "tris_by_node": {
+      "Bamboo_Small": 324,
+      "Bamboo_Dense": 550,
+      "Bamboo_Border": 621
+    },
+    "total_tris": 1495,
+    "tris_budget_max": 1500,
+    "total_verts": 2497,
+    "draw_calls": 3,
+    "draw_calls_budget_max": 3,
+    "materials_count": 1,
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "degenerate_triangles": 0,
+    "uv_oob_count": 0,
+    "pivot_offset_xz": [0.0, 0.0],
+    "bbox_min": [-3.2442, 0.0, -2.2322],
+    "bbox_max": [3.2442, 6.085, 2.2322],
+    "pbr_maps": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "occlusionTexture",
+      "emissiveTexture"
+    ],
+    "embedded_textures_bytes": {
+      "tex_bamboo_albedo_512": 293055,
+      "tex_bamboo_normal_512": 343558,
+      "tex_bamboo_orm_512": 220844,
+      "tex_bamboo_emissive_512": 44089
+    }
+  },
+  "v6_to_v7_upgrades": [
+    "Tile 0 (Thân tre xanh trưởng thành) & Tile 1 (Thân tre vàng già / măng tre): bổ sung gờ đốt tre nổi, phấn sáp trắng ngọc dưới đốt, khe tối AO tiếp giáp đốt và thớ dọc vi mô nướng vào Albedo, ORM và Tangent Normal.",
+    "Tile 4 (Đá bazan sông Hoàng Giang & rêu phong): tăng cường vết nứt đá bazan đa tầng và độ tương phản độ nhám PBR giữa mảng rêu mờ (~0.88) với bề mặt đá sông ẩm mịn (~0.48).",
+    "Tile 6 (Dải lụa đỏ Đông Sơn): dệt sớ lụa chéo và viền chỉ kim loại vàng đồng hoa văn răng cưa Lạc Việt (#E0B85A) cùng nếp gấp vải trên Normal và Metallic/Roughness, đồng thời tái chuẩn hóa đơn vị toàn bộ bản đồ Normal 512x512."
+  ]
+}

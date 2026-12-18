@@ -1,0 +1,69 @@
+{
+  "job_id": "REFINE_PG21_v4",
+  "task_id": "PG21",
+  "version": "v4",
+  "style_standard": "Stylized PBR Painterly Realism v4.0 Master Showcase (ASSET_STYLE_CONTRACT.json v2.0.0 / PROJECT_CONFIG.json v2.1.0)",
+  "worker_id": "pg21_c4e5",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-17T16:13:58Z",
+  "status": "PASS",
+  "audit_tool": "qa_buildings_env_audit_pack.py (--strict)",
+  "audit_summary": {
+    "status": "PASS",
+    "errors": [],
+    "warnings": []
+  },
+  "asset": {
+    "path": "02_ASSETS_3D/environment/env_bamboo_groves.glb",
+    "drive_file_id": "1tubh-h50FSWFVAgy-Zo-VdE1_OHXDYPr",
+    "drive_url": "https://drive.google.com/file/d/1tubh-h50FSWFVAgy-Zo-VdE1_OHXDYPr/view?usp=drivesdk",
+    "size_bytes": 594908,
+    "size_kb": 580.96,
+    "size_mb": 0.5673,
+    "sha256": "4a19c84211eb28ac8200617928705d773951c4c573005e53be925948ee52378c",
+    "category": "environment_and_vfx",
+    "node_names": ["Bamboo_Small", "Bamboo_Dense", "Bamboo_Border"],
+    "variant_tris": {
+      "Bamboo_Small": 324,
+      "Bamboo_Dense": 550,
+      "Bamboo_Border": 621
+    },
+    "total_tris": 1495,
+    "poly_budget_max": 1500,
+    "total_verts": 2497,
+    "draw_calls": 3,
+    "draw_call_budget_max": 3,
+    "materials_count": 1,
+    "embedded_images_count": 4,
+    "embedded_image_dimensions": [[512, 512], [512, 512], [512, 512], [512, 512]],
+    "pbr_maps": [
+      "baseColorTexture",
+      "normalTexture",
+      "metallicRoughnessTexture",
+      "occlusionTexture",
+      "emissiveTexture"
+    ],
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "smooth_normals_crease_deg": 38.0,
+    "pivot_offset_xz": [0.0, 0.0],
+    "bbox_min": [-3.2442, 0.0, -2.2322],
+    "bbox_max": [3.2442, 6.085, 2.2322]
+  },
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/PG21_bamboo_qa_v4.jpg",
+    "drive_file_id": "1szKjsztnOsodwFng92WaXWM980SU2Zyp",
+    "drive_url": "https://drive.google.com/file/d/1szKjsztnOsodwFng92WaXWM980SU2Zyp/view?usp=drivesdk",
+    "dimensions": [1600, 1060],
+    "format": "JPEG Q95",
+    "size_bytes": 587214,
+    "sha256": "df4183bf3d2817d6106c78cc75f4eac786cc3b366a1ce498eaf62e0daf1f54e7",
+    "displayed_inline": true
+  },
+  "upgrades_v3_to_v4": [
+    "Refined 512x512 Tile 2 bamboo canopy into a velvety, harmonious botanical watercolor-oil palette (deep forest jade -> Au Lac emerald #5E8C3E -> sunlit sage tips) with finer lanceolate blades and silky specular roll-off (roughness 0.50-0.66).",
+    "Added a dedicated mossy Hoang Giang river basalt rock band (#464E4C/#78827D + emerald moss #4E7A36) in Tile 4 and mapped Bamboo_Dense's river boulder to it so the boulder contrasts crisply against the warm Co Loa rammed-earth mound.",
+    "Added a Dong Son geometric gold chevron motif (#D9A738) across the Au Lac crimson lacquer boundary ribbon (#B33228) on Bamboo_Border's left post.",
+    "Reduced final GLB footprint further to 581.0 KB (594,908 bytes) while maintaining 1,495/1,500 tris, 3/3 draw calls, exact (0,0,0) local pivots, and 100% PASS (0 errors, 0 warnings) on strict PG30 QA audit."
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": "5.0.0",
+  "phase": "phase_5_gold_master",
+  "task_id": "VO19",
+  "refine_id": "REFINE_VO19_v5",
+  "title": "Mô hình 3D Thuyền đổ bộ sông Hoàng Giang — Gold Master v5.0.0",
+  "lane": "ASSET_UNIT_ENEMY",
+  "owner": "phiet.veo01@gmail.com",
+  "worker_id": "vo20p5_c94b",
+  "schedule_name": "AULAC_VO20",
+  "status": "completed",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T18:11:30Z",
+  "lock_file": {
+    "name": "REFINE_VO19_v5.lock.json",
+    "drive_file_id": "1Aw1OEB2_YPLTlG3vJDtEO-fqIRRrX_2c",
+    "view_url": "https://drive.google.com/file/d/1Aw1OEB2_YPLTlG3vJDtEO-fqIRRrX_2c/view?usp=drivesdk"
+  },
+  "outputs": [
+    {
+      "role": "asset_3d_glb",
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_assault_boat.glb",
+      "drive_file_id": "1QAlV8ceTGgGTD9o1ercgSO4SZN993C9O",
+      "view_url": "https://drive.google.com/file/d/1QAlV8ceTGgGTD9o1ercgSO4SZN993C9O/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 229536,
+      "size_kb": 224.16,
+      "sha256": "6b79d7360cdc7d4fe91354985ff3928518974d02827a30521f3391d79c4e67a0"
+    },
+    {
+      "role": "qa_contact_sheet",
+      "path": "04_QA_BUILDS/contact_sheets/VO19_qin_boat_qa_v5.jpg",
+      "drive_file_id": "1qHixAJa54G3X9EJ00UJhzQ9_ptCIl9Ii",
+      "view_url": "https://drive.google.com/file/d/1qHixAJa54G3X9EJ00UJhzQ9_ptCIl9Ii/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "size_bytes": 344791,
+      "size_kb": 336.71,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "sha256": "69ce3ec0e9e8e358632e2dd6851e65500a46d42154e90f973c33644837ea1701"
+    }
+  ],
+  "geometry_and_pbr_metrics": {
+    "format": "glTF 2.0 binary (.glb)",
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-1.8251, 0.0, -3.8107],
+    "bounds_max": [1.8251, 3.92, 3.45],
+    "dimensions_m": {
+      "width": 3.6502,
+      "height": 3.92,
+      "length": 7.2607
+    },
+    "triangles": 942,
+    "triangle_budget": [250, 1200],
+    "vertices_indexed": 1844,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "crease_angle_deg": 36.0,
+    "max_normal_unit_error": 1.19e-07,
+    "max_tangent_dot_normal": 3.07e-07,
+    "nan_inf_count": 0,
+    "embedded_pbr_maps": 10,
+    "texture_breakdown": {
+      "hd_512x512_albedo_jpeg_q91": 3,
+      "hd_512x512_emissive_png": 1,
+      "normal_256x256_png": 3,
+      "orm_256x256_png": 3
+    },
+    "emissive_factor": [0.35, 0.12, 0.04],
+    "sockets": [
+      "Socket_Boat_ProwRam",
+      "Socket_Boat_LandingRamp",
+      "Socket_Boat_BrazierVFX",
+      "Socket_Boat_MastFlag",
+      "Socket_Boat_DeckCenter",
+      "Socket_Boat_TroopSlot_L",
+      "Socket_Boat_WakeStern",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ]
+  },
+  "qa_audit": {
+    "auditor": "qa_units_ui_audit_pack.py v4.0.0",
+    "auditor_drive_file_id": "1KWRcvQHvxDtKWv15YJ1-B2FnJ4pUBYk_",
+    "flags": ["--tasks VO19", "--strict-pbr", "--strict-v3", "--strict-v4", "--require-all", "--no-write"],
+    "exit_code": 0,
+    "pass": 2,
+    "warn": 0,
+    "fail": 0,
+    "missing": 0,
+    "glb_pbr_v2": "1/1",
+    "glb_v3": "1/1",
+    "glb_v4": "1/1"
+  },
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0 + Gold Master v5.0.0"
+}

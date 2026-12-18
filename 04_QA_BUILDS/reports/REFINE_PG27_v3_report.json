@@ -1,0 +1,78 @@
+{
+  "job_id": "REFINE_PG27_v3",
+  "source_task_id": "PG27",
+  "phase": "PHASE_3_STYLIZED_PBR_V3",
+  "version": 3,
+  "worker_id": "pg27_b7a4",
+  "account": "phiet.gemini@gmail.com",
+  "art_style_version": "3.0_stylized_pbr_painterly_realism",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "status": "completed_ready_for_qa",
+  "finished_at_utc": "2026-12-17T15:02:45Z",
+  "selection_reason": "Wave 1 hoan tat 30/30; Pha 2 v2 da hoan tat 27/30 (PG01, PG05..PG30) va 3 nhiem vu con lai (PG02, PG03, PG04) dang duoc khoa hoat dong <45 phut -> chuyen sang phien ban tiep theo REFINE_PG27_v3 de sua loi cao do mat nuoc v2 (2.28m -> 0.60m), tang mat do luoi dia hinh va nang cap env_coloa_terrain_layout.json len v3.0.0.",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/environment/env_coloa_heightmap.glb",
+      "drive_file_id": "1IXgeoCujyH_zpsPsxYmgrVW_p1Sg8Bxv",
+      "drive_url": "https://drive.google.com/file/d/1IXgeoCujyH_zpsPsxYmgrVW_p1Sg8Bxv/view?usp=drivesdk",
+      "size_bytes": 838728,
+      "sha256": "68c43d9d1d84e6da54ae76d2ab773cfcf0e11832b1a32ba0bd3116d8e6c36ed9"
+    },
+    {
+      "path": "02_ASSETS_3D/environment/env_coloa_terrain_layout.json",
+      "drive_file_id": "1orqJihzSaAjVu3ZwAnTCs4_CDrrXhiU4",
+      "drive_url": "https://drive.google.com/file/d/1orqJihzSaAjVu3ZwAnTCs4_CDrrXhiU4/view?usp=drivesdk",
+      "size_bytes": 111582,
+      "sha256": "e3f95f261d569429b1b0235e13ac5c75dd5634d44176b497c5695963ede80033"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG27_terrain_qa_v3.jpg",
+      "drive_file_id": "1nzmjHcGfRAZ3GcBNR5VNdTJfd74ru9K-",
+      "drive_url": "https://drive.google.com/file/d/1nzmjHcGfRAZ3GcBNR5VNdTJfd74ru9K-/view?usp=drivesdk",
+      "dimensions": "1600x1040",
+      "format": "JPEG Q95",
+      "size_bytes": 516714,
+      "sha256": "26dbb78ed4a32a84a78d40338c9985608d3f5760f6c895584b33642d1973c247"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "magic_header_valid": true,
+    "nodes": [
+      "Env_CoLoa_Heightmap_Root",
+      "Terrain_CoLoa_3Rings",
+      "Water_HoangGiang_Moats"
+    ],
+    "triangles_total": 1490,
+    "triangles_breakdown": {
+      "Terrain_CoLoa_3Rings": 1458,
+      "Water_HoangGiang_Moats": 32
+    },
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "poly_budget_pass": true,
+    "size_budget_pass": true,
+    "lighter_than_v2_bytes": -52900,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "bbox_min_glb_m": [-120.0, 0.0, -120.0],
+    "bbox_max_glb_m": [120.0, 7.517, 120.0],
+    "water_surface_glb_y_m": 0.6,
+    "water_datum_bug_fixed_from_v2": true,
+    "normal_map_max_unit_dev": 0.0067,
+    "nan_inf_count": 0,
+    "zero_utf8_replacement_pass": true,
+    "zero_todo_placeholder_pass": true,
+    "v1_layout_backward_compatibility_100pct": true,
+    "pbr_textures": {
+      "terrain_albedo_512": "PNG 24-bit lossless 512x512 (310,892 B)",
+      "terrain_normal_512": "PNG 24-bit lossless 512x512 (269,746 B, max_dev=0.0067)",
+      "terrain_orm_512": "PNG 24-bit lossless 512x512 (102,242 B)",
+      "water_albedo_256": "PNG 24-bit lossless 256x256 (32,641 B)",
+      "water_normal_256": "PNG 24-bit lossless 256x256 (79,408 B, max_dev=0.00591)",
+      "water_orm_256": "PNG 24-bit lossless 256x256 (5,125 B)"
+    },
+    "qa_contact_sheet_jpeg_q95": "1600x1040 JPEG Q95"
+  },
+  "upgrade_summary": "Nâng cấp toàn diện PG27 (Địa hình 3D 240x240m 3 vòng thành Cổ Loa) lên chuẩn Stylized PBR Painterly Realism v3.0: (1) Sửa dứt điểm lỗi nghiêm trọng ở bản v2 khi mặt nước Water_HoangGiang_Moats bị nổi ở Y=2.28m (gây ngập Thành Ngoại & Thành Trung) về đúng chuẩn datum Y=0.600m GLB (0.000m World); (2) Tăng độ chi tiết lưới địa hình +16,6% lên 1.458 tris (28x28 đỉnh nội suy song tuyến trực tiếp từ lưới chuẩn 65x65) + 32 tris mặt nước = 1.490 tris (<=1.500), 809 đỉnh, 2 draw calls, 819,1 KB (nhẹ hơn v2 52,9 KB và <=1,0 MB), 6 ảnh PNG 24-bit không suy hao với pháp tuyến đơn vị max_dev=0,0067 (<0,01) và 0 NaN/Inf; (3) Nâng cấp tệp env_coloa_terrain_layout.json từ v1.0.0 lên v3.0.0 tương thích ngược 100%, bổ sung liên kết bảng màu PBR v3 và 4 pha ánh sáng PG28."
+}

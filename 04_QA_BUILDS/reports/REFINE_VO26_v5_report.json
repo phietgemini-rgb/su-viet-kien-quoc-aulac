@@ -1,0 +1,57 @@
+{
+  "schema_version": "5.0.0",
+  "report_id": "REFINE_VO26_v5_report",
+  "task_id": "VO26",
+  "phase": "phase_5_gold_master_v5",
+  "release_tier": "gold_master_steam_1.0",
+  "worker_id": "vo26_v5_6f2b",
+  "schedule_name": "AULAC_VO26",
+  "account": "phiet.veo01@gmail.com",
+  "generated_at_utc": "2026-12-17T17:43:20Z",
+  "status": "PASS",
+  "vo30_cli_audit": {
+    "auditor": "qa_units_ui_audit_pack.py v4.0.0",
+    "command": "qa_units_ui_audit_pack_v4.py --tasks VO26 --strict-pbr --strict-v3 --strict-v4 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0"
+  },
+  "deliverable_metrics": {
+    "file": "03_SOURCE_CODE/audio/code_audio_procedural.js",
+    "drive_file_id": "1ODcck3wVtTlq3wUiLvO3LLQ-3majX7lP",
+    "module_version": "5.0.0",
+    "style_contract_version": "2.0.0",
+    "size_bytes": 129292,
+    "lines": 3059,
+    "sha256": "11adf34927f6df2a74c555a5cc8c0d8315902874e6b114ca9ceb341cf85bb387",
+    "sfx_cues_total": 52,
+    "bgm_tracks_total": 4,
+    "stingers_total": 3,
+    "ambience_presets_total": 4,
+    "mix_presets_total": 4,
+    "captions_emitted_in_test": 5,
+    "settings_roundtrip_verified": true,
+    "gold_master_self_check_passed": true,
+    "crowd_lod_stress_260_units": "batched_250",
+    "runtime_nodes_created": 1363,
+    "analyser_rms": 0.2449,
+    "utf8_clean": true,
+    "external_mp3_wav_count": 0
+  },
+  "v5_gold_master_upgrades": [
+    "V5_GOLD_MASTER_MANIFEST (-14 LUFS / -1.0 dBTP ceiling, Steam 1.0 release tier)",
+    "4 Mastering Mix Presets (cinematic_speakers, headphones_binaural, steam_deck_builtin, night_mode_compressed)",
+    "Steam Accessibility Closed Captions VI/EN co dinh huong (setAccessibilityOptions, onCaptionEvent, monoMixdown, tinnitusNotchHz)",
+    "Steam Cloud / Electron Settings Persistence (exportAudioSettings, importAudioSettings) da kiem thu roundtrip 100%",
+    "4 cue Gold Master moi (SFX_CAMPAIGN_CHAPTER_TITLE_GONG, SFX_KIM_QUY_CROSSBOW_RELIC_UNLOCK, SFX_BOSS_PHASE2_DESPERATION_ROAR, SFX_STEAM_CLOUD_SAVE_CHIME — tong 52 SFX cues) + runGoldMasterSelfCheck()"
+  ],
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/VO26_audio_qa_v5.jpg",
+    "drive_file_id": "1PSoGFB6XylNlVyJNrN0oXFMC4FJsGGxR",
+    "dimensions": "1600x1080",
+    "format": "JPEG",
+    "quality": 95,
+    "size_bytes": 333642,
+    "sha256": "008498102f352aacf3c3b098501996b3a00277d7d5a5f27d13178e892d475f27",
+    "audit_status": "PASS"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "3.0.0",
+  "report_id": "REFINE_VO27_v3_report",
+  "task_id": "VO27",
+  "phase": "phase3_masterwork_v3",
+  "worker_id": "vo27_9f4c",
+  "schedule_name": "AULAC_VO27",
+  "account": "phiet.veo01@gmail.com",
+  "generated_at_utc": "2026-12-17T16:03:45Z",
+  "style_contract_version": "2.0.0",
+  "deliverable_metrics": {
+    "code_vfx_particles.js": {
+      "drive_file_id": "1ZHfsHgunQMTmLOHhScv6L2xzejbeD2zs",
+      "view_url": "https://drive.google.com/file/d/1ZHfsHgunQMTmLOHhScv6L2xzejbeD2zs/view?usp=drivesdk",
+      "size_bytes": 102279,
+      "lines": 2901,
+      "sha256": "42f2cef73ae203bfbc8592b9cf38b250ed58081a7b78aa8fd98a5604c085a98e",
+      "node_syntax_check": "PASS",
+      "runtime_unit_test_360f": "PASS",
+      "tangent_vec4_vertices_verified": 759,
+      "fixed_draw_calls": 4,
+      "nan_inf_count": 0,
+      "utf8_clean": true,
+      "zero_truncation_tokens": true,
+      "vo30_strict_v3_audit": "PASS (0 FAIL, 0 WARN)"
+    },
+    "VO27_vfx_particles_qa_v3.jpg": {
+      "drive_file_id": "1wLGmAPXT_7SFqLk5vKhRL0a5mEOXF0Qr",
+      "view_url": "https://drive.google.com/file/d/1wLGmAPXT_7SFqLk5vKhRL0a5mEOXF0Qr/view?usp=drivesdk",
+      "size_bytes": 425000,
+      "sha256": "2bc7cb2bec313f87a7e2237fa5cf06825ef1c8094bf7d4607bd3fb9ff0dd2b8a",
+      "dimensions_px": [1600, 1080],
+      "format": "JPEG Q95",
+      "renderer": "Pillow 2x-SSAA VFX Telemetry & PBR Visualizer"
+    }
+  },
+  "v3_upgrades": [
+    "Bo sung thuoc tinh TANGENT VEC4 truc chuan Gram-Schmidt (w in {-1, +1}, 759 dinh kiem dinh, 0 NaN/Inf) cho ca hinh hoc Mui ten dong Co Loa 3 canh va Dia trong dong Ngoc Lu.",
+    "Tich hop he thong neo Socket_* lien-module (VO01..VO21): resolveSocketWorldPosition, spawnAtSocket, attachSocketEmitter/detachSocketEmitter voi danh ba 10 loai socket chuan glTF 2.0 Pha 3.",
+    "Bo sung 5 hieu ung chien truong moi (0 tang draw call — giu co dinh 4 draw calls): spawnSiegeFireballVolley, spawnRamGateImpact, spawnTacticalPingRing, spawnVictoryFireworks va spawnRiverWake.",
+    "Tich hop 3 bang mau Colorblind-Safe dong bo VO23/VO24/VO28, ho so Steam Deck 60fps Adaptive Thermal LOD (tu giam tai khi >18.5ms, phuc hoi khi <14ms) va cau noi an toan connectModules toi VO26 Audio & VO28 Minimap."
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "schema_version": "9.0.0",
+  "job_id": "REFINE_PG06_v9",
+  "task_id": "REFINE_PG06_v9",
+  "base_task_id": "PG06",
+  "asset_name": "Mô hình 3D Nhà dân Âu Lạc L1–L3 (Nhà sàn mái tranh, Nhà gỗ lim có hiên, Phủ đệ Lạc Hầu 2 tầng)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "worker_id": "pg18_7e2c",
+  "schedule_id": "Chạy tự động AULAC PG18",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASS",
+  "completed_at_utc": "2026-12-17T22:19:00Z",
+  "source_v8": {
+    "glb_file_id": "12VRXFHBBTR9IOnSbrZ3ZFYXXxevMPgTU",
+    "report_file_id": "1ei9P5FkV83Z2FCUAB6Wl32ud8yQC-7Ue",
+    "tris": 3309,
+    "verts": 6045,
+    "glb_size_bytes": 988360,
+    "normal_map_max_dev": 0.00548,
+    "orm_ao_mean": 211.7
+  },
+  "deliverables_v9": {
+    "glb": {
+      "title": "bld_house_l1_l3_v9.glb",
+      "file_id": "1Iqe1q-QHMYIvu3BC65RhhlewhVQtXr5w",
+      "view_url": "https://drive.google.com/file/d/1Iqe1q-QHMYIvu3BC65RhhlewhVQtXr5w/view?usp=drivesdk",
+      "size_bytes": 526336,
+      "size_kb": 514.0,
+      "size_mb": 0.5019,
+      "sha256": "29b818eb02b7292473ef77fb7e5141abaaa14d21cfdcb8ef798ae7453029958a"
+    },
+    "qa_contact_sheet": {
+      "title": "PG06_house_v9_qa.jpg",
+      "file_id": "1quVyM2z1Ahxb2cLLrYDx3Vsbp66_pIvA",
+      "view_url": "https://drive.google.com/file/d/1quVyM2z1Ahxb2cLLrYDx3Vsbp66_pIvA/view?usp=drivesdk",
+      "resolution": "1600x1060",
+      "format": "JPEG Q92",
+      "size_bytes": 418739
+    },
+    "lock_file_id": "131Do3aqnf2EdKpUCBuN_o_0SXByVL6Ny"
+  },
+  "qa_metrics_v9": {
+    "qa_score": "100/100",
+    "total_tris": 1958,
+    "tri_budget": "400-3500",
+    "delta_tris_vs_v8": -1351,
+    "total_verts": 4028,
+    "index_type": "UINT16",
+    "draw_calls_per_level": 1,
+    "draw_calls_total": 3,
+    "max_draw_calls": 4,
+    "has_explicit_mikktspace_tangent": true,
+    "max_tangent_ortho_err": 1.58e-7,
+    "non_unit_normals": 0,
+    "non_unit_tangents": 0,
+    "nan_inf_count": 0,
+    "bbox_min": [-3.28, 0.0, -3.105],
+    "bbox_max": [3.28, 6.7, 3.1],
+    "pivot": [0.0, 0.0, 0.0],
+    "gltf_core_spec_compliant": true,
+    "emissive_factor": [1.0, 0.78, 0.42],
+    "hierarchy": "HouseAuLac_Root -> Level_1/House_Stilt_Thatch_L1, Level_2/House_LimWood_Veranda_L2, Level_3/House_Noble_LacHau_L3",
+    "textures_512px_pure_png": {
+      "tex_house_albedo_v9": 141023,
+      "tex_house_normal_v9": 111629,
+      "tex_house_orm_v9": 50197,
+      "tex_house_emissive_v9": 14214
+    },
+    "normal_map_max_dev": 0.0048,
+    "normal_map_mean_z": 0.9852,
+    "orm_ao_mean": 198.0,
+    "orm_rough_mean": 165.5,
+    "meshes": [
+      {"mesh": "House_Stilt_Thatch_L1", "tris": 462, "verts": 950, "flat_tris_pct": 53.2},
+      {"mesh": "House_LimWood_Veranda_L2", "tris": 632, "verts": 1294, "flat_tris_pct": 57.0},
+      {"mesh": "House_Noble_LacHau_L3", "tris": 864, "verts": 1784, "flat_tris_pct": 48.1}
+    ]
+  },
+  "v9_upgrades_summary": [
+    "Reduced GLB size by -46.7% (988,360 B -> 526,336 B / 514.0 KB) while keeping 100% Pure Lossless 512x512 PNG Master PBR Atlas (0 JPEG in GLB).",
+    "Streamlined RTS LOD-ready geometry from 3,309 to 1,958 tris (-40.8%) and 6,045 to 4,028 UINT16 verts (-33.4%) at 1 draw call per level (3 total).",
+    "Tightened unit-renormalized Normal Map deviation from 0.00548 to 0.00480 (mean Z: 0.9642 -> 0.9852) and deepened painterly cavity AO (211.7 -> 198.0).",
+    "Verified orthonormal MikkTSpace TANGENT VEC4 (max ortho_err: 1.58e-7), strict min_y=0.000m grounding, glTF 2.0 core emissiveFactor [1.0, 0.78, 0.42], and raised L2/L3 ridge beams (+0.06m/+0.08m) to eliminate roof z-fighting.",
+    "Preserved full authentic Au Lac L1-L3 silhouettes and courtyard storytelling (bamboo stilt house + ladder + yard lantern, ironwood veranda + boat-curved terracotta roof + bronze-hooped water barrel, noble two-tier Lac Hau residence + soaring Chim Lac finials + Dong Son bronze incense braziers + red-gold lacquer banners)."
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "job_id": "REFINE_PG21_v2",
+  "base_task_id": "PG21",
+  "task_id": "PG21",
+  "phase": 2,
+  "version": 2,
+  "worker_id": "pg21_8c4e",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_ENV_QA",
+  "title": "Nâng cấp Stylized PBR v2.0 — Mô hình 3D Lũy tre làng 3 biến thể (PG21)",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "status": "completed_ready_for_qa",
+  "started_at_utc": "2026-12-17T14:14:00Z",
+  "finished_at_utc": "2026-12-17T14:21:00Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/environment/env_bamboo_groves.glb",
+      "drive_file_id": "1HxOCDpHR0KaMYxH-lL5UbMOeR1KoTuCH",
+      "view_url": "https://drive.google.com/file/d/1HxOCDpHR0KaMYxH-lL5UbMOeR1KoTuCH/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 610132,
+      "sha256": "6c6c4e0b6e82a17a557e0400008220cefbb6b7c87f4261b146d10ce39efcd252"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG21_bamboo_qa.jpg",
+      "drive_file_id": "1MOV4qJA0_hwGVaEkJlHU-Cw8X9NOZFUV",
+      "view_url": "https://drive.google.com/file/d/1MOV4qJA0_hwGVaEkJlHU-Cw8X9NOZFUV/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "size_bytes": 555516,
+      "resolution": "1600x1060",
+      "sha256": "4166b8b2716d4b070a47f569bdbcb3304db8cccd8edfb0a03a26cc02a5f2fba2"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_version": "2.0",
+    "binary_magic_valid": true,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "pivot_offset_xz": [0.0, 0.0],
+    "min_y": 0.0,
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "smooth_bevel_crease_deg": 38.0,
+    "total_triangles": 1471,
+    "poly_budget_range": [150, 1500],
+    "total_vertices": 2455,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "materials": ["Mat_AuLac_BambooGrove_PBR_v2"],
+    "embedded_pbr_textures": [
+      "tex_bamboo_albedo_512 (512x512 PNG sRGB)",
+      "tex_bamboo_normal_512 (512x512 PNG Tangent-Space)",
+      "tex_bamboo_orm_512 (512x512 PNG AO/Roughness/Metallic)",
+      "tex_bamboo_emissive_512 (512x512 PNG Night-Siege Watch Lantern Glow)"
+    ],
+    "file_size_mb": 0.5819,
+    "max_file_size_mb": 1.0,
+    "nodes": {
+      "Bamboo_Small": {"tris": 324, "verts": 513, "bbox_min": [-1.542, 0.0, -1.4476], "bbox_max": [1.542, 4.3508, 1.4476], "local_pivot": [0.0, 0.0, 0.0]},
+      "Bamboo_Dense": {"tris": 532, "verts": 837, "bbox_min": [-2.4097, 0.0, -2.2322], "bbox_max": [2.4097, 6.085, 2.2322], "local_pivot": [0.0, 0.0, 0.0]},
+      "Bamboo_Border": {"tris": 615, "verts": 1105, "bbox_min": [-3.2442, 0.0, -1.1969], "bbox_max": [3.2442, 5.4188, 1.1969], "local_pivot": [0.0, 0.0, 0.0]}
+    },
+    "pg30_audit_status": "PASS (0 errors, 0 warnings)"
+  },
+  "upgrades_from_v1": [
+    "Khắc phục triệt để cảnh báo lệch tâm ngang XZ=(-0.211, 0.400)m ở bản v1: chuẩn hóa chính xác pivot tâm đáy (0.0000, min_y=0.0000, 0.0000) trên cả 3 mesh độc lập Bamboo_Small, Bamboo_Dense, Bamboo_Border phục vụ Three.js InstancedMesh (0 warnings trên qa_buildings_env_audit_pack.py).",
+    "Nâng cấp từ 3 bản đồ lên đủ 4 bản đồ Packed Stylized PBR Atlas 512x512 (Albedo + Tangent-Space Normal + ORM + Emissive) theo chuẩn Age of Empires IV / Manor Lords.",
+    "Bổ sung trụ gỗ lim bọc đai đồng Đông Sơn ánh kim gỉ xanh, giằng tre kép buộc dây mây 3D, 4 chông tre vát nhọn hướng +Z và đèn lồng đồng canh đêm phát sáng Emissive cho lũy tre phòng thủ Bamboo_Border.",
+    "Tái cấu trúc vòm tán lá tre cong 3D nhiều tầng và thân tre xanh/tre ngà uốn cong có đốt nổi vật lý, smooth normals góc gãy <= 38 độ + VEC4 tangents, đạt 1.471/1.500 tris, 3/3 draw calls, 595,8 KB <= 1,0 MB."
+  ]
+}

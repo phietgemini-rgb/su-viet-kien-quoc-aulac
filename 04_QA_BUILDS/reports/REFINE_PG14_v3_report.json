@@ -1,0 +1,61 @@
+{
+  "job_id": "REFINE_PG14_v3",
+  "base_task_id": "PG14",
+  "title": "Nâng cấp Stylized PBR v3.0 — Tháp Nỏ Liên Châu Cao Lỗ (L1-L3)",
+  "worker_id": "pg14_c2e7",
+  "account": "phiet.gemini@gmail.com",
+  "phase": "PHASE_2_STYLIZED_PBR_V3",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1",
+  "qa_verdict": "PASS",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_crossbow_tower_l1_l3.glb",
+      "drive_file_id": "1VNRNZ2GlqkjfJDTt9V0dwV7GFyfZabA8",
+      "size_bytes": 288548,
+      "file_size_kb": 281.79,
+      "sha256": "abaa75365d1bae8e6e0430154a82ad5a3da5714257ca245a7c97a07179734f5c"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG14_tower_v3_qa.jpg",
+      "drive_file_id": "1Z2uBU6jrsBCjVPLJ-VvomzPNf4_5hd_p",
+      "size_bytes": 318375,
+      "sha256": "f5cbd6c47859ae9bc3ad667658ceb32b39b2105838ff26321aeccce0dacc5e9d"
+    }
+  ],
+  "metrics": {
+    "gltf_version": 2,
+    "triangles": 2173,
+    "triangles_budget": [400, 3500],
+    "vertices": 3699,
+    "per_node_triangles": {
+      "Level_1": 481,
+      "Level_2": 498,
+      "Level_3": 684,
+      "turret": 510
+    },
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "file_size_kb": 281.79,
+    "max_file_size_kb": 1536.0,
+    "materials": ["Mat_Aulac_CrossbowTower_PBR"],
+    "nodes": ["bld_crossbow_tower_l1_l3", "Level_1", "Level_2", "Level_3", "turret"],
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y": 0.0,
+    "l3_max_y": 7.42,
+    "nan_inf_count": 0,
+    "creased_smooth_normals_deg": 38.0,
+    "pbr_atlas_px": {
+      "albedo": 512,
+      "normal": 512,
+      "orm": 512
+    }
+  },
+  "upgrade_highlights": [
+    "Nâng cấp toàn diện Tháp Nỏ Liên Châu Cao Lỗ (L1-L3) từ v2 (1.926 tris, Normal/ORM 256px) lên Stylized PBR v3.0 Hero (2.173 tris, full 512x512 Albedo + 512x512 Normal + 512x512 ORM, phong cách Age of Empires IV / Manor Lords).",
+    "Kiến trúc phân cấp rõ nét: Level_1 chòi gỗ lim chân đá tảng có giằng chéo X & nỏ đơn; Level_2 tháp 2 tầng bệ đất nện Cổ Loa + mái ngói đất nung cong hình thuyền & 4 khiên sơn son thếp vàng; Level_3 pháo đài Nỏ Thần vát taluy 4 trụ ốp góc đá, mái chồng diêm ngói cong đầu đao và vòng xoay đồng.",
+    "Nâng cấp chi tiết node con độc lập `turret` (translation [0, 6.0, 0]): máy bắn Nỏ Thần Liên Châu 5 nòng đồng rãnh song song kèm 5 mũi tên đồng 3 cạnh, cánh cung đồng uốn cong kép, dây cung căng, hộp tiếp đạn liên châu và tay quay lên dây 2 bên."
+  ],
+  "finished_at_utc": "2026-12-17T15:53:20Z"
+}

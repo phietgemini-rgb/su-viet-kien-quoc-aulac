@@ -1,0 +1,51 @@
+{
+  "job_id": "REFINE_PG01_v3",
+  "task_id": "PG01",
+  "phase": "phase_2_stylized_pbr_v3",
+  "target_version": "3.0",
+  "schema_version": "3.0.0",
+  "style_contract_version": "2.0.0",
+  "worker_id": "pg06_a4e7",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T15:54:15Z",
+  "selection_reason": "Wave 1 hoan tat 30/30, Wave 2 v2 hoan tat 30/30; trong hang doi v3 cac muc PG09/PG13/PG14/PG20 dang khoa duoi 45 phut, chon tiep muc PG01 chua co REFINE_PG01_v3_report.json.",
+  "deliverables": {
+    "spec_json": {
+      "path": "01_DATA_REFS/specs/aulac_lore_balance_v3.json",
+      "drive_file_id": "1DlvyID_YOyOsFkaHsVmg9LPBRrnj0zQa",
+      "view_url": "https://drive.google.com/file/d/1DlvyID_YOyOsFkaHsVmg9LPBRrnj0zQa/view?usp=drivesdk",
+      "size_bytes": 112217,
+      "size_kb": 109.6,
+      "sha256": "16cb950a211ebba6a34d1149c2d048dc53f19faa0d267ee219313c3b6ea6d5cf"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG01_lore_balance_v3_qa.jpg",
+      "drive_file_id": "1NJd49EU7v1XKPZ78Dnp8ylHAvne3gm82",
+      "view_url": "https://drive.google.com/file/d/1NJd49EU7v1XKPZ78Dnp8ylHAvne3gm82/view?usp=drivesdk",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 551688,
+      "size_kb": 538.8,
+      "sha256": "1c666ce3ed1db4f325023136cbf2b00f2d0b92256179dd8ecc278eb9a533953c"
+    }
+  },
+  "qa_checks": {
+    "verdict": "PASS",
+    "v1_v2_backward_compatibility_100pct": true,
+    "verified_3_tier_entities_count": 33,
+    "all_33_entities_monotonic_l1_l2_l3_pass": true,
+    "full_9x9_l2_combat_ttk_matrix_computed": true,
+    "economic_roi_payback_l1_l3_computed": true,
+    "pbr_v2_v3_asset_manifest_bindings_count": 15,
+    "zero_nan_inf_pass": true,
+    "zero_utf8_replacement_pass": true,
+    "zero_todo_placeholder_pass": true
+  },
+  "v3_upgrade_highlights": [
+    "Nang cap schema_version tu 2.1.0 len 3.0.0, giu nguyen 100% khoa tuong thich nguoc v1.0.0 & v2.1.0.",
+    "Bo sung v3_stylized_pbr_asset_manifest_bindings anh xa truc tiep 15 tai san PBR v2/v3 (PG05..PG28) voi quy uoc node Level_1..Level_3 va pivot tam day.",
+    "Bo sung v3_quantitative_balance_telemetry tinh toan truc tiep ROI/so dot hoan von (payback waves) cho 6 cong trinh kinh te, kiem dinh don dieu 33/33 thuc the L1 < L2 < L3 (bao gom dung luong sat thuong bay chong) va ma tran 9x9 TTK/loi the khac che L2 giua quan Au Lac vs quan Tan-Trieu.",
+    "Ket xuat bang anh QA 4 bieu do 1600x1080 JPEG Q95 (kinh te 6 dot, EHP 3 cap, heatmap khac che 9x9, ROI hoan von)."
+  ]
+}

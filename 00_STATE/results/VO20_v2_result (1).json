@@ -1,0 +1,48 @@
+{
+  "task_id": "VO20",
+  "phase": "phase_2_pbr_v2",
+  "schema_version": "2.0.0",
+  "worker_id": "vo16_8f4a",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "ASSET_UNIT_ENEMY",
+  "title": "Mô hình 3D Chủ tướng địch (Boss Đợt cuối) — Stylized PBR v2.0.0",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "completed_at": "2026-12-17T14:43:00Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_general_boss.glb",
+      "drive_file_id": "15bXbPUlpC6nCE3SCZKge2MBFiF7b9pzV",
+      "view_url": "https://drive.google.com/file/d/15bXbPUlpC6nCE3SCZKge2MBFiF7b9pzV/view?usp=drivesdk",
+      "size_bytes": 146220
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO20_qin_boss_qa.jpg",
+      "drive_file_id": "10UnVb04oj6_RCD0N2dP7YkMbRnTIbpo1",
+      "view_url": "https://drive.google.com/file/d/10UnVb04oj6_RCD0N2dP7YkMbRnTIbpo1/view?usp=drivesdk",
+      "size_bytes": 297082
+    }
+  ],
+  "metrics": {
+    "triangles": 904,
+    "draw_calls": 3,
+    "file_size_kb": 142.79,
+    "height_m": 2.7,
+    "scale_factor": 1.4,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.8053, 0.0, -0.7787],
+    "bounds_max": [0.8053, 2.7, 0.7787],
+    "crease_angle_deg": 36.0,
+    "pbr_textures": {
+      "resolution": "256x256",
+      "materials": [
+        "Mat_Qin_BlackIron_Armor (Albedo + Normal + ORM)",
+        "Mat_Qin_Crimson_Cape_Tunic (Albedo + Normal + ORM)",
+        "Mat_Qin_Guandao_Bronze (Albedo + Normal + ORM)"
+      ]
+    },
+    "zero_nan_inf": true,
+    "qa_audit_strict_pbr": "PASS (2/2 files, 0 WARN, 0 FAIL, GLB PBR v2: 1/1)"
+  },
+  "notes": "Đã nâng cấp VO20 Chủ tướng địch (Boss Đợt cuối) lên chuẩn Stylized PBR Painterly Realism v2.0.0: vóc dáng 1.4x uy nghi (cao 2.70m tính đỉnh đại đao), giáp sắt đen vảy lamellar viền đồng đỏ thẫm, áo choàng đỏ thẫm viền gấm đồng bay lượn phía sau, đại đao Quan Đao lưỡi thép rèn cán gỗ mun bọc đồng. Toàn bộ khối vát cạnh bo mượt (crease <= 36°), nhúng đủ 3 bộ bản đồ PBR Albedo/Normal/ORM 256px, vượt qua kiểm định tự động qa_units_ui_audit_pack.py --strict-pbr 100%."
+}

@@ -1,0 +1,88 @@
+{
+  "job_id": "REFINE_PG28_v3",
+  "task_id": "PG28",
+  "title_vi": "Preset ánh sáng 4 thời khắc Đông Sơn (Stylized PBR Painterly Realism v3.0)",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg28_7c4e",
+  "account": "phiet.gemini@gmail.com",
+  "version": 3,
+  "schema_version": "3.0.0",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "proposed_status": "ready_for_qa",
+  "qa_status": "PASS",
+  "completed_at_utc": "2026-12-17T15:11:30Z",
+  "supersedes_report": {
+    "job_id": "REFINE_PG28_v2",
+    "file_id": "11ergEh6Mi2rYmhF8HAA6aoNL4L6KaHsF",
+    "asset_file_id": "1tSUZ25S6zF0NBrXJMz41B5TQESUW-vIJ"
+  },
+  "deliverables": {
+    "lighting_presets_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_folder": "02_ASSETS_3D/environment",
+      "drive_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "file_id": "19_Wh4ztWzp8--8lAHaTeTSpI9O4KSSci",
+      "view_url": "https://drive.google.com/file/d/19_Wh4ztWzp8--8lAHaTeTSpI9O4KSSci/view?usp=drivesdk",
+      "size_bytes": 39692,
+      "sha256": "38746f35d4ecc370f67189c3d712fc6004c532ddc9e7ba816b9be7cb09bc73a4",
+      "encoding": "UTF-8",
+      "nan_inf_count": 0
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG28_lighting_v3_qa.jpg",
+      "drive_folder": "04_QA_BUILDS/contact_sheets",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "file_id": "1vNUf5gHzDmaLRjg__fNipspIOG0el-Zm",
+      "view_url": "https://drive.google.com/file/d/1vNUf5gHzDmaLRjg__fNipspIOG0el-Zm/view?usp=drivesdk",
+      "dimensions_px": [1600, 1200],
+      "jpeg_quality": 95,
+      "size_bytes": 627531,
+      "sha256": "5be293daef14dbbd4b5f377b0dc6d90eaee2c4cdcb4379f330c3eaeb802bfd6b",
+      "visual_inspection": "PASS — 4 Stylized PBR scenes + 6 Cook-Torrance GGX spheres + ACES Filmic luminance audit + Co Loa 3-ring polar path + Palette Contract v2.0 & Siege Modulators verified with zero text overlap."
+    }
+  },
+  "v3_upgrade_highlights": [
+    "100% backward-compatible with v1 & v2 keys across dawn_build, noon_sun, dusk_alert, night_siege.",
+    "Added WebGL2/WebGPU readiness baseline (ACESFilmic_Narkowicz_2015, MSAA 4x, HalfFloatType PMREM, <=12 active PointLights/frame).",
+    "Added per-preset Volumetric God-Rays (volumetric_god_rays) and Dynamic Cloud Shadow Gobo projection (cloud_shadow_gobo) + extended transition_config interpolated_channels.",
+    "Added Co Loa 3-Ring Zonal Lighting Overrides (coloa_zonal_overrides) covering Nội Thành (0-42m), Trung Thành (42-82m), Ngoại Thành (82-114m), and Hào Hoàng Giang (114-169.7m).",
+    "Added 60fps RTS Instanced Point-Light Pooling & Dual-Sine Organic Flicker Budget (light_pooling_budget).",
+    "Added 4 Siege Combat & Weather Event Modulators (no_than_golden_volley, dong_son_bronze_drum_pulse, qin_fire_arrow_barrage, hong_ha_monsoon_mist).",
+    "Added per-preset PMREM IBL Calibration (pmrem_ibl_calibration) and mathematically verified ACES Filmic Luminance & Contrast Audit (aces_luminance_audit: Aulac vs Qin ΔE = 67.33–79.00, all 4 presets PASS RTS readability gate)."
+  ],
+  "aces_luminance_audit_summary": {
+    "dawn_build": {
+      "rammedEarthAcesLum": 0.4715,
+      "aulacLacquerAcesLum": 0.1921,
+      "dongSonBronzeAcesLum": 0.4817,
+      "qinIronAcesLum": 0.0202,
+      "aulacVsQinAcesDeltaE": 79.0,
+      "passesRtsReadabilityGate": true
+    },
+    "noon_sun": {
+      "rammedEarthAcesLum": 0.6372,
+      "aulacLacquerAcesLum": 0.2536,
+      "dongSonBronzeAcesLum": 0.5983,
+      "qinIronAcesLum": 0.0374,
+      "aulacVsQinAcesDeltaE": 73.31,
+      "passesRtsReadabilityGate": true
+    },
+    "dusk_alert": {
+      "rammedEarthAcesLum": 0.2198,
+      "aulacLacquerAcesLum": 0.1465,
+      "dongSonBronzeAcesLum": 0.2655,
+      "qinIronAcesLum": 0.0085,
+      "aulacVsQinAcesDeltaE": 78.82,
+      "passesRtsReadabilityGate": true
+    },
+    "night_siege": {
+      "rammedEarthAcesLum": 0.1871,
+      "aulacLacquerAcesLum": 0.0862,
+      "dongSonBronzeAcesLum": 0.2119,
+      "qinIronAcesLum": 0.0059,
+      "aulacVsQinAcesDeltaE": 67.33,
+      "passesRtsReadabilityGate": true
+    }
+  }
+}

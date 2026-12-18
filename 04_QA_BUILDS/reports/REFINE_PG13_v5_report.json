@@ -1,0 +1,61 @@
+{
+  "job_id": "REFINE_PG13_v5",
+  "task_id": "PG13",
+  "title": "Mô hình 3D Cổng thành & cầu rút (L1-L3)",
+  "lane": "ASSET_BUILDING",
+  "phase": "PHASE_2_STYLIZED_PBR_V5",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v5.0 — Age of Empires IV / Manor Lords)",
+  "worker_id": "pg24_d40f",
+  "account": "phiet.gemini@gmail.com",
+  "status": "passed",
+  "started_at_utc": "2026-12-17T17:52:10Z",
+  "finished_at_utc": "2026-12-17T17:53:35Z",
+  "outputs": {
+    "glb": {
+      "path": "02_ASSETS_3D/buildings/bld_gatehouse_l1_l3.glb",
+      "drive_file_id": "1osywSeOEAAKImmHoFLRkhmppZd_I9svY",
+      "size_bytes": 698332,
+      "size_kb": 681.96,
+      "sha256": "fd16ce45101b9cd4466fd145920c6bbb66f1cc63e2e58ca913e1178a08fdff65"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG13_gate_qa_v5.jpg",
+      "drive_file_id": "1V7Wo38OwTab9B3lEdcAfGGH2vAAgJ3nf",
+      "resolution": "1600x1080",
+      "format": "JPEG_Q95",
+      "size_bytes": 566887,
+      "sha256": "6db921539d559ce49a02bcc0a66948e8bd1ff2cbd45c2425d27883c05e2c8bf2"
+    }
+  },
+  "qa_metrics": {
+    "triangles_total": 2755,
+    "triangle_budget": "400..3500",
+    "vertices_total": 4598,
+    "draw_calls": 3,
+    "draw_call_budget": 4,
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "per_node": {
+      "Level_1": {"tris": 566, "verts": 980, "dimensions_m": [9.55, 7.56, 7.241], "min_y": 0.0},
+      "Level_2": {"tris": 1008, "verts": 1657, "dimensions_m": [10.15, 11.215, 8.009], "min_y": 0.0},
+      "Level_3": {"tris": 1181, "verts": 1961, "dimensions_m": [11.054, 13.4, 8.777], "min_y": 0.0}
+    },
+    "pivot_local_per_node": [0.0, 0.0, 0.0],
+    "crease_angle_deg": 38.0,
+    "tangents": "VEC4_MIKK_STYLE",
+    "nan_inf_count": 0,
+    "pbr_atlas_512px": {
+      "albedo_bytes": 95496,
+      "normal_bytes": 298341,
+      "orm_bytes": 53097,
+      "emissive_bytes": 9908
+    },
+    "all_checks_passed": true
+  },
+  "upgrades_over_v4": {
+    "baseline_report_id": "1DiGfooGT6ML0ZJnr_opheHduXNjspYRJ",
+    "baseline_glb_id": "1JLSnK8xGQvH1SWyy6KfabCD9ucIEeflE",
+    "geometric_density_upgrade": "1629 -> 2755 tris (+69.1% detail within 400..3500 budget) while keeping 3 total draw calls across all 3 levels (1 DC per level vs 3 DC/level in v4)",
+    "cultural_and_architectural_additions": "Added twin Dong Son bronze war drums flanking the gatehouse plinth on Level_2 & Level_3, plus twin golden Chim Lac ridge-end finials on Level_3 double-eave terracotta roof",
+    "pbr_and_shading": "Smooth normals + 38 deg creased bevels + VEC4 tangents with lossless 512x512 Tangent-Space Normal Map, 128-color packed ORM Atlas (53.1 KB), Albedo & Emissive (682.0 KB total <= 1.5 MB)"
+  }
+}

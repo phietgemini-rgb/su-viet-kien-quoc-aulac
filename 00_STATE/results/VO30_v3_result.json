@@ -1,0 +1,47 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO30",
+  "title": "Bộ kiểm định tự động 30 asset & module nhóm VO (Masterwork & Tactical PBR v3.0.0)",
+  "lane": "UI_CODE_PACKAGING",
+  "phase": "phase_3_masterwork_pbr_v3",
+  "worker_id": "vo30loop_v3_4f8a",
+  "schedule_name": "AULAC_VO30",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "finished_at_utc": "2026-12-17T15:31:35Z",
+  "deliverables": [
+    {
+      "path": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+      "drive_file_id": "1NrZd497oZjWLG74OXcchhcDqivf4g1Rm",
+      "folder_id": "1v_AIDtexnY-Vej-ryKzjgV15-RIr5oZP",
+      "view_url": "https://drive.google.com/file/d/1NrZd497oZjWLG74OXcchhcDqivf4g1Rm/view?usp=drivesdk",
+      "bytes": 86821,
+      "lines": 2061,
+      "sha256": "2e8feeda56372e1e1f661e69b249ec62a4fd9ae454cce12daef33a4fe4621dad"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO30_qa_audit_pack_v3_qa.jpg",
+      "drive_file_id": "10EnZA7b_qmJZnx5smNRG61NLGLHvgH-L",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/10EnZA7b_qmJZnx5smNRG61NLGLHvgH-L/view?usp=drivesdk",
+      "bytes": 401434,
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "sha256": "e47b03d266064d16cac19a3877f00768f8fa682fbc0b320551a824eef2be8a33"
+    }
+  ],
+  "qa_metrics": {
+    "py_compile_ok": true,
+    "utf8_clean_zero_ufffd": true,
+    "external_dependencies": 0,
+    "self_test_passed": "18/18 (12 ca v2.0.0 + 6 ca v3.0.0: Masterwork PBR v3 --strict-v3 PASS, v2-only 64px rejected by --strict-v3, TANGENT handedness w=0.5 FAIL, emissiveFactor >1.0 FAIL, tactical extras socket_anchors VO10 PASS, 00_STATE Phase 1+2+3 Zero-Overlap tracker)",
+    "live_strict_v3_audit": "EXIT 0 | Tasks: 4 (VO01, VO02, VO10, VO30) | PASS: 4 | WARN: 0 | FAIL: 0 | GLB PBR v2: 3/3 | v3: 3/3",
+    "covered_tasks": "VO01..VO30 (30/30 tasks + 00_STATE Phase 1, Phase 2 & Phase 3 Zero-Overlap results/locks)",
+    "qa_contact_sheet_visually_inspected": true
+  },
+  "notes": "Hoàn tất nâng cấp Pha 3 (v3.0.0 Masterwork & Tactical PBR Audit Pack) cho VO30 (qa_units_ui_audit_pack.py) sau khi xác nhận 30/30 Pha 1 và 30/30 Pha 2 nhóm VO đã hoàn thiện: bổ sung cờ --strict-v3 (tương thích ngược 100% --strict-pbr), kiểm định chuẩn trực TANGENT VEC4 (chặn vector 0 & sai handedness w), phân tầng texture PBR HD (>= 224px..512px), nhận diện điểm neo socket liên-module (Socket_*/Anchor_* và glTF tactical extras), kiểm định kênh emissiveFactor [0..1], mở rộng theo dõi 00_STATE Pha 1-2-3, nâng bộ tự kiểm thử từ 12/12 lên 18/18 ca và kiểm định thực tế đạt 3/3 GLB v3 (VO01, VO02, VO10) + VO30 với 0 WARN, 0 FAIL."
+}

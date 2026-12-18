@@ -1,0 +1,64 @@
+{
+  "task_id": "VO17",
+  "phase": "phase3_masterwork_pbr_v3",
+  "title": "Mô hình 3D Xe công thành đục cổng (Masterwork Stylized PBR v3.0.0)",
+  "lane": "ASSET_UNIT_ENEMY",
+  "worker_id": "vo17_c4e9",
+  "schedule": "AULAC_VO17",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "contract_version": "3.0.0",
+  "completed_at": "2026-12-17T22:57:50+07:00",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_ram.glb",
+      "file_id": "17460HW7DgAXCcVUgLZuh70ytrP6JVXPi",
+      "view_url": "https://drive.google.com/file/d/17460HW7DgAXCcVUgLZuh70ytrP6JVXPi/view?usp=drivesdk",
+      "size_bytes": 156908,
+      "sha256": "c8a023681a983c80e6469823128e633735a9a7c1aaca6a35fee220fc12f67c71"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO17_qin_ram_qa.jpg",
+      "file_id": "1RqVbewUdFpJQxdbpdP-L3l44cjbDIe4e",
+      "view_url": "https://drive.google.com/file/d/1RqVbewUdFpJQxdbpdP-L3l44cjbDIe4e/view?usp=drivesdk",
+      "size_bytes": 302999
+    }
+  ],
+  "qa_audit": {
+    "script": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py --strict-pbr --strict-v3",
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "gltf_version": 2,
+    "triangles": 1188,
+    "vertices": 1784,
+    "draw_calls": 3,
+    "size_kb": 153.23,
+    "nan_inf_count": 0,
+    "zero_normal_count": 0,
+    "has_tangents": true,
+    "zero_tangent_count": 0,
+    "invalid_tangent_w_count": 0,
+    "pivot_min_y": 0.0,
+    "bounds_min_m": [-1.0296, 0.0, -1.325],
+    "bounds_max_m": [1.0296, 2.19, 1.85],
+    "crease_angle_deg": 36.0,
+    "embedded_textures": 9,
+    "texture_tier": "v3_hd",
+    "min_texture_px": 256,
+    "max_texture_px": 256,
+    "pbr_full_triplet_materials": "3/3",
+    "emissive_materials": 1,
+    "socket_nodes": [
+      "Socket_Ram_Impact",
+      "Socket_Roof_Top",
+      "Socket_Ground_Wheels",
+      "Socket_Unit_HUD"
+    ],
+    "has_tactical_extras": true,
+    "pbr_v2_ready": true,
+    "pbr_v3_ready": true
+  },
+  "notes": "Nâng cấp VO17 Xe công thành đục cổng lên chuẩn Masterwork Stylized PBR v3.0.0: khung gỗ lim vát cạnh (#54361E/#7D522D), mái che chống tên chữ A bọc giáp sắt đinh tán (#2C303A) viền đỏ thẫm (#5C2A35) & 2 lò đuốc lửa chiến emissive ở góc mái trước, 4 bánh gỗ bọc vành sắt tiếp đất chuẩn min_y=0.0, thanh gỗ công thành treo 4 dây xích với đầu bọc sắt đúc vát cạnh (#8E95A3). Đủ 9 bản đồ PBR HD 256x256 (3/3 bộ Albedo+Normal+ORM), TANGENT VEC4 chuẩn Lengyel/MikkTSpace, 4 Socket nodes + gltf.extras chiến thuật. Đạt PASS 100% --strict-pbr --strict-v3 (0 lỗi, 0 cảnh báo) kèm ảnh QA 6 góc 1600x1020 JPEG Q95."
+}

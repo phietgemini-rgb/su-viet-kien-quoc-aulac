@@ -1,0 +1,86 @@
+{
+  "job_id": "REFINE_PG23_v7",
+  "task_id": "PG23",
+  "asset_name": "Mô hình 3D Đá ghềnh & kè bờ sông Hoàng Giang",
+  "category": "environment",
+  "version": "7.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg23_4e7b",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG23",
+  "status": "PASSED",
+  "completed_at_utc": "2026-12-17T19:41:36Z",
+  "previous_version": {
+    "version": "6.0",
+    "report_file_id": "1vItan_1rgcemFUZlPLqyxx6vHLu98-pv",
+    "glb_file_id": "1AyYr3gY3ePnaONz3y7kFIjd25LsQ0ftn",
+    "file_size_bytes": 610016,
+    "triangles": 1128,
+    "vertices": 3384,
+    "normal_max_dev": 0.006087
+  },
+  "outputs": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs_v7.glb",
+      "folder": "02_ASSETS_3D/environment",
+      "file_id": "1_A8ITqhDkbJ71F0U87IjdjDJOJqxXX-o",
+      "view_url": "https://drive.google.com/file/d/1_A8ITqhDkbJ71F0U87IjdjDJOJqxXX-o/view?usp=drivesdk",
+      "file_size_bytes": 637444,
+      "file_size_kb": 622.5,
+      "sha256": "f91dc2015d095835680ec21549d3841d61f576d3e296af1cdf47460d0aaea447"
+    },
+    "contact_sheet": {
+      "filename": "PG23_rocks_v7_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "file_id": "1S-_okLEaO47ZsILC861TyfIURItops2u",
+      "view_url": "https://drive.google.com/file/d/1S-_okLEaO47ZsILC861TyfIURItops2u/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "file_size_bytes": 859988,
+      "sha256": "1cef67beb53cbd2e4dcba23371496a9639e96a1ba231be82106d6ed6c3036065"
+    }
+  },
+  "upgrades_v6_to_v7": [
+    "Repaired inverted CW face winding on 50/50 connected components (11/11 Rocks, 1/1 Rammed Earth, 38/38 Embankment) via signed-volume orientation audit so doubleSided=false renders 100% watertight outward-facing CCW in WebGL/Three.js/Unreal/Unity.",
+    "Welded unshared flat-soup vertices (3,384 verts in v6) into shared indexed geometry with <= 38.0 deg creased smooth normals, reducing vertex count by -697 verts (-20.6%) down to 2,687 verts even after adding +296 triangles of new hero detail.",
+    "Computed and packed explicit Gram-Schmidt orthogonalized VEC4 TANGENT attributes on all 3/3 primitives with 100% UINT16 (5123) indices.",
+    "Added hero Hoang Giang shoreline & embankment storytelling details within the 1,500-tri budget (1,424 tris total): 6 sculpted foreground river-cobble boulders, 2 stepped mossy river-landing limestone slabs, 6 diagonal ironwood timber buttress braces, and a Dong Son bronze octagonal mooring cap + cross-pins + twin collar rings snapped onto the hero bollard.",
+    "Unit-renormalized the lossless 512x512 PNG Tangent-Space Normal Map, tightening max unit-length deviation 1.57x from 0.006087 down to 0.003868 while keeping 1 unified material, 3 textures, 3/3 draw calls, and compact 622.50 KB GLB size (<= 1,024 KB)."
+  ],
+  "geometry_and_pbr_metrics": {
+    "total_triangles": 1424,
+    "triangle_budget": "150-1500",
+    "total_vertices": 2687,
+    "draw_calls": 3,
+    "max_draw_calls_budget": 3,
+    "materials": 1,
+    "textures_count": 3,
+    "atlas_resolution": "512x512",
+    "normal_encoding": "PNG lossless (unit-renormalized)",
+    "normal_max_dev": 0.003868,
+    "index_component_type": "UINT16 (5123) — 3/3 primitives",
+    "tangent_attribute": "VEC4 — 3/3 primitives",
+    "crease_angle_deg": 38.0,
+    "double_sided": false,
+    "nan_or_inf_count": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-3.199, 0.0, -1.851],
+    "bbox_max": [3.199, 3.1218, 2.0322],
+    "nodes_preserved": [
+      {"name": "Rocks_Cliffs_And_Riprap", "triangles": 576, "vertices": 1057},
+      {"name": "Riverbank_Rammed_Earth", "triangles": 96, "vertices": 101},
+      {"name": "Embankment_Ironwood_Bamboo", "triangles": 752, "vertices": 1529}
+    ]
+  },
+  "qa_checks": {
+    "gltf_2_0_binary_valid": true,
+    "outward_ccw_winding_verified": true,
+    "pivot_bottom_center_grounded": true,
+    "budget_poly_pass": true,
+    "budget_filesize_pass": true,
+    "budget_drawcalls_pass": true,
+    "visual_inspection_6_panels_pass": true
+  },
+  "lock_file_id": "1cnQvkMTmecbKV4RYSNs24tqcL41o97c-"
+}

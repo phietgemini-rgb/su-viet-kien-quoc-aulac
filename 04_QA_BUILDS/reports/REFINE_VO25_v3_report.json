@@ -1,0 +1,45 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "refine_task_id": "REFINE_VO25_v3",
+  "base_task_id": "VO25",
+  "phase": "phase3_masterwork_v3",
+  "worker_id": "vo25_7c4a",
+  "schedule_name": "AULAC_VO25",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at_utc": "2026-12-17T15:46:40Z",
+  "primary_deliverable": {
+    "path": "03_SOURCE_CODE/packaging/ui_steam_packaging_spec.md",
+    "drive_file_id": "1MxHBAgcwx5FucN81fHzVW2vPoVLSc5Z3",
+    "mime_type": "text/markdown",
+    "bytes": 66000,
+    "lines": 1700,
+    "headings": 19,
+    "sha256": "aa5667dd26c4e075efdadc38c299bba5f535cb70ccd88e0e140f1522e3521995"
+  },
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/VO25_steam_packaging_qa_v3.jpg",
+    "drive_file_id": "1SvEKIKpRGbZP--EkfOMR_Rxo_oYq6dF9",
+    "format": "JPEG Q95",
+    "resolution": "1600x1080",
+    "bytes": 745227,
+    "sha256": "3f42412a52606fa9fae23dfa585e6188dc07ca4bb7527c26d835c6202f4b8194"
+  },
+  "upgrades_v3": [
+    "Nâng cấp Electron 33 LTS (v33.3.1) + steamworks.js v0.3.1 với cấu hình GPU WebGL 2.0 Masterwork PBR v3 (ANGLE D3D11/Vulkan/Metal, shader disk cache 256 MB, tự hạ tầng ultra_v3 -> high_v2 -> steam_deck_balanced khi webglcontextlost).",
+    "Bổ sung Strict Content-Security-Policy (CSP) chặn kết nối ngoài trái phép nhưng hỗ trợ data: SVG (VO23/VO24) và blob: WebGL/Audio (VO26).",
+    "Nâng cấp Steam Cloud Save v3.0.0 nguyên tử (ghi .staging -> đổi tên nguyên tử, sao lưu song song .bak.json, kiểm tra SHA-256, tự di trú dữ liệu từ v2.0.0 -> v3.0.0).",
+    "Bổ sung Steam Rich Presence song ngữ VI/EN (rich_presence_loc.vdf), macOS Universal Depot (depot_build_macos.vdf), Steam Input Haptics đồng bộ 16 ô Radial Menu (VO23).",
+    "Nâng cấp bộ kiểm định phát hành verify_release_bundle.js v3.0.0 xác thực magic header glTF v2, ngân sách dung lượng từng thư mục .glb, chặn rò rỉ steam_appid.txt và xuất release_manifest_v3.json.",
+    "Chuẩn hóa 15 Thành tựu Steam Sử Việt (ACH_AULAC_01..ACH_AULAC_15) song ngữ VI/EN gắn trực tiếp Steam Stats và liên kết liên-module PG01..PG29, VO01..VO29."
+  ],
+  "qa_verification": {
+    "utf8_clean": true,
+    "zero_replacement_chars": true,
+    "zero_todo_or_truncation": true,
+    "js_blocks_node_check": "PASS (4/4 blocks)",
+    "json_blocks_valid": "PASS (3/3 blocks)",
+    "vo30_strict_v3_audit": "EXIT 0 | Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0",
+    "visual_qa_inspected": true
+  }
+}

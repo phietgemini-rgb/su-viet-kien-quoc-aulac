@@ -1,0 +1,75 @@
+{
+  "task_id": "REFINE_VO06_v3",
+  "base_task_id": "VO06",
+  "title": "Nâng cấp Masterwork PBR v3.0.0 — Mô hình 3D Voi chiến Âu Lạc",
+  "phase": "phase_3_master_polish_v3",
+  "version": 3,
+  "style_contract_version": "2.0.0",
+  "polish_version": "3.0.0",
+  "render_style": "Stylized PBR Painterly Realism",
+  "owner_account": "phiet.veo01@gmail.com",
+  "worker_id": "vo06_v3_9e2d",
+  "lock_file": "REFINE_VO06_v3.lock.json",
+  "lock_file_id": "1BeKbVaigSNvjAOKIh6XjZrQTVP5mEThn",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T15:39:00Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_war_elephant.glb",
+      "file_name": "unit_aulac_war_elephant.glb",
+      "drive_file_id": "11DpqYm1OZNLxrmZm6w2IpXcLgGbA0Tot",
+      "web_view_link": "https://drive.google.com/file/d/11DpqYm1OZNLxrmZm6w2IpXcLgGbA0Tot/view?usp=drivesdk",
+      "size_bytes": 514500,
+      "size_kb": 502.44,
+      "sha256": "54ad72ea6ae17b19110cc492f4669ebadc08fe718380b4307b0af023cfdb9021",
+      "triangles": 1186,
+      "vertices": 2249,
+      "draw_calls": 3,
+      "embedded_pbr_maps": 9,
+      "pbr_map_resolution_px": 256,
+      "has_tangents_vec4": true,
+      "socket_anchors_count": 7,
+      "emissive_materials_count": 1,
+      "bounds_m": {
+        "width": 2.08,
+        "height": 4.3,
+        "depth": 4.55
+      },
+      "pivot": [0.0, 0.0, 0.0]
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO06_elephant_qa.jpg",
+      "file_name": "VO06_elephant_qa.jpg",
+      "drive_file_id": "1lJ59sdFTMeWZGXGitpjP40dLtNyyHQrk",
+      "web_view_link": "https://drive.google.com/file/d/1lJ59sdFTMeWZGXGitpjP40dLtNyyHQrk/view?usp=drivesdk",
+      "size_bytes": 513699,
+      "size_kb": 501.66,
+      "resolution": "1600x1100",
+      "format": "JPEG Q95",
+      "sha256": "41ffa8c034be413687f8e6d1c8d95d77adcaabbda045af4dd3661a93023c3950",
+      "mandatory_visual_attachment_per_upgrade": true
+    }
+  ],
+  "socket_nodes": [
+    "Socket_Ground_Aura",
+    "Socket_Mahout_Seat",
+    "Socket_Howdah_Center",
+    "Socket_Howdah_Banner_L",
+    "Socket_Howdah_Banner_R",
+    "Socket_Tusk_Charge_L",
+    "Socket_Tusk_Charge_R"
+  ],
+  "polish_v3_highlights": [
+    "Nâng độ phân giải toàn bộ 9 bản đồ PBR nhúng (Albedo/Normal/MetallicRoughness cho 3 vật liệu) từ 192px lên 256px HD kèm tăng cường độ vi nổi Normal (2.9..3.5) trong khi giữ dung lượng 502.44 KB <= 0.6 MB.",
+    "Khắc phục khe hở tiếp giáp đùi-thân từ bản v2 bằng cách nâng và loe vòng đỉnh 4 chân lên y=1.84m lồng khít vào khối vai và hông voi, đảm bảo hình khối liền mạch từ cả 6 góc nhìn.",
+    "Bổ sung 7 điểm neo chiến thuật Socket_* (Socket_Ground_Aura, Socket_Mahout_Seat, Socket_Howdah_Center, Socket_Howdah_Banner_L/R, Socket_Tusk_Charge_L/R), siêu dữ liệu glTF extras v3.0.0 và kênh emissiveFactor [0.06, 0.045, 0.015] ánh kim ấm cho giáp trán đồng Đông Sơn.",
+    "Bảo toàn thuộc tính TANGENT VEC4 trực chuẩn (w in {-1, +1}), 1186 tris (<= 1200), 3 draw calls, pivot tâm đáy chính xác (0.0, 0.0, 0.0) và 0 NaN/Inf."
+  ],
+  "qa_verification": {
+    "vo30_qa_audit_pack_v3_strict_pbr_and_v3": "PASS 2/2 (0 WARN, 0 FAIL, 0 MISSING, GLB PBR v2: 1/1, v3: 1/1)",
+    "pivot_bottom_center_exact": true,
+    "nan_or_inf_count": 0,
+    "within_poly_and_size_budget": true,
+    "visual_qa_verified": true
+  }
+}

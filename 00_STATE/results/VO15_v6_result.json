@@ -1,0 +1,65 @@
+{
+  "schema_version": "6.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO15",
+  "lock_id": "REFINE_VO15_v6",
+  "lock_file_id": "18GYlm9oPraAQTB0WSQVMl8b54DDuTxKh",
+  "phase": "phase_6_release_candidate",
+  "version": 6,
+  "release_candidate": "rc-steam-1.0",
+  "target_profile": "SteamDeck_60FPS",
+  "proposed_status": "ready_for_qa",
+  "worker_id": "vo28_a7e2",
+  "schedule_name": "AULAC_VO28",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at_utc": "2026-12-17T19:13:30Z",
+  "asset_title": "Mô hình 3D Cung/nỏ thủ quân địch — Release Candidate v6.0.0",
+  "style_contract_version": "2.0.0",
+  "audit_pack_version": "6.0.0",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_archer.glb",
+      "drive_file_id": "1n2FLHbsJVoynhkV186Aq2B7SGqbuGZL4",
+      "view_url": "https://drive.google.com/file/d/1n2FLHbsJVoynhkV186Aq2B7SGqbuGZL4/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 577884,
+      "size_kb": 564.34,
+      "sha256": "ea9e59c0d22955f4c134797cc8b4ad88c4ce015c987b1c4582d1a6c96cd67b64"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO15_qin_archer_qa.jpg",
+      "drive_file_id": "1two-OFdMyJafiXG5xidsG4oFPzdD7hlf",
+      "view_url": "https://drive.google.com/file/d/1two-OFdMyJafiXG5xidsG4oFPzdD7hlf/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "size_bytes": 436372,
+      "sha256": "010bac4438d88ba9c34b04098e219d4e4a5a5529de8a29d2a03561dc858f3fae"
+    }
+  ],
+  "metrics": {
+    "triangles": 858,
+    "vertices_indexed": 1458,
+    "draw_calls": 3,
+    "glb_size_kb": 564.34,
+    "crease_angle_deg": 35.0,
+    "has_tangent_vec4": true,
+    "embedded_pbr_maps": 10,
+    "socket_count": 10,
+    "dual_gltf_asset_extras": true,
+    "steam_deck_60fps_ready": true,
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v6.0.0",
+    "auditor_drive_file_id": "1QVbSTGcV1Agd3MOxcCwjWrPiN-NnCuMW",
+    "command": "--tasks VO15 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all --no-write",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1"
+  },
+  "v6_release_candidate_upgrades": [
+    "Bổ sung metadata kép chuẩn Release Candidate v6.0.0 tại cả gltf.extras và gltf.asset.extras (schema_version 6.0.0, phase_6_release_candidate, rc-steam-1.0, SteamDeck_60FPS, steam_deck_60fps_ready: true).",
+    "Giữ nguyên 100% dữ liệu nhị phân hình học chỉ mục hóa (858 tris, 1.458 đỉnh, 3 draw calls), 10 bản đồ PBR HD (4x 512x512 + 6x 256x256 PNG) và 10 điểm neo Socket_* trong dung lượng 564,34 KB (<= 600 KB).",
+    "Đạt PASS 100% với VO30 v6.0.0 cùng toàn bộ cờ chặt nhất (--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all): PASS 2/2, 0 WARN, 0 FAIL."
+  ]
+}

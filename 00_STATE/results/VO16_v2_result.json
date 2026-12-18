@@ -1,0 +1,72 @@
+{
+  "task_id": "REFINE_VO16_v2",
+  "base_task_id": "VO16",
+  "title": "Nâng cấp Pha 2 Stylized PBR v2.0.0 — Mô hình 3D Kỵ binh giáp sắt quân địch",
+  "lane": "ASSET_UNIT_ENEMY",
+  "worker_id": "vo16_v2_8b3d",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO14",
+  "proposed_status": "ready_for_qa",
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "completed_at_utc": "2026-12-17T14:25:20Z",
+  "lock_file_id": "1vbyKBTj_1mPCBSDWDPq7c4il5XOFEGCN",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_cavalry.glb",
+      "file_name": "enemy_qin_cavalry.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "1LWcTvLIlhAnaxMw8CoT17caQpQSC5o1v",
+      "view_url": "https://drive.google.com/file/d/1LWcTvLIlhAnaxMw8CoT17caQpQSC5o1v/view?usp=drivesdk",
+      "bytes": 369696,
+      "size_kb": 361.03,
+      "sha256": "af96b1866a8fbba037e368e0ce701dbb951f72451d3b3c3f0b3358888d0f78fa"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO16_qin_cav_qa.jpg",
+      "file_name": "VO16_qin_cav_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "1Riycs2zK2Lk4ixjQaEBBvgdnKm-PiIcR",
+      "view_url": "https://drive.google.com/file/d/1Riycs2zK2Lk4ixjQaEBBvgdnKm-PiIcR/view?usp=drivesdk",
+      "bytes": 418630,
+      "size_kb": 408.82,
+      "sha256": "9734a2e8cbac6ae476718d545d2d2e1d999ae2dd096a3378225752ac3d1abfbb"
+    }
+  ],
+  "qa_metrics": {
+    "gltf_magic_valid": true,
+    "gltf_version": 2,
+    "coordinate_system": "+Y_up_+Z_forward_1unit_1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-0.38932, 0.0, -1.48469],
+    "bounds_max": [0.38932, 2.30613, 1.48469],
+    "triangles": 1184,
+    "vertices": 3552,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "smooth_crease_angle_deg": 38,
+    "pbr_materials": [
+      "Mat_PBR_Qin_Warhorse_Hide_Barding",
+      "Mat_PBR_Qin_Lamellar_Iron_Armor",
+      "Mat_PBR_Qin_JiHalberd_Steel_Wood"
+    ],
+    "embedded_pbr_textures_count": 9,
+    "texture_spec": "Albedo 256x256 JPEG Q92 + Normal 192x192 PNG + ORM 192x192 PNG per material",
+    "scene_nodes": [
+      "enemy_qin_cavalry",
+      "Mount_Qin_Warhorse",
+      "Rider_Qin_IronArmor",
+      "Weapon_Qin_JiHalberd"
+    ],
+    "qa_contact_sheet": {
+      "format": "JPEG",
+      "quality": 95,
+      "resolution": "1600x1080",
+      "views": 6,
+      "ssaa": "2x",
+      "inline_chat_attached": true
+    },
+    "vo30_strict_pbr_audit": "PASS"
+  },
+  "notes": "Nâng cấp hoàn chỉnh VO16 (enemy_qin_cavalry.glb) lên chuẩn Stylized PBR Painterly Realism v2.0.0: chiến mã cơ bắp đang sải bước xung phong (trotting charge stride) với giáp trán thép ôm sát sống mũi, giáp ức lamellar sắt đen và thảm yên đỏ viền đồng; kỵ sĩ mặc giáp vảy sắt đen (#2C303A) bo mượt góc nếp <= 38°, áo choàng đỏ tung bay (#5C2A35), mũ sắt che gáy và búi tóc Tần; tay phải kẹp trường kích chữ thập nhà Tần (lưỡi mâu + móc qua chúc dọc + tua hồng mao đỏ). Nhúng 9 bản đồ PBR (Albedo 256 JPG + Normal/ORM 192 PNG cho 3 vật liệu), đạt 1184 tris, 3 draw calls, 361.03 KB, pivot tâm đáy chính xác tuyệt đối (0.0, 0.0, 0.0), 0 NaN/Inf, vượt qua 100% kiểm định VO30 --strict-pbr."
+}

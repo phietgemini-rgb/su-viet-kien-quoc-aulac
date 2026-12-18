@@ -1,0 +1,76 @@
+{
+  "job_id": "REFINE_PG24_v10",
+  "task_id": "PG24",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_name": "Chạy tự động AULAC PG24",
+  "worker_id": "pg24_9b2a",
+  "account": "phiet.gemini@gmail.com",
+  "target_version": "v10.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE IV / Manor Lords)",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-17T22:40:45Z",
+  "deliverables": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_wooden_boats_civil.glb",
+      "drive_file_id": "1VdGOkRFX3ueMdb9STIKWuj4FpWrlfM6R",
+      "view_url": "https://drive.google.com/file/d/1VdGOkRFX3ueMdb9STIKWuj4FpWrlfM6R/view?usp=drivesdk",
+      "size_bytes": 1001920,
+      "size_kb": 978.44,
+      "sha256": "f3d186905b4adf714391605104bdca7c8b70550aa74fbc0379f7b7217eee752d"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG24_boats_qa_v10.jpg",
+      "drive_file_id": "16INm-tZS37AA58fhSHYDWki3PVW7-L8f",
+      "view_url": "https://drive.google.com/file/d/16INm-tZS37AA58fhSHYDWki3PVW7-L8f/view?usp=drivesdk",
+      "size_bytes": 513211,
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "sha256": "8c1840b9f5b734a0b86eb3b1ab012326a3269689040b6ecce0ea4a5fd71a5221"
+    }
+  },
+  "geometry_metrics": {
+    "nodes": [
+      "Env_Wooden_Boats_Civil_Root",
+      "Boat_Sampan_Fishing",
+      "Raft_Bamboo_Grain",
+      "Boat_Cargo_Skiff"
+    ],
+    "triangles_total": 1500,
+    "triangles_budget": "400..1500",
+    "triangles_breakdown": {
+      "Boat_Sampan_Fishing": 508,
+      "Raft_Bamboo_Grain": 614,
+      "Boat_Cargo_Skiff": 378
+    },
+    "vertices_total": 2256,
+    "draw_calls": 3,
+    "draw_calls_budget": 3,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "min_y_per_node": {
+      "Boat_Sampan_Fishing": 0.0,
+      "Raft_Bamboo_Grain": 0.0,
+      "Boat_Cargo_Skiff": 0.0
+    },
+    "crease_angle_deg": 38.0,
+    "tangents": "VEC4",
+    "unit_normals_verified": true,
+    "nan_inf_count": 0,
+    "degenerate_tris": 0,
+    "oob_indices": 0
+  },
+  "pbr_atlas_metrics": {
+    "resolution": "512x512",
+    "format": "4/4 24-bit TrueColor Lossless PNG (zero palette quantization)",
+    "maps_bytes": {
+      "albedo": 298198,
+      "normal": 361358,
+      "orm": 211323,
+      "emissive": 9283
+    }
+  },
+  "v10_upgrades": [
+    "Upgraded Dong Son bronze bow mooring bollard on Boat_Cargo_Skiff from 3-sided to 4-sided profile (+2 tris vs v9 -> 1,500/1,500 tris exact budget, 2,256 verts, 3/3 draw calls).",
+    "Retained 4/4 lossless 24-bit TrueColor PNG embedded 512x512 PBR atlas maps (Albedo, Normal, ORM, Emissive) at 978.4 KB GLB (< 1.5 MB budget).",
+    "Upgraded 4-panel 1600x1080 QA contact sheet to optimized JPEG Q95 (subsampling=0) verifying Hero Day, Battle Dusk (3 emissive lanterns), RTS Top-Down, and Close-Up."
+  ]
+}

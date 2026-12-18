@@ -1,0 +1,96 @@
+{
+  "schema_version": "7.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO01",
+  "lock_id": "REFINE_VO01_v7",
+  "phase": "phase_7_painterly_master_v7",
+  "style_standard": "Stylized PBR Painterly Realism v7.0 (Age of Empires IV / Manor Lords, ASSET_STYLE_CONTRACT v2.0)",
+  "release_candidate": "rc-steam-1.0-v7",
+  "target_profile": "SteamDeck_60FPS",
+  "worker_id": "vo01loop_v7_5c8a",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO01",
+  "completed_at_utc": "2026-12-17T19:23:25Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Tướng An Dương Vương (Hero) — Painterly Master v7.0.0",
+  "workstream": "ASSET_UNIT_AULAC",
+  "style_contract_version": "2.0.0",
+  "lock_file_id": "1gFGw3wF29msYE_w_KVOUAVYg1HnWvMg4",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_hero_an_duong_vuong.glb",
+      "drive_file_id": "13GVqlJXevMyHnlatekRmURj_24EFVOMU",
+      "view_url": "https://drive.google.com/file/d/13GVqlJXevMyHnlatekRmURj_24EFVOMU/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "bytes": 544296,
+      "size_kb": 531.54,
+      "sha256": "0e2875f5b66252971e7d875de5383207463214815f8a1e3f18c3f1db9f747970"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO01_adv_qa_v7.jpg",
+      "drive_file_id": "1t7O7IyjltvII7-0EVwlOXAMvRVhTGuEs",
+      "view_url": "https://drive.google.com/file/d/1t7O7IyjltvII7-0EVwlOXAMvRVhTGuEs/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "bytes": 388423,
+      "size_kb": 379.32,
+      "resolution": "1600x1210",
+      "jpeg_quality": 95,
+      "sha256": "f5088a9e638d33d2bb2d2954f0f18d2a4a9f226e90e6eb9e4776f7af6f35efcf"
+    }
+  ],
+  "metrics": {
+    "triangles": 1186,
+    "tris_per_mesh": {
+      "Body_ScaleArmor_Helmet": 790,
+      "Cape_AuLac_Crimson": 168,
+      "Weapon_NoThan_KimQuy": 228
+    },
+    "vertices_indexed": 2089,
+    "draw_calls": 3,
+    "glb_size_kb": 531.54,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "texture_tier": "v7_painterly_hd_4x512_6x256",
+    "pbr_textures": "4x 512x512 HD (3 Painterly Albedo JPEG Q92 + 1 Kim Quy Emissive PNG) + 6x 256x256 PNG (3 Normal + 3 ORM)",
+    "packed_textures_total": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.3, 0.22, 0.048],
+    "node_count": 14,
+    "socket_count": 10,
+    "socket_nodes": [
+      "Socket_NoThan_Muzzle",
+      "Socket_KimQuy_Trigger",
+      "Socket_Head_Helm",
+      "Socket_Cape_Clasp",
+      "Socket_Back_Quiver",
+      "Socket_Crown_Banner",
+      "Socket_Hero_Ground",
+      "Socket_Command_AuraRing",
+      "Socket_LeftHand_Grip",
+      "Socket_Unit_Audio"
+    ],
+    "dual_gltf_asset_extras": true,
+    "steam_deck_60fps_ready": true,
+    "rig_profile": "VO12_Humanoid_Hero_Crossbow_v7_PM",
+    "morale_aura_radius_m": 18.0,
+    "bounds_min": [-0.4708, 0.0, -0.5398],
+    "bounds_max": [0.4821, 2.185, 0.9591],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v6.0.0",
+    "auditor_drive_file_id": "1QVbSTGcV1Agd3MOxcCwjWrPiN-NnCuMW",
+    "command": "--tasks VO01 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all --no-write",
+    "self_test": "PASS 32/32",
+    "exit_code": 0,
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1",
+    "visual_inspection": "PASS — 6 góc 2x-SSAA sắc nét (giáp vảy đồng Đông Sơn ánh rêu xanh patina, mũ trụ chim Lạc, áo choàng gấm đỏ, Nỏ Thần Kim Quy ánh vàng emissive ấm), dải 10 bản đồ PBR ALB512/NRM256/ORM256/EMIS512 sạch sẽ không chồng chữ."
+  },
+  "v7_painterly_master_upgrades": [
+    "Tinh chỉnh vi tương phản và sắc độ hội họa Stylized PBR Painterly Realism v7.0 trên cả 3 bản đồ Albedo 512x512 HD (nổi bật ánh đồng Đông Sơn & rêu patina trong kẽ vảy giáp, chiều sâu gấm đỏ hình thoi, vân gỗ lim sơn son đối lập vuốt vàng Kim Quy), tăng nhẹ JPEG chất lượng 92 mà vẫn giữ dung lượng gọn 531,54 KB (<= 600 KB).",
+    "Đồng bộ kênh phát sáng vàng Kim Quy emissiveFactor [0.30, 0.22, 0.048] khớp tiêu chuẩn Pha 7 VO11 v7.0.0.",
+    "Cập nhật metadata kép v7.0.0 tại gltf.asset.extras, gltf.extras và root node extras (rig_profile VO12_Humanoid_Hero_Crossbow_v7_PM, morale_aura_radius_m 18.0, SteamDeck_60FPS, rc-steam-1.0-v7).",
+    "Vượt qua toàn bộ cổng kiểm định VO30 v6.0.0 (--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all): PASS 2/2, 0 WARN, 0 FAIL."
+  ]
+}

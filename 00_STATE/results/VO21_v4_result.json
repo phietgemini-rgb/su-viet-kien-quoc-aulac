@@ -1,0 +1,77 @@
+{
+  "schema_version": "4.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO21",
+  "lock_id": "REFINE_VO21_v4",
+  "phase": "phase_4_masterwork_integration_v4",
+  "version": 4,
+  "worker_id": "vo21_v4_9f2a",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO21",
+  "completed_at_utc": "2026-12-17T16:31:35Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Mô hình 3D Công binh đuốc đốt bẫy quân Tần — Masterwork Integration v4.0.0",
+  "workstream": "ASSET_UNIT_ENEMY",
+  "style_contract_version": "2.0.0",
+  "lock_file_id": "1LGWCQCQ51vn1Ab213wYS7esMm1ijqTe6",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_sapper_torch.glb",
+      "drive_file_id": "11KN7Gq0VAIk0FyqX86kB9Q73FD_y_MP4",
+      "view_url": "https://drive.google.com/file/d/11KN7Gq0VAIk0FyqX86kB9Q73FD_y_MP4/view?usp=drivesdk",
+      "bytes": 327948,
+      "size_kb": 320.26,
+      "sha256": "b4f7b8c5db5613960056a821865de6dc82ba8b57714e5d4fc70aa51b2abe66e2"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO21_qin_sapper_qa.jpg",
+      "drive_file_id": "10Swn-FHMFYHHJf-8oggemSqKIw3YP9tk",
+      "view_url": "https://drive.google.com/file/d/10Swn-FHMFYHHJf-8oggemSqKIw3YP9tk/view?usp=drivesdk",
+      "bytes": 291378,
+      "size_kb": 284.55,
+      "resolution": "1600x1180",
+      "jpeg_quality": 95,
+      "sha256": "3da1a5d1b20fb3c06181e68dadf3f2488e02db6a19ed6ec53a34c7fb4f4876a2"
+    }
+  ],
+  "metrics": {
+    "triangles": 1139,
+    "vertices": 1715,
+    "draw_calls": 3,
+    "glb_size_kb": 320.26,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "pbr_textures": "9x 256x256 HD PBR (Albedo JPEG Q92 + Normal PNG + ORM PNG) + 1x 256x256 Dedicated Torch Fire & Ember Cracks Emissive PNG",
+    "embedded_pbr_textures_count": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.82, 0.34, 0.06],
+    "socket_nodes": [
+      "Socket_Torch_Flame",
+      "Socket_Torch_Embers",
+      "Socket_Axe_Impact",
+      "Socket_Oil_Jar",
+      "Socket_Hand_L_Grip",
+      "Socket_Hand_R_Grip",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ],
+    "has_tactical_extras": true,
+    "bounds_min": [-0.4416, 0.0, -0.3679],
+    "bounds_max": [0.4515, 2.2649, 0.7947],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v3.0.0 (--strict-pbr --strict-v3 --require-all)",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1",
+    "visual_inspection": "PASS — 6 góc nhìn PBR sắc nét kèm sơ đồ 9 điểm neo Socket_* và dải 10 bản đồ PBR 256px (bao gồm M2 Emissive PNG riêng)."
+  },
+  "v4_upgrades": [
+    "Tách riêng bản đồ Emissive 256x256 PNG không mất dữ liệu (emissiveFactor [0.82, 0.34, 0.06]) cho lõi lửa đuốc & khe than hồng trên vải tẩm nhựa đường (tổng 10 bản đồ 256px, 320.26 KB <= 600 KB).",
+    "Siết chuẩn góc tách gãy pháp tuyến mượt xuống <= 36.0 độ kèm TANGENT VEC4 trực chuẩn Gram-Schmidt trên cả 3 mesh.",
+    "Bổ sung 9 điểm neo Socket_* (Torch_Flame, Torch_Embers, Axe_Impact, Oil_Jar, Hand_L/R_Grip, Unit_Audio, Unit_HUD, Unit_Ground) khớp tọa độ hình học thực tế.",
+    "Nhúng siêu dữ liệu chiến thuật gltf.extras (trên asset.extras và root node) liên kết đầy đủ VO12 rig, VO22 đội hình, VO26 âm thanh, VO27 VFX, VO28 HUD/minimap và VO29 bách khoa.",
+    "Vượt qua 100% kiểm định VO30 v3.0.0 (--strict-pbr --strict-v3 --require-all) với 0 WARN, 0 FAIL."
+  ]
+}

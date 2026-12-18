@@ -1,0 +1,89 @@
+{
+  "task_id": "REFINE_PG30_v4",
+  "asset_id": "PG30",
+  "version": "4.0.0",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg30_a9c2",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at": "2026-12-17T16:20:40Z",
+  "contract_refs": {
+    "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1"
+  },
+  "lock_ref": {
+    "file_name": "REFINE_PG30_v4.lock.json",
+    "file_id": "1Je1XRdJvDNs-_YkwawvX3iI_9zHPx16w"
+  },
+  "deliverables": {
+    "audit_script": {
+      "file_name": "qa_buildings_env_audit_pack_v4.py",
+      "file_id": "1jdlGo_3AcAWMKbSEgCu4xPeUQ477C-8y",
+      "view_url": "https://drive.google.com/file/d/1jdlGo_3AcAWMKbSEgCu4xPeUQ477C-8y/view?usp=drivesdk",
+      "bytes": 61694,
+      "lines": 1107,
+      "sha256": "aa61c709f8c6bb39b331342dbb644c50e66482f4ee84527ea044d1ad66343531",
+      "utf8_clean": true,
+      "syntax_valid": true
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG30_audit_v4_qa.jpg",
+      "file_id": "1nQ4Xbwku5Z-BR8jatds1ykma0FsnZ0gp",
+      "view_url": "https://drive.google.com/file/d/1nQ4Xbwku5Z-BR8jatds1ykma0FsnZ0gp/view?usp=drivesdk",
+      "format": "JPEG Q95",
+      "dimensions": "1600x1020",
+      "bytes": 428494,
+      "sha256": "e2b4571faa92b6079a51e83545917c6a673fd1baf606c51c84840d1d03cc6662"
+    }
+  },
+  "v4_upgrades": [
+    "Uu tien phan giai phien ban tu dong v4 > v3 > v2 > v1",
+    "Bo bay kiem tra UV OOB ngoai mien [0, 1]",
+    "Kiem dinh he so PBR metallicFactor / roughnessFactor trong [0, 1]",
+    "Cham diem tong hop PBR v4 theo 4 tru cot (Geometry/Bevel 30, PBR Atlas/UV 30, Pivot/Coords 20, Budget/DrawCalls 20)",
+    "Tich hop 3 kich ban self-test tu dong (PASS chuan, FAIL NaN/Inf & pivot lech, FAIL UV OOB & PBR factor)"
+  ],
+  "self_test_summary": {
+    "self_test_passed": true,
+    "cases_passed": "3/3",
+    "case_1_pass": {
+      "result": "PASS",
+      "tris": 448,
+      "draw_calls": 1,
+      "pivot_min_y": 0.0,
+      "dihedral_smooth_ratio": 0.8571,
+      "max_texture_px": 256,
+      "pbr_v4_score": 100,
+      "score_breakdown": {
+        "geometry_bevel_30": 30,
+        "pbr_atlas_uv_30": 30,
+        "pivot_coords_20": 20,
+        "budget_drawcalls_20": 20
+      }
+    },
+    "case_2_fail_nan_pivot": {
+      "result": "FAIL",
+      "zero_nan_inf": false,
+      "pivot_min_y": 0.45,
+      "issues_caught": 2
+    },
+    "case_3_fail_uv_pbr": {
+      "result": "FAIL",
+      "uv_oob_count": 1,
+      "material_factors_valid": false,
+      "issues_caught": 2
+    }
+  },
+  "project_status_snapshot": {
+    "wave_1": "30/30 DONE",
+    "phase_2_v2": "30/30 DONE",
+    "phase_3_v3": "30/30 DONE",
+    "phase_4_v4_done": ["PG12", "PG20", "PG21", "PG28", "PG29", "PG30"],
+    "phase_4_v4_locked": ["PG19"]
+  },
+  "quality_checks": {
+    "zero_nan_inf": true,
+    "utf8_clean": true,
+    "no_placeholders": true
+  }
+}

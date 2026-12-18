@@ -1,0 +1,58 @@
+{
+  "report_id": "REFINE_PG27_v9_report",
+  "task_id": "REFINE_PG27_v9",
+  "asset_id": "PG27",
+  "worker_id": "pg27_3b9d",
+  "account": "phiet.gemini@gmail.com",
+  "phase": "Stylized_PBR_v9.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-17T22:01:30Z",
+  "status": "PASS",
+  "deliverables": {
+    "env_coloa_heightmap.glb": {
+      "drive_id": "1YA4gYS0fHUG8dkAX7PfXEdwlO9QjVsE0",
+      "view_url": "https://drive.google.com/file/d/1YA4gYS0fHUG8dkAX7PfXEdwlO9QjVsE0/view?usp=drivesdk",
+      "bytes": 457680,
+      "kb": 446.95,
+      "delta_vs_v8_bytes": -160744,
+      "sha256": "a9e640bab1dcc8bb6433c5d4e23c901c65b918563102fd808566426317c87ea2"
+    },
+    "env_coloa_terrain_layout.json": {
+      "drive_id": "1-RA_EQ_LVTBRiPOCvEXF-vfqcMUtLnfc",
+      "view_url": "https://drive.google.com/file/d/1-RA_EQ_LVTBRiPOCvEXF-vfqcMUtLnfc/view?usp=drivesdk",
+      "schema_version": "9.0.0",
+      "bytes": 137421,
+      "sha256": "ab5655de3f5aea58b57f93253a8fbaf5ad1e02f989ec17073d572fd583a0796c"
+    },
+    "PG27_terrain_qa_v9.jpg": {
+      "drive_id": "12CzsfeRP7z9HzC0Bi103ofiEOOJDhz0C",
+      "view_url": "https://drive.google.com/file/d/12CzsfeRP7z9HzC0Bi103ofiEOOJDhz0C/view?usp=drivesdk",
+      "resolution": "1600x1040",
+      "bytes": 433340,
+      "sha256": "cc47127d8f1b56c01e6f2154dff6b8791d67edeac2720161953c4ce0d150b37c"
+    }
+  },
+  "qa_metrics": {
+    "triangles_total": 1490,
+    "triangles_terrain": 1458,
+    "triangles_water": 32,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "budget_triangles_max": 1500,
+    "budget_draw_calls_max": 3,
+    "budget_glb_bytes_max": 1048576,
+    "textures_pure_24bit_png": "7/7",
+    "max_normal_dev": 0.003868,
+    "nan_inf_count": 0,
+    "water_level_glb_y_m": 0.6,
+    "water_level_world_y_m": 0.0,
+    "night_siege_emissive_anchors": 30
+  },
+  "v9_upgrades": [
+    "Added 12 flagstone gatehouse forecourt aprons across all 4 cardinal axes (N/S/E/W) and dual patrol ring intersections, plus paved South Processional stairs leading to PLOT_01.",
+    "Added dark-walnut timber palisade footing bands (#54361E) along the mid-rampart crest shelves (world Y 3.15-3.65m) for sharper Age of Empires IV silhouette readability.",
+    "Added Sacred Lotus Pond clusters (#4A7D3B pads + #E88CA5 blossoms) along calm shallow edges of the Hoang Giang moat.",
+    "Expanded Night Siege Emissive from 26 to 30 warm anchors (+4 outer cardinal gate & Hoang Giang pier beacons).",
+    "Reduced GLB size by -160,744 B (-26.0%) vs v8 (446.95 KB vs 603.93 KB) using lossless palette-cleaned 24-bit PNGs on non-normal maps while keeping optimal Z-refinement unit-normal accuracy (max_dev=0.003868)."
+  ]
+}

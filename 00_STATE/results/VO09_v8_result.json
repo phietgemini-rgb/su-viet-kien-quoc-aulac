@@ -1,0 +1,99 @@
+{
+  "task_id": "VO09",
+  "title": "Mô hình 3D Kỵ binh trinh sát Âu Lạc (unit_aulac_cavalry_scout.glb) — Phase 8 Steam 1.0 Final v8.0.0",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo09loop_v8_7e2b",
+  "schedule_name": "AULAC_VO09",
+  "phase": "phase_8_steam_launch_final_v8",
+  "schema_version": "8.0.0",
+  "release_candidate": "rc-steam-1.0-v8",
+  "target_profile": "SteamDeck_OLED_60FPS",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T21:06:30Z",
+  "completed_at_vn": "2026-12-18T04:06:30+07:00",
+  "lock_file": {
+    "title": "REFINE_VO09_v8.lock.json",
+    "drive_file_id": "14xZXA9b7fhJ6l2HUf_XFIhEp9D4xsZLS",
+    "url": "https://drive.google.com/file/d/14xZXA9b7fhJ6l2HUf_XFIhEp9D4xsZLS/view?usp=drivesdk"
+  },
+  "deliverables": [
+    {
+      "name": "unit_aulac_cavalry_scout.glb",
+      "folder": "02_ASSETS_3D/units_aulac",
+      "folder_id": "1tiyMentcd49U6m2YU4VRQObw3YAZoKjx",
+      "drive_file_id": "1zgHWSmoVw9j9WDx88FnFGCZlKUQS0EnM",
+      "url": "https://drive.google.com/file/d/1zgHWSmoVw9j9WDx88FnFGCZlKUQS0EnM/view?usp=drivesdk",
+      "size_bytes": 415844,
+      "size_kb": 406.1,
+      "sha256": "e343be735da5459d7fcfcd3c2758c9fbecb2d52378757cc9281ff831264207f0"
+    },
+    {
+      "name": "VO09_cavalry_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1PTK4s3aMaARuF0TchjHDy2IQtIf8IvJr",
+      "url": "https://drive.google.com/file/d/1PTK4s3aMaARuF0TchjHDy2IQtIf8IvJr/view?usp=drivesdk",
+      "size_bytes": 316834,
+      "size_kb": 309.41,
+      "resolution": "1600x1060",
+      "format": "JPEG Q95",
+      "sha256": "e711c8b8ba6ea991a297d3b2d196c01bcb589e5ecb436afd1c51167d98e8ccce"
+    }
+  ],
+  "technical_metrics": {
+    "triangles": 1093,
+    "triangle_budget": 1200,
+    "indexed_vertices": 1790,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "crease_angle_deg": 38.0,
+    "tangent_vec4_orthonormal": true,
+    "bounds_min": [-0.4084, 0.0, -0.9338],
+    "bounds_max": [0.4084, 1.9955, 0.9338],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0,
+    "embedded_textures_total": 10,
+    "texture_breakdown": {
+      "albedo_painterly_512_jpeg_q91": 3,
+      "emissive_dong_son_512_png": 1,
+      "normal_orm_lossless_256_png": 6
+    },
+    "scene_nodes_total": 16,
+    "socket_nodes_count": 12,
+    "sockets": [
+      "Socket_Spear_Tip_VFX",
+      "Socket_Horn_Mouth_VFX",
+      "Socket_Helm_Crest",
+      "Socket_Chest_Medallion",
+      "Socket_Hand_R_Grip",
+      "Socket_Hand_L_Grip",
+      "Socket_Hoof_Front_Dust",
+      "Socket_Hoof_Rear_Dust",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Saddle_Banner",
+      "Socket_Unit_Ground"
+    ],
+    "steam_deck_oled_60fps_ready": true,
+    "desktop_4k_ready": true,
+    "colorblind_safe_palette": true,
+    "compatible_gates": [
+      "v6_release_candidate",
+      "phase_7_painterly_master_v7",
+      "rc-steam-1.0-v7",
+      "rc-steam-1.0-v8"
+    ]
+  },
+  "qa_audit": {
+    "auditor": "qa_units_ui_audit_pack.py v7.0.0",
+    "auditor_drive_file_id": "133RRVpxontvOIVOrd-us-7h536-1SDUx",
+    "flags": "--tasks VO09 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "[VO30 QA] Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1 | v7: 1/1"
+  },
+  "v8_upgrades": [
+    "Mở rộng hệ thống điểm neo Socket_* từ 10 lên 12 socket chính xác (16 node cảnh): bổ sung Socket_Saddle_Banner [0.0, 1.38, -0.34] cho cờ hiệu vải VFX tầm xa và Socket_Unit_Ground [0.0, 0.0, 0.0] cho vòng chọn RTS thân thiện mù màu.",
+    "Nhúng metadata 3 tầng Steam 1.0 Final v8.0.0 tại gltf.asset.extras, gltf.extras và nodes[0].extras (rc-steam-1.0-v8, SteamDeck_OLED_60FPS, desktop_4k_ready, colorblind_safe_palette) tương thích ngược toàn bộ cổng v6/v7.",
+    "Vượt kiểm định VO30 v7.0.0 với toàn bộ cờ strict (--strict-pbr .. --strict-v7 --require-all): PASS 2/2, 0 WARN, 0 FAIL (PBR v2..v7 đạt 1/1) trong dung lượng 406.10 KB (<= 600 KB)."
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "schema_version": "6.0.0",
+  "task_id": "REFINE_PG16_v6",
+  "base_task_id": "PG16",
+  "title": "Mô hình 3D Đê trị thủy & cống hào nước — Stylized PBR v6.0 (Double-Tier Pavilion + 8-Tile Unified PBR Atlas + PG28 v5 Night Emissive)",
+  "status": "PASS",
+  "worker_id": "pg06_8b4e",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG06",
+  "completed_at_utc": "2026-12-17T18:37:30Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "lock_file": {
+    "id": "1ebmmDpgM-dHiTvFGq2XoJZzq-8EaYiZF",
+    "name": "REFINE_PG16_v6.lock.json"
+  },
+  "deliverables": {
+    "glb": {
+      "id": "18fu9twdYhukBPTTYzZNlksOxEBCZXrbl",
+      "name": "bld_dyke_sluice_v6.glb",
+      "parent_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "url": "https://drive.google.com/file/d/18fu9twdYhukBPTTYzZNlksOxEBCZXrbl/view?usp=drivesdk",
+      "size_bytes": 784180,
+      "size_mb": 0.748,
+      "sha256": "1a7efb207773a8c5ebd6f6158288d953c5478fa5b6a23b9b582e9ff77663578c"
+    },
+    "qa_contact_sheet": {
+      "id": "1oPBnRz4ejJ9Ug9SiuP5V4vULvuXnF2FY",
+      "name": "PG16_dyke_v6_qa.jpg",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "url": "https://drive.google.com/file/d/1oPBnRz4ejJ9Ug9SiuP5V4vULvuXnF2FY/view?usp=drivesdk",
+      "size_bytes": 403996,
+      "dimensions": "1600x1040",
+      "format": "JPEG Q95"
+    }
+  },
+  "metrics": {
+    "total_triangles": 3152,
+    "total_vertices": 6596,
+    "levels": {
+      "Level_1": {"node": "Dyke_Earthen_Sluice_L1", "triangles": 732, "vertices": 1616, "draw_calls": 1},
+      "Level_2": {"node": "Dyke_Stone_Cutwater_L2", "triangles": 888, "vertices": 1828, "draw_calls": 1},
+      "Level_3": {"node": "Dyke_Citadel_Pavilion_L3", "triangles": 1532, "vertices": 3152, "draw_calls": 1}
+    },
+    "materials_count": 1,
+    "draw_calls_per_active_level": 1,
+    "draw_calls_total": 3,
+    "textures": {
+      "count": 4,
+      "resolution": "512x512",
+      "format": "PNG",
+      "maps": ["Albedo", "Normal", "ORM", "Emissive"],
+      "tiles": ["earth", "stone", "wood", "tile", "bronze", "water", "lacquer", "emissive"]
+    },
+    "bbox_min": [-6.0, 0.0, -3.0],
+    "bbox_max": [6.0, 6.6, 3.0],
+    "min_y": 0.0,
+    "nan_or_inf_count": 0,
+    "hierarchy": "DykeSluice_Root -> Level_1/Dyke_Earthen_Sluice_L1, Level_2/Dyke_Stone_Cutwater_L2, Level_3/Dyke_Citadel_Pavilion_L3"
+  },
+  "budget_checks": {
+    "triangles_400_to_3500": "PASS (3152)",
+    "draw_calls_le_4": "PASS (1/lvl, 3 total)",
+    "size_le_1_5_mb": "PASS (0.748 MB)",
+    "texture_le_512px": "PASS (4x 512x512)",
+    "pivot_bottom_center_y0": "PASS (min_y = 0.000m)",
+    "no_nan_inf": "PASS (0)",
+    "visual_qa_contact_sheet": "PASS (Real 3D PBR Render: L1 Noon, L2 Dawn, L3 Noon, L3 Night Siege Emissive)"
+  }
+}

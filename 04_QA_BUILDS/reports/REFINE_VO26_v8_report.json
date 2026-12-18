@@ -1,0 +1,32 @@
+{
+  "schema_version": "8.0.0",
+  "report_type": "REFINE_V8_STEAM_1_0_FINAL",
+  "report_id": "REFINE_VO26_v8_report",
+  "task_id": "VO26",
+  "phase": "phase_8_steam_1_0_final_v8",
+  "version": "8.0.0",
+  "release_tier": "rc-steam-1.0-v8",
+  "target_platforms": ["SteamDeck_OLED_60FPS", "Desktop_4K_Ready"],
+  "worker_id": "vo26_v8_7b2f",
+  "account": "phiet.veo01@gmail.com",
+  "timestamp_utc": "2026-12-17T20:59:55Z",
+  "qa_status": "PASS",
+  "v8_steam_final_highlights": [
+    "Added V8_STEAM_FINAL_MANIFEST (version 8.0.0, rc-steam-1.0-v8, SteamDeck_OLED_60FPS & Desktop_4K_Ready, steamCloudSchema svkq.audio.v8, bootBudgetMs 2500, frameAudioBudgetMs 1.5, maxConcurrentVoices 32).",
+    "Added getSteamLaunchAudioProfile(platform) coordinating Day-1 launch profiles (SteamDeck_OLED_60FPS 24-voice + OLED EQ vs Desktop_4K_Ready 32-voice cinematic) synced with VO25 v8.0.0.",
+    "Added runSiegeFiveWaveAudioBenchmark(20261218) verifying 5 Cổ Loa defense waves (44..212 units + Boss_TrieuDa, 0 NaN/Inf, peak dispatch 1.629 ms on W1 cold start, 0.08..0.28 ms steady-state W2-W5).",
+    "Added runSteamFinalSelfCheck() passing 8/8 checks across Gold Master, RC v6, Painterly v7, Steam Cloud schema svkq.audio.v8 (455 / 2048 B), and FNV-1a-32 v8 signature (742323e3).",
+    "Extended getTelemetry() with targetPlatform, steamCloudSchema, and v8Diagnostics."
+  ],
+  "deliverables": {
+    "code_audio_procedural_js_id": "1cYw-J90P0WNl8Xs7F82ZwCCGP2uIS6H7",
+    "code_audio_procedural_js_url": "https://drive.google.com/file/d/1cYw-J90P0WNl8Xs7F82ZwCCGP2uIS6H7/view?usp=drivesdk",
+    "qa_contact_sheet_id": "1fK-CfiEzB11Q3J3P9PNwupr3P8XdHdA-",
+    "qa_contact_sheet_url": "https://drive.google.com/file/d/1fK-CfiEzB11Q3J3P9PNwupr3P8XdHdA-/view?usp=drivesdk"
+  },
+  "sha256": "c30ec333479c69bb4ceb036f642ec56c7778efdf1bde0d6829ae296d23be3296",
+  "bytes": 146949,
+  "lines": 3479,
+  "auditor_summary": "[VO30 QA] Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0",
+  "runtime_summary": "VO26_V8_STEAM_FINAL_ALL_PASS (8/8 self-check, 5-Wave Siege 0 NaN, Sig 742323e3, svkq.audio.v8 455/2048 B, 52 SFX, 4 BGM, 3 Stingers, 4 Ambience, dispose zero-leak)"
+}

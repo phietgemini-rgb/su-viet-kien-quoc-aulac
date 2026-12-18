@@ -1,0 +1,67 @@
+{
+  "report_id": "REFINE_PG26_v5",
+  "task_id": "PG26",
+  "phase": 5,
+  "worker_id": "pg09_7d4e",
+  "schedule_name": "Chạy tự động AULAC PG09",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed_qa_ready",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "art_direction": "Stylized PBR Painterly Realism v5.0 (Age of Empires IV / Manor Lords)",
+  "source_v4": {
+    "path": "02_ASSETS_3D/environment/env_banner_flags_aulac_v4.glb",
+    "drive_file_id": "1mQ3OrIKW0Awfh31akgkLjQap3joK-9P8",
+    "size_bytes": 419700
+  },
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/environment/env_banner_flags_aulac_v5.glb",
+      "drive_file_id": "1jrmxOWsmPchig6eOYGf3WCSmvhz_fPQX",
+      "view_url": "https://drive.google.com/file/d/1jrmxOWsmPchig6eOYGf3WCSmvhz_fPQX/view?usp=drivesdk",
+      "size_bytes": 614652,
+      "size_kb": 600.25,
+      "sha256": "751c0fe55968626257efc01637e13bdbdd53a59adc3c7d45347e54c55d3a7acc"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG26_flags_v5_qa.jpg",
+      "drive_file_id": "1joxUBYo-2_IjpmoP1H6ivPtFY5P8BgN2",
+      "view_url": "https://drive.google.com/file/d/1joxUBYo-2_IjpmoP1H6ivPtFY5P8BgN2/view?usp=drivesdk",
+      "size_bytes": 432594,
+      "sha256": "67accbddf5642ccee83eadbd0ca9a4b86a001ac0876d133281af4aaafd7cb4b5"
+    }
+  ],
+  "metrics": {
+    "gltf_version": 2,
+    "triangles": 1448,
+    "poly_budget_environment": "150-1500",
+    "vertices": 1102,
+    "materials_count": 1,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "size_bytes": 614652,
+    "size_budget_bytes": 1048576,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-3.0262, 0.0, -0.42],
+    "bbox_max": [2.74, 4.6, 0.42],
+    "nan_inf_count": 0,
+    "non_unit_vertex_normals": 0,
+    "non_unit_vertex_tangents": 0,
+    "tangent_ortho_err_max": 3e-08,
+    "normal_map_max_dev": 0.00572,
+    "orm_format": "image/png (lossless, 0% chroma bleed)",
+    "nodes_preserved": [
+      "env_banner_flags_aulac",
+      "Banner_Aulac_Standard",
+      "Banner_Aulac_Pennant",
+      "Banner_Enemy_Warning"
+    ]
+  },
+  "v5_upgrades": [
+    "Bổ sung thuộc tính TANGENT (VEC4, chuẩn MikkTSpace trực giao, sai số 3.0e-08, 0 non-unit) cho cả 3 mesh để khử hoàn toàn lỗi biên đạo hàm screen-space dFdx/dFdy trên vải doubleSided và chi tiết đồng bo cạnh trong Three.js r128.",
+    "Chuyển đổi bản đồ ORM 512x512 từ JPEG có nén mất dữ liệu sang PNG lossless (154,191 B), triệt tiêu 100% lỗi lem kênh chroma giữa AO (R), Roughness (G) và Metallic (B), đồng thời kích hoạt ánh kim chỉ thêu vàng (M=0.68) trên mặt trời 12 cánh và Chim Lạc.",
+    "Nâng cấp hình học (+288 tris -> 1,448/1,500 tris, giữ nguyên 1 Material / 3 Instanced Draw Calls): thêm vòng cổ đồng vát cạnh trên 3 cột gỗ, vành đồng đỉnh chảo lửa cảnh báo và 6 tua rua đối trọng bọc đồng gắn khít viền đáy/đuôi cờ.",
+    "Vẽ lại họa tiết Albedo 512x512 theo phong cách Painterly AoE4/Manor Lords: dáng Chim Lạc Ngọc Lũ thanh thoát trên đại kỳ & cờ đuôi nheo, nếp vải dệt lụa, gỗ lim có vân, đồng thau khắc rãnh gỉ xanh verdigris và than hồng chảo lửa phát sáng Emissive ban đêm."
+  ],
+  "finished_at_utc": "2026-12-17T17:55:35Z"
+}

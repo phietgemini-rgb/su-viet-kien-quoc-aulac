@@ -1,0 +1,96 @@
+{
+  "job_id": "REFINE_PG24_v11",
+  "task_id": "PG24",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_name": "Chạy tự động AULAC PG05",
+  "worker_id": "pg05_b82e",
+  "account": "phiet.gemini@gmail.com",
+  "target_version": "v11.0",
+  "supersedes_version": "v10.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "PASS",
+  "qa_score": 100,
+  "completed_at_utc": "2026-12-18T00:35:20Z",
+  "lock_file_id": "1LjnqhC1vlCSUDm1WHgPVmnGEjDNThdpw",
+  "baseline_v10_ref": {
+    "glb_file_id": "1VdGOkRFX3ueMdb9STIKWuj4FpWrlfM6R",
+    "report_file_id": "1vs6AXOAHrGEBoN7fYod_SY5oMSvFGebP"
+  },
+  "deliverables": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_wooden_boats_civil.glb",
+      "drive_file_id": "1-kr9if5j4KJbdbK3XYhNRWyHpoJULli8",
+      "view_url": "https://drive.google.com/file/d/1-kr9if5j4KJbdbK3XYhNRWyHpoJULli8/view?usp=drivesdk",
+      "size_bytes": 580312,
+      "size_kb": 566.71,
+      "size_delta_vs_v10_pct": -42.08,
+      "sha256": "6be87aa846b47ad3a0daf3fc90b761e968bed0c86a89a1dcbb106865738048e6"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG24_boats_qa_v11.jpg",
+      "drive_file_id": "1WbGJXIF2ENwgM0W4OBH_M0ebiqBUTFNm",
+      "view_url": "https://drive.google.com/file/d/1WbGJXIF2ENwgM0W4OBH_M0ebiqBUTFNm/view?usp=drivesdk",
+      "size_bytes": 456628,
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "sha256": "aff67c32e0f91a859d53d535f089acb646cea7e335d3e85ecb17c7897e26e78e",
+      "visually_inspected": true
+    }
+  },
+  "geometry_metrics": {
+    "nodes": [
+      "Env_Wooden_Boats_Civil_Root",
+      "Boat_Sampan_Fishing",
+      "Raft_Bamboo_Grain",
+      "Boat_Cargo_Skiff"
+    ],
+    "triangles_total": 1384,
+    "triangles_budget": "400..1500",
+    "triangles_breakdown": {
+      "Boat_Sampan_Fishing": 413,
+      "Raft_Bamboo_Grain": 561,
+      "Boat_Cargo_Skiff": 410
+    },
+    "vertices_total": 2206,
+    "draw_calls": 3,
+    "draw_calls_budget": 3,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "min_y_per_node": {
+      "Boat_Sampan_Fishing": 0.0,
+      "Raft_Bamboo_Grain": 0.0,
+      "Boat_Cargo_Skiff": 0.0
+    },
+    "crease_angle_deg": 38.0,
+    "welded_edges_checked": 979,
+    "welded_over_38_pct": 0.0,
+    "tangents": "Explicit MikkTSpace VEC4 (max ortho_err 5.96e-08 < 1e-5)",
+    "normal_unit_max_dev": 0.0,
+    "nan_inf_count": 0,
+    "degenerate_tris": 0,
+    "oob_indices": 0,
+    "max_uv_abs": 0.97
+  },
+  "pbr_atlas_metrics": {
+    "resolution": "512x512",
+    "format": "4/4 Pure Lossless 24-bit TrueColor PNG",
+    "normal_max_dev": 0.005474,
+    "normal_min_z": 0.6941,
+    "albedo_luma_mean": 0.4858,
+    "albedo_luma_std": 0.1665,
+    "albedo_sat_std": 0.1108,
+    "maps_bytes": {
+      "albedo": 195110,
+      "normal": 174995,
+      "orm": 76748,
+      "emissive": 14899
+    }
+  },
+  "pg30_14_gate_verdict": "14/14 PASS",
+  "v11_upgrades": [
+    "Tái thiết kế toàn diện 3 thuyền dân sự Âu Lạc chuẩn Stylized PBR v11.0 (Boat_Sampan_Fishing 413 tris, Raft_Bamboo_Grain 561 tris, Boat_Cargo_Skiff 410 tris = 1.384/1.500 tris, 2.206 verts, 3/3 DC) với thân ván cong hai đầu, mui thuyền lá uốn vòm, nơm cá, bè tre 7 cây buộc mây chở 3 bao lúa & chum gốm Đông Sơn, thuyền hàng cuộn lụa đỏ Lạc Việt, cọc neo đồng 6 cạnh và 3 đèn lồng sông phát sáng 2250K.",
+    "Chuẩn hóa tuyệt đối hình học & pháp tuyến theo PG30 v10/v11 G1..G14: hàn mịn góc <= 38° (0,0% cạnh >38° trên 979 cạnh kiểm tra), pháp tuyến đơn vị max_dev = 0,0, tiếp tuyến MikkTSpace VEC4 max ortho_err = 5,96e-08, 0 tam giác suy biến, 0 chỉ số OOB, 0 NaN/Inf, min_y = 0,0 cho cả 3 node.",
+    "Tối ưu bộ atlas 4 kênh 512x512 Pure Lossless PNG (Albedo, Normal max_dev 0,005474, ORM, Emissive sạch 0 lem sáng), giảm dung lượng GLB xuống 566,71 KB (-42,08% nhẹ hơn bản v10 978,44 KB, dư dả dưới trần 1,5 MB).",
+    "Xuất bảng kiểm định 6 khung 1600x1080 JPEG Q95 (Hero Day, Night Siege 3 đèn 2250K + rim #F2C96B, RTS Top-Down, Close-Up chi tiết, Atlas 4 kênh và Bảng điểm 14 cổng QA)."
+  ]
+}

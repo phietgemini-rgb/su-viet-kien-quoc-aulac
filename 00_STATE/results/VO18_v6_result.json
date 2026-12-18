@@ -1,0 +1,91 @@
+{
+  "schema_version": "6.0.0",
+  "phase": "phase_6_release_candidate_v6",
+  "release_tier": "rc-steam-1.0",
+  "version": "6.0.0",
+  "task_id": "VO18",
+  "title": "Mô hình 3D Tháp công thành gỗ Quân Tần (Release Candidate v6.0.0)",
+  "lane": "ASSET_UNIT_ENEMY",
+  "owner_email": "phiet.veo01@gmail.com",
+  "worker_id": "vo19_c51a",
+  "schedule_name": "AULAC_VO19",
+  "lock_file_id": "1ujPyxxl9asOLOdBsv7DgqiIyJMb1D8eC",
+  "proposed_status": "ready_for_qa",
+  "mandatory_visual_attachment_per_upgrade": true,
+  "completed_at_utc": "2026-12-17T18:55:00Z",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_siege_tower.glb",
+      "drive_file_id": "1hwFXi1aCGKPYrWcIFTCcglB2guAtLb6O",
+      "view_url": "https://drive.google.com/file/d/1hwFXi1aCGKPYrWcIFTCcglB2guAtLb6O/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 351048,
+      "size_kb": 342.82,
+      "sha256": "c04688402ea8140966099ee95f75549c56c9944633d700c37a761d40fbf4ca42"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO18_qin_tower_qa.jpg",
+      "drive_file_id": "1MXWaP2Ywr5ZcHp6e1NYmDAIgv92t5gUK",
+      "view_url": "https://drive.google.com/file/d/1MXWaP2Ywr5ZcHp6e1NYmDAIgv92t5gUK/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1060",
+      "quality": 95,
+      "size_bytes": 302423,
+      "size_kb": 295.33,
+      "sha256": "5418978fd619ae7d888d91e701e01e9b80bd9654d02e5e847e8d750e6134bbe9"
+    }
+  ],
+  "metrics": {
+    "triangles": 1026,
+    "triangle_budget": "250..1200",
+    "vertices_indexed": 1972,
+    "vertex_reduction_pct": 35.9,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "indexed_primitives": 3,
+    "unindexed_primitives": 0,
+    "size_budget_kb": 600,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "zero_tangent_count": 0,
+    "invalid_tangent_w_count": 0,
+    "nan_inf_count": 0,
+    "axes": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-1.61, 0.0, -2.69],
+    "bounds_max": [1.61, 7.82, 2.69],
+    "embedded_pbr_maps": 10,
+    "texture_tier": "v5_gold_hd",
+    "pbr_map_tier": "4x 512x512 HD (3 Albedo JPEG Q88 + 1 Emissive PNG lossless) + 6x 256x256 PNG lossless (3 Normal + 3 ORM/AO)",
+    "emissive_factor": [0.92, 0.4, 0.1],
+    "dual_gltf_asset_extras": true,
+    "steam_deck_60fps_ready": true,
+    "socket_count": 10,
+    "total_socket_anchors": 40,
+    "sockets": [
+      "Socket_Bridge_Pivot",
+      "Socket_Bridge_Landing",
+      "Socket_Wheel_FL",
+      "Socket_Wheel_FR",
+      "Socket_Deck_Archer_L",
+      "Socket_Deck_Archer_R",
+      "Socket_Brazier_Top",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ]
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v6.0.0",
+    "auditor_drive_file_id": "1QVbSTGcV1Agd3MOxcCwjWrPiN-NnCuMW",
+    "flags": "--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6",
+    "exit_code": 0,
+    "summary": "PASS: 2/2 | WARN: 0 | FAIL: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1"
+  },
+  "upgrades_over_v5": [
+    "Hoàn thiện chuẩn Release Candidate v6.0.0 (rc-steam-1.0) với metadata kép gltf.extras + asset.extras + root node extras tích hợp cờ steam_deck_60fps_ready: true và liên kết VO22..VO29.",
+    "Đóng gói 10 bản đồ PBR HD (4x 512x512 gồm 3 Albedo JPEG Q88 + 1 Brazier Emissive PNG; 6x 256x256 PNG lossless gồm 3 Normal + 3 ORM/AO gắn đủ 3/3 occlusionTexture) đạt tầng v5_gold_hd trong 342,82 KB (<= 600 KB).",
+    "Mở rộng 10 điểm neo Socket_* (bổ sung Socket_Unit_Audio & Socket_Unit_Ground), giữ 1.026 tris, 1.972 đỉnh hàn uint16 (-35,9%), 3 draw calls, TANGENT VEC4 trực chuẩn Lengyel và 0 NaN/Inf.",
+    "Đạt PASS 100% (2/2, 0 WARN, 0 FAIL) qua qa_units_ui_audit_pack.py v6.0.0 với đủ 5 cờ strict-pbr/v3/v4/v5/v6 và ảnh kiểm định 2x-SSAA 1600x1060 JPEG Q95."
+  ]
+}

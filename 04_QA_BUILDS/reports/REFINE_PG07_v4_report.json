@@ -1,0 +1,70 @@
+{
+  "task_id": "REFINE_PG07_v4",
+  "base_task_id": "PG07",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "PHASE_4_STYLIZED_PBR_V4",
+  "style_contract_version": "2.0.0",
+  "worker_id": "pg04_9c4a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T16:51:20Z",
+  "deliverables": {
+    "glb_v4": {
+      "filename": "bld_rice_farm_l1_l3_v4.glb",
+      "drive_path": "02_ASSETS_3D/buildings/bld_rice_farm_l1_l3_v4.glb",
+      "file_id": "1qecOz1hprUTRksBHLTRAQwDRiLo4YnfL",
+      "file_bytes": 350676,
+      "file_mb": 0.3344,
+      "sha256": "4174b5304ab05dff8db8cb5b1b30d43c380ba5110408586bb971cb2e805ac9be"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG07_farm_v4_qa.jpg",
+      "drive_path": "04_QA_BUILDS/contact_sheets/PG07_farm_v4_qa.jpg",
+      "file_id": "1QquRGZ9fYiT8AoiEVkrIYxk2G0RHdjCh",
+      "file_bytes": 380766,
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "sha256": "8b9436748b718dd6b08f34777e161b1f0f10e1701a67320f529bcf7a4ad25ecf"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "category": "buildings",
+    "triangles": 2370,
+    "per_tier_tris": {
+      "Level_1": 624,
+      "Level_2": 780,
+      "Level_3": 966
+    },
+    "draw_calls": 3,
+    "vertices": 1585,
+    "nan_inf_count": 0,
+    "non_unit_normals": 0,
+    "smooth_vertex_ratio": 0.7314,
+    "shading_classification": "stylized_pbr_smooth_bevel",
+    "pivot_min_y": 0.0,
+    "bbox_min": [-2.7, 0.0, -2.68],
+    "bbox_max": [2.7, 4.32, 2.5],
+    "materials_count": 1,
+    "textures_count": 4,
+    "max_texture_px": 512,
+    "pbr_channels": {
+      "baseColor": 1,
+      "normal": 1,
+      "metallicRoughness": 1,
+      "occlusion": 1,
+      "emissive": 1
+    },
+    "pbr_v2_score": 100,
+    "nodes_preserved": [
+      "bld_rice_farm_l1_l3",
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ]
+  },
+  "v4_upgrades": [
+    "Unified 512x512 4-map Stylized PBR Atlas (Albedo + Sobel Normal + packed ORM + Emissive) shared across all 3 upgrade tiers (Level_1, Level_2, Level_3) for 3 total draw calls at just 0.3344 MB.",
+    "Clear visual tier progression: L1 green young rice & thatch roof -> L2 golden ripened rice, bronze ridge & glowing lantern -> L3 curved terracotta boat roof, bronze Dong Son grain silo, bamboo footbridge & storage mound.",
+    "Smooth beveled geometry (smooth_vertex_ratio 0.7314, 0 flat paper-craft boxes), pivot bottom-center (0.0, min_y=0.0, 0.0), 0 NaN/Inf, verified 100/100 PASS via qa_buildings_env_audit_pack_v2.py."
+  ]
+}

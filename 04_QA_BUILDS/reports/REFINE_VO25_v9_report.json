@@ -1,0 +1,67 @@
+{
+  "report_id": "REFINE_VO25_v9_report",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO25",
+  "lane": "UI_CODE_PACKAGING",
+  "phase": "phase_9_launch_polish_v9",
+  "release_tier": "launch-polish-v9",
+  "schema_version": "9.0.0",
+  "worker_id": "vo25_f39b",
+  "account": "phiet.veo01@gmail.com",
+  "lock_file_id": "14MrpSCXpidPj3o5eke-BIQkfnOhAUht5",
+  "locked_at_utc": "2026-12-17T21:34:45Z",
+  "completed_at_utc": "2026-12-17T21:37:00Z",
+  "status": "PASS",
+  "target_platforms": [
+    "SteamDeck_OLED_60FPS",
+    "Desktop_4K_Ready"
+  ],
+  "deliverables": {
+    "spec": {
+      "filename": "ui_steam_packaging_spec.md",
+      "drive_folder_id": "1z1NgaLMD_Y0ntqC5NJxLqB27ZD6KNGjt",
+      "drive_file_id": "1NmzLIShMCbhLMQrGQVKRYHWhGWhoQnjw",
+      "drive_url": "https://drive.google.com/file/d/1NmzLIShMCbhLMQrGQVKRYHWhGWhoQnjw/view?usp=drivesdk",
+      "mime_type": "text/markdown",
+      "bytes": 114982,
+      "lines": 2712,
+      "headings": 29,
+      "sha256": "5ddcf84c5ea7883c8380a39e1c8ff057453fa5edb5b92fb22d993e3009544839"
+    },
+    "qa_contact_sheet": {
+      "filename": "VO25_steam_packaging_qa_v9.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1axAwRTXv-awKQwfnC_35OjBQ0oLLvmmB",
+      "drive_url": "https://drive.google.com/file/d/1axAwRTXv-awKQwfnC_35OjBQ0oLLvmmB/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1080",
+      "quality": 95,
+      "bytes": 739217,
+      "sha256": "3536be1eb25b54b7fedac80325db67f11c018819a6e342945fd800268a0ab359",
+      "visual_inspection": "PASS — DejaVuSans Vietnamese diacritics verified, zero clipping or overlap"
+    }
+  },
+  "automated_checks": {
+    "vo30_auditor": {
+      "script": "qa_units_ui_audit_pack.py",
+      "version": "8.0.0",
+      "drive_file_id": "1x1FAnzvamjCplqUJG_iM6UnV9OyH6hVf",
+      "command_flags": "--tasks VO25 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --require-all --no-write",
+      "exit_code": 0,
+      "summary": "Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0"
+    },
+    "js_syntax_node_check": "4/4 PASS",
+    "json_blocks_parse": "3/3 PASS",
+    "achievements_verified": "15/15 (ACH_AULAC_01..ACH_AULAC_15)",
+    "utf8_replacement_chars": 0,
+    "placeholders_found": 0
+  },
+  "v9_launch_polish_highlights": [
+    "package.json v9.0.0 with verify:launch-polish, qa:v9 (--strict-v8), and release:launch-polish-v9 scripts",
+    "steam_config.json v9.0.0 with release_tier launch-polish-v9, SteamDeck_OLED_60FPS and Desktop_4K_Ready targets, and launch_polish_v9_gate",
+    "steam:notifyPowerResumeState('suspend'/'resume') IPC across main.js, preload.js, and steam_bridge_client.js v9.0.0 for instant Steam Deck wake recovery and VO26 audio resync",
+    "steam:getLaunchPolishTelemetry (coldBootTargetMs: 1800, shaderPrewarmBudgetMs: 450, syncedVo23SvgShaders: 176, min_unit_sockets_v9: 14)",
+    "steam:runLaunchPolishSelfCheck zero-side-effect Phase 9 readiness check and verify_release_bundle.js --launch-polish generating release_manifest_v9.json",
+    "Section 16 Launch Polish v9.0.0 Sign-off Matrix"
+  ]
+}

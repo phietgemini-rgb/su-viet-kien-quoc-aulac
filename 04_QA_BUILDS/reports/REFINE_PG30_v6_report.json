@@ -1,0 +1,76 @@
+{
+  "task_id": "REFINE_PG30_v6",
+  "asset_code": "PG30",
+  "asset_name": "Bộ công cụ tự động kiểm định chất lượng tòa nhà & môi trường v6.0",
+  "version": "v6.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg19_8b4f",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-17T19:01:30Z",
+  "lock_file_id": "1kOEmEqJHF6qqEHhcs1e-nuk_ngNUPL1w",
+  "baseline_v5_ref": {
+    "script_file_id": "1rI1K5vfNMvpEv3DJmB8LuHfuZfSbv-7V",
+    "report_file_id": "1lJBdUuNLA563DXdY3M1FnFlIpS_MIZwq"
+  },
+  "deliverables": {
+    "audit_script": {
+      "filename": "qa_buildings_env_audit_pack_v6.py",
+      "drive_file_id": "16OBgGjPa0dUZZbpvdzz3-aJiiEm7rPyD",
+      "view_url": "https://drive.google.com/file/d/16OBgGjPa0dUZZbpvdzz3-aJiiEm7rPyD/view?usp=drivesdk",
+      "bytes": 70058,
+      "lines": 1250,
+      "sha256": "5084577090c4886f3b94467c201b2eac74d35c1bf892a998cd7bc66fa9a023eb",
+      "py_compile_ok": true
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v6_qa.jpg",
+      "drive_file_id": "1aSHtLc_zGbZ2XWpfHM7AArhY-OcYFPK_",
+      "view_url": "https://drive.google.com/file/d/1aSHtLc_zGbZ2XWpfHM7AArhY-OcYFPK_/view?usp=drivesdk",
+      "bytes": 389415,
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "sha256": "1a2a3dd4c944c540226122c8437c105456d681425709db594fbae71382b7941e"
+    }
+  },
+  "upgrades_v5_to_v6": [
+    "Chuỗi tự động dò phiên bản mới nhất ưu tiên v6 -> v5 -> v4 -> v3 -> v2 -> v1.",
+    "Bổ sung Cổng Cứng TANGENT VEC4: kiểm tra độ lệch vector đơn vị XYZ (tangent_unit_max_dev <= 0.01) và tính hợp lệ hệ tay w ∈ {-1.0, +1.0} (tangent_bad_w_count == 0).",
+    "Bổ sung thang điểm pbr_v6_score (100 điểm) & pbr_v6_breakdown, tương thích ngược đầy đủ với pbr_v5_score và pbr_v4_score.",
+    "Mở rộng bộ tự kiểm định từ 5/5 lên 6/6 kịch bản, bổ sung case_6_fail_bad_tangent (độ dài tangent 2.5 -> dev=1.5, w=0.0 -> 226 lỗi hệ tay)."
+  ],
+  "verification": {
+    "self_test": {
+      "passed": true,
+      "total_cases": 6,
+      "passed_cases": 6,
+      "cases": {
+        "case_1_pass": {"status": "PASS", "pbr_v6_score": 100, "triangles": 448, "draw_calls": 1, "tangent_frame_ok": true},
+        "case_2_fail_nan_pivot": {"status": "FAIL", "caught_issues": 2, "zero_nan_inf": false, "pivot_min_y": 0.45},
+        "case_3_fail_uv_pbr": {"status": "FAIL", "caught_issues": 2, "uv_oob_count": 1, "material_factors_valid": false},
+        "case_4_fail_unnorm_normal": {"status": "FAIL", "caught_issues": 1, "unit_normal_max_dev": 0.8},
+        "case_5_fail_degenerate_tri": {"status": "FAIL", "caught_issues": 1, "degenerate_triangles": 1},
+        "case_6_fail_bad_tangent": {"status": "FAIL", "caught_issues": 2, "tangent_unit_max_dev": 1.5, "tangent_bad_w_count": 226}
+      }
+    },
+    "live_hero_glb_audit": {
+      "sample_asset": "PG19 bld_shrine_bronze_drum.glb (v6.0)",
+      "status": "PASS",
+      "pbr_v6_score": 100,
+      "triangles": 2826,
+      "draw_calls": 4,
+      "file_bytes": 795896,
+      "file_mb": 0.759,
+      "pbr_channels_present": 5,
+      "max_texture_px": 512,
+      "pivot_min_y": 0.0,
+      "unit_normal_max_dev": 0.0,
+      "degenerate_triangles": 0,
+      "tangent_frame_ok": true,
+      "tangent_unit_max_dev": 0.0,
+      "tangent_bad_w_count": 0,
+      "issues_count": 0
+    }
+  }
+}

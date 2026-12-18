@@ -1,0 +1,60 @@
+{
+  "task_id": "REFINE_PG03_v7",
+  "asset_id": "PG03",
+  "version": "7.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "worker_id": "pg30_f4a9",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-17T20:06:25Z",
+  "status": "PASS",
+  "overall_qa_score": 100,
+  "previous_version_reference": {
+    "spec_file": "waves_campaign_aulac_v6.json",
+    "spec_file_id": "1CeODI3a4bmJlSsEJH8Sep2iRVUjfov68",
+    "report_file": "REFINE_PG03_v6_report.json",
+    "report_file_id": "1HNoxzVWkDtDEbrIhhYHWcQpNVyWVstAP"
+  },
+  "deliverables": {
+    "spec_json": {
+      "file_name": "waves_campaign_aulac_v7.json",
+      "drive_file_id": "1ZgrZG6EYGJYODkXw8j5HrBmHa7gYQ0ak",
+      "view_url": "https://drive.google.com/file/d/1ZgrZG6EYGJYODkXw8j5HrBmHa7gYQ0ak/view?usp=drivesdk",
+      "parent_folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "size_bytes": 182435,
+      "sha256": "e51a01596e48dafe5d4d89d982a554b6951da97e5f057d31101d52da75543613"
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG03_waves_campaign_v7_qa.jpg",
+      "drive_file_id": "1zprk4nxcOpGSseir082YAxK4WhyMsZeG",
+      "view_url": "https://drive.google.com/file/d/1zprk4nxcOpGSseir082YAxK4WhyMsZeG/view?usp=drivesdk",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 334871,
+      "sha256": "2c63ea005ed91bd817359e44524155316f34a939efa6901fec883b0c4667653e"
+    },
+    "lock_file_id": "1meRJdhkXRDD2LZIYNBQSZSVKhSuIJa11"
+  },
+  "v7_upgrade_highlights": [
+    "Added v7_ring_crossing_profile on all 8 3D routes computing exact 3D arc distances to RING_OUTER (105m), RING_MIDDLE (68m), PG19 aura (42m), RING_INNER (32m), and annulus segment lengths.",
+    "Added v7_ring_breach_and_counterplay_matrix across all 6 waves with earliest ring-breach ETAs, 4-corridor EHP pressure share (North/East/West/Hoang Giang River), recommended Aulac counterplay slots, and resource economy ROI.",
+    "Added v7_lighting_weather_and_pbr_atmosphere_schedule mapping all 6 waves to ASSET_STYLE_CONTRACT.json v2.0 Stylized PBR sun angles, Kelvin (5600K down to 2950K), atmospheric fog, Dong Son bronze specular boost (1.08x-1.38x), and torch HDR (1.00x-3.10x).",
+    "Added v7_dynamic_lod_and_instancing_budget verifying all 6 waves stay well inside the 60 FPS realtime budget (peak 90,468 enemy triangles with LOD0/1/2 vs 180,000 cap; max 16 GPU instancing batches).",
+    "Updated v7_live_campaign_asset_sync linking 22 live v7 Drive reports plus 7 live v6 Drive reports with 100% backward compatibility (v1-v6)."
+  ],
+  "qa_checks": {
+    "utf8_clean_no_bom_no_replacement": true,
+    "zero_nan_or_inf": true,
+    "zero_todo_placeholders": true,
+    "ring_eta_monotonic_physics_ok": true,
+    "all_waves_within_60fps_lod_budget": true,
+    "peak_enemy_triangles_with_lod": 90468,
+    "max_enemy_triangle_budget": 180000,
+    "wave_count": 6,
+    "route_count_3d": 8,
+    "total_combatants": 340,
+    "total_campaign_ehp": 121703.2,
+    "visual_qa_contact_sheet_verified": true
+  }
+}

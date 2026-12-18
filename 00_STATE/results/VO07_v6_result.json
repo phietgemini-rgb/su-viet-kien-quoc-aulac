@@ -1,0 +1,82 @@
+{
+  "schema_version": "6.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO07",
+  "lock_id": "REFINE_VO07_v6",
+  "phase": "phase_6_release_candidate",
+  "release_candidate": "rc-steam-1.0",
+  "target_profile": "SteamDeck_60FPS",
+  "worker_id": "vo07_v6_a8f2",
+  "account": "phiet.veo01@gmail.com",
+  "schedule_name": "AULAC_VO07",
+  "completed_at_utc": "2026-12-17T18:50:15Z",
+  "proposed_status": "ready_for_qa",
+  "asset_title": "Chiến thuyền mũi cong Đông Sơn — Release Candidate v6.0.0",
+  "style_contract_version": "2.0.0",
+  "lock_file_id": "1bSixIudId9Mpl9LQStd1HI6_mhW6aAte",
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_warboat.glb",
+      "drive_file_id": "1R7uDO5wmftptD8EsRgm37VRTeQDWis0k",
+      "view_url": "https://drive.google.com/file/d/1R7uDO5wmftptD8EsRgm37VRTeQDWis0k/view?usp=drivesdk",
+      "bytes": 620060,
+      "size_kb": 605.53,
+      "sha256": "20985ac87d713b41bfd2e75e51a2a13155391407a67d4e5d5a53ed1a42914eae"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO07_warboat_qa.jpg",
+      "drive_file_id": "1uJSJzHTdmplp6vYIU-ZHIze-vj3eu5b0",
+      "view_url": "https://drive.google.com/file/d/1uJSJzHTdmplp6vYIU-ZHIze-vj3eu5b0/view?usp=drivesdk",
+      "bytes": 328672,
+      "size_kb": 320.97,
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "sha256": "0961e36496f7552274950ae1c38322f7cd493c9618d11d8cebedb0dfc88acbb4"
+    }
+  ],
+  "metrics": {
+    "triangles": 1107,
+    "vertices_indexed": 2318,
+    "draw_calls": 3,
+    "glb_size_kb": 605.53,
+    "crease_angle_deg": 36.0,
+    "has_tangent_vec4": true,
+    "texture_tier": "v5_gold_hd",
+    "pbr_textures": "4x 512x512 HD (3 Albedo JPEG Q82 + 1 Dong Son Emissive PNG) + 6x 256x256 PNG (3 Normal + 3 ORM)",
+    "packed_textures_total": 10,
+    "emissive_materials": 1,
+    "emissive_factor": [0.22, 0.14, 0.04],
+    "node_count": 14,
+    "socket_count": 10,
+    "socket_nodes": [
+      "Socket_Crossbow_Muzzle",
+      "Socket_Turret_Pivot",
+      "Socket_Bow_Prow_VFX",
+      "Socket_Bow_Wake",
+      "Socket_Stern_Wake",
+      "Socket_Oar_Splash_L",
+      "Socket_Oar_Splash_R",
+      "Socket_War_Drum_Audio",
+      "Socket_Banner_Flag_VFX",
+      "Socket_Unit_HUD"
+    ],
+    "dual_gltf_asset_extras": true,
+    "steam_deck_60fps_ready": true,
+    "bounds_min": [-1.8119, 0.0, -3.98],
+    "bounds_max": [1.8119, 2.64, 3.98],
+    "dimensions_m": [3.624, 2.64, 7.96],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v6.0.0 (1QVbSTGcV1Agd3MOxcCwjWrPiN-NnCuMW)",
+    "command": "--tasks VO07 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all",
+    "summary": "EXIT 0 | Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1",
+    "visual_inspection": "PASS — 6 góc 2x-SSAA sắc nét (mũi Chim Lạc, thân thuyền sơn mài đỏ, mái lầu bắn nỏ, trống đồng, cờ hiệu), MIN_Y=0.000m, không lỗi xuyên cắt."
+  },
+  "v6_release_candidate_upgrades": [
+    "Bổ sung metadata kép chuẩn Release Candidate v6.0.0 tại cả gltf.extras lẫn gltf.asset.extras (schema_version 6.0.0, phase_6_release_candidate, rc-steam-1.0, SteamDeck_60FPS).",
+    "Tối ưu 3 bản đồ Albedo 512x512 JPEG Q82 kèm Emissive Đông Sơn 512x512 PNG và 6 bản đồ Normal/ORM 256x256 PNG (10 texture, 605.53 KB <= 614.4 KB).",
+    "Vượt kiểm định VO30 v6.0.0 với cờ chặt nhất (--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --require-all): PASS 2/2, 0 WARN, 0 FAIL."
+  ]
+}

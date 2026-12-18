@@ -1,0 +1,49 @@
+{
+  "job_id": "REFINE_PG28_v7",
+  "task_id": "PG28",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg28_b72a",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-17T19:19:30Z",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "asset_version": "7.0.0",
+  "supersedes_version": "6.0.0",
+  "qa_status": "PASS",
+  "deliverables": {
+    "asset_json": {
+      "path": "02_ASSETS_3D/environment/env_sky_lighting_presets.json",
+      "file_id": "1BzZpw7QxokXy4pBtIhhim9WYyfuTKawB",
+      "view_url": "https://drive.google.com/file/d/1BzZpw7QxokXy4pBtIhhim9WYyfuTKawB/view?usp=drivesdk",
+      "bytes": 81940,
+      "sha256": "eefadfaf0a10d26570cad2f872e1b1c748cb24449ae3c8cced34886685d4b525"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG28_lighting_v7_qa.jpg",
+      "file_id": "1nQgS_YH-cQyStNFVy3590xdJgNdsZV13",
+      "view_url": "https://drive.google.com/file/d/1nQgS_YH-cQyStNFVy3590xdJgNdsZV13/view?usp=drivesdk",
+      "resolution": "1600x1200",
+      "bytes": 553188,
+      "jpeg_quality": 95
+    }
+  },
+  "v7_upgrades_summary": [
+    "fog_of_war_lighting_v7 & per-preset fog_of_war_preset_v7: Volumetric Fog-of-War Veil (Active Vision / Explored Shroud / Unexplored Veil) with per-preset ACES-compensated shroud luminance scale (0.48 midday, 0.54 dawn/dusk/night) and soft 6.5m edge feather.",
+    "combat_vfx_light_injection_v7: Transient combat point/area light curves (no_than_golden_barrage, dong_son_war_drum_pulse, siege_ram_fire_impact, hoang_giang_river_ambush_flare) capped at 6 concurrent lights with priority eviction and ACES radiance clamp 4.2.",
+    "co_loa_gi_probe_grid_v7 & per-preset gi_sh_bounce_v7: L2 Spherical Harmonics GI bounce grid across 4 Co Loa citadel zones (outer rammed-earth ring, moat & bamboo belt, inner palace courtyard, Hoang Giang harbor).",
+    "threejs_uniform_bindings_v7: Extended AuLacLightingV7UBO (20 uniforms, 288 bytes std140-aligned) for Three.js r160+ WebGL2/WebGPU, preserving 100% of v1-v6 keys with 0 NaN/Inf/TODO."
+  ],
+  "v7_tactical_audit_metrics": {
+    "dawn_build":  {"active_to_shroud_ratio": 1.77, "shroud_to_unexplored_ratio": 2.77, "peak_aces_max": 0.959, "pass": true},
+    "noon_sun":    {"active_to_shroud_ratio": 1.83, "shroud_to_unexplored_ratio": 2.30, "peak_aces_max": 0.961, "pass": true},
+    "dusk_alert":  {"active_to_shroud_ratio": 1.78, "shroud_to_unexplored_ratio": 2.67, "peak_aces_max": 0.9566, "pass": true},
+    "night_siege": {"active_to_shroud_ratio": 2.62, "shroud_to_unexplored_ratio": 3.54, "peak_aces_max": 0.9402, "pass": true}
+  },
+  "validation_checks": {
+    "utf8_valid": true,
+    "nan_or_inf_count": 0,
+    "todo_or_ellipsis_count": 0,
+    "backward_compatible_v1_to_v6": true,
+    "visual_qa_inspected": true
+  }
+}

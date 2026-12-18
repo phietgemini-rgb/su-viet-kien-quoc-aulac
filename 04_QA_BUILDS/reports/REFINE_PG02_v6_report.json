@@ -1,0 +1,62 @@
+{
+  "job_id": "REFINE_PG02_v6",
+  "task_id": "PG02",
+  "phase": "phase_2_stylized_pbr_v6",
+  "target_version": "6.0",
+  "schema_version": "6.0.0",
+  "style_contract_version": "2.0.0",
+  "worker_id": "pg01_c6f8",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG01",
+  "status": "completed",
+  "qa_status": "PASS",
+  "completed_at_utc": "2026-12-17T19:15:30Z",
+  "lock_ref": {
+    "file_name": "REFINE_PG02_v6.lock.json",
+    "file_id": "1f-TNfEFGQhogj_3av0xKY8yj9ASqGZMf"
+  },
+  "deliverables": {
+    "spec_json": {
+      "path": "01_DATA_REFS/specs/buildings_catalog_v6.json",
+      "drive_file_id": "1hFfXxHjQSlXI0v50UOoD0Z3r7ZR26KDG",
+      "view_url": "https://drive.google.com/file/d/1hFfXxHjQSlXI0v50UOoD0Z3r7ZR26KDG/view?usp=drivesdk",
+      "size_bytes": 242569,
+      "size_kb": 236.88,
+      "sha256": "d541e9d5dc8409c5f2bebd8fa915f22648bf35f29bfc665a12f92967ac51b2eb"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG02_buildings_catalog_v6_qa.jpg",
+      "drive_file_id": "1sjhJuLyPZCqrUhW8g328s3Chzdod-a_f",
+      "view_url": "https://drive.google.com/file/d/1sjhJuLyPZCqrUhW8g328s3Chzdod-a_f/view?usp=drivesdk",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 330157,
+      "size_kb": 322.42,
+      "sha256": "ab6a2e0016deea39ff36b7b9d1644fa34d809cb88d365b0df678b2200e985dfe"
+    }
+  },
+  "qa_checks": {
+    "verdict": "PASS",
+    "backward_compatibility_v1_to_v5": true,
+    "core_buildings_count": 10,
+    "core_tiers_l1_l3_count": 30,
+    "companion_structures_count": 6,
+    "all_monotonic_ehp_pass": true,
+    "all_monotonic_height_pass": true,
+    "all_monotonic_cumulative_cost_pass": true,
+    "v6_completed_mapped_assets": 15,
+    "v6_in_progress_locked_assets": 1,
+    "total_mapped_assets": 16,
+    "v6_completion_pct": 93.75,
+    "zero_nan_inf": true,
+    "utf8_clean": true,
+    "zero_todo_placeholders": true
+  },
+  "v6_upgrade_highlights": [
+    "Nâng cấp schema_version từ 5.0.0 lên 6.0.0, bảo toàn 100% khóa tương thích ngược v1–v5 (10 công trình chính × 3 cấp = 30 tầng + 6 công trình phụ trợ).",
+    "Bổ sung v6_live_asset_sync_manifest đồng bộ trực tiếp 15/16 (93,75%) tài sản PG05..PG20 đã hoàn tất v6 trên Google Drive (PG12 đang khóa triển khai v6) kèm liên kết chéo PG01 v6, PG03 v6 và bộ kiểm định PG30 v6.0.",
+    "Bổ sung v6_ring_allocation_and_economy_simulation tính toán chi phí cộng dồn L1→L3, số lượt hoàn vốn kinh tế, mật độ EHP/m2, diện tích phủ hỏa lực và chỉ mục phân bổ 3 vòng thành Cổ Loa.",
+    "Bổ sung v6_pbr_audit_gate_requirements khớp bộ kiểm định PG30 v6.0 (400–3.500 tris, <= 4 DC, target 1 DC/cấp, <= 1,5 MB, 6 kênh PBR gồm Emissive đêm công thành).",
+    "Xuất bảng ảnh QA 4 biểu đồ 1600×1080 JPEG Q95 (EHP log-scale, chiều cao +Y & diện tích đáy, phân tán chi phí–EHP–DPS, ma trận đồng bộ 16 tài sản v6)."
+  ]
+}

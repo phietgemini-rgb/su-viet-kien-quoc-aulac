@@ -1,0 +1,68 @@
+{
+  "schema_version": "3.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO24",
+  "refine_task_id": "REFINE_VO24_v3",
+  "phase": "phase3_tactical_pbr_v3",
+  "worker_id": "vo24_7c4a",
+  "schedule_name": "AULAC_VO24",
+  "account": "phiet.veo01@gmail.com",
+  "lane": "UI_CODE_PACKAGING",
+  "title": "Nâng cấp Masterwork HUD Steam v3.0.0 — 16 Icon vector SVG quân đội, kỹ năng & tài nguyên (Cross-Module Sync)",
+  "proposed_status": "ready_for_qa",
+  "version": 3,
+  "lock_file": "REFINE_VO24_v3.lock.json",
+  "lock_file_id": "17tY1R9_wbTVPXyowKoydhqgXS-6Eco9e",
+  "finished_at_utc": "2026-12-17T15:46:00Z",
+  "deliverables": [
+    "03_SOURCE_CODE/ui/ui_icons_units_skills_svg.json",
+    "04_QA_BUILDS/contact_sheets/VO24_icons_units_skills_qa_v3.jpg",
+    "04_QA_BUILDS/reports/REFINE_VO24_v3_report.json"
+  ],
+  "deliverables_detail": [
+    {
+      "path": "03_SOURCE_CODE/ui/ui_icons_units_skills_svg.json",
+      "drive_file_id": "1479Sgr6qNAxrLxZpov1VALOj3QecVd5W",
+      "folder_id": "17Nh9EEXqIBkOC_JZsVKcE9m0gpqFtIMx",
+      "mime_type": "application/json",
+      "bytes": 272003,
+      "sha256": "04ab2dcec621fec131401f970c42bd0539500d64a979efac7f679c4c0dcf04be",
+      "icon_count": 16,
+      "view_url": "https://drive.google.com/file/d/1479Sgr6qNAxrLxZpov1VALOj3QecVd5W/view?usp=drivesdk"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO24_icons_units_skills_qa_v3.jpg",
+      "drive_file_id": "1pXDqgz2QGJq89iJsS8Qk0xeugwHSl3dP",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "mime_type": "image/jpeg",
+      "dimensions_px": [1600, 1080],
+      "jpeg_quality": 95,
+      "bytes": 640525,
+      "sha256": "c2ba913ededf3deaebb3c380f74056163333d4924841f211fd028be175a013db",
+      "view_url": "https://drive.google.com/file/d/1pXDqgz2QGJq89iJsS8Qk0xeugwHSl3dP/view?usp=drivesdk"
+    },
+    {
+      "path": "04_QA_BUILDS/reports/REFINE_VO24_v3_report.json",
+      "drive_file_id": "12TU5tfSyci2JDnoUD0DAjlCaB9obeu1s",
+      "folder_id": "1v_AIDtexnY-Vej-ryKzjgV15-RIr5oZP",
+      "mime_type": "application/json",
+      "bytes": 1991,
+      "view_url": "https://drive.google.com/file/d/12TU5tfSyci2JDnoUD0DAjlCaB9obeu1s/view?usp=drivesdk"
+    }
+  ],
+  "qa_checks": {
+    "vo30_audit_json": "PASS",
+    "vo30_audit_jpg": "PASS",
+    "xml_well_formed_16_of_16": true,
+    "pbr_gradient_shaders": 115,
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "zero_truncation_tokens": true,
+    "rfc_data_uri_escaped_hash": true,
+    "svg_dom_4_layers": true,
+    "cross_module_hooks_synced": ["PG01", "PG03", "VO01..VO10", "VO19", "VO22", "VO26", "VO27", "VO28", "VO29"],
+    "steam_deck_and_colorblind_safe": true,
+    "visual_qa_inspected": true
+  },
+  "notes": "Lượt lịch AULAC_VO24 xác nhận Pha 1 (30/30) và Pha 2 (30/30) đã hoàn tất, tiến hành nâng cấp Pha 3 (v3.0.0 Masterwork HUD Steam) cho trọng tâm VO24: tái cấu trúc 16/16 SVG theo DOM 4 lớp ngữ nghĩa, thêm hoa văn mặt trời Đông Sơn 8 tia, viền specular vát cạnh 2 tầng, dấu hiệu phân nhóm Colorblind-Safe (diamond/star_diamond/shield_chevron/warning_triangle), đồng bộ liên-module PG01/PG03/VO01..VO10/VO19/VO22/VO26/VO27/VO28/VO29, cấu hình Steam Deck/4K DPI và 16 khe gamepad radial; kiểm định đạt PASS 100% qua qa_units_ui_audit_pack.py --strict-pbr --strict-v3 và xuất ảnh QA 4x-SSAA 1600x1080 JPEG Q95."
+}

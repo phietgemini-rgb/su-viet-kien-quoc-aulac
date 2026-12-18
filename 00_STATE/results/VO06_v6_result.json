@@ -1,0 +1,90 @@
+{
+  "schema_version": "6.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": 6,
+  "tier": "release_candidate_v6",
+  "task_id": "VO06",
+  "title": "Mô hình 3D Voi chiến Âu Lạc — Steam 1.0 Release Candidate PBR v6.0.0",
+  "lane": "ASSET_UNIT_AULAC",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo12loop_v6_3f8c",
+  "schedule_name": "AULAC_VO12",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T18:33:15Z",
+  "lock_file": {
+    "name": "REFINE_VO06_v6.lock.json",
+    "drive_file_id": "1-nyL6kaThumvNkmkIzpFxSJUd9XnfZm7",
+    "locked_at_utc": "2026-12-17T18:30:10Z"
+  },
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_war_elephant.glb",
+      "file_name": "unit_aulac_war_elephant.glb",
+      "mime_type": "model/gltf-binary",
+      "drive_file_id": "17r_cO4i_qD41evAK-hRID6T-RBjb1uo1",
+      "view_url": "https://drive.google.com/file/d/17r_cO4i_qD41evAK-hRID6T-RBjb1uo1/view?usp=drivesdk",
+      "bytes": 621712,
+      "size_kb": 607.14,
+      "sha256": "b99789973f3d647511e0f82c939b2913b59195106074f11fbbb5c2ee8f258060"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO06_elephant_qa.jpg",
+      "file_name": "VO06_elephant_qa.jpg",
+      "mime_type": "image/jpeg",
+      "drive_file_id": "19iCzPeKjZ_k59FNPHetYUgl5qwT3tWx7",
+      "view_url": "https://drive.google.com/file/d/19iCzPeKjZ_k59FNPHetYUgl5qwT3tWx7/view?usp=drivesdk",
+      "bytes": 516758,
+      "size_kb": 504.65,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "sha256": "8d90c68ee13196f4f9b5222b57a37514238edffd888a011a5fad08352f7f463d"
+    }
+  ],
+  "geometry_and_pbr_metrics": {
+    "triangles": 1194,
+    "indexed_vertices": 1729,
+    "unindexed_vertices": 3582,
+    "vertex_reduction_pct": 51.7,
+    "draw_calls": 3,
+    "crease_angle_deg": 36.0,
+    "max_normal_unit_error": 5.96e-08,
+    "max_tangent_dot_normal": 5.96e-08,
+    "nan_inf_count": 0,
+    "bbox_min": [-0.76, 0.0, -1.2754],
+    "bbox_max": [0.76, 3.404, 2.7422],
+    "dimensions_m": [1.52, 3.404, 4.0176],
+    "pivot": [0.0, 0.0, 0.0],
+    "total_textures_count": 10,
+    "texture_profile": "4x512px HD Albedo/Emissive + 6x256px PNG Lossless Normal/ORM",
+    "total_textures_kb": 509.4,
+    "materials": [
+      "Mat_PBR_Elephant_Hide_Tusks_Mahout",
+      "Mat_PBR_Elephant_Lacquer_Howdah",
+      "Mat_PBR_Elephant_DongSon_Bronze_Armor"
+    ],
+    "bronze_emissive_factor": [0.22, 0.16, 0.04],
+    "socket_nodes": [
+      "Socket_Trunk_Tip_VFX",
+      "Socket_Tusk_L_Gore",
+      "Socket_Tusk_R_Gore",
+      "Socket_Howdah_Archer_1",
+      "Socket_Howdah_Archer_2",
+      "Socket_Mahout_Seat",
+      "Socket_Brow_Armor_VFX",
+      "Socket_Unit_Audio",
+      "Socket_Unit_HUD",
+      "Socket_Unit_Ground"
+    ],
+    "dual_extras_metadata": true,
+    "steamdeck_60fps_ready": true
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v5.0.0",
+    "auditor_drive_id": "1C5BVud-cjINEtglxYhMsoNY6kiSpjKv8",
+    "flags": "--tasks VO06 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1",
+    "visual_qa_verified": true,
+    "visual_qa_notes": "6 góc chiếu (Trước/Sau/Hero 3-4/Trái/Phải/Trên xuống) và dải 10 bản đồ PBR hiển thị rõ ràng, sắc nét; giáp trán đồng Đông Sơn, bành voi sơn mài đỏ, quản tượng và ngà/vòi đúng hướng +Z, bám đất Y=0, không chồng lấp nhãn hay rách khối."
+  }
+}

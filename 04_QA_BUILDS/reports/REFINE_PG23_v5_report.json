@@ -1,0 +1,104 @@
+{
+  "job_id": "REFINE_PG23_v5",
+  "task_id": "PG23",
+  "phase": "phase_2_refine_v5",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg23_fe51",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T17:21:25Z",
+  "style_contract": {
+    "name": "ASSET_STYLE_CONTRACT.json",
+    "version": "2.0.0",
+    "drive_file_id": "1ItsgsnG9c-Mv2Kp2UE5u4rdSviwPExv5",
+    "style_target": "Stylized PBR Painterly Realism v5.0 (Age of Empires IV / Manor Lords)"
+  },
+  "previous_version": {
+    "report_id": "1tDSmTtWOm61VQRgS0z1CNRtvUny5LU-Y",
+    "glb_id": "1TBE6jLBsr3ItxKsOqhvcn99xvoQ7-02q",
+    "triangles": 1195,
+    "vertices": 1876,
+    "size_bytes": 731236,
+    "file_size_kb": 714.1,
+    "normal_max_dev": {
+      "mat_hoang_giang_limestone_moss": 0.1386,
+      "mat_coloa_rammed_earth_bank": 0.1175,
+      "mat_ironwood_bamboo_bronze_tie": 0.1799
+    }
+  },
+  "outputs": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs.glb",
+      "drive_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "drive_file_id": "1eHYgoAjQ6sCkcDIO3cbgD6NEkkB4WxLQ",
+      "view_url": "https://drive.google.com/file/d/1eHYgoAjQ6sCkcDIO3cbgD6NEkkB4WxLQ/view?usp=drivesdk",
+      "size_bytes": 844320,
+      "size_kb": 824.53,
+      "sha256": "9c35e02f17ecc4a8a679c38fc36857f231f13060c9263daa433dcb4a9339cd65"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG23_rocks_v5_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1UubS4t913e3O0p-4MIdNmdtKPG0HfqeR",
+      "view_url": "https://drive.google.com/file/d/1UubS4t913e3O0p-4MIdNmdtKPG0HfqeR/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 636839,
+      "sha256": "aa77f1acf9692ea3de45451d2ccca0a8736b4e84d16ef44a6018da25af4746d8"
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "triangles": 1195,
+    "poly_budget_env": "150-1500",
+    "vertices": 1876,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "file_size_kb": 824.53,
+    "max_file_size_kb": 1024.0,
+    "textures_count": 9,
+    "albedo_px": 512,
+    "normal_px": 512,
+    "orm_px": 512,
+    "normal_max_dev": {
+      "mat_hoang_giang_limestone_moss": 0.0723,
+      "mat_coloa_rammed_earth_bank": 0.0520,
+      "mat_ironwood_bamboo_bronze_tie": 0.0701
+    },
+    "crease_angle_deg": 38.0,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-3.2396, 0.0, -2.1596],
+    "bbox_max": [3.2396, 3.0708, 2.1596],
+    "nan_inf_count": 0,
+    "nodes_preserved": [
+      {
+        "name": "Rocks_Cliffs_And_Riprap",
+        "triangles": 600,
+        "vertices": 953,
+        "material": "mat_hoang_giang_limestone_moss"
+      },
+      {
+        "name": "Riverbank_Rammed_Earth",
+        "triangles": 193,
+        "vertices": 179,
+        "material": "mat_coloa_rammed_earth_bank"
+      },
+      {
+        "name": "Embankment_Ironwood_Bamboo",
+        "triangles": 402,
+        "vertices": 744,
+        "material": "mat_ironwood_bamboo_bronze_tie"
+      }
+    ],
+    "qa_verdict": "PASS"
+  },
+  "v4_to_v5_upgrades": [
+    "Nâng chất lượng nén cả 3 bản đồ Normal Map 512x512 lên JPEG Q98 4:4:4 (subsampling=0, optimize=True), giảm ~2,3x sai số độ dài pháp tuyến (limestone: 0,1386 -> 0,0723; rammed earth: 0,1175 -> 0,0520; ironwood/bamboo/bronze: 0,1799 -> 0,0701) mà vẫn giữ trọn dung lượng 824,53 KB <= 1.024 KB.",
+    "Tăng cường phản xạ ẩm (wet shoreline roughness 0,22) tại chân đá vôi sát mép nước sông Hoàng Giang trong ORM map.",
+    "Giữ nguyên 100% 3 node gốc, bờ đất nện kín khít 360 độ, 1.195 tris, 3/3 draw calls, smooth normals <= 38 độ, pivot (0,0,0), 0 NaN/Inf."
+  ],
+  "lock_file_id": "1o_uvoEueOTJX1ISwRFz-igyuwyzOTtK7"
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": "6.0.0",
+  "phase": "phase_6_release_candidate_v6",
+  "task_id": "VO23",
+  "action": "REFINE_VO23_v6",
+  "worker_id": "vo23_8c3a",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at_utc": "2026-12-17T18:23:08Z",
+  "deliverable": {
+    "path": "03_SOURCE_CODE/ui/ui_icons_buildings_svg.json",
+    "size_bytes": 383834,
+    "sha256": "b3a77ed69e553853b29f6c50490fea00e296927a654896ae7347529a9cef39b9",
+    "icon_count": 16
+  },
+  "qa_contact_sheet": {
+    "path": "04_QA_BUILDS/contact_sheets/VO23_icons_buildings_qa_v6.jpg",
+    "dimensions_px": [
+      1600,
+      1120
+    ],
+    "quality": 95,
+    "size_bytes": 794384,
+    "sha256": "2623b7211598cfd218c57988f37584b06e933cd4e85b66645fde73b1a09fd7f2",
+    "renderer": "PyCairo 4x-SSAA True-SVG + PIL (Normal 92px + Hover 64px + Disabled 64px + Steam Deck Mini 32px)"
+  },
+  "auditor": {
+    "script": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "version": "5.0.0",
+    "drive_file_id": "1C5BVud-cjINEtglxYhMsoNY6kiSpjKv8",
+    "flags": "--tasks VO23 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --require-all --no-write",
+    "exit_code": 0,
+    "status": "PASS",
+    "warnings": 0,
+    "errors": 0
+  },
+  "upgrades_v5_to_v6": [
+    "Đồng bộ trực tiếp với buildings_catalog_v5.json (v5_combat_economy_and_roi_analytics + v5_live_asset_sync_manifest): nhúng v6_hud_tooltip_economy_roi (EHP/m², DPS L3, tổng chi phí nâng cấp L1-L3, liên kết báo cáo PG v5 14/14) cùng chuỗi tooltip song ngữ VI/EN cho từng icon.",
+    "Bổ sung v6_release_candidate_hud_bundle chứa bộ CSS custom property design tokens (--aulac-icon-*), chuẩn mipmap DPI (32/48/64/96/128/256px) và kiểm chứng độ sắc nét Steam Deck 32px.",
+    "Nâng cấp toàn bộ 16 thẻ <svg> lên data-version='6.0.0' data-release-tier='rc-steam-1.0' (16/16 XML hợp lệ, 0 ký tự '#' thô trong RFC-3986 Data-URI, cập nhật SHA-256 từng SVG) và giữ tương thích ngược 100% với v1..v5.",
+    "Vượt qua kiểm định VO30 qa_units_ui_audit_pack.py v5.0.0 với toàn bộ cờ nghiêm ngặt (--strict-pbr --strict-v3 --strict-v4 --strict-v5 --require-all): PASS 1/1, 0 lỗi, 0 cảnh báo.",
+    "Xuất bảng kiểm định VO23_icons_buildings_qa_v6.jpg (1600x1120 JPEG Q95) hiển thị 4 trạng thái/kích thước True-SVG 4x-SSAA (Normal 92px, Hover 64px, Disabled 64px, Mini 32px Steam Deck) kèm chỉ số ROI/EHP/DPS v5."
+  ]
+}

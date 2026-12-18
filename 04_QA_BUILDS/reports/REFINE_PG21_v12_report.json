@@ -1,0 +1,102 @@
+{
+  "job_id": "REFINE_PG21_v12",
+  "task_id": "PG21",
+  "version": "v12.0",
+  "worker_id": "pg21_e7c2",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "category": "environment",
+  "asset_name": "env_bamboo_groves.glb",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism)",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-18T00:37:00Z",
+  "deliverables": {
+    "glb_file_id": "1mT69qnp2ZtpfITezRMnGKvn20UqonIiz",
+    "glb_view_url": "https://drive.google.com/file/d/1mT69qnp2ZtpfITezRMnGKvn20UqonIiz/view?usp=drivesdk",
+    "glb_size_bytes": 1026460,
+    "glb_sha256": "199849e8bd65e41b38c00b394ab666d2da2dcc4c48f14a0440572b5745279ee8",
+    "qa_sheet_file_id": "1eXoSrYm3fyXoLyl6P7pgHCut1DfkNSfx",
+    "qa_sheet_view_url": "https://drive.google.com/file/d/1eXoSrYm3fyXoLyl6P7pgHCut1DfkNSfx/view?usp=drivesdk",
+    "qa_sheet_size_bytes": 587191,
+    "qa_sheet_resolution": "1600x1060",
+    "qa_sheet_sha256": "eb884a3c899af90876b6559a93aa77d16967737416940ae424f0beb686d4419b",
+    "lock_file_id": "19ZiX2JwPytX_YxJlQ25B8IWuZvc7vtbO"
+  },
+  "geometry_and_pbr_metrics": {
+    "node_names": ["Bamboo_Small", "Bamboo_Dense", "Bamboo_Border", "Aulac_Bamboo_Groves_v12_Root"],
+    "triangles": 1448,
+    "vertices": 2079,
+    "draw_calls": 3,
+    "max_texture_px": 512,
+    "textures_pure_lossless_png_bytes": {
+      "albedo_512": 313764,
+      "normal_512": 347792,
+      "orm_512": 237053,
+      "emissive_512": 15191
+    },
+    "tangent_vec4_primitives": "3/3",
+    "smooth_normal_ratio_pct": 66.91,
+    "max_vtx_nrm_dev": 1.19e-7,
+    "min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "bbox_span_x_m": 13.197,
+    "bbox_height_y_m": 6.25,
+    "bbox_span_z_m": 4.646,
+    "nan_inf_count": 0,
+    "oob_index_count": 0,
+    "uv_oob_count": 0,
+    "unaligned_bv_count": 0,
+    "oob_bv_count": 0,
+    "orphan_image_count": 0
+  },
+  "audit_results": {
+    "qa_buildings_env_audit_pack_v11": {
+      "script_id": "1D5R-9hpP_7YIrXXHTmu_AKBDmpKXVsJC",
+      "glb_hard_gates": "16/16 PASS",
+      "glb_score": 100.0,
+      "jpg_hard_gates": "4/4 PASS",
+      "jpg_score": 100.0,
+      "G11_LOSSLESS_NORMAL": {
+        "format": "PNG",
+        "max_dev": 0.00368,
+        "negZ_pct": 0.0
+      },
+      "G12_ORM_EMISSIVE": {
+        "AO": 0.838,
+        "R_std": 0.203,
+        "M_max": 0.0,
+        "Emis": true
+      },
+      "G13_CREASE_BEVEL_38DEG": {
+        "p95_welded_dihedral_deg": 16.64,
+        "gt_38_deg_pct": 0.0,
+        "gt_55_deg_pct": 0.0,
+        "degen_tri_pct": 0.0
+      },
+      "G14_ALBEDO_PAINTERLY": {
+        "L_mean": 0.3532,
+        "L_std": 0.1220,
+        "S_std": 0.0566
+      },
+      "G15_PIVOT_XZ_SCALE": {
+        "pivot_xz_offset_m": 0.0,
+        "height_y_m": 6.25
+      },
+      "G16_GLTF_PACKING": {
+        "unaligned_bv_count": 0,
+        "oob_bv_count": 0,
+        "orphan_image_count": 0
+      }
+    },
+    "qa_buildings_env_audit_pack_v10": {
+      "script_id": "1CUP_XyMXXhbgrA-72Hhv2V-cX8NCg5Dj",
+      "hard_gates": "14/14 PASS",
+      "score": 100.0
+    }
+  },
+  "upgrades_from_v11": [
+    "Centered root scene XZ bounds to exact (0.0000m, 0.0000m) symmetry (reducing pivot_xz_offset_m from 0.8637m to 0.0000m) while preserving min_y = 0.00000m and 3 InstancedMesh variants under Aulac_Bamboo_Groves_v12_Root.",
+    "Tightened 512x512 Pure Lossless PNG Normal map unit-length calibration with optimal quantization search (normal_map_max_dev reduced from 0.00387 to 0.00368, negZ = 0.00%) and subtle organic culm-fiber micro-bevels.",
+    "Enriched 512x512 Albedo painterly value contrast (L_std 0.1183 -> 0.1220), expanded ORM waxy-culm vs matte-foliage roughness separation (R_std 0.1950 -> 0.2033, M_max = 0.00), warmed Night Siege Emissive glow, and verified 4-byte glTF buffer packing (16/16 GLB + 4/4 JPG PASS on Audit Pack v11.0)."
+  ]
+}

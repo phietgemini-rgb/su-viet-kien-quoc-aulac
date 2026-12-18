@@ -1,0 +1,86 @@
+{
+  "schema_version": "8.0.0",
+  "job_id": "REFINE_PG06_v8",
+  "task_id": "REFINE_PG06_v8",
+  "base_task_id": "PG06",
+  "asset_name": "Mô hình 3D Nhà dân Âu Lạc L1–L3 (Nhà sàn mái tranh, Nhà gỗ lim có hiên, Phủ đệ Lạc Hầu 2 tầng)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "worker_id": "pg09_8c3e",
+  "schedule_id": "AULAC_PG09",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASS",
+  "completed_at_utc": "2026-12-17T21:04:15Z",
+  "source_v7": {
+    "glb_file_id": "1Sqa54JzRLYk6Ve3sLJJyxCiov4ZM5VqW",
+    "report_file_id": "18LLVS_qTMOsFVgc1dQtnmAgraclJi4I2",
+    "tris": 2588,
+    "verts": 5480,
+    "glb_size_bytes": 779072,
+    "emissive_factor": [1.85, 1.35, 0.72],
+    "has_tangent": false,
+    "normal_map_max_dev": 0.01180,
+    "orm_ao_mean": 228.0
+  },
+  "deliverables_v8": {
+    "glb": {
+      "title": "bld_house_l1_l3_v8.glb",
+      "file_id": "12VRXFHBBTR9IOnSbrZ3ZFYXXxevMPgTU",
+      "view_url": "https://drive.google.com/file/d/12VRXFHBBTR9IOnSbrZ3ZFYXXxevMPgTU/view?usp=drivesdk",
+      "size_bytes": 988360,
+      "size_kb": 965.20,
+      "size_mb": 0.9426,
+      "sha256": "c0bd2f79d9411ccbbb589f11fb68baa941fbb05e420992404b0c085ad0ba5886"
+    },
+    "qa_contact_sheet": {
+      "title": "PG06_house_v8_qa.jpg",
+      "file_id": "1J8QZD6lS84edWnWocTWbZEg5PTfzwJ_p",
+      "view_url": "https://drive.google.com/file/d/1J8QZD6lS84edWnWocTWbZEg5PTfzwJ_p/view?usp=drivesdk",
+      "resolution": "1600x1060",
+      "format": "JPEG Q95",
+      "size_bytes": 731574
+    },
+    "lock_file_id": "1TgzjWsbMd5HfqheHjG8IZ3CEd7e6lkmG"
+  },
+  "qa_metrics_v8": {
+    "total_tris": 3309,
+    "tri_budget": "400-3500",
+    "delta_tris_vs_v7": 721,
+    "total_verts": 6045,
+    "draw_calls_per_level": 1,
+    "draw_calls_total": 3,
+    "max_draw_calls": 4,
+    "has_explicit_mikktspace_tangent": true,
+    "max_tangent_ortho_err": 1.5e-07,
+    "non_unit_normals": 0,
+    "non_unit_tangents": 0,
+    "nan_inf_count": 0,
+    "bbox_min": [-3.5, 0.0, -2.8],
+    "bbox_max": [3.5, 6.53, 3.275],
+    "pivot": [0.0, 0.0, 0.0],
+    "gltf_core_spec_compliant": true,
+    "emissive_factor": [1.0, 0.78, 0.42],
+    "hierarchy": "HouseAuLac_Root -> Level_1/House_Stilt_Thatch_L1, Level_2/House_LimWood_Veranda_L2, Level_3/House_Noble_LacHau_L3",
+    "textures_512px_pure_png": {
+      "tex_house_albedo_v8": 249462,
+      "tex_house_normal_v8": 232158,
+      "tex_house_orm_v8": 171489,
+      "tex_house_emissive_v8": 20762
+    },
+    "normal_map_max_dev": 0.00548,
+    "normal_map_mean_z": 0.9642,
+    "orm_ao_mean": 211.7,
+    "orm_rough_mean": 154.4,
+    "meshes": [
+      {"mesh": "House_Stilt_Thatch_L1", "v7_tris": 490, "v8_tris": 673, "v8_verts": 1203, "flat_tris_pct": 42.3},
+      {"mesh": "House_LimWood_Veranda_L2", "v7_tris": 768, "v8_tris": 1026, "v8_verts": 1841, "flat_tris_pct": 35.3},
+      {"mesh": "House_Noble_LacHau_L3", "v7_tris": 1330, "v8_tris": 1610, "v8_verts": 3001, "flat_tris_pct": 26.7}
+    ]
+  },
+  "v8_upgrades_summary": [
+    "Fixed glTF 2.0 core spec emissiveFactor violation ([1.85, 1.35, 0.72] -> [1.0, 0.78, 0.42]) while preserving unified 1-draw-call-per-level PBR material.",
+    "Added explicit MikkTSpace orthonormal TANGENT (VEC4, ortho_err <= 1.5e-7, 0 non-unit) to all 3 meshes (absent in v7).",
+    "Welded vertices with <= 62 deg crease smooth-normal clustering across UV seams, slashing flat-shaded triangles across all tiers (L1: 82.0%->42.3%, L2: 79.2%->35.3%, L3: 74.4%->26.7%).",
+    "Enriched courtyard storytelling (+721 tris -> 3,309/3,500 tris): L1 rice mortar, terracotta water jar, bamboo basket & yard lantern; L2 bronze-hooped water barrel, grain jar, entrance lantern pair & basket; L3 twin Dong Son bronze incense braziers (dinh dong) with glowing ember cores, pair of lacquer red-gold banners & terracotta garden urns.",
+    "Unit-renormalized 512x512 Pure Lossless PNG Normal Map (max_dev 0.01180 -> 0.00548, 2.15x tighter), deepened ORM cavity AO (228.0 -> 211.7), and refined painterly Albedo & Emissive warmth."
+  ]
+}

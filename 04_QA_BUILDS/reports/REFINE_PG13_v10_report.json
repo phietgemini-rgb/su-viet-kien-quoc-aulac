@@ -1,0 +1,78 @@
+{
+  "task_id": "REFINE_PG13_v10",
+  "base_task_id": "PG13",
+  "asset_name": "Cổng thành & cầu rút Cổ Loa (L1-L3)",
+  "category": "buildings",
+  "worker_id": "pg13_c5b2",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "Chạy tự động AULAC PG13",
+  "version": "v10",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-17T23:41:00Z",
+  "status": "PASS",
+  "qa_score": 100,
+  "lock_file_id": "1vA0ElDFqcrLaF9SyMvuNG4__XCI8-_mm",
+  "deliverables": {
+    "glb_filename": "bld_gatehouse_l1_l3.glb",
+    "glb_file_id": "1nSg42Jq683P5QCa10cA0PnEvnWepAgwl",
+    "glb_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+    "glb_size_bytes": 657872,
+    "glb_size_kb": 642.45,
+    "glb_sha256": "a87dfe7f2bf3efcb9c0f7a1954e85a43a3b0504fb0fe5e4377ae0f69d3d00b5c",
+    "qa_filename": "PG13_gate_qa.jpg",
+    "qa_file_id": "1bTN0oml6OUHpdHseDGlcX-pAkuTZKBxB",
+    "qa_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+    "qa_resolution": [1600, 1080],
+    "qa_size_bytes": 698312,
+    "qa_sha256": "008ed1069ee29dd48e9e413e741e73946f4f19a2889098e4bb27d8f7e0233479"
+  },
+  "pg30_audit": {
+    "status": "PASS",
+    "errors": [],
+    "warnings": [],
+    "total_tris": 2494,
+    "budget_tris": [400, 3500],
+    "total_verts": 4480,
+    "index_type": "UINT16",
+    "draw_calls": 3,
+    "max_draw_calls": 4,
+    "materials_count": 1,
+    "materials": ["mat_aulac_gatehouse_unified_pbr_v10"],
+    "per_node_tris": {
+      "Level_1": 518,
+      "Level_2": 828,
+      "Level_3": 1148
+    },
+    "per_node_verts": {
+      "Level_1": 927,
+      "Level_2": 1479,
+      "Level_3": 2074
+    },
+    "required_nodes_present": ["Level_1", "Level_2", "Level_3"],
+    "crease_angle_deg": 38.0,
+    "smooth_vertex_ratio": 0.5589,
+    "has_vec4_tangents": true,
+    "tangent_ortho_err_max": 3e-08,
+    "normal_map_max_dev": 0.006393,
+    "embedded_textures": [
+      {"name": "PG13_v10_Albedo", "size": [512, 512], "format": "JPEG", "bytes": 73115},
+      {"name": "PG13_v10_Normal_Lossless", "size": [512, 512], "format": "PNG", "bytes": 262577},
+      {"name": "PG13_v10_ORM", "size": [512, 512], "format": "PNG", "bytes": 68816},
+      {"name": "PG13_v10_Emissive", "size": [512, 512], "format": "PNG", "bytes": 18932}
+    ],
+    "bbox_min": [-11.6528, 0.0, -1.917],
+    "bbox_max": [11.4, 8.7539, 4.125],
+    "pivot_xz": [0.0, 0.0],
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "nan_inf_count": 0,
+    "bad_normals": 0,
+    "bad_tangents": 0
+  },
+  "v10_upgrades_vs_v9": [
+    "Hợp nhất từ 4 vật liệu / 4 draw calls (v9) xuống 1 vật liệu PBR thống nhất (mat_aulac_gatehouse_unified_pbr_v10) với 3 draw calls (1 DC cho mỗi cấp Level_1..Level_3).",
+    "Hàn đỉnh chia sẻ (vertex welding) kết hợp chia pháp tuyến theo góc gãy 38 độ và VEC4 TANGENT trực chuẩn (ortho_err_max = 3e-08), giảm đỉnh từ 4.938 xuống 4.480 UINT16 (-9,3%) và dung lượng xuống 642,45 KB (nhẹ hơn bản v9 645,11 KB) dù nâng mật độ chi tiết kiến trúc lên 2.494 tris.",
+    "Bộ Atlas PBR 512x512 (16 ô vật liệu 4x4, 24-bit True-Color): Albedo JPEG Q93 4:4:4, Normal Map 24-bit Lossless PNG (normal_map_max_dev = 0.006393), Packed ORM (đồng Đông Sơn metallic 0.88–0.94, đất nện/lá tranh nhám tự nhiên) và Night-Siege Emissive cho chậu lửa, đèn lồng đồng treo và khe canh gác ban đêm."
+  ]
+}

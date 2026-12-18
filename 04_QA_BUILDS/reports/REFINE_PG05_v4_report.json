@@ -1,0 +1,64 @@
+{
+  "job_id": "REFINE_PG05_v4",
+  "base_task_id": "PG05",
+  "worker_id": "pg05_4b7e",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_BUILDING",
+  "title": "Mô hình 3D Điện An Dương Vương (L1-L3) — Stylized PBR Painterly Realism v4.0",
+  "status": "completed_qa_verified",
+  "version": 4,
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "completed_at_utc": "2026-12-17T16:34:15Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/buildings/bld_palace_l1_l3.glb",
+      "drive_file_id": "1noBwiuAGOgP4eGzGznaFgw_45GkuZhrI",
+      "view_url": "https://drive.google.com/file/d/1noBwiuAGOgP4eGzGznaFgw_45GkuZhrI/view?usp=drivesdk",
+      "size_bytes": 599300,
+      "sha256": "06705907950e964d2ec4d474c90e62ea322b7fb8d1075359e54f09d5cfdfcc79",
+      "mime_type": "model/gltf-binary"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/PG05_palace_v4_qa.jpg",
+      "drive_file_id": "1aTBAJs0cGYfnwGDj3NJtOxDCiLKvXq7S",
+      "view_url": "https://drive.google.com/file/d/1aTBAJs0cGYfnwGDj3NJtOxDCiLKvXq7S/view?usp=drivesdk",
+      "size_bytes": 510305,
+      "sha256": "95f1d29f725bc5564f767eb0661078ed8f3c99043dbbf2d1864ca1f73347ab7b",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1160"
+    }
+  ],
+  "geometry_and_pbr_metrics": {
+    "total_tris": 3457,
+    "per_level_tris": {
+      "Level_1": 724,
+      "Level_2": 1108,
+      "Level_3": 1625
+    },
+    "total_verts": 10371,
+    "draw_calls": 3,
+    "embedded_textures_count": 4,
+    "atlas_resolution_px": 512,
+    "smooth_crease_angle_deg": 38.0,
+    "required_nodes_present": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "pivot_grounded_min_y_zero": true,
+    "zero_nan_inf": true
+  },
+  "v4_upgrades_summary": [
+    "Thay thế toàn bộ shading phẳng (flat-shaded) bằng smooth creased normals (<= 38 độ) giữ sắc nét đường mái cong thuyền Đông Sơn và cạnh cột gỗ lim.",
+    "Tích hợp Atlas PBR 512x512 bốn phân vùng (Albedo, Normal, ORM, Emissive): đất nện & đá chẻ Cổ Loa (Q0), gỗ lim & ngói thuyền đất nung (Q1), sơn son thếp vàng & cờ lụa Âu Lạc (Q2), đồng thau & tượng Chim Lạc ánh kim (Q3).",
+    "Tự động phân loại UV theo triplanar + nhân màu COLOR_0 để giữ đúng 3/3 draw calls (1 draw call/cấp độ Level_1..Level_3) và dung lượng gọn nhẹ 585.3 KB.",
+    "Xuất bảng kiểm định 6 góc PG05_palace_v4_qa.jpg (1600x1160 JPEG Q95) với trọn vẹn khung hình tượng Chim Lạc L1-L3, ánh sáng Đêm công thành và cận cảnh vật liệu PBR."
+  ],
+  "verification": {
+    "gltf2_magic_valid": true,
+    "utf8_clean": true,
+    "zero_nan_inf": true,
+    "qa_image_visually_verified": true
+  }
+}

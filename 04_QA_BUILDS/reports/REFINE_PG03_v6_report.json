@@ -1,0 +1,58 @@
+{
+  "task_id": "REFINE_PG03_v6",
+  "asset_id": "PG03",
+  "version": "6.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "worker_id": "pg30_cc62",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-17T19:02:40Z",
+  "status": "PASS",
+  "overall_qa_score": 100,
+  "previous_version_reference": {
+    "spec_file": "waves_campaign_aulac.json",
+    "spec_file_id": "1AwrOsVMTgowLR4tL7f_CCPKP4WKUZSRO",
+    "report_file": "REFINE_PG03_v5_report.json",
+    "report_file_id": "1qzxA8CbeLGKCD43ZxSd97PEBDshOJVT_"
+  },
+  "deliverables": {
+    "spec_json": {
+      "file_name": "waves_campaign_aulac_v6.json",
+      "drive_file_id": "1CeODI3a4bmJlSsEJH8Sep2iRVUjfov68",
+      "view_url": "https://drive.google.com/file/d/1CeODI3a4bmJlSsEJH8Sep2iRVUjfov68/view?usp=drivesdk",
+      "parent_folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "size_bytes": 163602,
+      "sha256": "8682770c33b591ef7e44a737d4449119431bbe1d263b018467a4cc8498c115c7"
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG03_waves_campaign_v6_qa.jpg",
+      "drive_file_id": "1sPCEWL-macn-p0nwTvMLHc23xRo-dneJ",
+      "view_url": "https://drive.google.com/file/d/1sPCEWL-macn-p0nwTvMLHc23xRo-dneJ/view?usp=drivesdk",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 297180,
+      "sha256": "d756078532fe61233abbeb18293da76558a19c8cc692cf6e524ff93a91770e31"
+    },
+    "lock_file_id": "18AGHouMDtqeeOs2Li8bhasBIGVhzWpde"
+  },
+  "v6_upgrade_highlights": [
+    "Added v6_route_elevation_and_killzone_profile for all 8 3D routes (6 land + 2 Hoang Giang river routes): 3D arc length, min/max Y elevation, total climb +Y, PG19 r=42m aura overlap distance, palace distance, and march ETA.",
+    "Added v6_time_sliced_arrival_and_dps_budget for all 6 Qin/Trieu Da waves (340 total combatants, 121,703.2 total campaign EHP): required Aulac defense DPS, earliest palace ETA, peak 10s spawn burst, and GPU draw-call budget cap.",
+    "Added v6_live_campaign_asset_sync linking 12 live Drive assets/specs (PG01, PG02 v5, PG05, PG13-PG20, PG28 v6).",
+    "Maintained 100% backward compatibility with schema v1-v5 keys."
+  ],
+  "qa_checks": {
+    "utf8_clean_no_bom_no_replacement": true,
+    "zero_nan_or_inf": true,
+    "zero_todo_placeholders": true,
+    "wave_count": 6,
+    "total_combatants": 340,
+    "total_campaign_enemy_ehp": 121703.2,
+    "route_count_3d": 8,
+    "all_routes_within_bounds_120m": true,
+    "monotonic_combatants_w1_to_w6": true,
+    "monotonic_threat_score_w1_to_w6": true,
+    "visual_qa_contact_sheet_verified": true
+  }
+}

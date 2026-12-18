@@ -1,0 +1,62 @@
+{
+  "report_id": "REFINE_PG04_v8",
+  "base_task_id": "PG04",
+  "title": "Đặc tả âm thanh trống đồng, ngũ cung & nỏ thần (Stylized PBR Audio Spec v8.0)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG03",
+  "worker_id": "pg03_fa59",
+  "lane": "DATA_SPEC",
+  "status": "COMPLETED_QA_PASSED",
+  "schema_version": "8.0.0",
+  "completed_at_utc": "2026-12-17T21:30:10Z",
+  "baseline_refs": {
+    "v7_spec_file_id": "1U7cW-EHQR-EGLyexpPGgKskM9xBU0E9D",
+    "v7_report_file_id": "17pxZKnXXhDcSynToNpsXSM2sfJe88sSE",
+    "active_lock_file_id": "1hUknOcNywSbp84J-F5Sr4ayPaXmQ8diw"
+  },
+  "deliverables": {
+    "audio_sfx_spec_v8": {
+      "filename": "audio_sfx_spec_v8.json",
+      "drive_file_id": "1b-X8c03Dip3uJLi04MydQ9Db0ipBhvFe",
+      "drive_url": "https://drive.google.com/file/d/1b-X8c03Dip3uJLi04MydQ9Db0ipBhvFe/view?usp=drivesdk",
+      "size_bytes": 50875,
+      "sha256": "038037aad90823a310a1b958664f6d61ea7e33cb26b98bf5651ba87a8b2976c8"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG04_audio_v8_qa.jpg",
+      "drive_file_id": "1edJXuiY2tuMkTz3QHitOAqFOUESdfIqT",
+      "drive_url": "https://drive.google.com/file/d/1edJXuiY2tuMkTz3QHitOAqFOUESdfIqT/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG_Q95",
+      "size_bytes": 670972,
+      "sha256": "6e9c66fadbf55c87f1aa0142333d5d28ca87a501a32475f9183bb5a7ae9a9481"
+    }
+  },
+  "metrics": {
+    "v7_keys_preserved": 22,
+    "v8_total_top_keys": 25,
+    "scales_count": 6,
+    "motifs_count": 10,
+    "music_states_count": 7,
+    "sfx_presets_count": 22,
+    "pbr_materials_count": 12,
+    "reverb_zones_count": 5,
+    "vo26_hooks_count": 20,
+    "new_v8_dsp_modules": [
+      "dynamic_weather_wind_water_synth_v8",
+      "micro_variation_humanizer_v8",
+      "v8_dsp_cpu_and_qa_telemetry_gates"
+    ]
+  },
+  "v8_upgrades": [
+    "Bo sung thang am ngu cung co_loa_thien_menh_tinh_tam, 2 motif (dyke_sluice_floodgate_surge, boss_trieu_da_last_stand) va trang thai nhac BOSS_FINAL_CLIMAX (132 BPM).",
+    "Mo rong 22 SFX preset, 12 vat lieu am hoc PBR (them dong_son_gilt_bronze, wet_mossy_cutwater_stone), 5 vung hoi am (them zone_05_hoang_giang_sluice_canal RT60 1.38s) va 20 hook WebAudio VO26.",
+    "Tich hop 3 module DSP v8: tong hop gio/nuoc song Hoang Giang theo 4 khung gio dong bo PG28 v8, bo humanizer chong lap am (+/-28 cents, +/-8.5% LPF jitter) va cong QA telemetry (<= 4.5% CPU/24 voices, zero GC alloc/128-sample quantum, -16.0 +/- 0.5 LUFS, <= -1.0 dBTP, 0 MP3)."
+  ],
+  "qa_checks": {
+    "schema_and_backward_compat": "PASS",
+    "zero_todo_or_ellipsis": "PASS",
+    "utf8_clean": "PASS",
+    "visual_qa_contact_sheet": "PASS"
+  }
+}

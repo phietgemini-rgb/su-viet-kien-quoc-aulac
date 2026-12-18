@@ -1,0 +1,68 @@
+{
+  "schema_version": "9.0.0",
+  "phase": "phase_9_launch_polish_v9",
+  "release_candidate": "rc-steam-1.0-v9",
+  "release_tier": "launch-polish-v9",
+  "task_id": "VO20",
+  "title": "Mô hình 3D Chủ tướng địch (Boss Đợt cuối) — Launch Polish v9.0.0",
+  "owner": "phiet.veo01@gmail.com",
+  "worker_id": "vo20_e4a9",
+  "schedule_name": "AULAC_VO20",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T22:20:30Z",
+  "target_profiles": ["SteamDeck_OLED_60FPS", "Desktop_4K_Ready"],
+  "desktop_4k_ready": true,
+  "colorblind_safe_palette": true,
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_general_boss.glb",
+      "drive_file_id": "1_i1kcDp5iLSM8C3b6TiiLDKRRgnQaI2M",
+      "drive_url": "https://drive.google.com/file/d/1_i1kcDp5iLSM8C3b6TiiLDKRRgnQaI2M/view?usp=drivesdk",
+      "size_bytes": 531648,
+      "size_kb": 519.19,
+      "sha256": "d7406885d2b60794a931fe2bebfcb764ecca65632ddaed18eb1980fc07162803"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO20_qin_boss_qa_v9.jpg",
+      "drive_file_id": "1PpW5wY-TQtALne2MWCjWstW4TM25w-se",
+      "drive_url": "https://drive.google.com/file/d/1PpW5wY-TQtALne2MWCjWstW4TM25w-se/view?usp=drivesdk",
+      "size_bytes": 358722,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95",
+      "sha256": "f22b410227db46f392215b879b1324a1bd58a90f34b5c48fdbe2f753837650df"
+    }
+  ],
+  "technical_metrics": {
+    "gltf_version": 2,
+    "triangles": 1108,
+    "triangle_budget": "250..1200",
+    "vertices_indexed": 1367,
+    "draw_calls": 3,
+    "nan_inf_count": 0,
+    "bounds_min": [-0.6822, 0.0, -0.7177],
+    "bounds_max": [0.7915, 3.4124, 0.9221],
+    "scale_multiplier": 1.4,
+    "max_normal_unit_error": 6e-08,
+    "max_tangent_dot_normal": 9e-08,
+    "embedded_textures": 10,
+    "hd_textures_512px": 4,
+    "pbr_textures_256px": 6,
+    "socket_anchors": 14,
+    "scene_nodes": 18,
+    "metadata_tiers": ["gltf.extras", "gltf.asset.extras", "root_node.extras"]
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v9.0.0",
+    "auditor_drive_id": "1YFu_nE4Ml1hXpH7RC7zDu2NUDr3N63S9",
+    "self_test": "44/44 PASS",
+    "flags": "--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --require-all",
+    "summary": "PASS: 2/2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2..v9: 1/1",
+    "visual_inspection": "Verified 6-angle 2x-SSAA contact sheet + 10 PBR thumbnails + 14 non-overlapping socket labels via view_file."
+  },
+  "changelog_v9": [
+    "Cleaned 3-tier gltf/asset/root extras to schema_version 9.0.0, phase_9_launch_polish_v9, rc-steam-1.0-v9, launch-polish-v9 with zero duplicate keys.",
+    "Added Socket_Foot_L and Socket_Foot_R (14 total Socket_* anchors, 18 scene nodes) wired into vfx_hooks for heavy Boss stomp VFX/audio.",
+    "Declared dual target profiles SteamDeck_OLED_60FPS and Desktop_4K_Ready with colorblind-safe palette flag.",
+    "Rendered updated 1600x1200 JPEG Q95 contact sheet VO20_qin_boss_qa_v9.jpg displaying all 14 non-overlapping socket callouts."
+  ]
+}

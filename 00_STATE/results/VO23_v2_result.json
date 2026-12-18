@@ -1,0 +1,69 @@
+{
+  "task_id": "REFINE_VO23_v2",
+  "base_task_id": "VO23",
+  "title": "Nâng cấp Stylized PBR Painterly Realism v2.0.0 — 16 Icon vector SVG công trình & bẫy Cổ Loa",
+  "phase": 2,
+  "version": 2,
+  "style_contract_version": "2.0.0",
+  "owner_account": "phiet.veo01@gmail.com",
+  "worker_id": "vo23_v2_7c4b",
+  "lock_file": "REFINE_VO23_v2.lock.json",
+  "lock_file_id": "1YPi9ySG02Umqs9pqi6tOXTHESNj-uqz3",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-17T15:10:00Z",
+  "deliverables": [
+    {
+      "path": "03_SOURCE_CODE/ui/ui_icons_buildings_svg.json",
+      "file_name": "ui_icons_buildings_svg.json",
+      "drive_file_id": "12fcpug7mr-N949QdphmfZeiujST3niu4",
+      "web_view_link": "https://drive.google.com/file/d/12fcpug7mr-N949QdphmfZeiujST3niu4/view?usp=drivesdk",
+      "size_bytes": 212727,
+      "sha256": "def8b10f08792a5baae22b285117612e28b1484f5ef9629c1ddfe0151e238cee",
+      "icon_count": 16,
+      "pg02_synced": true
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO23_icons_buildings_qa.jpg",
+      "file_name": "VO23_icons_buildings_qa.jpg",
+      "drive_file_id": "1TuLA5UdS3g7hardgwalIOPdxkyb__r9B",
+      "web_view_link": "https://drive.google.com/file/d/1TuLA5UdS3g7hardgwalIOPdxkyb__r9B/view?usp=drivesdk",
+      "size_bytes": 619151,
+      "sha256": "9b05ebcbbd442d5df520dd871435889eb1b0133d08d818052d465519b7413dff",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "mandatory_visual_attachment_per_upgrade": true
+    }
+  ],
+  "icon_ids": [
+    "bld_palace",
+    "bld_house",
+    "bld_rice_farm",
+    "bld_bronze_foundry",
+    "bld_river_dock",
+    "bld_market",
+    "bld_barracks",
+    "bld_gatehouse",
+    "bld_crossbow_tower",
+    "bld_armory_siege_workshop",
+    "bld_wall_straight_corner",
+    "bld_trap_stakes_caltrops",
+    "bld_dyke_sluice",
+    "bld_watchtower_bell",
+    "mode_upgrade_tier",
+    "mode_repair_fortify"
+  ],
+  "upgrade_summary": [
+    "Nâng cấp toàn bộ 16 icon SVG công trình, tường/bẫy và chế độ nâng cấp-sửa chữa lên chuẩn Stylized PBR Painterly Realism v2.0.0 với huy chương bát giác đồng Đông Sơn vát cạnh 3D, viền sáng hoàng kim và nền xuyên tâm ấm áp.",
+    "Bổ sung dải gradient hội họa đa điểm cho sơn son thếp vàng, đồng thanh, gỉ đồng patina, ngói đất nung/tranh lá, gỗ lim, tường đất nện Cổ Loa, nước sông Hoàng Giang và tre vót chông kèm đổ bóng AO đáy và dấu ấn mặt trời Đông Sơn chìm.",
+    "Khắc phục lỗi bản v1 bằng mã hóa RFC percent-encoding (# -> %23) cho toàn bộ 16 chuỗi svg_data_uri để tương thích trực tiếp với CSS url() và thẻ <img>.",
+    "Giữ tương thích ngược 100% với 16 mã icon_id, tham chiếu PG02, danh mục, phím tắt và siêu dữ liệu từ bản v1.",
+    "Kiểm định 16/16 SVG hợp lệ XML nghiêm ngặt, mã hóa UTF-8 sạch và xuất bảng QA contact sheet 4x-SSAA (112px hero + 36px HUD preview) kiểm tra trực quan đạt chuẩn."
+  ],
+  "qa_checks": {
+    "utf8_clean": true,
+    "xml_well_formed_16_of_16": true,
+    "data_uri_rfc_encoded": true,
+    "pg02_backward_compatible": true,
+    "visual_qa_verified": true
+  }
+}

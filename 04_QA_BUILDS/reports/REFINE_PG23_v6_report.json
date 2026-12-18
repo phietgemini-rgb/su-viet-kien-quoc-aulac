@@ -1,0 +1,99 @@
+{
+  "job_id": "REFINE_PG23_v6",
+  "task_id": "PG23",
+  "phase": "phase_2_refine_v6",
+  "version": "v6.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg13_7b4e",
+  "schedule_name": "AULAC_PG13",
+  "status": "completed",
+  "completed_at_utc": "2026-12-17T18:37:45Z",
+  "asset_title": "Mô hình 3D Đá ghềnh & kè bờ sông Hoàng Giang",
+  "style_contract": {
+    "name": "ASSET_STYLE_CONTRACT.json",
+    "version": "2.0.0",
+    "style_target": "Stylized PBR Painterly Realism v6.0 (Age of Empires IV / Manor Lords)"
+  },
+  "outputs": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs.glb",
+      "drive_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "drive_file_id": "1AyYr3gY3ePnaONz3y7kFIjd25LsQ0ftn",
+      "view_url": "https://drive.google.com/file/d/1AyYr3gY3ePnaONz3y7kFIjd25LsQ0ftn/view?usp=drivesdk",
+      "size_bytes": 610016,
+      "size_kb": 595.72,
+      "sha256": "c68de1003966519560685ce3d48f38ccbea6cc6268a373e19664624558d164e7"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG23_rocks_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1uPRlmFP-9dJl6wkEkx5q2VJZ8rS8k8p2",
+      "view_url": "https://drive.google.com/file/d/1uPRlmFP-9dJl6wkEkx5q2VJZ8rS8k8p2/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 373609
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "triangles": 1128,
+    "poly_budget_env": "150-1500",
+    "vertices": 3384,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "materials": 1,
+    "textures_count": 3,
+    "atlas_resolution": "512x512",
+    "normal_encoding": "PNG lossless",
+    "normal_max_dev": 0.00609,
+    "file_size_kb": 595.72,
+    "max_file_size_kb": 1024.0,
+    "crease_angle_deg": 38.0,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale_m": 1.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-3.199, 0.0, -1.851],
+    "bbox_max": [3.199, 3.1218, 1.851],
+    "nan_inf_count": 0,
+    "nodes_preserved": [
+      {
+        "name": "Rocks_Cliffs_And_Riprap",
+        "triangles": 432,
+        "vertices": 1296,
+        "material": "mat_hoang_giang_riverbank_unified_pbr_v6"
+      },
+      {
+        "name": "Riverbank_Rammed_Earth",
+        "triangles": 96,
+        "vertices": 288,
+        "material": "mat_hoang_giang_riverbank_unified_pbr_v6"
+      },
+      {
+        "name": "Embankment_Ironwood_Bamboo",
+        "triangles": 600,
+        "vertices": 1800,
+        "material": "mat_hoang_giang_riverbank_unified_pbr_v6"
+      }
+    ],
+    "qa_verdict": "PASS"
+  },
+  "v5_to_v6_upgrades": {
+    "baseline_report_drive_id": "1yMIST-dI6lGMr_vrbt1_NmjdDBpT_X5b",
+    "baseline_size_bytes": 844320,
+    "size_reduction_bytes": 234304,
+    "size_reduction_pct": 27.75,
+    "baseline_textures_count": 9,
+    "new_textures_count": 3,
+    "baseline_normal_max_dev_max": 0.0723,
+    "new_normal_max_dev": 0.00609,
+    "summary": [
+      "Consolidated 3 separate materials / 9 textures (v5) into 1 unified 512x512 Packed PBR Atlas (3 textures: Albedo, Lossless PNG Normal, ORM) while preserving all 3 required nodes (3/3 draw calls).",
+      "Upgraded Tangent-Space Normal Map to lossless PNG encoding, reducing max unit-length normal deviation by ~11.9x (from 0.0723 down to 0.00609).",
+      "Reduced GLB file size from 824.53 KB to 595.72 KB (-27.75%) while maintaining wet shoreline glossiness (roughness 0.18-0.24), stratified mossy Hoang Giang limestone cliffs, 360-degree watertight rammed-earth embankment, ironwood pilings, woven bamboo wattle hurdles, and Dong Son bronze tie-bands.",
+      "Verified smooth crease normals (38 deg), exact bottom-center pivot (0,0,0), 1,128 tris (<= 1,500), and 0 NaN/Inf."
+    ]
+  },
+  "lock_file_id": "18U706UmySuo-Gqi-uikGxGRl8dpOGlxr"
+}
