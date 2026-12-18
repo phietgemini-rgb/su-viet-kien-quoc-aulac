@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Sử Việt Kiến Quốc — Chương I: Âu Lạc (Thành Cổ Loa)</title>
+  <title>Sử Việt Kiến Quốc — Chương I: Âu Lạc V4 • Giữ thành Cổ Loa</title>
   <link rel="icon" href="data:," />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/lacquer_v3.css" />
@@ -19,6 +19,7 @@
       };
     })();
   </script>
+  <link rel="stylesheet" href="css/dongson.css" />
 </head>
 <body oncontextmenu="return false;">
   <!-- Khung Canvas 3D Low-Poly -->
@@ -29,7 +30,7 @@
     <div class="hud-brand">
       <div class="emblem-lac" aria-hidden="true"></div>
       <div>
-        <div class="game-title">SỬ VIỆT KIẾN QUỐC • ÂU LẠC</div>
+        <div class="game-title">ÂU LẠC　/　CỔ LOA</div>
         <div id="phase-badge" class="phase-badge phase-day">PHA I: KIẾN QUỐC BAN NGÀY</div>
       </div>
     </div>
@@ -65,7 +66,7 @@
       <div class="view-tools">
         <select id="svkq-camera" class="ui-select" title="Góc máy" aria-label="Góc máy">
           <option value="" selected disabled>Góc máy</option>
-          <option value="overview">Toàn cảnh</option>
+          <option value="overview">Toàn cảnh Dot</option><option value="north">Cửa Bắc</option><option value="river">Bến sông</option>
           <option value="citadel">Cận thành</option>
           <option value="hero">Bám tướng</option>
         </select>
@@ -73,7 +74,7 @@
           <option value="high">Cao</option><option value="medium">Trung bình</option><option value="low">Nhẹ (LOD)</option>
         </select>
       </div>
-      <button id="btn-speed" class="btn-icon" title="Tốc độ trận đánh (1x / 2x)">1x</button>
+      <button id="btn-pause" class="btn-icon" title="Tạm dừng (P)" aria-label="Tạm dừng">Ⅱ</button><button id="btn-speed" class="btn-icon" title="Tốc độ trận đánh (1x / 2x)">1x</button>
       <button id="btn-follow-cam" class="btn-icon active" title="Bám theo Tướng An Dương Vương (C)">🎯</button>
       <button id="btn-codex" class="btn-icon" title="Bách Khoa Cổ Loa (B)">📜</button>
       <button id="btn-audio" class="btn-icon" title="Bật / Tắt âm thanh (M)">🔊</button>
@@ -93,7 +94,7 @@
     <!-- Trái: Bảng Tướng An Dương Vương -->
     <section class="hud-card hero-card">
       <div class="hero-header">
-        <div class="hero-avatar">👑</div>
+        <div class="hero-avatar"></div>
         <div class="hero-meta">
           <div class="hero-name">An Dương Vương</div>
           <div class="hp-bar-wrap">
@@ -105,23 +106,30 @@
       <div class="skill-row">
         <button id="btn-skill-q" class="skill-btn" title="Phím Q: Bắn loạt 12 mũi tên Nỏ Thần">
           <span class="skill-key">Q</span>
-          <span class="skill-name">Mưa Nỏ Thần</span>
+          <span class="skill-name">Nỏ thần</span>
           <span id="cd-skill-q" class="skill-cd hidden"></span>
         </button>
-        <button id="btn-skill-e" class="skill-btn" title="Phím E: Hồi máu & tăng 50% tốc đánh quanh tướng">
+        <button id="btn-skill-e" class="skill-btn" title="E • Hồi máu và tăng tốc đánh trong 5 giây cho tướng và quân gần bên">
           <span class="skill-key">E</span>
-          <span class="skill-name">Trống Đồng</span>
+          <span class="skill-name">Trống đồng</span>
           <span id="cd-skill-e" class="skill-cd hidden"></span>
         </button>
+        <button id="btn-skill-r" class="skill-btn" title="R • Trận Bạch Hạc làm chậm địch 65% trong 6 giây và gây sát thương quanh tướng">
+          <span class="skill-key">R</span><span class="skill-name">Bạch Hạc</span><span id="cd-skill-r" class="skill-cd hidden"></span>
+        </button>
       </div>
-      <div class="control-hint">WASD: Điều khiển Tướng • Chuột phải: Xoay/Kéo góc nhìn • Cuộn: Zoom</div>
+      <div id="perks-line"></div>
+      <div class="control-hint">WASD di chuyển　·　C bám tướng　·　P dừng</div>
     </section>
 
     <!-- Giữa: Bảng Xây dựng / Nâng cấp động -->
     <section id="build-inspector" class="hud-card build-card">
       <div id="build-empty" class="build-empty">
-        <div class="build-empty-title">Bấm vào một ô đất sáng trên Thành Cổ Loa để Kiến Quốc</div>
-        <div class="build-empty-sub">Hoàn thành quy hoạch ruộng, lò đồng, doanh trại &amp; tháp nỏ trước khi Xuất Chiến</div>
+        <div class="build-empty-title" id="order-title"></div>
+        <div class="build-empty-sub" id="order-detail"></div>
+        <div id="front-orders"></div>
+        <div id="rally" class="hidden"><button data-order="1">1 Bắc</button><button data-order="2">2 Đông</button><button data-order="3">3 Nam</button><button data-order="4">4 Tây</button><button data-order="5">5 Điện</button></div>
+        <progress id="victory-track" class="hidden"></progress>
       </div>
       <div id="build-active" class="build-active hidden">
         <div class="build-top">
@@ -138,7 +146,7 @@
     <!-- Phải: Cảnh báo Wave + Minimap + Nút Xuất Chiến -->
     <section class="hud-card war-card">
       <div class="war-top-row">
-        <canvas id="tactical-minimap" width="224" height="224" aria-label="Bản đồ chiến thuật Cổ Loa, Bắc ở trên" role="img" title="Bản đồ chiến thuật Cổ Loa • Bắc ở trên"></canvas>
+        <canvas id="tactical-minimap" width="224" height="224" aria-label="Bản đồ chiến thuật Cổ Loa, Bắc ở trên" role="button" tabindex="0" title="Bấm để mở sa bàn chọn ô đất (G)"></canvas>
         <div class="war-info">
           <div class="war-wave-title" id="next-wave-name">Đợt 1: Tiền Trạm Bắc Cương</div>
           <div class="war-wave-detail" id="next-wave-detail">Hướng Bắc: 10 Giáo binh</div>
@@ -156,24 +164,40 @@
 
   <!-- Màn Hình Khởi Động (Nổi trên cảnh 3D quay chậm) -->
   <div id="screen-title" class="modal-backdrop">
-    <div class="title-box">
-      <div class="title-crest">CHƯƠNG I • SỬ VIỆT KIẾN QUỐC</div>
-      <span class="seal-medallion" aria-hidden="true"></span>
-      <div class="title-era">ÂU LẠC • THÀNH NỘI — THÀNH TRUNG — THÀNH NGOẠI</div>
-      <h1>THÀNH CỔ LOA<span>NỎ THẦN</span></h1>
-      <p class="title-sub">
-        Ban ngày quy hoạch 3 vòng thành xoắn ốc, ruộng lúa, lò đúc đồng và tháp Nỏ Liên Châu.
-        Ban đêm sát cánh cùng An Dương Vương giữ nước trước từng đợt công thành lịch sử.
-      </p>
-      <div class="title-buttons">
-        <button id="btn-new-game" class="btn-primary-gold">KHỞI BINH DỰNG THÀNH (CHƠI MỚI)</button>
-        <button id="btn-continue-game" class="btn-secondary-dark">TIẾP TỤC TỪ HỒ SƠ LƯU</button>
-        <button id="btn-open-codex-title" class="btn-secondary-dark">BÁCH KHOA KIẾN TRÚC CỔ LOA</button>
+    <div class="cover">
+      <div class="chapter"><span class="seal-medallion"></span><div>SỬ VIỆT KIẾN QUỐC<small>CHƯƠNG I　 /　 ÂU LẠC</small></div></div>
+      <h1>THÀNH<br>CỔ LOA</h1>
+      <p>Ban ngày dựng lũy, chiêu binh. Đêm xuống, cùng An Dương Vương giữ vững ba vòng thành.</p>
+      <label class="layout-label">Mặt bằng
+        <select id="layout"><option value="dot">Cổ Loa · Mẫu Dot</option><option value="empty">Tự xây từ điện chính</option></select></label>
+      <div id="modes" role="group" aria-label="Độ khó">
+        <button data-mode="easy">Nhập môn</button><button data-mode="normal" aria-pressed="true">Giữ thành</button><button data-mode="hard">Thử lửa</button>
       </div>
-      <div class="title-footer">Phiên bản V3.1 • 3D PBR Đông Sơn • Chạy Offline</div>
+      <div id="mode-note"></div>
+      <button id="btn-resume" class="hidden btn-primary-gold"></button>
+      <button id="btn-new-game" disabled class="btn-primary-gold">Đang dựng thành…</button>
+      <div class="links"><button id="btn-continue-game">Hồ sơ & cài đặt</button><button id="btn-open-codex-title">Binh thư</button></div>
     </div>
+    <div class="version">ĐÔNG SƠN　 /　 V4.0</div>
   </div>
-
+  <section id="modal-plan" class="modal-backdrop hidden">
+    <div class="panel-box panel-wide"><div class="panel-header"><h2>Sa bàn Cổ Loa</h2><button id="plan-close" class="btn-mini">✕</button></div>
+      <p id="plan-note"></p><div id="slot-list"></div>
+    </div>
+  </section>
+  <section id="modal-perk" class="modal-backdrop hidden">
+    <div class="panel-box panel-wide"><div id="stars"></div><h2 id="day-result"></h2><p id="income"></p>
+      <h3>Chọn một kế sách cho các đợt sau</h3>
+      <div id="perk-options"></div>
+    </div>
+  </section>
+  <section id="modal-pause" class="modal-backdrop hidden">
+    <div class="panel-box"><h2>Tạm dừng</h2><p id="pause-note"></p>
+      <div class="title-buttons"><button id="play-on" class="btn-primary-gold">Tiếp tục　 P</button>
+      <button id="retry" class="btn-secondary-dark">Đánh lại đợt này</button>
+      <button id="retreat" class="btn-secondary-dark">Về màn hình chính</button></div>
+    </div>
+  </section>
   <!-- Modal Lưu / Tải & Cài Đặt (3 Slots) -->
   <div id="modal-save" class="modal-backdrop hidden">
     <div class="panel-box">
@@ -181,7 +205,7 @@
         <h2>HỒ SƠ CHIẾN DỊCH &amp; CÀI ĐẶT</h2>
         <button id="btn-close-save" class="btn-mini">✕</button>
       </div>
-      <div id="save-slots-list" class="save-slots-list"></div>
+      <p id="save-info"></p><div id="save-slots-list" class="save-slots-list"></div>
       <div class="settings-row">
         <label><input type="checkbox" id="chk-shadows" checked /> Bóng đổ 3D chất lượng cao (PCFSoft)</label>
         <label>Âm lượng: <input type="range" id="rng-volume" min="0" max="100" value="70" /></label>
@@ -193,10 +217,12 @@
   <div id="modal-codex" class="modal-backdrop hidden">
     <div class="panel-box panel-wide">
       <div class="panel-header">
-        <h2>BÁCH KHOA KIẾN TRÚC &amp; QUÂN SỰ ÂU LẠC</h2>
+        <h2>Binh thư Âu Lạc</h2>
         <button id="btn-close-codex" class="btn-mini">✕</button>
       </div>
-      <div id="codex-grid" class="codex-grid"></div>
+      <p class="guide"><b>Ban ngày</b>　Bấm vào nền đất hoặc mở sa bàn bằng G. Đặt tháp ở hướng có cờ đỏ. Ruộng và lò đúc giúp tích lũy vật tư. Nâng điện trước khi nâng các nhà khác.<br>
+<b>Ban đêm</b>　WASD di chuyển, tướng tự đánh. Q bắn loạt vào địch (tối đa 55 m ở Thử lửa), E hồi máu và tăng tốc, R làm chậm quân quanh tướng. Tránh vòng đỏ của chủ tướng địch. Tướng gục sẽ trở lại sau 9 giây nếu điện còn đứng vững.<br>
+<b>Chiến tích</b>　Giữ điện được 1 sao, còn từ 70% được 2 sao, nguyên vẹn được 3 sao. Mỗi sao thêm thưởng 10 đồng. Có doanh trại thì dùng 1–4 để điều quân đến Bắc, Đông, Nam, Tây và 5 để về điện. P tạm dừng, B mở binh thư.</p><div id="codex-grid" class="codex-grid"></div>
     </div>
   </div>
 
@@ -207,7 +233,7 @@
       <p id="gameover-desc" class="gameover-desc"></p>
       <div id="gameover-stats" class="gameover-stats"></div>
       <div class="title-buttons">
-        <button id="btn-restart-game" class="btn-primary-gold">CHƠI LẠI CHIẾN DỊCH</button>
+        <button id="retry-loss" class="btn-primary-gold">ĐÁNH LẠI ĐỢT NÀY</button><button id="btn-restart-game" class="btn-primary-gold">CHƠI LẠI CHIẾN DỊCH</button>
         <button id="btn-back-title" class="btn-secondary-dark">VỀ MÀN HÌNH CHÍNH</button>
       </div>
     </div>
@@ -228,6 +254,9 @@
   <script src="js/engine/city_planner.js"></script>
   <script src="js/engine/battle_engine.js"></script>
   <script src="js/ui/hud_controller.js"></script>
+  <script src="js/data/dot.js"></script>
+  <script src="js/engine/campaign.js"></script>
+  <script src="js/ui/command.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

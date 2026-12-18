@@ -3,7 +3,7 @@ param([switch]$NoBrowser,[int]$Port=43831)
 $ErrorActionPreference='Stop'
 $root=[IO.Path]::GetFullPath($PSScriptRoot).TrimEnd([IO.Path]::DirectorySeparatorChar)+[IO.Path]::DirectorySeparatorChar
 
-$token='SVKQ_DOT_V31'
+$token='SVKQ_COLOA_V40'
 $url="http://127.0.0.1:$port/"
 $listener=[Net.Sockets.TcpListener]::new([Net.IPAddress]::Loopback,$port)
 try {$listener.Start()} catch {
@@ -11,7 +11,7 @@ try {$listener.Start()} catch {
   $probe=Invoke-WebRequest -Uri ($url+'__svkq_local') -UseBasicParsing -TimeoutSec 2
   if ($probe.Content -ceq $token) { if (!$NoBrowser) { Start-Process $url }; exit 0 }
  } catch {}
- Write-Error "Port $port is in use. Close the previous game server window, then retry."
+ Write-Error "Cong $port dang ban. Hay dong cua so chay ban cu va mo lai."
  exit 1
 }
 $mime=@{'.html'='text/html; charset=utf-8';'.js'='application/javascript; charset=utf-8';'.css'='text/css; charset=utf-8';'.json'='application/json; charset=utf-8';'.jpg'='image/jpeg';'.jpeg'='image/jpeg';'.png'='image/png';'.svg'='image/svg+xml';'.glb'='model/gltf-binary';'.wasm'='application/wasm';'.woff2'='font/woff2';'.webp'='image/webp';'.ttf'='font/ttf'}
@@ -24,7 +24,7 @@ function Send-Reply($stream,[string]$code,[string]$type,[byte[]]$data,[bool]$hea
  $stream.Flush()
 }
 try {
- Write-Host "Su Viet Kien Quoc / Dot V3.1 - $url"
+ Write-Host "Su Viet Kien Quoc / Co Loa V4.0 - $url"
  Write-Host "Keep this window open while playing. Close it to stop."
  if (!$NoBrowser) { Start-Process $url }
  while ($true) {

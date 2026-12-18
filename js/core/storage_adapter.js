@@ -16,7 +16,7 @@
       savedAt: new Date().toISOString(),
       payload: payload
     };
-    if (hasElectronStorage()) {
+    if (slotIndex && hasElectronStorage()) {
       window.electronAPI.saveSlot(slotIndex, data);
     }
     try {
@@ -30,7 +30,7 @@
   function loadSlot(slotIndex) {
     var key = PREFIX + "slot_" + slotIndex;
     try {
-      if (hasElectronStorage() && typeof window.electronAPI.loadSlot === "function") {
+      if (slotIndex && hasElectronStorage() && typeof window.electronAPI.loadSlot === "function") {
         var ext = window.electronAPI.loadSlot(slotIndex);
         if (ext) return ext;
       }
@@ -67,6 +67,7 @@
     saveSlot: saveSlot,
     loadSlot: loadSlot,
     listSlots: listSlots,
+    clearAuto: function(){try{localStorage.removeItem(PREFIX+"slot_0");}catch(e){}},
     saveSettings: saveSettings,
     loadSettings: loadSettings
   };

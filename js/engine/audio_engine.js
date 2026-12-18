@@ -2,132 +2,207 @@
   "use strict";
   window.SVKQ = window.SVKQ || {};
 
-  var ctx = null;
-  var masterGain = null;
-  var muted = false;
-  var volume = 0.7;
-  var bgmTimer = null;
-  var currentPhase = "day";
-  var pentatonic = [261.63, 293.66, 329.63, 392.00, 440.00, 523.25];
-  var stepIdx = 0;
+  var ctx, master, music, timer, phase, nextBeat, tick;
+  var volume = 0.7, muted = false, lastArrow = -1;
+  var hidden = typeof document !== "undefined" && document.hidden;
+  var dayScale = [146.83, 164.81, 185.0, 220, 246.94, 293.66, 329.63, 369.99, 440, 493.88, 587.33, 659.25];
+  var nightScale = [146.83, 174.61, 196, 220, 261.63, 293.66, 349.23, 392, 440];
+  // Tám ô nhịp, mỗi ô có tám móc đơn. Dấu gạch là khoảng nghỉ.
+  var dayMelody = ["5-67-8--", "9--8-75-", "3-5---6-", "75------",
+                   "8--9a-98", "7-65--3-", "2--35-6-", "5-------"];
+  var nightMelody = ["0--3--5-", "0-0--1--", "2--5-32-", "0---3---",
+                     "4-3--2--", "1--03--5", "3--2--1-", "0-------"];
+
+  function applyVolume() {
+    if (!master) return;
+    var g = master.gain, t = ctx.currentTime;
+    g.cancelScheduledValues(t);
+    g.setTargetAtTime(muted || hidden ? 0 : volume, t, 0.009);
+  }
 
   function ensureCtx() {
     if (!ctx) {
       var AC = window.AudioContext || window.webkitAudioContext;
       if (!AC) return null;
-      ctx = new AC();
-      masterGain = ctx.createGain();
-      masterGain.gain.value = muted ? 0 : volume;
-      masterGain.connect(ctx.destination);
+      try { ctx = new AC(); } catch (e) { return null; }
+      master = ctx.createGain();
+      master.gain.value = muted || hidden ? 0 : volume;
+      // Giữ khoảng trống cho trống trận và loạt tên cùng lúc.
+      var limiter = ctx.createDynamicsCompressor();
+      limiter.threshold.value = -11;
+      limiter.knee.value = 8;
+      limiter.ratio.value = 6;
+      limiter.attack.value = 0.004;
+      limiter.release.value = 0.16;
+      master.connect(limiter);
+      limiter.connect(ctx.destination);
     }
-    if (ctx.state === "suspended") {
-      ctx.resume().catch(function () {});
-    }
+    if (ctx.state === "suspended") ctx.resume().catch(function () {});
     return ctx;
   }
 
-  function tone(freq, dur, type, gainVal, slideTo) {
-    var ac = ensureCtx();
-    if (!ac || muted) return;
-    var now = ac.currentTime;
-    var osc = ac.createOscillator();
-    var g = ac.createGain();
-    osc.type = type || "triangle";
-    osc.frequency.setValueAtTime(freq, now);
-    if (slideTo) {
-      osc.frequency.exponentialRampToValueAtTime(slideTo, now + dur);
-    }
-    g.gain.setValueAtTime(0.001, now);
-    g.gain.linearRampToValueAtTime(gainVal || 0.14, now + 0.02);
-    g.gain.exponentialRampToValueAtTime(0.001, now + dur);
-    osc.connect(g);
-    g.connect(masterGain);
-    osc.start(now);
-    osc.stop(now + dur + 0.02);
+  function note(bus, time, hz, dur, amp, type, endHz, rise) {
+    var osc = ctx.createOscillator(), env = ctx.createGain();
+    osc.type = type || "sine";
+    osc.frequency.setValueAtTime(hz, time);
+    if (endHz) osc.frequency.exponentialRampToValueAtTime(endHz, time + dur);
+    env.gain.setValueAtTime(0, time);
+    env.gain.linearRampToValueAtTime(amp, time + (rise || 0.006));
+    env.gain.exponentialRampToValueAtTime(0.0001, time + dur);
+    env.gain.linearRampToValueAtTime(0, time + dur + 0.012);
+    osc.connect(env);
+    env.connect(bus);
+    osc.start(time);
+    osc.stop(time + dur + 0.02);
   }
 
-  function playBuild() {
-    tone(220, 0.14, "triangle", 0.22, 330);
-    setTimeout(function () { tone(392, 0.16, "sine", 0.18, 440); }, 70);
+  function pluck(bus, t, hz, amp) {
+    note(bus, t, hz * 1.008, 1.05, amp, "triangle", hz);
+    note(bus, t, hz * 2.004, 0.38, amp * 0.32);
+    note(bus, t, hz * 3.012, 0.18, amp * 0.12);
   }
 
-  function playUpgrade() {
-    tone(330, 0.14, "triangle", 0.22, 440);
-    setTimeout(function () { tone(523.25, 0.24, "sine", 0.22, 659.25); }, 90);
+  function flute(t, hz) {
+    note(music, t, hz * 0.991, 1.3, 0.024, "sine", hz * 1.01, 0.19);
+    note(music, t, hz * 2.005, 0.86, 0.006, "sine", hz * 2, 0.14);
   }
 
-  function playHorn() {
-    tone(146.83, 0.65, "sawtooth", 0.18, 164.81);
-    setTimeout(function () { tone(110.0, 0.55, "triangle", 0.22, 98.0); }, 250);
+  function drum(bus, t, amp) {
+    note(bus, t, 147, 0.085, amp * 0.6, "triangle", 68);
+    note(bus, t, 91, 0.68, amp, "sine", 59);
+    note(bus, t, 212, 0.37, amp * 0.32, "sine", 169);
+    note(bus, t, 687, 0.18, amp * 0.08, "triangle", 610);
   }
 
-  function playArrow() {
-    tone(780, 0.09, "triangle", 0.08, 320);
+  function chime(t, hz, amp) {
+    note(master, t, hz, 1.3, amp);
+    note(master, t, hz * 2.71, 0.44, amp * 0.15);
+    note(master, t, hz * 4.07, 0.21, amp * 0.07);
   }
 
-  function playMagicCrossbow() {
-    tone(660, 0.24, "sawtooth", 0.16, 280);
-    setTimeout(function () { tone(880, 0.22, "triangle", 0.15, 420); }, 60);
-  }
-
-  function playBronzeDrum() {
-    tone(98.0, 0.55, "sine", 0.34, 65.0);
-    tone(196.0, 0.35, "triangle", 0.18, 130.0);
-  }
-
-  function playVictory() {
-    var notes = [261.63, 329.63, 392.0, 523.25];
-    notes.forEach(function (n, idx) {
-      setTimeout(function () { tone(n, 0.38, "triangle", 0.22); }, idx * 140);
-    });
-  }
-
-  function startLoop(phase) {
-    currentPhase = phase || "day";
-    if (bgmTimer) clearInterval(bgmTimer);
-    bgmTimer = setInterval(function () {
-      if (muted || !ctx || ctx.state !== "running") return;
-      if (currentPhase === "day") {
-        var f = pentatonic[(stepIdx * 2 + (stepIdx % 3)) % pentatonic.length];
-        tone(f, 0.55, "sine", 0.055);
-      } else {
-        if (stepIdx % 2 === 0) {
-          tone(82.4, 0.22, "sine", 0.08, 58.0);
-        } else {
-          tone(293.66, 0.25, "triangle", 0.04);
-        }
+  function score(t, step) {
+    var bar = Math.floor(step / 8) % 8, beat = step % 8;
+    var variation = Math.floor(step / 64) % 3;
+    var isDay = phase === "day";
+    var n = parseInt((isDay ? dayMelody : nightMelody)[bar][beat], 16);
+    if (isDay) {
+      if (beat === 0 || beat === 4) {
+        var bass = [0,3,4,0,3,4,1,0][bar];
+        pluck(music, t, dayScale[bass] * (beat ? 1 : 0.5), 0.035);
       }
-      stepIdx++;
-    }, currentPhase === "day" ? 950 : 650);
+      if (Number.isFinite(n)) {
+        if (variation === 1 && beat === 0) flute(t, dayScale[n] * 2);
+        else pluck(music, t, dayScale[n], 0.047);
+      }
+      if (variation !== 1 && beat === 3 && bar % 2 === 0) {
+        flute(t, dayScale[[10,8,11,9][bar / 2]]);
+      }
+    } else {
+      if (beat === 0 || beat === 4 || (beat === 7 && bar % 2)) {
+        drum(music, t, beat === 0 ? 0.085 : 0.046);
+      }
+      if (beat === 2 || beat === 6) note(music, t, 447, 0.1, 0.019, "triangle", 288);
+      if (Number.isFinite(n)) pluck(music, t, nightScale[n], 0.039);
+      if (bar % 2 === 1 && beat === 0 && variation !== 2) flute(t, nightScale[8 - (bar - 1) / 2]);
+    }
   }
 
-  function setMuted(val) {
-    muted = !!val;
-    if (masterGain && ctx) {
-      masterGain.gain.setValueAtTime(muted ? 0 : volume, ctx.currentTime);
+  function schedule() {
+    if (!ctx || muted || hidden || ctx.state !== "running") return;
+    var now = ctx.currentTime;
+    if (nextBeat < now) nextBeat = now + 0.025;
+    while (nextBeat < now + 0.18) {
+      score(nextBeat, tick++);
+      nextBeat += phase === "day" ? 0.375 : 0.25;
     }
-    return muted;
   }
 
-  function setVolume(v) {
-    volume = Math.max(0, Math.min(1, v));
-    if (masterGain && ctx && !muted) {
-      masterGain.gain.setValueAtTime(volume, ctx.currentTime);
-    }
+  function stopLoop() {
+    clearInterval(timer);
+    timer = null;
+    if (!music) return;
+    var old = music;
+    old.gain.setTargetAtTime(0, ctx.currentTime, 0.045);
+    music = null;
+    setTimeout(function () { old.disconnect(); }, 350);
+  }
+
+  function startLoop(newPhase) {
+    stopLoop();
+    if (!ensureCtx()) return;
+    phase = newPhase === "night" ? "night" : "day";
+    music = ctx.createGain();
+    music.connect(master);
+    tick = 0;
+    nextBeat = ctx.currentTime + (phase === "night" ? 0.45 : 0.05);
+    schedule();
+    timer = setInterval(schedule, 90);
+  }
+
+  function effect(fn) {
+    return function () {
+      if (!muted && !hidden && volume > 0 && ensureCtx() && ctx.state === "running") fn(ctx.currentTime);
+    };
+  }
+
+  if (typeof document !== "undefined") {
+    document.addEventListener("visibilitychange", function () {
+      hidden = document.hidden;
+      applyVolume();
+    });
   }
 
   window.SVKQ.Audio = {
     unlock: ensureCtx,
-    playBuild: playBuild,
-    playUpgrade: playUpgrade,
-    playHorn: playHorn,
-    playArrow: playArrow,
-    playMagicCrossbow: playMagicCrossbow,
-    playBronzeDrum: playBronzeDrum,
-    playVictory: playVictory,
+    playBuild: effect(function (t) {
+      note(master, t, 270, 0.12, 0.13, "triangle", 124);
+      pluck(master, t + 0.075, 392, 0.12);
+    }),
+    playUpgrade: effect(function (t) {
+      pluck(master, t, 293.66, 0.12);
+      pluck(master, t + 0.08, 440, 0.12);
+      chime(t + 0.16, 587.33, 0.095);
+    }),
+    playReward: effect(function (t) {
+      [440, 587.33, 739.99, 880].forEach(function (f, i) { chime(t + i * 0.09, f, 0.086); });
+    }),
+    playHorn: effect(function (t) {
+      drum(master, t, 0.21);
+      note(master, t, 138, 0.89, 0.16, "triangle", 147, 0.09);
+      note(master, t + 0.15, 218, 1.03, 0.118, "triangle", 220, 0.13);
+      note(master, t + 0.18, 439, 1.12, 0.043, "sine", 442, 0.15);
+    }),
+    playArrow: effect(function (t) {
+      if (t - lastArrow < 0.082) return;
+      lastArrow = t;
+      note(master, t, 810 + Math.random() * 100, 0.105, 0.044, "triangle", 230);
+      note(master, t, 154, 0.09, 0.04, "sine", 94);
+    }),
+    playMagicCrossbow: effect(function (t) {
+      note(master, t, 270, 0.14, 0.11, "triangle", 1050);
+      note(master, t + 0.095, 980, 0.42, 0.118, "triangle", 148);
+      chime(t + 0.145, 880, 0.056);
+    }),
+    playBronzeDrum: effect(function (t) {
+      drum(master, t, 0.28);
+      drum(master, t + 0.16, 0.145);
+      chime(t, 294, 0.075);
+    }),
+    playVictory: effect(function (t) {
+      [293.66, 369.99, 440, 587.33, 739.99, 880].forEach(function (hz, i) {
+        pluck(master, t + i * 0.14, hz, 0.14);
+      });
+      drum(master, t + 0.7, 0.22);
+      chime(t + 0.7, 587.33, 0.12);
+    }),
     startLoop: startLoop,
-    setMuted: setMuted,
-    setVolume: setVolume,
+    stopLoop: stopLoop,
+    setMuted: function (v) { muted = !!v; applyVolume(); return muted; },
+    setVolume: function (v) {
+      if (!Number.isFinite(Number(v))) return;
+      volume = Math.max(0, Math.min(1, Number(v)));
+      applyVolume();
+    },
     isMuted: function () { return muted; }
   };
 })();

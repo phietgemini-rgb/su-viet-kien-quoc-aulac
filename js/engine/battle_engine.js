@@ -44,10 +44,15 @@
   function finishFx(fx) { if(fx.mesh)release(fx.mesh); }
 
 
+  // Các cấp chiến thuật được gắn với hồ sơ chiến dịch.
+  function rank(planner, kind) {
+    return Math.min(4, Math.max(0, Math.floor(Number((planner.perks || {})[kind]) || 0)));
+  }
   function BattleEngine(planner) {
     this.planner = planner;
     this.active = false;
     this.hero = null;
+    this.field = null;
     this.allies = [];
     this.enemies = [];
     this.projectiles = [];
@@ -79,13 +84,17 @@
       fireCd: 0,
       skillQCd: 0,
       skillECd: 0,
+      skillRCd: 0,
+      reviveIn: 0,
       buffTimer: 0
     };
   };
 
   BattleEngine.prototype.clearBattleMeshes = function () {
     var ug = window.SVKQ.World.getUnitsGroup();
-    var vg = window.SVKQ.World.getVfxGroup();
+    this.active = false;
+    this.spawnQueue = [];
+    this.field = null;
     this.allies.forEach(function (u) { if (u.mesh) ug.remove(u.mesh); });
     this.enemies.forEach(function (u) { if (u.mesh) ug.remove(u.mesh); });
     this.projectiles.forEach(finishFx);
@@ -106,6 +115,10 @@
     this.towerTimers = {};
 
     if (!this.hero) this.spawnHero();
+    this.power = 1 + .15 * rank(this.planner,"power");
+    this.guard = 1 - .12 * rank(this.planner,"guard");
+    this.hero.skillQCd = this.hero.skillECd = this.hero.skillRCd = 0;
+    this.hero.buffTimer = this.hero.fireCd = this.hero.reviveIn = 0;
     this.hero.hp = this.hero.maxHp;
     this.hero.x = 0;
     this.hero.z = -12;
@@ -157,30 +170,35 @@
 
   BattleEngine.prototype.triggerSkillQ = function () {
     if (!this.active || !this.hero || this.hero.hp <= 0 || this.hero.skillQCd > 0) return false;
-    this.hero.skillQCd = 9.0;
+    const targets=this.enemies.filter(e=>Math.hypot(e.x-this.hero.x,e.z-this.hero.z)<=(this.planner.skillRange||Infinity));
+    if(!targets.length){
+      if(SVKQ.HUD) SVKQ.HUD.showToast(this.enemies.length?"Tiến gần địch trong phạm vi 55 m.":"Chờ địch xuất hiện để bắn Nỏ thần.");
+      return false;
+    }
+    this.hero.skillQCd = this.cooldown("Q");
     window.SVKQ.Audio.playMagicCrossbow();
     this.addSigil(this.hero.x,this.hero.z,5.7,"#eeb74a",.78);
     this.spawnRingVfx(this.hero.x,this.hero.z,"#ffcf72",8);
     if (!reduced() && SVKQ.World.kickCamera) SVKQ.World.kickCamera(.14,.28);
     this.hero.act=.23;
     // Bắn 12 mũi tên Nỏ Thần tỏa quạt hoặc nhắm cụm địch gần nhất
-    var targets = this.enemies.slice().sort(function (a, b) {
+    targets.sort(function (a, b) {
       var da = Math.hypot(a.x - this.hero.x, a.z - this.hero.z);
       var db = Math.hypot(b.x - this.hero.x, b.z - this.hero.z);
       return da - db;
     }.bind(this));
     for (var i = 0; i < 12; i++) {
-      var tgt = targets[i % Math.max(1, targets.length)];
+      var tgt = targets[i % targets.length];
       var tx = tgt ? tgt.x + (Math.random() - 0.5) * 4 : this.hero.x + Math.cos(i * 0.5) * 16;
       var tz = tgt ? tgt.z + (Math.random() - 0.5) * 4 : this.hero.z + Math.sin(i * 0.5) * 16;
-      this.spawnProjectile(this.hero.x, 2.2, this.hero.z, tx, tz, 46, true);
+      this.spawnProjectile(this.hero.x, 2.2, this.hero.z, tx, tz, 46 * this.power, true, tgt);
     }
     return true;
   };
 
   BattleEngine.prototype.triggerSkillE = function () {
     if (!this.active || !this.hero || this.hero.hp <= 0 || this.hero.skillECd > 0) return false;
-    this.hero.skillECd = 12.0;
+    this.hero.skillECd = this.cooldown("E");
     this.hero.buffTimer = 5.0;
     this.hero.hp = Math.min(this.hero.maxHp, this.hero.hp + 95);
     this.allies.forEach(function (a) {
@@ -197,10 +215,82 @@
     return true;
   };
 
-  BattleEngine.prototype.queueDecor = function(mesh,dur,fn) {
-    if(this.decorFx.length>=130)finishFx(this.decorFx.shift());
+  BattleEngine.prototype.cooldown = function(key) {
+    return ({Q:9, E:12, R:24})[key] * (1 - .10 * rank(this.planner,"haste"));
+  };
+
+  // Vành trận giữ nguyên vị trí đặt, kể cả khi tướng rời đi.
+  BattleEngine.prototype.triggerSkillR = function() {
+    var h=this.hero;
+    if (!this.active || !h || h.hp<=0 || h.skillRCd>0) return false;
+    h.skillRCd = this.cooldown("R");
+    h.act = .23;
+    this.field = {x:h.x, z:h.z, radius:18, left:6};
+    var radius=this.field.radius, group=new THREE.Group();
+    var etch = new THREE.MeshBasicMaterial({map:bronzeTexture(), color:0x48fff0,
+      transparent:true, opacity:.48, depthWrite:false, side:THREE.DoubleSide, blending:THREE.AdditiveBlending});
+    var center=new THREE.Mesh(new THREE.PlaneGeometry(radius*2.18,radius*2.18),etch);
+    center.rotation.x=-Math.PI/2; group.add(center);
+    var edge = new THREE.MeshBasicMaterial({color:0x45ffd6,transparent:true,
+      opacity:.8,depthWrite:false,side:THREE.DoubleSide,blending:THREE.AdditiveBlending});
+    var border=new THREE.Mesh(new THREE.RingGeometry(radius-.32,radius,80),edge);
+    border.rotation.x=-Math.PI/2;group.add(border);
+    var veil=new THREE.Mesh(new THREE.CylinderGeometry(radius,radius,1.65,80,1,true),edge.clone());
+    veil.position.y=.82;group.add(veil);
+    group.position.set(h.x,.3,h.z);
+    this.queueDecor(group,6,function(k) {
+      if (!reduced()) center.rotation.z=k*1.45;
+      var fade=Math.min(1,(1-k)*7);
+      edge.opacity=fade*.86; etch.opacity=fade*(.34+.10*Math.cos(6*k*TAU));
+      veil.material.opacity=fade*.15;
+    },true);
+    this.spawnRingVfx(h.x,h.z,"#75fff0",14);
+    SVKQ.Audio.playBronzeDrum();
+    return true;
+  };
+
+  // Tia va chạm theo hướng đánh, dùng chung một lượt vẽ cho cả chùm tia.
+  BattleEngine.prototype.sparks = function(x,z,color,scale) {
+    if(reduced() || this.decorFx.length>100) return;
+    var coords=[];
+    for(var i=0;i<8;i++){
+      var a=TAU*i/8+z, dx=Math.cos(a), dz=Math.sin(a), dy=.25+(i%3)*.48;
+      coords.push(.34*dx,.34*dy,.34*dz,dx,dy,dz);
+    }
+    var geo=new THREE.BufferGeometry();
+    geo.setAttribute("position",new THREE.Float32BufferAttribute(coords,3));
+    var mesh=new THREE.LineSegments(geo,new THREE.LineBasicMaterial({
+      color:color,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));
+    mesh.position.set(x,1,z);
+    this.queueDecor(mesh,.31,function(k) {
+      mesh.scale.setScalar(scale*(.25+k));mesh.material.opacity=1-k*k;
+      mesh.position.y=1+Math.sin(k*Math.PI)*.38-.6*k;
+    });
+  };
+
+  // Cú giáng cờ của chủ tướng: khóa vị trí trước khi đánh để người chơi né.
+  BattleEngine.prototype.warnStrike = function(en, target) {
+    var mark=en.mark={x:target.x,z:target.z,radius:8,left:1.4};
+    en.heavyCd=8; en.cd=2;
+    var red=new THREE.MeshBasicMaterial({color:0xff492a,transparent:true,
+      side:THREE.DoubleSide,depthWrite:false,opacity:.9});
+    var ring=new THREE.Mesh(new THREE.RingGeometry(7.6,8,48),red);
+    ring.rotation.x=-Math.PI/2;ring.position.set(mark.x,.35,mark.z);
+    var disc=new THREE.Mesh(new THREE.CircleGeometry(8,48),red.clone());
+    ring.add(disc);
+    this.queueDecor(ring,1.4,function(k) {
+      ring.visible=en.hp>0;
+      disc.scale.setScalar(k);disc.material.opacity=.16+.32*k;
+    },true);
+  };
+
+  BattleEngine.prototype.queueDecor = function(mesh,dur,fn,pinned) {
+    if(this.decorFx.length>=130) {
+      var pos=this.decorFx.findIndex(function(f){return !f.pinned;});
+      if(pos>=0) finishFx(this.decorFx.splice(pos,1)[0]);
+    }
     SVKQ.World.getVfxGroup().add(mesh);
-    this.decorFx.push({mesh:mesh,age:0,dur:dur,fn:fn});
+    this.decorFx.push({mesh:mesh,age:0,dur:dur,fn:fn,pinned:!!pinned});
   };
   BattleEngine.prototype.addSigil = function(x,z,d,color,dur) {
     var mat=new THREE.MeshBasicMaterial({map:bronzeTexture(),color:color,side:THREE.DoubleSide,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,polygonOffset:true,polygonOffsetFactor:-2});
@@ -238,7 +328,7 @@
     this.fxRings.push({ mesh: mesh, mat: mat, age: 0, dur: 0.65, maxR: maxRadius });
   };
 
-  BattleEngine.prototype.spawnProjectile = function (sx, sy, sz, tx, tz, dmg, isMagic) {
+  BattleEngine.prototype.spawnProjectile = function (sx, sy, sz, tx, tz, dmg, isMagic, target) {
     var vg = window.SVKQ.World.getVfxGroup();
     var mesh=new THREE.Group();
     var mat=new THREE.MeshBasicMaterial({color:isMagic?"#ffe69a":"#ffc285"});
@@ -261,6 +351,7 @@
       distance: Math.hypot(tx-sx,tz-sz),
       y: sy,
       z: sz,
+      target: target,
       tx: tx,
       tz: tz,
       dmg: dmg,
@@ -303,12 +394,29 @@
 
     // 2. Điều khiển Tướng An Dương Vương theo phím WASD (cùng hướng camera)
     var h = this.hero;
-    if (h && h.hp > 0) {
+    if (h && h.hp<=0) {
+      if(h.reviveIn<=0) {
+        h.reviveIn=9;
+        h.mesh.visible=false;
+        h.buffTimer=0;
+        this.softBurst(h.x,h.z,"#fdae6c",2,5);
+      }
+      h.reviveIn=Math.max(0,h.reviveIn-dt);
+      if(h.reviveIn===0) {
+        h.x=0;h.z=-9;h.mesh.position.set(h.x,0,h.z);h.mesh.visible=true;
+        h.hp=h.maxHp;
+        this.addSigil(h.x,h.z,8,"#b8ffe8",1);
+      }
+    }
+    if (h) {
       if (h.skillQCd > 0) h.skillQCd = Math.max(0, h.skillQCd - dt);
       if (h.skillECd > 0) h.skillECd = Math.max(0, h.skillECd - dt);
+      if (h.skillRCd > 0) h.skillRCd = Math.max(0, h.skillRCd - dt);
       if (h.buffTimer > 0) h.buffTimer = Math.max(0, h.buffTimer - dt);
       h.fireCd = Math.max(0, h.fireCd - dt);
 
+    }
+    if (h && h.hp>0) {
       var inX = (this.keys["KeyD"] || this.keys["ArrowRight"] ? 1 : 0) - (this.keys["KeyA"] || this.keys["ArrowLeft"] ? 1 : 0);
       var inZ = (this.keys["KeyS"] || this.keys["ArrowDown"] ? 1 : 0) - (this.keys["KeyW"] || this.keys["ArrowUp"] ? 1 : 0);
       if (inX !== 0 || inZ !== 0) {
@@ -335,8 +443,9 @@
         }
         if (bestE) {
           h.act=.23;
+          h.mesh.rotation.y=Math.atan2(bestE.x-h.x,bestE.z-h.z);
           h.fireCd = h.buffTimer > 0 ? h.fireRate * 0.65 : h.fireRate;
-          this.spawnProjectile(h.x, 2.2, h.z, bestE.x, bestE.z, h.damage, false);
+          this.spawnProjectile(h.x, 2.2, h.z, bestE.x, bestE.z, h.damage * this.power, false, bestE);
           window.SVKQ.Audio.playArrow();
         }
       }
@@ -344,6 +453,18 @@
 
     // 3. Tháp Nỏ Liên Châu, Điện Chính & Bẫy Chông hoạt động
     var self = this;
+    if(this.field) {
+      var zone=this.field;
+      this.enemies.forEach(function(en) {
+        if(Math.hypot(en.x-zone.x,en.z-zone.z)<=zone.radius){
+          en.hp-=8*self.power*Math.min(dt,zone.left);
+          en.slowFactor=.35;
+          en.slowTimer=dt;
+        }
+      });
+      zone.left-=dt;
+      if(zone.left<=0) this.field=null;
+    }
     Object.keys(this.planner.buildings).forEach(function (id) {
       var b = self.planner.buildings[id];
       if (b.hp <= 0) return;
@@ -356,7 +477,7 @@
         for (var i = 0; i < self.enemies.length; i++) {
           var en = self.enemies[i];
           if (Math.hypot(en.x - b.x, en.z - b.z) <= lv.radius) {
-            en.slowFactor = lv.slowFactor;
+            en.slowFactor = Math.min(en.slowFactor, lv.slowFactor);
             en.slowTimer = 0.35;
             en.hp -= lv.dps * dt;
           }
@@ -367,7 +488,7 @@
         self.towerTimers[id] = Math.max(0, (self.towerTimers[id] || 0) - dt);
         if (self.towerTimers[id] <= 0 && self.enemies.length > 0) {
           var inRange = self.enemies.filter(function (en) {
-            return Math.hypot(en.x - b.x, en.z - b.z) <= lv.range;
+            return en.hp>0 && Math.hypot(en.x - b.x, en.z - b.z) <= lv.range;
           });
           if (inRange.length > 0) {
             inRange.sort(function (a, c) {
@@ -382,7 +503,7 @@
             }
             for (var s = 0; s < shots; s++) {
               var tgt = inRange[s % inRange.length];
-              self.spawnProjectile(b.x, 6.2, b.z, tgt.x, tgt.z, lv.damage, shots >= 3);
+              self.spawnProjectile(b.x, 6.2, b.z, tgt.x, tgt.z, lv.damage * (b.type==="tower"?self.power:1), shots >= 3, tgt);
             }
             window.SVKQ.Audio.playArrow();
           }
@@ -397,17 +518,19 @@
       var nearest = null, bestDist = 26;
       for (var i = 0; i < self.enemies.length; i++) {
         var d = Math.hypot(self.enemies[i].x - a.x, self.enemies[i].z - a.z);
-        if (d < bestDist) { bestDist = d; nearest = self.enemies[i]; }
+        if (self.enemies[i].hp > 0 && d < bestDist) { bestDist = d; nearest = self.enemies[i]; }
       }
-      var speedMul = (h && h.buffTimer > 0) ? 1.35 : 1.0;
+      var speedMul = (h && h.buffTimer > 0 && Math.hypot(a.x-h.x,a.z-h.z)<28) ? 1.35 : 1.0;
       if (nearest) {
         if (bestDist <= a.def.range) {
           if (a.cd <= 0) {
+            a.mesh.rotation.y=Math.atan2(nearest.x-a.x,nearest.z-a.z);
             a.act=.23; a.cd = a.def.fireRate / speedMul;
             if (a.def.isRanged) {
-              self.spawnProjectile(a.x, 1.5, a.z, nearest.x, nearest.z, a.def.damage, false);
+              self.spawnProjectile(a.x, 1.5, a.z, nearest.x, nearest.z, a.def.damage, false, nearest);
             } else {
               nearest.hp -= a.def.damage; nearest.hit=.12;
+              self.sparks(nearest.x,nearest.z,"#ffe282",1.8);
             }
           }
         } else {
@@ -428,12 +551,52 @@
 
     // 5. Quân địch di chuyển & đánh công trình/tướng/quân
     var buildingList = Object.values(this.planner.buildings).filter(function (b) { return b.hp > 0 && b.type !== "trap"; });
+    function strike(en,targetObj,targetKind,multiplier) {
+      if(targetObj.hp<=0) return;
+      var dmg=en.def.damage*multiplier;
+      if(targetKind==="building") {
+        dmg*=en.def.siegeBonus || 1;
+        if(targetObj.type==="gate") {
+          var armor=CFG.BUILDINGS.gate.levels[targetObj.level-1].armor || 0;
+          dmg=Math.max(3,dmg-armor);
+        }
+      }
+      if(targetKind!=="unit") dmg*=self.guard;
+      targetObj.hp=Math.max(0,targetObj.hp-dmg);
+      self.sparks(targetObj.x,targetObj.z,"#ff8964",targetKind==="building"?3:1.6);
+      if(targetKind==="building") {
+        targetObj.hitFx=.14;
+        if(targetObj.hp<=0) {
+          self.softBurst(targetObj.x,targetObj.z,"#9b7653",3,8);
+          window.SVKQ.World.setBuildingMesh(targetObj.slotId,null,1);
+        }
+      }else targetObj.hit=.12;
+    }
     this.enemies.forEach(function (en) {
       if (en.hp <= 0) return;
       en.cd = Math.max(0, en.cd - dt);
       if (en.slowTimer > 0) en.slowTimer -= dt;
       else en.slowFactor = 1.0;
 
+      if (en.def.id==="boss") {
+        en.heavyCd=Math.max(0,(en.heavyCd||0)-dt);
+        if(en.mark) {
+          var mark=en.mark;mark.left-=dt;
+          if(mark.left<=0) {
+            function hitArea(obj,kind) {
+              if(obj && Math.hypot(obj.x-mark.x,obj.z-mark.z)<=mark.radius)
+                strike(en,obj,kind,1.65);
+            }
+            hitArea(h,"hero");
+            self.allies.forEach(function(obj){hitArea(obj,"unit");});
+            buildingList.forEach(function(obj){hitArea(obj,"building");});
+            self.spawnRingVfx(mark.x,mark.z,"#ff7036",6);
+            self.softBurst(mark.x,mark.z,"#e39142",4,8);
+            en.mark=null;en.act=.23;
+          }
+          return;
+        }
+      }
       // Tìm mục tiêu ưu tiên gần nhất: Quân Âu Lạc / Tướng hoặc Công trình trên đường
       var targetObj = null;
       var targetKind = "";
@@ -451,24 +614,21 @@
       }
       for (var bi = 0; bi < buildingList.length; bi++) {
         var bl = buildingList[bi];
+        if(bl.hp<=0)continue;
         var dB = Math.hypot(bl.x - en.x, bl.z - en.z) - (bl.type === "gate" ? 4.2 : 3.2);
         if (dB < minD) { minD = dB; targetObj = bl; targetKind = "building"; }
       }
 
       if (targetObj && minD <= en.def.range) {
         if (en.cd <= 0) {
+          en.mesh.rotation.y=Math.atan2(targetObj.x-en.x,targetObj.z-en.z);
+          if(en.def.id==="boss" && !en.heavyCd) {
+            self.warnStrike(en,targetObj);
+            return;
+          }
           en.cd = en.def.fireRate;
-          var dmg = en.def.damage * (targetKind === "building" && en.def.siegeBonus ? en.def.siegeBonus : 1);
-          if (targetKind === "building" && targetObj.type === "gate") {
-            var gLv = CFG.BUILDINGS.gate.levels[targetObj.level - 1];
-            dmg = Math.max(3, dmg - (gLv.armor || 0));
-          }
           en.act=.23;
-          targetObj.hp -= dmg;
-          if(targetKind==="building")targetObj.hitFx=.14;else targetObj.hit=.12;
-          if (targetKind === "building" && targetObj.hp <= 0) {
-            window.SVKQ.World.setBuildingMesh(targetObj.slotId, null, 1);
-          }
+          strike(en,targetObj,targetKind,1);
         }
       } else {
         // Tiến theo waypoint tới tâm Cổ Loa
@@ -494,6 +654,10 @@
     // 6. Cập nhật đạn tên & hiệu ứng vòng sóng
     for (var pi = this.projectiles.length - 1; pi >= 0; pi--) {
       var p = this.projectiles[pi];
+      // Cập nhật mục tiêu còn sống để tên tháp không trượt mọi đơn vị đang đi.
+      if(p.target && p.target.hp>0) {
+        p.tx=p.target.x;p.tz=p.target.z;
+      }
       var pdx = p.tx - p.x, pdz = p.tz - p.z;
       var pd = Math.hypot(pdx, pdz);
       if (pd < 1.6) {
@@ -501,9 +665,13 @@
         var hitRad = p.isMagic ? 5.2 : 3.2;
         for (var ei2 = 0; ei2 < this.enemies.length; ei2++) {
           var en2 = this.enemies[ei2];
-          if (Math.hypot(en2.x - p.tx, en2.z - p.tz) <= hitRad) {
+          if (!p.isMagic && p.target && p.target.hp>0 && p.target!==en2) continue;
+          if (en2.hp>0 && Math.hypot(en2.x - p.tx, en2.z - p.tz) <= hitRad) {
             en2.hp -= p.dmg; en2.hit=.12;
-            if (!p.isMagic) break;
+            if (!p.isMagic) {
+              this.sparks(en2.x,en2.z,"#ffdc75",1.55);
+              break;
+            }
           }
         }
         if(p.isMagic){
@@ -568,6 +736,19 @@
     }
     if (this.spawnQueue.length === 0 && this.enemies.length === 0) {
       this.active = false;
+      // Trả lại mô hình công trình được sửa lúc bình minh.
+      Object.keys(this.planner.buildings).forEach(function(id){
+        var b=self.planner.buildings[id];
+        if(b.hp<=0) SVKQ.World.setBuildingMesh(id,b.type,b.level);
+        var root=SVKQ.World.getBuildingMesh(id);
+        if(root)root.rotation.z=0;
+        b.hitFx=b.smokeTime=0;
+      });
+      this.clearBattleMeshes();
+      if(h) {
+        h.hp=h.maxHp;h.reviveIn=0;h.mesh.visible=true;
+        h.mesh.rotation.set(0,0,0);h.mesh.position.set(0,0,-12);h.x=0;h.z=-12;
+      }
       if (this.onWaveEnd) this.onWaveEnd(true);
     }
   };

@@ -40,6 +40,7 @@
   }
 
   function updateHud(state) {
+    window.SVKQ.Command.update(state);
     var planner = state.planner;
     var battle = state.battle;
     var pop = planner.getPopulationStats();
@@ -71,8 +72,8 @@
     var btnWar = $("btn-start-wave");
     btnWar.disabled = state.phase !== "day";
     btnWar.textContent = state.phase === "night"
-      ? "🔥 ĐANG GIAO TRANH..."
-      : "⚔️ XUẤT CHIẾN ĐỢT " + state.waveIndex + " (SPACE)";
+      ? "ĐỊCH CÒN LẠI　" + (battle.spawnQueue.length + battle.enemies.length) + " / " + waveDef.total
+      : "Xuất chiến　·　Space";
 
     if (battle && battle.hero) {
       var h = battle.hero;
@@ -97,6 +98,7 @@
       }
     }
 
+    if (battle.hero && battle.hero.hp<=0 && state.phase==="night") $("hero-hp-text").textContent="Trở lại sau "+Math.ceil(battle.hero.reviveIn||0)+"s";
     drawMinimap(state);
   }
 
@@ -119,13 +121,15 @@
     var existing = state.planner.buildings[slotId];
     if (!existing) {
       $("sel-title").textContent = slot.label + " (" + slot.id + ")";
-      $("sel-desc").textContent = "Chọn một công trình để dựng tại ô quy hoạch này:";
+      $("sel-desc").textContent = "Chọn công trình • Các ô mờ cần thêm vật tư hoặc dân.";
       (slot.allowed || []).forEach(function (bType) {
         var bDef = CFG.BUILDINGS[bType];
         var lv1 = bDef.levels[0];
         var btn = document.createElement("button");
         btn.className = "opt-btn";
-        btn.disabled = !state.planner.canAfford(lv1.cost);
+        var pop = state.planner.getPopulationStats();
+        btn.disabled = !state.planner.canAfford(lv1.cost) || (lv1.popUse || 0)+pop.used>pop.max;
+        btn.title = bDef.desc + (lv1.popUse ? " • Cần "+lv1.popUse+" dân" : "");
         btn.innerHTML = modelIcon(bType, 'build-icon') +
           '<span class="opt-name">' + bDef.name + "</span>" +
           '<span class="opt-cost">' + formatCost(lv1.cost) + "</span>" +
@@ -210,6 +214,7 @@
         ctx.fillStyle="#f3906a";ctx.strokeStyle="#331d18";ctx.lineWidth=1.4;ctx.beginPath();
         ctx.moveTo(10,0);ctx.lineTo(-6,-5);ctx.lineTo(-2,0);ctx.lineTo(-6,5);ctx.closePath();ctx.fill();ctx.stroke();ctx.restore();
       });
+      CFG.BUILD_SLOTS.forEach(s=>{if(!state.planner.buildings[s.id])dot(s.x,s.z,3,"#fff1c0","#362913");});
     }
     Object.values(state.planner.buildings).forEach(function(b){
       var a=point(b.x,b.z);ctx.fillStyle=b.type==="palace"?"#f4d38a":b.type==="tower"?"#8ac6cb":"#b1c095";
@@ -249,8 +254,13 @@
       }else{
         state.followHero=false;$("btn-follow-cam").classList.remove("active");
         world.setFollowTarget(null);
-        if(cam.value==="citadel") world.setCameraView(0,2.5,0,.56,.42,38);
-        else world.setCameraView(0,0,-4,.45,.72,104);
+        const dot=window.SVKQ.Dot;
+        world.setCameraView(...({citadel:dot.palace,north:dot.north,river:dot.river}[cam.value]||dot.view));
+        if(state.phase==="day"){
+          state.planner.selectedSlotId=null;
+          world.setSlotHighlight(null);
+          window.SVKQ.App.refreshUI();
+        }
       }
     });
     if(gfx){
@@ -300,15 +310,15 @@
       var row = document.createElement("div");
       row.className = "save-slot-row";
       var info = item.record
-        ? "Đợt " + item.record.payload.waveIndex + " • Lúa " + item.record.payload.planner.resources.rice + " (" + item.record.savedAt.slice(0, 16).replace("T", " ") + ")"
+        ? "Đợt " + item.record.payload.waveIndex + " • Lúa " + item.record.payload.planner.resources.rice + " (" + new Date(item.record.savedAt).toLocaleString("vi-VN") + ")"
         : "Ô lưu trống";
       row.innerHTML = "<div><strong>Hồ Sơ " + item.slot + "</strong><div class='sel-desc'>" + info + "</div></div>";
       var acts = document.createElement("div");
       acts.className = "save-slot-actions";
       var bSave = document.createElement("button");
       bSave.className = "btn-icon";
-      bSave.textContent = "Lưu";
-      bSave.onclick = function () { onSaveSlot(item.slot); };
+      bSave.textContent = "Lưu"; bSave.disabled=window.SVKQ.App.getState().phase==="title";
+      bSave.onclick = function () { if(!item.record || confirm("Ghi đè hồ sơ "+item.slot+"?")) onSaveSlot(item.slot); };
       var bLoad = document.createElement("button");
       bLoad.className = "btn-icon";
       bLoad.textContent = "Tải";

@@ -130,7 +130,10 @@
   CityPlanner.prototype.demolishSlot = function (slotId) {
     var b = this.buildings[slotId];
     if (!b || b.type === "palace") return { ok: false, msg: "Không thể phá Điện An Dương Vương" };
-    var lv = CFG.BUILDINGS[b.type].levels[0];
+    var def=CFG.BUILDINGS[b.type], pop=this.getPopulationStats();
+    if ((def.levels[b.level-1].popBonus || 0)>pop.max-pop.used) return {ok:false,msg:"Cần giữ nhà sàn để đủ chỗ cho quân."};
+    var lv={cost:{rice:0,bronze:0,wood:0}};
+    def.levels.slice(0,b.level).forEach(t=>Object.keys(lv.cost).forEach(k=>lv.cost[k]+=t.cost[k]||0));
     this.resources.rice += Math.floor((lv.cost.rice || 0) * 0.5);
     this.resources.bronze += Math.floor((lv.cost.bronze || 0) * 0.5);
     this.resources.wood += Math.floor((lv.cost.wood || 0) * 0.5);
