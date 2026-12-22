@@ -73,7 +73,7 @@
     btnWar.disabled = state.phase !== "day";
     btnWar.textContent = state.phase === "night"
       ? "ĐỊCH CÒN LẠI　" + (battle.spawnQueue.length + battle.enemies.length) + " / " + waveDef.total
-      : "Xuất chiến　·　Space";
+      : window.SVKQ.mobile ? "Xuất chiến" : "Xuất chiến　·　Space";
 
     if (battle && battle.hero) {
       var h = battle.hero;
@@ -264,9 +264,10 @@
       }
     });
     if(gfx){
-      gfx.disabled=typeof world.setGraphicsTier!=="function";
+      gfx.disabled=!!(window.SVKQ.mobile || window.SVKQ.mapMode) || typeof world.setGraphicsTier!=="function";
       var loader=window.SVKQ.AssetLoader, change=0;
       gfx.value=loader.getTier();
+      if(window.SVKQ.mobile)cam.querySelector('[value="overview"]').textContent="Toàn cảnh";
       gfx.addEventListener("change",function(){
         var next=gfx.value, request=++change;
         gfx.setAttribute("aria-busy","true");

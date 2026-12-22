@@ -1,0 +1,249 @@
+/* Điện thoại · vùng an toàn và các bảng cuộn riêng */
+html.mobile {
+  --mt:max(4px, env(safe-area-inset-top));
+  --mb:max(5px, env(safe-area-inset-bottom));
+  --ml:max(5px, env(safe-area-inset-left));
+  --mr:max(5px, env(safe-area-inset-right));
+  --stick-bottom:calc(153px + var(--mb));
+  -webkit-text-size-adjust:100%;
+  overscroll-behavior:none;
+}
+.mobile #game-viewport, .mobile #game-viewport canvas {touch-action:none}
+.mobile button,.mobile select {touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.mobile button:active:not(:disabled){filter:brightness(1.24)}
+.mobile .modal-backdrop {
+  padding:var(--mt) var(--mr) var(--mb) var(--ml);
+  grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr);
+  backdrop-filter:none;
+}
+.mobile #screen-title {
+  display:flex;flex-direction:column;align-items:center;justify-content:flex-start;
+  background:linear-gradient(180deg,#03191819,#0518178f 25%,#081918e6 59%,#051414fa);
+  overflow-y:auto;overflow-x:hidden;
+}
+.mobile .cover {flex:none;width:min(440px,100%);padding:12px;margin:auto 0;}
+.mobile .chapter{gap:10px;font-size:13px;letter-spacing:.1em;text-shadow:0 1px 5px #000}
+.mobile .chapter .seal-medallion{width:42px;height:42px}
+.mobile .chapter small{color:#fff4d9;margin-top:3px}
+.mobile .cover h1{font-size:clamp(44px,8.8vh,78px);margin:16px 0 10px}
+.mobile .cover h1:after{margin-top:10px}
+.mobile .cover p{line-height:1.45;font-size:14px}
+.mobile .layout-label{margin-top:14px}
+.mobile #layout{min-height:41px;padding:6px;font-size:14px}
+.mobile #modes{gap:3px;margin-top:7px;padding:3px}
+.mobile #modes button,.mobile .links button{min-height:38px;padding:5px 1px;font-size:13px}
+.mobile #mode-note {font-size:13px;line-height:1.4;min-height:2.8em;margin:7px 0}
+.mobile #boot-status{font-size:12px;line-height:1.3;color:#a5e9d6;text-align:center}
+.mobile #boot-status:not(:empty){margin-block:6px}
+.mobile .cover>.btn-primary-gold{padding:7px;min-height:44px;font-size:16px}
+.mobile #btn-resume:not(.hidden)~#btn-new-game{margin-top:5px;background:#1b3631;color:#ffdf9c;font-size:14px}
+.mobile .version,.mobile #hover-tooltip{display:none}
+.mobile .links{margin-top:4px}
+.mobile .panel-box {
+  max-height:100%;max-width:min(880px,100%);min-width:0;
+  overflow:auto;overscroll-behavior:contain;touch-action:pan-y;
+  padding:12px;overflow-wrap:anywhere;
+}
+.mobile .panel-header{
+  position:sticky;top:-12px;z-index:1;margin:-12px -12px 7px;
+  padding:7px 10px;gap:8px;background:#102825;
+}
+.mobile .panel-box h2{font-size:19px;line-height:1.2}
+.mobile .panel-box p{font-size:13px;line-height:1.45;margin:8px 0}
+.mobile .btn-mini{flex:none;width:37px;height:37px;font-size:16px}
+.mobile .panel-box .btn-icon{height:39px;min-width:47px}
+.mobile .save-slot-row{gap:5px;padding:6px;font-size:13px}
+.mobile .save-slot-actions{gap:4px}
+.mobile .settings-row{gap:6px;text-align:left}
+.mobile .settings-row label{display:flex;align-items:center;gap:7px;min-height:38px}
+.mobile #chk-shadows{flex:none;width:20px;height:20px}
+.mobile #rng-volume{height:34px;touch-action:pan-x}
+.mobile .codex-grid{max-height:none;overflow:visible;grid-template-columns:repeat(auto-fit,minmax(min(235px,100%),1fr))}
+.mobile #slot-list section{grid-template-columns:1fr;gap:5px;padding:6px 0;font-size:13px}
+.mobile #slot-list section>div{grid-template-columns:repeat(auto-fit,minmax(min(127px,100%),1fr));gap:4px}
+.mobile #slot-list button{padding:6px;font-size:12px;min-height:44px}
+.mobile #slot-list small{font-size:11px}
+.mobile #stars{font-size:23px;margin:0 0 4px}
+.mobile #modal-perk h3{margin:9px 0;font-size:15px}
+.mobile #perk-options {grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.mobile #perk-options button{padding:8px 5px}
+.mobile #perk-options img{width:58px;margin:0 0 5px}
+.mobile #perk-options b{font-size:16px}
+.mobile #perk-options p{font-size:12px;margin:3px 0 0}
+.mobile #perk-options small{font-size:12px;margin:3px 0 0}
+.mobile .title-buttons button{font-size:14px;padding:10px}
+.mobile .gameover-stats{margin-bottom:10px}
+
+/* Thanh điều khiển và thông tin tài nguyên */
+.mobile #hud-top,.mobile #hud-bottom {left:var(--ml);right:var(--mr);gap:4px}
+.mobile #hud-top{top:var(--mt);padding:4px 5px;flex-wrap:nowrap}
+.mobile #hud-top:before,.mobile .hud-card:before,.mobile .hud-brand,.mobile .res-label,.mobile .control-hint,.mobile #perks-line{display:none}
+.mobile .hud-resources,.mobile .hud-actions,.mobile .view-tools {flex-wrap:nowrap;min-width:0;gap:3px}
+.mobile .hud-resources{justify-content:space-between}
+.mobile .res-val{font-size:12px;min-width:0}
+.mobile .res-pill{padding:3px 4px;gap:3px;font-size:12px}
+.mobile .hud-actions {justify-content:space-between}
+.mobile .hud-actions .btn-icon{border-radius:6px;height:36px;min-width:34px;padding:0 3px;font-size:14px}
+.mobile .view-tools{display:flex;flex:1;margin:0;padding:0;border:0}
+.mobile .ui-select,.mobile #svkq-camera{width:90px;min-width:0;height:36px;font-size:12px;border-radius:5px}
+.mobile #svkq-camera{width:108px}
+.mobile #toast-banner{top:calc(51px + var(--mt));max-width:88vw;width:max-content;line-height:1.35;text-align:center;font-size:13px;padding:7px 10px}
+.mobile #hud-bottom{bottom:var(--mb);grid-template-columns:minmax(0,1fr) minmax(204px,31%);align-items:stretch}
+.mobile .hud-card {min-width:0;min-height:0;padding:5px 6px}
+.mobile .build-card{grid-row:auto;grid-column:auto}
+.mobile .build-empty{gap:5px;min-height:0}
+.mobile .build-empty-title,.mobile .sel-title{font-size:14px}
+.mobile .build-empty-sub,.mobile .sel-desc{font-size:12px;line-height:1.25}
+.mobile .build-top{gap:5px;align-items:center}
+.mobile #front-orders,.mobile #rally{width:100%;gap:3px;flex-wrap:nowrap}
+.mobile #front-orders button,.mobile #rally button{flex:1;min-width:0;max-width:115px;padding:3px 0;min-height:36px;line-height:1.2;font-size:12px}
+.mobile .sel-options{grid-template-columns:repeat(auto-fit,minmax(min(158px,100%),1fr));max-height:26vh;overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y}
+.mobile .opt-btn{padding:6px;column-gap:6px;min-height:54px}
+.mobile .opt-btn span{overflow-wrap:anywhere}
+.mobile .build-icon{width:36px;height:36px}
+.mobile .war-top-row{gap:7px;margin:0 0 5px}
+.mobile .war-wave-title{font-size:13px;line-height:1.25;margin:0}
+.mobile .war-wave-detail,.mobile .war-palace-hp{font-size:11px;margin:2px 0;line-height:1.2}
+.mobile #tactical-minimap{width:58px;height:58px}
+.mobile .btn-war{min-height:38px;font-size:13px;padding:5px}
+.mobile body:not([data-phase=night]) .hero-card{display:none}
+.mobile body[data-phase=day] #hud-bottom:has(#build-active:not(.hidden)) {grid-template-columns:minmax(0,1fr)}
+.mobile body[data-phase=day] #hud-bottom:has(#build-active:not(.hidden)) .war-card{display:none}
+.mobile body[data-phase=night] #hud-bottom{grid-template-columns:minmax(175px,27%) 1fr 117px}
+.mobile body[data-phase=night] .hero-card{display:flex}
+.mobile body[data-phase=night] :is(.hero-avatar,.skill-key,.hero-name,#order-detail,.war-wave-title,.war-wave-detail,#btn-start-wave){display:none}
+.mobile .hero-header{margin-bottom:4px}
+.mobile .hp-bar-wrap{height:17px}
+.mobile .skill-row{gap:3px;margin:0}
+.mobile .skill-btn{min-height:40px;font-size:12px;line-height:1.18;border-radius:5px}
+.mobile #victory-track{height:8px;width:100%}
+.mobile body[data-phase=night] .build-empty-title{font-size:12px}
+.mobile body[data-phase=night] .war-top-row{margin:0;flex-direction:column;gap:2px}
+.mobile body[data-phase=night] .war-palace-hp{font-size:11px;white-space:nowrap;margin:0;text-align:center}
+.mobile body[data-phase=night] .war-palace-hp span{display:none}
+.mobile body[data-phase=night] .war-palace-hp:before{content:"Điện "}
+.mobile body[data-phase=night] #tactical-minimap{width:55px;height:55px}
+.mobile body:is([data-phase=reward],[data-phase=gameover]) #hud-bottom{display:none}
+
+/* Điện thoại dọc */
+@media(max-width:620px) {
+  .mobile #hud-top{flex-direction:column;align-items:stretch}
+  .mobile .hud-actions .btn-icon{min-width:0;flex:1}
+  .mobile .view-tools{flex:3}
+  .mobile .view-tools select,.mobile #svkq-camera{flex:1;width:0;font-size:11px;padding-inline:1px}
+  .mobile #svkq-camera{flex:1.45}
+  .mobile #toast-banner{top:calc(78px + var(--mt))}
+  .mobile #hud-bottom{grid-template-columns:minmax(0,1fr)}
+  .mobile .war-card{display:grid;grid-template-columns:minmax(0,1fr) minmax(75px,26%);align-items:center;gap:6px}
+  .mobile .war-top-row{margin:0}
+  .mobile .war-palace-hp{display:none}
+  .mobile #btn-start-wave{height:100%;white-space:normal}
+  .mobile .sel-options{grid-template-columns:minmax(0,1fr);max-height:30vh}
+  .mobile .opt-btn{padding:6px 8px;column-gap:10px}
+  .mobile .opt-btn span{font-size:12px}
+  .mobile .build-icon{width:42px;height:42px}
+  .mobile body[data-phase=night] #hud-bottom{grid-template-columns:minmax(0,1fr) 94px}
+  .mobile body[data-phase=night] .build-card{grid-column:1/-1;grid-row:1;padding-block:4px}
+  .mobile body[data-phase=night] .build-empty{gap:3px}
+  .mobile body[data-phase=night] .war-card{display:flex}
+  .mobile body[data-phase=night] .war-palace-hp{display:block}
+  .mobile body[data-phase=night] .war-top-row{gap:1px}
+  .mobile body[data-phase=night] #tactical-minimap{width:47px;height:47px}
+  .mobile #rally button{min-height:32px}
+  .mobile #perk-options {grid-template-columns:minmax(0,1fr)}
+  .mobile #perk-options button{display:grid;grid-template-columns:56px 1fr;gap:3px 9px;text-align:left;padding:9px}
+  .mobile #perk-options img{grid-row:1/span 3;margin:0;width:56px}
+  .mobile #perk-options :is(p,small,b){grid-column:2;margin:0}
+}
+@media(max-width:359px){
+  .mobile .res-pill{font-size:11px;padding:3px 2px;gap:1px}
+  .mobile .res-val{font-size:11px}
+  .mobile #front-orders button{font-size:11px}
+  .mobile .hud-actions{gap:2px}
+  .mobile .cover{padding:6px}
+  .mobile .cover h1{margin:10px 0}
+  .mobile .cover p{font-size:13px}
+  .mobile .chapter .seal-medallion{width:35px;height:35px}
+  .mobile .layout-label{margin-top:7px}
+  .mobile #mode-note{font-size:12px}
+  .mobile #perk-options button{padding:6px}
+}
+
+/* Điện thoại ngang */
+@media(min-width:621px) {
+  html.mobile{--stick-bottom:calc(101px + var(--mb))}
+  .mobile #hud-top{flex-wrap:nowrap}
+  .mobile .hud-resources{flex:1;max-width:440px;gap:2px}
+  .mobile .view-tools{flex:0 1 auto}
+  .mobile #svkq-camera{width:clamp(70px,12vw,108px)}
+  .mobile #svkq-graphics{width:clamp(50px,9vw,92px)}
+  .mobile .hud-actions{flex-shrink:1}
+  .mobile .hud-actions .btn-icon{min-width:32px}
+  .mobile .res-pill{padding:3px;gap:2px}
+  .mobile body[data-phase=night] .war-top-row{gap:0}
+  .mobile body[data-phase=night] .war-palace-hp{display:block}
+  .mobile #rally button{min-height:33px}
+  .mobile .sel-options{max-height:24vh}
+}
+@media(min-width:621px) and (max-height:530px) {
+  .mobile #screen-title{background:linear-gradient(90deg,#061514ce,#061815a1 37%,#041816de 61%,#071917f5)}
+  .mobile .cover{
+    width:min(850px,100%);padding:6px 2%;display:grid;
+    grid-template-columns:42% minmax(0,1fr);gap:4px 5%;
+  }
+  .mobile .cover .chapter,.mobile .cover h1,.mobile .cover>p{grid-column:1}
+  .mobile .cover .chapter{grid-row:1;gap:7px;font-size:11px}
+  .mobile .cover h1{grid-row:2/5;margin:8px 0;font-size:clamp(40px,12.2vh,58px)}
+  .mobile .cover>p{grid-row:5/9;font-size:12px;line-height:1.4}
+  .mobile .cover>:not(.chapter,h1,p){grid-column:2;margin-block:0!important}
+  .mobile .layout-label{grid-row:1}
+  .mobile #modes{grid-row:2}
+  .mobile #mode-note{grid-row:3;font-size:12px}
+  .mobile #boot-status{grid-row:4}
+  .mobile #btn-resume{grid-row:5}
+  .mobile #btn-new-game{grid-row:6}
+  .mobile .links{grid-row:7}
+  .mobile #hud-bottom:not(:has(#build-active:not(.hidden))) .war-wave-detail{display:none}
+  .mobile .war-top-row{margin:0 0 3px}
+  .mobile #tactical-minimap{width:44px;height:44px}
+  .mobile #hud-bottom .war-card{padding:4px 6px}
+  .mobile #hud-bottom .btn-war{min-height:34px}
+  .mobile #hud-bottom .build-empty-title{font-size:12px}
+  .mobile #hud-bottom .build-empty-sub{font-size:11px}
+  .mobile #rally button{font-size:11px}
+  .mobile .build-empty{gap:3px}
+  .mobile .panel-box{padding:10px}
+  .mobile .panel-header{top:-10px;margin:-10px -10px 6px}
+  .mobile .panel-box p{font-size:12px;line-height:1.35;margin:4px 0}
+  .mobile #stars{font-size:21px}
+}
+@media(min-width:621px) and (max-width:780px){
+  .mobile .res-pill{padding:3px 2px;gap:1px;font-size:11px}
+  .mobile .res-val{font-size:11px}
+  .mobile .wave-pill .res-icon{display:none}
+  .mobile #svkq-camera{width:70px}
+  .mobile #svkq-graphics{width:51px}
+  .mobile #hud-top .btn-icon{min-width:31px}
+  .mobile .hud-actions{gap:2px}
+  .mobile .hud-resources{min-width:max-content}
+  .mobile #order-detail{font-size:10.5px}
+}
+@media(min-width:621px) and (max-height:530px){
+  .mobile .cover #boot-status{grid-column:2;grid-row:4}
+}
+
+#boot-status{color:#c5ecdd;font-size:14px;line-height:1.65}
+#boot-status a {color:#ffdc92;display:inline-block;padding:4px;text-underline-offset:3px}
+#boot-status:empty,#move-stick {display:none}
+.mobile body[data-phase=night] #move-stick {
+  position:fixed;left:calc(12px + var(--ml));bottom:var(--stick-bottom);z-index:18;
+  display:grid;place-items:center;width:clamp(72px,22vw,94px);aspect-ratio:1;
+  touch-action:none;border-radius:50%;border:1px solid #e4c07ac7;
+  background:radial-gradient(closest-side,#162826ab,#06191c70);
+  box-shadow:inset 0 0 0 6px #05282833,0 2px 14px #05181866
+}
+#move-stick span {display:block;border:2px solid #ffe7ad;width:40%;aspect-ratio:1;
+  border-radius:50%;background:radial-gradient(circle at 35% 25%,#f7db8e,#ab702d);
+  box-shadow:0 3px 12px #02151488;pointer-events:none}
+.mobile #svkq-graphics:disabled{display:none}
+.mobile #chk-shadows:disabled{opacity:.4}

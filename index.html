@@ -2,12 +2,17 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <title>Sử Việt Kiến Quốc — Chương I: Âu Lạc V4 • Giữ thành Cổ Loa</title>
   <link rel="icon" href="data:," />
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/lacquer_v3.css" />
   <script>
+    window.SVKQ = window.SVKQ || {};
+    SVKQ.mobile = /iPhone|iPad|iPod|Android|Mobile/i.test(navigator.userAgent) ||
+      (navigator.maxTouchPoints > 0 && matchMedia("(pointer:coarse)").matches &&
+       Math.min(innerWidth, innerHeight) <= 1024);
+    document.documentElement.classList.toggle("mobile",SVKQ.mobile);
     window.__SVKQ_ERRORS = [];
     window.addEventListener("error", function (e) { window.__SVKQ_ERRORS.push(String(e.message || e.error || e)); });
     window.addEventListener("unhandledrejection", function (e) { window.__SVKQ_ERRORS.push(String(e.reason || e)); });
@@ -20,10 +25,12 @@
     })();
   </script>
   <link rel="stylesheet" href="css/dongson.css" />
+  <link rel="stylesheet" href="css/mobile.css?v=41m1" />
 </head>
-<body oncontextmenu="return false;">
+<body data-phase="title" oncontextmenu="return false;">
   <!-- Khung Canvas 3D Low-Poly -->
   <div id="game-viewport"></div>
+  <div id="move-stick" role="group" aria-label="Kéo để di chuyển tướng"><span></span></div>
 
   <!-- HUD Trên Cùng -->
   <header id="hud-top" class="hud-panel hidden">
@@ -174,6 +181,7 @@
         <button data-mode="easy">Nhập môn</button><button data-mode="normal" aria-pressed="true">Giữ thành</button><button data-mode="hard">Thử lửa</button>
       </div>
       <div id="mode-note"></div>
+      <div id="boot-status" role="status"><span id="boot-progress">Đang tải trò chơi…</span> <a href="?map=1">Mở sa bàn 2D</a></div>
       <button id="btn-resume" class="hidden btn-primary-gold"></button>
       <button id="btn-new-game" disabled class="btn-primary-gold">Đang dựng thành…</button>
       <div class="links"><button id="btn-continue-game">Hồ sơ & cài đặt</button><button id="btn-open-codex-title">Binh thư</button></div>
@@ -240,23 +248,35 @@
   </div>
 
   <!-- Vendor Three.js Offline -->
-  <script src="vendor/three.min.js"></script>
-  <script src="vendor/GLTFLoader.js"></script>
-  <script src="vendor/DRACOLoader.js"></script>
+  <script>
+    window.setTimeout(function(){
+      var start = document.getElementById("btn-new-game");
+      if (!start.disabled) return;
+      var note = document.getElementById("boot-progress");
+      if (note) note.textContent = "Tải chưa xong. Kiểm tra mạng hoặc thử lại.";
+      start.disabled = false;
+      start.textContent = "Tải lại";
+      start.onclick = function(){ location.reload(); };
+    }, 25000);
+  </script>
+  <script defer src="vendor/three.min.js"></script>
+  <script defer src="vendor/GLTFLoader.js"></script>
+  <script defer src="vendor/DRACOLoader.js"></script>
 
   <!-- Kiến trúc Module chuẩn SVKQ -->
-  <script src="js/core/storage_adapter.js"></script>
-  <script src="js/data/aulac_config.js"></script>
-  <script src="js/render/procedural_assets.js"></script>
-  <script src="js/render/asset_loader.js"></script>
-  <script src="js/render/world_coloa.js"></script>
-  <script src="js/engine/audio_engine.js"></script>
-  <script src="js/engine/city_planner.js"></script>
-  <script src="js/engine/battle_engine.js"></script>
-  <script src="js/ui/hud_controller.js"></script>
-  <script src="js/data/dot.js"></script>
-  <script src="js/engine/campaign.js"></script>
-  <script src="js/ui/command.js"></script>
-  <script src="js/main.js"></script>
+  <script defer src="js/core/storage_adapter.js"></script>
+  <script defer src="js/data/aulac_config.js"></script>
+  <script defer src="js/render/procedural_assets.js"></script>
+  <script defer src="js/render/asset_loader.js?v=41m1"></script>
+  <script defer src="js/render/world_coloa.js?v=41m1"></script>
+  <script defer src="js/render/map2d.js?v=41m1"></script>
+  <script defer src="js/engine/audio_engine.js"></script>
+  <script defer src="js/engine/city_planner.js"></script>
+  <script defer src="js/engine/battle_engine.js"></script>
+  <script defer src="js/ui/hud_controller.js?v=41m1"></script>
+  <script defer src="js/data/dot.js"></script>
+  <script defer src="js/engine/campaign.js?v=41m1"></script>
+  <script defer src="js/ui/command.js"></script>
+  <script defer src="js/main.js?v=41m1"></script>
 </body>
 </html>

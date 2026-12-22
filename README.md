@@ -12,6 +12,12 @@ Trò chơi chiến thuật - hành động 3D WebGL lấy cảm hứng từ bố
 
 ---
 
+### Chơi trên điện thoại
+
+- Game tự chọn đồ họa nhẹ. Nếu máy không hỗ trợ 3D hoặc tải mô hình quá 12 giây, trò chơi chuyển sang sa bàn 2D. Bạn cũng có thể [mở thẳng sa bàn 2D](https://phietgemini-rgb.github.io/su-viet-kien-quoc-aulac/?map=1).
+- Khi xây thành, chạm vào ô đất hoặc bấm **Sa bàn** để chọn vị trí. Trong cảnh 3D, kéo một ngón để di chuyển góc nhìn và chụm hai ngón để thu phóng.
+- Khi xuất chiến, kéo cần tròn bên trái để di chuyển tướng và chạm vào kỹ năng để thi triển. Nút 🎯 đưa góc nhìn trở lại tướng. Cả hai chế độ hình ảnh dùng chung hồ sơ trong cùng trình duyệt.
+
 ## ✨ Điểm Mới Trên Bản V4.0 (Thành Cổ Loa · Mẫu Dot)
 
 - **Mặt bằng mặc định “Cổ Loa · Mẫu Dot”** giữ bố cục Toàn cảnh Kiến quốc ngày từ V3.1 (cùng tùy chọn **“Tự xây từ điện chính”** trước khi khởi binh).

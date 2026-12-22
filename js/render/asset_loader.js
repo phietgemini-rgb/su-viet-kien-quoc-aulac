@@ -19,7 +19,8 @@
       });
     });
   }
-  function ensure(tier) {
+  function ensure(tier,progress) {
+    if(S.mapMode || (S.mobile && tier!=="low"))return Promise.resolve(false);
     var kind=keyForTier(tier);
     if(!data)return Promise.resolve(false);
     var paths=entries(kind), keys=Object.keys(paths);
@@ -31,34 +32,48 @@
     if(typeof THREE.DRACOLoader==="function"){
       draco=new THREE.DRACOLoader();draco.setDecoderPath("vendor/draco/");loader.setDRACOLoader(draco);
     }
-    var jobs=keys.filter(function(k){return !models[kind][k];}).map(function(k){
+    var queue=keys.filter(function(k){return !models[kind][k];});
+    var total=queue.length, count=0;
+    function next(){
+      if(!queue.length || S.mapMode || (S.mobile && errors[kind].length))return;
+      var k=queue.shift();
       return new Promise(function(done){
         function fail(){errors[kind].push(k);done();}
         loader.load(paths[k],function(res){
-          if(!res||!res.scene)return fail();
+          if(S.mapMode || !res||!res.scene)return fail();
           enhance(res.scene,kind);models[kind][k]=res.scene;done();
         },undefined,fail);
+      }).then(function(){
+        count++;
+        if(progress && !S.mapMode)progress(count,total);
+        return next();
       });
-    });
+    }
+    var jobs=Array.from({length:S.mobile?Math.min(3,total):total},next);
     pending[kind]=Promise.all(jobs).then(function(){
       if(draco)draco.dispose(); pending[kind]=null;
       return errors[kind].length===0;
     });
     return pending[kind];
   }
-  function init(tier){
+  function init(tier,progress){
+    if(S.mobile)tier="low";
     var wanted=tier==="high"||tier==="medium"||tier==="low"?tier:"high";
     return fetch("assets/manifest.json").then(function(r){
       if(!r.ok)throw new Error("Manifest HTTP "+r.status);
       return r.json();
     }).then(function(item){
       data=item;
-      return ensure(wanted).then(function(ok){
+      return ensure(wanted,progress).then(function(ok){
         if(ok){current=wanted;return data;}
+        if(S.mobile)throw new Error("Thiếu mô hình nhẹ");
         current="high";
         return ensure("high").then(function(){return data;});
       });
-    }).catch(function(){data={models:{},lite_models:{}};current="high";return data;});
+    }).catch(function(e){
+      if(S.mobile)throw e;
+      data={models:{},lite_models:{}};current="high";return data;
+    });
   }
   function turret(root){
     if(root.getObjectByName("turret"))return;
@@ -89,6 +104,7 @@
   }
   function wrap(desc, fallback){
     var g=new THREE.Group();
+    if(S.mapMode)return g;
     desc.kind="";g.userData.svkqVariant=desc;
     if(!updateVariant(g,current)&&fallback){g.add(fallback());desc.kind="fallback";}
     return g;

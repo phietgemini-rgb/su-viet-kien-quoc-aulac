@@ -49,7 +49,7 @@
     cfg.WAVES=waves;
   }
   function setup(state,mode,record){
-    state.mode=Object.hasOwn(modes,mode)?mode:'normal';
+    state.mode=Object.prototype.hasOwnProperty.call(modes,mode)?mode:'normal';
     prepare(state.mode);
     state.planner.skillRange=state.mode==='hard'?55:Infinity;
     state.planner.perks={power:0,guard:0,haste:0};

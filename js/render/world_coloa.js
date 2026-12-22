@@ -2,6 +2,7 @@
   "use strict";
   window.SVKQ = window.SVKQ || {};
 
+  var mobile = !!window.SVKQ.mobile;
   var PA = window.SVKQ.ProceduralAssets;
   var CFG = window.SVKQ.Config;
 
@@ -27,7 +28,7 @@
   var TIER = {
     high:{dpr:2, shadow:4096, idle:1, action:1, flora:2, lamps:12, atmosphereStride:1},
     medium:{dpr:1.35, shadow:2048, idle:10, action:4, flora:1, lamps:6, atmosphereStride:2},
-    low:{dpr:1, shadow:0, idle:0, action:0, flora:0, lamps:3, atmosphereStride:0}
+    low:{dpr:1, shadow:0, idle:0, action:0, flora:0, lamps:mobile?0:3, atmosphereStride:0}
   };
   var slotsById={};
   CFG.BUILD_SLOTS.forEach(function(slot){slotsById[slot.id]=slot;});
@@ -135,13 +136,14 @@
   var texLoader = new THREE.TextureLoader();
 
   function loadPbrTex(path, isColor, repX, repY) {
+    if (mobile && !isColor && path.indexOf("tex_water_")===-1) return null;
     var t = texLoader.load(path);
     t.wrapS = THREE.RepeatWrapping;
     t.wrapT = THREE.RepeatWrapping;
     t.repeat.set(repX || 1, repY || 1);
     if (isColor) t.encoding = THREE.sRGBEncoding;
     if (renderer && renderer.capabilities) {
-      t.anisotropy = Math.min(8, renderer.capabilities.getMaxAnisotropy());
+      t.anisotropy = Math.min(mobile?1:8, renderer.capabilities.getMaxAnisotropy());
     }
     return t;
   }
@@ -164,8 +166,6 @@
   }
 
   function buildEnvironmentTextures() {
-    skyDayTex = makeSkyCanvasTex("#538dc7", "#e8d6b3", "#4c5c3a");
-    skyNightTex = makeSkyCanvasTex("#091124", "#1b2e54", "#121722");
 
     function bakePmrem(tex, sunHex, sunPos) {
       var envScene = new THREE.Scene();
@@ -188,9 +188,13 @@
       return rt;
     }
 
-    envDayRT = bakePmrem(skyDayTex, 0xfff0c4, new THREE.Vector3(28, 26, 22));
-    envNightRT = bakePmrem(skyNightTex, 0x8fb4ff, new THREE.Vector3(-24, 24, -18));
-    scene.environment = envDayRT.texture;
+    if (!mobile) {
+      skyDayTex=makeSkyCanvasTex("#538dc7","#e8d6b3","#4c5c3a");
+      skyNightTex=makeSkyCanvasTex("#091124","#1b2e54","#121722");
+      envDayRT = bakePmrem(skyDayTex, 0xfff0c4, new THREE.Vector3(28, 26, 22));
+      envNightRT = bakePmrem(skyNightTex, 0x8fb4ff, new THREE.Vector3(-24, 24, -18));
+      scene.environment=envDayRT.texture;
+    }
 
     skyUniforms = { top:{value:new THREE.Color("#538dc7")}, mid:{value:new THREE.Color("#e8d6b3")}, low:{value:new THREE.Color("#647958")}, sun:{value:new THREE.Color("#fff4cf")}, sunDir:{value:new THREE.Vector3(.60,.66,.45)} };
     skyDome = new THREE.Mesh(
@@ -212,7 +216,12 @@
     scene.add(skyDome);
   }
 
-  function init(domContainer, onSlotClick, onSlotHover) {
+  function mobilePixelRatio(w,h) {
+    // Giới hạn bộ đệm cả khi máy dùng màn hình mật độ cao hoặc xoay ngang.
+    return Math.min(window.devicePixelRatio || 1, 1.5, 1440/Math.max(w,h), Math.sqrt(960000/(w*h)));
+  }
+
+  function init(domContainer, onSlotClick, onSlotHover, canvas) {
     container = domContainer;
     scene = new THREE.Scene();
     scene.background = new THREE.Color("#b8d0be");
@@ -222,19 +231,21 @@
     var h = container.clientHeight || window.innerHeight;
     camera = new THREE.PerspectiveCamera(42, w / h, 1, 620);
 
-    renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: "high-performance" });
-    renderer.setSize(w, h);
-    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+    renderer = new THREE.WebGLRenderer({canvas:canvas||document.createElement("canvas"),antialias:!mobile,powerPreference:mobile?"low-power":"high-performance"});
+    renderer.setPixelRatio(mobile?mobilePixelRatio(w,h):Math.min(window.devicePixelRatio || 1, 2));
+    renderer.setSize(w,h);
     renderer.info.autoReset = false;
-    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.enabled = !mobile;
     renderer.shadowMap.type = THREE.PCFSoftShadowMap;
     renderer.outputEncoding = THREE.sRGBEncoding;
     renderer.toneMapping = THREE.ACESFilmicToneMapping;
     renderer.toneMappingExposure = 1.04;
     container.appendChild(renderer.domElement);
 
-    pmremGen = new THREE.PMREMGenerator(renderer);
-    pmremGen.compileEquirectangularShader();
+    if (!mobile) {
+      pmremGen = new THREE.PMREMGenerator(renderer);
+      pmremGen.compileEquirectangularShader();
+    }
     buildEnvironmentTextures();
 
     worldGroup = new THREE.Group();
@@ -253,8 +264,10 @@
     scene.add(flagsGroup);
 
     buildCoLoaTerrain();
-    buildAtmosphereParticles();
-    buildV3Wildlife();
+    if (!mobile) {
+      buildAtmosphereParticles();
+      buildV3Wildlife();
+    } else setGraphicsTier("low");
     setVisualPreset("day", true);
     buildInteractiveSlots();
     bindCameraAndPointer(onSlotClick, onSlotHover);
@@ -269,7 +282,7 @@
     // Nắng xiên ấm tạo khối chiều sâu rõ rệt
     dirLight = new THREE.DirectionalLight(0xffe6b3, 1.62);
     dirLight.position.set(84, 74, 62);
-    dirLight.castShadow = true;
+    dirLight.castShadow = !mobile;
     dirLight.shadow.mapSize.width = 4096;
     dirLight.shadow.mapSize.height = 4096;
     dirLight.shadow.camera.near = 12;
@@ -300,10 +313,12 @@
     var poles=[], heads=[], flames=[], points=[];
     for (var i = 0; i < torchCoords.length; i++) {
       var tx = torchCoords[i][0], ty = torchCoords[i][1], tz = torchCoords[i][2];
-      var pl = new THREE.PointLight(0xff8c2b, 0, 25, 1.5);
-      pl.position.set(tx, ty + 0.3, tz);
-      if (i < 12) scene.add(pl);
-      torchLights.push(pl);
+      if (!mobile && i<12) {
+        var pl = new THREE.PointLight(0xff8c2b, 0, 25, 1.5);
+        pl.position.set(tx, ty + 0.3, tz);
+        scene.add(pl);
+        torchLights.push(pl);
+      }
 
       poles.push([tx,(ty-.5)*.5,tz,1,ty-.5,1]);
       heads.push([tx,ty-.55,tz,1,1,1]);
@@ -418,7 +433,8 @@
   function ornatePlaza(){
     // Hoa văn mặt trống vẽ một lần lên đĩa đồng nằm trong sân điện.
     var c=document.createElement("canvas");c.width=c.height=1024;
-    var g=c.getContext("2d");g.translate(512,512);
+    if(mobile)c.width=c.height=512;
+    var g=c.getContext("2d");if(mobile)g.scale(.5,.5);g.translate(512,512);
     function band(r,width,col){
       g.strokeStyle=col;g.lineWidth=width;
       g.beginPath();g.arc(0,0,r,0,Math.PI*2);g.stroke();
@@ -489,7 +505,7 @@
     waterNormalTex = loadPbrTex("assets/textures/tex_water_normal.jpg", false, 16, 4);
 
     // Mặt địa hình 96x96 lưới: phẳng ở vùng xây dựng (r < 84), đồi gợn ngoài rìa, trũng lòng sông Hoàng Giang
-    var terrainGeo = new THREE.PlaneGeometry(340, 340, 96, 96);
+    var terrainGeo = new THREE.PlaneGeometry(340, 340, mobile?64:96, mobile?64:96);
     terrainGeo.rotateX(-Math.PI / 2);
     var pos = terrainGeo.attributes.position;
     var colors = new Float32Array(pos.count * 3);
@@ -548,9 +564,9 @@
       color: new THREE.Color("#c09773"),
       envMapIntensity: .54
     });
-    var palisadeMat = PA.mat("#623b20", { tex: "wood", roughness: 0.78 });
-    var moatBankMat = PA.mat("#856d4d", { tex: "earth", roughness: 0.92 });
-    var woodBridgeMat = PA.mat("#6f4425", { tex: "wood", roughness: 0.72 });
+    var palisadeMat = mobile?PA.mat('#573619'):PA.mat("#623b20", { tex: "wood", roughness: 0.78 });
+    var moatBankMat = mobile?PA.mat('#816445'):PA.mat("#856d4d", { tex: "earth", roughness: 0.92 });
+    var woodBridgeMat = mobile?PA.mat('#794628'):PA.mat("#6f4425", { tex: "wood", roughness: 0.72 });
 
     var rings = [
       { r: 22, wallH: 2.35, wBot: 3.8, wTop: 2.0, moatR: 26.5, moatW: 4.6, segs: 40 },
@@ -603,7 +619,7 @@
         tops.push(at(ra,0,rg.wallH+.38,.2,.21,arcLen));
         feet.push(at(rg.wBot*.5-.13,0,.19,.31,.40,arcLen));
         feet.push(at(-rg.wBot*.5+.13,0,.19,.31,.40,arcLen));
-        for(var j=-2;j<=2;j++){
+        for(var j=-2;j<=2;j+=mobile?2:1){
           var u=j*arcLen/5.35, hei=(j===0&&i%3===0)?2.57:1.04;
           stakes.push(at(ra,u,rg.wallH+hei*.5-.09,.115,hei,.115));
           pins.push(at(ra,u,rg.wallH+hei-.04,.15,.29,.15));
@@ -625,7 +641,7 @@
           timber[bucket].push([bx+x*Math.cos(ga)-z*Math.sin(ga),y,bz+x*Math.sin(ga)+z*Math.cos(ga),w,h,d,-ga]);
         }
         beam("both",0,.26,0,rg.moatW+3.4,.42,7.6);
-        var n=Math.ceil((rg.moatW+3.30)/.47);
+        var n=mobile?0:Math.ceil((rg.moatW+3.30)/.47);
         for(var j=0;j<n;j++)beam("receiver",(j-(n-1)*.5)*.47,.505,0,.44,.09,7.59);
         [-3.55,3.55].forEach(function(rz){
           beam("caster",0,.72,rz,rg.moatW+3.2,.52,.24);
@@ -690,7 +706,7 @@
     worldGroup.add(canal);
 
     // Rải 130+ cây đa tán cầu mềm, lũy tre cong, tảng đá & thửa ruộng lúa ngoại thành
-    var riceMat = PA.mat("#d9b44a", { tex: "rice", roughness: 0.86 });
+    var riceMat = mobile?PA.mat('#b6a13d'):PA.mat("#d9b44a", { tex: "rice", roughness: 0.86 });
     var ricePatches = [
       [-64, -76, 12, 9], [66, -74, 13, 10], [-74, 62, 11, 8], [74, 62, 12, 9]
     ];
@@ -703,7 +719,7 @@
 
     distantHills();
     ornatePlaza();
-    lotusGardens(rings);
+    if(!mobile)lotusGardens(rings);
     buildBankPlanting();
     buildRiverfront();
     var timberGeo=new THREE.BoxGeometry(1,1,1);
@@ -748,7 +764,7 @@
         }
       }
     }
-    for(var i=0;i<116;i++){
+    for(var i=0;i<(mobile?0:116);i++){
       var x=-138+i*2.39, z=(i%2?82.4:119.9)+Math.sin(i*1.66)*1.7;
       if(Math.abs(x)<14 || Math.abs(x-22)<4)continue;
       var y=terrainY(x,z), k=.65+(i%7)*.085;
@@ -760,7 +776,7 @@
     var ctx=leafTile.getContext("2d");ctx.fillStyle="#536548";ctx.fillRect(0,0,128,128);
     var hash=0x4c4143;function noise(){return ((hash=(1664525*hash+1013904223)>>>0)/4294967296);}
     var palettes=["#647c40","#779052","#435b39","#819660","#566e3f","#344e37"];
-    for(var n=0;n<1450;n++){
+    for(var n=0;n<(mobile?350:1450);n++){
       var px=noise()*128,py=noise()*128,b=1.2+noise()*3,w=.7+noise()*1.1,l=noise()*6.28;
       ctx.fillStyle=palettes[(n+Math.floor(noise()*7))%palettes.length];
       for(var cx=-1;cx<=1;cx++)for(var cz=-1;cz<=1;cz++){
@@ -776,7 +792,7 @@
       var u={value:0};m.onBeforeCompile=function(sh){sh.uniforms.coloaWind=u;sh.vertexShader=sh.vertexShader.replace("#include <common>","#include <common>\nuniform float coloaWind;").replace("#include <begin_vertex>","#include <begin_vertex>\ntransformed.x += .047*sin(coloaWind+instanceMatrix[3].x*.07+position.y*1.7);");};
       plants.push(u);
     });
-    foliageGeometry=[0,1,2].map(function(detail){var g=new THREE.IcosahedronGeometry(1,detail), pos=g.attributes.position;
+    foliageGeometry=(mobile?[0]:[0,1,2]).map(function(detail){var g=new THREE.IcosahedronGeometry(1,detail), pos=g.attributes.position;
       for(var i=0;i<pos.count;i++){
         var x=pos.getX(i), y=pos.getY(i),z=pos.getZ(i);
         var k=1+.10*Math.sin(x*16.6+y*7.2+z*11)+.08*Math.cos(y*13.1+z*6);
@@ -785,8 +801,8 @@
       g.computeVertexNormals();
       return g;});
     foliageMeshes=[
-      placeInstances(foliageGeometry[2],lush,crownA,true),
-      placeInstances(foliageGeometry[2],deep,crownB,true)
+      placeInstances(foliageGeometry[mobile?0:2],lush,crownA,true),
+      placeInstances(foliageGeometry[mobile?0:2],deep,crownB,true)
     ];
     placeInstances(new THREE.DodecahedronGeometry(1,1),new THREE.MeshStandardMaterial({color:0x474335,roughness:.94,envMapIntensity:.16}),rocks,true);
   }
@@ -971,9 +987,13 @@
     var endpoint=PHASE[preset], cs=endpoint.slice(0,8).map(function(x){return new THREE.Color(x);});
     var cols=[skyUniforms.top.value,skyUniforms.mid.value,skyUniforms.low.value,scene.fog.color,hemiLight.color,hemiLight.groundColor,dirLight.color,rimLight.color];
     var target=[endpoint[8],endpoint[9],endpoint[10],endpoint[11],endpoint[15],endpoint[16]];
+    if (mobile) {
+      target[0]+=.20;
+      target[3]+=.06;
+    }
     var now=[hemiLight.intensity,dirLight.intensity,rimLight.intensity,renderer.toneMappingExposure,waterMaterials[0].warm.value,waterMaterials[0].night.value];
     phaseBlend={age:0, cols:cols,from:cols.map(function(c){return c.clone();}),to:cs,n0:now,n1:target,p0:dirLight.position.clone(),p1:new THREE.Vector3(endpoint[12],endpoint[13],endpoint[14])};
-    scene.environment=preset==="night"?envNightRT.texture:envDayRT.texture;
+    if(!mobile)scene.environment=preset==="night"?envNightRT.texture:envDayRT.texture;
     if(immediate)blendLight(1);
     return true;
   }
@@ -993,7 +1013,7 @@
     if(x===1){phaseBlend=null;shadowDirty=true;}
   }
   function syncShadowPolicy(){
-    var enabled=shadowPreference&&graphicsTier!=="low";
+    var enabled=!mobile&&shadowPreference&&graphicsTier!=="low";
     if(renderer.shadowMap.enabled!==enabled){
       renderer.shadowMap.enabled=enabled;
       scene.traverse(function(o){
@@ -1012,9 +1032,10 @@
   }
   function setGraphicsTier(tier) {
     if(!Object.prototype.hasOwnProperty.call(TIER,tier)||!renderer)return false;
+    if(mobile)tier="low";
     if(tier===graphicsTier)return true;
     graphicsTier=tier;
-    var p=TIER[tier], dpr=Math.min(window.devicePixelRatio||1,p.dpr);
+    var p=TIER[tier], dpr=mobile?renderer.getPixelRatio():Math.min(window.devicePixelRatio||1,p.dpr);
     if(renderer.getPixelRatio()!==dpr)renderer.setPixelRatio(dpr);
     if(p.shadow && dirLight.shadow.mapSize.x!==p.shadow){
       dirLight.shadow.mapSize.set(p.shadow,p.shadow);
@@ -1033,6 +1054,7 @@
   }
   function applyModelTier(tier){
     var loader=window.SVKQ.AssetLoader;
+    if(mobile)tier="low";
     if(!scene||!loader||typeof loader.updateVariant!=="function"||!Object.prototype.hasOwnProperty.call(TIER,tier))return 0;
     var roots=[];
     scene.traverse(function(o){if(o.userData&&o.userData.svkqVariant)roots.push(o);});
@@ -1048,21 +1070,97 @@
     var dom = renderer.domElement;
     var draggingRmb = false;
     var lastX = 0, lastY = 0;
-    var downX = 0, downY = 0;
+    var downX = 0, downY = 0, mouseDown=null;
+    var touches=new Map(), dragged=false;
+    // Chỉ nhận cử chỉ khởi đầu trên khung cảnh, giữ nguyên cuộn/chạm trên giao diện.
+    dom.style.touchAction="none";
 
+    function pickSlot(x,y,touch) {
+      if(!onSlotClick)return;
+      var rect=dom.getBoundingClientRect();
+      pointer.x=((x-rect.left)/rect.width)*2-1;
+      pointer.y=1-((y-rect.top)/rect.height)*2;
+      raycaster.setFromCamera(pointer,camera);
+      var hits=raycaster.intersectObjects(slotsGroup.children,true);
+      if(hits.length && hits[0].object.userData.slotId) {
+        onSlotClick(hits[0].object.userData.slotId);
+      } else if(touch) {
+        // Nới vùng chạm cho ô nhỏ khi quan sát toàn thành.
+        var nearest=null, limit=18, pos=new THREE.Vector3();
+        CFG.BUILD_SLOTS.forEach(function(slot){
+          pos.set(slot.x,.3,slot.z).project(camera);
+          if(Math.abs(pos.z)>1)return;
+          var d=Math.hypot((pointer.x-pos.x)*rect.width*.5,(pointer.y-pos.y)*rect.height*.5);
+          if(d<limit){limit=d;nearest=slot.id;}
+        });
+        if(nearest)onSlotClick(nearest);
+      }
+    }
+
+    function releaseTouch(e) {
+      var p=touches.get(e.pointerId);
+      if(!p)return;
+      touches.delete(e.pointerId);
+      if(e.type==="pointerup" && !dragged && Math.hypot(e.clientX-p.x0,e.clientY-p.y0)<8)
+        pickSlot(e.clientX,e.clientY,true);
+      if(!touches.size)dragged=false;
+    }
+
+    function moveTouch(e) {
+      var p=touches.get(e.pointerId);
+      if(!p)return;
+      var x=e.clientX, y=e.clientY;
+      if(!dragged && Math.hypot(x-p.x0,y-p.y0)<8)return;
+      dragged=true;
+      var dx=x-p.x,dy=y-p.y;
+      if(touches.size===2){
+        var pair=Array.from(touches.values());
+        var q=pair[0]===p?pair[1]:pair[0];
+        var oldDist=Math.max(12,Math.hypot(p.x-q.x,p.y-q.y));
+        var nextDist=Math.max(12,Math.hypot(x-q.x,y-q.y));
+        camDist=Math.min(156,Math.max(24,camDist*oldDist/nextDist));
+        dx*=.5;dy*=.5;
+      }
+      p.x=x;p.y=y;
+      if(touches.size>2 || (!dx&&!dy))return;
+      if(followTarget) {
+        if(touches.size===2)return;
+        followTarget=null;
+        window.dispatchEvent(new CustomEvent("svkq-free-camera"));
+      }
+      var factor=2*camDist*Math.tan(camera.fov*Math.PI/360)/Math.max(1,dom.clientHeight);
+      dy/=Math.max(.36,Math.sin(camPitch));
+      camTarget.x=Math.max(-95,Math.min(95,camTarget.x-factor*(Math.cos(camYaw)*dx+Math.sin(camYaw)*dy)));
+      camTarget.z=Math.max(-95,Math.min(95,camTarget.z-factor*(-Math.sin(camYaw)*dx+Math.cos(camYaw)*dy)));
+    }
+    dom.addEventListener("lostpointercapture",releaseTouch);
+    dom.addEventListener("pointercancel",releaseTouch);
+    window.addEventListener("blur",function(){touches.clear();dragged=false;mouseDown=null;draggingRmb=false;});
     dom.addEventListener("pointerdown", function (e) {
+      if(window.SVKQ.mapMode)return;
       window.SVKQ.Audio.unlock();
+      if(e.pointerType==="touch"){
+        touches.set(e.pointerId,{x0:e.clientX,y0:e.clientY,x:e.clientX,y:e.clientY});
+        if(touches.size>1)dragged=true;
+        if(dom.setPointerCapture && dom.hasPointerCapture && !dom.hasPointerCapture(e.pointerId)){
+          try{dom.setPointerCapture(e.pointerId);}catch(ignore){}
+        }
+        return;
+      }
       if (e.button === 2 || e.button === 1) {
         draggingRmb = true;
         lastX = e.clientX;
         lastY = e.clientY;
       } else if (e.button === 0) {
+        mouseDown=e.pointerId;
         downX = e.clientX;
         downY = e.clientY;
       }
     });
 
     window.addEventListener("pointermove", function (e) {
+      if(window.SVKQ.mapMode)return;
+      if(e.pointerType==="touch"){moveTouch(e);return;}
       if (draggingRmb) {
         var dx = e.clientX - lastX;
         var dy = e.clientY - lastY;
@@ -1098,20 +1196,12 @@
     });
 
     window.addEventListener("pointerup", function (e) {
-      if (e.button === 2 || e.button === 1) {
-        draggingRmb = false;
-      } else if (e.button === 0) {
-        var dist = Math.hypot(e.clientX - downX, e.clientY - downY);
-        if (dist < 8 && onSlotClick) {
-          var rect = dom.getBoundingClientRect();
-          pointer.x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
-          pointer.y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
-          raycaster.setFromCamera(pointer, camera);
-          var hits = raycaster.intersectObjects(slotsGroup.children, true);
-          if (hits.length > 0 && hits[0].object.userData.slotId) {
-            onSlotClick(hits[0].object.userData.slotId);
-          }
-        }
+      if(window.SVKQ.mapMode)return;
+      if(e.pointerType==="touch"){releaseTouch(e);return;}
+      if(e.button===2 || e.button===1)draggingRmb=false;
+      else if(e.button===0 && e.pointerId===mouseDown) {
+        mouseDown=null;
+        if(e.target===dom && Math.hypot(e.clientX-downX,e.clientY-downY)<8)pickSlot(e.clientX,e.clientY,false);
       }
     });
 
@@ -1150,11 +1240,16 @@
   }
 
   function onResize() {
+    if(window.SVKQ.mapMode)return;
     if (!container || !renderer || !camera) return;
     var w = container.clientWidth || window.innerWidth;
     var h = container.clientHeight || window.innerHeight;
     camera.aspect = w / h;
     camera.updateProjectionMatrix();
+    if(mobile) {
+      var ratio=mobilePixelRatio(w,h);
+      if(renderer.getPixelRatio()!==ratio) renderer.setPixelRatio(ratio);
+    }
     renderer.setSize(w, h);
   }
 
@@ -1173,7 +1268,7 @@
     boats.forEach(function(b,i){b[0].position.y=b[1]+Math.sin(t*.78+i*.97)*.085;b[0].rotation.z=Math.cos(t*.70+i)*.028;});
     campaignTime.value=t;
     torchBatch.visible=torchGlow.visible=night>.19;
-    if(torchBatch.visible){
+    if(torchBatch.visible&&(!mobile||frameNumber%2===0)){
       torchGlow.material.opacity=night*.73;
       for(var i=0;i<torchFlames.length;i++){
         var f=torchFlames[i], puff=.88+.17*Math.sin(t*8+i*2.1)+.08*Math.sin(t*14.7+i);

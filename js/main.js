@@ -2,6 +2,7 @@
   "use strict";
   window.SVKQ = window.SVKQ || {};
 
+  const S = window.SVKQ;
   var CFG = window.SVKQ.Config;
   var HUD = window.SVKQ.HUD;
   var World = window.SVKQ.World;
@@ -57,7 +58,7 @@
   }
   function cover() {
     if(state.phase==="day")checkpoint();
-    state.phase="title";
+    state.phase = document.body.dataset.phase = "title";
     state.battle.clearBattleMeshes();
     state.battle.spawnHero();
     state.planner.reset();
@@ -102,7 +103,7 @@
     begin(null);
   }
   function enterDayPhase() {
-    state.phase = "day";
+    state.phase = document.body.dataset.phase = "day";
     for(const k of ["skillQCd","skillECd","skillRCd"])state.battle.hero[k]=0;
     World.setCameraView(...window.SVKQ.Dot.view);
     World.setSlotHighlight(null);
@@ -131,7 +132,7 @@
     $("tactical-minimap").title="Bấm vào bản đồ để quan sát khu vực. C để bám tướng.";
     Audio.unlock();
     Audio.playHorn();
-    state.phase = "night";
+    state.phase = document.body.dataset.phase = "night";
     state.planner.selectedSlotId = null;
     World.setSlotHighlight(null);
     World.setTimePhase(true);
@@ -149,7 +150,7 @@
         }
         var reward={...waveDef.reward,bronze:waveDef.reward.bronze+result.bonus};
         var gained = state.planner.collectDailyIncomeAndRepair(reward);
-        state.phase="reward";
+        state.phase = document.body.dataset.phase = "reward";
         Audio.stopLoop();
         Audio.playReward();
         cmd.report(state,result,gained,function(){
@@ -167,7 +168,7 @@
   }
 
   function showGameOver(victory) {
-    state.phase = "gameover";
+    state.phase = document.body.dataset.phase = "gameover";
     Audio.stopLoop();
     $("retry-loss").classList.toggle("hidden",victory);
     if(victory)Storage.clearAuto();
@@ -213,12 +214,61 @@
     $("pause-note").textContent=state.phase==="day"?"Đã ghi nhớ cách bố phòng hiện tại.":"Khi quay lại từ màn hình chính, đợt này sẽ bắt đầu lại từ lúc bố phòng.";
     cmd.open("modal-pause");
   }
+  function bindStick() {
+    const stick=$("move-stick"), thumb=stick.firstElementChild;
+    let finger=null;
+    function release(e){
+      if(finger===null || (e.pointerId!=null && e.pointerId!==finger))return;
+      finger=null;
+      thumb.style.transform="";
+      const keys=state.battle.keys;
+      keys.KeyA=keys.KeyD=keys.KeyW=keys.KeyS=false;
+    }
+    function move(e){
+      if(e.pointerId!==finger)return;
+      if(cmd.blocked()||state.phase!=="night"){release(e);return;}
+      const r=stick.getBoundingClientRect();
+      const dx=e.clientX-r.left-r.width/2, dy=e.clientY-r.top-r.height/2;
+      const reach=Math.min(1,r.width*.31/(Math.hypot(dx,dy)||1));
+      const x=dx*reach, y=dy*reach, keys=state.battle.keys;
+      thumb.style.transform="translate("+x+"px,"+y+"px)";
+      const zone=Math.max(5,.38*Math.hypot(x,y));
+      keys.KeyA=x< -zone;keys.KeyD=x>zone;keys.KeyW=y< -zone;keys.KeyS=y>zone;
+    }
+    stick.addEventListener("pointerdown",e=>{
+      if(finger!==null || cmd.blocked())return;
+      finger=e.pointerId;
+      stick.setPointerCapture(finger);
+      move(e);
+    });
+    stick.addEventListener("pointermove",move);
+    ["pointerup","pointercancel","lostpointercapture"].forEach(t=>stick.addEventListener(t,release));
+    window.addEventListener("blur",release);
+    document.addEventListener("visibilitychange",release);
+  }
   function bindEvents() {
+    if(S.mobile)bindStick();
+    if(!document.fullscreenEnabled)$("btn-fullscreen").classList.add("hidden");
+    window.addEventListener("svkq-free-camera",()=>{
+      state.followHero=false;
+      $("btn-follow-cam").classList.remove("active");
+      $("svkq-camera").value="";
+    });
     cmd.bind(state);
     $("btn-resume").onclick=()=>{var rec=Storage.loadSlot(0);if(rec?.payload)begin(rec.payload);};
     $("svkq-camera").addEventListener("change",e=>e.target.blur());
     $("svkq-graphics").addEventListener("change",e=>e.target.blur());
-    $("btn-skill-r").onclick=()=>state.battle.triggerSkillR();
+    // Chạm kỹ năng được cả khi ngón khác đang giữ cần di chuyển.
+    ["Q","E","R"].forEach(k=>{
+      const button=$("btn-skill-"+k.toLowerCase());
+      function cast(){
+        if(state.phase==="night" && !cmd.blocked())state.battle["triggerSkill"+k]();
+      }
+      button.onclick=cast;
+      button.addEventListener("pointerdown",e=>{
+        if(e.pointerType==="touch"&&!button.disabled){e.preventDefault();cast();}
+      });
+    });
     $("btn-pause").onclick=$("play-on").onclick=pause;
     $("retry").onclick=$("retry-loss").onclick=()=>{if(lastDay)begin(lastDay);};
     $("retreat").onclick=cover;
@@ -237,8 +287,6 @@
       World.setSlotHighlight(null);
       refreshUI();
     };
-    HUD.$("btn-skill-q").onclick = function () { state.battle.triggerSkillQ(); };
-    HUD.$("btn-skill-e").onclick = function () { state.battle.triggerSkillE(); };
 
     HUD.$("btn-speed").onclick = function () {
       state.battleSpeed = state.battleSpeed === 1 ? 2 : 1;
@@ -326,6 +374,8 @@
 
   function mainLoop(now) {
     requestAnimationFrame(mainLoop);
+    if(document.hidden)return;
+    if((S.mobile || S.mapMode) && now-lastTs < (state.phase==="title"?65:32))return;
     var dt = Math.min(0.05, (now - lastTs) / 1000);
     lastTs = now;
 
@@ -347,48 +397,93 @@
       state.battle.tickDayEffects(dt);
     }
 
-    World.renderFrame(dt);
-    cmd.markers(state);
+    try {
+      World.renderFrame(dt);
+    } catch(err) {
+      if(S.mapMode)throw err;
+      switchToMap();
+    }
+    if(!S.mapMode)cmd.markers(state);
   }
 
-  function boot() {
-    window.SVKQ.AssetLoader.init(state.settings.graphicsTier).then(function () {
-      World.init(
-        HUD.$("game-viewport"),
-        function (slotId) {
-          if (state.phase !== "day") return;
-          state.planner.selectedSlotId = slotId;
-          World.setSlotHighlight(slotId);
-          refreshUI();
-        },
-        function (hoverInfo) {
-          HUD.updateHoverTooltip(hoverInfo);
-        }
-      );
-      var selectedTier=window.SVKQ.AssetLoader.getTier();
-      var qualityControl=HUD.$("svkq-graphics");
-      if(qualityControl)qualityControl.value=selectedTier;
-      World.setGraphicsTier(selectedTier);
-      if(selectedTier!=="low")World.setShadowsEnabled(state.settings.shadows !== false);
-      state.planner = new window.SVKQ.CityPlanner();
-      state.battle = new window.SVKQ.BattleEngine(state.planner);
-      state.battle.spawnHero();
-      World.setWarningFlags(CFG.WAVES[0]);
-      bindEvents();
-
-      window.SVKQ.App = {
-        getState: function () { return state; },
-        refreshUI:refreshUI,
-        startNewCampaign: startNewCampaign,
-        startWaveNight: startWaveNight
-      };
-
-      cover();
-      requestAnimationFrame(mainLoop);
-    });
+  function selectSlot(id){
+    if(state.phase!=="day"||cmd.blocked())return;
+    state.planner.selectedSlotId=id;
+    World.setSlotHighlight(id);
+    refreshUI();
+  }
+  function displayMode(){
+    const gfx=$("svkq-graphics"), shadows=$("chk-shadows");
+    gfx.value=S.mapMode?"low":S.AssetLoader.getTier();
+    gfx.disabled=shadows.disabled=!!(S.mobile||S.mapMode);
+    if(shadows.disabled)shadows.checked=false;
+    if(S.mapMode)gfx.selectedOptions[0].textContent="Sa bàn";
+  }
+  function switchToMap(){
+    if(S.mapMode)return;
+    cmd.clearMarkers();
+    S.useMap($("game-viewport"),selectSlot);
+    $("boot-status").textContent="Sa bàn 2D · Chạm vào ô đất để xây thành";
+    if(S.App){
+      displayMode();
+      if(state.phase==="night"&&state.followHero)World.setFollowTarget(state.battle.hero);
+      if(state.phase!=="title")HUD.showToast("Đã chuyển sang sa bàn 2D để tiếp tục trận.");
+    }
+  }
+  // Nếu trình duyệt đóng đột ngột trong lúc dựng khung hình đầu, mở lại bằng sa bàn.
+  const guardKey="svkq-opening-3d";
+  function bootGuard(value){
+    try {
+      if(value===undefined)return !!sessionStorage.getItem(guardKey);
+      if(value)sessionStorage.setItem(guardKey,"1");else sessionStorage.removeItem(guardKey);
+    } catch(ignore){}
+  }
+  async function start3D(){
+    if(S.mobile)bootGuard(true);
+    const canvas=document.createElement("canvas");
+    const options={antialias:!S.mobile,alpha:true,powerPreference:S.mobile?"low-power":"high-performance"};
+    if(!canvas.getContext("webgl2",options)&&!canvas.getContext("webgl",options)){
+      throw new Error("Thiết bị không hỗ trợ hình ảnh 3D");
+    }
+    const progress=$("boot-progress");
+    let timer;
+    try {
+      await Promise.race([
+        S.AssetLoader.init(state.settings.graphicsTier,(n,total)=>{
+          progress.textContent="Đang tải mô hình "+n+"/"+total+"…";
+        }),
+        new Promise((_,fail)=>{timer=setTimeout(()=>fail(new Error("Tải chậm")),S.mobile?12000:20000);})
+      ]);
+    } finally {clearTimeout(timer);}
+    progress.textContent="Đang dựng thành…";
+    canvas.addEventListener("webglcontextlost",e=>{
+      e.preventDefault();
+      switchToMap();
+    },{once:true});
+    World.init($("game-viewport"),selectSlot,HUD.updateHoverTooltip,canvas);
+    const tier=S.AssetLoader.getTier();
+    World.setGraphicsTier(tier);
+    if(tier!=="low")World.setShadowsEnabled(state.settings.shadows!==false);
+    World.renderFrame(0);
+    $("boot-status").textContent="";
+  }
+  async function boot(){
+    if(new URLSearchParams(location.search).get("map")==="1" || (S.mobile&&bootGuard())){
+      switchToMap();
+    } else {
+      try {await start3D();}catch(e){switchToMap();}
+    }
+    state.planner=new S.CityPlanner();
+    state.battle=new S.BattleEngine(state.planner);
+    bindEvents();
+    S.App={getState:()=>state,refreshUI,startNewCampaign,startWaveNight};
+    displayMode();
+    cover();
+    requestAnimationFrame(mainLoop);
+    if(S.mobile)requestAnimationFrame(()=>requestAnimationFrame(()=>bootGuard(false)));
   }
 
-  if (document.readyState === "loading") {
+  if (document.readyState !== "complete") {
     document.addEventListener("DOMContentLoaded", boot);
   } else {
     boot();
