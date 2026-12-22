@@ -1,0 +1,121 @@
+{
+  "job_id": "REFINE_PG30_v22",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg08_d4b9",
+  "owner": "phiet.gemini@gmail.com",
+  "version": "22.0.0",
+  "wave": "v22",
+  "status": "PASS",
+  "score": 100.0,
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "started_at_utc": "2026-12-18T20:04:00Z",
+  "completed_at_utc": "2026-12-18T20:06:10Z",
+  "supersedes": {
+    "job_id": "REFINE_PG30_v21",
+    "version": "21.0.0",
+    "audit_pack_url": "https://drive.google.com/file/d/1p6wK5qJ89K_EkXSbe23O8KslXGzXWXCM/view?usp=drivesdk",
+    "report_url": "https://drive.google.com/file/d/1QHWsy0t7Mtt8g0zLxRY3sP8uwkzs2QcN/view?usp=drivesdk"
+  },
+  "deliverables": {
+    "audit_pack": {
+      "filename": "qa_buildings_env_audit_pack_v22.py",
+      "url": "https://drive.google.com/file/d/18AeSgb0l3jI9qqyOv0QFxYPlp2Lr1Fs1/view?usp=drivesdk",
+      "size_bytes": 110395,
+      "line_count": 2294,
+      "sha256": "49086e96166048b984f10ddec02144ca97552a108f5b8c09c3c9714f47c6b30b",
+      "resolver_range": "v85 -> v1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v22_qa.jpg",
+      "url": "https://drive.google.com/file/d/1u3wNWrMHXGz2KkV4l264jzmaDNFLbPcO/view?usp=drivesdk",
+      "size_bytes": 734037,
+      "size_kb": 716.83,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4",
+      "sha256": "7c3b75b92a13db2879bf5ad9f7aae8691044f566e29c640c1d3d3a2352bd3a74"
+    }
+  },
+  "v22_upgrade_summary": {
+    "triad_hard_gates_total": 68,
+    "triad_hard_gates_passed": 68,
+    "glb_gates": 38,
+    "json_gates": 15,
+    "jpg_gates": 15,
+    "self_tests_total": 64,
+    "self_tests_passed": 64,
+    "new_hard_gates_v22": [
+      {
+        "gate": "G37_POSITION_BOUNDS_AND_WORLD_SCALE_GUARD",
+        "domain": "GLB",
+        "self_test": "T61_GLB_G37_OVERSIZED_WORLD_SCALE",
+        "rule": "Finite POSITION accessor min/max bounds, non-degenerate extent > 0.01m, and RTS world scale <= 250m per axis."
+      },
+      {
+        "gate": "G38_MATERIAL_PBR_FACTORS_AND_ALPHA_GUARD",
+        "domain": "GLB",
+        "self_test": "T62_GLB_G38_UNLIT_EXTENSION_OR_PBR_RANGE",
+        "rule": "Material baseColorFactor/metallicFactor/roughnessFactor/emissiveFactor within [0..1], valid alphaMode, and zero KHR_materials_unlit extensions."
+      },
+      {
+        "gate": "J15_ENTITY_ID_UNIQUENESS_AND_CONTROL_CHAR_GUARD",
+        "domain": "JSON",
+        "self_test": "T63_JSON_J15_DUPLICATE_ENTITY_ID",
+        "rule": "Zero duplicate non-empty string entity IDs (id/wave_id/task_id) within structured arrays and zero raw ASCII control characters."
+      },
+      {
+        "gate": "I15_NEON_GAMUT_CLIP_AND_OUTER_FRAME_GUARD",
+        "domain": "JPG",
+        "self_test": "T64_JPG_I15_NEON_SATURATION_OVERFLOW",
+        "rule": "Neon saturation clip pixels (S > 0.96 & V > 0.92) < 12% and outer 2% border pure-white bleed < 85%."
+      }
+    ]
+  },
+  "live_triad_benchmark": {
+    "all_pass": true,
+    "glb": {
+      "filename": "bld_barracks_l1_l3_v21.glb",
+      "source_url": "https://drive.google.com/file/d/1mZqDtZCBfzaMeOVI4ZBGv8taQaWZiM-H/view?usp=drivesdk",
+      "sha256": "f4554b006d49679df0c1d59cc687176fcaa1cb31b0eabe2ee6ef746d39089116",
+      "gates_passed": 38,
+      "gates_total": 38,
+      "size_bytes": 835068,
+      "total_tris": 3031,
+      "draw_calls": 1,
+      "vertex_ao_meshes": 3,
+      "vertex_ao_mean": 0.795,
+      "max_axis_extent_m": 7.74,
+      "max_ortho_err": 5.06e-08,
+      "orm_roughness_mean": 0.6983,
+      "bin_bloat_bytes": 0,
+      "normal_neg_z_pct": 0.0
+    },
+    "json": {
+      "filename": "waves_campaign_aulac_v21.json",
+      "source_url": "https://drive.google.com/file/d/1WfeIENvD5Uou_PqoQ45KnARcf7gi4hQ3/view?usp=drivesdk",
+      "sha256": "a23792e6992cc99948b7d540441284ed0c4ace18d7ac9c3811041fc1f66f3fc8",
+      "gates_passed": 15,
+      "gates_total": 15,
+      "size_bytes": 395997,
+      "top_level_keys": 103,
+      "depth": 8
+    },
+    "jpg": {
+      "filename": "PG30_audit_v22_qa.jpg",
+      "source_url": "https://drive.google.com/file/d/1u3wNWrMHXGz2KkV4l264jzmaDNFLbPcO/view?usp=drivesdk",
+      "sha256": "7c3b75b92a13db2879bf5ad9f7aae8691044f566e29c640c1d3d3a2352bd3a74",
+      "gates_passed": 15,
+      "gates_total": 15,
+      "size_bytes": 734037,
+      "laplacian_sharpness": 7089.71,
+      "edge_density": 0.2068,
+      "bytes_per_pixel": 3.0585,
+      "center_std": 0.2108,
+      "center_edge_density": 0.1391,
+      "color_cast_ratio": 1.5583,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0,
+      "neon_clip_pct": 0.0,
+      "border_white_pct": 0.0
+    }
+  }
+}

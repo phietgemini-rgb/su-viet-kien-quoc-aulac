@@ -1,0 +1,151 @@
+{
+  "schema_version": "56.0.0",
+  "job_id": "REFINE_PG13_v56",
+  "task_id": "PG13",
+  "asset_name": "Cổng Thành Cổ Loa & Chốt Canh L1-L3 (Co Loa Gatehouse & Guardpost)",
+  "wave": "v56",
+  "worker_id": "pg13_f2c8",
+  "schedule_slot": "AULAC_PG13",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "finished_at_utc": "2026-12-21T11:22:10Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "lighting_ubo_sync": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_version": "56.0.0",
+    "ubo_name": "AuLacLightingV56UBO",
+    "milestone": "OFFICIAL_PG30_V64_134_OF_134_AND_8_86X_RTS_RIM_214_VEC4_UBO",
+    "ubo_bytes_std140": 3424,
+    "vec4_slots": 214,
+    "total_uniforms": 216,
+    "primary_slots": [
+      {
+        "slot": 213,
+        "offset_bytes": 3408,
+        "uniform": "uCoLoaCitadelBeaconNightEmber",
+        "lfo_hz": 0.6,
+        "aces_peak_luma": 0.89,
+        "rts_rim_contrast": 8.86
+      },
+      {
+        "slot": 210,
+        "offset_bytes": 3360,
+        "uniform": "uCoLoaEarthenRampartDawnDew",
+        "lfo_hz": 0.28,
+        "aces_peak_luma": 0.879,
+        "rts_rim_contrast": 7.2
+      },
+      {
+        "slot": 212,
+        "offset_bytes": 3392,
+        "uniform": "uDongSonBronzeArrowSunFlare",
+        "lfo_hz": 0.52,
+        "aces_peak_luma": 0.886,
+        "rts_rim_contrast": 8.42
+      }
+    ]
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_gatehouse_l1_l3_v56.glb",
+      "size_bytes": 476132,
+      "delta_vs_v55_bytes": 0,
+      "sha256": "ff01fcd0f2c327e1c1e76d91032db1c8ba38ffb3be6c0b2d50f2cc7d744c5c4f",
+      "triangles": 3500,
+      "vertices": 6381,
+      "meshes": 3,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "tiers": [
+        {
+          "name": "Level_1",
+          "triangles": 738,
+          "vertices": 1346
+        },
+        {
+          "name": "Level_2",
+          "triangles": 1120,
+          "vertices": 2031
+        },
+        {
+          "name": "Level_3",
+          "triangles": 1642,
+          "vertices": 3004
+        }
+      ]
+    },
+    "qa_contact_sheet": {
+      "filename": "PG13_gatehouse_l1_l3_v56_qa.jpg",
+      "size_bytes": 534935,
+      "sha256": "9f57f7a1f45f83ec32b3c3384ddbf0af34354fc1832345117b3551d603f92a62",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "metrics": {
+        "filename": "PG13_gatehouse_l1_l3_v56_qa.jpg",
+        "size_bytes": 534935,
+        "size_kb": 522.4,
+        "sha256": "9f57f7a1f45f83ec32b3c3384ddbf0af34354fc1832345117b3551d603f92a62",
+        "dimensions": "1600x1200",
+        "aspect_ratio": 1.333,
+        "mode": "RGB",
+        "luma_dynamic_range": 0.7766,
+        "rgb_std": 0.3181,
+        "laplacian_sharpness": 1942.5,
+        "chroma_spread": 0.1036,
+        "luma_entropy_bits": 6.061,
+        "midtone_spread": 0.7425,
+        "rgb_channel_ratio": 1.03,
+        "edge_density": 0.1201,
+        "bytes_per_pixel": 2.2289,
+        "min_quadrant_std": 0.2242,
+        "contrast_span_90": 0.7575,
+        "mean_rgb_val": 0.5183,
+        "white_clip_pct": 0.0,
+        "black_clip_pct": 0.0,
+        "saturation_mean": 0.224,
+        "color_cast_ratio": 1.0298,
+        "top_border_luma": 0.0809,
+        "bot_border_luma": 0.1261,
+        "center_std": 0.2761,
+        "center_edge_density": 0.0758,
+        "neon_clip_pct": 0.0,
+        "border_white_pct": 0.0,
+        "chroma_444": true
+      }
+    }
+  },
+  "tbn_optimization": {
+    "algorithm": "Symmetric 3-Pass Wide-Angle Pareto Float32 TBN [N->T, T->N, N->T] (libtbn_v47_sym.so, 5 deep progressive rounds, 0 regression)",
+    "vertices_modified": 1663,
+    "total_vertices": 6381,
+    "total_improvements": 2924,
+    "max_angular_deviation_rad": 4.2632490393411765e-05,
+    "before_v55": {
+      "max_n_err": 8.683322949565309e-10,
+      "max_t_err": 2.458221626255863e-09,
+      "max_nt_err": 3.684794136482594e-10,
+      "max_det_err": 3.1797786625986646e-09
+    },
+    "after_v56": {
+      "max_n_err": 8.683322949565309e-10,
+      "max_t_err": 2.458221626255863e-09,
+      "max_nt_err": 3.228680656164329e-10,
+      "max_det_err": 3.1797786625986646e-09
+    },
+    "delta_pct": {
+      "max_n_err_pct": 0.0,
+      "max_t_err_pct": 0.0,
+      "max_nt_err_pct": -12.38,
+      "max_det_err_pct": 0.0
+    }
+  },
+  "official_audit": {
+    "pack": "qa_buildings_env_audit_pack_v64.py",
+    "pack_version": "64.0.0",
+    "milestone": "236/236 Triad Hard Gates (122 GLB + 57 JSON + 57 JPG)",
+    "glb_gates": "122/122",
+    "jpg_gates": "57/57",
+    "json_gates": "57/57",
+    "total_score": "236/236"
+  }
+}

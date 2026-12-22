@@ -1,0 +1,154 @@
+{
+  "schema_version": "2.1.0",
+  "version": "65.0.0",
+  "task_id": "REFINE_PG23_v67",
+  "asset_slot": "PG23",
+  "wave": "v65",
+  "wave_milestone": "WAVE_v65_PRIORITY_POOL_FULL_QUAD_SUB_6E11",
+  "worker_id": "pg14_2c68",
+  "schedule_name": "AULAC_PG14",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v84.py",
+    "version": "80.0.0",
+    "drive_id": "1qrxqLNn2ormjk7Am-r9I5f_yrq2BSFTJ",
+    "triad_hard_gates": "316/316 PASS (162 GLB + 77 JSON + 77 JPG)",
+    "self_tests": "312/312 PASS"
+  },
+  "timestamps": {
+    "started_utc": "2026-12-22T08:41:00Z",
+    "completed_utc": "2026-12-22T12:42:43Z",
+    "elapsed_seconds": 7.96
+  },
+  "asset_metadata": {
+    "filename": "env_river_rocks_cliffs_v67.glb",
+    "baseline_filename": "env_river_rocks_cliffs_v66.glb",
+    "baseline_drive_id": "12upCNGrvZUUlBM8P9C6L0JqTziBA4wkd",
+    "file_size_bytes": 282044,
+    "byte_delta_vs_v66": 0,
+    "bin_chunk_bloat_bytes": 0,
+    "generator": "AULAC_PG23_v67(pg14_2c68)",
+    "extras": {
+      "id": "PG23_v67",
+      "w": "pg14_2c68",
+      "audit": "PG30_v84_316",
+      "ubo": "AuLacV67UBO_4128B_S254_257",
+      "ao": "2048R20B_6508544",
+      "tbn": "QSUB_v67"
+    }
+  },
+  "geometry_and_pbr_summary": {
+    "triangles": 1500,
+    "vertices": 3178,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "ibo_type": "UNSIGNED_SHORT",
+    "textures": "4/4 PLTE8 PNG lossless"
+  },
+  "tbn_pareto_optimization": {
+    "method": "C++ OpenMP SO(3) Tangent-Disk + 241-pt Orthogonal Circle + 3x3x3 +-1 ULP Strict 4/4 TBN Pareto",
+    "optimized_groups": 889,
+    "total_unique_groups": 1455,
+    "optimized_vertices": 1645,
+    "total_vertices": 3178,
+    "regressions": 0,
+    "max_angular_shift_rad": 0.003198,
+    "v66_baseline": {
+      "max_normal_len_dev": 4.773503814448077e-11,
+      "max_tangent_len_dev": 5.370948130689612e-11,
+      "max_ortho_dot": 5.953171289263537e-11,
+      "max_det_dev": 5.699107852308316e-11
+    },
+    "v67_optimized": {
+      "max_normal_len_dev": 3.691513761339138e-11,
+      "max_tangent_len_dev": 4.6078141302530184e-11,
+      "max_ortho_dot": 4.593658786689048e-11,
+      "max_det_dev": 4.463296399137562e-11
+    },
+    "delta_pct": {
+      "normal_len_dev_pct": -22.67,
+      "tangent_len_dev_pct": -14.21,
+      "ortho_dot_pct": -22.84,
+      "det_dev_pct": -21.68
+    },
+    "per_mesh": {
+      "Rocks_Cliffs_And_Riprap_Mesh": {
+        "v66": {
+          "normal": 4.773503814448077e-11,
+          "tangent": 5.370948130689612e-11,
+          "ortho": 5.208000697365378e-11,
+          "det": 5.699107852308316e-11
+        },
+        "v67": {
+          "normal": 3.573141782453604e-11,
+          "tangent": 4.2177705772417085e-11,
+          "ortho": 4.593658786689048e-11,
+          "det": 4.463296399137562e-11
+        }
+      },
+      "Riverbank_Rammed_Earth_Mesh": {
+        "v66": {
+          "normal": 4.560618549476203e-11,
+          "tangent": 4.7478465603489894e-11,
+          "ortho": 5.953171289263537e-11,
+          "det": 5.027978033922409e-11
+        },
+        "v67": {
+          "normal": 2.948641331101953e-11,
+          "tangent": 3.3944402844099386e-11,
+          "ortho": 3.415057125977228e-11,
+          "det": 3.31648042362076e-11
+        }
+      },
+      "Embankment_Ironwood_Bamboo_Mesh": {
+        "v66": {
+          "normal": 4.526856667297352e-11,
+          "tangent": 5.197353658559223e-11,
+          "ortho": 4.9486470476978184e-11,
+          "det": 5.3653526066455015e-11
+        },
+        "v67": {
+          "normal": 3.691513761339138e-11,
+          "tangent": 4.6078141302530184e-11,
+          "ortho": 3.661143610500517e-11,
+          "det": 4.179401269510663e-11
+        }
+      }
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV67UBO",
+    "presets_filename": "env_sky_lighting_presets.json",
+    "presets_version": "64.0.0",
+    "std140_bytes": 4128,
+    "vec4_count": 246,
+    "uniform_count": 248,
+    "max_lfo_hz": 0.45,
+    "max_aces_peak_luma": 0.901,
+    "rts_rim_contrast_range": [
+      7.78,
+      9.34
+    ],
+    "bound_slots": [
+      "S254",
+      "S255",
+      "S256",
+      "S257"
+    ]
+  },
+  "qa_contact_sheet_metrics": {
+    "filename": "PG23_env_river_rocks_cliffs_v67_qa.jpg",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "file_size_bytes": 595588,
+    "panels": 4,
+    "visual_qa_overlap_or_clipping": 0
+  },
+  "status": "PASS_300_OF_300_PG30_V80",
+  "summary_vi": "Hoàn tất nâng cấp REFINE_PG23_v67 (Đá & Vách Đá Ven Sông Hoàng Giang — env_river_rocks_cliffs_v67.glb) bảo toàn 282,044 B (+0 B bloat), tối ưu Strict 4/4 TBN Pareto trên 889/1455 nhóm (1645/3178 đỉnh, 0 thoái lui), cắt sâu đồng loạt 4/4 trục TBN, đồng bộ AuLacLightingV67UBO (S254–S257) và đạt 316/316 cổng kiểm định PG30 Audit Pack v84.0.0."
+}

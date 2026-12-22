@@ -1,0 +1,100 @@
+{
+  "schema_version": "22.0.0",
+  "version": "22.0.0",
+  "job_id": "REFINE_PG24_v22",
+  "task_id": "PG24",
+  "asset_id": "PG24",
+  "asset_name": "Thuyền Nan & Bè Tre Dân Sự (Civil River Craft)",
+  "category": "environment",
+  "wave": "Phase2_v22",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG14",
+  "worker_id": "pg14_5086",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "qa_verdict": "PASS",
+  "score": 100.0,
+  "started_at_utc": "2026-12-18T19:52:23Z",
+  "completed_at_utc": "2026-12-18T19:54:30Z",
+  "policy": "CREATE_ONLY_NO_RENAME_NO_DELETE",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism - AoE4 / Manor Lords)",
+  "supersedes": {
+    "glb_file": "env_wooden_boats_civil_v21.glb",
+    "glb_file_id": "13lgfSPPCuFvy_HdEAvef2_W9R--2b8Yy",
+    "report_file": "REFINE_PG24_v21_report.json",
+    "report_file_id": "1BT5Abx1ZTp_akSMFgBX6lqDddu6hcBQx"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_wooden_boats_civil_v22.glb",
+      "drive_file_id": "1iKfQ4MGROR-_-u0PT4sfRuWs0C_n1vd4",
+      "view_url": "https://drive.google.com/file/d/1iKfQ4MGROR-_-u0PT4sfRuWs0C_n1vd4/view?usp=drivesdk",
+      "parent_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "size_bytes": 700668,
+      "delta_bytes_vs_v21": -2408,
+      "delta_pct_vs_v21": -0.34,
+      "sha256": "5fa61a8612156b6956db1b70fae10f9e0a3d8c6e0b54eb63d3a5450086d1f782",
+      "triangles_total": 2021,
+      "vertices_total": 3995,
+      "draw_calls": 1,
+      "bin_bloat_bytes": 0,
+      "max_ortho_err": 3.73e-08,
+      "normal_map_max_dev": 0.000108,
+      "vertex_ao_mean": 0.7478,
+      "orm_roughness_mean": 0.6252,
+      "vessels": {
+        "Fishing_Boat_Nan": {
+          "vertices": 1025,
+          "triangles": 519,
+          "ao_mean": 0.7387,
+          "bbox_min": [-0.9542, 0.0, -2.756],
+          "bbox_max": [0.9542, 1.637, 2.756]
+        },
+        "Supply_Raft_Bamboo": {
+          "vertices": 1684,
+          "triangles": 854,
+          "ao_mean": 0.7495,
+          "bbox_min": [-1.32, 0.0, -3.652],
+          "bbox_max": [1.32, 2.3054, 3.652]
+        },
+        "Cargo_Boat_Canopy": {
+          "vertices": 1286,
+          "triangles": 648,
+          "ao_mean": 0.7553,
+          "bbox_min": [-1.06, 0.0, -3.873],
+          "bbox_max": [1.06, 2.42, 3.873]
+        }
+      }
+    },
+    "contact_sheet": {
+      "filename": "PG24_boats_v22_qa.jpg",
+      "drive_file_id": "1voAZjtz8REqi2J1EX_0rqY3SuQEU_a22",
+      "view_url": "https://drive.google.com/file/d/1voAZjtz8REqi2J1EX_0rqY3SuQEU_a22/view?usp=drivesdk",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "size_bytes": 428317,
+      "sha256": "4ed1ac18f464e2cd95d03a7eb1fd6ac83999768a43aa8cfc13a3d7a63610be66",
+      "center_std": 0.2029,
+      "center_edge_density": 0.0763,
+      "visually_inspected": true,
+      "displayed_inline": true
+    }
+  },
+  "official_pg30_v21_audit": {
+    "auditor_script": "qa_buildings_env_audit_pack_v21.py",
+    "audit_pack_version": "21.0.0",
+    "audit_pack_drive_id": "1p6wK5qJ89K_EkXSbe23O8KslXGzXWXCM",
+    "glb_gates": "36/36 PASS (G1..G36)",
+    "jpg_gates": "14/14 PASS (I1..I14)",
+    "total_gates_passed": 50,
+    "total_gates": 50,
+    "pass_rate_pct": 100.0
+  },
+  "v22_upgrades": [
+    "Re-orthonormalized float64 Gram-Schmidt MikkTSpace NORMAL and TANGENT frames across all 3 Hoang Giang vessels (Fishing_Boat_Nan 519t, Supply_Raft_Bamboo 854t, Cargo_Boat_Canopy 648t; 2,021/3,500 tris, 1 Draw Call, max_ortho_err 3.73e-08).",
+    "Refined Hoang Giang river silt waterline & sky-bounce Stylized PBR Vertex AO (COLOR_0 VEC4 UNSIGNED_BYTE normalized, vertex_ao_mean 0.7478 inside [0.60..0.85]) aligned with PG28 v22 AuLacLightingV22UBO Slot 75/76.",
+    "Optimized 512x512 lossless PNG atlas bit-exactly with zero BIN bloat, reducing GLB size by -2,408 B (-0.34%) vs v21 down to 700,668 B while certifying 50/50 PASS (36/36 GLB + 14/14 JPG) on Official PG30 v21.0."
+  ]
+}

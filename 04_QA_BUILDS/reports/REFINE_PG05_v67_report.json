@@ -1,0 +1,103 @@
+{
+  "schema_version": "85.0.0",
+  "version": "67.0.0",
+  "task_id": "REFINE_PG05_v67",
+  "asset_id": "PG05_bld_palace_l1_l3",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_slot": "AULAC_PG20",
+  "worker_id": "pg20_7a3c",
+  "account": "phiet.gemini@gmail.com",
+  "wave": "WAVE v67 Mainline 3D Buildings",
+  "status": "COMPLETED_PASS",
+  "started_at_utc": "2026-12-22T13:08:50Z",
+  "completed_at_utc": "2026-12-22T13:25:20Z",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "official_standards": {
+    "pg30_audit_pack": {
+      "filename": "qa_buildings_env_audit_pack_v85.py",
+      "version": "85.0.0",
+      "milestone": "320 TRIAD MILESTONE: 320/320 Triad Hard Gates (164 GLB + 78 JSON + 78 JPG; 316/316 Self-Tests)",
+      "file_id": "1TW7P3B3VJNE7_7BGClA5FQ3wGNM-kaqK",
+      "sha256": "587a7c2b90df0ea237d9354722e0f04c23da8428f5a32d42bbf2625cb46566a6"
+    },
+    "lighting_ubo": {
+      "ubo_struct": "AuLacLightingV67UBO",
+      "ubo_bytes": 4128,
+      "vec4_slots": 258,
+      "total_uniforms": 260,
+      "active_slots": "S254-S257",
+      "peak_rts_rim_x": 9.52,
+      "max_lfo_hz": 0.42,
+      "lfo_margin_pct": 67.19,
+      "max_aces_peak": 0.901,
+      "source_preset_file_id": "1WXZmP7Yi8KUbfOCBWWaJioclXbEYmnA3",
+      "source_preset_sha256": "bd3f6ce268707141f8a4917c63aa71128a13794de5f9b36a65c1507db01af766"
+    }
+  },
+  "deliverables": {
+    "glb_asset": {
+      "filename": "bld_palace_l1_l3_v67.glb",
+      "size_bytes": 380960,
+      "bloat_bytes": 0,
+      "bin_bloat_bytes": 0,
+      "triangles": 3500,
+      "vertices": 6411,
+      "meshes": 4,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "vbo_stride_bytes": 52,
+      "textures_plte8_lossless": 4,
+      "sha256": "69a66e5ffe9e3b8950afc92294d47ef788b54a5f695109c1729aa40aa4ba2339",
+      "drive_file_id": "1bsPoKimXuevDiNTY7-QW1jts9vV9rkfA",
+      "drive_url": "https://drive.google.com/file/d/1bsPoKimXuevDiNTY7-QW1jts9vV9rkfA/view?usp=drivesdk"
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG05_palace_l1_l3_v67_qa.jpg",
+      "size_bytes": 566317,
+      "dimensions": "1600x1200",
+      "encoding": "Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "laplacian_sharpness": 2355.29,
+      "sha256": "22baccb532fbc7ce45ae1c3d3c174a7b20dc4091c48e0d87e66f9d9c27037dfc",
+      "drive_file_id": "1-VBtsdM5JTqHUZNFAT-M5y_T-mSFlfHu",
+      "drive_url": "https://drive.google.com/file/d/1-VBtsdM5JTqHUZNFAT-M5y_T-mSFlfHu/view?usp=drivesdk"
+    },
+    "lock_file_id": "1OaWnOePzzfjAMovM2I5qByUGxkc27waK",
+    "lock_url": "https://drive.google.com/file/d/1OaWnOePzzfjAMovM2I5qByUGxkc27waK/view?usp=drivesdk"
+  },
+  "tbn_pareto_optimization": {
+    "solver": "C++17 OpenMP 4-Pass Dense SO(3) Tangent-Disk (75..151) + Orthogonal Circle (4,201..18,001) + 3x3x3 +-1 ULP Strict 4/4 Pareto",
+    "milestone": "FULL GLOBAL QUAD-SUB-9.0e-11 & SUB-5.0e-11 DETDEV (4/4 Clean Sweep -16.23% to -26.56%)",
+    "optimized_groups": 1067,
+    "total_groups": 2205,
+    "optimized_verts": 1674,
+    "total_verts": 6411,
+    "max_ang_rad": 0.0034447,
+    "regressions": 0,
+    "before_v66": {
+      "n_err": 1.0868239641581567e-10,
+      "t_err": 1.0981959785993922e-10,
+      "ortho_err": 1.2156237128024827e-10,
+      "det_err": 5.865385954706426e-11
+    },
+    "after_v67": {
+      "n_err": 8.4488e-11,
+      "t_err": 8.1e-11,
+      "ortho_err": 8.9275e-11,
+      "det_err": 4.9135e-11
+    },
+    "delta_pct": {
+      "n_err": -22.26,
+      "t_err": -26.24,
+      "ortho_err": -26.56,
+      "det_err": -16.23
+    }
+  },
+  "audit_results": {
+    "pg30_v85_triad_score": "320/320 PASS",
+    "pg30_v85_glb_gates": "164/164 PASS",
+    "pg30_v85_jpg_gates": "78/78 PASS",
+    "pg30_v85_json_gates": "78/78 PASS",
+    "pg30_v85_self_tests": "316/316 PASS",
+    "overall_pass": true
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "66.0.0",
+  "task_id": "REFINE_PG23_v66",
+  "wave": "WAVE_v66_PRIORITY_POOL",
+  "asset_id": "PG23",
+  "asset_name": "env_river_rocks_cliffs_v66.glb",
+  "asset_title_vi": "Đá & Vách Sông Hoàng Giang (v66.0.0)",
+  "worker_id": "pg05_b41d",
+  "completed_at_utc": "2026-12-22T10:57:13Z",
+  "status": "COMPLETED",
+  "baseline_reference": {
+    "asset_name": "env_river_rocks_cliffs_v65.glb",
+    "file_size_bytes": 282044,
+    "sha256": "33ad022fb5ea19707a5e7248ad67d73abfbfa0c41e1e895a389a3d7fa59a7529"
+  },
+  "deliverable_glb": {
+    "asset_name": "env_river_rocks_cliffs_v66.glb",
+    "file_size_bytes": 282044,
+    "size_delta_bytes": 0,
+    "bin_delta_bytes": 0,
+    "sha256": "e747fd54a5f337fdfd78a8b8b52deca0eb6dbf4b53ba1acb4c238bef6fe5b69c",
+    "triangles": 1500,
+    "vertices": 3178,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "textures_plte8_png_lossless": 4,
+    "textures_total_bytes": 103747
+  },
+  "lighting_ubo_sync": {
+    "source_spec": "env_sky_lighting_presets.json",
+    "source_version": "66.0.0",
+    "ubo_struct": "AuLacLightingV66UBO",
+    "std140_total_bytes": 4064,
+    "vec4_slots": 254,
+    "uniform_count": 256,
+    "new_slots": "S250-S253",
+    "rts_rim_range": [
+      7.94,
+      9.46
+    ],
+    "aces_peak": 0.9,
+    "lfo_max_hz": 0.43,
+    "lfo_margin_pct": 66.41
+  },
+  "tbn_pareto_optimization": {
+    "method": "C++17 OpenMP Multi-Pass SO(3) Tangent-Disk + Dense Orthogonal Circle + 3x3x3 ULP Strict 4/4 Pareto Sniper",
+    "unique_groups_total": 1456,
+    "unique_groups_improved": 319,
+    "vertices_improved": 546,
+    "regressions": 0,
+    "max_angle_deviation_rad": 0.003325045288,
+    "runtime_seconds": 6.574,
+    "global_v65_max": {
+      "normal_len_err": 6.45634656848415e-11,
+      "tangent_len_err": 6.391820406292936e-11,
+      "orthogonality_err": 7.172840099656241e-11,
+      "determinant_err": 9.418599233868008e-11
+    },
+    "global_v66_max": {
+      "normal_len_err": 4.773503814448077e-11,
+      "tangent_len_err": 5.370948130689612e-11,
+      "orthogonality_err": 5.953171289263537e-11,
+      "determinant_err": 5.6991300567688086e-11
+    },
+    "reduction_pct": {
+      "normal_len_err": -26.06,
+      "tangent_len_err": -15.97,
+      "orthogonality_err": -17.0,
+      "determinant_err": -39.49
+    },
+    "per_mesh_v66_max": [
+      {
+        "mesh": "Rocks_Cliffs_And_Riprap_Mesh",
+        "triangles": 550,
+        "vertices": 843,
+        "normal_len_err": 4.773503814448077e-11,
+        "tangent_len_err": 5.370948130689612e-11,
+        "orthogonality_err": 5.208000697365378e-11,
+        "determinant_err": 5.6991300567688086e-11
+      },
+      {
+        "mesh": "Riverbank_Rammed_Earth_Mesh",
+        "triangles": 176,
+        "vertices": 181,
+        "normal_len_err": 4.560618549476203e-11,
+        "tangent_len_err": 4.7478465603489894e-11,
+        "orthogonality_err": 5.953171289263537e-11,
+        "determinant_err": 5.027978033922409e-11
+      },
+      {
+        "mesh": "Embankment_Ironwood_Bamboo_Mesh",
+        "triangles": 774,
+        "vertices": 2154,
+        "normal_len_err": 4.526856667297352e-11,
+        "tangent_len_err": 5.197353658559223e-11,
+        "orthogonality_err": 4.9486470476978184e-11,
+        "determinant_err": 5.365341504415255e-11
+      }
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG23_env_river_rocks_cliffs_v66_qa.jpg",
+    "file_size_bytes": 570143,
+    "sha256": "102ef237c5c96785a160a92292f5f76c0d5dcf8a493ba33beee3f2348479ff7a",
+    "resolution": "1600x1200",
+    "encoding": "Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+    "sharpness_laplacian_var": 0.0
+  },
+  "official_audit_pack_v82": {
+    "pack_name": "qa_buildings_env_audit_pack_v82.py",
+    "glb_gates": "158/158",
+    "jpg_gates": "75/75",
+    "json_gates": "75/75",
+    "triad_total": "308/308",
+    "self_tests": "304/304"
+  }
+}

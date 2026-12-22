@@ -1,0 +1,85 @@
+{
+  "schema_version": "47.0.0",
+  "version": "47.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "task_id": "REFINE_PG11_v47",
+  "asset_id": "PG11",
+  "asset_name": "Doanh Trại Luyện Binh Cổ Loa L1–L3 (Co Loa Barracks L1–L3)",
+  "wave": "Wave v47 Mainline Buildings",
+  "worker_id": "pg08_b92e",
+  "schedule": "AULAC_PG08",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-20T17:58:30Z",
+  "create_only_enforced": true,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v47.0.0",
+    "file_id": "11pc0t5vwLeLx4UudO5Wp5UyWKz21w1fY",
+    "triad_score": "168/168 PASS",
+    "glb_gates": "88/88 PASS",
+    "json_gates": "40/40 PASS",
+    "jpg_gates": "40/40 PASS"
+  },
+  "baseline_v46": {
+    "filename": "bld_barracks_l1_l3_v46.glb",
+    "drive_id": "1DhM3b6eqJMlTvAgQSGL35-S0OApz4BvK",
+    "size_bytes": 514820,
+    "sha256": "85cea4a08a8d42e1b68aba20777ad7af4f0244574733ea9b383ff8ebbc15b10f"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_barracks_l1_l3_v47.glb",
+      "drive_id": "1JDhoBcvgh2Me-aovWF-L4pGWqxVTXn2r",
+      "view_url": "https://drive.google.com/file/d/1JDhoBcvgh2Me-aovWF-L4pGWqxVTXn2r/view?usp=drivesdk",
+      "size_bytes": 514812,
+      "delta_vs_v46_bytes": -8,
+      "sha256": "074a01a5a9c4299f7168cf06a85fcaf43e70ad1d1f809eac18ec1979113c5a0f",
+      "total_tris": 3500,
+      "total_verts": 7402,
+      "tiers_count": 3,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "textures_bytes": 105027
+    },
+    "qa_jpg": {
+      "filename": "PG11_barracks_l1_l3_v47_qa.jpg",
+      "drive_id": "1KuXchRxq_rqyXjjJHoXG0EtgalMWsaii",
+      "view_url": "https://drive.google.com/file/d/1KuXchRxq_rqyXjjJHoXG0EtgalMWsaii/view?usp=drivesdk",
+      "size_bytes": 455169,
+      "sha256": "8a8ed7886d364d68165c52908243408d7d3a06b3f44d0a5fd3edf3da8e80d178",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 4:4:4 EXIF=1"
+    },
+    "lock_file_id": "18WeD5mmYvNFy7POv8L9qEIsUBzqk2Z-W"
+  },
+  "tbn_optimization": {
+    "method": "Two-Pass Analytical Tangent-Plane Closure (N.T=0) + Spherical-Shell + All-Axis ±1 ULP Strict Pareto-Monotonic Float32 TBN",
+    "bottlenecks_scanned": 1600,
+    "vertices_improved": 1550,
+    "max_angular_dev_rad": 4.3564216919033034e-05,
+    "before": {
+      "max_n_err": 1.6879617814602454e-08,
+      "max_t_err": 3.003613446850295e-08,
+      "max_nt_dot": 1.120935083642749e-08,
+      "max_det_dev": 3.58740017691872e-08
+    },
+    "after": {
+      "max_n_err": 1.6855056350628672e-08,
+      "max_t_err": 3.003613446850295e-08,
+      "max_nt_dot": 9.968522729497664e-09,
+      "max_det_dev": 3.58740017691872e-08
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV47UBO",
+    "presets_file_id": "1UZCD6YlyUwYK0PJkEtyAAJa_x7e8Nfba",
+    "std140_bytes": 2848,
+    "vec4_slots": 178,
+    "uniforms_count": 180,
+    "primary_slots": [
+      "S174: uCoLoaRammedEarthWallOchreBounce (0.46 Hz, ACES 0.868, Rim 6.58x)",
+      "S176: uLacVietCrossbowBronzeBoltGlint (0.70 Hz, ACES 0.876, Rim 7.84x)",
+      "S177: uCoLoaInnerPalaceHearthAmberRim (0.76 Hz, ACES 0.878, Rim 8.32x)"
+    ]
+  }
+}

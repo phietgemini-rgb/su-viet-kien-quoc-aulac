@@ -1,0 +1,78 @@
+{
+  "job_id": "REFINE_PG22_v73",
+  "task_id": "PG22",
+  "phase": "phase_2_refine_v73",
+  "status": "QA_PASS",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg22_5470",
+  "completed_at": "2026-12-20T14:20:15Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "asset_path": "02_ASSETS_3D/environment/env_banyan_ancient_trees.glb",
+  "contact_sheet": "04_QA_BUILDS/contact_sheets/PG22_trees_v73_qa.jpg",
+  "glb_metrics": {
+    "size_bytes": 365008,
+    "size_kb": 356.45,
+    "size_delta_vs_v72_bytes": 0,
+    "sha256": "d91045d60459212b94d292efaace30ecc2ce58101212ab54e38c570af1b70339",
+    "format": "glTF 2.0 binary (.glb) Core",
+    "extensionsUsed": [],
+    "num_bufferViews": 6,
+    "vbo_strides": [52],
+    "ibo_bufferViews": 1,
+    "total_triangles": 1492,
+    "poly_budget_max": 1500,
+    "total_vertices": 2417,
+    "draw_calls": 3,
+    "materials": 1,
+    "textures": 4,
+    "nan_inf_count": 0,
+    "creased_normals_max_deg": 35,
+    "pivot": [0.0, 0.0, 0.0],
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m"
+  },
+  "tbn_precision": {
+    "method": "Pass 1 Two-Tier 490k-Pair (±15 ULP)^3 + Pass 2 Analytical Spherical-Shell (|N|=1 Exact-3rd-Component) + Analytical Tangent-Plane Closure (N·T=0) <3.8e-5 rad In-Mask Strict Pareto-Monotonic Float32 TBN",
+    "max_n_err": 2.4658691755163886e-09,
+    "max_t_err": 7.0142854857735415e-09,
+    "max_nt_dot": 5.9757647163927174e-09,
+    "max_det_dev": 1.2460223075549948e-08,
+    "delta_vs_v72_pct": {
+      "max_n_err": -60.64,
+      "max_t_err": -16.33,
+      "max_nt_dot": -3.52,
+      "max_det_dev": -18.79
+    }
+  },
+  "vertex_ao": {
+    "method": "2048-Ray 20-Bounce Float32 Fixed-Point Converged Sky-Horizon Radiosity",
+    "total_rays": 4950016,
+    "b20_delta": 0.0,
+    "overall_mean": 0.817781,
+    "min": 0.647059,
+    "max": 1.0
+  },
+  "gpu_cache_forsyth_lru32": {
+    "Tree_Banyan_Ancient": {"acmr": 1.564, "atvr": 1.0},
+    "Tree_Kapok_Red": {"acmr": 1.5876, "atvr": 1.0},
+    "Reeds_Riverbank": {"acmr": 1.7473, "atvr": 1.0}
+  },
+  "textures_plte8_zopfli60": {
+    "albedo_512": {"bytes": 67399, "size": [512, 512], "mode": "P", "sig_ok": true},
+    "normal_512": {"bytes": 122441, "size": [512, 512], "mode": "P", "sig_ok": true, "max_dev": 1.537858224964772e-05, "rms_dev": 1.5378582249427682e-05},
+    "orm_512": {"bytes": 35307, "size": [512, 512], "mode": "P", "sig_ok": true},
+    "emissive_256": {"bytes": 985, "size": [256, 256], "mode": "P", "sig_ok": true}
+  },
+  "nodes": {
+    "Tree_Banyan_Ancient": {"triangles": 445, "vertices": 696, "bounds_m": [7.076, 7.494, 6.423], "pivot_min_y": 0.0, "ao_mean": 0.7833},
+    "Tree_Kapok_Red": {"triangles": 679, "vertices": 1078, "bounds_m": [6.042, 9.497, 5.912], "pivot_min_y": 0.0, "ao_mean": 0.8343},
+    "Reeds_Riverbank": {"triangles": 368, "vertices": 643, "bounds_m": [1.869, 2.423, 1.636], "pivot_min_y": 0.0, "ao_mean": 0.8271}
+  },
+  "qa_contact_sheet": {
+    "filename": "PG22_trees_v73_qa.jpg",
+    "resolution": "1600x1080",
+    "format": "JPEG Q95 4:4:4",
+    "size_bytes": 735901,
+    "sha256": "76b3b5722e6d1c914d18507d0c0cf4cfa95446e44985a478425d96e84d0da24f"
+  }
+}

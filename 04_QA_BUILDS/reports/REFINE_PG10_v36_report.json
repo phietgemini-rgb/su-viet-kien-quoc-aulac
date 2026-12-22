@@ -1,0 +1,66 @@
+{
+  "job_id": "REFINE_PG10_v36",
+  "worker_id": "pg10_65d4",
+  "schedule": "AULAC_PG10",
+  "asset_name": "Cho Phien Au Lac L1-L3 (bld_market_l1_l3.glb)",
+  "version": "36.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-19T13:09:15Z",
+  "status": "PASS",
+  "qa_visual_inspection": "PASS",
+  "metrics": {
+    "total_triangles": 3495,
+    "triangle_budget_max": 3500,
+    "total_vertices": 6601,
+    "draw_calls": 1,
+    "material_name": "mat_aulac_market_pbr_v36",
+    "glb_size_bytes": 413140,
+    "glb_size_kb": 403.46,
+    "glb_delta_vs_v35_bytes": -40,
+    "contact_sheet_bytes": 387176,
+    "contact_sheet_kb": 378.1,
+    "contact_sheet_resolution": "1600x1080",
+    "contact_sheet_format": "JPEG Q95",
+    "color_0_ao_modules": "3/3",
+    "color_0_ao_method": "128-Ray Fibonacci Hemisphere Moller-Trumbore + 2-Bounce Indirect Radiosity Sky-Horizon Vertex AO",
+    "color_0_ao_total_rays": 844928,
+    "color_0_ao_format": "Core glTF 2.0 UNSIGNED_BYTE normalized VEC3",
+    "color_0_ao_mean": 0.6798,
+    "gpu_vertex_cache_optimization": "Forsyth Post-Transform LRU-32 + Sequential Vertex Fetch Reordering",
+    "gpu_acmr_mean": 1.8908,
+    "gpu_atvr_mean": 1.0,
+    "normal_map_encoding": "Spectral Fiedler + 2-Opt TSP + Per-Row Adaptive 5-Filter + Zopfli-40 Bit-Exact PLTE-256 PNG (0px-diff)",
+    "normal_max_dev": 0.000015,
+    "total_night_emissive": 56,
+    "nan_inf_errors": 0,
+    "coordinate_system": "+Y up, +Z forward, 1m scale, pivot (0.0, min_y=0.0, 0.0)",
+    "modules": {
+      "Level_1": {"triangles": 927, "vertices": 1724, "emissive_sources": 12, "acmr": 1.8598, "atvr": 1.0},
+      "Level_2": {"triangles": 946, "vertices": 1829, "emissive_sources": 18, "acmr": 1.9334, "atvr": 1.0},
+      "Level_3": {"triangles": 1622, "vertices": 3048, "emissive_sources": 26, "acmr": 1.8792, "atvr": 1.0}
+    }
+  },
+  "wave_v36_upgrades": [
+    "Added Forsyth GPU Post-Transform Vertex Cache Optimization (LRU-32) + sequential vertex fetch reordering achieving optimal ATVR = 1.0000 across all 3/3 tiers (ACMR mean 1.8908)",
+    "Upgraded COLOR_0 Vertex AO with 2-Bounce Indirect Radiosity Sky-Horizon inter-reflection pass atop 128-Ray Fibonacci MT direct occlusion (844,928 rays, ao_mean 0.6798)",
+    "Added Spectral Fiedler Laplacian palette ordering + Zopfli-40 bit-exact PNG encoding (0px-diff) shrinking GLB further to 413,140 B (403.46 KB) while preserving normal_max_dev = 0.000015, 3,495/3,500 tris, 1 draw call, and 56 Night Emissive"
+  ],
+  "deliverables": {
+    "glb": {
+      "file_name": "bld_market_l1_l3.glb",
+      "file_id": "1vkyyVk9jbkjbgILNDWPKqIhn298mLITI",
+      "view_url": "https://drive.google.com/file/d/1vkyyVk9jbkjbgILNDWPKqIhn298mLITI/view?usp=drivesdk"
+    },
+    "contact_sheet": {
+      "file_name": "PG10_market_qa_v36.jpg",
+      "file_id": "1FfRF0XUMOSdH7BuEK3yA7jIQMpz4YHkJ",
+      "view_url": "https://drive.google.com/file/d/1FfRF0XUMOSdH7BuEK3yA7jIQMpz4YHkJ/view?usp=drivesdk"
+    },
+    "lock_file": {
+      "file_name": "REFINE_PG10_v36.lock.json",
+      "file_id": "1RZzYM3zsJmdOsI3bptadzV6aj5CLL0fO",
+      "view_url": "https://drive.google.com/file/d/1RZzYM3zsJmdOsI3bptadzV6aj5CLL0fO/view?usp=drivesdk"
+    }
+  }
+}

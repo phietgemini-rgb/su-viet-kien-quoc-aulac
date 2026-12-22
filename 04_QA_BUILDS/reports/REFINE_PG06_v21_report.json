@@ -1,0 +1,68 @@
+{
+  "task_id": "REFINE_PG06_v21",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC PG18",
+  "worker_id": "pg18_8f4c",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at": "2026-12-18T18:56:25Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "asset": {
+    "name": "Nhà Dân Lạc Việt L1–L3 (bld_house_l1_l3_v21.glb)",
+    "file_id": "1mf8dPWBbnznHZXmpmCQWi4q_Ua6DWH_E",
+    "view_url": "https://drive.google.com/file/d/1mf8dPWBbnznHZXmpmCQWi4q_Ua6DWH_E/view?usp=drivesdk",
+    "size_bytes": 576300,
+    "size_kb": 562.79,
+    "sha256": "30b1621b91e33faedac77953aea8f003ea6f32343752bd77f995c1825a73b18e",
+    "baseline_v20_file_id": "1bXmF57SiQRD98Ld-yjqV9tj3Op7-TcYs",
+    "baseline_v20_size_bytes": 643540,
+    "size_delta_bytes": -67240,
+    "size_delta_pct": -10.45
+  },
+  "contact_sheet": {
+    "name": "PG06_house_qa_v21.jpg",
+    "file_id": "1JJo4iIV_bjjaqsSjXjp723zA1ebL5jCp",
+    "view_url": "https://drive.google.com/file/d/1JJo4iIV_bjjaqsSjXjp723zA1ebL5jCp/view?usp=drivesdk",
+    "resolution": "1600x1080",
+    "quality": "JPEG Q95",
+    "size_bytes": 948008,
+    "sha256": "e06023cd846cd3eb3b0bd5f84e3099312ea15424c3c5b62c86b032bebc4ef254",
+    "luma_std": 0.2335,
+    "luma_dyn": 0.9961
+  },
+  "geometry": {
+    "total_tris": 3496,
+    "poly_budget_max": 3500,
+    "culled_hidden_bottom_tris": 28,
+    "added_v21_detail_tris": 24,
+    "total_verts": 6830,
+    "draw_calls": 3,
+    "materials": 1,
+    "material_name": "mat_aulac_house_pbr_v21",
+    "attributes": ["POSITION", "NORMAL", "TEXCOORD_0", "TANGENT", "COLOR_0"],
+    "index_format": "100% UINT16",
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y_m": 0.0,
+    "nan_inf_oob": 0,
+    "tangent_space": "MikkTSpace VEC4 orthonormal (max_ortho_err=8.94e-8)",
+    "levels": {
+      "House_Stilt_Thatch_L1": {"tris": 986, "verts": 1833, "min_y": 0.0, "max_y": 5.2417},
+      "House_LimWood_Veranda_L2": {"tris": 1006, "verts": 1998, "min_y": 0.0, "max_y": 5.5676},
+      "House_Noble_LacHau_L3": {"tris": 1504, "verts": 2999, "min_y": 0.0, "max_y": 7.3427}
+    }
+  },
+  "textures": {
+    "format": "512x512 Pure Lossless PNG (0 JPEG)",
+    "albedo_bytes": 73565,
+    "normal_24bit_rgb_bytes": 66035,
+    "orm_bytes": 43545,
+    "emissive_2250k_bytes": 12065,
+    "normal_max_unit_dev": 0.000138,
+    "normal_mean_z": 0.9877
+  },
+  "v21_upgrades": [
+    "Lược bỏ 28 mặt đáy ẩn tiếp đất (ny < -0.995, y <= 0.35m) và hàn đỉnh trùng chính xác, bảo toàn đầy đủ 5 thuộc tính (bao gồm COLOR_0 AO/tint VEC4).",
+    "Bổ sung 24 tam giác chi tiết mặt tiền 3 cấp: xà cửa gỗ lim chạm L1, hoành phi đồng hiên trước L2 và biển đồng Lạc Hầu mạ vàng L3 (tổng 3,496/3,500 tris).",
+    "Tái chuẩn hóa đơn vị bản đồ pháp tuyến 24-bit RGB (normal_max_unit_dev = 0.000138) và tối ưu nén Pure Lossless PNG trên Albedo/ORM/Emissive, giảm dung lượng GLB xuống 576,300 B (-67,240 B / -10.45% so với v20)."
+  ],
+  "qa_verdict": "100/100 PASS"
+}

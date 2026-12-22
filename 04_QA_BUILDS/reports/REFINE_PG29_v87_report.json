@@ -1,0 +1,125 @@
+{
+  "job_id": "REFINE_PG29_v87",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg29_87d5",
+  "completed_at": "2026-12-21T04:15:50Z",
+  "status": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "pg30_audit_pack": {
+    "version": "v57.0.0",
+    "script": "qa_buildings_env_audit_pack_v57.py",
+    "drive_id": "1j2R8ll9cqMRLHCarrgGI28k4VybcayX5",
+    "glb_gates_g61_g108": "48/48 PASS",
+    "glb_gates_total": "103/108",
+    "jpg_gates_i1_i50": "50/50 PASS",
+    "all_pass": true
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "vfx_projectiles_traps_v87.glb",
+      "drive_id": "1UydfA4S4Vfj4QW2LmacZhvxVAWqJDHx_",
+      "view_url": "https://drive.google.com/file/d/1UydfA4S4Vfj4QW2LmacZhvxVAWqJDHx_/view?usp=drivesdk",
+      "bytes": 237728,
+      "kb": 232.16,
+      "delta_vs_v86_bytes": 0,
+      "delta_vs_v40_bytes": -5664,
+      "sha256": "bdbf49fe2f10e84646695b886bd4a10c3369035875525b13407b21d138bfd0a8"
+    },
+    "contact_sheet": {
+      "filename": "PG29_vfx_v87_qa.jpg",
+      "drive_id": "1xlg8X-9rfrSjMSkLrmtmBHq5K4wUs7Ei",
+      "view_url": "https://drive.google.com/file/d/1xlg8X-9rfrSjMSkLrmtmBHq5K4wUs7Ei/view?usp=drivesdk",
+      "bytes": 548285,
+      "resolution": "1600x1040",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "visual_qa": "PASS"
+    }
+  },
+  "geometry_and_pbr": {
+    "format": "Core glTF 2.0",
+    "extensions": 0,
+    "unified_vbo_stride_bytes": 48,
+    "buffer_views": 10,
+    "triangles": 1500,
+    "vertices": 1771,
+    "draw_calls": 3,
+    "pivot": [0.0, 0.0, 0.0],
+    "atvr": 1.0,
+    "pos_drift_mm": 0.0,
+    "pbr_textures_512px": "8/8 bit-exact",
+    "normal_png_unit_dev": 0.000015,
+    "radiosity_ao": {
+      "rays_per_vertex": 4096,
+      "bounces": 10,
+      "total_rays": 7254016,
+      "b10_delta": 1.534e-7,
+      "mean_ao": 0.7082,
+      "min_ao": 0.6196
+    }
+  },
+  "tbn_optimization": {
+    "milestone": "GLOBAL DUAL-SUB2E11 & QUAD-SUB2.3E11",
+    "method": "2-Stage Deduplicated Exact Circle-Plane + 3-Axis 3,201-step / 601x601 Shell Stage-2 Bottleneck Sniper (<=5.25e-4 rad)",
+    "vertices_improved": 315,
+    "vertices_targeted": 374,
+    "unique_groups": 303,
+    "regressions": 0,
+    "global_before_v86": {
+      "max_n_dev": 2.37e-11,
+      "max_t_dev": 2.4329e-11,
+      "max_n_dot_t": 2.3857e-11,
+      "max_det_dev": 2.3844e-11
+    },
+    "global_after_v87": {
+      "max_n_dev": 2.0445e-11,
+      "max_t_dev": 1.9193e-11,
+      "max_n_dot_t": 2.264e-11,
+      "max_det_dev": 1.9863e-11
+    },
+    "global_reduction_pct": {
+      "max_n_dev": -13.73,
+      "max_t_dev": -21.11,
+      "max_n_dot_t": -5.1,
+      "max_det_dev": -16.7
+    },
+    "per_node": {
+      "Bolt_Bronze_3Wing": {
+        "tris": 288,
+        "verts": 378,
+        "improved": "94/108",
+        "unique_groups": 74,
+        "tier": "DUAL-SUB2E11 & QUAD-SUB2.1E11",
+        "max_n_dev": 2.0445e-11,
+        "max_t_dev": 1.9193e-11,
+        "max_n_dot_t": 2.0859e-11,
+        "max_det_dev": 1.9863e-11
+      },
+      "Volley_Divine_Crossbow_5": {
+        "tris": 732,
+        "verts": 1031,
+        "improved": "180/225",
+        "unique_groups": 189,
+        "tier": "TRIPLE-SUB2E11 & QUAD-SUB2.3E11",
+        "max_n_dev": 1.8913e-11,
+        "max_t_dev": 1.893e-11,
+        "max_n_dot_t": 2.264e-11,
+        "max_det_dev": 1.9175e-11
+      },
+      "Wave_Water_Bronze_Drum": {
+        "tris": 480,
+        "verts": 362,
+        "improved": "41/41",
+        "unique_groups": 40,
+        "tier": "HISTORIC QUAD-SUB1.9E11",
+        "max_n_dev": 1.7325e-11,
+        "max_t_dev": 1.8376e-11,
+        "max_n_dot_t": 1.8321e-11,
+        "max_det_dev": 1.7963e-11
+      }
+    }
+  }
+}

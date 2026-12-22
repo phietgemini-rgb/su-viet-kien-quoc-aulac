@@ -1,0 +1,121 @@
+{
+  "job_id": "REFINE_PG30_v23",
+  "task_id": "PG30",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_9a5e",
+  "owner": "phiet.gemini@gmail.com",
+  "version": "23.0.0",
+  "wave": "v23",
+  "status": "PASS",
+  "score": 100.0,
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "started_at_utc": "2026-12-18T21:00:08Z",
+  "completed_at_utc": "2026-12-18T21:03:00Z",
+  "supersedes": {
+    "job_id": "REFINE_PG30_v22",
+    "version": "22.0.0",
+    "audit_pack_url": "https://drive.google.com/file/d/18AeSgb0l3jI9qqyOv0QFxYPlp2Lr1Fs1/view?usp=drivesdk",
+    "report_url": "https://drive.google.com/file/d/1hoxzQcPatR-QJ6v8Ac1lC1HMzh8ekUG_/view?usp=drivesdk"
+  },
+  "deliverables": {
+    "audit_pack": {
+      "filename": "qa_buildings_env_audit_pack_v23.py",
+      "url": "https://drive.google.com/file/d/11SpV2TbnwXxrl8Ga5uJzbJMQuvdDqVa8/view?usp=drivesdk",
+      "size_bytes": 117053,
+      "line_count": 2432,
+      "sha256": "06dca5ac3a0f3e08f5bf6b2e3705d86f100a48494ba5626788053d8df1df1b16",
+      "resolver_range": "v90 -> v1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v23_qa.jpg",
+      "url": "https://drive.google.com/file/d/1QaVWIY_LUe8dOP-_4br2BfA2l-svJ00c/view?usp=drivesdk",
+      "size_bytes": 767651,
+      "size_kb": 749.66,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4",
+      "sha256": "cafdabe4b739a6dc396ebc275505502e8287d606df6e898dcc76c682a58afcb3"
+    }
+  },
+  "v23_upgrade_summary": {
+    "triad_hard_gates_total": 72,
+    "triad_hard_gates_passed": 72,
+    "glb_gates": 40,
+    "json_gates": 16,
+    "jpg_gates": 16,
+    "self_tests_total": 68,
+    "self_tests_passed": 68,
+    "new_hard_gates_v23": [
+      {
+        "id": "G39_V23",
+        "gate": "G39_UV_BOUNDS_AND_FINITE_TEXCOORD_GUARD",
+        "domain": "GLB",
+        "self_test": "T65_GLB_G39_OUT_OF_RANGE_UV",
+        "rule": "Finite TEXCOORD_0 values within [-2.0..3.0] and non-degenerate UV span > 1e-4."
+      },
+      {
+        "id": "G40_V23",
+        "gate": "G40_NORMAL_UNIT_LENGTH_AND_ZERO_DEGEN_GUARD",
+        "domain": "GLB",
+        "self_test": "T66_GLB_G40_NON_UNIT_NORMALS",
+        "rule": "Finite NORMAL vectors with unit length deviation |len(n) - 1.0| <= 0.05."
+      },
+      {
+        "id": "J16_V23",
+        "gate": "J16_ARRAY_TYPE_HOMOGENEITY_AND_TIMESTAMP_ORDER_GUARD",
+        "domain": "JSON",
+        "self_test": "T67_JSON_J16_REVERSED_UTC_TIMESTAMPS",
+        "rule": "Homogeneous structured object arrays and chronological UTC order (completed_at_utc >= started_at_utc)."
+      },
+      {
+        "id": "I16_V23",
+        "gate": "I16_COLOR_SPACE_AND_CONTRAST_FLOOR_GUARD",
+        "domain": "JPG",
+        "self_test": "T68_JPG_I16_LOW_CONTRAST_WASHED_RENDER",
+        "rule": "RGB color space with P95-P05 luminance contrast span >= 0.22 and mean RGB within [0.05..0.92]."
+      }
+    ]
+  },
+  "live_triad_benchmark": {
+    "all_pass": true,
+    "glb": {
+      "filename": "bld_house_l1_l3_v22.glb",
+      "source_url": "https://drive.google.com/file/d/1ihlVXW8Y1qbptAyBF36DG9vpNyJ8Qhp4/view?usp=drivesdk",
+      "sha256": "01518768dac4bfd7e81a372777effe0eee7a4499f5031cc3b67d25e2653f1863",
+      "gates_passed": 40,
+      "gates_total": 40,
+      "size_bytes": 544648,
+      "total_tris": 3500,
+      "draw_calls": 1,
+      "vertex_ao_meshes": 3,
+      "vertex_ao_mean": 0.7944,
+      "max_axis_extent_m": 7.6152,
+      "max_ortho_err": 3.99e-08,
+      "orm_roughness_mean": 0.6475,
+      "bin_bloat_bytes": 0,
+      "normal_neg_z_pct": 0.0
+    },
+    "json": {
+      "filename": "waves_campaign_aulac_v22.json",
+      "source_url": "https://drive.google.com/file/d/1JsjdNnLseRQ40oS7gX525OVi5175Xfr_/view?usp=drivesdk",
+      "sha256": "adf7276220e7b04f87fcbb56d2e5e94c0aef08273b16ad29c86365ae53ad2676",
+      "gates_passed": 16,
+      "gates_total": 16,
+      "size_bytes": 403055,
+      "top_level_keys": 110,
+      "depth": 8
+    },
+    "jpg": {
+      "filename": "PG30_audit_v23_qa.jpg",
+      "source_url": "https://drive.google.com/file/d/1QaVWIY_LUe8dOP-_4br2BfA2l-svJ00c/view?usp=drivesdk",
+      "sha256": "cafdabe4b739a6dc396ebc275505502e8287d606df6e898dcc76c682a58afcb3",
+      "gates_passed": 16,
+      "gates_total": 16,
+      "size_bytes": 767651,
+      "laplacian_sharpness": 7377.73,
+      "edge_density": 0.2139,
+      "bytes_per_pixel": 3.1985,
+      "contrast_span_90": 0.6267,
+      "neon_clip_pct": 0.0
+    }
+  }
+}

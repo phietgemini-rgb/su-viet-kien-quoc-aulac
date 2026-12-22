@@ -1,0 +1,77 @@
+{
+  "job_id": "REFINE_PG21_v15",
+  "worker_id": "pg21_a5b8",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset": "02_ASSETS_3D/environment/env_bamboo_groves.glb",
+  "version": "v15.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-18T03:21:00Z",
+  "status": "PASS",
+  "deliverables": {
+    "glb_file_id": "1neI0SN6-2JTqSWwB3mDphxo3xx6tiRwL",
+    "glb_url": "https://drive.google.com/file/d/1neI0SN6-2JTqSWwB3mDphxo3xx6tiRwL/view?usp=drivesdk",
+    "glb_bytes": 1003384,
+    "glb_kb": 979.87,
+    "glb_sha256": "7718b7461af4637b938704d37e34bf15aa4c590fba3c310035a62ce9244bdab0",
+    "qa_jpg_file_id": "1O4iY4D0Ye3zfbEu6wQSjj5QIJESVR7ax",
+    "qa_jpg_url": "https://drive.google.com/file/d/1O4iY4D0Ye3zfbEu6wQSjj5QIJESVR7ax/view?usp=drivesdk",
+    "qa_jpg_bytes": 600662,
+    "qa_jpg_sha256": "be4c8458bf90b2a1f186c8318994ed6e7cdeef9942a07c397cf81202fc08c805",
+    "lock_file_id": "1kY27MLKkR8B8PZsg4TNSlBcjZKltq1iN"
+  },
+  "upgrades_v15": [
+    "Nâng cấp Albedo 512px: thêm gradient chuyển sáng từ ngọn xuống gốc thân tre (TL), dải dây mây buộc mắt tre vàng đất, nhấn sáng đầu tán lá ngọc lục bảo (TR) và tăng độ ấm cọc tre hàng rào (BR) đạt S_std=0.1168 (+9.7% so với v14).",
+    "Nâng cấp Normal 512px: bổ sung vân sợi tre dọc tinh tế kết hợp thuật toán tối ưu lưới nguyên cầu đơn vị 5x5x5, kéo sai số normal_map_max_dev từ 0.00284 xuống 0.00223 (chặt hơn 6.7 lần ngưỡng G17 <= 0.015, negZ=0.00%).",
+    "Tinh chỉnh ORM 512px (đào sâu AO khe mắt tre và gốc đất AO_mean=0.828, R_std=0.215, M_max=0.00) và tăng sắc ấm Emissive Night Siege (13,906 B).",
+    "Tối ưu nén PNG Lossless đa bộ lọc (Adaptive + 5 bộ lọc cố định x Z_DEFAULT/Z_FILTERED), giảm tổng dung lượng GLB xuống 979.87 KB (-8.36 KB so với v14, biên an toàn 44.13 KB dưới trần 1.00 MiB)."
+  ],
+  "audit_results": {
+    "audit_pack_v12_glb": {
+      "passed": 18,
+      "total": 18,
+      "score": 100.0,
+      "status": "PASS"
+    },
+    "audit_pack_v12_jpg": {
+      "passed": 5,
+      "total": 5,
+      "score": 100.0,
+      "status": "PASS"
+    },
+    "audit_pack_v11_glb": {
+      "passed": 16,
+      "total": 16,
+      "score": 100.0,
+      "status": "PASS"
+    }
+  },
+  "metrics": {
+    "triangles": 1448,
+    "vertices": 2079,
+    "draw_calls": 3,
+    "max_texture_px": 512,
+    "min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "bbox_m": [13.197, 6.25, 4.646],
+    "smooth_ratio": 0.6691,
+    "p95_welded_dihedral_deg": 16.64,
+    "degen_tri_pct": 0.0,
+    "duplicate_node_count": 0,
+    "normal_map_max_dev": 0.00223,
+    "normal_map_neg_z_pct": 0.0,
+    "orm_ao_mean": 0.828,
+    "orm_rough_std": 0.215,
+    "orm_metal_max": 0.0,
+    "albedo_luma_mean": 0.3676,
+    "albedo_luma_std": 0.1213,
+    "albedo_sat_std": 0.1168,
+    "texture_bytes": {
+      "tex_bamboo_albedo_v15": 318528,
+      "tex_bamboo_normal_v15": 344689,
+      "tex_bamboo_orm_v15": 213597,
+      "tex_bamboo_emissive_v15": 13906
+    }
+  }
+}

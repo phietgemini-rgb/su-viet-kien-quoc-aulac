@@ -1,0 +1,183 @@
+{
+  "schema_version": "48.0.0",
+  "version": "48.0.0",
+  "task_id": "REFINE_PG16_v48",
+  "wave": "v48",
+  "pool": "Wave v48 Priority Pool",
+  "asset_id": "PG16",
+  "asset_name": "Cong De & Cong Thoat Nuoc Co Loa L1-L3 (Co Loa Dyke & Sluice Gate: Level_1, Level_2, Level_3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG12",
+  "worker_id": "pg12_f28b",
+  "status": "COMPLETED_172_OF_172_PASS",
+  "locked_at_utc": "2026-12-20T18:36:45Z",
+  "lock_file_id": "1AxXWCqmZNSitkA33x00573I3hDLmX1HU",
+  "completed_at_utc": "2026-12-20T18:40:01Z",
+  "style_contract": {
+    "contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "art_direction": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)"
+  },
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v48.0.0",
+    "file": "qa_buildings_env_audit_pack_v48.py",
+    "file_id": "126fFagF3JBSQoJ1sgQpHRCHihxBwbz4Q",
+    "triad_score": "172/172 PASS",
+    "glb_gates": "90/90 PASS",
+    "json_gates": "41/41 PASS",
+    "jpg_gates": "41/41 PASS",
+    "self_tests": "168/168 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV47UBO",
+    "extends": "AuLacLightingV46UBO",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_file_id": "1UZCD6YlyUwYK0PJkEtyAAJa_x7e8Nfba",
+    "source_sha256": "9833091d14a32a4077c5960485cd859450d83733e3a494a958e1f17938c35f94",
+    "schema_version": "47.0.0",
+    "layout": "std140",
+    "ubo_bytes": 2848,
+    "vec4_slots": 178,
+    "total_uniforms": 180,
+    "primary_bound_slots": [
+      {
+        "slot": 175,
+        "offset_bytes": 2800,
+        "uniform": "uHoangGiangLotusMoatDawnShimmer",
+        "lfo_hz": 0.6,
+        "aces_peak_luma": 0.873,
+        "rts_rim_contrast": 7.42,
+        "target_role": "dyke_sluice_spillway_basin"
+      },
+      {
+        "slot": 177,
+        "offset_bytes": 2832,
+        "uniform": "uCoLoaInnerPalaceHearthAmberRim",
+        "lfo_hz": 0.76,
+        "aces_peak_luma": 0.878,
+        "rts_rim_contrast": 8.32,
+        "target_role": "sluice_gate_dusk_lanterns_and_braziers"
+      }
+    ],
+    "secondary_slots_synced": [
+      "Slot 174 uCoLoaRammedEarthWallOchreBounce (0.46 Hz)",
+      "Slot 176 uLacVietCrossbowBronzeBoltGlint (0.70 Hz)"
+    ]
+  },
+  "baseline_v47": {
+    "filename": "bld_dyke_sluice_v47.glb",
+    "file_id": "1zfXyOHzuQu9-G9MNWAeEtFWI-SAOfmcP",
+    "sha256": "70528c465f4de79ededd82a5e6dcc6165c9d34ea5edd567bdabbe91b108ad87e",
+    "size_bytes": 561396,
+    "buffer_views": 6,
+    "tbn_max_n_err": 2.541628341123925e-08,
+    "tbn_max_t_err": 2.955520472802675e-08,
+    "tbn_max_dot_err": 1.618909509226718e-08,
+    "tbn_max_det_err": 6.491727300161898e-08
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v48.glb",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 561396,
+      "size_kb": 548.24,
+      "delta_vs_v47_bytes": 0,
+      "sha256": "984da1121928ea57845c6c98f2fc81f6dff1c4d3afb538b6419f96fa5b32f22c"
+    },
+    "qa_jpg": {
+      "filename": "PG16_dyke_sluice_v48_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 339012,
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "d171bda7e6ac700846aa3cfa27cd5c23270aa4c18fe400a8e51c5b0c067427b5"
+    },
+    "report_json": {
+      "filename": "REFINE_PG16_v48_report.json",
+      "folder_id": "1v_AIDtexnY-Vej-ryKzjgV15-RIr5oZP"
+    }
+  },
+  "geometry_and_layout": {
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views_total": 6,
+    "bin_bloat_bytes": 0,
+    "extensions_used": [],
+    "total_tris": 3500,
+    "total_verts": 7170,
+    "tiers_count": 3,
+    "draw_calls": 1,
+    "forsyth_lru32_atvr": 1.0
+  },
+  "radiosity_vertex_ao": {
+    "method": "Per-Tier 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0",
+    "rays_per_vertex": 2048,
+    "bounces": 20,
+    "total_rays": 14684160,
+    "weighted_mean_ao": 0.4244,
+    "min_ao": 0.3216,
+    "max_ao": 0.8588,
+    "max_b20_delta": 0.0,
+    "bit_exact_preserved_vs_v47": true
+  },
+  "tbn_precision": {
+    "method": "3-Pass Bottleneck-Focused Analytical Spherical-Shell (±64/±96 ULP) + Symmetric Tangent-Plane Closure (N.T=0) + All-Axis ±1 ULP Det-Cancellation Strict Pareto Float32 TBN",
+    "improved_verts_count": 749,
+    "total_optimization_ops": 1090,
+    "max_angular_dev_rad": 4.3243e-05,
+    "zero_regression": true,
+    "max_n_len_err": 1.5772278816328367e-08,
+    "max_n_len_err_delta_pct": -37.94,
+    "max_t_len_err": 1.608213306969475e-08,
+    "max_t_len_err_delta_pct": -45.59,
+    "max_dot_err": 4.4573313373597045e-09,
+    "max_dot_err_delta_pct": -72.47,
+    "max_det_err": 6.308911382202353e-08,
+    "max_det_err_delta_pct": -2.82
+  },
+  "textures_plte8": {
+    "count": 4,
+    "total_png_bytes": 163786,
+    "bit_exact_lossless_vs_v47": true,
+    "pixel_diff_count": 0
+  },
+  "tiers": [
+    {
+      "id": "tier_1_level_1",
+      "name": "Level_1",
+      "verts": 1402,
+      "tris": 676,
+      "ao_mean": 0.4366,
+      "tbn_n_max": 1.5772278816328367e-08,
+      "tbn_t_max": 1.608213306969475e-08,
+      "tbn_dot_max": 2.9906034870741394e-09,
+      "tbn_det_max": 6.308911382202353e-08
+    },
+    {
+      "id": "tier_2_level_2",
+      "name": "Level_2",
+      "verts": 2142,
+      "tris": 1046,
+      "ao_mean": 0.4269,
+      "tbn_n_max": 1.5768850447628324e-08,
+      "tbn_t_max": 1.5768850447628324e-08,
+      "tbn_dot_max": 4.374490825131971e-09,
+      "tbn_det_max": 6.307540034722336e-08
+    },
+    {
+      "id": "tier_3_level_3",
+      "name": "Level_3",
+      "verts": 3626,
+      "tris": 1778,
+      "ao_mean": 0.4181,
+      "tbn_n_max": 1.5698790933882378e-08,
+      "tbn_t_max": 1.5698790933882378e-08,
+      "tbn_dot_max": 4.4573313373597045e-09,
+      "tbn_det_max": 6.279516240326188e-08
+    }
+  ]
+}

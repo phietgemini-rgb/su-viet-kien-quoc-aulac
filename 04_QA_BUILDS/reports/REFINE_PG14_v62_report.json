@@ -1,0 +1,143 @@
+{
+  "task_id": "REFINE_PG14_v62",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG14",
+  "worker_id": "pg14_e21d",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "wave": "v62",
+  "role": "WAVE_v62_HOME_FLAGSHIP",
+  "version": "62.0.0",
+  "schema_version": "62.0.0",
+  "report_version": "62.0.0",
+  "created_at_utc": "2026-12-21T22:45:03Z",
+  "completed_at_utc": "2026-12-21T22:48:34Z",
+  "contracts": {
+    "project_config": "2.1.0",
+    "asset_style_contract": "2.0.0"
+  },
+  "asset": {
+    "name": "Thap No Than Lien Chau Co Loa L1-L3 + Turret",
+    "filename": "bld_crossbow_tower_l1_l3_v62.glb",
+    "drive_id": "1Y0L40EVn7-9PKi1j0eb3Dzj-qvI-96Jm",
+    "drive_url": "https://drive.google.com/file/d/1Y0L40EVn7-9PKi1j0eb3Dzj-qvI-96Jm/view?usp=drivesdk",
+    "size_bytes": 537836,
+    "size_delta_bytes": 0,
+    "bin_bytes": 532836,
+    "bin_bloat_bytes": 0,
+    "sha256": "0b171eb461321d0bd1f469111eebd9e90d23697d3e23ff949db6f76f7f419b0e",
+    "baseline_filename": "bld_crossbow_tower_l1_l3_v61.glb",
+    "baseline_drive_id": "19qAAF-6svzkfxBMA_ia5cNGyFBsvP256",
+    "geometry": {
+      "total_tris": 3376,
+      "total_verts": 6932,
+      "meshes": [
+        "Level_1_Mesh",
+        "Level_2_Mesh",
+        "Level_3_Mesh",
+        "turret_Mesh"
+      ],
+      "turret_pivot": [
+        0.0,
+        5.74,
+        0.0
+      ],
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "vbo_stride_bytes": 52,
+      "ibo_format": "UINT16",
+      "textures_plte8_lossless_count": 4,
+      "textures_total_bytes": 152110,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0
+    }
+  },
+  "tbn_pareto_optimization": {
+    "method": "2-Pass SO(3) 71x71 Tangent-Disk + 10,001-pt Orthogonal Circle Strict Pareto Float32 TBN Sniper",
+    "unique_groups_total": 1494,
+    "unique_groups_improved": 211,
+    "regressions": 0,
+    "strict_4_of_4_pareto": true,
+    "before_max": {
+      "n_max": 1.362824297856946e-10,
+      "t_max": 1.343400946041129e-10,
+      "o_max": 1.23244747740614e-10,
+      "d_max": 1.732087806516347e-10
+    },
+    "after_max": {
+      "n_max": 1.2145751071557243e-10,
+      "t_max": 1.2104250934896754e-10,
+      "o_max": 1.1877721028952237e-10,
+      "d_max": 1.4840961792828011e-10
+    },
+    "delta_pct": {
+      "n_max": -10.8781,
+      "t_max": -9.8984,
+      "o_max": -3.6249,
+      "d_max": -14.3175
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV62UBO",
+    "layout": "std140",
+    "total_bytes": 3808,
+    "vec4_slots": 238,
+    "total_uniforms": 240,
+    "new_slots": [
+      "S234",
+      "S235",
+      "S236",
+      "S237"
+    ],
+    "slot_offsets_bytes": [
+      3744,
+      3760,
+      3776,
+      3792
+    ],
+    "max_lfo_hz": 0.48,
+    "max_aces_peak_luma": 0.896,
+    "rts_rim_contrast_range_x": [
+      7.62,
+      9.22
+    ],
+    "source_report_drive_id": "127vTM1SmVdYNpk4gPFUPLbvVL0lG-MVl"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG14_crossbow_tower_l1_l3_v62_qa.jpg",
+    "drive_id": "162PuLt3HHGnRz4HLqsmBeBZFAUj2HHQ_",
+    "drive_url": "https://drive.google.com/file/d/162PuLt3HHGnRz4HLqsmBeBZFAUj2HHQ_/view?usp=drivesdk",
+    "size_bytes": 523137,
+    "sha256": "78cc5b56a84937f39ca41d3297295e2c6dea60add70808fd2af4e25e1addae1b",
+    "dimensions": "1600x1200",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "baseline_sof0": true,
+    "exif_orientation": 1,
+    "laplacian_sharpness": 2337.98,
+    "visual_qa_verified": true,
+    "visual_qa_notes": "All 3 tiers (L1/L2/L3) + repeating crossbow turret rendered cleanly with zero clipping, zero overlap, accurate turret seating at [0.0, 5.74, 0.0], and crisp 4x PLTE8 PBR maps."
+  },
+  "audit_verification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v76.py",
+    "audit_pack_version": "76.0.0",
+    "audit_pack_drive_id": "13RJXVTbw9JkCcOxCLj9YUZO9OKBtl2vI",
+    "glb_gates_passed": 146,
+    "glb_gates_total": 146,
+    "jpg_gates_passed": 69,
+    "jpg_gates_total": 69,
+    "json_gates_passed": 69,
+    "json_gates_total": 69,
+    "triad_gates_passed": 284,
+    "triad_gates_total": 284,
+    "self_tests_passed": 280,
+    "self_tests_total": 280,
+    "all_pass": true
+  },
+  "lock_lifecycle": {
+    "lock_filename": "REFINE_PG14_v62.lock.json",
+    "lock_drive_id": "1qLZ4MLsqb6mQyEIsv6WI-5U20QxjahXd",
+    "released_filename": "REFINE_PG14_v62.released.json",
+    "create_only_compliant": true
+  }
+}

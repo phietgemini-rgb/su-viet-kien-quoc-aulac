@@ -1,0 +1,160 @@
+{
+  "version": "51.0.0",
+  "schema_version": "2.1.0",
+  "job_id": "REFINE_PG12_v51",
+  "task_id": "PG12",
+  "wave": "v51",
+  "pool": "MAINLINE_HOME_FLAGSHIP",
+  "worker_id": "pg12_3e9b",
+  "schedule": "AULAC_PG12",
+  "started_at_utc": "2026-12-21T01:39:45Z",
+  "completed_at_utc": "2026-12-21T01:41:59Z",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "asset": {
+    "filename": "bld_wall_straight_corner_v51.glb",
+    "baseline_filename": "bld_wall_straight_corner_v50.glb",
+    "category": "buildings",
+    "title_vi": "Tường Thành Cổ Loa Thẳng & Góc L1–L3",
+    "file_size_bytes": 429096,
+    "byte_delta_vs_v50": 0,
+    "sha256": "f992596647801b415f8a25f0576f3c51f39df9b4d171faaea474e4ce5e911afb",
+    "meshes": 6,
+    "triangles": 3056,
+    "vertices": 5744,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "textures": "4/4 PLTE8 PNG lossless embedded"
+  },
+  "tbn_optimization": {
+    "method": "Symmetric Dual-Direction (N->T & T->N) Sign-Balanced Dense Spherical-Shell + Exact Analytical Orthogonal Closure + ±1 ULP Det-Cancellation Strict Pareto",
+    "baseline_v50": {
+      "max_n_err": 2.2604003113713134e-09,
+      "max_t_err": 1.5225345428859782e-09,
+      "max_dot": 9.011510426759628e-10,
+      "max_det_err": 4.873962788920494e-09
+    },
+    "upgraded_v51": {
+      "max_n_err": 9.247806964651772e-10,
+      "max_t_err": 7.216658381992147e-10,
+      "max_dot": 3.9683167862847313e-10,
+      "max_det_err": 1.9398269657244782e-09
+    },
+    "delta_pct": {
+      "max_n_err": -59.09,
+      "max_t_err": -52.6,
+      "max_dot": -55.96,
+      "max_det_err": -60.2
+    },
+    "improved_groups": 244,
+    "total_bottleneck_groups": 249,
+    "improved_verts": 388,
+    "max_angular_deviation_rad": 0.00014450782055605406,
+    "elapsed_sec": 3.48,
+    "per_mesh": [
+      {
+        "mesh": "Straight_L1",
+        "verts": 912,
+        "max_n_err": 8.63480398294314e-10,
+        "max_t_err": 6.499061289133579e-10,
+        "max_dot": 3.283867067160884e-10,
+        "max_det_err": 1.7437045141122098e-09
+      },
+      {
+        "mesh": "Corner_L1",
+        "verts": 1079,
+        "max_n_err": 9.247806964651772e-10,
+        "max_t_err": 7.216658381992147e-10,
+        "max_dot": 3.198847298158114e-10,
+        "max_det_err": 1.8390404754597967e-09
+      },
+      {
+        "mesh": "Straight_L2",
+        "verts": 756,
+        "max_n_err": 5.925744339663197e-10,
+        "max_t_err": 4.033560152549853e-10,
+        "max_dot": 1.6617374143379493e-10,
+        "max_det_err": 1.308074981665186e-09
+      },
+      {
+        "mesh": "Corner_L2",
+        "verts": 769,
+        "max_n_err": 9.06684505252997e-10,
+        "max_t_err": 5.879310371881274e-10,
+        "max_dot": 3.7220265758364235e-10,
+        "max_det_err": 1.3809318133439774e-09
+      },
+      {
+        "mesh": "Straight_L3",
+        "verts": 1019,
+        "max_n_err": 5.91347415479504e-10,
+        "max_t_err": 4.0338088425073693e-10,
+        "max_dot": 2.941075161189133e-10,
+        "max_det_err": 1.6518344470028978e-09
+      },
+      {
+        "mesh": "Corner_L3",
+        "verts": 1209,
+        "max_n_err": 7.673730539892176e-10,
+        "max_t_err": 5.922764501065103e-10,
+        "max_dot": 3.9683167862847313e-10,
+        "max_det_err": 1.9398269657244782e-09
+      }
+    ]
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV51UBO",
+    "ubo_version": "51.0.0",
+    "ubo_bytes": 3104,
+    "vec4_slots": 194,
+    "uniform_count": 196,
+    "slots_190_193": {
+      "s190": {
+        "name": "uCoLoaRamEarthBastionDawnOchre",
+        "freq_hz": 0.38,
+        "role": "primary_rammed_earth_bastion"
+      },
+      "s191": {
+        "name": "uHoangGiangRiverReedsMistShimmer",
+        "freq_hz": 0.52,
+        "role": "moat_ambient_shimmer"
+      },
+      "s192": {
+        "name": "uDongSonCrossbowBronzeTriggerGleam",
+        "freq_hz": 0.62,
+        "role": "secondary_bronze_accent"
+      },
+      "s193": {
+        "name": "uCoLoaInnerCitadelTorchlightSiegeRim",
+        "freq_hz": 0.7,
+        "role": "primary_night_siege_rim"
+      }
+    }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG12_wall_straight_corner_v51_qa.jpg",
+    "file_size_bytes": 398300,
+    "sha256": "b73975b0e63aa1159b505f358b2e59016831c79b28a20c08ea186952e4a496e9",
+    "dimensions": "1600x1200",
+    "jpeg_quality": 95,
+    "subsampling": "4:4:4",
+    "exif_orientation": 1
+  },
+  "audit_certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v55.py",
+    "audit_pack_version": "55.0.0",
+    "glb_gates_passed": 104,
+    "glb_gates_total": 104,
+    "jpg_gates_passed": 48,
+    "jpg_gates_total": 48,
+    "json_gates_passed": 48,
+    "json_gates_total": 48,
+    "triad_total_passed": 200,
+    "triad_total_gates": 200,
+    "self_tests_passed": 196,
+    "self_tests_total": 196,
+    "status": "PASS"
+  },
+  "runtime_sec": 14.62
+}

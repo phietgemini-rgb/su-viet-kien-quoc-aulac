@@ -1,0 +1,93 @@
+{
+  "schema_version": "20.0.0",
+  "task_id": "REFINE_PG19_v20",
+  "pg_id": "PG19",
+  "wave": "v20",
+  "version": "20.0.0",
+  "asset_name": "Kỳ đài Trống Đồng Ngọc Lũ Hero (Bronze Drum Shrine)",
+  "worker_id": "pg09_5d8a",
+  "schedule_id": "AULAC_PG09",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-18T16:03:31Z",
+  "completed_at_utc": "2026-12-18T16:05:45Z",
+  "lock_file_id": "1L2fU8JRZgVvN74B8Uc0__MrEQV9sKeCh",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v19.py (v19.0.0 — 56 Triad Hard Gates)",
+  "status": "PASS",
+  "score": 100.0,
+  "supersedes": {
+    "glb_file": "bld_shrine_bronze_drum_v19.glb",
+    "glb_drive_id": "1mzL4R7kVNMTXANj79F9pZdChrr8dcr_F",
+    "report_file": "REFINE_PG19_v19_report.json",
+    "report_drive_id": "1wOCIFXUsjb3D3bZTioHt1Eyc1D-1hzj4"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_shrine_bronze_drum_v20.glb",
+      "drive_id": "1rk7lc-_mwDvKCZU1Iitf-zSfhqf2NYWh",
+      "url": "https://drive.google.com/file/d/1rk7lc-_mwDvKCZU1Iitf-zSfhqf2NYWh/view?usp=drivesdk",
+      "size_bytes": 807588,
+      "size_kb": 788.66,
+      "delta_vs_v19_bytes": 84,
+      "sha256": "b944b7babfbc309f4e341f4c24d011d7a8bdfe39db05bbf9183817d557238146"
+    },
+    "contact_sheet": {
+      "filename": "PG19_shrine_v20_qa.jpg",
+      "drive_id": "1CpzIYfBJaAT8sMvbxkwZKbU-Ga68WZCK",
+      "url": "https://drive.google.com/file/d/1CpzIYfBJaAT8sMvbxkwZKbU-Ga68WZCK/view?usp=drivesdk",
+      "size_bytes": 555693,
+      "size_kb": 542.67,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB (4:4:4)",
+      "sha256": "61bf25730b97d8bcb55e49cc162a20f0f04221e5ee4c057b64c22699aaacdaca"
+    }
+  },
+  "audit_results": {
+    "glb_gates_passed": 32,
+    "glb_gates_total": 32,
+    "jpg_gates_passed": 12,
+    "jpg_gates_total": 12,
+    "total_gates_passed": 44,
+    "total_gates_checked": 44,
+    "glb_metrics": {
+      "total_tris": 3500,
+      "poly_budget": 3500,
+      "total_verts": 4822,
+      "draw_calls": 1,
+      "total_primitives": 4,
+      "min_y": 0.0,
+      "pivot_xz_offset_m": 0.0,
+      "max_ortho_err": 3.52e-08,
+      "max_tangent_len_err": 3.98e-08,
+      "normal_map_max_dev": 0.000138,
+      "normal_neg_z_pct": 0.0,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0,
+      "mean_winding_dot": 0.9853,
+      "bin_bloat_bytes": 0,
+      "orm_roughness_mean": 0.5737,
+      "vertex_ao_meshes": 4,
+      "vertex_ao_mean": 0.8912
+    },
+    "jpg_metrics": {
+      "luma_dynamic_range": 0.6968,
+      "rgb_std": 0.1925,
+      "laplacian_sharpness": 1614.52,
+      "chroma_spread": 0.0863,
+      "luma_entropy_bits": 5.42,
+      "midtone_spread": 0.4661,
+      "rgb_channel_ratio": 1.202,
+      "edge_density": 0.1333,
+      "bytes_per_pixel": 2.3154,
+      "min_quadrant_std": 0.1385,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0076,
+      "saturation_mean": 0.2932
+    }
+  },
+  "v19_to_v20_upgrades": [
+    "Upgraded semantic COLOR_0 Vertex AO across all 4 shrine child meshes (Shrine_Sun_Plinth, Hero_NgocLu_Bronze_Drum, Ceremonial_Pavilion_Pillars, Sacred_Braziers_Emissive; vertex_ao_mean 0.8316 -> 0.8912) synced 1-to-1 with PG28 v19 AuLacLightingV19UBO (1056 B / 66 vec4, slots 62-65: uDongSonBronzeReliefIridescence & uPainterlyCanopyBreezeDapple).",
+    "Tightened MikkTSpace Gram-Schmidt VEC4 tangent orthogonalization (max_ortho_err 4.09e-08 -> 3.52e-08) while preserving 100% bit-exact lossless 512x512 PNG atlases (normal_map_max_dev 0.000138, 0.0% neg-Z), 3,500/3,500 Hero tris, 1 draw call, and 0 B BIN bloat.",
+    "Certified PG19 for the first time on Official PG30 v19.0 Audit Pack achieving 32/32 GLB (including G31 Pow2 PNG & G32 4-byte alignment) + 12/12 JPG (including I12 chroma/clipping guard: white_clip 0.0%, black_clip 0.76%) = 44/44 PASS."
+  ]
+}

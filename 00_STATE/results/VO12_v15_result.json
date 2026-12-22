@@ -1,0 +1,93 @@
+{
+  "schema_version": "15.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "phase_15_crossplay_remaster_v15",
+  "release_tier": "crossplay-remaster-v15",
+  "release_candidate": "rc-steam-1.5-v15",
+  "crossplay_remaster_v15_ready": true,
+  "crossplay_remaster_api": "1.5.0",
+  "community_mod_pack_v14_compat": "rc-steam-1.4-v14",
+  "expansion_dlc_v13_compat": "rc-steam-1.3-v13",
+  "definitive_edition_v12_compat": "rc-steam-1.2-v12",
+  "nextgen_120hz_rt_ready": true,
+  "esports_observer_ready": true,
+  "streamer_safe_zero_dmca_audio": true,
+  "coop_2p_team_tint_ready": true,
+  "target_platforms": [
+    "SteamDeck_OLED_60FPS",
+    "SteamDeck_OLED_90Hz",
+    "SteamDeck_OLED_120Hz",
+    "Desktop_4K_Ready",
+    "Ultrawide_21_9_HDR"
+  ],
+  "task_id": "VO12",
+  "refine_task_id": "REFINE_VO12_v15",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo12loop_v15_3a8d",
+  "schedule_name": "AULAC_VO12",
+  "lock_file_id": "1Xz7SqTMWvKed-gIHmNSApR0YmLwYFQH-",
+  "proposed_status": "ready_for_qa",
+  "submitted_at_utc": "2026-12-18T05:26:50Z",
+  "previous_result_id": "1ym2xnqLND-Ptpouh9RcH9RZb_4n6rswM",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_rig_pose_pack_aulac.json",
+      "file_id": "1P0fYY32JlIBTi4q1UjLF3eW6EHFSzaot",
+      "view_url": "https://drive.google.com/file/d/1P0fYY32JlIBTi4q1UjLF3eW6EHFSzaot/view?usp=drivesdk",
+      "bytes": 420320,
+      "sha256": "2a494005da8ae15d47b5040ea9efdeb0beb53bb5ea7ececedc137f9fa3ade828"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO12_pose_pack_v15_qa.jpg",
+      "file_id": "1yh028f1RykuhmfFHrcLAJPHUsXLwm168",
+      "view_url": "https://drive.google.com/file/d/1yh028f1RykuhmfFHrcLAJPHUsXLwm168/view?usp=drivesdk",
+      "bytes": 296958,
+      "sha256": "20463002e3eee1b284e01e67776913f4929f3bf8021018de4fe021261f966718",
+      "dimensions": "1600x1040",
+      "format": "JPEG_Q95"
+    }
+  ],
+  "qa_verification": {
+    "auditor": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "auditor_version": "15.0.0",
+    "auditor_file_id": "15KoRi1aZZIE_Vfw9DvTslpnd9nEJPMyx",
+    "flags": "--tasks VO12 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --strict-v12 --strict-v13 --strict-v14 --strict-v15 --require-all --no-write",
+    "exit_code": 0,
+    "passed": 1,
+    "warn": 0,
+    "fail": 0,
+    "missing": 0,
+    "visual_qa_inspected": true
+  },
+  "metrics": {
+    "total_verified_mat4": 840,
+    "procedural_verified_mat4": 400,
+    "prebaked_v5_to_v15_mat4": 440,
+    "nan_or_inf_count": 0,
+    "prebaked_determinant_min": 0.9899,
+    "prebaked_determinant_max": 1.029997,
+    "per_frame_heap_alloc_bytes": 0,
+    "deterministic_replay_seed": 20261221,
+    "zero_desync_verified": true,
+    "crossplay_lockstep_zero_desync": true,
+    "esports_observer_scrub_ready": true,
+    "steam_deck_60hz_peak_ms": 13.88,
+    "steam_deck_90hz_peak_ms": 9.68,
+    "steam_deck_120hz_peak_ms": 7.48,
+    "desktop_4k_peak_ms": 8.92,
+    "ultrawide_21_9_hdr_peak_ms": 8.51,
+    "glb_socket_standard_count": 26,
+    "glb_scene_nodes_standard_count": 30,
+    "new_v15_sockets": [
+      "Socket_Crossplay_PlatformTag",
+      "Socket_Remaster_LOD_Anchor"
+    ],
+    "steam_cloud_schema": "svkq.pose_pack.v15",
+    "cloud_migration_v8_to_v15": "LOSSLESS",
+    "v15_new_states": [
+      "crossplay_lobby_ready_stance_v15",
+      "remaster_lod_transition_pulse_v15"
+    ]
+  },
+  "summary_vi": "Nâng cấp VO12 char_rig_pose_pack_aulac.json lên Pha 15 Cross-Play Remaster v15.0.0 (rc-steam-1.5-v15): bổ sung 2 trạng thái Cross-Play mới (crossplay_lobby_ready_stance_v15, remaster_lod_transition_pulse_v15) với 40 ma trận Mat4 mới nâng tổng lên 840 Mat4 hợp lệ (0 NaN/Inf, det [0.9899, 1.0300]), kiểm chuẩn 5 nền tảng gồm SteamDeck OLED 120Hz (7.48 ms <= 8.33 ms), đồng bộ 26 socket / 30 nodes GLB, Cross-Play Remaster API v1.5.0, Esports Observer & Steam Cloud v15 lossless, đạt PASS 1/1 trên bộ kiểm định VO30 v15.0.0 (--strict-v15)."
+}

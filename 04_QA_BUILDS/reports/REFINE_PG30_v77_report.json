@@ -1,0 +1,103 @@
+{
+  "version": "77.0.0",
+  "task_id": "REFINE_PG30_v77",
+  "milestone": "70 JSON & 70 JPG MILESTONE",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg30_3ea7",
+  "started_at_utc": "2026-12-21T23:03:29Z",
+  "completed_at_utc": "2026-12-21T23:05:21Z",
+  "status": "PASS",
+  "resolver_chain": "v385 -> v1",
+  "triad_summary": {
+    "total_gates": 288,
+    "passed_gates": 288,
+    "glb_gates": "148/148 (G1..G148)",
+    "json_gates": "70/70 (J1..J70)",
+    "jpg_gates": "70/70 (I1..I70)",
+    "self_tests": "284/284 (T01..T284)"
+  },
+  "new_v77_hard_gates": [
+    {
+      "gate": "G147_GLB_NODE_TRS_COMPONENTS_LENGTH_AND_POSITIVE_SCALE_GUARD",
+      "self_test": "T281",
+      "domain": "GLB",
+      "status": "PASS"
+    },
+    {
+      "gate": "G148_GLB_SAMPLER_FILTER_AND_WRAP_ENUM_VALUES_GUARD",
+      "self_test": "T282",
+      "domain": "GLB",
+      "status": "PASS"
+    },
+    {
+      "gate": "J70_JSON_VALID_ROOT_OBJECT_NONEMPTY_AND_MAX_NESTING_DEPTH_GUARD",
+      "self_test": "T283",
+      "domain": "JSON",
+      "status": "PASS"
+    },
+    {
+      "gate": "I70_JPEG_SINGLE_SOS_SCAN_AND_VALID_SPECTRAL_SELECTION_GUARD",
+      "self_test": "T284",
+      "domain": "JPG",
+      "status": "PASS"
+    }
+  ],
+  "lighting_ubo_contract": {
+    "name": "AuLacLightingV62UBO",
+    "std140_bytes": 3808,
+    "vec4_count": 238,
+    "uniform_count": 240,
+    "slots": "S234-S237",
+    "rts_rim_range": "7.62x-9.22x"
+  },
+  "live_benchmarks": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v62.glb",
+      "size_bytes": 322400,
+      "triangles": 2272,
+      "draw_calls": 1,
+      "score": "148/148 PASS"
+    },
+    "json": {
+      "filename": "aulac_lore_balance_v62.json",
+      "size_bytes": 470129,
+      "top_keys": 393,
+      "max_depth": 8,
+      "score": "70/70 PASS"
+    },
+    "jpg": {
+      "filename": "PG30_audit_v77_qa.jpg",
+      "size_bytes": 1097571,
+      "resolution": "1600x1200",
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sharpness": 12178.36,
+      "entropy": 4.725,
+      "sha256": "55f03d1726d4a2e7999674ca1d48c553ee39ef020a4fdcf1b90924b1d4e24e89",
+      "score": "70/70 PASS"
+    }
+  },
+  "deliverables": {
+    "audit_pack_py": {
+      "filename": "qa_buildings_env_audit_pack_v77.py",
+      "size_bytes": 577663,
+      "line_count": 12023,
+      "sha256": "21ffb3310f202a314d71b12821950d4b822833521f1d5814c86e43e856af5dae"
+    },
+    "contact_sheet_jpg": {
+      "filename": "PG30_audit_v77_qa.jpg",
+      "size_bytes": 1097571,
+      "sha256": "55f03d1726d4a2e7999674ca1d48c553ee39ef020a4fdcf1b90924b1d4e24e89"
+    }
+  },
+  "next_milestone": {
+    "task_id": "REFINE_PG30_v78",
+    "label": "150 GLB MILESTONE",
+    "target_triad": "292/292",
+    "target_self_tests": "288/288",
+    "target_resolver": "v390 -> v1"
+  }
+}

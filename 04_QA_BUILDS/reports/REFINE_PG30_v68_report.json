@@ -1,0 +1,96 @@
+{
+  "version": "68.0.0",
+  "schema_version": "2.0.0",
+  "milestone": "130 GLB MILESTONE",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG30_v68",
+  "worker_id": "pg30_2976",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "started_at_utc": "2026-12-21T14:23:24Z",
+  "completed_at_utc": "2026-12-21T14:25:04Z",
+  "status": "PASS",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v68.py",
+    "version": "68.0.0",
+    "bytes": 503332,
+    "lines": 10520,
+    "sha256": "483e2606e710f37f5e7a6d7d3650adbed0ddfed4e4dea215f0cdb4689afba0b2",
+    "resolver_range": "v340 -> v1",
+    "triad_hard_gates": {
+      "total": 252,
+      "passed": 252,
+      "glb_gates": 130,
+      "json_gates": 61,
+      "jpg_gates": 61
+    },
+    "self_tests": {
+      "total": 248,
+      "passed": 248,
+      "range": "T01..T248"
+    },
+    "new_v68_gates": [
+      {
+        "gate_id": "G129_GLB_SCENE_DEFAULT_INDEX_AND_UNIQUE_ROOT_NODES_GUARD",
+        "self_test": "T245",
+        "domain": "GLB"
+      },
+      {
+        "gate_id": "G130_GLB_PBR_FACTOR_RANGES_AND_EMISSIVE_RGB_FINITE_GUARD",
+        "self_test": "T246",
+        "domain": "GLB"
+      },
+      {
+        "gate_id": "J61_JSON_BOM_FREE_STRICT_UTF8_AND_NO_LONE_SURROGATE_ESCAPE_GUARD",
+        "self_test": "T247",
+        "domain": "JSON"
+      },
+      {
+        "gate_id": "I61_JPEG_EXACT_SOI_PREFIX_AND_EOI_SUFFIX_NO_TRAILING_BYTES_GUARD",
+        "self_test": "T248",
+        "domain": "JPG"
+      }
+    ]
+  },
+  "ubo_contract": {
+    "name": "AuLacLightingV58UBO",
+    "size_bytes": 3552,
+    "layout": "std140",
+    "vec4_count": 222,
+    "uniform_count": 224,
+    "active_slots": "Slots 218-221"
+  },
+  "live_benchmarks": {
+    "glb": {
+      "filename": "bld_armory_siege_workshop_v58.glb",
+      "bytes": 616336,
+      "triangles": 3500,
+      "draw_calls": 1,
+      "result": "130/130 PASS"
+    },
+    "json": {
+      "filename": "audio_sfx_spec_v57.json",
+      "bytes": 518628,
+      "top_level_keys": 258,
+      "max_depth": 7,
+      "result": "61/61 PASS"
+    },
+    "jpg": {
+      "filename": "PG30_audit_v68_qa.jpg",
+      "bytes": 1077340,
+      "sha256": "314cd40c63f1b817bd30aa59e8ea4f67451f341e39f50729154dc97f1cb31e2d",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "laplacian_sharpness": 12668.26,
+      "luma_entropy_bits": 4.728,
+      "result": "61/61 PASS"
+    }
+  },
+  "next_milestone": {
+    "task_id": "REFINE_PG30_v69",
+    "title": "252 SELF-TEST & 256 TRIAD MILESTONE",
+    "target_triad_gates": 256,
+    "target_self_tests": 252,
+    "target_resolver": "v345 -> v1"
+  }
+}

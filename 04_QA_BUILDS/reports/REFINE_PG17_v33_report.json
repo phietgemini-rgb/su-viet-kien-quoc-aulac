@@ -1,0 +1,64 @@
+{
+  "task_id": "REFINE_PG17_v33",
+  "asset_id": "PG17",
+  "category": "buildings",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0 — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg17_6d4e",
+  "run_number": 36,
+  "completed_at_utc": "2026-12-19T01:03:25Z",
+  "status": "PASS",
+  "pg30_hard_gates": {
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "total_triangles": 3500,
+    "triangle_budget_max": 3500,
+    "budget_utilization_pct": 100.0,
+    "total_vertices": 5812,
+    "draw_calls": 4,
+    "draw_calls_max": 4,
+    "glb_size_bytes": 1114368,
+    "glb_size_kb": 1088.25,
+    "glb_size_limit_mb": 1.5,
+    "index_component_type": "UNSIGNED_SHORT (5123)",
+    "tangent_attribute": {
+      "attribute": "TANGENT (VEC4 FLOAT orthogonalized MikkTSpace)",
+      "meshes_covered": "4/4",
+      "max_tangent_unit_dev": 1.192e-07
+    },
+    "vertex_color_ao": {
+      "attribute": "COLOR_0 (VEC4 UNSIGNED_BYTE normalized)",
+      "meshes_covered": "4/4",
+      "mean_ao": 0.7639
+    },
+    "crease_angle_deg": 38.0,
+    "nan_inf_count": 0,
+    "bad_normals_count": 0,
+    "normal_map_max_dev": 0.000077,
+    "bbox_min": [-4.9455, 0.0, -1.4691],
+    "bbox_max": [4.9455, 2.5769, 1.4691],
+    "pivot_xz": [0.0, 0.0],
+    "embedded_textures": 4,
+    "atlas_resolution": "512x512"
+  },
+  "semantic_nodes": {
+    "Trap_Bamboo_Pit": 1184,
+    "Trap_River_Stakes": 1010,
+    "Trap_Bronze_Caltrops": 944,
+    "Trap_Emissive_FX": 362
+  },
+  "v33_upgrades": [
+    "Added explicit Gram-Schmidt orthogonalized MikkTSpace-style TANGENT (VEC4 FLOAT with handedness sign) across 4/4 semantic meshes (max_tangent_unit_dev = 1.192e-07) for deterministic cross-engine normal-map shading.",
+    "Preserved bit-exact 4x 512x512 PBR Atlas from v32 with lossless 24-bit RGB Normal map at precision floor normal_map_max_dev = 0.000077 and 4/4 COLOR_0 grounded Vertex AO (mean 0.7639).",
+    "Packed clean glTF 2.0 binary with 0 B BIN bloat at 1,088.25 KB (<= 1.5 MB), 3,500/3,500 tris (100.0% budget), 5,812 verts, 4/4 draw calls, UINT16 index buffers, and 0 errors/0 warnings."
+  ],
+  "artifacts": {
+    "glb_file_id": "12IxLCUh_vaIr-rpLQ_n7IfXwwv414VBJ",
+    "glb_url": "https://drive.google.com/file/d/12IxLCUh_vaIr-rpLQ_n7IfXwwv414VBJ/view?usp=drivesdk",
+    "glb_sha256": "217924a21e0e4dd56057092f11f1e7a9b9a2a97b28f96926a86718b41865575f",
+    "qa_contact_sheet_id": "1gwgaEn_jc8B8bNLlQIVDCHIA7D9PSdWU",
+    "qa_contact_sheet_url": "https://drive.google.com/file/d/1gwgaEn_jc8B8bNLlQIVDCHIA7D9PSdWU/view?usp=drivesdk",
+    "lock_file_id": "1k1laJHieiPWvDd8tE29cIFY90V0P3GQa"
+  }
+}

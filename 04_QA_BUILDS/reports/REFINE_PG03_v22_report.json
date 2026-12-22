@@ -1,0 +1,78 @@
+{
+  "job_id": "REFINE_PG03_v22",
+  "task_id": "PG03",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_d4b2",
+  "owner": "phiet.gemini@gmail.com",
+  "version": "22.0.0",
+  "wave": "v22",
+  "status": "PASS",
+  "score": 100.0,
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "started_at_utc": "2026-12-18T20:12:48Z",
+  "completed_at_utc": "2026-12-18T20:14:25Z",
+  "supersedes": {
+    "job_id": "REFINE_PG03_v21",
+    "version": "21.0.0",
+    "asset_url": "https://drive.google.com/file/d/1WfeIENvD5Uou_PqoQ45KnARcf7gi4hQ3/view?usp=drivesdk"
+  },
+  "deliverables": {
+    "waves_campaign_json": {
+      "filename": "waves_campaign_aulac_v22.json",
+      "url": "https://drive.google.com/file/d/1JsjdNnLseRQ40oS7gX525OVi5175Xfr_/view?usp=drivesdk",
+      "size_bytes": 403055,
+      "delta_bytes_vs_v21": 7058,
+      "top_level_keys": 110,
+      "inherited_keys_preserved": "103/103 (100%)",
+      "nesting_depth": 8,
+      "sha256": "adf7276220e7b04f87fcbb56d2e5e94c0aef08273b16ad29c86365ae53ad2676"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG03_waves_campaign_v22_qa.jpg",
+      "url": "https://drive.google.com/file/d/15l4pG4Z3Sl01hXOT6hur0AgzyYL2IbJL/view?usp=drivesdk",
+      "size_bytes": 706439,
+      "size_kb": 689.88,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4",
+      "sha256": "f8630f48636693fb4762886cbec1f07a769faeb9e8479469bebf5795945a65db",
+      "laplacian_sharpness": 5131.54,
+      "edge_density": 0.1756,
+      "bytes_per_pixel": 2.9435,
+      "center_std": 0.169,
+      "neon_clip_pct": 0.0
+    }
+  },
+  "cross_spec_sync": {
+    "pg28_v22_url": "https://drive.google.com/file/d/1nu9tNUpSZ9N0LrUADBpMR-E7cMqEKtFt/view?usp=drivesdk",
+    "pg30_v22_url": "https://drive.google.com/file/d/18AeSgb0l3jI9qqyOv0QFxYPlp2Lr1Fs1/view?usp=drivesdk",
+    "pg01_v21_url": "https://drive.google.com/file/d/1nLpDWA6RWmmPi1RGd65t3_XlG3OKoAaQ/view?usp=drivesdk",
+    "ubo_name": "AuLacLightingV22UBO",
+    "ubo_bytes": 1248,
+    "ubo_vec4_slots": 78,
+    "ubo_uniforms": 80,
+    "slots_coupled": [
+      "slot 74 (1184 B): uBronzeDrumCarvingReliefSpec",
+      "slot 75 (1200 B): uBambooPalisadeWindSheen",
+      "slot 76 (1216 B): uHoangGiangRiverSiltCaustics",
+      "slot 77 (1232 B): uCoLoaRampartOcclusionTint"
+    ]
+  },
+  "campaign_balance_telemetry": {
+    "waves_count": 6,
+    "total_raw_ehp": 163500.0,
+    "total_v21_ehp": 90510.0,
+    "total_v22_ehp": 89640.0,
+    "ehp_delta_vs_v21_pct": -0.96,
+    "ehp_reduction_vs_raw_pct": -45.17,
+    "survival_margin_range": [1.098, 1.202],
+    "survival_envelope_bounds": [1.05, 1.25],
+    "webgl2_wave6_peak_draw_calls": 47,
+    "webgl2_draw_call_budget": 50
+  },
+  "verification_gates": {
+    "auditor": "qa_buildings_env_audit_pack_v22.py",
+    "pg30_v22_json_gates": "15/15 PASS (J1..J15)",
+    "pg30_v22_jpg_gates": "15/15 PASS (I1..I15)",
+    "total_gates": "30/30 PASS (100.0%)"
+  }
+}

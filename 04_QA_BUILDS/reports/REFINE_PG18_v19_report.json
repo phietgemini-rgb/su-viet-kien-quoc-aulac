@@ -1,0 +1,88 @@
+{
+  "task_id": "REFINE_PG18_v19",
+  "asset_id": "PG18",
+  "asset_name": "Cầu gỗ & cầu đá nối 3 vòng thành Cổ Loa (L1-L3)",
+  "category": "buildings",
+  "version": "v19",
+  "status": "PASS",
+  "worker_id": "pg13_a84d",
+  "schedule_name": "AULAC_PG13",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1",
+  "started_at_utc": "2026-12-18T14:25:00Z",
+  "completed_at_utc": "2026-12-18T14:27:55Z",
+  "baseline_version": "REFINE_PG18_v18",
+  "baseline_glb_file_id": "1a4mKRxKbB4f9P_Xyr_3bpJ_VbTTnEDdP",
+  "outputs": {
+    "glb": {
+      "filename": "bld_bridge_wooden_stone_v19.glb",
+      "file_id": "1RPCnNBYiMrszXHsaBZGVjae3Lp3ElaS6",
+      "view_url": "https://drive.google.com/file/d/1RPCnNBYiMrszXHsaBZGVjae3Lp3ElaS6/view?usp=drivesdk",
+      "size_bytes": 634072,
+      "size_kb": 619.21,
+      "size_delta_vs_v18_bytes": -45292,
+      "sha256": "16ed97bc52f3972c993dd1989c7d770d3a37b139c359b0601c0177f4968d9104"
+    },
+    "contact_sheet": {
+      "filename": "PG18_bridge_v19_qa.jpg",
+      "file_id": "13NXpHcnfs9JYVU7S8eyumgHyPZMGliGy",
+      "view_url": "https://drive.google.com/file/d/13NXpHcnfs9JYVU7S8eyumgHyPZMGliGy/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "size_bytes": 635172,
+      "sha256": "30ec796a171baba6f16ceebf6451d7f5ffb7699e2775900dd72dcda8c0263f3b"
+    },
+    "lock_file_id": "12bU7NfCDDvBWWzvS9FTK11AKngOdxQHj"
+  },
+  "geometry_metrics": {
+    "total_triangles": 3500,
+    "triangle_budget_max": 3500,
+    "budget_utilization_pct": 100.0,
+    "triangles_delta_vs_v18": 16,
+    "levels": {
+      "Level_1": {"triangles": 908, "vertices": 1362},
+      "Level_2": {"triangles": 908, "vertices": 1310},
+      "Level_3": {"triangles": 1684, "vertices": 2164}
+    },
+    "total_vertices": 4836,
+    "index_format": "UINT16",
+    "materials": 1,
+    "primitives": 3,
+    "hierarchy": [
+      "CoLoa_Bridge_Root/Level_1/Bridge_Timber_L1",
+      "CoLoa_Bridge_Root/Level_2/Bridge_StoneArch_L2",
+      "CoLoa_Bridge_Root/Level_3/Bridge_RoyalPavilion_L3"
+    ],
+    "buffer_views": 22,
+    "bin_bloat_bytes": 0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "max_ortho_err": 5.96e-08,
+    "max_tangent_len_err": 5.96e-08,
+    "vertex_ao_mean": 0.7239,
+    "has_vertex_ao_color_0": true,
+    "explicit_texcoord_0": true
+  },
+  "pbr_texture_metrics": {
+    "atlas_policy": "4/4 Pure Lossless 512x512 PNG (0 JPEG)",
+    "normal_map_max_dev": 0.0002,
+    "normal_map_mean_dev": 0.000021,
+    "normal_map_max_dev_delta_vs_v18_pct": -93.25,
+    "normal_map_neg_z_pct": 0.0,
+    "textures": [
+      {"name": "Tex_PG18_v19_albedo_Lossless", "size": [512, 512], "format": "PNG", "bytes": 165299},
+      {"name": "Tex_PG18_v19_normal_15x15x15_Lossless", "size": [512, 512], "format": "PNG", "bytes": 72649},
+      {"name": "Tex_PG18_v19_orm_Lossless", "size": [512, 512], "format": "PNG", "bytes": 110331},
+      {"name": "Tex_PG18_v19_emissive_Lossless", "size": [512, 512], "format": "PNG", "bytes": 8439}
+    ]
+  },
+  "upgrades_from_v18": [
+    "Bổ sung lần đầu tiên kênh Vertex AO không gian 3D (COLOR_0 VEC4 UINT8 normalized, mean=0.7239) cho toàn bộ 3 cấp độ L1-L3 (đạt chuẩn cổng G27 PG30 v18) và khai báo tường minh texCoord=0 cho toàn bộ 5 liên kết texture vật liệu (đạt cổng G28).",
+    "Áp dụng tái lượng tử hóa bản đồ pháp tuyến 15x15x15 trên mặt cầu đơn vị, giảm mạnh normal_map_max_dev từ 0.002964 (v18) xuống 0.000200 (-93.3%, chặt hơn 14.8x; mean_dev=0.000021, 0.0% negZ) đồng thời rút gọn Normal PNG từ 133.6 KB xuống 70.95 KB (-46.9%).",
+    "Hoàn thiện ngân sách hình học chạm mốc chuẩn 3,500/3,500 tam giác (100.0%) bằng cặp chóp đồng Đông Sơn đối xứng bám khít 2 đầu sống mái tầng trên Lầu Hoàng Gia L3 (+16 tris).",
+    "Tối ưu nén PNG đa chiến lược giúp tổng dung lượng GLB giảm -45,292 B (-6.67%) xuống còn 619.21 KB (so với 663.44 KB ở v18) dù đã thêm đầy đủ COLOR_0 Vertex AO và +16 tam giác."
+  ],
+  "hard_gates": {
+    "passed": 16,
+    "total": 16,
+    "status": "16/16 PASS"
+  }
+}

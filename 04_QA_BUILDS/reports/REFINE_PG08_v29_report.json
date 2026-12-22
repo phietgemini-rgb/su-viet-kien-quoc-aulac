@@ -1,0 +1,93 @@
+{
+  "schema_version": "29.0.0",
+  "version": "29.0.0",
+  "job_id": "REFINE_PG08_v29",
+  "asset_id": "PG08",
+  "asset_name": "Lò Đúc Đồng Đông Sơn L1–L3 (Dong Son Bronze Foundry L1–L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG05",
+  "worker_id": "pg05_9e4f",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-19T08:53:40Z",
+  "completed_at_utc": "2026-12-19T08:58:15Z",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "baseline": {
+    "filename": "bld_bronze_foundry_l1_l3_v28.glb",
+    "drive_file_id": "120SUxTEtFfv_xdPD06OaYpfHRx7PvkI4",
+    "size_bytes": 421196
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_bronze_foundry_l1_l3_v29.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "drive_file_id": "1qe_c2QMBE2MG-SQr5uSS8Cdgo4JR8uj9",
+      "drive_url": "https://drive.google.com/file/d/1qe_c2QMBE2MG-SQr5uSS8Cdgo4JR8uj9/view?usp=drivesdk",
+      "size_bytes": 420916,
+      "size_kb": 411.05,
+      "delta_vs_v28_bytes": -280,
+      "delta_vs_v28_pct": -0.07,
+      "sha256": "2a2c77efd6f102d49de785cb41170fe10e3e81c96eff7168a1e72bd577c68bfb"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG08_bronze_foundry_v29_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1C62tcxd4QAdCU-4eY-uBrZrxczQpVEAh",
+      "drive_url": "https://drive.google.com/file/d/1C62tcxd4QAdCU-4eY-uBrZrxczQpVEAh/view?usp=drivesdk",
+      "size_bytes": 517120,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1 Upright",
+      "sha256": "fad314100fa2ae0ebfe9036ef0f7bb1159fd16412f752b2fdfafc2d910a29e6a",
+      "luma_entropy_bits": 5.947,
+      "midtone_spread": 0.3487,
+      "laplacian_sharpness": 2631.2,
+      "chroma_444": true
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "tiers": ["Level_1", "Level_2", "Level_3"],
+    "total_triangles": 3413,
+    "total_vertices": 6172,
+    "draw_calls": 1,
+    "bin_bloat_bytes": 0,
+    "normal_map_max_dev": 0.000015,
+    "normal_map_negz_pct": 0.0,
+    "color0_vertex_ao": {
+      "method": "64-Ray Fibonacci Moller-Trumbore Hemisphere Ray-Traced AO",
+      "total_rays": 395008,
+      "tier_means": [0.5488, 0.4822, 0.4621],
+      "overall_mean": 0.4813
+    },
+    "texture_optimization_bitexact": [
+      {"index": 0, "name": "Tex_PG08_v29_Albedo_Lossless", "old_bytes": 40328, "new_bytes": 40328, "delta_bytes": 0, "strategy": "orig_keep", "psnr": "inf"},
+      {"index": 1, "name": "Tex_PG08_v29_Normal_UnitLattice15_Lossless", "old_bytes": 12229, "new_bytes": 12229, "delta_bytes": 0, "strategy": "orig_keep", "psnr": "inf"},
+      {"index": 2, "name": "Tex_PG08_v29_ORM_Lossless", "old_bytes": 17634, "new_bytes": 17634, "delta_bytes": 0, "strategy": "orig_keep", "psnr": "inf"},
+      {"index": 3, "name": "Tex_PG08_v29_Emissive_Lossless", "old_bytes": 3732, "new_bytes": 3724, "delta_bytes": -8, "strategy": "luma_asc+none+zopfli25", "psnr": "inf"}
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV29UBO",
+    "source_file_id": "1hOmZSkBw_FYsQBVzjh2iaa1Fiw3KAlR4",
+    "source_sha256": "7507b8f0a066701a686f90621ccaecd1d175c6c86a335a92eab4bb005a3c5946",
+    "layout": "std140",
+    "size_bytes": 1696,
+    "vec4_slots": 106,
+    "total_uniforms": 108,
+    "v29_slots": [
+      "Slot 102 (1632 B): uCoLoaRammedEarthMonsoonSheen",
+      "Slot 103 (1648 B): uDongSonBronzeArrowGlint",
+      "Slot 104 (1664 B): uHoangGiangPaddyTerraceBounce",
+      "Slot 105 (1680 B): uAuLacCitadelBeaconBloom"
+    ]
+  },
+  "audit_results": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v29.py (v29.0.0, 16un2I-J-vDQ3hONAIbTfqY7-lZsqAZvU)",
+    "glb_gates": "52/52 PASS",
+    "jpg_gates": "22/22 PASS",
+    "json_gates": "22/22 PASS",
+    "triad_total": "96/96 PASS (100.0%)"
+  },
+  "lock_file_id": "1b7el55PaYhyd6rr6ZLOuxuTuqrwhIPRc",
+  "lock_url": "https://drive.google.com/file/d/1b7el55PaYhyd6rr6ZLOuxuTuqrwhIPRc/view?usp=drivesdk"
+}

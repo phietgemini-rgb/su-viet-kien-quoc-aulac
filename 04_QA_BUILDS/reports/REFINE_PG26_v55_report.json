@@ -1,0 +1,74 @@
+{
+  "task_id": "REFINE_PG26_v55",
+  "milestone": "MILESTONE_v55",
+  "worker_id": "pg16_9e4b",
+  "schedule": "AULAC PG16",
+  "asset_id": "env_banner_flags_aulac",
+  "version": "v55",
+  "optimization_mode": "MILESTONE_V55_LOSSLESS_MATERIAL_NAME_PRUNE",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "timestamp_utc": "2026-12-19T20:41:57Z",
+  "source": {
+    "file": "env_banner_flags_aulac_v54.glb",
+    "file_id": "1cJ6DAdHp6YEg2OKMhKyd1zlASnOrXpdy",
+    "size_bytes": 177932,
+    "sha256": "ab7e419178cd8864dc2bc68a19ef2792395ffb9002286aa8006cf1d50ce4a79f"
+  },
+  "output": {
+    "file": "env_banner_flags_aulac_v55.glb",
+    "file_id": "1ddDzGQS13nsDo0WDPRNWDQlScwbpiQZ9",
+    "size_bytes": 177864,
+    "sha256": "dbef384509820a5c2c1137d543fc5d74c84f63d97fc7e2b3a07930f2378dc8cb",
+    "delta_bytes": -68,
+    "delta_pct": -0.04,
+    "bufferViews": 6,
+    "vbo_stride_bytes": 48,
+    "json_bytes": 3364,
+    "bin_bytes": 174472,
+    "strictly_smaller_than_source": true
+  },
+  "qa_contact_sheet": {
+    "file": "PG26_flags_v55_qa.jpg",
+    "file_id": "1jEhccftHwVSHIjPS2iLUEkl8ywg-vf3-",
+    "size_bytes": 441176,
+    "resolution": "1600x1040",
+    "format": "JPEG Q95"
+  },
+  "lock_file": {
+    "file": "REFINE_PG26_v55.lock.json",
+    "file_id": "1R9tsCPTkOQGnLFzcmBKd82quvMgNAhA5"
+  },
+  "geometry": {
+    "nodes": 4,
+    "meshes": 3,
+    "draw_calls": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "vec4_tangent_preserved": true,
+    "nan_inf_count": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44]
+  },
+  "pbr": {
+    "max_texture_px": 512,
+    "normal_max_dev": 0.001613,
+    "normal_mean_dev": 0.00011,
+    "normal_scales": [1.55, 1.73, 1.4],
+    "emissive_factor": [1.0, 0.71, 0.47],
+    "texture_bytes": {
+      "albedo_v54": 32378,
+      "albedo_v55": 32378,
+      "normal_v54": 72796,
+      "normal_v55": 72796,
+      "orm_v54": 24402,
+      "orm_v55": 24402,
+      "emissive_v54": 5554,
+      "emissive_v55": 5554
+    },
+    "pixel_loss": "0 px (all 4 textures byte-identical to v50-v54)"
+  },
+  "status": "PASS",
+  "note": "Milestone v55: Luoc bo truong material.name tuy chon theo spec glTF 2.0, bao toan 4 ten node goc va Shared 48B VBO+IBO (6 bufferViews, 0 B BIN bloat, 0 px loss), giam them -68 B xuong 177,864 B."
+}

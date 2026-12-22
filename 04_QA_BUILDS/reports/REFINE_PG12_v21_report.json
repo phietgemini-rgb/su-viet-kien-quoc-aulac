@@ -1,0 +1,78 @@
+{
+  "job_id": "REFINE_PG12_v21",
+  "base_asset_id": "PG12",
+  "asset_name": "Tường thành Cổ Loa — Thẳng & Góc (L1–L3)",
+  "version": "21.0.0",
+  "worker_id": "pg10_f443",
+  "schedule_id": "AULAC_PG10",
+  "completed_at": "2026-12-18T19:18:30Z",
+  "status": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "artifacts": {
+    "glb": {
+      "filename": "bld_wall_straight_corner.glb",
+      "drive_file_id": "1mE6LglJSWN04SGeQYKLTM5idcj8m3MJ9",
+      "view_url": "https://drive.google.com/file/d/1mE6LglJSWN04SGeQYKLTM5idcj8m3MJ9/view?usp=drivesdk",
+      "size_bytes": 464432,
+      "size_kb": 453.55,
+      "sha256": "5dd21a78fe7b5d97bc274c7f14d94375fde678d4c18abc9b101a8cc1ab16cb80"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG12_wall_qa_v21.jpg",
+      "drive_file_id": "1mZbICvWM0OK5RpZAekeU-q7BZqgA73Pu",
+      "view_url": "https://drive.google.com/file/d/1mZbICvWM0OK5RpZAekeU-q7BZqgA73Pu/view?usp=drivesdk",
+      "format": "JPEG Q95",
+      "resolution": "1600x1080",
+      "size_bytes": 294549,
+      "size_kb": 287.65,
+      "sha256": "d7c5cf702b86015e6c75e2c857fba371eda2fec36bbd3662d44bfe998c9b5b6a"
+    },
+    "lock_file_id": "1Jt7b4DUZaU8uuggLeBQPRailKWINsoRo"
+  },
+  "geometry_metrics": {
+    "total_triangles": 2493,
+    "triangle_budget": "400-3500",
+    "total_shared_vertices": 5072,
+    "draw_calls": 1,
+    "shared_material": "mat_aulac_wall_pbr_v21",
+    "crease_angle_deg": 36.0,
+    "nan_inf_count": 0,
+    "coordinate_system": "+Y up, +Z forward, 1m scale",
+    "pivot": [0.0, 0.0, 0.0],
+    "modules": [
+      {"name": "Straight_L1", "triangles": 468, "vertices": 964, "size_m": [4.04, 2.6, 2.938], "min_y": 0.0},
+      {"name": "Corner_L1", "triangles": 324, "vertices": 666, "size_m": [3.119, 2.72, 3.176], "min_y": 0.0},
+      {"name": "Straight_L2", "triangles": 366, "vertices": 738, "size_m": [4.18, 4.483, 3.531], "min_y": 0.0},
+      {"name": "Corner_L2", "triangles": 171, "vertices": 345, "size_m": [3.46, 6.36, 3.18], "min_y": 0.0},
+      {"name": "Straight_L3", "triangles": 498, "vertices": 1007, "size_m": [4.1, 5.31, 2.64], "min_y": 0.0},
+      {"name": "Corner_L3", "triangles": 666, "vertices": 1352, "size_m": [4.31, 9.82, 4.24], "min_y": 0.0}
+    ]
+  },
+  "pbr_textures": {
+    "atlas_resolution": "512x512",
+    "tiles": 16,
+    "maps": [
+      "Albedo (JPEG Q92)",
+      "Tangent Normal (PNG)",
+      "ORM Occlusion-Roughness-Metallic (PNG)",
+      "Emissive (JPEG Q90)"
+    ],
+    "night_emissive_sources": 20
+  },
+  "v21_enhancements": [
+    "Level_1 (Straight_L1 & Corner_L1): Bổ sung 3 khiên mây tròn treo mặt ngoài lũy tre và giá giáo tre dự bị trên bậc đứng bắn mặt trong.",
+    "Level_2 (Straight_L2 & Corner_L2): Bổ sung cửa sập gỗ bắn cung có bản lề phía trên khe châu mai và vạc đồng nước nóng phòng thủ trên bệ chòi góc.",
+    "Level_3 (Straight_L3 & Corner_L3): Bổ sung cặp chim Lạc đồng mạ vàng đỉnh châu mai hộ vệ Nỏ Liên Châu, cửa chòi gác bọc đinh sắt cùng bậc đá hậu diện trên Corner_L3, nâng tổng lên 20 nguồn sáng Emissive ban đêm (thêm 2 ô cửa sáng mặt sau tầng 2 gác chuông cho ánh sáng 360 độ)."
+  ],
+  "qa_gates": {
+    "poly_budget_pass": true,
+    "file_size_under_1_5mb": true,
+    "single_draw_call": true,
+    "pbr_4_maps_512px": true,
+    "smooth_beveled_crease_le_38": true,
+    "zero_nan_inf": true,
+    "pivot_ground_locked_min_y_0": true,
+    "visual_inspection_pass": true
+  }
+}

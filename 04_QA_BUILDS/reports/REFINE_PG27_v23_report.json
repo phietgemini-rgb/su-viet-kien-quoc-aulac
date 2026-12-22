@@ -1,0 +1,83 @@
+{
+  "task_id": "REFINE_PG27_v23",
+  "asset_id": "PG27",
+  "asset_name": "env_coloa_heightmap",
+  "worker_id": "pg27_9a3f",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "contract_version": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1",
+  "target_version": "23.0",
+  "milestone": "Sub-300,000 B GLB (263,752 B / 257.57 KB, -37,096 B vs v22) & 108 Night Siege Anchors",
+  "completed_at_utc": "2026-12-18T12:05:35Z",
+  "status": "PASS",
+  "deliverables": {
+    "glb": {
+      "filename": "env_coloa_heightmap.glb",
+      "drive_id": "17IrGouC_aMS1Qw8OeGcRBsXla8NlotII",
+      "url": "https://drive.google.com/file/d/17IrGouC_aMS1Qw8OeGcRBsXla8NlotII/view?usp=drivesdk",
+      "size_bytes": 263752,
+      "size_kb": 257.57,
+      "delta_vs_v22_bytes": -37096,
+      "delta_vs_v22_percent": -12.33,
+      "sha256": "f6f9a7e5427a3a1dcd2bae35d6ad77d00d5a2977deb5d4f1b6490c9754d17f17"
+    },
+    "layout_json": {
+      "filename": "env_coloa_terrain_layout.json",
+      "schema_version": "23.0.0",
+      "drive_id": "1w5mD22kh5yJw_QCPZdm7klX1ZwdqC_QV",
+      "url": "https://drive.google.com/file/d/1w5mD22kh5yJw_QCPZdm7klX1ZwdqC_QV/view?usp=drivesdk",
+      "size_bytes": 140713,
+      "sha256": "97887421932f0e07d5b8a66377d2f153b35b424f0cec298ed6e9de9d42ef89b7"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG27_terrain_qa_v23.jpg",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "drive_id": "1rT1g5eanfWQkJlBUOCBhP4oYMApyJttK",
+      "url": "https://drive.google.com/file/d/1rT1g5eanfWQkJlBUOCBhP4oYMApyJttK/view?usp=drivesdk",
+      "size_bytes": 662950,
+      "sha256": "c3c21cb539c7267b44a914b6aa62ea9649dc2007486c1bcada7b4fc459bfbdd0"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG27_v23.lock.json",
+      "drive_id": "1F2lvmmAY7LDUh4xXX0VfLKiovKocB55N",
+      "url": "https://drive.google.com/file/d/1F2lvmmAY7LDUh4xXX0VfLKiovKocB55N/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_audit": {
+    "triangles_total": 1490,
+    "triangles_terrain": 1458,
+    "triangles_water": 32,
+    "triangle_budget_max": 1500,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "draw_call_budget_max": 3,
+    "bbox_min_m": [-120.0, 0.0, -120.0],
+    "bbox_max_m": [120.0, 7.121, 120.0],
+    "water_plane_y_glb_m": 0.6,
+    "water_plane_y_world_m": 0.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "nan_or_inf_count": 0,
+    "textures_count": 7,
+    "textures_format": "7/7 pure 24-bit Lossless PNG (<=512px)",
+    "texture_sizes_bytes": {
+      "terrain_basecolor": 47958,
+      "terrain_normal": 87009,
+      "terrain_orm": 25041,
+      "terrain_emissive": 5138,
+      "water_basecolor": 20729,
+      "water_normal": 16632,
+      "water_orm": 9650
+    },
+    "max_normal_dev": 0.003868,
+    "normal_dev_threshold": 0.004,
+    "normal_maps_quantized": false,
+    "night_siege_emissive_anchors": 108
+  },
+  "v23_upgrades": [
+    "Added 4 Inner-Moat Timber-Stone Drawbridge Bastion Heads at (0, 32), (0, -32), (32, 0), and (-32, 0) with bronze winch rings at the 4 cardinal inner-moat choke points",
+    "Added Twin Outer SE/SW River-Bend Signal-Fire Beacons at (96, 86) and (-96, 86) overlooking Hoang Giang river approaches",
+    "Expanded Night Siege Emissive network from 102 to 108 warm anchors (+4 Inner-Moat Drawbridge lanterns, +2 Outer SE/SW River-Bend Signal-Fire Beacons)",
+    "Added full global 5-filter PNG sweep (filters 0..4 + per-scanline adaptive + zlib DEFAULT/FILTERED/RLE) while keeping both normal maps 100% bit-exact unquantized, slashing GLB size by -37,096 B (-12.33%) to 263,752 B (257.57 KB)"
+  ]
+}

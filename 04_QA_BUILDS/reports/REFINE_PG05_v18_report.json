@@ -1,0 +1,86 @@
+{
+  "job_id": "REFINE_PG05_v18",
+  "task_code": "PG05",
+  "wave": "v18",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG18",
+  "worker_id": "pg18_a7e9",
+  "owner": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-18T13:03:40Z",
+  "status": "PASS",
+  "qa_score": 100,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "baseline_v17": {
+    "glb_file": "bld_palace_l1_l3_v17.glb",
+    "glb_id": "1GNpv4C18GBliANIgQ8lXvHkdIMXHWCCv",
+    "report_id": "1mobFaaVYwQHgGi11mbDq4MvUbsI0N0Kn",
+    "size_bytes": 405040,
+    "size_kb": 395.55,
+    "total_tris": 3092,
+    "smooth_ratio": 0.6668
+  },
+  "delta_vs_v17": {
+    "size_bytes": 69844,
+    "tris_delta": 174,
+    "smooth_ratio_delta": 0.1252,
+    "emissive_sources_delta": 2
+  },
+  "deliverables_v18": {
+    "glb_file": "bld_palace_l1_l3_v18.glb",
+    "glb_id": "1sv12rJVytPfDcJFlD04LL55B8V7LQiW4",
+    "glb_url": "https://drive.google.com/file/d/1sv12rJVytPfDcJFlD04LL55B8V7LQiW4/view?usp=drivesdk",
+    "size_bytes": 474884,
+    "size_kb": 463.75,
+    "sha256": "a900033c0533e3a651a9bd67c192f13f30ce3916971e395028285574445c8682",
+    "contact_sheet_file": "PG05_palace_qa_v18.jpg",
+    "contact_sheet_id": "1pQNIwrGa_jPhM_dMZDXn9GWGX47E0Poc",
+    "contact_sheet_url": "https://drive.google.com/file/d/1pQNIwrGa_jPhM_dMZDXn9GWGX47E0Poc/view?usp=drivesdk",
+    "contact_sheet_bytes": 493150,
+    "contact_sheet_sha256": "aac21c025c68fe55da84932c36369953b6676c954829d45b0c0092a8299070f0",
+    "contact_sheet_dimensions": [1600, 1080],
+    "luma_std": 0.2356,
+    "luma_dyn": 0.7816,
+    "lock_id": "1hAg6IQnI8Of3qgD49CtBvysEGMtU27OI"
+  },
+  "geometry_and_pbr_metrics": {
+    "hierarchy": "Palace_L1_L3_Root -> [Level_1, Level_2, Level_3, Palace_Emissive_FX]",
+    "total_tris": 3266,
+    "tri_budget": "400-3500",
+    "total_verts": 5954,
+    "materials_count": 1,
+    "material_name": "Mat_PalaceCoLoa_StylizedPBR_v18",
+    "total_draw_calls": 4,
+    "indices_type": "100% UINT16",
+    "double_sided": false,
+    "smooth_ratio": 0.792,
+    "crease_angle_deg": 38.0,
+    "max_tangent_ortho_err": 9.6858e-8,
+    "nan_inf_oob_count": 0,
+    "level_stats": {
+      "Level_1": {"tris": 524, "verts": 894, "min": [-3.32, 0.0, -2.35], "max": [3.3066, 5.68, 2.54]},
+      "Level_2": {"tris": 620, "verts": 1091, "min": [-3.97, 0.0, -2.85], "max": [3.97, 5.82, 3.37]},
+      "Level_3": {"tris": 1780, "verts": 3259, "min": [-5.0, 0.0, -3.4262], "max": [5.0, 8.34, 4.08]},
+      "Palace_Emissive_FX": {"tris": 342, "verts": 710, "min": [-4.16, 0.78, -3.1402], "max": [4.1199, 5.82, 4.0436]}
+    },
+    "textures": {
+      "format": "4/4 512x512 Pure Lossless PNG (0 JPEG)",
+      "albedo_bytes": 85741,
+      "normal_bytes": 51498,
+      "orm_bytes": 26274,
+      "emissive_bytes": 1231,
+      "normal_max_dev": 0.004924,
+      "normal_mean_z": 0.9955,
+      "orm_ao_mean": 0.9246,
+      "orm_rough_mean": 0.5092,
+      "orm_metal_max": 0.92
+    }
+  },
+  "upgrades_in_v18": [
+    "Boosted smooth crease ratio from 66.68% to 79.20% across 3,266/3,500 tris (4/4 DC, 100% UINT16, 4/4 512px Pure PNG PBR Atlas).",
+    "Level 1 (524 tris): Added carved timber gable cross-horns (sừng nóc nhà sàn) at both ridge ends and twin courtyard storage jars beside the porch.",
+    "Level 2 (620 tris): Added 2 ceremonial lacquered war banners flanking the entrance and carved stone stair cheek-walls.",
+    "Level 3 (1,780 tris): Added gilded Dong Son sun-bird imperial ridge crest crowning Tier 2, twin bronze guardian spear-stands flanking the royal portal, and carved timber eave brackets on veranda columns.",
+    "Palace_Emissive_FX (342 tris): Expanded from 16 to 18 warm 2250K light sources (+2 glowing imperial dais fire-bowls flanking the Dong Son Bronze Drum) using crisp 4-sided royal lanterns."
+  ]
+}

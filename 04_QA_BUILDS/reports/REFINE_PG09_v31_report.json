@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1",
+  "task_id": "REFINE_PG09_v31",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG14",
+  "worker_id": "pg14_9e38",
+  "asset_name": "Bến Thuyền Sông Hoàng Giang L1–L3 (Hoang Giang River Dock)",
+  "wave": "v31",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-19T12:32:30Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v31.0.0",
+    "script": "qa_buildings_env_audit_pack_v31.py",
+    "drive_file_id": "1vjNcPRb9p2v-foN-kBQ_ppjIdnlKD9J4",
+    "result": "104/104 PASS",
+    "breakdown": {
+      "glb_hard_gates": "56/56 PASS",
+      "json_hard_gates": "24/24 PASS",
+      "jpg_hard_gates": "24/24 PASS"
+    }
+  },
+  "superseded_baseline": {
+    "task_id": "REFINE_PG09_v30",
+    "glb_file": "bld_river_dock_l1_l3_v30.glb",
+    "glb_drive_id": "1wrmvmVdpxKSR6_zGSj0UeVM6tdzHd1G5",
+    "glb_size_bytes": 324824,
+    "glb_sha256": "15173b5733b90a0246ca651bb88eb7cde6e397d8d9cecacc251206b7537e1bf0",
+    "report_drive_id": "1M27CErO6laVS9EApPtI8JRUzkLzt76Gu"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v31.glb",
+      "drive_file_id": "1mvxj6BEW1RkROmud76fZcqF5e_4ywXqU",
+      "view_url": "https://drive.google.com/file/d/1mvxj6BEW1RkROmud76fZcqF5e_4ywXqU/view?usp=drivesdk",
+      "size_bytes": 324132,
+      "size_kb": 316.54,
+      "delta_bytes_vs_v30": -692,
+      "delta_percent_vs_v30": -0.21,
+      "sha256": "e6bc11b6674ab7b149732d2eecbec3ae3b791c6c0759325ed86fd3d64ea1aed8"
+    },
+    "contact_sheet_jpg": {
+      "filename": "PG09_river_dock_v31_qa.jpg",
+      "drive_file_id": "1GXRQXCo5TR7Fo_Rd6jiUKUONiYL_QAbB",
+      "view_url": "https://drive.google.com/file/d/1GXRQXCo5TR7Fo_Rd6jiUKUONiYL_QAbB/view?usp=drivesdk",
+      "size_bytes": 476571,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 4:4:4 RGB EXIF=1",
+      "sha256": "87752ed250173366e216828410164d257601a644e08eebfe6547b621f59dc45e",
+      "visual_qa_verified": true
+    }
+  },
+  "geometry_and_pbr": {
+    "triangles": 2272,
+    "vertices": 4441,
+    "draw_calls": 1,
+    "bin_bloat_bytes": 0,
+    "tiers": [
+      {"name": "Dock_TimberPier_L1", "triangles": 394, "vertices": 766, "ao_mean": 0.4921},
+      {"name": "Dock_TradeWharf_L2", "triangles": 746, "vertices": 1462, "ao_mean": 0.4964},
+      {"name": "Dock_RoyalNavalPort_L3", "triangles": 1132, "vertices": 2213, "ao_mean": 0.4778}
+    ],
+    "vertex_ao": {
+      "method": "256-Ray Fibonacci Moller-Trumbore Ray-Traced COLOR_0",
+      "total_rays": 1136896,
+      "overall_mean": 0.4883
+    },
+    "tbn_float64_3pass": {
+      "max_ortho_err": 1.13e-08,
+      "max_tangent_len_err": 3.01e-08
+    },
+    "normal_map_max_dev": 0.000015,
+    "normal_map_neg_z_percent": 0.0,
+    "orm_roughness_mean": 0.5984
+  },
+  "texture_optimization_bit_exact_0px_diff": {
+    "albedo": {"v30_bytes": 27458, "v31_bytes": 26736, "delta_bytes": -722, "codec": "PLTE8(50c)/fiedler_2opt/adaptive_minsum/zopfli60"},
+    "normal": {"v30_bytes": 17388, "v31_bytes": 17388, "delta_bytes": 0, "codec": "original"},
+    "orm": {"v30_bytes": 28286, "v31_bytes": 28269, "delta_bytes": -17, "codec": "PLTE8(33c)/spectral_fiedler/f0/zopfli60"},
+    "emissive": {"v30_bytes": 1075, "v31_bytes": 1075, "delta_bytes": 0, "codec": "original PLTE4 7c"}
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV31UBO",
+    "layout": "std140",
+    "size_bytes": 1824,
+    "vec4_count": 114,
+    "uniform_count": 116,
+    "presets_drive_id": "1X1NezRL5uQHbgUGqqP_qTlpZGCxYvQ0a",
+    "v31_slots": {
+      "slot_110_offset_1760": "uCoLoaLateriteMoatCausticBounce",
+      "slot_111_offset_1776": "uDongSonLacquerGoldLeafSpec",
+      "slot_112_offset_1792": "uHoangGiangMorningMistScattering",
+      "slot_113_offset_1808": "uAuLacSiegeArrowFireTrailRim"
+    }
+  },
+  "lock_file_id": "1wV7cOJZ6pfgrW4Mda3VrGRR3Hmt3Og6A"
+}

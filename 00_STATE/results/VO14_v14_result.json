@@ -1,0 +1,92 @@
+{
+  "schema_version": "14.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "phase_14_nextgen_ready_v14",
+  "release_tier": "nextgen-ready-v14",
+  "release_candidate": "rc-steam-1.4-v14",
+  "nextgen_ready_v14": true,
+  "nextgen_api_version": "1.4.0",
+  "community_mod_api": "1.4.0",
+  "expansion_dlc_v13_ready": true,
+  "dlc_api_version": "1.3.0",
+  "definitive_edition_v12_ready": true,
+  "esports_observer_ready": true,
+  "nextgen_rt_probe_sync": true,
+  "nextgen_cloth_sim_deterministic": true,
+  "target_platforms": [
+    "SteamDeck_OLED_60FPS",
+    "SteamDeck_OLED_90Hz",
+    "SteamDeck_OLED_120Hz",
+    "Desktop_4K_Ready",
+    "Ultrawide_21_9_HDR"
+  ],
+  "task_id": "VO14",
+  "refine_task_id": "REFINE_VO14_v14",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo14loop_v14_8c3a",
+  "schedule_name": "AULAC_VO14",
+  "lock_file_id": "1mLEbJuLCbLwKv32OCO_WXfzKXyfmAiy4",
+  "previous_result_id": "1w319pi-tAgKqfvm9zhQZvSjQfZE3oeyV",
+  "proposed_status": "ready_for_qa",
+  "submitted_at_utc": "2026-12-18T04:32:20Z",
+  "title": "Mô hình 3D Lính khiên nặng quân Tần (enemy_qin_shieldbearer.glb) — Pha 14 NextGen Ready v14.0.0",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_shieldbearer.glb",
+      "file_id": "18HN_XY77eDb-grj4PZpRSKJhCDzvwkvy",
+      "view_url": "https://drive.google.com/file/d/18HN_XY77eDb-grj4PZpRSKJhCDzvwkvy/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "bytes": 397352,
+      "size_kb": 388.04,
+      "sha256": "5e579a67c9d7293ad92fc29051156b250b6a2c1cfa40d76d3a0d0aae8dd551e7"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO14_qin_shield_qa_v14.jpg",
+      "file_id": "1Lw48qS1ZbBdP27ZBZg2jDMgovnnvkdGH",
+      "view_url": "https://drive.google.com/file/d/1Lw48qS1ZbBdP27ZBZg2jDMgovnnvkdGH/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "bytes": 592820,
+      "size_kb": 578.93,
+      "dimensions": "1600x1200",
+      "format": "JPEG_Q95",
+      "sha256": "8b15ec79166db4a1096909820be0741372e8274be3387c9f8b75cd7f42004d88"
+    }
+  ],
+  "metrics": {
+    "triangles": 1200,
+    "triangle_budget": "<= 1200",
+    "vertices_indexed": 2155,
+    "weld_ratio_pct": 59.9,
+    "draw_calls": 3,
+    "draw_call_budget": "<= 3",
+    "embedded_pbr_maps": 10,
+    "pbr_resolution": "4x512px + 6x256px",
+    "crease_angle_deg": 36.0,
+    "max_normal_unit_error": 3.8e-08,
+    "max_tangent_dot_normal": 4e-08,
+    "bounds_min": [-0.4717, 0.0, -0.6629],
+    "bounds_max": [0.4717, 2.0252, 0.6629],
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_count": 0,
+    "scene_nodes_total": 28,
+    "socket_anchors_total": 24,
+    "new_v14_sockets": [
+      "Socket_NextGen_RT_Probe",
+      "Socket_NextGen_Cloth_SimRoot"
+    ]
+  },
+  "qa_verification": {
+    "auditor": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "auditor_version": "13.0.0",
+    "auditor_file_id": "1zMCFbxRNkwY4p1xUr0tmg61Ftlj_H60n",
+    "flags": "--tasks VO14 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --strict-v12 --strict-v13 --require-all --no-write",
+    "exit_code": 0,
+    "passed": 2,
+    "warn": 0,
+    "fail": 0,
+    "missing": 0,
+    "summary": "[VO30 QA] Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1 | v7: 1/1 | v8: 1/1 | v9: 1/1 | v10: 1/1 | v11: 1/1 | v12: 1/1 | v13: 1/1",
+    "visual_qa_inspected": true
+  },
+  "summary_vi": "Nâng cấp VO14 enemy_qin_shieldbearer.glb lên Pha 14 NextGen Ready v14.0.0 (rc-steam-1.4-v14): giữ nguyên 1.200/1.200 tris (3 draw calls, 2.155 đỉnh hàn, 10 bản đồ PBR 4×512px + 6×256px, pivot đáy 0.0, 0 NaN/Inf), mở rộng hệ điểm neo lên 24 Socket_* / 28 nodes (bổ sung Socket_NextGen_RT_Probe và Socket_NextGen_Cloth_SimRoot), nhúng metadata 3 tầng tương thích ngược v2..v13 và NextGen API 1.4.0, đạt PASS 2/2 (0 WARN / 0 FAIL) trên VO30 v13.0.0 --strict-v13."
+}

@@ -1,0 +1,80 @@
+{
+  "version": "60.0.0",
+  "job_id": "REFINE_PG30_v60",
+  "task_id": "PG30",
+  "milestone": "DIAMOND_MILESTONE_v60",
+  "worker_id": "pg30_cef6",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "audit_pack_version": "60.0.0",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "ubo_contract": {
+    "name": "AuLacLightingV53UBO",
+    "std140_bytes": 3232,
+    "vec4_slots": 202,
+    "uniform_count": 204,
+    "new_slots": "198-201"
+  },
+  "resolver_range": "v300 -> v1",
+  "triad_hard_gates": {
+    "total": 220,
+    "passed": 220,
+    "glb_gates": "114/114",
+    "json_gates": "53/53",
+    "jpg_gates": "53/53",
+    "new_v60_gates": [
+      "G113_GLB_SCENE_ROOT_NODES_UNIQUE_VALID_AND_NO_CYCLES_GUARD",
+      "G114_GLB_ASSET_VERSION_2_0_AND_NO_DUPLICATE_MATERIAL_NAMES_GUARD",
+      "J53_JSON_NO_WHITESPACE_ONLY_KEYS_AND_BOUNDED_STRING_LENGTH_GUARD",
+      "I53_JPEG_VALID_DQT_NONZERO_QUANT_VALUES_AND_VALID_DRI_GUARD"
+    ]
+  },
+  "self_tests": {
+    "total": 216,
+    "passed": 216,
+    "all_pass": true,
+    "new_v60_tests": [
+      "T213_GLB_G113_CYCLIC_NODE_HIERARCHY_REJECTED",
+      "T214_GLB_G114_DUPLICATE_MATERIAL_NAME_REJECTED",
+      "T215_JSON_J53_WHITESPACE_ONLY_KEY_REJECTED",
+      "T216_JPG_I53_ZERO_DQT_QUANTIZATION_VALUE_REJECTED"
+    ]
+  },
+  "live_wave_v53_benchmarks": {
+    "glb_target": "bld_crossbow_tower_l1_l3_v53.glb",
+    "glb_bytes": 537836,
+    "glb_triangles": 3376,
+    "glb_draw_calls": 1,
+    "glb_gates_passed": 114,
+    "glb_gates_total": 114,
+    "json_target": "aulac_lore_balance_v53.json",
+    "json_bytes": 388808,
+    "json_top_level_keys": 330,
+    "json_depth": 8,
+    "json_gates_passed": 53,
+    "json_gates_total": 53,
+    "jpg_target": "PG30_audit_v60_qa.jpg",
+    "jpg_bytes": 1069891,
+    "jpg_resolution": "1600x1200",
+    "jpg_laplacian_sharpness": 13124.79,
+    "jpg_luma_entropy_bits": 4.753,
+    "jpg_gates_passed": 53,
+    "jpg_gates_total": 53
+  },
+  "deliverables": {
+    "script": {
+      "filename": "qa_buildings_env_audit_pack_v60.py",
+      "bytes": 442462,
+      "lines": 9302,
+      "sha256": "50dbcf00b66b17c52a9c0837d543f7dfe8be9653bb13db15a425735c63da262a"
+    },
+    "contact_sheet": {
+      "filename": "PG30_audit_v60_qa.jpg",
+      "bytes": 1069891,
+      "sha256": "fa59243ef6d31c88edd45bf9d1051802d32f3d21bbf148c3a2b314c4ec1dd5cb"
+    }
+  },
+  "started_at_utc": "2026-12-21T06:08:00Z",
+  "completed_at_utc": "2026-12-21T06:10:09Z"
+}

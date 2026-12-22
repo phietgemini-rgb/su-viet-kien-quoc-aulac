@@ -1,0 +1,75 @@
+{
+  "task_id": "REFINE_PG07_v40",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "milestone": "v40.0",
+  "worker_id": "pg07_a40f",
+  "slot": "AULAC_PG07",
+  "timestamp_utc": "2026-12-19T04:44:10Z",
+  "status": "PASSED",
+  "hard_gates_passed": "40/40",
+  "baseline": {
+    "version": "v39.0",
+    "glb_title": "bld_rice_farm_l1_l3_v39.glb",
+    "glb_file_id": "1PSQH5reQ6pTYf1w5yzG0VLB4BkhGJT1V",
+    "glb_size_bytes": 992488,
+    "glb_sha256": "c58f652a35482d2ed957a6f56fcaac48120e83526c2fdac19c3a3cb631329ce3"
+  },
+  "deliverables": {
+    "glb": {
+      "title": "bld_rice_farm_l1_l3_v40.glb",
+      "file_id": "1hJVnP8isjQTTfA2gJEhtOBHtn5dyH5ov",
+      "view_url": "https://drive.google.com/file/d/1hJVnP8isjQTTfA2gJEhtOBHtn5dyH5ov/view?usp=drivesdk",
+      "size_bytes": 819080,
+      "size_kb": 799.88,
+      "size_mb": 0.7811,
+      "delta_vs_v39_bytes": -173408,
+      "delta_vs_v39_pct": -17.47,
+      "sha256": "391ece82c5a56572a5d4d7193c73032e5f3d5a3196a3ab3ecb7f4fb3a4ed91fe"
+    },
+    "contact_sheet": {
+      "title": "PG07_farm_v40_qa.jpg",
+      "file_id": "1LsTuUIW3Wyfsn4-PTngnipDIr8umXRnK",
+      "view_url": "https://drive.google.com/file/d/1LsTuUIW3Wyfsn4-PTngnipDIr8umXRnK/view?usp=drivesdk",
+      "size_bytes": 394964,
+      "sha256": "c5bf3cd57f947733e07e09d9de170e24d0155aec208020019c019654a111407f"
+    }
+  },
+  "milestone_v40_upgrades": {
+    "summary": "Absolute 8-Bit RGB Pythagorean Unit-Sphere Normal Ceiling (s^2=65027 -> max_dev=0.000015 & rms_dev=0.000015 on 4/4 PLTE8 Normal Maps) + Palette Deduplication Shattering <800 KB (799.88 KB, -173,408 B / -17.47% vs v39) + AuLacLightingV26UBO (Slots 90-93) Engine Certification",
+    "normal_max_dev": 0.000015,
+    "normal_rms_dev": 0.000015,
+    "normal_map_min_z_byte": 196,
+    "pythagorean_lattice_points_z_ge_190": 444,
+    "per_map_breakdown": [
+      {"name": "img_bund_nrm", "v39_bytes": 115555, "v40_bytes": 40105, "saved_bytes": 75450, "unique_colors": 43, "mode": "dedup_coh_plte8_0_def", "max_dev": 0.000015, "rms_dev": 0.000015},
+      {"name": "img_rice_nrm", "v39_bytes": 139321, "v40_bytes": 101547, "saved_bytes": 37774, "unique_colors": 56, "mode": "dedup_lex_plte8_adaptive_rle", "max_dev": 0.000015, "rms_dev": 0.000015},
+      {"name": "img_wood_nrm", "v39_bytes": 95560, "v40_bytes": 77825, "saved_bytes": 17735, "unique_colors": 81, "mode": "dedup_coh_plte8_0_def", "max_dev": 0.000015, "rms_dev": 0.000015},
+      {"name": "img_bronze_nrm", "v39_bytes": 62038, "v40_bytes": 19285, "saved_bytes": 42753, "unique_colors": 26, "mode": "dedup_coh_plte8_0_def", "max_dev": 0.000015, "rms_dev": 0.000015}
+    ],
+    "lighting_ubo_sync": "AuLacLightingV26UBO_1504B_Slots_90_93",
+    "non_normal_9_textures_pixel_diffs_vs_v39": 0
+  },
+  "preserved_geometry_and_pbr_metrics": {
+    "total_tris": 3500,
+    "total_verts": 6910,
+    "draw_calls_per_level": 4,
+    "vbo_stride_bytes": 48,
+    "zero_extensions_core_gltf2": true,
+    "uv_uint16_norm_max_texel_err_512px": 0.00391,
+    "plte8_normal_maps": 4,
+    "plte8_orm_maps": 4,
+    "dielectric_orm_max_metallic_byte": 0,
+    "color0_vertex_ao": {"rays_per_vert": 128, "total_rays": 884480, "min": 0.5804, "mean": 0.7276, "max": 1.0},
+    "acmr_fifo32": 1.9737,
+    "atvr_fifo32": 1.0,
+    "pivot_min_y": 0.0,
+    "max_pivot_xz_err_m": 0.0,
+    "nan_inf_count": 0
+  },
+  "visual_qa": {
+    "inspected": true,
+    "verdict": "PASS",
+    "notes": "Milestone v40.0 6/6 multi-angle views + Ironwood 0.000015 Normal & PLTE8 ORM strips + 40/40 Hard Gates telemetry panel verified crisp."
+  }
+}

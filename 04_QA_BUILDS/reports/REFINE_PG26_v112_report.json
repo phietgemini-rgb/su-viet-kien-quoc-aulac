@@ -1,0 +1,73 @@
+{
+  "run_id": "REFINE_PG26_v112",
+  "schedule": "AULAC PG16",
+  "asset_id": "env_banner_flags_aulac",
+  "worker": "pg16_1d7c",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "PASS_SUB_7.46E12_DETDEV_AND_SUB_7.54E12_ORTHO",
+  "triggered_at_utc": "2026-12-22T06:58:59Z",
+  "completed_at_utc": "2026-12-22T07:01:14Z",
+  "baseline": {
+    "run_id": "REFINE_PG26_v106",
+    "glb_file": "env_banner_flags_aulac_v106.glb",
+    "glb_id": "1mYvvooIH9-ttaQCnpPXfovJz-JuA1JO-",
+    "sha256": "7b1b078df5fd46f65a5e9653df342f095a57a40b541e4511feacf255202e5d77",
+    "size_bytes": 176052
+  },
+  "output": {
+    "glb_file": "env_banner_flags_aulac_v112.glb",
+    "glb_id": "1Y4-At6qoMDVuT4S6R49lOuLtiUOh4k4G",
+    "glb_url": "https://drive.google.com/file/d/1Y4-At6qoMDVuT4S6R49lOuLtiUOh4k4G/view?usp=drivesdk",
+    "size_bytes": 176052,
+    "delta_bytes": 0,
+    "delta_pct": 0.0,
+    "sha256": "efc528481c6cea1b7b944f78cf417147afda3ea59978a880c4ab388f77b58f6b",
+    "qa_contact_sheet": "PG26_flags_v112_qa.jpg",
+    "qa_contact_sheet_id": "15comYhSaRhif9wD8WE6HaUnwfONm9bOx",
+    "qa_contact_sheet_url": "https://drive.google.com/file/d/15comYhSaRhif9wD8WE6HaUnwfONm9bOx/view?usp=drivesdk",
+    "qa_size_bytes": 686499,
+    "lock_id": "1ismKuyHWO6Tl9GvQvLX393StA1bbHTNJ"
+  },
+  "tbn_metrics": {
+    "all_692_max_n_err": 8.493095e-12,
+    "w_plus1_407_max_n_err": 7.956746e-12,
+    "w_plus1_407_max_t_err": 7.677081e-12,
+    "w_plus1_407_max_ortho_err": 7.531753e-12,
+    "w_plus1_407_max_ortho_delta_pct": -0.37,
+    "w_plus1_407_max_det_dev": 7.452816e-12,
+    "w_plus1_407_max_det_delta_pct": -4.99,
+    "targets_total": 8,
+    "targets_solved": 4,
+    "regressions": 0,
+    "nan_inf_count": 0,
+    "solved_vertices": [
+      {"mesh": 2, "vertex": 191, "old_max": 7.8446e-12, "new_max": 5.3193e-12},
+      {"mesh": 1, "vertex": 224, "old_max": 7.5598e-12, "new_max": 6.2921e-12},
+      {"mesh": 1, "vertex": 216, "old_max": 7.5598e-12, "new_max": 6.2921e-12},
+      {"mesh": 2, "vertex": 124, "old_max": 7.5113e-12, "new_max": 2.3106e-12}
+    ],
+    "solver_notes": "VM shell daemon restored cleanly! Exact Consecutive-ULP Float32 Normal Lattice (±1200 ULPs) + 65,536-pt Unit-Circle Orthogonal Tangent Scan solved 4/8 w=+1 targets >= 7.49e-12 in 80.44s with 0 regressions. Achieved FIRST-EVER SUB-7.46e-12 DETDEV (7.4528e-12, -4.99%) and SUB-7.54e-12 ORTHO (7.5318e-12, -0.37%). Remaining >= 7.50e-12: m=1 v=189,184,173 and m=2 v=78."
+  },
+  "invariants": {
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 48,
+    "nodes": 4,
+    "meshes": 3,
+    "draw_calls": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44],
+    "textures_512px_lossless_byte_identical": {
+      "albedo_bytes": 32378,
+      "normal_bytes": 72796,
+      "orm_bytes": 24402,
+      "emissive_bytes": 5554
+    }
+  }
+}

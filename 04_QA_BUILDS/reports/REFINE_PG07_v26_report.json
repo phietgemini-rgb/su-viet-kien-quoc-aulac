@@ -1,0 +1,73 @@
+{
+  "task_id": "REFINE_PG07_v26",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "version": "26.0",
+  "worker_id": "pg07_f26e",
+  "schedule_slot": "AULAC_PG07",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-18T14:51:05Z",
+  "status": "PASSED_26_OF_26_HARD_GATES",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb_file": {
+      "name": "bld_rice_farm_l1_l3_v26.glb",
+      "drive_id": "1D5jtiQbKP797CXhTnRlXSnHWXBl-GL7f",
+      "view_url": "https://drive.google.com/file/d/1D5jtiQbKP797CXhTnRlXSnHWXBl-GL7f/view?usp=drivesdk",
+      "size_bytes": 1571612,
+      "size_mb": 1.4988,
+      "sha256": "dd8ee4e1d4571e26469473e79a2f5a68bf6fd0e5025a8444ab73ebb04015d304"
+    },
+    "qa_contact_sheet": {
+      "name": "PG07_farm_v26_qa.jpg",
+      "drive_id": "1jMVVW2hpdp8-tP5FZdRkYDb0xlVOr8Ht",
+      "view_url": "https://drive.google.com/file/d/1jMVVW2hpdp8-tP5FZdRkYDb0xlVOr8Ht/view?usp=drivesdk",
+      "size_bytes": 506768,
+      "sha256": "b88d43df15fd632a3a72234524c5b10c3b5b66b0faeda253d3476fc406c15958"
+    },
+    "lock_file_id": "1SkJO06USTHuUqFxmyyumqFRSvKSGQL7r"
+  },
+  "upgrades_v26": [
+    "Hiệu chuẩn PBR ORM điện môi 3 kênh độc lập: làm sạch 626.058 pixel nhiễu kênh Metallic (B) trên 3 vật liệu phi kim và nhiễu nền đồng thau, đưa giá trị Metallic trung bình sau giải mã JPEG 4:4:4 về 0,55–0,71/255 (~0,002–0,003)",
+    "Chuẩn hóa 257.883 pixel kênh Roughness (G) vào dải Stylized PBR ([64..245] cho phi kim, [56..245] cho đồng thau) và bảo đảm AO (R) không bệt đen (min byte 129)",
+    "Nâng chất lượng Albedo lên lại Q89 (từ Q88 ở v25) song song ORM 4:4:4 Q85 mà vẫn giữ tổng dung lượng GLB dưới trần 1,50 MB (1.571.612 B)",
+    "Bổ sung cổng cứng G26 (kiểm định sạch phi kim ORM sau nén roundtrip), đạt 26/26 cổng cứng PASS"
+  ],
+  "metrics": {
+    "hard_gates_passed": "26/26",
+    "total_tris": 3500,
+    "total_verts": 6910,
+    "interleaved_vertex_stride_bytes": 48,
+    "vertex_buffer_views": 1,
+    "index_buffer_views": 1,
+    "total_buffer_views": 15,
+    "accessors_with_exact_bounds": 60,
+    "total_accessors": 60,
+    "acmr_fifo32": 1.9743,
+    "atvr_fifo32": 1.0,
+    "degenerate_tris": 0,
+    "flipped_winding_tris": 0,
+    "min_tri_area_m2": 0.000173,
+    "uv_bounds": [[0.02, 0.02], [0.98, 0.98]],
+    "max_vert_normal_dev": 0.0,
+    "max_tangent_ortho_err": 1e-7,
+    "explicit_vec4_tangents_primitives": 12,
+    "materials": 4,
+    "embedded_textures": 13,
+    "normal_maps_lossless_png": 4,
+    "normal_max_dev": 0.00609,
+    "normal_map_min_z_byte": 137,
+    "orm_chroma_subsampling": "4:4:4",
+    "albedo_jpeg_q": 89,
+    "orm_jpeg_q": 85,
+    "emissive_jpeg_q": 92,
+    "orm_roughness_pixels_calibrated": 257883,
+    "orm_metallic_bleed_cleaned": 626058,
+    "dielectric_metallic_roundtrip_means": [0.6351, 0.5516, 0.7083],
+    "orm_ao_roundtrip_min_byte": 129,
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "neg_zeros_remaining": 0
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "report_id": "REFINE_PG04_v13_report",
+  "refine_id": "REFINE_PG04_v13",
+  "job_id": "REFINE_PG04_v13",
+  "task_id": "PG04",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg05_3a9e",
+  "owner_account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG05",
+  "status": "PASS",
+  "qa_score": 100,
+  "started_utc": "2026-12-18T04:46:25Z",
+  "completed_utc": "2026-12-18T04:50:30Z",
+  "wave_milestone": "Advances Wave v13 (PG04 Audio & Soundscape Architecture v13.0.0 synced with PG28 v13 672B UBO, PG20 v13 Armory & PG30 v13 32 Hard Gates)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism + PG28 v13 672B AuLacLightingV13UBO + PG20 v13 Armory + PG30 v13 J1..J6 & I1..I6)",
+  "baseline_v12_ref": {
+    "spec_file_id": "1801yiXkQNqJO6r0E6dtdWjahnipaaMBJ",
+    "report_file_id": "1m5C4wU0hv5SpKxslyupdLFyfLdPWYjAt"
+  },
+  "lock_file_id": "13_QLE_aVkwNwKLqUgbDU25yIveOeueI2",
+  "deliverables": {
+    "spec_json": {
+      "title": "audio_sfx_spec_v13.json",
+      "folder_path": "01_DATA_REFS/specs/audio_sfx_spec_v13.json",
+      "drive_file_id": "1OPvkq-m-FlTezcsX9LI4gdA1kd7J7cXE",
+      "view_url": "https://drive.google.com/file/d/1OPvkq-m-FlTezcsX9LI4gdA1kd7J7cXE/view?usp=drivesdk",
+      "size_bytes": 101172,
+      "sha256": "7085e115661cd2236bb16fd0b4456abebab4ac3fa1721e9eed637378c95664eb",
+      "schema_version": "13.0.0"
+    },
+    "qa_contact_sheet": {
+      "title": "PG04_audio_v13_qa.jpg",
+      "folder_path": "04_QA_BUILDS/contact_sheets/PG04_audio_v13_qa.jpg",
+      "drive_file_id": "1TnFRmFD_i3figP7bH9WLsv-ZGKDUEpcT",
+      "view_url": "https://drive.google.com/file/d/1TnFRmFD_i3figP7bH9WLsv-ZGKDUEpcT/view?usp=drivesdk",
+      "format": "JPEG Q95",
+      "dimensions": [1600, 1080],
+      "aspect_ratio": 1.481,
+      "luma_dynamic_range_p99_p01": 0.7417,
+      "size_bytes": 502307,
+      "sha256": "4b7980ca6716d96f02b7566adf1360cd60034bfac10711e0870d287444567b3b"
+    }
+  },
+  "qa_metrics": {
+    "zero_external_mp3_dependencies": true,
+    "sample_rate_hz": 48000,
+    "max_concurrent_voices": 24,
+    "dsp_cpu_budget_pct": 3.5,
+    "gc_alloc_bytes_per_quantum": 0,
+    "target_integrated_lufs": -16.0,
+    "measured_master_lufs": -16.4,
+    "peak_ceiling_dbtp": -1.0,
+    "measured_peak_dbtp": -6.97,
+    "pentatonic_scales_count": 11,
+    "motifs_count": 20,
+    "dynamic_music_states_count": 12,
+    "sfx_and_instrument_presets_count": 42,
+    "pbr_material_impact_profiles_count": 22,
+    "vo26_runtime_hooks_count": 40,
+    "v12_keys_preserved": 40,
+    "v13_total_top_keys": 44,
+    "json_max_nesting_depth": 6,
+    "ascii_control_char_count": 0,
+    "hard_gates_passed": "18/18 (A1..A18) + PG30 v13 J1..J6 (6/6) + I1..I6 (6/6) = 30/30 PASS",
+    "duplicate_key_count": 0,
+    "utf8_clean_verified": true,
+    "nan_inf_count": 0,
+    "placeholder_count": 0,
+    "visual_qa_inspected": true
+  },
+  "v13_upgrades_summary": [
+    "Bảo toàn 100% 40/40 khóa cấp cao v1..v12 và mở rộng lên 44 khóa (Schema 13.0.0, 101.172 B, độ sâu lồng tối đa 6 <= 24, 0 ký tự điều khiển ASCII, 0 khóa trùng lặp).",
+    "Mở rộng 11 thang âm Ngũ cung (+co_loa_suong_som_tam_thanh), 20 motif (+spiral_rampart_mist_dawn_call, +dong_son_bronze_anvil_harmonics) và 12 trạng thái nhạc động (+SPIRAL_CITADEL_DAWN_MIST).",
+    "Bổ sung 4 preset SFX Web Audio 48 kHz thuần thủ tục (38 -> 42): gió sương 3 vòng thành Cổ Loa & sáo trúc xa, chuông đồng thau Đông Sơn gỉ xanh verdigris GGX 0.48, gợn nước ruộng lúa phù sa Fresnel F0=0.02 đồng bộ PG28 v13 (672 B UBO) và khóa lẫy nỏ liên châu/tôi kim loại đồng bộ PG20 v13.",
+    "Mở rộng 22 vật liệu PBR và 40 VO26 runtime hooks; tổng hợp thực tế 48 kHz đạt -16,40 LUFS / -6,97 dBTP, siết ngân sách CPU <= 3,5% tại 24 voices (0 B GC), vượt trọn 30/30 Hard Gates (18/18 A1..A18 + 6/6 J1..J6 + 6/6 I1..I6)."
+  ]
+}

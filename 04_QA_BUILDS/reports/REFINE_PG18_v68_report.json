@@ -1,0 +1,114 @@
+{
+  "schema_version": "2.0.0",
+  "task_id": "REFINE_PG18_v68",
+  "wave": "v68",
+  "pool": "WAVE_v68_HOME_FLAGSHIP",
+  "schedule_slot": "AULAC_PG18",
+  "worker_id": "pg18_9e2d",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-22T14:20:00Z",
+  "asset": {
+    "id": "PG18",
+    "name": "Cau Go & Cau Da Noi 3 Vong Thanh Co Loa L1-L3",
+    "source_file": "bld_bridge_wooden_stone_v67.glb",
+    "output_file": "bld_bridge_wooden_stone_v68.glb",
+    "drive_file_id": "PENDING_UPLOAD",
+    "size_bytes": 440452,
+    "size_delta_bytes": 0,
+    "bin_delta_bytes": 0,
+    "sha256": "ba121d445eb12d690634425aacdcec99bbffc74f786db808d4d2c27f9994dee5",
+    "triangles": 3372,
+    "vertices": 6714,
+    "tiers": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "index_type": "UINT16",
+    "textures": "4 PLTE8 PNG lossless"
+  },
+  "tbn_strict_pareto_optimization": {
+    "solver": "C++17 OpenMP 3-Pass High-Density Bottleneck-Breaker SO(3) Tangent-Disk (91..171) + Orthogonal Circle (8,001..24,001-pt) + 3x3x3 +-1 ULP Strict 4/4 Pareto Sniper",
+    "milestone": "HISTORIC FULL GLOBAL QUAD-SUB-3.7e-11 (4/4 CLEAN SWEEP)",
+    "zero_regression": true,
+    "groups_improved": 185,
+    "groups_total": 537,
+    "verts_improved": 382,
+    "verts_total": 6714,
+    "max_angular_deviation_rad": 0.003547792,
+    "elapsed_sec": 5.13,
+    "before_v67": {
+      "N": 3.357114586322041e-11,
+      "T": 4.504252526515984e-11,
+      "NT": 4.8053117041035875e-11,
+      "det": 4.5582093655127665e-11
+    },
+    "after_v68": {
+      "N": 2.5732971309366803e-11,
+      "T": 2.7107871503062597e-11,
+      "NT": 3.622624422661147e-11,
+      "det": 3.126299219502471e-11
+    },
+    "delta_percent": {
+      "N": -23.35,
+      "T": -39.82,
+      "NT": -24.61,
+      "det": -31.41
+    },
+    "per_tier_v68": {
+      "Bridge_Timber_L1": {
+        "N": 2.5732971309366803e-11,
+        "T": 2.58828514176912e-11,
+        "NT": 3.622624422661147e-11,
+        "det": 3.126299219502471e-11
+      },
+      "Bridge_StoneArch_L2": {
+        "N": 1.3246514996012593e-11,
+        "T": 1.1968870339273963e-11,
+        "NT": 1.9784562876878908e-11,
+        "det": 1.690891870964606e-11
+      },
+      "Bridge_RoyalPavilion_L3": {
+        "N": 2.202349413948923e-11,
+        "T": 2.7107871503062597e-11,
+        "NT": 2.690803135863007e-11,
+        "det": 2.6455948543002705e-11
+      }
+    }
+  },
+  "ubo_sync": {
+    "ubo_struct": "AuLacLightingV68UBO",
+    "std140_bytes": 4192,
+    "vec4_count": 262,
+    "uniforms_count": 264,
+    "slots": "S258-S261",
+    "rts_rim_contrast_range": [
+      8.1,
+      9.58
+    ],
+    "max_aces_peak_luma": 0.902,
+    "max_lfo_hz": 0.41,
+    "lfo_margin_pct": 67.97
+  },
+  "qa_contact_sheet": {
+    "file_name": "PG18_bridge_wooden_stone_v68_qa.jpg",
+    "drive_file_id": "PENDING_UPLOAD",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+    "size_bytes": 394221,
+    "sha256": "22446eae612f365eef82d6d527fa04233623db38e28d909debf264af376de05e",
+    "laplacian_sharpness": 1447.99,
+    "visual_inspection": "PASS (0 text overlap, 0 clipping)"
+  },
+  "certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v85.py",
+    "audit_pack_version": "85.0.0",
+    "milestone": "320 TRIAD MILESTONE (320/320 Triad Hard Gates & 316/316 Self-Tests)",
+    "glb_gates": "164/164",
+    "jpg_gates": "78/78",
+    "json_gates": "78/78",
+    "triad_total": "320/320 PASS",
+    "self_tests": "316/316 PASS"
+  },
+  "updated_at_utc": "2026-12-22T14:20:30Z"
+}

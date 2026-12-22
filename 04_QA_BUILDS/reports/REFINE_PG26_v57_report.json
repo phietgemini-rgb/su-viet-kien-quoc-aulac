@@ -1,0 +1,86 @@
+{
+  "task_id": "REFINE_PG26_v57",
+  "worker_id": "pg16_7b3f",
+  "schedule": "AULAC PG16",
+  "asset_id": "env_banner_flags_aulac",
+  "version": "v57",
+  "optimization_mode": "COUPLED_TBN_FLOAT32_POLISH_SHARED_48B_UINT8_IBO",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "timestamp_utc": "2026-12-19T22:38:51Z",
+  "source": {
+    "file": "env_banner_flags_aulac_v56.glb",
+    "file_id": "1_S3rV4f6NnEqROyQOQdQ5b3BQ3U2d86w",
+    "size_bytes": 176052,
+    "sha256": "1d1c95ed90f524707f9a64cc8519471ac495f62131db73cb3955297060ac1c4a"
+  },
+  "output": {
+    "file": "env_banner_flags_aulac_v57.glb",
+    "file_id": "1S91QSQxvm4rO5g6VS18Jmg35MsLJfKg1",
+    "size_bytes": 176052,
+    "sha256": "17d33b779ea50157d4b74a1110f1a29c199e17a4444caf9a180f344ca904945e",
+    "delta_bytes": 0,
+    "delta_pct": 0.0,
+    "bufferViews": 6,
+    "vbo_stride_bytes": 48,
+    "json_bytes": 3364,
+    "bin_bytes": 172660
+  },
+  "tbn_precision": {
+    "method": "Float64 Gram-Schmidt + Coupled Joint +/-1 ULP Float32 search (692 vertices)",
+    "before": {
+      "max_n_err": 1.1981133207772388e-07,
+      "max_t_err": 3.8268690549791984e-08,
+      "max_ortho_err": 3.498223838382941e-08
+    },
+    "after": {
+      "max_n_err": 3.217537558608541e-08,
+      "max_t_err": 3.766257239412596e-08,
+      "max_ortho_err": 2.9231279841113178e-08
+    },
+    "improvement_pct": {
+      "max_n_err": -73.1,
+      "max_t_err": -1.6,
+      "max_ortho_err": -16.4
+    }
+  },
+  "qa_contact_sheet": {
+    "file": "PG26_flags_v57_qa.jpg",
+    "file_id": "1X2ym2FAxBQZTmyUush3KG4yrD71FAY10",
+    "size_bytes": 440848,
+    "resolution": "1600x1040",
+    "format": "JPEG Q95"
+  },
+  "lock_file": {
+    "file": "REFINE_PG26_v57.lock.json",
+    "file_id": "10-hof9Z6hysEiB_tpE3psqTbpgL6pATT"
+  },
+  "geometry": {
+    "nodes": 4,
+    "meshes": 3,
+    "draw_calls": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "vec4_tangent_preserved": true,
+    "nan_inf_count": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44]
+  },
+  "pbr": {
+    "max_texture_px": 512,
+    "normal_max_dev": 0.001613,
+    "normal_mean_dev": 0.00011,
+    "normal_scales": [1.55, 1.73, 1.4],
+    "emissive_factor": [1.0, 0.71, 0.47],
+    "texture_bytes": {
+      "albedo": 32378,
+      "normal": 72796,
+      "orm": 24402,
+      "emissive": 5554
+    },
+    "pixel_loss": "0 px (all 4 textures byte-identical to v50-v56)"
+  },
+  "status": "PASS",
+  "note": "Hieu chinh TBN Float64 Gram-Schmidt + Coupled +/-1 ULP Float32 tren ca 692 dinh (0 B bloat, 0 px loss): |N|-1 giam -73.1% (1.20e-07 -> 3.22e-08), |N.T| giam -16.4% (3.50e-08 -> 2.92e-08)."
+}

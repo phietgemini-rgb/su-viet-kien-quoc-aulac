@@ -1,0 +1,96 @@
+{
+  "schema_version": "39.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG04_v39",
+  "refine_id": "REFINE_PG04_v39",
+  "wave": "v39",
+  "wave_status": "29/30_WAVE_V39_PROGRESS",
+  "worker_id": "pg14_3c20",
+  "schedule_id": "AULAC_PG14",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-20T03:41:00Z",
+  "completed_at_utc": "2026-12-20T03:43:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 — Stylized PBR Painterly Realism v39.0",
+  "status": "PASS",
+  "create_only_enforced": true,
+  "lock_file": {
+    "file_name": "REFINE_PG04_v39.lock.json",
+    "file_id": "16FnDDhlGbV6lfUb52bMygIhvwUuxSd9p",
+    "view_url": "https://drive.google.com/file/d/16FnDDhlGbV6lfUb52bMygIhvwUuxSd9p/view?usp=drivesdk"
+  },
+  "baseline_v38": {
+    "file_name": "audio_sfx_spec_v38.json",
+    "file_id": "1Rk6rAfPp5TpsqHg6WR9An9gCwsn9I1lU",
+    "view_url": "https://drive.google.com/file/d/1Rk6rAfPp5TpsqHg6WR9An9gCwsn9I1lU/view?usp=drivesdk",
+    "size_bytes": 309733,
+    "sha256": "f921a765b1c603ca1233430719f83412f219586634aba14909593b1a2eedfbff",
+    "top_level_keys": 163
+  },
+  "deliverables": {
+    "spec_json": {
+      "file_name": "audio_sfx_spec_v39.json",
+      "folder": "01_DATA_REFS/specs",
+      "file_id": "1XdDMUqpiUHqyNedzoTFmXzpOCTqrS_Ys",
+      "view_url": "https://drive.google.com/file/d/1XdDMUqpiUHqyNedzoTFmXzpOCTqrS_Ys/view?usp=drivesdk",
+      "size_bytes": 319323,
+      "sha256": "0e60c42bd795cc2ac9f6ffbb6aef827e3d55283beff7d7f2b16d4c1c8d33f87d",
+      "top_level_keys": 168,
+      "preserved_v38_keys": 163,
+      "new_v39_keys": 5,
+      "max_depth": 7
+    },
+    "qa_contact_sheet_jpg": {
+      "file_name": "PG04_audio_sfx_v39_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "file_id": "1hKSYNSula41htn4mLF8HFEZYmrn6zhHE",
+      "view_url": "https://drive.google.com/file/d/1hKSYNSula41htn4mLF8HFEZYmrn6zhHE/view?usp=drivesdk",
+      "size_bytes": 365137,
+      "sha256": "f70c5c37cc26d1330ba4efce3651a1474c4e690c703782351fd0bc8dc9944080",
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 2076.18,
+      "visual_qa_verified": true
+    }
+  },
+  "audio_master_budget": {
+    "sample_rate_hz": 48000,
+    "bit_depth_pcm": 24,
+    "integrated_loudness_lufs": -16.0,
+    "true_peak_ceiling_dbtp": -1.2,
+    "dc_offset": 0.0,
+    "max_concurrent_voices": 48,
+    "mixer_bus_count": 7,
+    "max_coupled_lfo_hz": 0.92,
+    "photosensitive_lfo_cap_hz": 1.28,
+    "new_v39_sfx_events_count": 8
+  },
+  "pg28_v39_lighting_sync": {
+    "file_name": "env_sky_lighting_presets.json",
+    "file_id": "1ROPLWRQqsE88M_2e74izbFYSTICBg6QJ",
+    "view_url": "https://drive.google.com/file/d/1ROPLWRQqsE88M_2e74izbFYSTICBg6QJ/view?usp=drivesdk",
+    "ubo_name": "AuLacLightingV39UBO",
+    "ubo_bytes": 2336,
+    "vec4_slots": 146,
+    "total_uniforms": 148,
+    "synced_slots": [
+      "Slot 142 (2272 B): uCoLoaTerracottaEaveDewGlint (0.62 Hz)",
+      "Slot 143 (2288 B): uHoangGiangReedBankAmberDrift (0.76 Hz)",
+      "Slot 144 (2304 B): uDongSonFoundryEmberSpecular (0.86 Hz)",
+      "Slot 145 (2320 B): uCoLoaSpiralCitadelMoonRim (0.92 Hz)"
+    ]
+  },
+  "qa_audit_summary": {
+    "audit_pack": "qa_buildings_env_audit_pack_v39.py",
+    "audit_pack_file_id": "1iWpoZTPswmwwL2xu0GAfGr2rk8BqWAG8",
+    "audit_pack_version": "39.0.0",
+    "triad_hard_gates_total": 136,
+    "spec_json_gates": "32/32 PASS (J1..J32)",
+    "qa_jpg_gates": "32/32 PASS (I1..I32)",
+    "pg04_self_gates": "20/20 PASS (SG01..SG20)",
+    "combined_applicable_gates": "84/84 PASS (100%)",
+    "failures": 0,
+    "visual_qa_verdict": "PASS"
+  }
+}

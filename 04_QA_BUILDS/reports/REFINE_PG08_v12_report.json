@@ -1,0 +1,102 @@
+{
+  "task_id": "REFINE_PG08_v12",
+  "asset_code": "PG08",
+  "asset_name": "Lò đúc đồng Đông Sơn L1–L3 (Bronze Foundry)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC PG18",
+  "worker_id": "pg18_e2f9",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_BUILDING",
+  "category": "buildings",
+  "version": "v12",
+  "baseline_version": "v11",
+  "baseline_report_id": "1wuKdjAaxAyhM9WLaRIRbA_u86RTl50E3",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "status": "PASS",
+  "qa_score": 100,
+  "completed_at_utc": "2026-12-18T03:09:30Z",
+  "deliverables": {
+    "glb_filename": "bld_bronze_foundry_l1_l3_v12.glb",
+    "glb_drive_id": "1sacOG3YzdBAP7TopCaMcgZg8EHaJIYb5",
+    "glb_drive_url": "https://drive.google.com/file/d/1sacOG3YzdBAP7TopCaMcgZg8EHaJIYb5/view?usp=drivesdk",
+    "glb_size_bytes": 571348,
+    "glb_sha256": "f4e07ed46bb6871db8925e2ad11211f25554e29942bfcab425f3fd8ba0bc3f34",
+    "qa_image_filename": "PG08_foundry_v12_qa.jpg",
+    "qa_image_drive_id": "1YAa0cYQbDoOi5PsCWaIlisI_MfGdauTC",
+    "qa_image_drive_url": "https://drive.google.com/file/d/1YAa0cYQbDoOi5PsCWaIlisI_MfGdauTC/view?usp=drivesdk",
+    "qa_image_size_bytes": 446893,
+    "qa_image_resolution": "1600x1060",
+    "qa_image_format": "JPEG Q95 (6-panel contact sheet)",
+    "lock_drive_id": "12cRSbWvPHYpXYFT4vd5PgP2NncdBbFtw"
+  },
+  "geometry_and_pbr_metrics": {
+    "hierarchy": [
+      "BronzeFoundry_Root/Level_1/Foundry_ClayFurnace_L1",
+      "BronzeFoundry_Root/Level_2/Foundry_Workshop_L2",
+      "BronzeFoundry_Root/Level_3/Foundry_RoyalDongSon_L3"
+    ],
+    "total_tris": 2528,
+    "poly_budget_max": 3500,
+    "tris_by_level": {
+      "Level_1": 612,
+      "Level_2": 670,
+      "Level_3": 1246
+    },
+    "total_verts": 5288,
+    "verts_by_level": {
+      "Level_1": 1274,
+      "Level_2": 1378,
+      "Level_3": 2636
+    },
+    "index_type": "UINT16",
+    "draw_calls_per_level": 1,
+    "total_draw_calls": 3,
+    "material_count": 1,
+    "material_name": "mat_aulac_foundry_l1_l3_pbr_v12",
+    "smooth_vertex_ratio": 0.5083,
+    "crease_angle_deg": 62,
+    "tangent_space": "MikkTSpace VEC4 explicit orthonormal",
+    "max_ortho_err": 1.27e-07,
+    "texture_atlas": {
+      "resolution": "512x512",
+      "tiles": 8,
+      "format": "Pure Lossless PNG (0 JPEG)",
+      "albedo_bytes": 117341,
+      "normal_bytes": 110070,
+      "orm_bytes": 52337,
+      "emissive_bytes": 18416,
+      "normal_map_max_dev": 0.00535,
+      "normal_map_mean_z": 0.9885,
+      "orm_ao_mean": 192.4,
+      "orm_rough_mean": 164.1
+    },
+    "bounds_meters": {
+      "bbox_min": [-3.5, 0.0, -2.98],
+      "bbox_max": [4.1348, 7.32, 3.61],
+      "min_y_all_levels": 0.0,
+      "max_y_by_level": {
+        "Level_1": 4.27,
+        "Level_2": 5.64,
+        "Level_3": 7.32
+      }
+    },
+    "hard_gates": {
+      "up_axis": "+Y",
+      "forward_axis": "+Z",
+      "scale_unit": "1m",
+      "pivot": [0.0, 0.0, 0.0],
+      "nan_inf_oob_count": 0
+    }
+  },
+  "delta_vs_v11": {
+    "glb_size_bytes_delta_pct": -29.43,
+    "total_verts_delta_pct": -21.31,
+    "total_tris_delta": 288,
+    "upgrades": [
+      "Tái cấu trúc mạng lưới dùng chung đỉnh (smooth crease 62°, 50.8% smooth vertices) giảm 21.3% số đỉnh (6,720 -> 5,288) và giảm 29.4% dung lượng GLB (790.7 KB -> 558.0 KB) dù tăng độ chi tiết hình khối lên 2,528 tris.",
+      "Nâng ống khói viền đồng phát sáng L2 & L3 vượt hẳn đỉnh mái nhà xưởng để đọc dáng rõ nét ở góc camera RTS từ trên xuống và ban đêm (PG28).",
+      "Phân cấp kiến trúc 3 đời rõ rệt: L1 lò đất tổ ong & ống bễ gỗ; L2 lò đôi kèm bàn khuôn đúc mũi tên đồng; L3 lò cao Hoàng gia Đông Sơn mái cong đao đồng kèm Trống Đồng Ngọc Lũ trưng bày.",
+      "Tối ưu Pure Lossless PNG 512x512 8-tile PBR Atlas (Albedo, Normal, ORM, Emissive) với tiếp tuyến trực chuẩn MikkTSpace VEC4 (sai số trực giao 1.27e-7)."
+    ]
+  }
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "39.0.0",
+  "version": "39.0.0",
+  "task_id": "REFINE_PG08_v39",
+  "asset_id": "PG08",
+  "asset_name": "Lo Duc Dong Dong Son L1-L3 (Dong Son Bronze Foundry L1-L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG08",
+  "worker_id": "pg08_e29b",
+  "status": "COMPLETED_136_OF_136_PASS",
+  "locked_at_utc": "2026-12-20T03:02:19Z",
+  "completed_at_utc": "2026-12-20T03:03:54Z",
+  "style_contract": {
+    "contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "art_direction": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)"
+  },
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v39.0.0",
+    "file": "qa_buildings_env_audit_pack_v39.py",
+    "file_id": "1iWpoZTPswmwwL2xu0GAfGr2rk8BqWAG8",
+    "triad_score": "136/136 PASS",
+    "glb_gates": "72/72 PASS",
+    "json_gates": "32/32 PASS",
+    "jpg_gates": "32/32 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV39UBO",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_file_id": "1ROPLWRQqsE88M_2e74izbFYSTICBg6QJ",
+    "schema_version": "39.0.0",
+    "layout": "std140",
+    "ubo_bytes": 2336,
+    "vec4_slots": 146,
+    "total_uniforms": 148,
+    "new_v39_slots": [
+      {
+        "slot": 142,
+        "offset_bytes": 2272,
+        "uniform": "uCoLoaTerracottaEaveDewGlint",
+        "max_lfo_hz": 0.62
+      },
+      {
+        "slot": 143,
+        "offset_bytes": 2288,
+        "uniform": "uHoangGiangReedBankAmberDrift",
+        "max_lfo_hz": 0.76
+      },
+      {
+        "slot": 144,
+        "offset_bytes": 2304,
+        "uniform": "uDongSonFoundryEmberSpecular",
+        "max_lfo_hz": 0.86
+      },
+      {
+        "slot": 145,
+        "offset_bytes": 2320,
+        "uniform": "uCoLoaSpiralCitadelMoonRim",
+        "max_lfo_hz": 0.92
+      }
+    ]
+  },
+  "baseline_v38": {
+    "filename": "bld_bronze_foundry_l1_l3_v38.glb",
+    "file_id": "14Bavd87CWMKMeNJqGlsgIsxR2WyhreZ4",
+    "size_bytes": 418992,
+    "buffer_views": 6,
+    "tbn_max_det_err": 6.178510170151696e-08
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_bronze_foundry_l1_l3_v39.glb",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 418856,
+      "size_kb": 409.04,
+      "delta_vs_v38_bytes": -136,
+      "sha256": "5d3a5c88683d183a4fb8828bdc4b9f75b8e19597b1b2a4efd292284fb904c6d7"
+    },
+    "contact_sheet": {
+      "filename": "PG08_bronze_foundry_l1_l3_v39_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 523408,
+      "dimensions": "1600x1200",
+      "quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "0fd6626664631e3c70262e232a2ae0c5f914b1e1e049195db0652694cfbb87ff"
+    }
+  },
+  "geometry_and_layout": {
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views_total": 6,
+    "bin_bloat_bytes": 0,
+    "extensions_used": [],
+    "total_tris": 3413,
+    "total_verts": 6172,
+    "tiers_count": 3,
+    "draw_calls": 1,
+    "forsyth_lru32_mean_acmr": 1.7908,
+    "forsyth_lru32_mean_atvr": 1.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0
+  },
+  "radiosity_vertex_ao": {
+    "method": "Per-Tier 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0",
+    "rays_per_vertex": 2048,
+    "bounces": 20,
+    "total_rays": 12640256,
+    "weighted_mean_ao": 0.3627,
+    "min_ao": 0.3091,
+    "max_ao": 1.0,
+    "max_b16_delta": 2.9802322387695312e-08,
+    "max_b20_delta": 0.0
+  },
+  "tbn_precision": {
+    "method": "Sign-Balanced Hyper-Deep 62,500-Pair (125+125)x(125+125) Coupled Joint 3D (±7 ULP)^3 + Exact Det Float32 TBN (Pareto-monotonic <= v38)",
+    "max_normal_len_err": 2.600990800516456e-08,
+    "max_tangent_len_err": 2.9621140207325425e-08,
+    "max_ortho_dot_err": 2.5477191904765828e-08,
+    "max_det_err": 6.178325984151911e-08,
+    "v38_max_det_err": 6.178510170151696e-08,
+    "det_err_reduction_pct": 0.0
+  },
+  "textures_pbr": {
+    "atlas_count": 4,
+    "format": "4/4 PLTE8 Bit-Exact Lossless PNG (0px-diff vs v38)",
+    "total_png_bytes": 73486,
+    "normal_map_max_dev": 1.5e-05
+  },
+  "tiers_breakdown": [
+    {
+      "name": "Mesh_Level_1",
+      "verts": 1014,
+      "tris": 584,
+      "rays": 2076672,
+      "ao_mean": 0.38586708903312683,
+      "ao_min": 0.3161338269710541,
+      "ao_max": 0.9996258616447449,
+      "ao_b16_delta": 2.9802322387695312e-08,
+      "ao_b20_delta": 0.0,
+      "tbn_n_max": 1.6347685871664908e-08,
+      "tbn_t_max": 2.9257048006492425e-08,
+      "tbn_dot_max": 2.5477191904765828e-08,
+      "tbn_det_max": 6.178325984151911e-08,
+      "tbn_v38_det_max": 6.178510170151696e-08,
+      "acmr": 1.7363013698630136,
+      "atvr": 1.0
+    },
+    {
+      "name": "Mesh_Level_2",
+      "verts": 1520,
+      "tris": 842,
+      "rays": 3112960,
+      "ao_mean": 0.3746882677078247,
+      "ao_min": 0.3139219582080841,
+      "ao_max": 1.0,
+      "ao_b16_delta": 2.9802322387695312e-08,
+      "ao_b20_delta": 0.0,
+      "tbn_n_max": 2.377042984669231e-08,
+      "tbn_t_max": 2.8105655913712724e-08,
+      "tbn_dot_max": 2.4898201278489296e-08,
+      "tbn_det_max": 5.960346838307373e-08,
+      "tbn_v38_det_max": 6.086423121054452e-08,
+      "acmr": 1.8052256532066508,
+      "atvr": 1.0
+    },
+    {
+      "name": "Mesh_Level_3",
+      "verts": 3638,
+      "tris": 1987,
+      "rays": 7450624,
+      "ao_mean": 0.3512552082538605,
+      "ao_min": 0.3090780973434448,
+      "ao_max": 1.0,
+      "ao_b16_delta": 2.9802322387695312e-08,
+      "ao_b20_delta": 0.0,
+      "tbn_n_max": 2.600990800516456e-08,
+      "tbn_t_max": 2.9621140207325425e-08,
+      "tbn_dot_max": 2.5419734584614107e-08,
+      "tbn_det_max": 5.591512697300516e-08,
+      "tbn_v38_det_max": 5.615306264417086e-08,
+      "acmr": 1.8309008555611475,
+      "atvr": 1.0
+    }
+  ]
+}

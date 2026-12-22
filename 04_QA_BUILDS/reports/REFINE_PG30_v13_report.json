@@ -1,0 +1,76 @@
+{
+  "job_id": "REFINE_PG30_v13",
+  "task_id": "PG30",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG30",
+  "worker_id": "pg30_d51a",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100,
+  "version": "13.0.0",
+  "supersedes_version": "12.0.0",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "started_at_utc": "2026-12-18T03:28:00Z",
+  "completed_at_utc": "2026-12-18T03:30:15Z",
+  "lock_file_id": "1bOXTwPXcvc3Z9rBG-y4pLhjqpgbO8Ixe",
+  "deliverables": {
+    "audit_script": {
+      "filename": "qa_buildings_env_audit_pack_v13.py",
+      "drive_file_id": "1c_IAnmNXcmLbKGpz4DM4hxpQHn1xe5hA",
+      "view_url": "https://drive.google.com/file/d/1c_IAnmNXcmLbKGpz4DM4hxpQHn1xe5hA/view?usp=drivesdk",
+      "folder_id": "1v_AIDtexnY-Vej-ryKzjgV15-RIr5oZP",
+      "bytes": 64858,
+      "lines": 1439,
+      "sha256": "33cbf49e3f027c18d46e79f9b82d097358767c25f9343a0c6bca000ba1daaf38"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v13_qa.jpg",
+      "drive_file_id": "1YIKFGbzMVGJ-83XMB9b-g49-60uKl_I5",
+      "view_url": "https://drive.google.com/file/d/1YIKFGbzMVGJ-83XMB9b-g49-60uKl_I5/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1240",
+      "aspect_ratio": 1.29,
+      "format": "JPEG Q95",
+      "bytes": 650729,
+      "sha256": "05304aa4dd5a95dc348c2af013362f4c6f936d3d06b8b8ded2983f4670455407",
+      "visually_inspected": true
+    }
+  },
+  "v13_upgrades": [
+    "Expanded Triad Hard-Gate Audit Pack from 28 to 32 Hard Gates (20 GLB G1..G20 + 6 JSON J1..J6 + 6 JPG I1..I6)",
+    "G19_MATERIAL_SANITY_DS: blocks opaque doubleSided leaks on architectural solids, validates PBR factor [0,1] bounds & non-empty material names",
+    "G20_TANGENT_BBOX_SYNC: validates MikkTSpace TANGENT unit length & w in {-1,+1} plus POSITION accessor min/max bounds sync (<= 1mm frustum safety)",
+    "J6_DEPTH_CTRL_GUARD: rejects raw ASCII control characters and nesting depth > 24 in JSON specs",
+    "I6_RGB_DYNAMIC_RANGE: enforces RGB 3-channel mode & contact-sheet luma dynamic range p99-p01 >= 0.25",
+    "Multi-version resolver extended to v24 -> v1 with temp-artifact guard (.tmp/.bak/.lock/.wip)",
+    "Deterministic self-test suite expanded from 24/24 to 28/28 GLB + JSON + JPG fixtures (28/28 PASS)"
+  ],
+  "live_triad_benchmark": {
+    "live_glb": {
+      "filename": "vfx_projectiles_traps_v12.glb",
+      "drive_file_id": "1yvUw7gfQy7QyOs5rCg8WSfeDrGytT8XO",
+      "gates_passed": "20/20",
+      "score": 100.0,
+      "triangles": 1500,
+      "draw_calls": 3,
+      "normal_map_max_dev": 0.001429,
+      "bbox_meta_max_drift_m": 0.0,
+      "max_tangent_dev": 1e-07
+    },
+    "live_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "1z1gQsT7XPF4StCYywe-HxWscuQ9GO-MJ",
+      "gates_passed": "6/6",
+      "score": 100.0,
+      "bytes": 120923
+    },
+    "self_jpg": {
+      "filename": "PG30_audit_v13_qa.jpg",
+      "gates_passed": "6/6",
+      "score": 100.0,
+      "dimensions": "1600x1240",
+      "bytes": 650729
+    }
+  }
+}

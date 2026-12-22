@@ -1,0 +1,153 @@
+{
+  "schema_version": "69.0.0",
+  "version": "58.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "job_id": "REFINE_PG09_v58",
+  "wave": "WAVE_v58_MAINLINE_HOME_FLAGSHIP",
+  "asset_slot": "PG09",
+  "asset_name": "Bến Thuyền Sông Hoàng Giang L1–L3 (Hoang Giang River Dock L1–L3)",
+  "worker_id": "pg09_54b0",
+  "schedule_id": "AULAC_PG09",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-21T15:13:40Z",
+  "completed_at_utc": "2026-12-21T15:15:01Z",
+  "create_only_policy": true,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "asset": {
+    "file_name": "bld_river_dock_l1_l3_v58.glb",
+    "baseline_file_name": "bld_river_dock_l1_l3_v57.glb",
+    "size_bytes": 322400,
+    "delta_bytes_vs_v57": 0,
+    "bin_bloat_bytes": 0,
+    "sha256": "2b952a05262140fcb6875109799822683ade1d0b526afe215dd05a8fdc77d78f",
+    "total_triangles": 2272,
+    "total_vertices": 4441,
+    "tiers": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "extensions_used": 0,
+    "textures": "4/4 PLTE8 PNG lossless (73,459 B)",
+    "radiosity_ao": "2,048-Ray 20-Bounce COLOR_0 Baked",
+    "per_mesh": [
+      {
+        "name": "Dock_TimberPier_L1",
+        "triangles": 394,
+        "vertices": 766,
+        "ao_mean": 0.4237,
+        "max_n_err": 3.1199931527226e-11,
+        "max_t_err": 5.877998088266168e-11,
+        "max_nt_err": 1.1752376849472057e-11,
+        "max_det_err": 1.1300504976219372e-10
+      },
+      {
+        "name": "Dock_TradeWharf_L2",
+        "triangles": 746,
+        "vertices": 1462,
+        "ao_mean": 0.4219,
+        "max_n_err": 2.924849251684236e-11,
+        "max_t_err": 4.362554761883075e-11,
+        "max_nt_err": 1.3795187214782345e-11,
+        "max_det_err": 1.1345469008716691e-10
+      },
+      {
+        "name": "Dock_RoyalNavalPort_L3",
+        "triangles": 1132,
+        "vertices": 2213,
+        "ao_mean": 0.4104,
+        "max_n_err": 3.0139224449499125e-11,
+        "max_t_err": 9.60951318518255e-11,
+        "max_nt_err": 1.3281820088195673e-11,
+        "max_det_err": 1.7908186045190178e-10
+      }
+    ]
+  },
+  "tbn_float32_optimization": {
+    "method": "5-Stage Vectorized SO(3) + Exact-ULP Lattice + 601-pt Orthogonal Circle Strict Pareto TBN Sniper",
+    "before_v57": {
+      "max_n_err": 3.1199931527226e-11,
+      "max_t_err": 9.60951318518255e-11,
+      "max_nt_err": 1.3795187214782345e-11,
+      "max_det_err": 1.7908186045190178e-10
+    },
+    "after_v58": {
+      "max_n_err": 3.1199931527226e-11,
+      "max_t_err": 9.60951318518255e-11,
+      "max_nt_err": 1.3795187214782345e-11,
+      "max_det_err": 1.7908186045190178e-10
+    },
+    "delta_pct": {
+      "max_n_err_pct": 0.0,
+      "max_t_err_pct": 0.0,
+      "max_nt_err_pct": 0.0,
+      "max_det_err_pct": 0.0
+    },
+    "optimized_groups": 6,
+    "unique_groups": 293,
+    "optimized_vertices": 38,
+    "total_vertices": 4441,
+    "stage_updates": [
+      5,
+      5,
+      9,
+      1,
+      1
+    ],
+    "max_angular_deviation_rad": 0.0011910214234910122,
+    "regressions": 0
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV58UBO",
+    "presets_version": "58.0.0",
+    "std140_bytes": 3552,
+    "vec4_slots": 222,
+    "uniform_count": 224,
+    "slots_range": "218-221",
+    "primary_slot": {
+      "slot": 219,
+      "offset": 3504,
+      "name": "uHoangGiangTimberBridgeWaterGlint",
+      "lfo_hz": 0.38,
+      "aces": 0.885,
+      "rim_gain": "8.12x"
+    },
+    "co_bound_slots": [
+      {
+        "slot": 218,
+        "offset": 3488,
+        "name": "uCoLoaClayRoofMorningHaze",
+        "lfo_hz": 0.24,
+        "aces": 0.881,
+        "rim_gain": "7.36x"
+      },
+      {
+        "slot": 221,
+        "offset": 3536,
+        "name": "uCoLoaOuterRampartNightLanternRim",
+        "lfo_hz": 0.56,
+        "aces": 0.892,
+        "rim_gain": "8.98x"
+      }
+    ]
+  },
+  "qa_contact_sheet": {
+    "file_name": "PG09_river_dock_l1_l3_v58_qa.jpg",
+    "size_bytes": 550854,
+    "resolution": "1600x1200",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "encoding": "Baseline SOF0",
+    "exif_orientation": 1,
+    "sha256": "b27dc09ff532aef7c48e8c305794a8f646f406fbc81b00e5c15adc9cad088b14"
+  },
+  "official_pg30_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v69.py (v69.0.0)",
+    "milestone": "256 TRIAD MILESTONE (2^8)",
+    "triad_total": "256/256",
+    "glb_gates": "132/132",
+    "jpg_gates": "62/62",
+    "json_gates": "62/62",
+    "all_pass": true
+  },
+  "runtime_sec": 3.45
+}

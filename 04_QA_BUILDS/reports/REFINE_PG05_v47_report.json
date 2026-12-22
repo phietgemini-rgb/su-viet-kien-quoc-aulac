@@ -1,0 +1,139 @@
+{
+  "task_id": "REFINE_PG05_v47",
+  "asset_id": "PG05",
+  "asset_name": "bld_palace_l1_l3",
+  "asset_title": "Dai Dien An Duong Vuong Co Loa (L1-L3 + Emissive FX)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG18",
+  "worker_id": "pg18_2b6a",
+  "account": "phiet.gemini@gmail.com",
+  "wave": "v47",
+  "version": "47.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-20T16:56:00Z",
+  "status": "PASSED_AND_PUBLISHED",
+  "visual_inspection_passed": true,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v46.0.0",
+    "version": "46.0.0",
+    "file_id": "1d0Lg7_Ynz8Q2wpp8oIwgR1aySaUfiyKw",
+    "triad_gates_total": 164,
+    "triad_score": "164/164 PASS",
+    "glb_gates": "86/86 PASS",
+    "json_gates": "39/39 PASS",
+    "jpg_gates": "39/39 PASS"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v47.glb",
+      "file_id": "PENDING",
+      "view_url": "https://drive.google.com/file/d/PENDING/view",
+      "bytes": 380960,
+      "size_delta_vs_v46_bytes": 0,
+      "sha256": "e3f7b9247abb3f42b7727d9b165a969ae75a0e4c43660df45177900895f433ce"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_l1_l3_v47_qa.jpg",
+      "file_id": "PENDING",
+      "view_url": "https://drive.google.com/file/d/PENDING/view",
+      "bytes": 491788,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "aee5dcf72a2475b92aea830297d3f7d47275204447e00c0972cebb969177d502"
+    },
+    "lock_file_id": "1iYlbJX3uSVjQsB1_n7Kuz2ij_8isv04p",
+    "lock_url": "https://drive.google.com/file/d/1iYlbJX3uSVjQsB1_n7Kuz2ij_8isv04p/view?usp=drivesdk"
+  },
+  "geometry_metrics": {
+    "triangles": 3500,
+    "vertices": 6411,
+    "meshes": 4,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "index_type": "UINT16",
+    "bin_bloat_bytes": 0,
+    "extensions_used": 0,
+    "forsyth_atvr": 1.0
+  },
+  "radiosity_ao": {
+    "method": "Per-Mesh 2,048-Ray 20-Bounce Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+    "total_rays": 13129728,
+    "mean_ao": 0.4281,
+    "b20_max_delta_f32": 0.0
+  },
+  "tbn_optimization": {
+    "method": "Two-Pass Analytical Spherical-Shell |N|=1 + Tangent-Plane Closure N.T=0 + All-Axis +-1 ULP Determinant-Cancellation Strict Pareto-Monotonic Float32 TBN",
+    "bottleneck_vertices_improved": 368,
+    "bottleneck_vertices_checked": 540,
+    "max_angular_deviation_rad": 7.993691777098117e-06,
+    "v46_baseline": {
+      "max_normal_unit_err": 2.7228254095845728e-08,
+      "max_tangent_unit_err": 2.7491456999761965e-08,
+      "max_ortho_dot_err": 1.9538350770620383e-08,
+      "max_det_err": 6.458988810464916e-08
+    },
+    "v47_upgraded": {
+      "max_normal_unit_err": 2.5861729868736916e-08,
+      "max_tangent_unit_err": 2.7262204160827253e-08,
+      "max_ortho_dot_err": 1.9538350770620383e-08,
+      "max_det_err": 6.458988810464916e-08
+    },
+    "delta_percent": {
+      "normal_unit_err_pct": -5.02,
+      "tangent_unit_err_pct": -0.83,
+      "ortho_dot_err_pct": 0.0,
+      "det_err_pct": 0.0
+    }
+  },
+  "textures": {
+    "count": 4,
+    "format": "PLTE8 PNG lossless",
+    "total_bytes": 21993,
+    "normal_map_max_dev": 1.5e-05
+  },
+  "ubo_sync": {
+    "ubo_name": "AuLacLightingV46UBO",
+    "std140_bytes": 2784,
+    "vec4_slots": 174,
+    "uniforms_count": 176,
+    "primary_slots_bound": [
+      {
+        "slot": 170,
+        "offset_bytes": 2720,
+        "uniform": "uCoLoaLimTimberCourtyardSunSheen",
+        "lfo_hz": 0.48,
+        "rim_contrast": 6.52,
+        "aces_luma": 0.87
+      },
+      {
+        "slot": 172,
+        "offset_bytes": 2752,
+        "uniform": "uDongSonLacBirdBronzePatinaRim",
+        "lfo_hz": 0.72,
+        "rim_contrast": 7.78,
+        "aces_luma": 0.877
+      },
+      {
+        "slot": 173,
+        "offset_bytes": 2768,
+        "uniform": "uCoLoaSpiralBastionDuskBeacon",
+        "lfo_hz": 0.78,
+        "rim_contrast": 8.26,
+        "aces_luma": 0.879
+      }
+    ],
+    "safety_envelope": {
+      "max_v46_lfo_hz": 0.78,
+      "lfo_cap_hz": 1.28,
+      "aces_peak_luma": 0.879,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [
+        6.52,
+        8.26
+      ],
+      "rts_rim_floor": 5.1
+    }
+  },
+  "published_at": "2026-12-20T16:57:10Z"
+}

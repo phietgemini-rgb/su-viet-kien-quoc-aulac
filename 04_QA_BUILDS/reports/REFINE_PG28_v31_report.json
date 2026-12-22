@@ -1,0 +1,107 @@
+{
+  "schema_version": "31.0.0",
+  "version": "31.0.0",
+  "task_id": "REFINE_PG28_v31",
+  "wave": "v31",
+  "pool": "PRIORITY_POOL",
+  "worker_id": "pg19_f61e",
+  "schedule": "AULAC_PG19",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-19T12:10:45Z",
+  "status": "CERTIFIED_PASS",
+  "aesthetic_pillar": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "baseline_v30": {
+    "file_id": "17szUNuE3FYrVMeLkqdFmN_UlkhpA9vo7",
+    "size_bytes": 269591,
+    "top_level_keys": 171,
+    "ubo_name": "AuLacLightingV30UBO",
+    "ubo_bytes": 1760
+  },
+  "deliverables": {
+    "asset_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "schema_version": "31.0.0",
+      "file_id": "1X1NezRL5uQHbgUGqqP_qTlpZGCxYvQ0a",
+      "view_url": "https://drive.google.com/file/d/1X1NezRL5uQHbgUGqqP_qTlpZGCxYvQ0a/view?usp=drivesdk",
+      "size_bytes": 273999,
+      "size_kb": 267.58,
+      "sha256": "8408f3ba9417b4c07d459620da104f4c565cd3ba6b64972e98b41ffbcdf57871",
+      "top_level_keys": 177,
+      "v30_keys_preserved": 171,
+      "v31_keys_added": 6,
+      "json_depth": 6
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_env_lighting_v31_qa.jpg",
+      "file_id": "13JAMlINa7eiSeg2m9sIBbxyfIeNwpsI9",
+      "view_url": "https://drive.google.com/file/d/13JAMlINa7eiSeg2m9sIBbxyfIeNwpsI9/view?usp=drivesdk",
+      "size_bytes": 427652,
+      "size_kb": 417.63,
+      "sha256": "028118a6238b0d9a7df670650721b2c4cb8edfb5cd5334ec7d1e67c25ffaa3ec",
+      "dimensions": "1600x1200",
+      "chroma_444": true,
+      "exif_orientation": 1,
+      "laplacian_sharpness": 2653.14,
+      "luma_dynamic_range": 0.8056,
+      "contrast_span_90": 0.7038,
+      "white_clip_pct": 0.0
+    }
+  },
+  "ubo_contract": {
+    "ubo_name": "AuLacLightingV31UBO",
+    "extends": "AuLacLightingV30UBO",
+    "layout": "std140",
+    "alignment_bytes": 16,
+    "total_bytes": 1824,
+    "vec4_slots": 114,
+    "total_uniforms": 116,
+    "new_v31_slots": [
+      {
+        "slot": 110,
+        "offset_bytes": 1760,
+        "uniform": "uCoLoaLateriteMoatCausticBounce",
+        "max_lfo_hz": 0.72
+      },
+      {
+        "slot": 111,
+        "offset_bytes": 1776,
+        "uniform": "uDongSonLacquerGoldLeafSpec",
+        "max_lfo_hz": 0.98
+      },
+      {
+        "slot": 112,
+        "offset_bytes": 1792,
+        "uniform": "uHoangGiangMorningMistScattering",
+        "max_lfo_hz": 1.02
+      },
+      {
+        "slot": 113,
+        "offset_bytes": 1808,
+        "uniform": "uAuLacSiegeArrowFireTrailRim",
+        "max_lfo_hz": 1.08
+      }
+    ],
+    "safety_envelope": {
+      "max_v31_lfo_hz": 1.08,
+      "photosensitive_lfo_cap_hz": 1.28,
+      "aces_peak_luma": 0.908,
+      "aces_peak_luma_cap": 0.93,
+      "rts_rim_contrast_range": [
+        5.7,
+        7.38
+      ],
+      "rts_rim_contrast_floor": 5.1
+    }
+  },
+  "audit_verification": {
+    "audit_pack_filename": "qa_buildings_env_audit_pack_v30.py",
+    "audit_pack_file_id": "15hSfXMfhWqXIMKHYve_23hGPnIpmcahp",
+    "audit_pack_sha256": "2bce8a81258f6b377dee7d9ccf269fb4b19b9997913ead5773e5164bd690ac0d",
+    "self_gates": "20/20 PASS",
+    "pg30_json_gates": "23/23 PASS",
+    "pg30_jpg_gates": "23/23 PASS",
+    "combined_score": "66/66 PASS",
+    "visual_inspection": "PASS (6 panels clean, zero clipping or overlap)"
+  },
+  "lock_file_id": "1cRaqkbdquKD1SYQkLWo70Eek4KD4BWPD"
+}

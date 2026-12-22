@@ -1,0 +1,79 @@
+{
+  "version": "82.0.0",
+  "milestone": "75 JSON & 75 JPG MILESTONE v82.0.0",
+  "task_id": "REFINE_PG30_v82",
+  "worker_id": "pg30_82c2",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "lighting_ubo": "AuLacLightingV65UBO (4,000 B std140 / 250 vec4 / 252 uniforms / Slots S246-S249 / RTS Rim 7.86x-9.40x)",
+  "resolver_range": "v410 -> v1",
+  "started_at_utc": "2026-12-22T10:21:35Z",
+  "completed_at_utc": "2026-12-22T10:25:12Z",
+  "triad_summary": {
+    "triad_gates_passed": 308,
+    "triad_gates_total": 308,
+    "glb_gates": "158/158",
+    "json_gates": "75/75",
+    "jpg_gates": "75/75",
+    "self_tests": "304/304",
+    "all_pass": true
+  },
+  "new_gates_v82": [
+    "G157_GLB_MESH_PRIMITIVE_ATTRIBUTES_AND_INDICES_ACCESSORS_IN_BOUNDS_GUARD",
+    "G158_GLB_IMAGE_BUFFER_VIEW_IN_BOUNDS_AND_VALID_MIME_TYPE_GUARD",
+    "J75_JSON_VALID_NUMERIC_FINITENESS_AND_NO_TRAILING_GARBAGE_GUARD",
+    "I75_JPEG_VALID_SOS_HEADER_3_COMPONENTS_AND_SPECTRAL_0_63_GUARD"
+  ],
+  "new_mutations_v82": [
+    "T301_GLB_G157_OOB_PRIMITIVE_INDICES_REJECTED",
+    "T302_GLB_G158_UNSUPPORTED_IMAGE_MIME_REJECTED",
+    "T303_JSON_J75_TRAILING_GARBAGE_REJECTED",
+    "T304_JPG_I75_CORRUPT_SOS_SPECTRAL_END_REJECTED"
+  ],
+  "live_benchmarks": {
+    "glb": {
+      "filename": "bld_gatehouse_l1_l3_v65.glb",
+      "size_bytes": 476132,
+      "total_tris": 3500,
+      "draw_calls": 1,
+      "sha256": "e09ed79c41157cd072f94ff1dcbbe1eca5abb5914cb1eda58458498ce0643559",
+      "gates_passed": 158,
+      "gates_total": 158,
+      "all_pass": true
+    },
+    "json": {
+      "filename": "audio_sfx_spec_v65.json",
+      "size_bytes": 586578,
+      "top_level_keys": 298,
+      "depth": 7,
+      "sha256": "63ccafd088b4121505ee3bee23f40a0c4a7d78eee103b4bef82f97feca9d2ce5",
+      "gates_passed": 75,
+      "gates_total": 75,
+      "all_pass": true
+    },
+    "jpg": {
+      "filename": "PG30_audit_v82_qa.jpg",
+      "size_bytes": 1093384,
+      "dimensions": "1600x1200",
+      "laplacian_sharpness": 11959.18,
+      "luma_entropy_bits": 4.701,
+      "edge_density": 0.3117,
+      "bytes_per_pixel": 4.5558,
+      "sha256": "70205b837d97e27c8d0b3a212351fc1ed7e6d825e0d1b530a7ca87b8560c6974",
+      "gates_passed": 75,
+      "gates_total": 75,
+      "all_pass": true
+    }
+  },
+  "artifacts": {
+    "audit_pack_script": {
+      "filename": "qa_buildings_env_audit_pack_v82.py",
+      "size_bytes": 615048,
+      "lines": 12758,
+      "sha256": "e351734632d2680a32444c9e52bc3a262a0b33d899a9c681986139ffb474d2fc"
+    },
+    "contact_sheet": "PG30_audit_v82_qa.jpg"
+  },
+  "next_milestone": "160 GLB MILESTONE REFINE_PG30_v83 (312/312 Triad Hard Gates: 160 GLB + 76 JSON + 76 JPG & 308/308 Self-Tests, Resolver v415 -> v1)"
+}

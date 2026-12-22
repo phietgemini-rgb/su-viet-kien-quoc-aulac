@@ -1,0 +1,122 @@
+{
+  "schema_version": "80.0.0",
+  "task_id": "REFINE_PG16_v65",
+  "wave": "v65",
+  "wave_role": "WAVE v65 PRIORITY POOL",
+  "schedule_slot": "AULAC_PG11",
+  "worker_id": "pg11_7c3e",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_name": "De Bao & Cong Thoat Nuoc Co Loa L1-L3 (Co Loa Dyke & Sluice L1-L3)",
+  "asset_category": "buildings",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0 — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-22T08:34:00Z",
+  "completed_at_utc": "2026-12-22T08:36:24Z",
+  "audit_standard": {
+    "name": "HISTORIC 300 TRIAD MILESTONE Official PG30 Audit Pack v80.0.0",
+    "script": "qa_buildings_env_audit_pack_v80.py",
+    "drive_id": "1qrxqLNn2ormjk7Am-r9I5f_yrq2BSFTJ",
+    "url": "https://drive.google.com/file/d/1qrxqLNn2ormjk7Am-r9I5f_yrq2BSFTJ/view?usp=drivesdk",
+    "triad_total_gates": 300,
+    "glb_gates": "154/154 PASS",
+    "jpg_gates": "73/73 PASS",
+    "json_gates": "73/73 PASS",
+    "triad_summary": "300/300 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV64UBO",
+    "source_preset": "env_sky_lighting_presets.json v64.0.0",
+    "source_report": "REFINE_PG28_v64_report.json",
+    "source_report_id": "1ze-0fxm3_iY8rkN8FOMjSMKXA8DbGBCG",
+    "ubo_bytes_std140": 3936,
+    "vec4_count": 246,
+    "uniform_count": 248,
+    "new_slots": "S242-S245 [3872..3920]",
+    "rts_rim_contrast_range": [
+      7.78,
+      9.34
+    ],
+    "max_aces_peak_luma": 0.898,
+    "max_lfo_hz": 0.45,
+    "lfo_safety_margin_pct": 64.84
+  },
+  "source_asset": {
+    "filename": "bld_dyke_sluice_v64.glb",
+    "drive_id": "1xP1kiXTyNMTRfCVtouP-eYumZ5sNXPGy",
+    "url": "https://drive.google.com/file/d/1xP1kiXTyNMTRfCVtouP-eYumZ5sNXPGy/view?usp=drivesdk",
+    "size_bytes": 561396
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v65.glb",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_id": "1vAaJqBf24SKltHsIgQ-3tgTkWIsEJ8vm",
+      "url": "https://drive.google.com/file/d/1vAaJqBf24SKltHsIgQ-3tgTkWIsEJ8vm/view?usp=drivesdk",
+      "size_bytes": 561396,
+      "bloat_bytes": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "5abe0a230b1291288f23dd791f4f8cd529adeffd88edc0c1af6802d46da0246b",
+      "json_chunk_bytes": 3736,
+      "bin_chunk_bytes": 557632,
+      "triangles": 3500,
+      "vertices": 7170,
+      "tiers": [
+        "Level_1",
+        "Level_2",
+        "Level_3"
+      ],
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "layout": "Unified 52B VBO + UINT16 IBO + 4 PLTE8 PNG lossless"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG16_dyke_sluice_v65_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_id": "1KBBeGUy5tAH_wF72pUGcw2-d1WWl0Nem",
+      "url": "https://drive.google.com/file/d/1KBBeGUy5tAH_wF72pUGcw2-d1WWl0Nem/view?usp=drivesdk",
+      "size_bytes": 443604,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "laplacian_sharpness": 1696.46,
+      "sha256": "018ae786fcbe48770da6c7dc787a19c593d3c535296fdc1d71d5d24b33be2964",
+      "visual_inspection": "PASS (0 text overlap, 0 clipping, 3 tiers + scorecard verified via view_file)"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG16_v65.lock.json",
+      "drive_id": "10grukQvq6nCOzLVu6FbrbrRuKjhdaFV8",
+      "url": "https://drive.google.com/file/d/10grukQvq6nCOzLVu6FbrbrRuKjhdaFV8/view?usp=drivesdk"
+    }
+  },
+  "tbn_optimization": {
+    "method": "C++ OpenMP 2-Pass Strict Pareto Float32 TBN Sniper",
+    "groups_improved": 375,
+    "groups_total": 1732,
+    "verts_improved": 794,
+    "verts_total": 7170,
+    "max_angle_delta_rad": 0.003294056055855981,
+    "elapsed_sec": 0.81,
+    "zero_regression": true,
+    "clean_4_of_4_sweep": true,
+    "before": {
+      "N": 6.455569412366913e-11,
+      "T": 3.024986927613327e-10,
+      "NT": 9.244272014541366e-11,
+      "det": 4.870219783015273e-10
+    },
+    "after": {
+      "N": 5.978795236671886e-11,
+      "T": 2.638096407991952e-10,
+      "NT": 6.7757077726327e-11,
+      "det": 4.0964365233264743e-10
+    },
+    "delta_pct": {
+      "N": -7.39,
+      "T": -12.79,
+      "NT": -26.7,
+      "det": -15.89
+    }
+  }
+}

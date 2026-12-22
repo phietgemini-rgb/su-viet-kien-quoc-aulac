@@ -1,0 +1,126 @@
+{
+  "schema_version": "68.0.0",
+  "task_id": "REFINE_PG14_v58",
+  "asset_code": "PG14",
+  "asset_name": "Tháp Nỏ Thần Liên Châu Cổ Loa (L1–L3 + Turret)",
+  "wave": "v58",
+  "worker_id": "pg14_cb99",
+  "schedule": "AULAC_PG14",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASSED_AND_PUBLISHED",
+  "visual_inspection_passed": true,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v68.py",
+  "baseline": {
+    "version": "v57",
+    "glb_file": "bld_crossbow_tower_l1_l3_v57.glb",
+    "drive_file_id": "1tEEAYS1O3oinEzzGQsTtzg9jPyaPgKl9",
+    "glb_bytes": 537836
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v58.glb",
+      "bytes": 537836,
+      "delta_bytes": 0,
+      "sha256": "eec4db510aa2ce73e0d17e2d52474b4628a01de7d53e5443f56cb7d75540c480",
+      "drive_file_id": "1yAYLStpoWMnns-96yb_88fxZxXYIAvQv",
+      "drive_url": "https://drive.google.com/file/d/1yAYLStpoWMnns-96yb_88fxZxXYIAvQv/view?usp=drivesdk"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG14_crossbow_tower_l1_l3_v58_qa.jpg",
+      "bytes": 574722,
+      "sha256": "323714bb4cb09b64ea5444b756d541c69540332a3f262c46dedb284a396696ce",
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "drive_file_id": "1STCULoUCc3A6025WRViq80XDRew3ybDY",
+      "drive_url": "https://drive.google.com/file/d/1STCULoUCc3A6025WRViq80XDRew3ybDY/view?usp=drivesdk"
+    }
+  },
+  "geometry": {
+    "triangles": 3376,
+    "vertices": 6932,
+    "meshes": 4,
+    "turret_pivot": [
+      0.0,
+      5.74,
+      0.0
+    ],
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "ibo_format": "UINT16",
+    "extensions_used": [],
+    "forsyth_atvr": 1.0,
+    "radiosity_ao": {
+      "rays_per_vertex": 2048,
+      "bounces": 20,
+      "mean": 0.4164,
+      "b20_delta": 0.0
+    }
+  },
+  "textures": {
+    "count": 4,
+    "format": "PLTE8 PNG lossless",
+    "total_bytes": 152110
+  },
+  "tbn_pareto_optimization": {
+    "method": "2-Stage Vectorized Exact-Unit Float32 Grid (73x73) + 1001-pt Analytical Orthogonal Circle + +/-1 ULP Dot-Cancellation Strict Pareto Sniper",
+    "improved_vertices": 491,
+    "touched_groups": 227,
+    "total_groups": 1494,
+    "max_angular_shift_rad": 0.001747268661184588,
+    "regressions": 0,
+    "before": {
+      "n_err": 3.236979573273402e-10,
+      "t_err": 3.3377745012330706e-10,
+      "dot_err": 2.0555868118776743e-10,
+      "det_err": 3.161837458520722e-10
+    },
+    "after": {
+      "n_err": 3.1804248123989964e-10,
+      "t_err": 3.239292167833696e-10,
+      "dot_err": 2.0544893564178324e-10,
+      "det_err": 2.977991186980944e-10
+    },
+    "delta_pct": {
+      "n_err": -1.75,
+      "t_err": -2.95,
+      "dot_err": -0.05,
+      "det_err": -5.81
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV58UBO",
+    "std140_bytes": 3552,
+    "vec4_slots": 222,
+    "uniform_count": 224,
+    "active_slots": [
+      "S218",
+      "S219",
+      "S220",
+      "S221"
+    ],
+    "primary_slots": [
+      "S220 uDongSonBronzeDrumSolarCorona (0.48 Hz, ACES 0.888, rim 8.56)",
+      "S221 uCoLoaOuterRampartNightLanternRim (0.56 Hz, ACES 0.892, rim 8.98)",
+      "S218 uCoLoaClayRoofMorningHaze (0.24 Hz, ACES 0.881, rim 7.36)"
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.56,
+      "lfo_cap_hz": 1.28,
+      "aces_peak_luma": 0.892,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [
+        7.36,
+        8.98
+      ],
+      "rim_floor": 5.1
+    }
+  },
+  "completed_at_utc": "2026-12-21T14:45:17Z",
+  "milestone": "WAVE_V58_HOME_FLAGSHIP_SUB_2.98E10_DETDEV_AND_252_TRIAD_PG30_V68",
+  "pg30_v68_verdict": "252/252 TRIAD PASS (130/130 GLB + 61/61 JSON + 61/61 JPG) & 248/248 Self-Tests PASS"
+}

@@ -1,0 +1,82 @@
+{
+  "task_id": "REFINE_PG30_v19",
+  "base_task": "PG30",
+  "wave": "v19",
+  "version": "19.0.0",
+  "supersedes_version": "18.0.0",
+  "supersedes_asset_id": "1nb9Le-tNCE7GidKn0JJ0MFl0DctMhMFQ",
+  "supersedes_report_id": "1-IPiTi_7suCX6Fl4K9-vXMqIOEv5hE4n",
+  "status": "COMPLETED",
+  "qa_status": "PASS",
+  "qa_score": 100.0,
+  "worker_id": "pg30_b7e4",
+  "schedule": "AULAC_PG30",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "timestamp_utc": "2026-12-18T14:29:30Z",
+  "lock_file_id": "19GZNcflb235uyLP1epY3RF5HhT8bUvci",
+  "deliverables": {
+    "audit_pack_script": {
+      "filename": "qa_buildings_env_audit_pack_v19.py",
+      "file_id": "1VrQ462g_B5aDSbprD-M82tw5i-B5WhDM",
+      "view_url": "https://drive.google.com/file/d/1VrQ462g_B5aDSbprD-M82tw5i-B5WhDM/view?usp=drivesdk",
+      "size_bytes": 88054,
+      "line_count": 1855,
+      "sha256": "a41383e0cca490f67b9d21f4808d29ba873aa142246bdc8ece9e876334bead6b",
+      "resolver_range": "v70 -> v1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v19_qa.jpg",
+      "file_id": "1IGk5NAYgSSZAexF2t6jHYlr-ggEUvnX9",
+      "view_url": "https://drive.google.com/file/d/1IGk5NAYgSSZAexF2t6jHYlr-ggEUvnX9/view?usp=drivesdk",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB (4:4:4)",
+      "size_bytes": 713105,
+      "sha256": "9d92e3655dea28072c9b3dc1c63f0b417ef5a90a578b23632a3862b642140a13",
+      "laplacian_sharpness": 6354.87,
+      "edge_density": 0.1867,
+      "bytes_per_pixel": 2.9713,
+      "min_quadrant_std": 0.1661,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0,
+      "saturation_mean": 0.4741,
+      "visually_inspected": true
+    }
+  },
+  "triad_audit_summary": {
+    "triad_gates_passed": 56,
+    "triad_gates_total": 56,
+    "glb_gates": "32/32 PASS (G1..G32)",
+    "json_gates": "12/12 PASS (J1..J12)",
+    "jpg_gates": "12/12 PASS (I1..I12)",
+    "self_tests": "52/52 PASS (T01..T52)",
+    "new_v19_gates": [
+      "G31_IMAGE_FORMAT_AND_POW2_ATLAS_GUARD",
+      "G32_ACCESSOR_BOUNDS_AND_BUFFER_ALIGNMENT_GUARD",
+      "J12_VERSION_AND_SHA256_INTEGRITY_GUARD",
+      "I12_CHROMA_GAMUT_AND_HIGHLIGHT_CLIPPING_GUARD"
+    ],
+    "new_v19_self_tests": [
+      "T49_GLB_G31_NON_POW2_ATLAS_DIM",
+      "T50_GLB_G32_UNALIGNED_BUFFERVIEW_OFFSET",
+      "T51_JSON_J12_MALFORMED_SHA256_HEX",
+      "T52_JPG_I12_OVEREXPOSED_CLIPPED_RENDER"
+    ]
+  },
+  "live_v19_benchmarks": {
+    "glb_target": "bld_shrine_bronze_drum_v19.glb",
+    "glb_file_id": "1mzL4R7kVNMTXANj79F9pZdChrr8dcr_F",
+    "glb_sha256": "5d3c29e39059ce1b1446beea7f99f12a5aedbb1960a23fc9b88e645a38e4bd02",
+    "glb_tris": 3500,
+    "glb_draw_calls": 1,
+    "glb_result": "32/32 PASS",
+    "json_target": "aulac_lore_balance_v18.json",
+    "json_file_id": "1zvMaq5jVaYkm5FkoLDbXrZiT-5GpeDyP",
+    "json_sha256": "a50a39d90652df7dd971cba39ce25dd7663eb6fe385a269b7d5f09eec6b01b30",
+    "json_result": "12/12 PASS",
+    "jpg_target": "PG30_audit_v19_qa.jpg",
+    "jpg_result": "12/12 PASS"
+  },
+  "all_pass": true
+}

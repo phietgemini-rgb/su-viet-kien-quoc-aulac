@@ -1,0 +1,128 @@
+{
+  "schema_version": "60.0.0",
+  "task_id": "REFINE_PG05_v54",
+  "asset_code": "PG05",
+  "asset_name": "Đại Điện An Dương Vương Cổ Loa (L1–L3 + Emissive FX)",
+  "wave": "v54",
+  "worker_id": "pg18_b9e4",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASSED_AND_PUBLISHED",
+  "visual_inspection_passed": true,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v60.py",
+  "baseline": {
+    "version": "v53",
+    "glb_file": "bld_palace_l1_l3_v53.glb",
+    "drive_file_id": "178Cq9DfRfKqhdEVmSfQSJFM4yx5ixyGA",
+    "glb_bytes": 380960
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v54.glb",
+      "bytes": 380960,
+      "delta_bytes": 0,
+      "drive_file_id": "1PoJTPJ4urKY1zeY9Uq4iVlH9c4UGdjov",
+      "drive_url": "https://drive.google.com/file/d/1PoJTPJ4urKY1zeY9Uq4iVlH9c4UGdjov/view?usp=drivesdk"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_l1_l3_v54_qa.jpg",
+      "bytes": 470872,
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "drive_file_id": "1brIaj4vUCX4o1XsPJ117yC__jRnwEHKC",
+      "drive_url": "https://drive.google.com/file/d/1brIaj4vUCX4o1XsPJ117yC__jRnwEHKC/view?usp=drivesdk"
+    }
+  },
+  "geometry": {
+    "triangles": 3500,
+    "vertices": 6411,
+    "meshes": 4,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "ibo_format": "UINT16",
+    "extensions_used": [],
+    "forsyth_atvr": 1.0,
+    "radiosity_ao": {
+      "rays_per_vertex": 2048,
+      "bounces": 20,
+      "total_rays": 13129728,
+      "mean": 0.4281,
+      "b20_delta": 0.0
+    }
+  },
+  "textures": {
+    "count": 4,
+    "format": "PLTE8 PNG lossless",
+    "total_bytes": 21993,
+    "sizes_bytes": {
+      "albedo_512": 13993,
+      "normal_512": 3215,
+      "orm_512": 4288,
+      "emissive_256": 497
+    }
+  },
+  "tbn_pareto_optimization": {
+    "method": "Deduplicated (N,T)-Keyed Symmetric Dual-Direction Exact Orthogonal Closure + Ultra-Dense 24x40 Spherical-Shell + 121-Phi Sweep + ±2 ULP Det-Cancellation Strict Pareto Float32",
+    "bottleneck_verts": 286,
+    "total_updates": 173,
+    "max_angular_shift_rad": 0.00016066680712759364,
+    "regressions": 0,
+    "before": {
+      "n_err": 3.3247364861210826e-09,
+      "t_err": 1.0020799301457828e-08,
+      "dot_err": 2.8253538952860424e-09,
+      "det_err": 2.0039196968468787e-08
+    },
+    "after": {
+      "n_err": 1.4561760686149228e-09,
+      "t_err": 4.228852601428912e-09,
+      "dot_err": 1.2636739987748058e-09,
+      "det_err": 8.43556202667628e-09
+    },
+    "delta_pct": {
+      "n_err": -56.2,
+      "t_err": -57.8,
+      "dot_err": -55.27,
+      "det_err": -57.9
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV54UBO",
+    "std140_bytes": 3296,
+    "vec4_slots": 206,
+    "uniform_count": 208,
+    "active_slots": [
+      "S202",
+      "S203",
+      "S204",
+      "S205"
+    ],
+    "primary_slots": [
+      "S202 uCoLoaInnerCitadelTileMorningHaze (0.32 Hz, ACES 0.875, rim 7.00)",
+      "S204 uDongSonBronzeDrumNoonPatinaGleam (0.56 Hz, ACES 0.883, rim 8.26)",
+      "S205 uCoLoaSpiralWatchtowerBeaconEmber (0.64 Hz, ACES 0.885, rim 8.74)"
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.64,
+      "lfo_cap_hz": 1.28,
+      "aces_peak_luma": 0.885,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [
+        7.0,
+        8.74
+      ],
+      "rim_floor": 5.1
+    }
+  },
+  "audit_verification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v60.py",
+    "audit_pack_version": "60.0.0",
+    "triad_hard_gates": "220/220 PASS (114 GLB + 53 JSON + 53 JPG)",
+    "self_tests": "216/216 PASS",
+    "all_pass": true
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "schema_version": "67.0.0",
+  "task_id": "REFINE_PG19_v58",
+  "asset_code": "PG19",
+  "asset_name": "Đền Thờ Trống Đồng Ngọc Lũ & Tế Đàn Âu Lạc",
+  "wave": "v58",
+  "worker_id": "pg18_b3e7",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASSED_AND_PUBLISHED",
+  "visual_inspection_passed": true,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v67.py",
+  "audit_pack_version": "67.0.0",
+  "baseline": {
+    "file_name": "bld_shrine_bronze_drum_v57.glb",
+    "drive_file_id": "1QS3k533YyB9NMLmAyEso4oERwFEmqrlU",
+    "size_bytes": 418720,
+    "tbn_max_errors": {
+      "normal_unit_err": 2.2835378032937115e-10,
+      "tangent_unit_err": 2.341087323998181e-10,
+      "ortho_dot_err": 2.2106866337523456e-10,
+      "det_unit_err": 2.77661338365931e-10
+    }
+  },
+  "output_glb": {
+    "file_name": "bld_shrine_bronze_drum_v58.glb",
+    "drive_file_id": "1hZ3rN-aow_zrRhXCiBSzKnzfzMuwp7x0",
+    "drive_url": "https://drive.google.com/file/d/1hZ3rN-aow_zrRhXCiBSzKnzfzMuwp7x0/view?usp=drivesdk",
+    "size_bytes": 418720,
+    "size_delta_bytes": 0,
+    "sha256": "ceef95fb10525ab3221ac3a763a9cd389c7049a2f9bcfd87ca918270ea3d445f",
+    "meshes": [
+      "Shrine_Sun_Plinth",
+      "Hero_NgocLu_Bronze_Drum",
+      "Ceremonial_Pavilion_Pillars",
+      "Sacred_Braziers_Emissive"
+    ],
+    "triangles": 3500,
+    "vertices": 4822,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "plte8_png_bytes": 142236,
+    "vertex_ao_mean": 0.4841
+  },
+  "output_qa_jpg": {
+    "file_name": "PG19_shrine_bronze_drum_v58_qa.jpg",
+    "drive_file_id": "1sdl_CvY6D4tlrpU-ulBm-pB-BC6zpqVe",
+    "drive_url": "https://drive.google.com/file/d/1sdl_CvY6D4tlrpU-ulBm-pB-BC6zpqVe/view?usp=drivesdk",
+    "size_bytes": 465955,
+    "dimensions": "1600x1080",
+    "quality": 95,
+    "subsampling": "4:4:4",
+    "exif_orientation": 1,
+    "sha256": "f38abe73d7739cdc2f7295bd3519c682de6411c41b9990e86528da9ce247ed4c"
+  },
+  "tbn_optimization_v58": {
+    "method": "Deduplicated Vectorized SO(3) Tangent-Disk Exact-Unit Float32 + 4,001-pt Orthogonal Circle Strict Pareto Sniper",
+    "groups_optimized": 102,
+    "vertices_optimized": 138,
+    "max_angular_drift_rad": 0.0015540987358059007,
+    "regressions": 0,
+    "tbn_max_errors": {
+      "normal_unit_err": 2.1336599154153646e-10,
+      "tangent_unit_err": 2.131131937588293e-10,
+      "ortho_dot_err": 2.1657542426112286e-10,
+      "det_unit_err": 2.6059687741053494e-10
+    },
+    "improvements_pct": {
+      "normal_unit_err": -6.56,
+      "tangent_unit_err": -8.97,
+      "ortho_dot_err": -2.03,
+      "det_unit_err": -6.15
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV58UBO",
+    "source_file": "env_sky_lighting_presets.json (v58.0.0)",
+    "source_file_id": "1zgeTusw7R5sWzClYEJIbfpAZyOElu7KU",
+    "ubo_bytes": 3552,
+    "vec4_slots": 222,
+    "total_uniforms": 224,
+    "primary_slots": [
+      {
+        "slot": 220,
+        "uniform": "uDongSonBronzeDrumSolarCorona",
+        "lfo_hz": 0.48,
+        "aces_peak": 0.888,
+        "rts_rim": 8.56
+      },
+      {
+        "slot": 221,
+        "uniform": "uCoLoaOuterRampartNightLanternRim",
+        "lfo_hz": 0.56,
+        "aces_peak": 0.892,
+        "rts_rim": 8.98
+      },
+      {
+        "slot": 218,
+        "uniform": "uCoLoaClayRoofMorningHaze",
+        "lfo_hz": 0.24,
+        "aces_peak": 0.881,
+        "rts_rim": 7.36
+      }
+    ]
+  },
+  "completed_at_utc": "2026-12-21T14:02:47Z",
+  "milestone": "WAVE_V58_PRIORITY_POOL_AND_60_JSON_60_JPG_MILESTONE_PG30_V67",
+  "lock_file_id": "1NWnFvlF3blvla3bvbUxNaegHcGzL_5ur",
+  "lock_url": "https://drive.google.com/file/d/1NWnFvlF3blvla3bvbUxNaegHcGzL_5ur/view?usp=drivesdk",
+  "pg30_v67_verdict": "248/248 TRIAD PASS (128/128 GLB + 60/60 JSON + 60/60 JPG) & 244/244 Self-Tests PASS"
+}

@@ -1,0 +1,83 @@
+{
+  "job_id": "REFINE_PG10_v24",
+  "base_asset_id": "PG10",
+  "asset_name": "Chợ Phiên / Kho Thóc Lạc Việt L1–L3",
+  "version": "24.0.0",
+  "worker_id": "pg10_e6c0",
+  "schedule_id": "AULAC_PG10",
+  "completed_at": "2026-12-18T23:15:12Z",
+  "status": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "artifacts": {
+    "glb": {
+      "filename": "bld_market_l1_l3.glb",
+      "drive_file_id": "1duzkB72P5GsD9S-SMgOLXshEWnuMDWvQ",
+      "view_url": "https://drive.google.com/file/d/1duzkB72P5GsD9S-SMgOLXshEWnuMDWvQ/view?usp=drivesdk",
+      "size_bytes": 589816,
+      "size_kb": 575.99,
+      "delta_vs_v23_bytes": -10320,
+      "delta_vs_v23_pct": -1.72,
+      "sha256": "89249542707cce411e884eded7dbf3311308b38527a9616251d1cb5c8013c2db"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG10_market_qa_v24.jpg",
+      "drive_file_id": "1xweYDfMi7jSXcQc7AJGMxxXhypwTzlfJ",
+      "view_url": "https://drive.google.com/file/d/1xweYDfMi7jSXcQc7AJGMxxXhypwTzlfJ/view?usp=drivesdk",
+      "format": "JPEG Q95",
+      "resolution": "1600x1080",
+      "size_bytes": 377120,
+      "size_kb": 368.28,
+      "sha256": "829bab592297bc0ecebd11135200c9f7a503d16897f1d28c97d6309116a67839"
+    },
+    "lock_file_id": "1ammxTWshrvej4XOdv-q7JLSKgCS46jDq"
+  },
+  "geometry_metrics": {
+    "total_triangles": 3183,
+    "triangle_budget": "400-3500",
+    "total_shared_vertices": 5943,
+    "draw_calls": 1,
+    "shared_material": "mat_aulac_market_pbr_v24",
+    "vertex_ao_color_0": "3/3 modules",
+    "crease_angle_deg": 36.0,
+    "normal_map_max_dev": 0.00609,
+    "nan_inf_count": 0,
+    "coordinate_system": "+Y up, +Z forward, 1m scale",
+    "pivot": [0.0, 0.0, 0.0],
+    "modules": [
+      {"name": "Level_1", "triangles": 927, "vertices": 1677, "size_m": [5.015, 3.74, 4.631], "min_y": 0.0, "color_0_ao": true},
+      {"name": "Level_2", "triangles": 716, "vertices": 1356, "size_m": [6.039, 4.48, 4.7], "min_y": 0.0, "color_0_ao": true},
+      {"name": "Level_3", "triangles": 1540, "vertices": 2910, "size_m": [7.378, 7.69, 6.23], "min_y": 0.0, "color_0_ao": true}
+    ]
+  },
+  "pbr_textures": {
+    "atlas_resolution": "512x512",
+    "tiles": 16,
+    "maps": [
+      "Albedo (JPEG Q92)",
+      "Tangent Normal (PNG)",
+      "ORM Occlusion-Roughness-Metallic (PNG PLTE-128)",
+      "Emissive (JPEG Q90)"
+    ],
+    "night_emissive_sources": 28
+  },
+  "v24_enhancements": [
+    "3/3 COLOR_0 Baked Vertex AO trên toàn bộ Level_1, Level_2, Level_3 tăng chiều sâu bóng chân tường và khe mái.",
+    "Level_1: Bổ sung giàn tre treo bầu gốm đựng gia vị/thảo mộc bên phải quầy chợ.",
+    "Level_2: Bổ sung biển hiệu thương hội chạm khắc dưới mái che cửa kho thóc và chồng bao thóc sau bàn thu thuế.",
+    "Level_3: Bổ sung cặp bệ đá rồng Lạc chầu hai bên bậc thềm đá, thêm 2 đèn lồng hậu diện tầng 2 (tổng 28 nguồn Emissive ban đêm 360 độ) và tối ưu dung lượng nhẹ hơn v23 -1.72%."
+  ],
+  "qa_gates": {
+    "poly_budget_pass": true,
+    "file_size_under_1_5mb": true,
+    "lighter_than_v23": true,
+    "single_draw_call": true,
+    "vertex_ao_color_0_all_modules": true,
+    "pbr_4_maps_512px": true,
+    "smooth_beveled_crease_le_38": true,
+    "normal_map_unit_dev_under_0_01": true,
+    "zero_nan_inf": true,
+    "pivot_ground_locked_min_y_0": true,
+    "visual_inspection_pass": true
+  }
+}

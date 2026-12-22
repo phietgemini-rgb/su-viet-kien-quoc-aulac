@@ -1,0 +1,84 @@
+{
+  "task_id": "REFINE_PG20_v17",
+  "asset_code": "PG20",
+  "asset_name": "Xưởng Khí Giới & Máy Công Thành L1–L3 (Armory & Siege Workshop)",
+  "version": "17.0",
+  "status": "PASS",
+  "worker_id": "pg09_3c8e",
+  "schedule": "AULAC_PG09",
+  "completed_at": "2026-12-18T11:04:15Z",
+  "baseline": {
+    "task_id": "REFINE_PG20_v16",
+    "glb_file": "bld_armory_siege_workshop_v16.glb",
+    "glb_drive_id": "1y6t-jgVRKCf_4SB8oA8sg9LOtJFFoMJt",
+    "qa_jpg_drive_id": "1574OZiFkeYrdlEG9ZuvPXloS-uU1BFuY",
+    "report_drive_id": "1kgMbmScGysGm9sATEIIPNfsaVUPIo9Fp",
+    "size_bytes": 934416,
+    "total_tris": 3497
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_armory_siege_workshop_v17.glb",
+      "drive_id": "1xxOh5r7iikpYuoZNvq5TOdZlKjo__Uvk",
+      "view_url": "https://drive.google.com/file/d/1xxOh5r7iikpYuoZNvq5TOdZlKjo__Uvk/view?usp=drivesdk",
+      "size_bytes": 930992,
+      "size_kb": 909.17,
+      "delta_bytes_vs_v16": -3424,
+      "sha256": "b764cde4cc524361d0c3871716298e39221ffe23692307a59ca818986e0b213b"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG20_armory_v17_qa.jpg",
+      "drive_id": "1gW6_AGegEDD0Ae_RJU_Oy03chnayBNFf",
+      "view_url": "https://drive.google.com/file/d/1gW6_AGegEDD0Ae_RJU_Oy03chnayBNFf/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "size_bytes": 462143
+    },
+    "lock_drive_id": "1SaunhlZpFn0ansvvtLqw7B4OeZy2Sc8t"
+  },
+  "upgrades_v17": [
+    "Exact 100.00% poly budget saturation (3,500 / 3,500 tris, +3 tris): added beveled Dong Son Bronze Imperial Armory Crest (Tile c=2, r=1) mounted flush on Level 3 front red-lacquer doorway wall (Level_3: 1,575 -> 1,578 tris, total verts: 7,013 -> 7,022).",
+    "Preserved COLOR_0 VEC4 UINT8 normalized 3D Forge-Glow & Under-Eave AO across all 7,022 vertices and float64 Gram-Schmidt MikkTSpace TANGENT VEC4 (max_ortho_err = 2.58e-08 < 1e-7).",
+    "15x15x15 Unit-Sphere Normal Lattice refinement (max_dev = 0.000138, mean_dev = 0.000020, mean_z = 0.9907, 0.00% neg-Z).",
+    "Adaptive Per-Row PNG 0-4 + Multi-Strategy zlib-9 lossless compression across 4x 512x512 Pure PNG PBR textures (normal_512 -3,963 B via F2_DEF, emissive_512 -82 B via ADAPT_RLE; net GLB -3,424 B lighter than v16 despite added geometry)."
+  ],
+  "audit_metrics": {
+    "hard_gates_glb": "26/26 PASS",
+    "hard_gates_triad": "16/16 PASS",
+    "total_tris": 3500,
+    "poly_budget_tris": 3500,
+    "poly_budget_pct": 100.0,
+    "total_verts": 7022,
+    "draw_calls": 3,
+    "buffer_views": 22,
+    "all_uint16": true,
+    "all_bv_4byte_aligned": true,
+    "double_sided": false,
+    "emissive_factor": [1.0, 0.84, 0.52],
+    "nan_inf": 0,
+    "degen_3d": 0,
+    "degen_uv": 0,
+    "max_ortho_err": 2.5808253312220586e-08,
+    "max_tangent_len_err": 3.935941605970328e-08,
+    "max_normal_len_err": 3.744427723439969e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "max_pivot_xz_m": 0.0,
+    "max_welded_dihedral_deg": 1.97,
+    "welded_gt55_pct": 0.0,
+    "normal_map_max_dev": 0.000138,
+    "normal_map_mean_dev": 0.00002,
+    "normal_map_mean_z": 0.9907,
+    "normal_neg_z_pct": 0.0,
+    "textures_pure_png_512": {
+      "albedo_bytes": 194010,
+      "normal_bytes": 118145,
+      "orm_bytes": 182717,
+      "emissive_bytes": 45200
+    },
+    "levels": [
+      {"name": "Level_1", "tris": 774, "verts": 1551, "bbox_m": [5.922, 4.25, 4.665], "min_y": 0.0},
+      {"name": "Level_2", "tris": 1148, "verts": 2303, "bbox_m": [6.786, 5.25, 5.51], "min_y": 0.0},
+      {"name": "Level_3", "tris": 1578, "verts": 3168, "bbox_m": [7.815, 6.269, 6.13], "min_y": 0.0}
+    ]
+  }
+}

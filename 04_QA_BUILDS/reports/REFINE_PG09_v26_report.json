@@ -1,0 +1,108 @@
+{
+  "schema_version": "26.0.0",
+  "version": "26.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG09_v26",
+  "asset_id": "PG09",
+  "asset_name": "Ben Thuyen Song Hoang Giang L1-L3 (Hoang Giang River Dock L1-L3)",
+  "worker_id": "pg18_d4f7",
+  "schedule": "AULAC PG18",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-19T03:54:15Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism: Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v26.0.0",
+    "version": "26.0.0",
+    "script_drive_id": "1Ajz6j2c6zTtpZhocxyg1svQ2pQ8TdwBJ",
+    "triad_gates_passed": 84,
+    "triad_gates_total": 84,
+    "glb_gates": "46/46 PASS",
+    "json_gates": "19/19 PASS",
+    "jpg_gates": "19/19 PASS",
+    "score_pct": 100.0
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV26UBO",
+    "source_report_id": "1ObWFCxWThybbgxhzXPtrP5re4SDuX5Td",
+    "presets_file_id": "1fwHv-JPO5rA_Xu6M6B05sTwj6V-EXRwC",
+    "layout": "std140",
+    "size_bytes": 1504,
+    "vec4_count": 94,
+    "uniform_count": 96,
+    "v26_slots": {
+      "slot_90_1440B": "uCoLoaLimTimberOilSheen",
+      "slot_91_1456B": "uDongSonKilnHearthRadiance",
+      "slot_92_1472B": "uHoangGiangSluiceFoamCaustics",
+      "slot_93_1488B": "uAuLacCitadelSilhouetteRim"
+    }
+  },
+  "baseline_v25": {
+    "filename": "bld_river_dock_l1_l3_v25.glb",
+    "drive_id": "1vlx-xy-2rwZ8FBofEDCgwUJYbASn0XJI",
+    "report_drive_id": "1BovtdPG8V8IPAw5rb0OFIcMS-6DoQRpW",
+    "size_bytes": 568572,
+    "size_kb": 555.25,
+    "sha256": "3439c3d8fde3e934c27c2602d7cdd8b36b0c454b594458ba2fb400a3e2a6976d",
+    "normal_map_max_dev": 4.6e-05,
+    "vertex_ao_mean": 0.7667
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v26.glb",
+      "drive_id": "150K1I47oHEsy131a2sZNw5Wiz4E7sjry",
+      "view_url": "https://drive.google.com/file/d/150K1I47oHEsy131a2sZNw5Wiz4E7sjry/view?usp=drivesdk",
+      "size_bytes": 384764,
+      "size_kb": 375.75,
+      "delta_bytes_vs_v25": -183808,
+      "delta_pct_vs_v25": -32.33,
+      "sha256": "dd49c5dc9a2a3514952d8cb51b2757c8eb7fad0012646e153757d2daa955e5d9",
+      "total_tris": 2272,
+      "total_verts": 4441,
+      "draw_calls": 1,
+      "total_primitives": 3,
+      "min_y": 0.0,
+      "pivot_xz_offset_m": 0.0,
+      "max_axis_extent_m": 8.7636,
+      "max_ortho_err": 1.13e-08,
+      "max_tangent_len_err": 3.01e-08,
+      "normal_map_max_dev": 1.5e-05,
+      "normal_neg_z_pct": 0.0,
+      "mean_winding_dot": 1.0,
+      "bin_bloat_bytes": 0,
+      "orm_roughness_mean": 0.5984,
+      "vertex_ao_meshes": 3,
+      "vertex_ao_mean": 0.7759,
+      "vertex_ao_per_mesh": {
+        "Dock_TimberPier_L1": 0.7947,
+        "Dock_TradeWharf_L2": 0.7745,
+        "Dock_RoyalNavalPort_L3": 0.7584
+      },
+      "plte8_texture_sizes_bytes": {
+        "albedo": 35459,
+        "normal": 66126,
+        "orm": 31764,
+        "emissive": 1474
+      }
+    },
+    "qa_contact_sheet": {
+      "filename": "PG09_dock_qa_v26.jpg",
+      "drive_id": "11nhj_-S1HbZZsxT1KK9EA_aHWjnm1Zaq",
+      "view_url": "https://drive.google.com/file/d/11nhj_-S1HbZZsxT1KK9EA_aHWjnm1Zaq/view?usp=drivesdk",
+      "size_bytes": 503091,
+      "size_kb": 491.3,
+      "sha256": "d06e408bde9428746a96d386a1b9c8077e7e25635add647cfaaec2c9de3f0b78",
+      "dimensions": "1600x1080",
+      "chroma_444": true,
+      "exif_orientation": 1,
+      "luma_dynamic_range": 0.9173,
+      "laplacian_sharpness": 2442.63
+    }
+  },
+  "v26_upgrades": [
+    "Optimized all 4x 512px PBR textures to compact PLTE8 Lossless PNG, shrinking bld_river_dock_l1_l3_v26.glb from 568,572 B to 384,764 B (-32.33%) with 0 B BIN bloat.",
+    "Snapped Normal Map palette to ultra-tight 8-bit unit-sphere lattice, tightening normal_map_max_dev from 0.000046 to 0.000015 (-67.39% error) with 0.0% negative Z.",
+    "Re-calibrated COLOR_0 Vertex AO across all 3 tiers (Dock_TimberPier_L1, Dock_TradeWharf_L2, Dock_RoyalNavalPort_L3; mean 0.7759) and synced with AuLacLightingV26UBO Slots 90-93 (notably uHoangGiangSluiceFoamCaustics and uCoLoaLimTimberOilSheen).",
+    "Certified 84/84 Triad Hard Gates on Official PG30 Audit Pack v26.0.0 including new G45 DAG/Node Name, G46 PBR Material Bounds, J19 Key Hygiene, and I19 Clean JPEG EOI."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "job_id": "REFINE_PG25_v14",
+  "base_task_id": "PG25",
+  "title": "Nâng cấp Stylized PBR v14.0 — Đạo Cụ Làng Việt Cổ Âu Lạc (Village Props)",
+  "phase": "PHASE_2_STYLIZED_PBR_UPGRADE",
+  "lane": "ASSET_ENVIRONMENT_PROPS",
+  "version": 14,
+  "worker_id": "pg14_e29b",
+  "schedule_id": "AULAC_PG14",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-18T05:49:10Z",
+  "completed_at_utc": "2026-12-18T05:54:05Z",
+  "status": "COMPLETED",
+  "qa_verdict": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "triad_standard": "PG30 v11 G1..G16 (16/16 PASS)",
+  "supersedes_report_id": "1r9bin7rBpA416FFzqktJC6nZ6trtLfLj",
+  "lock_file_id": "1Ak-Ud0KHG8Dd4_WN9Jz609JFLk98WRB0",
+  "deliverables": {
+    "glb_asset": {
+      "filename": "env_village_props_v14.glb",
+      "drive_file_id": "1TA2_BSpiS-MESiA1LE05k9--RK4dlL4w",
+      "view_url": "https://drive.google.com/file/d/1TA2_BSpiS-MESiA1LE05k9--RK4dlL4w/view?usp=drivesdk",
+      "size_bytes": 773700,
+      "size_kb": 755.57,
+      "sha256": "fc512421324e6396e878a6c4bc45d3e2c76d680819685eed0e140f888dc1a1ec"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG25_props_qa_v14.jpg",
+      "drive_file_id": "1rjH-lkeVsJKGQXNggKGmQD-BF8kxDOfI",
+      "view_url": "https://drive.google.com/file/d/1rjH-lkeVsJKGQXNggKGmQD-BF8kxDOfI/view?usp=drivesdk",
+      "size_bytes": 445008,
+      "size_kb": 434.58,
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95"
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "gltf_magic_valid": true,
+    "axes": "+Y up, +Z forward, 1 unit = 1m",
+    "canonical_hierarchy": [
+      "VillagePropsAuLac_Root",
+      "Prop_Torch_And_Well",
+      "Prop_Haystack_And_Cart",
+      "Prop_Water_Jars"
+    ],
+    "total_tris": 3368,
+    "budget_max_tris": 3500,
+    "total_verts": 1919,
+    "verts_per_tri": 0.57,
+    "draw_calls": 3,
+    "budget_max_draw_calls": 4,
+    "materials": [
+      "Mat_VillageProps_Craft_PBR",
+      "Mat_VillageProps_Bronze_PBR",
+      "Mat_VillageProps_Torch_Emissive_PBR"
+    ],
+    "pbr_atlas_resolution": "512x512",
+    "pbr_textures": "4/4 Pure Lossless PNG (Albedo, Normal 3x3 Lattice Opt, ORM, Emissive 0px bleed)",
+    "normal_png_raw_max_dev": 0.00627,
+    "normal_png_opt_max_dev": 0.002964,
+    "normal_crease_deg": 38.0,
+    "tangent_format": "VEC4 (Gram-Schmidt)",
+    "max_tangent_ortho_err": 5.36e-08,
+    "nan_inf_count": 0,
+    "degen_tris": 0,
+    "g15_root_pivot_xz_m": 0.0,
+    "g16_4byte_aligned_zero_orphans": true,
+    "triad_gates_passed": "16/16",
+    "bbox_min": [-3.165, 0.0, -2.115],
+    "bbox_max": [3.165, 2.8, 2.115],
+    "props": {
+      "Prop_Torch_And_Well": {
+        "tris": 1148,
+        "verts": 666,
+        "dims_m": [2.42, 2.8, 2.0045],
+        "pivot_min_y": 0.0
+      },
+      "Prop_Haystack_And_Cart": {
+        "tris": 1452,
+        "verts": 830,
+        "dims_m": [1.8761, 2.5, 4.23],
+        "pivot_min_y": 0.0
+      },
+      "Prop_Water_Jars": {
+        "tris": 768,
+        "verts": 423,
+        "dims_m": [1.64, 1.1105, 1.64],
+        "pivot_min_y": 0.0
+      }
+    }
+  },
+  "upgrade_notes": [
+    "Chuyển đổi hoàn toàn sang lưới hàn đỉnh mượt vát cạnh UINT16 (welded smooth topology): giảm mạnh số đỉnh từ 4.446 đỉnh rời (3,000 verts/tri ở v13) xuống chỉ còn 1.919 đỉnh hàn (0,570 verts/tri — giảm 56,8% tổng đỉnh và 81,0% tỉ lệ nhân đỉnh), đồng thời tăng mật độ khối điêu khắc lên 3.368/3.500 tris (+127% chi tiết hình khối) nhưng tệp GLB nhẹ hơn v13 tới 109,19 KB (755,57 KB so với 864,76 KB).",
+    "Vượt 16/16 cổng kiểm định Triad Hard Gates (G1..G16): tối ưu mạng lưới 3x3 Normal Map giảm sai lệch đơn vị 52,7% từ 0,006270 xuống 0,002964 (<0,003), tiếp tuyến VEC4 Gram-Schmidt max_ortho_err 5,36e-08 (<1e-5), tâm trục G15 đối xứng tuyệt đối 0,000000 m, min_y = 0,0 m trên toàn bộ 3 cụm đạo cụ, căn chỉnh 4-byte và 0 tài nguyên mồ côi.",
+    "Hoàn thiện 3 cụm đạo cụ Lạc Việt chuẩn Age of Empires IV / Manor Lords: Giếng đá ong mái tranh cong 2 tầng + ròng rọc tay quay đồng + gầu gỗ đai đồng + 2 cột đuốc đồng Đông Sơn Night-Siege (emissive 0px bleed); Cây rơm vàng buộc thừng + Xe bò gỗ 2 bánh nan hoa 6 căm niềng kim loại chở 4 bao lúa đay; Cụm 4 chum vại gốm Phùng Nguyên–Đông Sơn + nắp gỗ + máng dẫn nước tre chẻ + gáo đồng."
+  ]
+}

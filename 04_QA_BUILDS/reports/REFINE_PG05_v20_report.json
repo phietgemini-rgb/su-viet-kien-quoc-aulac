@@ -1,0 +1,105 @@
+{
+  "task_id": "REFINE_PG05_v20",
+  "asset_code": "PG05",
+  "asset_name": "Đại Điện Cổ Loa L1-L3 (Co Loa Imperial Palace L1-L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG18",
+  "worker_id": "pg18_7c2f",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0 — AoE IV / Manor Lords)",
+  "config_version": "PROJECT_CONFIG.json v2.1",
+  "wave": "v20",
+  "completed_at": "2026-12-18T16:01:55Z",
+  "status": "PASS",
+  "qa_score": "100/100",
+  "baseline": {
+    "task_id": "REFINE_PG05_v19",
+    "glb_file_id": "1kfDdkT4wJ_TJontlWMkY4ckS2dXNvD4h",
+    "glb_size_bytes": 498132,
+    "glb_size_kb": 486.46,
+    "triangles": 3492,
+    "vertices": 6410,
+    "smooth_ratio_pct": 78.79,
+    "emissive_sources_2250k": 20
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v20.glb",
+      "drive_file_id": "1cviSDrstemA1EKujBx21PjNLSgUE1QCv",
+      "drive_url": "https://drive.google.com/file/d/1cviSDrstemA1EKujBx21PjNLSgUE1QCv/view?usp=drivesdk",
+      "size_bytes": 457088,
+      "size_kb": 446.38,
+      "delta_bytes_vs_v19": -41044,
+      "delta_pct_vs_v19": -8.24,
+      "sha256": "b3b776a0d163cc2b6f692ccd2b3d467249e866979bbb8b702c8e30688bee9457"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_qa_v20.jpg",
+      "drive_file_id": "1k034-mqDjDWAwjhN1bM9Ya1BgC7p2iJb",
+      "drive_url": "https://drive.google.com/file/d/1k034-mqDjDWAwjhN1bM9Ya1BgC7p2iJb/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 497912,
+      "size_kb": 486.24,
+      "sha256": "eb3a4ef936c06a0d1338cb1cca2c2bb280e6e376c763f46158e27ab6baf97d5f",
+      "luma_std": 0.2363,
+      "luma_dyn": 0.785,
+      "visual_inspection": "PASS — 6/6 panels verified via view_file (zero floating/clipping, grounded y=0.000m, 20x 2250K night emissive)"
+    },
+    "lock_file_id": "1riadd-a8ngmLhhFTmCepKxXKL3J-4PLZ"
+  },
+  "geometry_and_pbr_metrics": {
+    "hierarchy": "Palace_L1_L3_Root -> [Level_1, Level_2, Level_3, Palace_Emissive_FX]",
+    "draw_calls": "4/4",
+    "materials": ["Mat_PalaceCoLoa_StylizedPBR_v20"],
+    "triangles_total": 3494,
+    "triangles_budget": 3500,
+    "budget_utilization_pct": 99.83,
+    "triangles_by_node": {
+      "Level_1": 580,
+      "Level_2": 714,
+      "Level_3": 1838,
+      "Palace_Emissive_FX": 362
+    },
+    "vertices_total": 6414,
+    "vertices_by_node": {
+      "Level_1": 1006,
+      "Level_2": 1281,
+      "Level_3": 3377,
+      "Palace_Emissive_FX": 750
+    },
+    "index_format": "100% UINT16",
+    "extensions_used": [],
+    "smooth_normal_ratio_pct": 78.78,
+    "crease_angle_deg": 38,
+    "mikktspace_tangent_vec4": true,
+    "max_ortho_err": 9.685754776000977e-08,
+    "pivot_min_y_m": 0.0,
+    "nan_inf_oob_count": 0,
+    "emissive_sources_2250k": 20,
+    "bounds_m": {
+      "Level_1": {"min": [-3.32, 0.0, -2.35], "max": [3.3066, 5.68, 2.58]},
+      "Level_2": {"min": [-3.97, 0.0, -2.85], "max": [3.97, 5.82, 3.37]},
+      "Level_3": {"min": [-5.0, 0.0, -3.4262], "max": [5.0, 8.34, 4.08]}
+    },
+    "pbr_atlas_512_pure_png": {
+      "jpeg_textures_count": 0,
+      "albedo_bytes": 45755,
+      "normal_24bit_bytes": 51498,
+      "normal_max_dev": 0.004924,
+      "normal_mean_z": 0.9955,
+      "orm_bytes": 25535,
+      "orm_ao_mean": 0.9246,
+      "orm_rough_mean": 0.5092,
+      "orm_metal_max": 0.92,
+      "emissive_2250k_bytes": 716
+    }
+  },
+  "v20_upgrades": [
+    "Hidden-Face Culling & Reinvestment: Culled 28 hidden bottom faces on grounded/nested geometry (skip_bottom=True) to reinvest poly budget cleanly under 3,500 tris.",
+    "Level 1 (580 tris): Added carved timber doorway lintel beam (xà ngang cửa gỗ chạm) framing the main entrance.",
+    "Level 2 (714 tris): Added gilded bronze portal threshold lintel beam (xà cửa mạ đồng) beneath the imperial fascia plaque.",
+    "Level 3 (1,838 tris): Added Tier 2 gilded cornice beam (phào chỉ nóc lầu thượng mạ vàng) crowning the upper clerestory facade.",
+    "Pure PNG Atlas Optimization: Optimized Albedo, ORM, and Emissive 512px Pure PNG encoding (keeping 24-bit lossless RGB Normal map intact with max_dev=0.004924), reducing GLB size by -41,044 B (-8.24%) vs v19 down to 446.38 KB."
+  ]
+}

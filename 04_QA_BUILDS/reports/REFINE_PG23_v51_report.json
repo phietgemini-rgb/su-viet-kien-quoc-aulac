@@ -1,0 +1,135 @@
+{
+  "version": "51.0.0",
+  "schema_version": "2.1.0",
+  "job_id": "REFINE_PG23_v51",
+  "task_id": "PG23",
+  "wave": "v51",
+  "pool": "PRIORITY_POOL",
+  "worker_id": "pg12_5a8f",
+  "schedule": "AULAC_PG12",
+  "started_at_utc": "2026-12-21T00:35:45Z",
+  "completed_at_utc": "2026-12-21T00:40:50Z",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "asset": {
+    "filename": "env_river_rocks_cliffs_v51.glb",
+    "baseline_filename": "env_river_rocks_cliffs_v50.glb",
+    "category": "environment",
+    "title_vi": "Đá Tảng & Vách Đá Ven Sông Hoàng Giang",
+    "byte_delta_vs_v50": 0,
+    "sha256": "bcffb4042347edf2f96a7a1f54514a5a385fe36f81ee0a784361ed72fe613f5e",
+    "meshes": 3,
+    "triangles": 1500,
+    "vertices": 3178,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "radiosity_ao": "2,048-Ray 20-Bounce Radiosity COLOR_0 (6,508,544 rays)",
+    "textures": "4/4 PLTE8 PNG lossless embedded",
+    "file_size_bytes": 282044
+  },
+  "tbn_optimization": {
+    "method": "Symmetric Dual-Direction (N->T & T->N) Sign-Balanced Dense Spherical-Shell + Exact Analytical Orthogonal Closure + ±1 ULP Det-Cancellation Strict Pareto",
+    "baseline_v50": {
+      "max_n_err": 7.836824522655661e-10,
+      "max_t_err": 7.183384997944131e-10,
+      "max_dot": 5.980371753366853e-10,
+      "max_det_err": 2.717960301268363e-09
+    },
+    "upgraded_v51": {
+      "max_n_err": 6.512510530853888e-10,
+      "max_t_err": 4.468310166316769e-10,
+      "max_dot": 3.7328279356430016e-10,
+      "max_det_err": 1.715356079401431e-09
+    },
+    "delta_pct": {
+      "max_n_err": -16.9,
+      "max_t_err": -37.8,
+      "max_dot": -37.58,
+      "max_det_err": -36.89
+    },
+    "improved_groups": 151,
+    "total_bottleneck_groups": 156,
+    "improved_verts": 237,
+    "max_angular_deviation_rad": 0.00015986,
+    "per_mesh": [
+      {
+        "mesh": "Rocks_Cliffs_And_Riprap_Mesh",
+        "verts": 843,
+        "max_n_err": 5.636251465546138e-10,
+        "max_t_err": 4.468310166316769e-10,
+        "max_dot": 3.6425618077373656e-10,
+        "max_det_err": 1.3860113057262424e-09
+      },
+      {
+        "mesh": "Riverbank_Rammed_Earth_Mesh",
+        "verts": 181,
+        "max_n_err": 4.111515572446933e-10,
+        "max_t_err": 3.800082470917232e-10,
+        "max_dot": 3.2290259355249873e-10,
+        "max_det_err": 1.2312157959826209e-09
+      },
+      {
+        "mesh": "Embankment_Ironwood_Bamboo_Mesh",
+        "verts": 2154,
+        "max_n_err": 6.512510530853888e-10,
+        "max_t_err": 4.064923952995514e-10,
+        "max_dot": 3.7328279356430016e-10,
+        "max_det_err": 1.715356079401431e-09
+      }
+    ]
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV50UBO",
+    "ubo_version": "50.0.0",
+    "ubo_bytes": 3040,
+    "vec4_slots": 190,
+    "uniform_count": 192,
+    "slots_186_189": {
+      "s186": {
+        "name": "uCoLoaTerracottaEaveSunriseGlaze",
+        "freq_hz": 0.4,
+        "role": "secondary_dawn_glaze"
+      },
+      "s187": {
+        "name": "uHoangGiangMoatRipplesDewCaustic",
+        "freq_hz": 0.54,
+        "role": "primary_riverbank_caustic"
+      },
+      "s188": {
+        "name": "uDongSonLacBirdBronzeCrestSpecular",
+        "freq_hz": 0.64,
+        "role": "ambient_bronze_reflection"
+      },
+      "s189": {
+        "name": "uCoLoaNineRingCitadelNightBeaconRim",
+        "freq_hz": 0.72,
+        "role": "night_waterfront_rim"
+      }
+    }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG23_env_river_rocks_cliffs_v51_qa.jpg",
+    "sha256": "2556a391825f8342e3f6b6123c14b52877d2f4f6f128050f0ebd1cef15ae352a",
+    "dimensions": "1600x1200",
+    "jpeg_quality": 95,
+    "subsampling": "4:4:4",
+    "exif_orientation": 1,
+    "file_size_bytes": 373599
+  },
+  "audit_certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v54.py",
+    "audit_pack_version": "54.0.0",
+    "glb_gates_passed": 102,
+    "glb_gates_total": 102,
+    "jpg_gates_passed": 47,
+    "jpg_gates_total": 47,
+    "json_gates_passed": 47,
+    "json_gates_total": 47,
+    "triad_total_passed": 196,
+    "triad_total_gates": 196,
+    "self_tests_passed": 192,
+    "self_tests_total": 192,
+    "status": "PASS"
+  }
+}

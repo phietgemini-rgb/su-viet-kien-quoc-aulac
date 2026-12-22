@@ -1,0 +1,126 @@
+{
+  "schema_version": "67.0.0",
+  "task_id": "REFINE_PG19_v67",
+  "wave": "WAVE_v67_PRIORITY_POOL",
+  "asset_id": "PG19",
+  "asset_name": "bld_shrine_bronze_drum_v67.glb",
+  "asset_title_vi": "Kỳ đài Trống Đồng Ngọc Lũ Hero (v67.0.0)",
+  "worker_id": "pg05_4f7a",
+  "completed_at_utc": "2026-12-22T12:38:23Z",
+  "status": "COMPLETED",
+  "baseline_reference": {
+    "asset_name": "bld_shrine_bronze_drum_v66.glb",
+    "file_size_bytes": 418716,
+    "sha256": "535c32614f3236b79841553de9daefbc1d6227e91b747a9a54e614d9586b8534"
+  },
+  "deliverable_glb": {
+    "asset_name": "bld_shrine_bronze_drum_v67.glb",
+    "file_size_bytes": 418716,
+    "size_delta_bytes": 0,
+    "bin_delta_bytes": 0,
+    "sha256": "05e9d7754d821f902203157af8c85f5341d64bcac8488cadd84a0a48ae65732d",
+    "triangles": 3500,
+    "vertices": 4822,
+    "meshes": 4,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "textures_plte8_png_lossless": 4
+  },
+  "lighting_ubo_sync": {
+    "source_spec": "env_sky_lighting_presets.json",
+    "source_version": "67.0.0",
+    "ubo_struct": "AuLacLightingV67UBO",
+    "std140_total_bytes": 4128,
+    "vec4_slots": 258,
+    "uniform_count": 260,
+    "new_slots": "S254-S257",
+    "rts_rim_range": [
+      8.02,
+      9.52
+    ],
+    "aces_peak": 0.901,
+    "lfo_max_hz": 0.42,
+    "lfo_margin_pct": 67.19
+  },
+  "tbn_pareto_optimization": {
+    "method": "C++17 OpenMP SO(3) Tangent-Disk + 2,400-step Orthogonal Circle + 3x3x3 ULP Strict 4/4 Pareto Sniper",
+    "unique_groups_total": 2417,
+    "unique_groups_improved": 1307,
+    "vertices_improved": 2417,
+    "regressions": 0,
+    "max_angle_deviation_rad": 0.00335832011,
+    "runtime_seconds": 19.222,
+    "global_v66_max": {
+      "normal_len_err": 9.99778038135446e-11,
+      "tangent_len_err": 1.0506084890948841e-10,
+      "orthogonality_err": 9.677525447671087e-11,
+      "determinant_err": 1.190612053392215e-10
+    },
+    "global_v67_max": {
+      "normal_len_err": 9.649903098818413e-11,
+      "tangent_len_err": 9.055134420066224e-11,
+      "orthogonality_err": 7.970691424594167e-11,
+      "determinant_err": 9.704237413643568e-11
+    },
+    "reduction_pct": {
+      "normal_len_err": -3.48,
+      "tangent_len_err": -13.81,
+      "orthogonality_err": -17.64,
+      "determinant_err": -18.49
+    },
+    "per_mesh_v67_max": [
+      {
+        "mesh": "Shrine_Sun_Plinth",
+        "triangles": 912,
+        "vertices": 1321,
+        "normal_len_err": 9.253753319171665e-11,
+        "tangent_len_err": 7.564326942599564e-11,
+        "orthogonality_err": 7.950351488261731e-11,
+        "determinant_err": 7.582978689413267e-11
+      },
+      {
+        "mesh": "Hero_NgocLu_Bronze_Drum",
+        "triangles": 916,
+        "vertices": 1257,
+        "normal_len_err": 9.649903098818413e-11,
+        "tangent_len_err": 9.055134420066224e-11,
+        "orthogonality_err": 7.830852633006202e-11,
+        "determinant_err": 9.704237413643568e-11
+      },
+      {
+        "mesh": "Ceremonial_Pavilion_Pillars",
+        "triangles": 1008,
+        "vertices": 1332,
+        "normal_len_err": 9.649903098818413e-11,
+        "tangent_len_err": 8.924727623593753e-11,
+        "orthogonality_err": 7.970691424594167e-11,
+        "determinant_err": 8.465539380608789e-11
+      },
+      {
+        "mesh": "Sacred_Braziers_Emissive",
+        "triangles": 664,
+        "vertices": 912,
+        "normal_len_err": 8.237410753508811e-11,
+        "tangent_len_err": 8.206302304358815e-11,
+        "orthogonality_err": 7.726730366641732e-11,
+        "determinant_err": 8.967671050186254e-11
+      }
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG19_shrine_bronze_drum_v67_qa.jpg",
+    "file_size_bytes": 664391,
+    "sha256": "e88ed60fd766552896876b8001cb51894a06821dd3411518306c16e26dc13d0d",
+    "resolution": "1600x1200",
+    "encoding": "Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1"
+  },
+  "official_audit_pack_v84": {
+    "pack_name": "qa_buildings_env_audit_pack_v84.py",
+    "glb_gates": "162/162",
+    "jpg_gates": "77/77",
+    "json_gates": "77/77",
+    "triad_total": "316/316",
+    "self_tests": "312/312"
+  }
+}

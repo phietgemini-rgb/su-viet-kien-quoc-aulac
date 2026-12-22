@@ -1,0 +1,252 @@
+{
+  "schema_version": "33.0.0",
+  "version": "33.0.0",
+  "task_id": "REFINE_PG16_v33",
+  "base_task_id": "PG16",
+  "asset_id": "bld_dyke_sluice_v33",
+  "asset_name": "Cống Đê & Cống Thoát Nước Cổ Loa (L1–L3)",
+  "wave": "Wave v33 Priority Pool",
+  "schedule_name": "Chạy tự động AULAC PG19",
+  "run_number": 50,
+  "worker_id": "pg19_5e9d",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-19T15:29:52Z",
+  "style_contract": {
+    "contract_name": "ASSET_STYLE_CONTRACT.json",
+    "contract_version": "2.0",
+    "project_config_version": "2.1",
+    "visual_target": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)"
+  },
+  "audit_pack": {
+    "script": "qa_buildings_env_audit_pack_v32.py",
+    "version": "32.0.0",
+    "drive_id": "1-VoN7GFa17zAk7BUztlVs2I9z4-litMg",
+    "triad_score": "108/108 PASS",
+    "glb_score": "58/58 PASS",
+    "json_score": "25/25 PASS",
+    "jpg_score": "25/25 PASS"
+  },
+  "lighting_ubo_sync": {
+    "spec_file": "env_sky_lighting_presets.json",
+    "spec_version": "32.0.0",
+    "spec_drive_id": "16XBH9mMydbGGW3hmaxjtMNTAH531Xiug",
+    "spec_sha256": "7b54a8786563ab49f7b4d54f20458e0244f45c54412060af268c9e19de6b745f",
+    "struct_name": "AuLacLightingV32UBO",
+    "extends": "AuLacLightingV31UBO",
+    "layout": "std140",
+    "size_bytes": 1888,
+    "vec4_slots": 118,
+    "uniform_count": 120,
+    "max_lfo_hz": 1.06,
+    "aces_peak": 0.906,
+    "new_slots": [
+      {
+        "slot": 114,
+        "offset": 1824,
+        "uniform": "uCoLoaTerracottaRoofMossDampGlint",
+        "lfo_hz": 0.7
+      },
+      {
+        "slot": 115,
+        "offset": 1840,
+        "uniform": "uDongSonPatinaVerdigrisFresnelShift",
+        "lfo_hz": 0.94
+      },
+      {
+        "slot": 116,
+        "offset": 1856,
+        "uniform": "uHoangGiangReedMarshHorizonHaze",
+        "lfo_hz": 1.0
+      },
+      {
+        "slot": 117,
+        "offset": 1872,
+        "uniform": "uAuLacCitadelBeaconEmberPlume",
+        "lfo_hz": 1.06
+      }
+    ]
+  },
+  "baseline_v32": {
+    "filename": "bld_dyke_sluice_v32.glb",
+    "drive_id": "1zDIt6DEs4M6PnQL8JnONLo4qquBfObuO",
+    "size_bytes": 565688,
+    "sha256": "be227e48a0dd486466449f67460c3bfcc3c0af51e54477c1dfd0766092235f91",
+    "report_drive_id": "1q3srPeUaGYMiwhvZlVvfc5ybFHLaZCbX"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v33.glb",
+      "drive_id": "1r2j26gmEtZQy6Gn7kpqGcoW9cVHcm3_M",
+      "drive_url": "https://drive.google.com/file/d/1r2j26gmEtZQy6Gn7kpqGcoW9cVHcm3_M/view?usp=drivesdk",
+      "size_bytes": 562676,
+      "size_kb": 549.49,
+      "delta_bytes_vs_v32": -3012,
+      "delta_pct_vs_v32": -0.53,
+      "sha256": "b5af8658d5440651c18b8f3adc6ad03f4a4f435f3e4698b063a8fea11f60ead8"
+    },
+    "contact_sheet": {
+      "filename": "PG16_dyke_sluice_v33_qa.jpg",
+      "drive_id": "1TiwcynaaxuI5kY4TUEl9gutRdk7X9_fd",
+      "drive_url": "https://drive.google.com/file/d/1TiwcynaaxuI5kY4TUEl9gutRdk7X9_fd/view?usp=drivesdk",
+      "size_bytes": 785994,
+      "size_kb": 767.57,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "9f6d776f44a921063a96fe94a73557a43d5866b4395096b06f130dd867153abc"
+    },
+    "lock": {
+      "filename": "REFINE_PG16_v33.lock.json",
+      "drive_id": "1ZbwRMeKbq_r6_a2NtNZmDilnjBF9Wbv3",
+      "drive_url": "https://drive.google.com/file/d/1ZbwRMeKbq_r6_a2NtNZmDilnjBF9Wbv3/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_upgrades": {
+    "vbo_layout": "52-Byte Interleaved Core glTF 2.0 (POSITION+NORMAL+TANGENT+TEXCOORD_0+COLOR_0)",
+    "buffer_views_before": 22,
+    "buffer_views_after": 10,
+    "bin_bloat_bytes": 0,
+    "triangles": 3500,
+    "vertices": 7170,
+    "tiers": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "draw_calls": 1,
+    "forsyth_lru32": {
+      "acmr_before": 2.0537,
+      "acmr_after": 2.0537,
+      "atvr_before": 1.0,
+      "atvr_after": 1.0,
+      "per_tier_acmr": [
+        2.074,
+        2.0478,
+        2.0394
+      ],
+      "per_tier_atvr": [
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "tbn_joint_ulp": {
+      "method": "3-Pass Float64 Gram-Schmidt + Joint +-1 ULP Float32 TBN",
+      "max_unit_dev": 3.443501717104169e-08,
+      "max_ortho_err": 3.4589138664387065e-08
+    },
+    "vertex_ao_radiosity": {
+      "method": "512-Ray Per-Tier Fibonacci Moller-Trumbore 2-Bounce Indirect Radiosity COLOR_0",
+      "total_rays": 3671040,
+      "b1_mean": 0.2891,
+      "b2_delta": 0.0571,
+      "final_mean": 0.4639,
+      "tier_means": {
+        "Level_1": 0.5875,
+        "Level_2": 0.4352,
+        "Level_3": 0.4331
+      }
+    },
+    "png_zopfli65_bit_exact": {
+      "pixel_diff": 0,
+      "psnr": "inf",
+      "total_saved_bytes": -2401,
+      "normal_map_max_dev": 1.5e-05,
+      "maps": {
+        "albedo": {
+          "old_bytes": 74584,
+          "new_bytes": 72256,
+          "delta_bytes": -2328,
+          "strategy": "hue_luma+paeth+zopfli65",
+          "psnr": "inf"
+        },
+        "normal": {
+          "old_bytes": 45519,
+          "new_bytes": 45519,
+          "delta_bytes": 0,
+          "strategy": "orig_keep",
+          "psnr": "inf"
+        },
+        "orm": {
+          "old_bytes": 38640,
+          "new_bytes": 38640,
+          "delta_bytes": 0,
+          "strategy": "orig_keep",
+          "psnr": "inf"
+        },
+        "emissive": {
+          "old_bytes": 7963,
+          "new_bytes": 7890,
+          "delta_bytes": -73,
+          "strategy": "identity+up+zopfli65",
+          "psnr": "inf"
+        }
+      }
+    }
+  },
+  "glb_audit_metrics": {
+    "filename": "bld_dyke_sluice_v33.glb",
+    "size_bytes": 562676,
+    "size_kb": 549.49,
+    "sha256": "b5af8658d5440651c18b8f3adc6ad03f4a4f435f3e4698b063a8fea11f60ead8",
+    "total_tris": 3500,
+    "total_verts": 7170,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 3.46e-08,
+    "max_tangent_len_err": 3.44e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 10,
+    "buffer_views_used": 10,
+    "mean_winding_dot": 0.9999,
+    "bin_bloat_bytes": 0,
+    "orm_roughness_mean": 0.6734,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.4853,
+    "max_axis_extent_m": 13.0
+  },
+  "jpg_audit_metrics": {
+    "filename": "PG16_dyke_sluice_v33_qa.jpg",
+    "size_bytes": 785994,
+    "size_kb": 767.57,
+    "sha256": "9f6d776f44a921063a96fe94a73557a43d5866b4395096b06f130dd867153abc",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.8483,
+    "rgb_std": 0.2971,
+    "laplacian_sharpness": 3108.13,
+    "chroma_spread": 0.1579,
+    "luma_entropy_bits": 6.894,
+    "midtone_spread": 0.7047,
+    "rgb_channel_ratio": 1.21,
+    "edge_density": 0.1815,
+    "bytes_per_pixel": 3.275,
+    "min_quadrant_std": 0.1977,
+    "contrast_span_90": 0.7279,
+    "mean_rgb_val": 0.4205,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0248,
+    "saturation_mean": 0.3081,
+    "color_cast_ratio": 1.2097,
+    "top_border_luma": 0.1405,
+    "bot_border_luma": 0.1025,
+    "center_std": 0.2688,
+    "center_edge_density": 0.1034,
+    "neon_clip_pct": 0.0095,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  },
+  "visual_qa_verification": {
+    "inspected_via": "view_file",
+    "panels_verified": 6,
+    "clipping_or_overlap": "none",
+    "grounding": "Y_min=0.000m, pivot (0,0,0) verified across L1-L3",
+    "night_siege_emissive": "2250K warm torch/brazier glow verified"
+  }
+}

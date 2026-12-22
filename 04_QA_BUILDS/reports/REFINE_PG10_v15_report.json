@@ -1,0 +1,72 @@
+{
+  "job_id": "REFINE_PG10_v15",
+  "task_id": "PG10",
+  "asset_name": "Cho lang Au Lac / Ben trao doi (L1-L3)",
+  "asset_file": "bld_market_l1_l3.glb",
+  "asset_version": "15.0.0",
+  "worker_id": "pg10_72ea",
+  "schedule_id": "AULAC_PG10",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "QA_PASS",
+  "completed_at_utc": "2026-12-18T07:24:30Z",
+  "drive_outputs": {
+    "glb_file_id": "1eEoMrr7Kxw4fXrR2g-qBABC0r_11GEfr",
+    "glb_view_url": "https://drive.google.com/file/d/1eEoMrr7Kxw4fXrR2g-qBABC0r_11GEfr/view?usp=drivesdk",
+    "qa_image_file_id": "15d0IMhcq_GfOKqxtDQaQ7r6QPWvvZOzg",
+    "qa_image_view_url": "https://drive.google.com/file/d/15d0IMhcq_GfOKqxtDQaQ7r6QPWvvZOzg/view?usp=drivesdk",
+    "lock_file_id": "1nU1FXntyjyNnTrykFMwC6XdA-bVjQ6wC"
+  },
+  "checksums": {
+    "glb_sha256": "e587056216ecd986e430e78dc23a5c3d7a0a36193783fd01e2433a12b34801b0",
+    "qa_jpg_sha256": "6fb358d8aa53921fa379f0181ca78a8715e9266392c80a2d33de2f04f4ca77f3"
+  },
+  "geometry_metrics": {
+    "modules": {
+      "Level_1": {
+        "triangles": 498,
+        "vertices": 1050,
+        "min_y": 0.0,
+        "size_m": [5.225, 3.7, 4.525]
+      },
+      "Level_2": {
+        "triangles": 515,
+        "vertices": 1059,
+        "min_y": 0.0,
+        "size_m": [5.975, 4.82, 4.95]
+      },
+      "Level_3": {
+        "triangles": 753,
+        "vertices": 1521,
+        "min_y": 0.0,
+        "size_m": [7.15, 8.08, 5.845]
+      }
+    },
+    "total_triangles": 1766,
+    "triangle_budget_building": "400-3500",
+    "total_shared_vertices": 3630,
+    "vertex_reduction_vs_v14_pct": -10.4,
+    "glb_size_bytes": 432208,
+    "glb_size_kb": 422.08,
+    "glb_size_reduction_vs_v14_pct": -42.2,
+    "qa_jpg_size_bytes": 283273,
+    "qa_jpg_size_kb": 276.63,
+    "qa_jpg_resolution": "1600x1080",
+    "draw_calls": 1,
+    "material_name": "mat_aulac_market_pbr_v15",
+    "pbr_atlas_resolution": "512x512",
+    "pbr_maps": ["Albedo JPEG Q92", "Tangent Normal PNG", "ORM PNG", "Emissive JPEG Q90"],
+    "crease_angle_deg": 36.0,
+    "nan_inf_count": 0,
+    "coordinate_system": "+Y up, +Z forward, 1m scale",
+    "pivot": [0.0, 0.0, 0.0]
+  },
+  "v15_upgrades": [
+    "Optimized shared-vertex smooth indexing & 16-tile 512x512 Stylized PBR Atlas reducing GLB size by 42.2% vs v14 (422.08 KB vs 730.77 KB) and vertices by 10.4% (3,630 vs 4,051) while keeping 1 draw call",
+    "Level_1: riverbank timber jetty, thatched roof stall with ironwood knee braces, dugout canoe with steering oar, moored bamboo trade raft with glazed ceramic jars, dried fish rack, and Emissive pier lantern",
+    "Level_2: elevated stone plinth with twin balustrades, curved boat-shaped terracotta roof with bronze gable finials, brocade side awning over silk/pottery stall, hanging crimson-gold signboard, Dong Son bronze balance scale with counterweight stack, and 2 Emissive silk lanterns",
+    "Level_3: 2-tier Co Loa stone plinth & imperial trading hall with twin curved terracotta roofs, 4 bronze eave ornaments, Chim Lac ridge finial, hoanh phi gold lacquer plaque, twin trade banners, pair of Dong Son bronze drums, porch treasure chest & silk stacks, and 8 Emissive night light sources (4 silk lanterns + 2 bronze braziers + 2 upper glowing clerestory windows)"
+  ],
+  "visual_qa_inspection": "Passed visual inspection via view_file after fixing bottom-left title spacing: zero clipping/overlap, crisp 16-tile 512x512 PBR atlas, and 8 warm Emissive light sources on L3 Night view."
+}

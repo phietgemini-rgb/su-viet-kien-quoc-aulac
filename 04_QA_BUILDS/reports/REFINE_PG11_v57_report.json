@@ -1,0 +1,111 @@
+{
+  "schema_version": "66.0.0",
+  "task_id": "REFINE_PG11_v57",
+  "asset_code": "PG11",
+  "asset_name": "Doanh Trại Luyện Binh Cổ Loa (L1–L3)",
+  "wave": "v57",
+  "worker_id": "pg18_4c8e",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASSED_AND_PUBLISHED",
+  "visual_inspection_passed": true,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v66.py",
+  "audit_pack_version": "66.0.0",
+  "baseline": {
+    "file_name": "bld_barracks_l1_l3_v56.glb",
+    "drive_file_id": "11GahNB2RxociNi1Mzw_Taf2ao8umdss-",
+    "size_bytes": 514804,
+    "tbn_max_errors": {
+      "normal_unit_err": 1.357016277125922e-09,
+      "tangent_unit_err": 1.3457158720697748e-09,
+      "ortho_dot_err": 5.842321071369838e-11,
+      "det_unit_err": 2.423734102308117e-09
+    }
+  },
+  "output_glb": {
+    "file_name": "bld_barracks_l1_l3_v57.glb",
+    "drive_file_id": "1s8reCXVeDY5mO3Wb4LDUzDGUfUEDf2pw",
+    "drive_url": "https://drive.google.com/file/d/1s8reCXVeDY5mO3Wb4LDUzDGUfUEDf2pw/view?usp=drivesdk",
+    "size_bytes": 514804,
+    "size_delta_bytes": 0,
+    "sha256": "759fa5f8de44e1c1d25c0b8c4146322d55195bac9625edd57efcfed523e37c26",
+    "meshes": [
+      "Barracks_RecruitCamp_L1",
+      "Barracks_GarrisonHall_L2",
+      "Barracks_RoyalGuardCitadel_L3"
+    ],
+    "triangles": 3500,
+    "vertices": 7402,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "plte8_png_bytes": 105027,
+    "vertex_ao_mean": 0.6255
+  },
+  "output_qa_jpg": {
+    "file_name": "PG11_barracks_l1_l3_v57_qa.jpg",
+    "drive_file_id": "1GMEnc2qpDQ-CB4KZ717zKW95P9AsC0ec",
+    "drive_url": "https://drive.google.com/file/d/1GMEnc2qpDQ-CB4KZ717zKW95P9AsC0ec/view?usp=drivesdk",
+    "size_bytes": 463565,
+    "dimensions": "1600x1080",
+    "quality": 95,
+    "subsampling": "4:4:4",
+    "exif_orientation": 1,
+    "sha256": "acb8c5715743b0d13276782e05cc8f15976956d83aa92806ecd2437c5d161e79"
+  },
+  "tbn_optimization_v57": {
+    "method": "Deduplicated Vectorized SO(3) Tangent-Disk Exact-Unit Float32 + Orthogonal Circle Strict Pareto Sniper",
+    "groups_optimized": 608,
+    "vertices_optimized": 1304,
+    "max_angular_drift_rad": 0.001741466561965145,
+    "regressions": 0,
+    "tbn_max_errors": {
+      "normal_unit_err": 8.003937512768289e-10,
+      "tangent_unit_err": 6.028256782641961e-10,
+      "ortho_dot_err": 5.5235649387697094e-11,
+      "det_unit_err": 1.5089476335106156e-09
+    },
+    "improvements_pct": {
+      "normal_unit_err": -41.02,
+      "tangent_unit_err": -55.2,
+      "ortho_dot_err": -5.46,
+      "det_unit_err": -37.74
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV57UBO",
+    "source_file": "env_sky_lighting_presets.json (v57.0.0)",
+    "source_file_id": "1p5tijzmYUTKD0oUlLF-MhBPhO7It1B43",
+    "ubo_bytes": 3488,
+    "vec4_slots": 218,
+    "total_uniforms": 220,
+    "primary_slots": [
+      {
+        "slot": 216,
+        "uniform": "uDongSonBronzeHalberdNoonGlint",
+        "lfo_hz": 0.5,
+        "aces_peak": 0.887,
+        "rts_rim": 8.48
+      },
+      {
+        "slot": 217,
+        "uniform": "uCoLoaPalaceGateNightBrazierRim",
+        "lfo_hz": 0.58,
+        "aces_peak": 0.891,
+        "rts_rim": 8.92
+      },
+      {
+        "slot": 214,
+        "uniform": "uCoLoaInnerMoatLotusDawnMist",
+        "lfo_hz": 0.26,
+        "aces_peak": 0.88,
+        "rts_rim": 7.28
+      }
+    ]
+  },
+  "completed_at_utc": "2026-12-21T13:17:25Z",
+  "milestone": "WAVE_V57_MAINLINE_BUILDINGS_AND_240_SELF_TEST_MILESTONE_PG30_V66",
+  "lock_file_id": "1HuG-LzO6-6RVWzya_l6Szwm1AsBSLRNZ",
+  "lock_url": "https://drive.google.com/file/d/1HuG-LzO6-6RVWzya_l6Szwm1AsBSLRNZ/view?usp=drivesdk",
+  "pg30_v66_verdict": "244/244 TRIAD PASS (126/126 GLB + 59/59 JSON + 59/59 JPG) & 240/240 Self-Tests PASS"
+}

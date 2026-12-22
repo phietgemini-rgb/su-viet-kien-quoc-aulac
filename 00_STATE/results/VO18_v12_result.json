@@ -1,0 +1,108 @@
+{
+  "schema_version": "12.0.0",
+  "phase": "phase_12_definitive_edition_v12",
+  "release_candidate": "rc-steam-1.2-v12",
+  "release_tier": "definitive-edition-v12",
+  "target_profile": "SteamDeck_OLED_120Hz_Desktop_4K_Ultrawide_HDR",
+  "target_platforms": [
+    "SteamDeck_OLED_120Hz",
+    "SteamDeck_OLED_90Hz",
+    "Desktop_4K_Ready",
+    "Ultrawide_21_9_HDR"
+  ],
+  "task_id": "VO18",
+  "refine_task_id": "REFINE_VO18_v12",
+  "title": "Mô hình 3D Tháp công thành gỗ 3 tầng Quân Tần (enemy_qin_siege_tower.glb) — Pha 12 Definitive Edition v12.0.0",
+  "lane": "3D_UNITS_ENEMY",
+  "owner": "phiet.veo01@gmail.com",
+  "worker_id": "vo18_v12_5e1c",
+  "schedule_name": "AULAC_VO18",
+  "lock_file_id": "1T2sueC5AfyjZ4I1O6Br7RIpwt-r8PnGz",
+  "previous_version_glb_id": "1pC0AyqSywYmSlmuMhukyecVMtxSJfhlO",
+  "previous_result_id": "1Hnl-KPQhTmeFUsVOUb4uJri8WMP8fZ8f",
+  "completed_at_utc": "2026-12-18T02:08:40Z",
+  "completed_at_vn": "2026-12-18T09:08:40+07:00",
+  "proposed_status": "ready_for_qa",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_siege_tower.glb",
+      "file_id": "12vVQXHRiqO7uxMllTxHY1XF8gGxJvHYC",
+      "view_url": "https://drive.google.com/file/d/12vVQXHRiqO7uxMllTxHY1XF8gGxJvHYC/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 550152,
+      "size_kb": 537.26,
+      "sha256": "6eefa1302bcd3d8cbbb0073baf1f853ca32c1ca43b45a4d7dc7c4e0fbf160733",
+      "metrics": {
+        "triangles": 1026,
+        "triangle_budget": 1200,
+        "vertices_indexed": 1972,
+        "draw_calls": 3,
+        "tangent_vec4_orthonormal": true,
+        "embedded_pbr_maps": 10,
+        "texture_tier": "v12_definitive_hd_4x512_6x256",
+        "emissive_factor_iron": [0.92, 0.44, 0.13],
+        "socket_count": 20,
+        "scene_nodes_total": 24,
+        "added_v12_sockets": [
+          "Socket_Mod_AccessorySlot",
+          "Socket_Coop_TeamTintBadge"
+        ],
+        "sockets": [
+          "Socket_Bridge_Pivot",
+          "Socket_Bridge_Landing",
+          "Socket_Wheel_FL",
+          "Socket_Wheel_FR",
+          "Socket_Wheel_RL",
+          "Socket_Wheel_RR",
+          "Socket_Deck_Archer_L",
+          "Socket_Deck_Archer_R",
+          "Socket_Brazier_Top",
+          "Socket_Unit_Audio",
+          "Socket_Unit_HUD",
+          "Socket_Unit_Ground",
+          "Socket_Brazier_Light",
+          "Socket_Siege_Crew_Push",
+          "Socket_Banner_Flag_Top",
+          "Socket_Rampart_Impact_VFX",
+          "Socket_Drawbridge_Chain_L",
+          "Socket_Drawbridge_Chain_R",
+          "Socket_Mod_AccessorySlot",
+          "Socket_Coop_TeamTintBadge"
+        ],
+        "workshop_mod_api_version": "1.2.0",
+        "coop_2p_team_tint_ready": true,
+        "photo_mode_ready": true,
+        "replay_scrub_compatible": true,
+        "bounds_min_m": [-1.61, 0.0, -2.69],
+        "bounds_max_m": [1.61, 7.82, 2.69],
+        "pivot": [0.0, 0.0, 0.0],
+        "nan_inf_count": 0
+      }
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO18_qin_tower_qa.jpg",
+      "file_id": "1XPiMRz4S958m_a7-AZMuV7zkZ02VN0fX",
+      "view_url": "https://drive.google.com/file/d/1XPiMRz4S958m_a7-AZMuV7zkZ02VN0fX/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1040",
+      "jpeg_quality": 95,
+      "size_bytes": 284053,
+      "size_kb": 277.4,
+      "sha256": "fc5ee306479fa97bdc88de0fa562a9f3903ce608d610eee477bdd0653727098a"
+    }
+  ],
+  "v12_upgrades": [
+    "Mở rộng hệ điểm neo từ 18 lên đủ 20 Socket_* (24 scene nodes): bổ sung Socket_Mod_AccessorySlot [0.0, 6.25, 0.82] (Steam Workshop Mod API 1.2.0) và Socket_Coop_TeamTintBadge [0.0, 5.60, -0.95] (2P Co-Op Team-Tint)",
+    "Hiệu chuẩn emissiveFactor sắt bọc giáp Mat_Qin_IronArmor_v12 về [0.92, 0.44, 0.13] và tối ưu 3 bản đồ Albedo 512px JPEG Q91 (4:4:4) đạt 537.26 KB <= 600 KB cho SteamDeck OLED 120Hz / Desktop 4K / Ultrawide 21:9 HDR",
+    "Cập nhật metadata 3 tầng (gltf.asset.extras + gltf.extras + Root_Qin_Siege_Tower.extras) chuẩn schema_version 12.0.0 / phase_12_definitive_edition_v12 / rc-steam-1.2-v12 / definitive-edition-v12 tương thích ngược toàn phần v2..v11",
+    "Xuất ảnh kiểm định đa góc VO18_qin_tower_qa.jpg (1600x1040 JPEG Q95) với đủ 20 điểm neo và kiểm duyệt thị giác sạch lỗi"
+  ],
+  "verification": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v12.0.0",
+    "auditor_file_id": "1-2OTN5yzwG013VvQhkTSASHASjmF6HEe",
+    "flags": "--tasks VO18 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --strict-v12 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "[VO30 QA] Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1 | v7: 1/1 | v8: 1/1 | v9: 1/1 | v10: 1/1 | v11: 1/1 | v12: 1/1",
+    "visual_qa_verified": true
+  }
+}

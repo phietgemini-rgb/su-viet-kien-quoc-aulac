@@ -1,0 +1,76 @@
+{
+  "job_id": "REFINE_PG10_v79",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG10",
+  "asset": "bld_market_l1_l3.glb",
+  "asset_name": "Chợ Phiên Âu Lạc L1–L3",
+  "worker_id": "pg10_c07b",
+  "version": "79.0.0",
+  "milestone": "REFINE_PG10_v79 — FIRST SUB-3e-11 |N|-1 (2.864e-11, -7.16%) + 107/112 GROUPS IMPROVED (<2.5e-11), +0 B BLOAT",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-21T08:16:20Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "geometry": {
+    "total_tris": 3495,
+    "tri_budget": 3500,
+    "total_verts": 6601,
+    "levels": {
+      "Level_1": {"tris": 927, "verts": 1724, "emissive": 12},
+      "Level_2": {"tris": 946, "verts": 1829, "emissive": 18},
+      "Level_3": {"tris": 1622, "verts": 3048, "emissive": 26}
+    },
+    "total_emissive": 56,
+    "draw_calls": 1,
+    "material": "mat_aulac_market_pbr_v79",
+    "buffer_views": 6,
+    "layout": "Unified 52-Byte Interleaved VBO + Unified UINT16 IBO (mode=4)",
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_errors": 0
+  },
+  "radiosity_ao": {
+    "method": "512-Ray 20-Bounce Radiosity COLOR_0 AO",
+    "ao_total_rays": 3379712,
+    "color_0_ao_modules": "3/3",
+    "ao_mean": 0.6861,
+    "ao_b20_delta_max": 0.0
+  },
+  "tbn_precision": {
+    "algorithm": "3-Stage Dynamic ULP-Span Exact-Circle + Triple-Axis Exact Analytical Orthogonal Closure + Stage-2 Deep Sniper + Stage-3 Full-ULP Ultra-Sniper (<1.1e-3 rad)",
+    "tbn_n_err_max": 2.864e-11,
+    "tbn_t_err_max": 3.952e-11,
+    "tbn_ortho_err_max": 3.156e-11,
+    "tbn_unit_err_max": 3.952e-11,
+    "tbn_det_err_max": 3.825e-11,
+    "delta_vs_v78": {
+      "n_err_pct": -7.16,
+      "t_err_pct": -0.20,
+      "ortho_err_pct": 0.0,
+      "det_err_pct": -0.23
+    },
+    "improved_verts": 186,
+    "target_verts": 191,
+    "improved_groups": 107,
+    "unique_groups": 112,
+    "sniper_groups": 57,
+    "ultra_sniper_groups": 27,
+    "max_ang_rad": 0.001032,
+    "regressions": 0
+  },
+  "gpu_cache_and_textures": {
+    "forsyth_lru32_atvr_mean": 1.0,
+    "forsyth_lru32_acmr_mean": 1.8908,
+    "textures": "4/4 Packed PBR Atlas <=512px (Zopfli-100 PLTE8 lossless)",
+    "normal_max_dev": 0.000015
+  },
+  "artifacts": {
+    "glb_bytes": 518136,
+    "glb_kb": 505.99,
+    "glb_bloat_bytes": 0,
+    "qa_jpg": "PG10_market_qa_v79.jpg",
+    "qa_jpg_bytes": 535277,
+    "qa_jpg_kb": 522.73,
+    "qa_jpg_spec": "1600x1080 JPEG 4:4:4 Q95 (6-panel multi-angle + Twilight 360)",
+    "elapsed_sec": 257.78
+  },
+  "next_recommended_wave": "MILESTONE REFINE_PG10_v80 — Dedicated Contiguous-ULP Exact-Ortho 2D-XZ Sniper on final <5 stubborn vertices to shatter HISTORIC GLOBAL QUAD-SUB-3e-11 / QUAD-SUB-2.5e-11 while preserving 518,136 B (+0 B bloat)"
+}

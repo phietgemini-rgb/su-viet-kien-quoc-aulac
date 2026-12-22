@@ -1,0 +1,79 @@
+{
+  "schema_version": "38.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG30_v38",
+  "base_task_id": "PG30",
+  "wave": "v38",
+  "worker_id": "pg30_846c",
+  "schedule_id": "AULAC_PG30",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-20T00:10:15Z",
+  "completed_at_utc": "2026-12-20T00:12:25Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 — Stylized PBR Painterly Realism v38.0",
+  "status": "PASS",
+  "lock_file": {
+    "file_name": "REFINE_PG30_v38.lock.json",
+    "file_id": "1I41c8_cRBwNXVTWnNJJnjb3lXxKEHmKy",
+    "view_url": "https://drive.google.com/file/d/1I41c8_cRBwNXVTWnNJJnjb3lXxKEHmKy/view?usp=drivesdk"
+  },
+  "baseline_v37": {
+    "file_name": "qa_buildings_env_audit_pack_v37.py",
+    "file_id": "1IlgrzE8CicyxvHFQzBSFKsL4SfYIW41Z",
+    "view_url": "https://drive.google.com/file/d/1IlgrzE8CicyxvHFQzBSFKsL4SfYIW41Z/view?usp=drivesdk",
+    "size_bytes": 240493,
+    "line_count": 5073,
+    "sha256": "40e06b1c9c6bc5d869687b3914a39fefcd34f677db578bf90be378d4d1ae9247",
+    "triad_hard_gates": 128,
+    "self_tests": 124
+  },
+  "deliverables": {
+    "audit_pack_py": {
+      "file_name": "qa_buildings_env_audit_pack_v38.py",
+      "file_id": "1NlD9D01jGAcx9GdiiDuTPIiq7Bv-yMR0",
+      "view_url": "https://drive.google.com/file/d/1NlD9D01jGAcx9GdiiDuTPIiq7Bv-yMR0/view?usp=drivesdk",
+      "size_bytes": 253534,
+      "line_count": 5344,
+      "sha256": "957c4ed0726682fd364ada5589e2acccd75fb1c23c54c89cdfa9ede690ca4a40",
+      "pack_version": "38.0.0",
+      "max_version_resolve": 190
+    },
+    "qa_contact_sheet_jpg": {
+      "file_name": "PG30_audit_v38_qa.jpg",
+      "file_id": "1y_Qi-egGq-3dBuS_mfmF71jFpw0r1OVR",
+      "view_url": "https://drive.google.com/file/d/1y_Qi-egGq-3dBuS_mfmF71jFpw0r1OVR/view?usp=drivesdk",
+      "size_bytes": 954184,
+      "sha256": "bf4a2742af083e1cc3992b211901246164743b58868afb6726b33845d088db25",
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 11366.44,
+      "edge_density": 0.3108,
+      "bytes_per_pixel": 3.9758
+    }
+  },
+  "new_v38_hard_gates": [
+    "G69_GLB_MATERIAL_TEXTURE_INDEX_AND_TEXCOORD_BOUNDS_GUARD",
+    "G70_GLB_ACCESSOR_COMPONENT_AND_SPARSE_BOUNDS_GUARD",
+    "J31_JSON_NO_SURROGATE_CODEPOINTS_AND_SCHEMA_UTF8_GUARD",
+    "I31_JPEG_NO_TRUNCATED_RST_AND_VALID_EOI_GUARD"
+  ],
+  "new_v38_self_tests": [
+    "T125_GLB_G69_OUT_OF_RANGE_TEXTURE_INDEX_REJECTED",
+    "T126_GLB_G70_INVALID_ACCESSOR_COMPONENT_TYPE_REJECTED",
+    "T127_JSON_J31_LONE_SURROGATE_CODEPOINT_REJECTED",
+    "T128_JPG_I31_OUT_OF_ORDER_RST_MARKER_REJECTED"
+  ],
+  "triad_audit_results": {
+    "triad_hard_gates_passed": 132,
+    "triad_hard_gates_total": 132,
+    "glb_gates": "70/70 PASS (G1-G70)",
+    "json_gates": "31/31 PASS (J1-J31)",
+    "jpg_gates": "31/31 PASS (I1-I31)",
+    "self_tests": "128/128 PASS (T01-T128)",
+    "live_glb_benchmark": "bld_crossbow_tower_l1_l3_v36.glb",
+    "live_json_benchmark": "aulac_lore_balance_v37.json",
+    "self_jpg_benchmark": "PG30_audit_v38_qa.jpg",
+    "visual_qa_verdict": "PASS"
+  }
+}

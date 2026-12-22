@@ -1,0 +1,215 @@
+{
+  "schema_version": "27.0.0",
+  "job_id": "REFINE_PG14_v27",
+  "task_id": "PG14",
+  "asset_name": "Tháp Nỏ Thần / Liên Châu Nỏ Cổ Loa (L1–L3 + Turret)",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG08",
+  "worker_id": "pg08_e5b4",
+  "version": "27.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v27.py (Official PG30 v27.0.0)",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-19T05:11:30Z",
+  "generated_at_utc": "2026-12-19T05:11:30Z",
+  "deliverables": {
+    "glb_filename": "bld_crossbow_tower_l1_l3_v27.glb",
+    "glb_size_bytes": 554640,
+    "glb_size_kb": 541.64,
+    "glb_sha256": "be47cdde3790928da5db12257e5c2a02195be8df841a70bdfada923e171a0d38",
+    "contact_sheet_filename": "PG14_crossbow_tower_v27_qa.jpg",
+    "contact_sheet_size_bytes": 579784,
+    "contact_sheet_sha256": "4e3d41196fee70dfd551cc09d3fe8547944ff712f301e75221f11d60d157a0aa",
+    "contact_sheet_dimensions": "1600x1200",
+    "contact_sheet_chroma": "4:4:4"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV27UBO",
+    "extends": "AuLacLightingV26UBO",
+    "layout": "std140",
+    "total_bytes": 1568,
+    "vec4_slots": 98,
+    "total_uniforms": 100,
+    "source_file": "env_sky_lighting_presets.json",
+    "source_drive_id": "1egFtBmKLAExMfJsXK-OWDmc9-GSFGWzL",
+    "source_sha256": "3b68510d935846fd8a9572913b688742c6df3c3496312bd39d20d3c13b38abc1",
+    "slots_v27": [
+      "Slot 94 (1504 B): uCoLoaTerracottaGlazeDew",
+      "Slot 95 (1520 B): uDongSonBronzeDrumFresnel",
+      "Slot 96 (1536 B): uRedRiverMonsoonCanopySSS",
+      "Slot 97 (1552 B): uAuLacTorchSmokeVolumetric"
+    ]
+  },
+  "baseline_comparison": {
+    "baseline_version": "26.0.0",
+    "baseline_glb": "bld_crossbow_tower_l1_l3_v26.glb",
+    "baseline_size_bytes": 560180,
+    "v27_size_bytes": 554640,
+    "delta_bytes": -5540,
+    "delta_pct": -0.99,
+    "welded_exact_duplicate_verts": 0,
+    "upgrade_highlights": [
+      "Adaptive 5-filter & 5-palette-ordering bit-exact lossless PLTE8 PNG optimization across 4/4 PBR maps (PSNR = inf, normal_map_max_dev=1.5e-05, 0.0% negZ)",
+      "Lossless exact-attribute vertex deduplication (-0 duplicate verts, 0 geometry/UV/normal change) and 0 B BIN bloat",
+      "Synced asset.extras to AuLacLightingV27UBO (1,568 B / 98 vec4 / Slots 94-97 from env_sky_lighting_presets.json v27.0.0)",
+      "Certified 88/88 Triad Hard Gates PASS on Official PG30 Audit Pack v27.0.0 (48/48 GLB incl. G47/G48 + 20/20 JSON incl. J20 + 20/20 JPG incl. I20)"
+    ]
+  },
+  "geometry_and_pbr_metrics": {
+    "filename": "bld_crossbow_tower_l1_l3_v27.glb",
+    "size_bytes": 554640,
+    "size_kb": 541.64,
+    "sha256": "be47cdde3790928da5db12257e5c2a02195be8df841a70bdfada923e171a0d38",
+    "total_tris": 3376,
+    "total_verts": 6932,
+    "draw_calls": 1,
+    "total_primitives": 4,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 3.66e-08,
+    "max_tangent_len_err": 3.53e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 28,
+    "buffer_views_used": 28,
+    "mean_winding_dot": 0.9998,
+    "bin_bloat_bytes": 2,
+    "orm_roughness_mean": 0.6415,
+    "vertex_ao_meshes": 4,
+    "vertex_ao_mean": 0.6465,
+    "max_axis_extent_m": 7.85
+  },
+  "texture_metrics": {
+    "albedo": {
+      "orig_bytes": 72958,
+      "new_bytes": 68587,
+      "delta_bytes": -4371,
+      "uniq_colors": 148,
+      "mode": "P",
+      "strategy": "nn_rgb_fadapt_flt",
+      "psnr_db": "inf (bit-exact)"
+    },
+    "normal": {
+      "orig_bytes": 67528,
+      "new_bytes": 67528,
+      "delta_bytes": 0,
+      "uniq_colors": 213,
+      "mode": "P",
+      "strategy": "orig",
+      "psnr_db": "inf (bit-exact)"
+    },
+    "orm": {
+      "orig_bytes": 23870,
+      "new_bytes": 22835,
+      "delta_bytes": -1035,
+      "uniq_colors": 51,
+      "mode": "P",
+      "strategy": "nn_rgb_f4_flt",
+      "psnr_db": "inf (bit-exact)"
+    },
+    "emissive": {
+      "orig_bytes": 7858,
+      "new_bytes": 7858,
+      "delta_bytes": 0,
+      "uniq_colors": 64,
+      "mode": "P",
+      "strategy": "orig",
+      "psnr_db": "inf (bit-exact)"
+    }
+  },
+  "contact_sheet_metrics": {
+    "filename": "PG14_crossbow_tower_v27_qa.jpg",
+    "size_bytes": 579784,
+    "size_kb": 566.2,
+    "sha256": "4e3d41196fee70dfd551cc09d3fe8547944ff712f301e75221f11d60d157a0aa",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.7984,
+    "rgb_std": 0.1906,
+    "laplacian_sharpness": 2425.32,
+    "chroma_spread": 0.101,
+    "luma_entropy_bits": 6.708,
+    "midtone_spread": 0.4804,
+    "rgb_channel_ratio": 1.072,
+    "edge_density": 0.1527,
+    "bytes_per_pixel": 2.4158,
+    "min_quadrant_std": 0.1588,
+    "contrast_span_90": 0.5937,
+    "mean_rgb_val": 0.2486,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0093,
+    "saturation_mean": 0.3442,
+    "color_cast_ratio": 1.072,
+    "top_border_luma": 0.099,
+    "bot_border_luma": 0.094,
+    "center_std": 0.1762,
+    "center_edge_density": 0.0706,
+    "neon_clip_pct": 0.0024,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  },
+  "hierarchy": {
+    "levels": [
+      "Level_1",
+      "Level_2",
+      "Level_3",
+      "turret"
+    ],
+    "turret_parent": "Level_3",
+    "turret_translation": [
+      0.0,
+      5.74,
+      0.0
+    ],
+    "meshes": [
+      {
+        "name": "Level_1_Mesh",
+        "tris": 742,
+        "verts": 1517
+      },
+      {
+        "name": "Level_2_Mesh",
+        "tris": 638,
+        "verts": 1329
+      },
+      {
+        "name": "Level_3_Mesh",
+        "tris": 1122,
+        "verts": 2269
+      },
+      {
+        "name": "turret_Mesh",
+        "tris": 874,
+        "verts": 1817
+      }
+    ],
+    "total_tris": 3376,
+    "poly_budget_tris": 3500,
+    "draw_calls": 1,
+    "material": "mat_aulac_crossbow_tower_pbr_v27",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m"
+  },
+  "qa_audit_summary": {
+    "audit_pack_version": "27.0.0",
+    "glb_gates_passed": 48,
+    "glb_gates_total": 48,
+    "jpg_gates_passed": 20,
+    "jpg_gates_total": 20,
+    "json_gates_passed": 20,
+    "json_gates_total": 20,
+    "triad_gates_passed": 88,
+    "triad_gates_total": 88,
+    "overall_score": 100.0,
+    "verdict": "PASS"
+  }
+}

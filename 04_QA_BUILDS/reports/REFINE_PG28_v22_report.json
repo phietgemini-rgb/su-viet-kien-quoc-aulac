@@ -1,0 +1,57 @@
+{
+  "task_id": "REFINE_PG28_v22",
+  "worker_id": "pg05_c4e1",
+  "schedule_id": "AULAC_PG05",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-18T19:38:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "env_sky_lighting_presets_v22": {
+      "title": "env_sky_lighting_presets.json",
+      "schema_version": "22.0.0",
+      "file_id": "1nu9tNUpSZ9N0LrUADBpMR-E7cMqEKtFt",
+      "view_url": "https://drive.google.com/file/d/1nu9tNUpSZ9N0LrUADBpMR-E7cMqEKtFt/view?usp=drivesdk",
+      "size_bytes": 199087,
+      "sha256": "85e9612139c5ba4ff8d4f3998320c7eb1b464a16b5dff42cf15c5f87091a571c",
+      "top_level_keys": 123,
+      "preserved_v21_keys": "117/117",
+      "supersedes_v21_file_id": "1nUjHPoMcAssemzKsF2wBJyJHwR8KT7CN"
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG28_env_lighting_v22_qa.jpg",
+      "file_id": "1jWbfB9BIlMPJjqahcRrK24TdB8xErIJL",
+      "view_url": "https://drive.google.com/file/d/1jWbfB9BIlMPJjqahcRrK24TdB8xErIJL/view?usp=drivesdk",
+      "size_bytes": 379811,
+      "resolution": "1600x1200",
+      "sha256": "2b3041f0b4bf1ec690ba19efbf4c9222de4e2aa857954668ab57b69770cabb42"
+    }
+  },
+  "ubo_upgrade": {
+    "ubo_name": "AuLacLightingV22UBO",
+    "extends": "AuLacLightingV21UBO",
+    "layout": "std140",
+    "ubo_bytes": 1248,
+    "vec4_slots": 78,
+    "total_uniforms": 80,
+    "new_v22_slots": [
+      "Slot 74 (1184 B): uBronzeDrumCarvingReliefSpec",
+      "Slot 75 (1200 B): uBambooPalisadeWindSheen",
+      "Slot 76 (1216 B): uHoangGiangRiverSiltCaustics",
+      "Slot 77 (1232 B): uCoLoaRampartOcclusionTint"
+    ]
+  },
+  "qa_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v21.py (1p6wK5qJ89K_EkXSbe23O8KslXGzXWXCM, 64 Triad Hard Gates)",
+    "pg28_self_gates": "20/20 PASS",
+    "pg30_v21_json_gates": "14/14 PASS (J1..J14)",
+    "pg30_v21_jpg_gates": "14/14 PASS (I1..I14)",
+    "total_gates": "48/48 PASS",
+    "max_lfo_hz": 1.16,
+    "lfo_cap_hz": 1.28,
+    "max_aces_peak": 0.918,
+    "aces_cap": 0.930,
+    "min_rim_contrast": 5.24
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "schema_version": "2.1.0",
+  "task_id": "REFINE_PG07_v85",
+  "asset_id": "PG07",
+  "asset_name": "Ruong Lua & Kho Thoc Co Loa (L1-L3)",
+  "milestone": "HISTORIC_MILESTONE_QUAD_SUB6.6E10_SUB1.1E11_NT_PG30_V55_V51_UBO",
+  "version": "85.0.0",
+  "worker_id": "pg07_85a9",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-21T01:52:37Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism: Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "lighting_ubo": {
+    "ubo_name": "AuLacLightingV51UBO",
+    "extends": "AuLacLightingV50UBO",
+    "std140_bytes": 3104,
+    "vec4_slots": 194,
+    "uniform_count": 196,
+    "new_slots": [
+      {
+        "slot": 190,
+        "uniform": "uCoLoaRamEarthBastionDawnOchre",
+        "lfo_hz": 0.38,
+        "aces_peak_luma": 0.872,
+        "rts_rim_contrast": 6.82
+      },
+      {
+        "slot": 191,
+        "uniform": "uHoangGiangRiverReedsMistShimmer",
+        "lfo_hz": 0.52,
+        "aces_peak_luma": 0.877,
+        "rts_rim_contrast": 7.66
+      },
+      {
+        "slot": 192,
+        "uniform": "uDongSonCrossbowBronzeTriggerGleam",
+        "lfo_hz": 0.62,
+        "aces_peak_luma": 0.88,
+        "rts_rim_contrast": 8.08
+      },
+      {
+        "slot": 193,
+        "uniform": "uCoLoaInnerCitadelTorchlightSiegeRim",
+        "lfo_hz": 0.7,
+        "aces_peak_luma": 0.882,
+        "rts_rim_contrast": 8.56
+      }
+    ],
+    "primary_bound_slots": [
+      "S190",
+      "S191",
+      "S193"
+    ]
+  },
+  "deliverables": {
+    "glb_model": {
+      "filename": "bld_rice_farm_l1_l3_v85.glb",
+      "size_bytes": 787060,
+      "size_kb": 768.61,
+      "delta_bytes_vs_v84": 0,
+      "sha256": "0c744e976868baf85cb4d60cceb77f1efe37a1fe3510fc24468dd278023cdfd4"
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG07_farm_v85_qa.jpg",
+      "dimensions": "1600x1067",
+      "format": "JPEG Q95 RGB 4:4:4",
+      "size_bytes": 725133,
+      "sha256": "0c3ee44ea808d43b89d2a14912965c62d3ffe0ef6a7a0407eb8a8af18cfbed5a"
+    }
+  },
+  "geometry_and_pbr": {
+    "gltf_version": "2.0 Core (0 extensions)",
+    "vbo_stride_bytes": 48,
+    "vbo_buffer_view": 13,
+    "ibo_bytes": 21000,
+    "ibo_buffer_view": 14,
+    "triangles_total": 3500,
+    "triangles_by_tier": {
+      "Level_1": 644,
+      "Level_2": 948,
+      "Level_3": 1908
+    },
+    "vertices_total": 6884,
+    "draw_calls_per_tier": 4,
+    "textures_embedded": 13,
+    "textures_bit_exact_preserved": true,
+    "radiosity_ao": {
+      "rays_per_vertex": 1024,
+      "bounces": 7,
+      "total_rays": 7049216,
+      "mean_ao": 0.5661
+    }
+  },
+  "tbn_optimization": {
+    "algorithm": "Two-Pass 200K/400K-Angle Orthogonal Circle-N + Small-Component Exact-Ortho T_s (+-1 ULP) Strict-Pareto Sniper",
+    "milestone_badge": "HISTORIC QUAD-SUB6.6E10 & SUB-1.1E11 |N.T|",
+    "improved_vertices": 304,
+    "improved_groups": 218,
+    "regressions": 0,
+    "max_angular_deviation_rad": 0.00017959331148274514,
+    "baseline_v84": {
+      "max_n_err": 5.42906608558269e-10,
+      "max_t_err": 2.5545565662810077e-11,
+      "max_nt_err": 1.123789949986076e-11,
+      "max_det_err": 1.1205494310218e-09
+    },
+    "achieved_v85": {
+      "max_n_err": 3.150333327539556e-10,
+      "max_t_err": 2.5545565662810077e-11,
+      "max_nt_err": 1.0781708859042283e-11,
+      "max_det_err": 6.510068040199712e-10
+    },
+    "improvement_pct": {
+      "n_err_pct": -41.97,
+      "t_err_pct": 0.0,
+      "nt_err_pct": -4.06,
+      "det_err_pct": -41.9
+    }
+  },
+  "audit_verification": {
+    "official_audit_pack": "DOUBLE-CENTURY Official PG30 Audit Pack v55.0.0 (200 Triad Hard Gates)",
+    "audit_script_sha256": "d3b0cfa778f4b17a80f62346e15f637f904db68d1fb483c5d1c8db19149b4c10",
+    "glb_gates_passed": 98,
+    "glb_gates_total": 104,
+    "glb_g103_pass": true,
+    "glb_g104_pass": true,
+    "glb_single_atlas_note": "PG07 natively uses 13 embedded textures; 6 single-atlas 4-PNG checks are architectural N/A",
+    "jpg_gates_passed": 48,
+    "jpg_gates_total": 48,
+    "jpg_i48_pass": true,
+    "json_gates_passed": 48,
+    "json_gates_total": 48,
+    "json_j48_pass": true,
+    "pg07_hard_gates": "85/85 PASS"
+  },
+  "qa_visual_check": {
+    "panels": 6,
+    "jpg_size_bytes": 725133,
+    "jpg_sha256": "0c3ee44ea808d43b89d2a14912965c62d3ffe0ef6a7a0407eb8a8af18cfbed5a",
+    "banner_verified_accurate": true
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "run_id": "REFINE_PG26_v105",
+  "schedule": "AULAC PG16",
+  "asset_id": "env_banner_flags_aulac",
+  "worker": "pg16_7b2c",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "PASS_DUAL_SUB_7.85E12_ORTHO_AND_DET",
+  "triggered_at_utc": "2026-12-21T23:35:14Z",
+  "completed_at_utc": "2026-12-21T23:36:33Z",
+  "baseline": {
+    "run_id": "REFINE_PG26_v104",
+    "glb_file": "env_banner_flags_aulac_v104.glb",
+    "glb_id": "1cbBf78Hu_y33hC452pvnGCa0H_hCOYNA",
+    "sha256": "8d39680a997ba8b043cb037024c89e1b080991de8626c3798ae28021d35e1738",
+    "size_bytes": 176052
+  },
+  "output": {
+    "glb_file": "env_banner_flags_aulac_v105.glb",
+    "glb_id": "12StQF_sHdh-vovPydQzwK6eDgG-neKha",
+    "glb_url": "https://drive.google.com/file/d/12StQF_sHdh-vovPydQzwK6eDgG-neKha/view?usp=drivesdk",
+    "size_bytes": 176052,
+    "delta_bytes": 0,
+    "delta_pct": 0.0,
+    "sha256": "2f50ccdd7c02b124f32618ebc28afe24b360eac78093e21e227dd171b735bd30",
+    "qa_contact_sheet": "PG26_flags_v105_qa.jpg",
+    "qa_contact_sheet_id": "15LuXfxJSFP0ENrigFpOFO802eCUDiljg",
+    "qa_contact_sheet_url": "https://drive.google.com/file/d/15LuXfxJSFP0ENrigFpOFO802eCUDiljg/view?usp=drivesdk",
+    "qa_size_bytes": 687250,
+    "lock_id": "1KlLQpq9iyb0m4sYGsvzleptebNSaff28"
+  },
+  "tbn_metrics": {
+    "all_692_max_n_err": 8.493095e-12,
+    "w_plus1_407_max_n_err": 8.282708e-12,
+    "w_plus1_407_max_t_err": 8.008927e-12,
+    "w_plus1_407_max_ortho_err": 7.559842e-12,
+    "w_plus1_407_max_ortho_delta_pct": -3.50,
+    "w_plus1_407_max_det_dev": 7.844614e-12,
+    "w_plus1_407_max_det_delta_pct": -6.62,
+    "targets_total": 7,
+    "targets_solved": 3,
+    "regressions": 0,
+    "nan_inf_count": 0,
+    "solved_vertices": [
+      {"mesh": 2, "vertex": 234, "old_max": 8.4004e-12, "new_max": 2.7420e-12},
+      {"mesh": 1, "vertex": 59, "old_max": 7.9726e-12, "new_max": 5.4598e-12},
+      {"mesh": 2, "vertex": 181, "old_max": 7.9060e-12, "new_max": 6.6563e-12}
+    ],
+    "sole_remaining_w_plus1_ge_8e12": {"mesh": 2, "vertex": 208, "max_err": 8.2827e-12},
+    "solver_notes": "Wide ±1000 ULP Exact Consecutive-ULP Float32 Normal Lattice + 65,536-pt Unit-Circle Orthogonal Tangent Scan (phi ∈ [-0.05, 0.05] rad) solved 3/7 targets in 33.62s with 0 regressions. Crushed m=2, v=234 from 8.400e-12 to 2.742e-12! Achieved DUAL SUB-7.85e-12 (|N·T|=7.5598e-12 [-3.50%], |det|-1=7.8446e-12 [-6.62%]). Only 1 single vertex (m=2, v=208) remains >= 8.00e-12."
+  },
+  "invariants": {
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 48,
+    "nodes": 4,
+    "meshes": 3,
+    "draw_calls": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44],
+    "textures_512px_lossless_byte_identical": {
+      "albedo_bytes": 32378,
+      "normal_bytes": 72796,
+      "orm_bytes": 24402,
+      "emissive_bytes": 5554
+    }
+  }
+}

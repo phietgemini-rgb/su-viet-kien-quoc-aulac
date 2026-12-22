@@ -1,0 +1,166 @@
+{
+  "schema_version": "36.0.0",
+  "job_id": "REFINE_PG18_v36",
+  "task_id": "PG18",
+  "target_version": "v36",
+  "previous_version": "v35",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_name": "Cầu Gỗ / Cầu Đá Vòm / Thượng Gia Hạ Kiều Cổ Loa L1-L3 (Co Loa Bridges L1-L3)",
+  "worker_id": "pg13_fab4",
+  "schedule_id": "AULAC_PG13",
+  "account": "phiet.gemini@gmail.com",
+  "status": "passed",
+  "started_at_utc": "2026-12-19T20:25:41Z",
+  "finished_at_utc": "2026-12-19T20:28:50Z",
+  "style_contract": {
+    "contract_file": "ASSET_STYLE_CONTRACT.json",
+    "contract_version": "2.0",
+    "project_config_version": "2.1",
+    "art_style": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+    "coordinate_system": "+Y up, +Z front, 1 unit = 1m, bottom-center pivot (0.0, min_y=0.0, 0.0)"
+  },
+  "audit_pack": {
+    "file": "qa_buildings_env_audit_pack_v35.py",
+    "drive_file_id": "1AMVnSK2KHvYGXpe1ypWKjxHL2eSLXLmq",
+    "version": "35.0.0",
+    "triad_gates_total": 120,
+    "glb_gates": "64/64",
+    "json_gates": "28/28",
+    "jpg_gates": "28/28",
+    "triad_verdict": "120/120 PASS"
+  },
+  "lighting_sync": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "drive_file_id": "1f5tMcadAeLZd7OQyBgmmoYVxzMaAp_9f",
+    "ubo_name": "AuLacLightingV35UBO",
+    "ubo_bytes": 2080,
+    "vec4_slots": 130,
+    "total_uniforms": 132,
+    "new_v35_slots": [
+      "Slot 126: uCoLoaTerracottaTileDewIridescence",
+      "Slot 127: uLacVietBambooWovenScreenSubsurface",
+      "Slot 128: uDongSonBronzeDrumGildedSpecular",
+      "Slot 129: uAuLacRiverFogTorchVolumetricScatter"
+    ],
+    "photosensitive_lfo_cap_hz": 1.28,
+    "max_lfo_hz": 1.0,
+    "aces_peak_luma": 0.9
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_bridge_wooden_stone_v36.glb",
+      "drive_file_id": "1H4lCDRzPC_s1PkwMPjJQYWYOxjq32h2_",
+      "folder": "02_ASSETS_3D/buildings",
+      "size_bytes": 441116,
+      "size_kb": 430.78,
+      "delta_vs_v35_bytes": -160,
+      "sha256": "8f16fe6ea252abb0be518c71a3a0b260ad446ec3aecb1087a593b2113dd913a3"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG18_bridge_wooden_stone_v36_qa.jpg",
+      "drive_file_id": "1GwWcwROfRV-HzdyxIH3pGtlvbllPSLeQ",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "size_bytes": 422172,
+      "resolution": "1600x1200",
+      "quality": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "626854c5f5693940ec877f0c722e5279e7c95260b633281642e25ae7b46d46c7",
+      "visual_inspection": "PASS (zero overlapping text, zero clipping)"
+    }
+  },
+  "technical_upgrades_v35_to_v36": {
+    "vbo_layout": "52-Byte Interleaved Core glTF 2.0 VBO (10 BufferViews, 0 B BIN bloat, explicit mode=4 G61, acyclic G62, canonical 2-chunk 4B alignment G63, valid byteStride & accessor alignment G64)",
+    "geometry_totals": {
+      "triangles": 3372,
+      "vertices": 6714,
+      "tiers": 3,
+      "draw_calls": 1
+    },
+    "radiosity_ao": {
+      "algorithm": "2,048-Ray 8-Bounce Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+      "primary_rays": 13750272,
+      "ao_mean": 0.498892,
+      "tiers": {
+        "Level_1": {
+          "triangles": 916,
+          "vertices": 1805,
+          "rays": 3696640,
+          "ao_mean": 0.492166,
+          "b8_delta": 1.3232687365537581e-06,
+          "max_n_dev": 2.413115973709523e-08,
+          "max_t_dev": 2.643099739074728e-08,
+          "max_ortho": 3.640307499885864e-10,
+          "acmr": 1.9705,
+          "atvr": 1.0
+        },
+        "Level_2": {
+          "triangles": 904,
+          "vertices": 1808,
+          "rays": 3702784,
+          "ao_mean": 0.555147,
+          "b8_delta": 9.653180108122972e-07,
+          "max_n_dev": 1.876899458075343e-08,
+          "max_t_dev": 2.4234806383915952e-08,
+          "max_ortho": 9.299003297554847e-45,
+          "acmr": 2.0,
+          "atvr": 1.0
+        },
+        "Level_3": {
+          "triangles": 1552,
+          "vertices": 3101,
+          "rays": 6350848,
+          "ao_mean": 0.470008,
+          "b8_delta": 2.1798344763946077e-06,
+          "max_n_dev": 1.8000425927588992e-08,
+          "max_t_dev": 2.9158543912721768e-08,
+          "max_ortho": 2.007388993918724e-08,
+          "acmr": 1.9981,
+          "atvr": 1.0
+        }
+      }
+    },
+    "tbn_precision": {
+      "algorithm": "3-Pass Float64 Gram-Schmidt + 3,600-Pair Coupled Joint 3D (±3 ULP)^3 Float32 TBN",
+      "max_n_unit_dev": 2.413115973709523e-08,
+      "max_t_unit_dev": 2.9158543912721768e-08,
+      "max_n_dot_t": 2.007388993918724e-08
+    },
+    "vertex_cache_forsyth_lru32": {
+      "mean_acmr": 1.9895,
+      "mean_atvr": 1.0,
+      "atvr_perfect_tiers": "3/3"
+    },
+    "textures": {
+      "count": 4,
+      "bit_exact_lossless": true,
+      "normal_map_max_dev": 1.5e-05,
+      "total_v35_bytes": 67174,
+      "total_v36_bytes": 67169,
+      "maps": {
+        "albedo": {
+          "v35_bytes": 23333,
+          "v36_bytes": 23328,
+          "delta_bytes": -5,
+          "codec": "zopfli80_bitexact"
+        },
+        "normal": {
+          "v35_bytes": 19382,
+          "v36_bytes": 19382,
+          "delta_bytes": 0,
+          "codec": "orig_kept"
+        },
+        "orm": {
+          "v35_bytes": 23411,
+          "v36_bytes": 23411,
+          "delta_bytes": 0,
+          "codec": "orig_kept"
+        },
+        "emissive": {
+          "v35_bytes": 1048,
+          "v36_bytes": 1048,
+          "delta_bytes": 0,
+          "codec": "orig_kept"
+        }
+      }
+    }
+  }
+}

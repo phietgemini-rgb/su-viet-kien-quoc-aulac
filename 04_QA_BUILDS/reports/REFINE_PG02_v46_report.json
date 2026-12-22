@@ -1,0 +1,101 @@
+{
+  "version": "46.0.0",
+  "job_id": "REFINE_PG02_v46",
+  "task_id": "PG02",
+  "wave": "v46",
+  "milestone": "MILESTONE 300 Top-Level Keys & 102/102 Combined Applicable Gates PASS (39/39 JSON + 39/39 JPG + 24/24 PG02 Self-Gates) under Official PG30 Audit Pack v46.0.0",
+  "schedule": "AULAC_PG30",
+  "worker_id": "pg30_0bdf",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-20T16:08:00Z",
+  "create_only_enforced": true,
+  "lock_file": {
+    "title": "REFINE_PG02_v46.lock.json",
+    "drive_file_id": "1qeyOb8tvh9PBGgev6qD9ZpiyPc1qsjry",
+    "view_url": "https://drive.google.com/file/d/1qeyOb8tvh9PBGgev6qD9ZpiyPc1qsjry/view?usp=drivesdk"
+  },
+  "baseline_v45": {
+    "title": "buildings_catalog_v45.json",
+    "drive_file_id": "13M1CE8YqK_jHl01IOoFuwDKVlqqNUQFV",
+    "size_bytes": 752172,
+    "sha256": "40c563a60dbce7cee119e2407aed3f549c826c52ab67f505136aa338552ed876",
+    "top_level_keys": 293,
+    "max_depth": 7
+  },
+  "deliverables": {
+    "catalog_json": {
+      "title": "buildings_catalog_v46.json",
+      "folder": "01_DATA_REFS/specs",
+      "drive_file_id": "18LxYdSmxkpGmnkYyk9IQe-m3QHpXyS3J",
+      "view_url": "https://drive.google.com/file/d/18LxYdSmxkpGmnkYyk9IQe-m3QHpXyS3J/view?usp=drivesdk",
+      "size_bytes": 763952,
+      "size_delta_bytes": 11780,
+      "sha256": "affb277a4bffee5cefec51ae0cd9f34542f16b640ab89c06fb3b0c36e68a9fe4",
+      "schema_version": "46.0.0",
+      "top_level_keys": 300,
+      "preserved_v1_v45_keys": 293,
+      "v46_keys_added": 7,
+      "max_depth": 7,
+      "buildings_count": 10,
+      "tiers_count": 30,
+      "monotonic_ehp_and_cost": true
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG02_buildings_catalog_v46_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1bm2EQXacWzYdMdmk7EMWx1q-FxluNx07",
+      "view_url": "https://drive.google.com/file/d/1bm2EQXacWzYdMdmk7EMWx1q-FxluNx07/view?usp=drivesdk",
+      "size_bytes": 825777,
+      "sha256": "1d4a9af155d0021629966bcbedc70e0093e3714a014e14fd7e020c83fc3010f5",
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 5585.77,
+      "luma_entropy_bits": 5.081,
+      "visual_qa_verified": true
+    }
+  },
+  "wave_v46_sync": {
+    "official_audit_pack": {
+      "title": "qa_buildings_env_audit_pack_v46.py",
+      "drive_file_id": "1d0Lg7_Ynz8Q2wpp8oIwgR1aySaUfiyKw",
+      "view_url": "https://drive.google.com/file/d/1d0Lg7_Ynz8Q2wpp8oIwgR1aySaUfiyKw/view?usp=drivesdk",
+      "triad_hard_gates": 164,
+      "self_tests": 160,
+      "new_v46_gates": [
+        "G85",
+        "G86",
+        "J39",
+        "I39"
+      ]
+    },
+    "lighting_presets_v46": {
+      "title": "env_sky_lighting_presets.json",
+      "drive_file_id": "1Ed8ZHKUW-19shhcR_CC_P7q1rdM5FEzi",
+      "view_url": "https://drive.google.com/file/d/1Ed8ZHKUW-19shhcR_CC_P7q1rdM5FEzi/view?usp=drivesdk",
+      "ubo_name": "AuLacLightingV46UBO",
+      "ubo_bytes_std140": 2784,
+      "ubo_vec4_count": 174,
+      "uniforms_count": 176,
+      "slots_added": [
+        "170: uCoLoaLimTimberCourtyardSunSheen (0.48 Hz)",
+        "171: uHoangGiangSluiceFoamCausticGlint (0.62 Hz)",
+        "172: uDongSonLacBirdBronzePatinaRim (0.72 Hz)",
+        "173: uCoLoaSpiralBastionDuskBeacon (0.78 Hz)"
+      ],
+      "safety_bounds": {
+        "lfo_hz": "0.78 <= 1.28",
+        "aces_peak": "0.879 <= 0.93",
+        "rts_rim_ratio": "6.52x - 8.26x >= 5.10x"
+      }
+    }
+  },
+  "audit_results": {
+    "official_json_gates": "39/39 PASS",
+    "official_jpg_gates": "39/39 PASS",
+    "pg02_self_gates": "24/24 PASS",
+    "combined_applicable_gates": "102/102 PASS"
+  }
+}

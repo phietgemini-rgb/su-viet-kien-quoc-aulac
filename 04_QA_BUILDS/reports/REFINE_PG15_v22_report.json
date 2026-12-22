@@ -1,0 +1,59 @@
+{
+  "task_id": "REFINE_PG15_v22",
+  "base_task_id": "PG15",
+  "version": "22.0",
+  "worker_id": "pg15_5a60",
+  "status": "COMPLETED",
+  "completed_at": "2026-12-18T09:29:40Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "asset": {
+    "filename": "bld_watchtower_bell_v22.glb",
+    "drive_id": "105ujwIwhqmAJJUd0JHqJh_1V02RWf_ng",
+    "view_url": "https://drive.google.com/file/d/105ujwIwhqmAJJUd0JHqJh_1V02RWf_ng/view?usp=drivesdk",
+    "file_size_bytes": 760648,
+    "file_size_mb": 0.725,
+    "max_mb_budget": 1.5,
+    "format": "glTF 2.0 binary (.glb)"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG15_watchtower_qa_v22.jpg",
+    "drive_id": "1V14ottHRNcQcK_Fz0PCGGcFAJWA_SFVY",
+    "view_url": "https://drive.google.com/file/d/1V14ottHRNcQcK_Fz0PCGGcFAJWA_SFVY/view?usp=drivesdk",
+    "file_size_bytes": 257784,
+    "resolution": "1440x960",
+    "format": "JPEG Q92",
+    "visual_qa_passed": true
+  },
+  "geometry_metrics": {
+    "triangles": 3494,
+    "triangle_budget": 3500,
+    "vertices": 7306,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "draw_call_breakdown": {
+      "Foundation_RammedEarth": 322,
+      "Timber_Tower_Structure": 1264,
+      "Curved_Terracotta_Roof": 348,
+      "DongSon_Drum_And_Beacon": 1560
+    },
+    "bbox_min": [-4.83, 0.0, -3.3888],
+    "bbox_max": [4.83, 11.12, 3.67],
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "max_normal_deviation": 1.1920928955078125e-07
+  },
+  "textures": {
+    "packed_maps": 4,
+    "resolution": "512x512 PNG",
+    "atlas_layout": "4x2 full-frame (TILE 128x256, 0% empty)",
+    "channels": ["Albedo (sRGB)", "Normal (TS)", "ORM (AO/R/M)", "Emissive"]
+  },
+  "upgrades_v22": [
+    "Tối ưu gọn lưới đồng (-36 tris: giảm phân đoạn 2 đai chuông từ 16 xuống 12, 2 đỉnh bờ nóc từ 8 xuống 6, bỏ 2 nắp đỉnh cột cờ sừng mái siêu nhỏ) giúp giảm 12 đỉnh và nhẹ hơn v21 (-408 byte).",
+    "Bổ sung cặp ốp gờ đồng bảo vệ giữa viền sàn tầng trên hai mặt hông +X/-X (+24 tris).",
+    "Bổ sung 4 đuôi nheo đỏ-vàng (swallow-tail streamer tips) dưới 4 đại trướng thẳng đứng (+8 tris, double-sided).",
+    "Bổ sung cặp sừng vương miện đồng hai bên kim cương mặt trời đỉnh bờ nóc (+4 tris, double-sided)."
+  ],
+  "lock_file_id": "1gF8C3dq2szL5ksW9m76r3M8dxVK7BZo0"
+}

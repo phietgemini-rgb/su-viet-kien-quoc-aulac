@@ -1,0 +1,78 @@
+{
+  "report_id": "REFINE_PG04_v14_report",
+  "refine_id": "REFINE_PG04_v14",
+  "job_id": "REFINE_PG04_v14",
+  "task_id": "PG04",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg05_b4d2",
+  "owner_account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG05",
+  "status": "PASS",
+  "qa_score": 100,
+  "started_utc": "2026-12-18T06:39:48Z",
+  "completed_utc": "2026-12-18T06:42:20Z",
+  "wave_milestone": "Advances Wave v14 to 26/30 (PG04 Audio & Soundscape Architecture v14.0.0 synced with PG28 v14 736B UBO, PG20 v14 Armory & PG30 v14 36 Hard Gates)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism + PG28 v14 736B AuLacLightingV14UBO + PG20 v14 Armory + PG30 v14 J1..J7 & I1..I7)",
+  "baseline_v13_ref": {
+    "spec_file_id": "1OPvkq-m-FlTezcsX9LI4gdA1kd7J7cXE",
+    "report_file_id": "1Nk71nVnKEMFt7E-EZ5MrqmuZGIA--8fp"
+  },
+  "lock_file_id": "1Fpqr8O8Q8sZNajJ4tewqI7NLKF2-6OXE",
+  "deliverables": {
+    "spec_json": {
+      "title": "audio_sfx_spec_v14.json",
+      "folder_path": "01_DATA_REFS/specs/audio_sfx_spec_v14.json",
+      "drive_file_id": "11AYbThHiV4eJiRrrVzvhXvLm6KUwfKIS",
+      "view_url": "https://drive.google.com/file/d/11AYbThHiV4eJiRrrVzvhXvLm6KUwfKIS/view?usp=drivesdk",
+      "size_bytes": 112361,
+      "sha256": "517376b0288767cf32e8d29b6cb5950f7c6eb251eb4272b661987c4125d4fd7e",
+      "schema_version": "14.0.0"
+    },
+    "qa_contact_sheet": {
+      "title": "PG04_audio_v14_qa.jpg",
+      "folder_path": "04_QA_BUILDS/contact_sheets/PG04_audio_v14_qa.jpg",
+      "drive_file_id": "149sYcl--8q6AOl6ZbcPIzPlOGUFbGjZz",
+      "view_url": "https://drive.google.com/file/d/149sYcl--8q6AOl6ZbcPIzPlOGUFbGjZz/view?usp=drivesdk",
+      "format": "JPEG Q95",
+      "dimensions": [1600, 1080],
+      "aspect_ratio": 1.481,
+      "luma_dynamic_range_p99_p01": 0.7414,
+      "laplacian_sharpness": 2304.95,
+      "size_bytes": 523132,
+      "sha256": "b1b70f6cc8916f2fe9e60c4ec18be1abaf60b05173d1a592abd2ad2d4bcfb0e9"
+    }
+  },
+  "qa_metrics": {
+    "zero_external_mp3_dependencies": true,
+    "sample_rate_hz": 48000,
+    "max_concurrent_voices": 24,
+    "dsp_cpu_budget_pct": 3.4,
+    "gc_alloc_bytes_per_quantum": 0,
+    "target_integrated_lufs": -16.0,
+    "measured_master_lufs": -16.33,
+    "peak_ceiling_dbtp": -1.0,
+    "measured_peak_dbtp": -7.06,
+    "pentatonic_scales_count": 12,
+    "motifs_count": 22,
+    "dynamic_music_states_count": 13,
+    "sfx_and_instrument_presets_count": 46,
+    "pbr_material_impact_profiles_count": 24,
+    "vo26_runtime_hooks_count": 44,
+    "v13_keys_preserved": 44,
+    "v14_total_top_keys": 48,
+    "json_max_nesting_depth": 6,
+    "ascii_control_char_count": 0,
+    "hard_gates_passed": "20/20 (A1..A20) + PG30 v14 J1..J7 (7/7) + I1..I7 (7/7) = 34/34 PASS",
+    "duplicate_key_count": 0,
+    "utf8_clean_verified": true,
+    "nan_inf_count": 0,
+    "placeholder_count": 0,
+    "visual_qa_inspected": true
+  },
+  "v14_upgrades_summary": [
+    "Bảo toàn 100% 44/44 khóa cấp cao v1..v13 và mở rộng lên 48 khóa (Schema 14.0.0, 112.361 B, độ sâu lồng 6 <= 24, 0 ký tự điều khiển ASCII, 0 U+FFFD, 0 khóa trùng lặp).",
+    "Mở rộng 12 thang âm Ngũ cung (+hoang_giang_thuyen_chien_binh_minh), 22 motif (+hoang_giang_war_barge_oar_cadence, +vermilion_banner_citadel_salute) và 13 trạng thái nhạc động (+HOANG_GIANG_RIVER_PATROL).",
+    "Bổ sung 4 preset SFX Web Audio 48 kHz thuần thủ tục (42 -> 46): gió lùa mái tranh/nan tre sheen 0.28, bước quân tường đất nện đá ong Cổ Loa, cờ lệnh sơn son IOR 1.52 & chuông đèn lồng <= 1.65 Hz, và mái chèo/sóng rẽ thuyền chiến sông Hoàng Giang (Beer-Lambert [0.42, 0.21, 0.16]) đồng bộ PG28 v14 (736 B UBO) & PG20 v14.",
+    "Mở rộng 24 vật liệu PBR và 44 VO26 runtime hooks; tổng hợp thực tế 48 kHz đạt -16,33 LUFS / -7,06 dBTP, siết ngân sách CPU <= 3,4% tại 24 voices (0 B GC), ảnh QA đạt độ nét Laplacian 2.304,95 (>= 15,0) & dải động 0,7414 (>= 0,25), vượt trọn 34/34 Hard Gates (20/20 A1..A20 + 7/7 J1..J7 + 7/7 I1..I7)."
+  ]
+}

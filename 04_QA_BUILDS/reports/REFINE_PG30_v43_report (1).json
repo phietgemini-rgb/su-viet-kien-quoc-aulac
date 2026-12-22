@@ -1,0 +1,70 @@
+{
+  "task_id": "REFINE_PG30_v43",
+  "worker_id": "pg06_a7b2",
+  "schedule": "AULAC_PG06",
+  "status": "COMPLETED",
+  "wave": "v43",
+  "priority_pool_closure": "13/13 COMPLETE",
+  "completed_at_utc": "2026-12-20T10:06:30Z",
+  "standard": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "audit_pack_version": "43.0.0",
+  "baseline": {
+    "file": "qa_buildings_env_audit_pack_v42.py",
+    "file_id": "1kJH8neriBgz7WZWvZkmGrhuuc3acOY45",
+    "version": "42.0.0",
+    "triad_gates": 148,
+    "self_tests": 144,
+    "resolver_max": 210
+  },
+  "deliverables": {
+    "audit_pack_py": {
+      "filename": "qa_buildings_env_audit_pack_v43.py",
+      "file_id": "1VaDCHTCj7JBsfIrBPDX_eQLsMBvU54qU",
+      "view_url": "https://drive.google.com/file/d/1VaDCHTCj7JBsfIrBPDX_eQLsMBvU54qU/view?usp=drivesdk",
+      "size_bytes": 303003,
+      "lines": 6387,
+      "sha256": "bd3a59812a85d1be38abd433bd1c3dceb877f590974616b9b2c2d098991bce47"
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG30_audit_v43_qa.jpg",
+      "file_id": "1aMtwXmifB5T6ViD0tgX2ZA4Pe9CPq6c3",
+      "view_url": "https://drive.google.com/file/d/1aMtwXmifB5T6ViD0tgX2ZA4Pe9CPq6c3/view?usp=drivesdk",
+      "size_bytes": 1015970,
+      "dimensions": "1600x1200",
+      "jpeg_spec": "Q95 RGB 4:4:4 EXIF=1",
+      "laplacian_sharpness": 12680.22,
+      "edge_density": 0.2876,
+      "bytes_per_pixel": 4.2332,
+      "sha256": "0adc4f4fb1b7880b509d81155e120ce3c987ee216bd1258b3ee6c4167b01c634"
+    }
+  },
+  "new_hard_gates_v43": [
+    "G79_GLB_PRIMITIVE_MODE_VALID_AND_NO_DUPLICATE_SCENE_NODES_GUARD",
+    "G80_GLB_ACCESSOR_BYTEOFFSET_ALIGNMENT_AND_NORMALIZED_FLAG_GUARD",
+    "J36_JSON_NO_DUPLICATE_KEYS_AND_VALID_SCHEMA_VERSION_SEMVER_GUARD",
+    "I36_JPEG_VALID_DQT_PRECISION_DHT_CLASS_AND_SOS_LENGTH_GUARD"
+  ],
+  "new_self_tests_v43": [
+    "T145_GLB_G79_INVALID_PRIMITIVE_MODE_OR_DUP_SCENE_NODE_REJECTED",
+    "T146_GLB_G80_UNALIGNED_ACCESSOR_OR_NORMALIZED_FLOAT_REJECTED",
+    "T147_JSON_J36_DUPLICATE_OBJECT_KEYS_REJECTED",
+    "T148_JPG_I36_INVALID_DHT_TABLE_CLASS_OR_SOS_LENGTH_REJECTED"
+  ],
+  "verification": {
+    "resolver_range": "v215 -> v1",
+    "triad_hard_gates": "152/152 PASS (80 GLB + 36 JSON + 36 JPG)",
+    "self_tests": "148/148 PASS (T01..T148)",
+    "live_glb_benchmark": {
+      "file": "env_river_rocks_cliffs_v43.glb",
+      "file_id": "1Kn0LwpvA_RUb-HDpn-Vvhz9QRKfgORf0",
+      "result": "80/80 PASS"
+    },
+    "live_json_benchmark": {
+      "file": "waves_campaign_aulac_v42.json",
+      "file_id": "1czJS8_Tuit5V88OPbw4ZzRsfBCHUNfSc",
+      "result": "36/36 PASS"
+    },
+    "self_jpg_audit": "36/36 PASS",
+    "all_pass": true
+  }
+}

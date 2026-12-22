@@ -1,0 +1,68 @@
+{
+  "job_id": "REFINE_PG29_v107",
+  "task_id": "PG29",
+  "worker_id": "pg29_b107",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_ENV_QA",
+  "status": "passed",
+  "completed_at_utc": "2026-12-22T00:11:45Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v78.py",
+    "version": "v78.0.0 (150 GLB MILESTONE Official PG30 Audit Pack)",
+    "file_id": "1E1ryxw_cbipXMiR7QrkSVwu9BwRbMNVw",
+    "glb_gates": "150/150 PASS (G61-G150: 90/90 PASS, all_pass=true)",
+    "jpg_gates": "71/71 PASS (I1-I71: 71/71 PASS, all_pass=true)"
+  },
+  "outputs": {
+    "glb": {
+      "filename": "vfx_projectiles_traps_v107.glb",
+      "drive_file_id": "1TqSleULhdz81zOSJR26tMZ-rKFQtE20v",
+      "view_url": "https://drive.google.com/file/d/1TqSleULhdz81zOSJR26tMZ-rKFQtE20v/view?usp=drivesdk",
+      "size_bytes": 538956,
+      "size_kb": 526.32,
+      "bloat_vs_v106_bytes": 0,
+      "sha256": "74ffc4604acfd33d4053dcbb1096c8b1d4cdf06bd34056830861bfd52a5ba933"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG29_vfx_v107_qa.jpg",
+      "drive_file_id": "1xTtLuHXUlTnbIyUbnaQEAYpthI8B5Fha",
+      "view_url": "https://drive.google.com/file/d/1xTtLuHXUlTnbIyUbnaQEAYpthI8B5Fha/view?usp=drivesdk",
+      "size_bytes": 563414,
+      "resolution": "1600x1040",
+      "format": "JPEG Q95 4:4:4 EXIF=1"
+    }
+  },
+  "geometry_and_pbr": {
+    "triangles": 1500,
+    "vertices": 1771,
+    "draw_calls": 3,
+    "extensions_used": 0,
+    "vbo_layout": "Unified Single 52B Interleaved Core VBO + UINT16 IBO (10 bufferViews)",
+    "atvr": 1.0,
+    "textures": "8/8 512x512 PLTE8 PNG lossless (433,622 B, Normal PNG unit_dev = 0.000015)",
+    "radiosity_ao": "4096-Ray 10-Bounce COLOR_0 AO (7,254,016 rays, B10 delta = 1.534e-07, mean = 0.7082, min = 0.6196)",
+    "pivot": [0.0, 0.0, 0.0],
+    "nodes": [
+      {"name": "Bolt_Bronze_3Wing", "tris": 288, "verts": 378},
+      {"name": "Volley_Divine_Crossbow_5", "tris": 732, "verts": 1031},
+      {"name": "Wave_Water_Bronze_Drum", "tris": 480, "verts": 362}
+    ]
+  },
+  "tbn_optimization": {
+    "method": "2-Core Multiprocessing Adaptive-TargetDev 5-Stage Exact Consecutive-ULP Float32 Lattice Sniper (thr=6.50e-12)",
+    "elapsed_seconds": 250.05,
+    "targets_improved": "295/295 (100.0%)",
+    "regressions": 0,
+    "milestone": "ALL-TIME HISTORIC GLOBAL FULL QUAD-SUB6.5E12 (<6.50e-12 across all 4/4 axes & all 3/3 meshes!)",
+    "global_before_v106": {"N": 6.9889e-12, "T": 6.9764e-12, "NT": 6.9971e-12, "DetDev": 6.9947e-12},
+    "global_after_v107": {"N": 6.4677e-12, "T": 6.4979e-12, "NT": 6.4921e-12, "DetDev": 6.4928e-12},
+    "global_delta_pct": {"N": -7.46, "T": -6.86, "NT": -7.22, "DetDev": -7.18},
+    "per_mesh_after_v107": {
+      "Bolt_Bronze_3Wing": {"improved": "63/63", "unique": 42, "N": 6.3767e-12, "T": 6.4311e-12, "NT": 6.4837e-12, "DetDev": 6.4386e-12},
+      "Volley_Divine_Crossbow_5": {"improved": "197/197", "unique": 143, "N": 6.4677e-12, "T": 6.4979e-12, "NT": 6.4921e-12, "DetDev": 6.4928e-12},
+      "Wave_Water_Bronze_Drum": {"improved": "35/35", "unique": 35, "N": 6.4239e-12, "T": 6.2669e-12, "NT": 6.2534e-12, "DetDev": 6.3520e-12}
+    }
+  }
+}

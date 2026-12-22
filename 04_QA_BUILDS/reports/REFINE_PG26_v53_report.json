@@ -1,0 +1,74 @@
+{
+  "task_id": "REFINE_PG26_v53",
+  "worker_id": "pg16_3d7c",
+  "schedule": "AULAC PG16",
+  "asset_id": "env_banner_flags_aulac",
+  "version": "v53",
+  "optimization_mode": "SHARED_48B_VBO_IBO_LOSSLESS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "timestamp_utc": "2026-12-19T19:00:56Z",
+  "source": {
+    "file": "env_banner_flags_aulac_v52.glb",
+    "file_id": "1-VbQ3NaleAVGa0jI_N1gUvPL--PJ3CXE",
+    "size_bytes": 178404,
+    "sha256": "8c02dc90d000e8f52ebea3ec1a43582c22fc5b397e3bb7c603f97958afb1b301"
+  },
+  "output": {
+    "file": "env_banner_flags_aulac_v53.glb",
+    "file_id": "1-ridi8gSHBr-4QfjqKOtGbvIPhDJWTry",
+    "size_bytes": 178000,
+    "sha256": "fcf592c85c2ca9787533448f1bbae6c7c9d229fc6120090842cf2bd65a051850",
+    "delta_bytes": -404,
+    "delta_pct": -0.23,
+    "bufferViews_before": 10,
+    "bufferViews_after": 6,
+    "vbo_stride_bytes": 48,
+    "json_bytes": 3500,
+    "bin_bytes": 174472,
+    "strictly_smaller_than_source": true
+  },
+  "qa_contact_sheet": {
+    "file": "PG26_flags_v53_qa.jpg",
+    "file_id": "1OG3lKIKJqVHFyKoZQPBSz9JdKAP5OkzQ",
+    "size_bytes": 440863,
+    "resolution": "1600x1040",
+    "format": "JPEG Q95"
+  },
+  "lock_file": {
+    "file": "REFINE_PG26_v53.lock.json",
+    "file_id": "1_tZPck9W5hlOubCMtHOHNebxNICYe6PQ"
+  },
+  "geometry": {
+    "nodes": 4,
+    "meshes": 3,
+    "draw_calls": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "vec4_tangent_preserved": true,
+    "nan_inf_count": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44]
+  },
+  "pbr": {
+    "max_texture_px": 512,
+    "normal_max_dev": 0.001613,
+    "normal_mean_dev": 0.00011,
+    "normal_scales": [1.55, 1.73, 1.4],
+    "emissive_factor": [1.0, 0.71, 0.47],
+    "texture_bytes": {
+      "albedo_v52": 32378,
+      "albedo_v53": 32378,
+      "normal_v52": 72796,
+      "normal_v53": 72796,
+      "orm_v52": 24402,
+      "orm_v53": 24402,
+      "emissive_v52": 5554,
+      "emissive_v53": 5554
+    },
+    "pixel_loss": "0 px (all 4 textures byte-identical to v50-v52)"
+  },
+  "status": "PASS",
+  "note": "Gop toan bo 3 mesh vao 1 Shared 48-Byte VBO + 1 Shared IBO (giam 10->6 bufferViews, 0 B BIN bloat, 0 px loss), luoc bo wrapS/wrapT mac dinh spec 2.0 va ten thua, tiet kiem them -404 B."
+}

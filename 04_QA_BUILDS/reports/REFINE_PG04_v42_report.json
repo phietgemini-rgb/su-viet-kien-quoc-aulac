@@ -1,0 +1,93 @@
+{
+  "schema_version": "42.0.0",
+  "version": "42.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG04_v42",
+  "refine_id": "REFINE_PG04_v42",
+  "wave": "v42",
+  "wave_milestone_role": "WAVE_V42_30_OF_30_FINAL_CLOSER",
+  "wave_completion_status": "30/30_COMPLETE",
+  "worker_id": "pg30_d536",
+  "schedule_id": "AULAC_PG30",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-20T09:01:45Z",
+  "completed_at_utc": "2026-12-20T09:04:15Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 — Stylized PBR Painterly Realism v42.0",
+  "status": "PASS",
+  "create_only_enforced": true,
+  "lock_file": {
+    "file_name": "REFINE_PG04_v42.lock.json",
+    "view_url": "https://drive.google.com/file/d/1T6PBL11CQGitWNJSMEb3qE53xam_LD2J/view?usp=drivesdk"
+  },
+  "baseline_v41": {
+    "file_name": "audio_sfx_spec_v41.json",
+    "view_url": "https://drive.google.com/file/d/16dobACgsFEe5EuFwCdSzmDASP5YxA6Nh/view?usp=drivesdk",
+    "size_bytes": 347108,
+    "top_level_keys": 178
+  },
+  "deliverables": {
+    "spec_json": {
+      "file_name": "audio_sfx_spec_v42.json",
+      "folder": "01_DATA_REFS/specs",
+      "view_url": "https://drive.google.com/file/d/12JZ8uo7RZ-yIL64nranLDp9jCeWmDcr4/view?usp=drivesdk",
+      "size_bytes": 361344,
+      "sha256": "59641c66de0c021fe23c4e0690943d56783149c2889fc89ab5248685dbda7b72",
+      "top_level_keys": 183,
+      "preserved_v41_keys": 178,
+      "new_v42_keys": 5,
+      "max_depth": 7
+    },
+    "qa_contact_sheet_jpg": {
+      "file_name": "PG04_audio_sfx_v42_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "view_url": "https://drive.google.com/file/d/1L8ueTPaM7v5F9i5UCGtgwYtaKXiSNyNA/view?usp=drivesdk",
+      "size_bytes": 769648,
+      "sha256": "7b1f951032a53a0c34480b87351dce8cc5f2f56ce085b16d895ef30e3f33bc39",
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 6647.84,
+      "edge_density": 0.1887,
+      "visual_qa_verified": true
+    }
+  },
+  "audio_master_budget": {
+    "sample_rate_hz": 48000,
+    "bit_depth_pcm": 24,
+    "integrated_loudness_lufs": -16.0,
+    "true_peak_ceiling_dbtp": -1.2,
+    "dc_offset": 0.0,
+    "max_concurrent_voices": 48,
+    "mixer_bus_count": 7,
+    "max_coupled_lfo_hz": 0.86,
+    "photosensitive_lfo_cap_hz": 1.28,
+    "new_v42_sfx_events_count": 8
+  },
+  "ubo_sync": {
+    "ubo_name": "AuLacLightingV42UBO",
+    "ubo_bytes": 2528,
+    "vec4_slots": 158,
+    "total_uniforms": 160,
+    "slots": [
+      "Slot 154 (2464 B): uCoLoaTerracottaRoofSunSheen (0.56 Hz)",
+      "Slot 155 (2480 B): uHoangGiangReedBankJadeBounce (0.70 Hz)",
+      "Slot 156 (2496 B): uDongSonFoundryEmberRimGlow (0.80 Hz)",
+      "Slot 157 (2512 B): uCoLoaCitadelMoonlitPalisadeRim (0.86 Hz)"
+    ],
+    "aces_peak_luma": 0.886,
+    "rts_rim_contrast_range": [
+      6.28,
+      7.96
+    ]
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v42.py",
+    "audit_pack_url": "https://drive.google.com/file/d/1kJH8neriBgz7WZWvZkmGrhuuc3acOY45/view?usp=drivesdk",
+    "json_gates": "35/35 PASS",
+    "jpg_gates": "35/35 PASS",
+    "pg04_self_gates": "20/20 PASS",
+    "combined_applicable_gates": "90/90 PASS",
+    "all_pass": true
+  }
+}

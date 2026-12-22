@@ -1,0 +1,69 @@
+{
+  "task_id": "REFINE_PG15_v32",
+  "base_task_id": "PG15",
+  "version": "32.0",
+  "worker_id": "pg15_9cbc",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-18T19:35:45Z",
+  "artifacts": {
+    "glb_title": "bld_watchtower_bell_v32.glb",
+    "glb_file_id": "1eCnXI1Wdm6YSlu3n_72CyxFX69uAcrZA",
+    "glb_view_url": "https://drive.google.com/file/d/1eCnXI1Wdm6YSlu3n_72CyxFX69uAcrZA/view?usp=drivesdk",
+    "glb_bytes": 1150692,
+    "glb_mb": 1.097,
+    "sha256": "a178b0c2dd52e0b7ea2e65a4dd9edf6342d0f2c2c26fcbd9aa9ac70d48c35ca7",
+    "v31_bytes": 1061916,
+    "size_delta_bytes": 88776,
+    "qa_title": "PG15_watchtower_qa_v32.jpg",
+    "qa_file_id": "1tYNAOXrHWGeXhNx_YXU2dHFBU8Hn4s3Y",
+    "qa_view_url": "https://drive.google.com/file/d/1tYNAOXrHWGeXhNx_YXU2dHFBU8Hn4s3Y/view?usp=drivesdk",
+    "qa_bytes": 268555,
+    "lock_file_id": "1DJj6LbIac9CJa-Yxi0c9idIo5HVLI-AN"
+  },
+  "metrics": {
+    "total_tris": 3496,
+    "budget_tris": 3500,
+    "free_tris": 4,
+    "total_verts": 7061,
+    "attributes": ["POSITION", "NORMAL", "TANGENT", "TEXCOORD_0", "COLOR_0"],
+    "buffer_views": 28,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "groups": {
+      "Foundation_RammedEarth": 288,
+      "Timber_Tower_Structure": 1086,
+      "Curved_Terracotta_Roof": 390,
+      "DongSon_Drum_And_Beacon": 1732
+    },
+    "atlas": "4x 512x512 PNG (4x2 full-frame TILE 128x256, 0% empty)",
+    "bbox_min": [-3.975, 0.0, -3.22],
+    "bbox_max": [3.975, 11.13, 3.67],
+    "pivot_min_y": 0.0,
+    "vertex_ao_min": 0.663,
+    "vertex_ao_max": 0.99,
+    "nan_inf": 0,
+    "max_nrm_dev": 5.960464477539063e-08,
+    "max_tan_dev": 5.960464477539063e-08,
+    "max_ortho_err": 3.922235497499926e-08,
+    "normal_map_max_dev_before": 0.003991,
+    "normal_map_max_dev_after": 0.00327,
+    "normal_map_pixels_refined": 31621
+  },
+  "upgrades_v32": [
+    "Baked procedural Vertex AO (COLOR_0 VEC3, range [0.663..0.990]) across all 4 meshes for grounded base shadowing and crisp upper roof/ridge highlights",
+    "Refined 31,621 quantized RGB normal-map pixels to cut tangent-space deviation from 0.003991 down to 0.003270",
+    "Verified 28/28 aligned bufferViews, 3,496/3,500 tris, 7,061 verts, 4/4 draw calls, 1.097 MB (<= 1.5 MB), ortho_err=3.92e-08, 0 NaN/Inf"
+  ],
+  "visual_qa_inspection": {
+    "front_3_4": "PASS - rich Vertex AO contact darkening at plinth and eave undersides",
+    "rear_3_4": "PASS - symmetric rear landing pennants and shaded timber recesses",
+    "side_profile": "PASS - crisp upward-swept ridge finials, wind-bells, grounded plinth",
+    "top_down": "PASS - clean footprint and glowing corner beacons",
+    "closeup_belfry": "PASS - crisp terracotta tiles, Dong Son drum relief, warm emissive fire core",
+    "pbr_atlas": "PASS - 4x2 full-frame 512x512 maps populated (Albedo, Normal, ORM, Emissive)"
+  }
+}

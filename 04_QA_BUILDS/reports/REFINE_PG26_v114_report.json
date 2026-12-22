@@ -1,0 +1,58 @@
+{
+  "task_id": "REFINE_PG26_v114",
+  "asset_id": "env_banner_flags_aulac",
+  "worker_id": "pg16_b74e",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "timestamp": "2026-12-22T09:04:00Z",
+  "milestone": "FULL GLOBAL QUAD-SUB-7.30e-12 + FIRST-EVER SUB-7.00e-12 NORMAL (w=+1, 407 verts)",
+  "base_glb": "env_banner_flags_aulac_v113.glb",
+  "output_glb": "env_banner_flags_aulac_v114.glb",
+  "qa_image": "PG26_flags_v114_qa.jpg",
+  "glb_size_bytes": 176052,
+  "glb_size_delta_bytes": 0,
+  "glb_sha256": "f8ad6e0a621ab928cb80f0410eba074a655ebb51a57d6ba59668568035147172",
+  "qa_image_size_bytes": 497318,
+  "method": "Exact Consecutive-ULP Float32 Normal Lattice (±2000 ULP, top 1200 cands) + 131,072-pt Unit-Circle Orthogonal Tangent Scan (phi in [-0.40, 0.40] rad) with twin-pair caching",
+  "targets_solved": 8,
+  "targets_total": 8,
+  "elapsed_seconds": 137.12,
+  "regressions": 0,
+  "solved_details": [
+    {"mesh": 1, "vert": 189, "cands": 88, "before": 7.9567e-12, "after": 4.7899e-12, "N": 9.814e-14, "T": 2.297e-12, "NT": 7.887e-13, "det": 4.790e-12},
+    {"mesh": 1, "vert": 184, "cands": 88, "before": 7.9567e-12, "after": 4.7899e-12, "N": 9.814e-14, "T": 2.297e-12, "NT": 7.887e-13, "det": 4.790e-12},
+    {"mesh": 2, "vert": 210, "cands": 80, "before": 7.4527e-12, "after": 6.9467e-12, "N": 1.172e-13, "T": 8.908e-13, "NT": 6.947e-12, "det": 2.016e-12},
+    {"mesh": 1, "vert": 14, "cands": 104, "before": 7.3723e-12, "after": 3.7232e-12, "N": 1.599e-13, "T": 1.702e-12, "NT": 1.979e-12, "det": 3.723e-12},
+    {"mesh": 1, "vert": 10, "cands": 104, "before": 7.3723e-12, "after": 3.7231e-12, "N": 1.599e-13, "T": 1.702e-12, "NT": 1.979e-12, "det": 3.723e-12},
+    {"mesh": 1, "vert": 2, "cands": 104, "before": 7.3723e-12, "after": 3.7231e-12, "N": 1.599e-13, "T": 1.702e-12, "NT": 1.979e-12, "det": 3.723e-12},
+    {"mesh": 1, "vert": 96, "cands": 38, "before": 7.3374e-12, "after": 3.3977e-12, "N": 6.106e-14, "T": 1.160e-12, "NT": 3.398e-12, "det": 2.441e-12},
+    {"mesh": 1, "vert": 146, "cands": 25, "before": 7.3028e-12, "after": 7.1835e-12, "N": 2.309e-14, "T": 3.615e-12, "NT": 6.725e-12, "det": 7.183e-12}
+  ],
+  "tbn_metrics_comparison": {
+    "all_692_max_n_err": {"v113": 8.493095e-12, "v114": 8.493095e-12, "delta_pct": 0.0},
+    "wp1_407_max_n_err": {"v113": 7.956746e-12, "v114": 6.910028e-12, "delta_pct": -13.15},
+    "wp1_407_max_t_err": {"v113": 7.677081e-12, "v114": 7.117196e-12, "delta_pct": -7.29},
+    "wp1_407_max_nt_dot": {"v113": 7.337353e-12, "v114": 7.295498e-12, "delta_pct": -0.57},
+    "wp1_407_max_det_err": {"v113": 7.452816e-12, "v114": 7.238876e-12, "delta_pct": -2.87}
+  },
+  "invariants": {
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "nodes": 4,
+    "meshes": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44],
+    "nan_inf_count": 0,
+    "textures_512px": {
+      "albedo_jpeg_bytes": 32378,
+      "normal_png_bytes": 72796,
+      "orm_jpeg_bytes": 24402,
+      "emissive_jpeg_bytes": 5554
+    }
+  },
+  "next_target": "REFINE_PG26_v115: push w=+1 (407 verts) below 7.00e-12 across all 4 axes (starting with m=2 v=88 at 7.2955e-12 and m=1 v=117 at 7.2389e-12) for FULL GLOBAL QUAD-SUB-7.00e-12."
+}

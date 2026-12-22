@@ -1,0 +1,140 @@
+{
+  "schema_version": "75.0.0",
+  "task_id": "REFINE_PG06_v61",
+  "worker_id": "pg18_b6e2",
+  "scheduler": "AULAC_PG18",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "wave": "v61",
+  "lane": "WAVE_v61_MAINLINE_BUILDINGS",
+  "asset_name": "Nha Dan Lac Viet Co Loa L1-L3",
+  "target_file": "bld_house_l1_l3_v61.glb",
+  "baseline_file": "bld_house_l1_l3_v60.glb",
+  "baseline_drive_id": "1MVvEelp1d7HYYHVLF6gJWMlkiMNIoHTo",
+  "target_drive_id": "1IplwUQuUMBvBhFQz2BHglZlFRpXN_4Az",
+  "target_drive_url": "https://drive.google.com/file/d/1IplwUQuUMBvBhFQz2BHglZlFRpXN_4Az/view?usp=drivesdk",
+  "qa_jpg_file": "PG06_house_l1_l3_v61_qa.jpg",
+  "qa_jpg_drive_id": "1b1IIqe61f1b4hTRuLLDsSisb_c1rmHjP",
+  "qa_jpg_drive_url": "https://drive.google.com/file/d/1b1IIqe61f1b4hTRuLLDsSisb_c1rmHjP/view?usp=drivesdk",
+  "qa_jpg_bytes": 510326,
+  "qa_jpg_resolution": "1600x1200",
+  "qa_jpg_encoding": "JPEG_Q95_RGB_444_BASELINE_SOF0_EXIF1",
+  "generated_at_utc": "2026-12-21T21:13:20Z",
+  "geometry_metrics": {
+    "file_size_bytes": 482668,
+    "baseline_size_bytes": 482668,
+    "bloat_bytes": 0,
+    "json_chunk_bytes": 4180,
+    "bin_chunk_bytes": 478460,
+    "triangles": 3500,
+    "vertices": 6838,
+    "tiers": 3,
+    "meshes": [
+      {
+        "name": "House_Stilt_Thatch_L1",
+        "triangles": 986,
+        "vertices": 1833
+      },
+      {
+        "name": "House_LimWood_Veranda_L2",
+        "triangles": 1006,
+        "vertices": 1998
+      },
+      {
+        "name": "House_Noble_LacHau_L3",
+        "triangles": 1508,
+        "vertices": 3007
+      }
+    ],
+    "draw_calls_per_tier": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "index_type": "UINT16",
+    "plte8_png_lossless_count": 4,
+    "vertex_ao_mean": 0.6114
+  },
+  "tbn_strict_pareto_v61": {
+    "solver": "Dense_64x64_SO3_TangentDisk_6001pt_OrthoCircle_StrictPareto_Float32",
+    "groups_optimized": 370,
+    "groups_total": 2141,
+    "vertices_optimized": 474,
+    "vertices_total": 6838,
+    "regressions": 0,
+    "max_angular_drift_rad": 0.00249334,
+    "baseline_v60": {
+      "max_normal_err": 1.6403312042001517e-10,
+      "max_tangent_err": 1.8658485867462105e-10,
+      "max_ortho_err": 1.903729951457933e-10,
+      "max_det_err": 1.589341991348192e-10
+    },
+    "upgraded_v61": {
+      "max_normal_err": 1.4355161503942782e-10,
+      "max_tangent_err": 1.5403911479694443e-10,
+      "max_ortho_err": 1.4212786503264851e-10,
+      "max_det_err": 1.45802037110343e-10
+    },
+    "delta_percent": {
+      "max_normal_err_pct": -12.49,
+      "max_tangent_err_pct": -17.44,
+      "max_ortho_err_pct": -25.34,
+      "max_det_err_pct": -8.26
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV61UBO",
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_version": "61.0.0",
+    "preset_drive_id": "1e_GHCa_ci4fI6uzJxBq7KsRpaJ2CIajE",
+    "ubo_bytes": 3744,
+    "vec4_slots": 234,
+    "total_uniforms": 236,
+    "active_slots": [
+      230,
+      231,
+      232,
+      233
+    ],
+    "primary_slots": {
+      "S230": {
+        "offset_bytes": 3680,
+        "uniform": "uCoLoaTerracottaCourtyardDawnAmber",
+        "lfo_hz": 0.19,
+        "aces": 0.884,
+        "rim_mult": 7.54
+      },
+      "S231": {
+        "offset_bytes": 3696,
+        "uniform": "uHoangGiangSluiceReedNoonAzure",
+        "lfo_hz": 0.32,
+        "aces": 0.888,
+        "rim_mult": 8.3
+      },
+      "S232": {
+        "offset_bytes": 3712,
+        "uniform": "uDongSonBronzeDrumDuskAureole",
+        "lfo_hz": 0.42,
+        "aces": 0.891,
+        "rim_mult": 8.76
+      },
+      "S233": {
+        "offset_bytes": 3728,
+        "uniform": "uCoLoaSpiralRampartNightBeaconRim",
+        "lfo_hz": 0.5,
+        "aces": 0.895,
+        "rim_mult": 9.16
+      }
+    },
+    "lfo_cap_hz": 1.28,
+    "aces_cap": 0.93
+  },
+  "pg30_audit_verification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v75.py",
+    "audit_pack_version": "75.0.0",
+    "audit_pack_drive_id": "1Mzcg8FDkoNdUmd1G4aITFX3RpnkgVLtY",
+    "glb_gates": "144/144 PASS",
+    "json_gates": "68/68 PASS",
+    "jpg_gates": "68/68 PASS",
+    "triad_total": "280/280 PASS",
+    "self_tests": "276/276 PASS"
+  },
+  "status": "PASSED"
+}

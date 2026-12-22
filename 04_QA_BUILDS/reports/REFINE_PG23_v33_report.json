@@ -1,0 +1,186 @@
+{
+  "schema_version": "32.0.0",
+  "version": "33.0.0",
+  "task_id": "REFINE_PG23_v33",
+  "asset_id": "PG23",
+  "asset_name": "Da Tang & Vach Da Ven Song Hoang Giang (Hoang Giang River Rocks & Cliffs)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG12",
+  "worker_id": "pg12_9f4d",
+  "completed_at": "2026-12-19T15:29:00Z",
+  "status": "PASS",
+  "wave": "Wave v33 Priority Pool",
+  "supersedes": "env_river_rocks_cliffs_v32.glb",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs_v33.glb",
+      "view_url": "https://drive.google.com/file/d/10mZBT0_eKC2AVU5Hle-xugGOuBjk446-/view?usp=drivesdk",
+      "bytes": 283076,
+      "kilobytes": 276.44,
+      "baseline_v32_bytes": 283960,
+      "delta_bytes": -884,
+      "delta_pct": -0.31,
+      "sha256": "9242dd8d25f5aa651e65a11ba043b297bf85efcaf8fe72221438e1f0f6d3f54c",
+      "bin_bloat_bytes": 0
+    },
+    "contact_sheet": {
+      "filename": "PG23_river_rocks_cliffs_v33_qa.jpg",
+      "view_url": "https://drive.google.com/file/d/12JiNONFQusQu2elILr7wmJ9Cc9Ew4lks/view?usp=drivesdk",
+      "bytes": 584187,
+      "resolution": "1600x1080",
+      "subsampling": "4:4:4",
+      "quality": 95,
+      "exif_orientation": 1,
+      "sha256": "2fca6b6ad8971f512706d76a0a951f59d30989da4f69adf8bab6ab5359a7d488"
+    }
+  },
+  "geometry": {
+    "total_triangles": 1500,
+    "total_vertices": 3178,
+    "mesh_count": 3,
+    "draw_calls": 1,
+    "nodes": [
+      "HoangGiang_Riverbank_Root",
+      "Rocks_Cliffs_And_Riprap",
+      "Riverbank_Rammed_Earth",
+      "Embankment_Ironwood_Bamboo"
+    ],
+    "gpu_cache_lru32": {
+      "method": "Forsyth LRU-32 + Sequential Vertex Fetch Reordering",
+      "per_mesh": [
+        {
+          "mesh": "Rocks_Cliffs_And_Riprap_Mesh",
+          "acmr": 1.5382,
+          "atvr": 1.0036
+        },
+        {
+          "mesh": "Riverbank_Rammed_Earth_Mesh",
+          "acmr": 1.0341,
+          "atvr": 1.0055
+        },
+        {
+          "mesh": "Embankment_Ironwood_Bamboo_Mesh",
+          "acmr": 2.3747,
+          "atvr": 0.8533
+        }
+      ]
+    }
+  },
+  "pbr_and_baking": {
+    "vertex_ao": {
+      "method": "Full-Scene 512-Ray 4-Bounce Converged Indirect Radiosity COLOR_0 Vertex AO",
+      "rays_per_vertex": 512,
+      "bounces": 4,
+      "total_rays": 1627136,
+      "mean_ao": 0.4983,
+      "min_ao": 0.3073,
+      "max_ao": 0.9998,
+      "b4_convergence_delta": 0.001446
+    },
+    "tbn_precision": {
+      "method": "3-Pass Float64 Gram-Schmidt + Joint 3D +/-1 ULP Float32",
+      "max_normal_len_err": 2.82e-08,
+      "max_tangent_len_err": 5.477e-08,
+      "max_ortho_err": 5.023e-08,
+      "per_mesh": [
+        {
+          "mesh": "Rocks_Cliffs_And_Riprap_Mesh",
+          "n_len_err": 2.8199025337016792e-08,
+          "t_len_err": 5.476872400045352e-08,
+          "ortho_err": 3.5583881397016626e-08
+        },
+        {
+          "mesh": "Riverbank_Rammed_Earth_Mesh",
+          "n_len_err": 2.4325230163491085e-08,
+          "t_len_err": 2.952201672012933e-08,
+          "ortho_err": 3.505927087532612e-08
+        },
+        {
+          "mesh": "Embankment_Ironwood_Bamboo_Mesh",
+          "n_len_err": 2.8101830418236773e-08,
+          "t_len_err": 3.357261491032659e-08,
+          "ortho_err": 5.023242843904541e-08
+        }
+      ]
+    },
+    "textures_plte8": {
+      "method": "8-Ordering + 5-Filter + Zopfli-65 Bit-Exact (0px-diff)",
+      "total_bytes": 103747,
+      "saved_bytes": 4,
+      "normal_map_max_dev": 1.5e-05,
+      "maps": [
+        {
+          "name": "PG23_v33_Alb",
+          "orig_bytes": 24941,
+          "opt_bytes": 24941,
+          "saved_bytes": 0,
+          "strategy": "original"
+        },
+        {
+          "name": "PG23_v33_Nrm",
+          "orig_bytes": 48133,
+          "opt_bytes": 48129,
+          "saved_bytes": 4,
+          "strategy": "orig_f2_zopfli65"
+        },
+        {
+          "name": "PG23_v33_ORM",
+          "orig_bytes": 26960,
+          "opt_bytes": 26960,
+          "saved_bytes": 0,
+          "strategy": "original"
+        },
+        {
+          "name": "PG23_v33_Emi",
+          "orig_bytes": 3717,
+          "opt_bytes": 3717,
+          "saved_bytes": 0,
+          "strategy": "original"
+        }
+      ]
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV32UBO",
+    "source_preset": "env_sky_lighting_presets.json (v32.0.0)",
+    "std140_bytes": 1888,
+    "vec4_slots": 118,
+    "uniform_count": 120,
+    "v32_slots_114_117": [
+      {
+        "slot": 114,
+        "offset_bytes": 1824,
+        "name": "uCoLoaTerracottaRoofMossDampGlint",
+        "freq_hz": 0.7
+      },
+      {
+        "slot": 115,
+        "offset_bytes": 1840,
+        "name": "uDongSonPatinaVerdigrisFresnelShift",
+        "freq_hz": 0.94
+      },
+      {
+        "slot": 116,
+        "offset_bytes": 1856,
+        "name": "uHoangGiangReedMarshHorizonHaze",
+        "freq_hz": 1.0
+      },
+      {
+        "slot": 117,
+        "offset_bytes": 1872,
+        "name": "uAuLacCitadelBeaconEmberPlume",
+        "freq_hz": 1.06
+      }
+    ]
+  },
+  "qa_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v32.py",
+    "audit_pack_version": "32.0.0",
+    "glb_gates": "58/58 PASS",
+    "jpg_gates": "25/25 PASS",
+    "json_gates": "25/25 PASS",
+    "triad_total": "108/108 PASS"
+  }
+}

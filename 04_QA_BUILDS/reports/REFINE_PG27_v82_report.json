@@ -1,0 +1,191 @@
+{
+  "job_id": "REFINE_PG27_v82",
+  "task_id": "PG27",
+  "version": "v82.0",
+  "worker_id": "pg27_2284",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-20T22:51:20Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "upgrades_v82": [
+    "Symmetric 6-Pass T->N-First (3x T->N + 3x N->T) Dual-Axis Exact Analytical Orthogonal Closure (pv·s=0) + ±1/±2 ULP + Dense Sign-Balanced Spherical-Shell (<5.0e-5 rad, max_ang=4.97e-05 rad) Strict Component-Wise Pareto-Monotonic Float32 TBN optimization applied 49 updates across 52 bottleneck vertices on CoLoa_Terrain with zero regression on any metric",
+    "New CoLoa_Terrain all-time TBN records: |N|-1 8.924e-11->7.422e-11, |T|-1 6.820e-11->6.820e-11, |N·T| 1.379e-12->1.362e-12, |det|-1 1.955e-10->1.736e-10 (HoangGiang_Water 0.000e+00)",
+    "Preserved Forsyth LRU-32 GPU Vertex Cache optimization (CoLoa_Terrain ACMR=0.6694 / ATVR=1.2449, HoangGiang_Water ATVR=1.0000) and bit-exact POSITION/TEXCOORD_0/indices vs v81",
+    "Preserved record-low 179764 B GLB (+0 B bloat vs v81), Unified Single 48-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO (9 bufferViews, explicit mode=4, json=3192 B)",
+    "Preserved 7/7 pixel-bit-exact Pure 24-bit Lossless RGB PNGs (0 px diff vs v81, max_normal_dev=0.003868 < 0.004, 342 Night Siege Emissive anchors) & 4:4:4 Q95 QA contact sheet"
+  ],
+  "verification": {
+    "triangles_total": 1490,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "unified_interleaved_vbo_stride_bytes": 48,
+    "buffer_views_count": 9,
+    "position_uv_indices_bit_exact_vs_v81": true,
+    "max_angular_deviation_rad": 4.9663806504080075e-05,
+    "tbn_metrics_before": {
+      "CoLoa_Terrain": {
+        "n_unit_max": 8.923783934022822e-11,
+        "t_unit_max": 6.819900200127904e-11,
+        "nt_ortho_max": 1.379452108096757e-12,
+        "det_dev_max": 1.954565398420982e-10
+      },
+      "HoangGiang_Water": {
+        "n_unit_max": 0.0,
+        "t_unit_max": 0.0,
+        "nt_ortho_max": 0.0,
+        "det_dev_max": 0.0
+      }
+    },
+    "tbn_metrics_after": {
+      "CoLoa_Terrain": {
+        "n_unit_max": 7.42214067983582e-11,
+        "t_unit_max": 6.819900200127904e-11,
+        "nt_ortho_max": 1.3618322769587388e-12,
+        "det_dev_max": 1.7359480519729686e-10
+      },
+      "HoangGiang_Water": {
+        "n_unit_max": 0.0,
+        "t_unit_max": 0.0,
+        "nt_ortho_max": 0.0,
+        "det_dev_max": 0.0
+      }
+    },
+    "forsyth_lru32_preserved": {
+      "CoLoa_Terrain": {
+        "misses": 976,
+        "acmr": 0.6694,
+        "atvr": 1.2449
+      },
+      "HoangGiang_Water": {
+        "misses": 25,
+        "acmr": 0.7812,
+        "atvr": 1.0
+      }
+    },
+    "bbox_min_glb_m": [
+      -120.0,
+      0.0,
+      -120.0
+    ],
+    "bbox_max_glb_m": [
+      120.0,
+      7.517,
+      120.0
+    ],
+    "pivot_bottom_center": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "nan_inf_count": 0,
+    "max_normal_dev": 0.003868,
+    "all_7_textures_pure_24bit_lossless_png": true,
+    "night_siege_anchors_count": 342,
+    "textures": [
+      {
+        "name": "terrain_basecolor",
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "bytes": 19429,
+        "unique_colors": 4,
+        "pixel_bit_exact_vs_v81": true
+      },
+      {
+        "name": "terrain_normal",
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "bytes": 76428,
+        "unique_colors": 4883,
+        "pixel_bit_exact_vs_v81": true
+      },
+      {
+        "name": "terrain_orm",
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "bytes": 9373,
+        "unique_colors": 3,
+        "pixel_bit_exact_vs_v81": true
+      },
+      {
+        "name": "terrain_emissive",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 4920,
+        "unique_colors": 3,
+        "pixel_bit_exact_vs_v81": true
+      },
+      {
+        "name": "water_basecolor",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 932,
+        "unique_colors": 2,
+        "pixel_bit_exact_vs_v81": true
+      },
+      {
+        "name": "water_normal",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 14844,
+        "unique_colors": 82,
+        "pixel_bit_exact_vs_v81": true
+      },
+      {
+        "name": "water_orm",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 2837,
+        "unique_colors": 2,
+        "pixel_bit_exact_vs_v81": true
+      }
+    ]
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "env_coloa_heightmap.glb",
+      "size_bytes": 179764,
+      "sha256": "f7474da8dffac9e641685262d3816a7e85a6da73b53fd218dc8ad9efa811af52",
+      "delta_vs_v81_bytes": 0
+    },
+    "layout_json": {
+      "filename": "env_coloa_terrain_layout.json",
+      "schema_version": "82.0.0",
+      "size_bytes": 1642789,
+      "sha256": "8ce74598f2b5fad535c68beb6af5b290418cc2e3dcbdb161ad1e9abb0348a48c"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG27_terrain_qa_v82.jpg",
+      "dimensions": [
+        1600,
+        1040
+      ],
+      "jpeg_quality": 95,
+      "chroma": "4:4:4",
+      "size_bytes": 670609,
+      "sha256": "e94377b81e3d287280c5d922ad30e9348f2fb01e22f005d27ee5e6746d12af05"
+    }
+  }
+}

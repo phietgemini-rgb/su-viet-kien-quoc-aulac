@@ -1,0 +1,81 @@
+{
+  "job_id": "REFINE_PG21_v20",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_name": "Chạy tự động AULAC PG21",
+  "worker_id": "pg21_f8a2",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-18T08:10:20Z",
+  "status": "PASS",
+  "target_asset": "02_ASSETS_3D/environment/env_bamboo_groves.glb",
+  "category": "environment",
+  "version": "v20.0",
+  "baseline_version": "v19.0",
+  "drive_outputs": {
+    "glb_id": "1ZvkDscw8BcDZuCrHITu2iGabzWEdq7mZ",
+    "glb_url": "https://drive.google.com/file/d/1ZvkDscw8BcDZuCrHITu2iGabzWEdq7mZ/view?usp=drivesdk",
+    "qa_jpg_id": "1E6D1tKXqcNnJzLBNNZgGzYO2Udbvral7",
+    "qa_jpg_url": "https://drive.google.com/file/d/1E6D1tKXqcNnJzLBNNZgGzYO2Udbvral7/view?usp=drivesdk"
+  },
+  "checksums": {
+    "glb_sha256": "7363464e84371a57717f75317506ed75c8f4a336942ed355c67d11264fe552f6",
+    "jpg_sha256": "7407b97cc4bd1e837ead0e055ecc7bde27498690366d22cf51cf74dd4f0ff196"
+  },
+  "upgrades_v20": [
+    "Audit Pack v15.0 Full Verification: 24/24 GLB (G1-G24 incl. G23 SceneTransform & G24 SamplerPBR) + 8/8 JPG (I1-I8 incl. I8 ChromaBalance) = 100.0/100 PASS",
+    "Albedo v20 painterly milestone polish: warm bronze-gold sun-dappled internode highlight (TL), layered jade-to-olive RTS leaf-blade readability contrast (TR), fallen dry bamboo-leaf litter & damp earth speckle on Co Loa root mounds (BL)",
+    "Normal v20 fine diagonal bamboo-leaf vein micro-relief (TR) + 5x5x5 integer unit-sphere lattice search (max_dev = 0.001429, negZ = 0.00%)",
+    "ORM v20 deeper leaf-cluster underside AO + wet-dew upper ridge roughness contrast (R_std = 0.2342, AO_mean = 0.8228, M = 0.00)",
+    "Gram-Schmidt TANGENT VEC4 & POSITION BBox sync (max_ortho_err = 3.68e-08, max_tangent_len_err = 3.78e-08, bbox_drift = 0.0000 m, degen_3d = 0, degen_uv = 0)",
+    "Multi-filter lossless PNG packing keeping GLB at 974.01 KB (997,384 B <= 1,024 KB)"
+  ],
+  "audit_results": {
+    "audit_pack_v15_glb": { "passed": 24, "total": 24, "score": 100.0, "status": "PASS" },
+    "audit_pack_v15_jpg": { "passed": 8, "total": 8, "score": 100.0, "status": "PASS" },
+    "audit_pack_v14_glb": { "passed": 22, "total": 22, "score": 100.0, "status": "PASS" },
+    "audit_pack_v14_jpg": { "passed": 7, "total": 7, "score": 100.0, "status": "PASS" },
+    "audit_pack_v13_glb": { "passed": 20, "total": 20, "score": 100.0, "status": "PASS" },
+    "audit_pack_v13_jpg": { "passed": 6, "total": 6, "score": 100.0, "status": "PASS" },
+    "audit_pack_v12_glb": { "passed": 18, "total": 18, "score": 100.0, "status": "PASS" },
+    "audit_pack_v11_glb": { "passed": 16, "total": 16, "score": 100.0, "status": "PASS" }
+  },
+  "metrics": {
+    "size_bytes": 997384,
+    "size_kb": 974.01,
+    "triangles": 1448,
+    "vertices": 2079,
+    "draw_calls": 3,
+    "effective_material_draw_calls": 1,
+    "max_texture_px": 512,
+    "tex_bytes": {
+      "albedo": 326329,
+      "normal": 323216,
+      "orm": 221268,
+      "emissive": 13906
+    },
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "bbox_m": [13.197, 6.25, 4.646],
+    "bbox_meta_max_drift_m": 0.0,
+    "max_ortho_err": 3.68e-08,
+    "max_tangent_len_err": 3.78e-08,
+    "normal_map_max_dev": 0.001429,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_used": 19,
+    "buffer_views_total": 19,
+    "smooth_ratio": 0.6691,
+    "p95_welded_dihedral_deg": 16.64,
+    "orm_ao_mean": 0.8228,
+    "orm_rough_std": 0.2342,
+    "orm_metal_max": 0.0,
+    "albedo_luma_mean": 0.3707,
+    "albedo_luma_std": 0.1202,
+    "albedo_sat_std": 0.1122,
+    "jpg_dimensions": "1600x1060",
+    "jpg_size_bytes": 604534,
+    "jpg_laplacian_sharpness": 2916.57,
+    "jpg_luma_dynamic_range": 0.7741,
+    "jpg_chroma_spread": 0.1129
+  }
+}

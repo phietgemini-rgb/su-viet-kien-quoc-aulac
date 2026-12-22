@@ -1,0 +1,242 @@
+{
+  "schema_version": "2.1.0",
+  "version": "56.0.0",
+  "task_id": "REFINE_PG11_v56",
+  "asset_id": "PG11",
+  "asset_name": "Doanh Trại Luyện Binh Cổ Loa L1–L3 (Co Loa Barracks L1-L3)",
+  "wave": "WAVE_v56_MAINLINE_BUILDINGS",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "worker_id": "pg20_6e1c",
+  "schedule": "AULAC PG20",
+  "status": "COMPLETED",
+  "completed_at": "2026-12-21T11:08:46Z",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v64.0.0",
+    "script": "qa_buildings_env_audit_pack_v64.py",
+    "drive_id": "1zkOwrWmmajsGL8LIQjzN2JvascNBhVSf",
+    "sha256": "abc847b7cf315944ae0bb7ef6ce8d8c8e8a17a29baee0d0e6923674dc32b50fb",
+    "triad_score": "236/236",
+    "glb_gates": "122/122",
+    "jpg_gates": "57/57",
+    "json_gates": "57/57",
+    "all_pass": true
+  },
+  "lighting_ubo": {
+    "struct": "AuLacLightingV56UBO",
+    "presets_file": "env_sky_lighting_presets.json",
+    "presets_version": "56.0.0",
+    "presets_drive_id": "1qSs95EoY2Oz3xXNjMuHL0WR2idcLWW_5",
+    "presets_sha256": "e643146a285c158678f5f3a3019ba69fac604f457109a0f601b8af4b1e0c0f56",
+    "std140_bytes": 3424,
+    "vec4_count": 214,
+    "uniform_count": 216,
+    "slots_range": "210-213",
+    "primary_bound_slots": [
+      "Slot 210 (3360 B): uCoLoaEarthenRampartDawnDew (0.28 Hz, ACES 0.879, Rim 7.20x)",
+      "Slot 212 (3392 B): uDongSonBronzeArrowSunFlare (0.52 Hz, ACES 0.886, Rim 8.42x)",
+      "Slot 213 (3408 B): uCoLoaCitadelBeaconNightEmber (0.60 Hz, ACES 0.890, Rim 8.86x)"
+    ]
+  },
+  "baseline_asset": {
+    "filename": "bld_barracks_l1_l3_v55.glb",
+    "drive_id": "1yZqEq6czXxNiL3RUnl2UHi0n31Sdud3p",
+    "size_bytes": 514804,
+    "sha256": "7e659f9b505d1311e2676c245b6132214a5849ab063dffdc6fac8ba2670c5854"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_barracks_l1_l3_v56.glb",
+      "drive_id": "11GahNB2RxociNi1Mzw_Taf2ao8umdss-",
+      "view_url": "https://drive.google.com/file/d/11GahNB2RxociNi1Mzw_Taf2ao8umdss-/view?usp=drivesdk",
+      "size_bytes": 514804,
+      "size_kb": 502.74,
+      "delta_vs_v55_bytes": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "73509f0c79fad69c4e1f2c9e3f39c476b125c67559cc7535e45c640446fdcde6",
+      "total_tris": 3500,
+      "total_verts": 7402,
+      "tiers": 3,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "textures_plte8_png_bytes": 105027,
+      "vertex_ao_mean": 0.6255,
+      "forsyth_atvr": 1.0,
+      "glb_audit_score": "122/122"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG11_barracks_l1_l3_v56_qa.jpg",
+      "drive_id": "1G0rL7NUIuNfHy8zbJKvANm3V24zNgr_2",
+      "view_url": "https://drive.google.com/file/d/1G0rL7NUIuNfHy8zbJKvANm3V24zNgr_2/view?usp=drivesdk",
+      "size_bytes": 540248,
+      "size_kb": 527.59,
+      "sha256": "d388cf46dd175c46087ef84cf542f841377b5e23e817a4c830fefac16445dede",
+      "dimensions": "1600x1200",
+      "chroma_444": true,
+      "laplacian_sharpness": 1910.11,
+      "jpg_audit_score": "57/57"
+    },
+    "active_lock": {
+      "filename": "REFINE_PG11_v56.lock.json",
+      "drive_id": "1c-QUDjvpBAaer1Ps-Bk_ixO3OUdkA9dp"
+    }
+  },
+  "tbn_optimization": {
+    "method": "2-Stage Deduplicated Vectorized Float32 Strict Pareto TBN Sniper",
+    "regressions": 0,
+    "vertices_improved": 4290,
+    "groups_improved": 998,
+    "max_angular_shift_rad": 0.00125,
+    "baseline_global": {
+      "max_n_err": 1.468e-09,
+      "max_t_err": 2.9012e-09,
+      "max_o_err": 5.8504e-11,
+      "max_det_err": 2.8664e-09
+    },
+    "achieved_global": {
+      "max_n_err": 1.357e-09,
+      "max_t_err": 1.3457e-09,
+      "max_o_err": 5.8423e-11,
+      "max_det_err": 2.4237e-09
+    },
+    "deltas_pct": {
+      "n_len_err_pct": -7.56,
+      "t_len_err_pct": -53.62,
+      "ortho_err_pct": -0.14,
+      "det_err_pct": -15.44
+    },
+    "per_tier": {
+      "Level_1": {
+        "mesh_name": "Barracks_RecruitCamp_L1",
+        "tris": 753,
+        "verts": 1615,
+        "bbox_min": [
+          -2.8,
+          0.0,
+          -2.595
+        ],
+        "bbox_max": [
+          2.8,
+          4.118,
+          2.595
+        ],
+        "ao_mean": 0.617,
+        "ao_min": 0.3451,
+        "tbn_n_err": 1.357e-09,
+        "tbn_t_err": 1.3457e-09,
+        "tbn_ortho_err": 5.384e-11,
+        "tbn_det_err": 2.4237e-09,
+        "tbn_improved_verts": 1017,
+        "tbn_max_ang_rad": 0.00059832,
+        "atvr": 1.0
+      },
+      "Level_2": {
+        "mesh_name": "Barracks_GarrisonHall_L2",
+        "tris": 1056,
+        "verts": 2253,
+        "bbox_min": [
+          -3.4585,
+          0.0,
+          -2.855
+        ],
+        "bbox_max": [
+          3.4585,
+          5.797,
+          2.855
+        ],
+        "ao_mean": 0.6249,
+        "ao_min": 0.3529,
+        "tbn_n_err": 1.357e-09,
+        "tbn_t_err": 1.3437e-09,
+        "tbn_ortho_err": 5.8423e-11,
+        "tbn_det_err": 2.3055e-09,
+        "tbn_improved_verts": 1318,
+        "tbn_max_ang_rad": 0.00059832,
+        "atvr": 1.0
+      },
+      "Level_3": {
+        "mesh_name": "Barracks_RoyalGuardCitadel_L3",
+        "tris": 1691,
+        "verts": 3534,
+        "bbox_min": [
+          -3.87,
+          0.0,
+          -3.23
+        ],
+        "bbox_max": [
+          3.87,
+          7.5935,
+          3.23
+        ],
+        "ao_mean": 0.6347,
+        "ao_min": 0.3725,
+        "tbn_n_err": 1.357e-09,
+        "tbn_t_err": 9.3025e-10,
+        "tbn_ortho_err": 5.4591e-11,
+        "tbn_det_err": 2.4237e-09,
+        "tbn_improved_verts": 1955,
+        "tbn_max_ang_rad": 0.00059833,
+        "atvr": 1.0
+      }
+    }
+  },
+  "glb_audit_metrics": {
+    "filename": "bld_barracks_l1_l3_v56.glb",
+    "size_bytes": 514804,
+    "size_kb": 502.74,
+    "sha256": "73509f0c79fad69c4e1f2c9e3f39c476b125c67559cc7535e45c640446fdcde6",
+    "total_tris": 3500,
+    "total_verts": 7402,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 5.84e-11,
+    "max_tangent_len_err": 1.35e-09,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 6,
+    "buffer_views_used": 6,
+    "mean_winding_dot": 0.9993,
+    "bin_bloat_bytes": 0,
+    "orm_roughness_mean": 0.6962,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.6255,
+    "max_axis_extent_m": 7.74
+  },
+  "jpg_audit_metrics": {
+    "filename": "PG11_barracks_l1_l3_v56_qa.jpg",
+    "size_bytes": 540248,
+    "size_kb": 527.59,
+    "sha256": "d388cf46dd175c46087ef84cf542f841377b5e23e817a4c830fefac16445dede",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.8016,
+    "rgb_std": 0.2255,
+    "laplacian_sharpness": 1910.11,
+    "chroma_spread": 0.1157,
+    "luma_entropy_bits": 6.365,
+    "midtone_spread": 0.6416,
+    "rgb_channel_ratio": 1.031,
+    "edge_density": 0.1106,
+    "bytes_per_pixel": 2.251,
+    "min_quadrant_std": 0.1584,
+    "contrast_span_90": 0.7026,
+    "mean_rgb_val": 0.2828,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0,
+    "saturation_mean": 0.3667,
+    "color_cast_ratio": 1.0314,
+    "top_border_luma": 0.0855,
+    "bot_border_luma": 0.0855,
+    "center_std": 0.2374,
+    "center_edge_density": 0.0718,
+    "neon_clip_pct": 0.0,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  }
+}

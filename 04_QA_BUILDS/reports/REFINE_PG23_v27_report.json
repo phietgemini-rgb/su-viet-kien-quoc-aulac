@@ -1,0 +1,112 @@
+{
+  "job_id": "REFINE_PG23_v27",
+  "task_id": "PG23",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG19",
+  "worker_id": "pg19_7c3b",
+  "owner": "phiet.gemini@gmail.com",
+  "version": "27.0.0",
+  "schema_version": "27.0.0",
+  "wave": "v27",
+  "status": "PASS",
+  "score": 100.0,
+  "started_at_utc": "2026-12-19T05:08:00Z",
+  "completed_at_utc": "2026-12-19T05:09:45Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "supersedes": {
+    "job_id": "REFINE_PG23_v26",
+    "glb_file_id": "1Z1w0OJYpysTM4iN5yh-hzQ1VaWUa3aMi",
+    "glb_size_bytes": 349080,
+    "report_file_id": "1VJHaN8HaCl37q120P9cfMVpoQGncJ62Y"
+  },
+  "lock_lifecycle": {
+    "lock_file": "REFINE_PG23_v27.lock.json",
+    "lock_file_id": "1elqHCHdvIB6Gr9WcGtuDsgVXb8yxibqt",
+    "lock_url": "https://drive.google.com/file/d/1elqHCHdvIB6Gr9WcGtuDsgVXb8yxibqt/view?usp=drivesdk",
+    "locked_at_utc": "2026-12-19T05:08:00Z",
+    "released_file": "REFINE_PG23_v27.released.json"
+  },
+  "deliverables": {
+    "glb_asset": {
+      "title": "env_river_rocks_cliffs_v27.glb",
+      "folder": "02_ASSETS_3D/environment",
+      "file_id": "1hUh4XJVO7buYTWLBjdt71q455wj8a5fI",
+      "view_url": "https://drive.google.com/file/d/1hUh4XJVO7buYTWLBjdt71q455wj8a5fI/view?usp=drivesdk",
+      "size_bytes": 347680,
+      "size_kb": 339.53,
+      "sha256": "3ad008b98d0387aeb0921c97e4f3298b43c488a975854c70d1e82427afafe24d",
+      "delta_vs_v26_bytes": -1400,
+      "delta_vs_v26_pct": -0.4
+    },
+    "qa_contact_sheet": {
+      "title": "PG23_rocks_v27_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "file_id": "1lDpVqm0C7l8z4Lg3ISfVVp2CSwkfPh0h",
+      "view_url": "https://drive.google.com/file/d/1lDpVqm0C7l8z4Lg3ISfVVp2CSwkfPh0h/view?usp=drivesdk",
+      "size_bytes": 411563,
+      "size_kb": 401.92,
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "98cea7ffc4c9b615c39b4e4158eb52a52b3b431e4e13ece2d5eaeaa8b25e1191",
+      "chroma_444": true
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV27UBO",
+    "source_report": "REFINE_PG28_v27_report.json",
+    "source_report_id": "1jlBmT7NK-ZwqDniYFd3DCoHoqhmXeSkq",
+    "ubo_bytes": 1568,
+    "vec4_slots": 98,
+    "uniforms": 100,
+    "synced_slots": [
+      "Slot 94 (1504 B): uCoLoaTerracottaGlazeDew",
+      "Slot 95 (1520 B): uDongSonBronzeDrumFresnel",
+      "Slot 96 (1536 B): uRedRiverMonsoonCanopySSS",
+      "Slot 97 (1552 B): uAuLacTorchSmokeVolumetric"
+    ]
+  },
+  "geometry_and_pbr_metrics": {
+    "total_tris": 1500,
+    "poly_budget_tris": 1500,
+    "total_verts": 3178,
+    "draw_calls": 1,
+    "material_name": "Mat_PG23_RiverRocksCliffs_StylizedPBR_v27",
+    "meshes": [
+      "Rocks_Cliffs_And_Riprap_Mesh",
+      "Riverbank_Rammed_Earth_Mesh",
+      "Embankment_Ironwood_Bamboo_Mesh"
+    ],
+    "min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_neg_z_pct": 0.0,
+    "bin_bloat_bytes": 0,
+    "atlas_plte8_bytes": {
+      "albedo_v26": 45584,
+      "albedo_v27": 45584,
+      "normal_v26": 69802,
+      "normal_v27": 68961,
+      "orm_v26": 48300,
+      "orm_v27": 48300,
+      "emissive_v26": 4383,
+      "emissive_v27": 4383,
+      "total_v26": 168069,
+      "total_v27": 167228,
+      "delta_bytes": -841
+    }
+  },
+  "qa_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v27.py",
+    "audit_pack_version": "27.0.0",
+    "audit_pack_file_id": "1dKDbSVyL_0eg3OL_gVwzKYTRCQ-Th1FC",
+    "glb_gates": "48/48 PASS",
+    "json_gates": "20/20 PASS",
+    "jpg_gates": "20/20 PASS",
+    "triad_total": "88/88 PASS",
+    "jpg_laplacian_sharpness": 1613.65,
+    "jpg_contrast_span_90": 0.5501,
+    "jpg_luma_dynamic_range": 0.8745
+  },
+  "milestone": "Closes 13/13 Priority Pool (PG16..PG26, PG28, PG30) for Wave v27"
+}

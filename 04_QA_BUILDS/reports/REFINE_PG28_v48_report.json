@@ -1,0 +1,126 @@
+{
+  "schema_version": "48.0.0",
+  "task_id": "REFINE_PG28_v48",
+  "milestone": "WAVE_V48_PRIORITY_POOL_13_OF_13_COMPLETE",
+  "worker_id": "pg12_b4e9",
+  "schedule": "AULAC_PG12",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "drive_policy": "CREATE_ONLY_ENFORCED",
+  "locked_at_utc": "2026-12-20T19:17:00Z",
+  "lock_file_id": "1TvtkEKZXwtv1RZUcdu7pmwAC9LDeI3pJ",
+  "completed_at_utc": "2026-12-20T19:19:02Z",
+  "baseline_source": {
+    "filename": "env_sky_lighting_presets.json",
+    "version": "47.0.0",
+    "drive_file_id": "1UZCD6YlyUwYK0PJkEtyAAJa_x7e8Nfba",
+    "bytes": 370055,
+    "top_level_keys": 273,
+    "sha256": "9833091d14a32a4077c5960485cd859450d83733e3a494a958e1f17938c35f94"
+  },
+  "outputs": {
+    "spec_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "version": "48.0.0",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "bytes": 375379,
+      "top_level_keys": 279,
+      "added_v48_keys": 6,
+      "max_depth": 6,
+      "sha256": "35155aaf6a8a0db837b8a783ed796d49c1ca874526d379987e84ef1cd2ad930f"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_env_lighting_v48_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "bytes": 671047,
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_present": true,
+      "laplacian_sharpness": 4542.32,
+      "visual_qa": "PASS_ZERO_OVERLAP",
+      "sha256": "70084d2752d2b6ccb0e31fd111ec3afc6f364559a8084e118f2cbfdb0a2a543b"
+    }
+  },
+  "ubo_contract": {
+    "name": "AuLacLightingV48UBO",
+    "extends": "AuLacLightingV47UBO",
+    "std140_bytes": 2912,
+    "vec4_slots": 182,
+    "uniform_count": 184,
+    "new_slots": [
+      {
+        "slot": 178,
+        "offset_bytes": 2848,
+        "uniform": "uCoLoaTerracottaRampartDawnWarmth",
+        "lfo_hz": 0.44,
+        "aces_peak_luma": 0.869,
+        "rts_rim_contrast": 6.64,
+        "tint_srgb": [
+          0.92,
+          0.71,
+          0.46
+        ]
+      },
+      {
+        "slot": 179,
+        "offset_bytes": 2864,
+        "uniform": "uHoangGiangReedEstuaryMistCaustic",
+        "lfo_hz": 0.58,
+        "aces_peak_luma": 0.874,
+        "rts_rim_contrast": 7.48,
+        "tint_srgb": [
+          0.47,
+          0.86,
+          0.84
+        ]
+      },
+      {
+        "slot": 180,
+        "offset_bytes": 2880,
+        "uniform": "uDongSonSunbirdBronzeFoundrySheen",
+        "lfo_hz": 0.68,
+        "aces_peak_luma": 0.877,
+        "rts_rim_contrast": 7.9,
+        "tint_srgb": [
+          0.98,
+          0.82,
+          0.37
+        ]
+      },
+      {
+        "slot": 181,
+        "offset_bytes": 2896,
+        "uniform": "uCoLoaSpiralCitadelWatchfireRim",
+        "lfo_hz": 0.75,
+        "aces_peak_luma": 0.879,
+        "rts_rim_contrast": 8.38,
+        "tint_srgb": [
+          0.99,
+          0.7,
+          0.31
+        ]
+      }
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.75,
+      "lfo_cap_hz": 1.28,
+      "peak_aces_luma": 0.879,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [
+        6.64,
+        8.38
+      ],
+      "rts_tactical_floor": 5.1
+    }
+  },
+  "audit_verification": {
+    "audit_pack": "Official PG30 Audit Pack v48.0.0 (172 Triad Hard Gates)",
+    "audit_pack_drive_id": "126fFagF3JBSQoJ1sgQpHRCHihxBwbz4Q",
+    "json_hard_gates": "41/41 PASS (J1..J41 incl. J41_JSON_NO_CASE_INSENSITIVE_KEY_COLLISIONS_AND_BOUNDED_STRINGS_GUARD)",
+    "jpg_hard_gates": "41/41 PASS (I1..I41 incl. I41_JPEG_VALID_DHT_TABLES_AND_APP_SEGMENT_BOUNDS_GUARD)",
+    "pg28_self_gates": "20/20 PASS (SG01..SG20)",
+    "combined_applicable_score": "102/102 PASS",
+    "audit_pack_self_tests": "168/168 PASS"
+  }
+}

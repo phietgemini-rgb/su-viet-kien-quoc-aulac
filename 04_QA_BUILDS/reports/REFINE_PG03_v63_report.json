@@ -1,0 +1,89 @@
+{
+  "schema_version": "78.0.0",
+  "version": "63.0.0",
+  "job_id": "REFINE_PG03_v63",
+  "task_id": "PG03",
+  "milestone": "WAVE_v63_MAINLINE_SPECS_PENULTIMATE_29_OF_30",
+  "worker_id": "pg20_4a6f",
+  "schedule": "AULAC PG20",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at": "2026-12-22T06:14:00Z",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v78.py",
+    "version": "78.0.0",
+    "milestone": "150_GLB_MILESTONE",
+    "triad_gates_total": 292,
+    "self_tests_total": 288,
+    "pg03_score": "162/162 PASS (71/71 JSON + 71/71 JPG + 20/20 PG03 Self-Gates)"
+  },
+  "lighting_ubo_sync": {
+    "source_file": "env_sky_lighting_presets.json",
+    "source_version": "63.0.0",
+    "struct_name": "AuLacLightingV63UBO",
+    "std140_bytes": 3872,
+    "vec4_count": 242,
+    "uniform_count": 244,
+    "slots": [
+      "S238",
+      "S239",
+      "S240",
+      "S241"
+    ],
+    "lfo_max_hz": 0.46,
+    "aces_peak": 0.897,
+    "rts_rim_range": "7.70x-9.28x"
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "waves_campaign_aulac_v63.json",
+      "drive_id": "1nOxwCZwnzfKHT5OgoJEqlO5Ld8Ddy488",
+      "drive_url": "https://drive.google.com/file/d/1nOxwCZwnzfKHT5OgoJEqlO5Ld8Ddy488/view?usp=drivesdk",
+      "bytes": 756738,
+      "delta_bytes_vs_v62": 9051,
+      "top_level_keys": 397,
+      "preserved_v1_v62_keys": 390,
+      "added_v63_keys": 7,
+      "max_depth": 8,
+      "sha256": "baedebae3381cccddc2a95bbcdb332229fc2befd0d2366181e01e09faeed01b0",
+      "pg30_v78_json_gates": "71/71 PASS"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG03_waves_campaign_v63_qa.jpg",
+      "drive_id": "17DVWaAepcEgXOf2PjOREgNesjuWC0P-S",
+      "drive_url": "https://drive.google.com/file/d/17DVWaAepcEgXOf2PjOREgNesjuWC0P-S/view?usp=drivesdk",
+      "bytes": 399302,
+      "resolution": "1600x1200",
+      "encoding": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "sharpness": 2082.5,
+      "visual_inspection": "PASS (0 overlap, 0 clipping)",
+      "sha256": "3b46c004f63affcabfc3ddd9151dc382f6526f79d72b0f08913445b9e580c0a4",
+      "pg30_v78_jpg_gates": "71/71 PASS"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG03_v63.lock.json",
+      "drive_id": "1ZoVP8Sc5lwITY6IIQK4gKXq93MuGc4ZD",
+      "drive_url": "https://drive.google.com/file/d/1ZoVP8Sc5lwITY6IIQK4gKXq93MuGc4ZD/view?usp=drivesdk"
+    }
+  },
+  "campaign_metrics_v63": {
+    "wave_count": 6,
+    "total_ehp_v63": 74710,
+    "total_ehp_v62": 74950,
+    "ehp_delta_pct": -0.32,
+    "ehp_strictly_monotonic": true,
+    "survival_margin_range": [
+      1.202,
+      1.249
+    ],
+    "survival_margin_corridor": [
+      1.08,
+      1.25
+    ],
+    "peak_webgl2_vram_mb": 141.1,
+    "webgl2_vram_cap_mb": 256.0,
+    "peak_draw_calls": 24,
+    "synced_3d_wave_v63_assets": 15,
+    "pg03_self_gates": "20/20 PASS"
+  }
+}

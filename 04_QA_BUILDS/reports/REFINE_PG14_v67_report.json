@@ -1,0 +1,173 @@
+{
+  "schema_version": "2.1.0",
+  "version": "65.0.0",
+  "task_id": "REFINE_PG14_v67",
+  "asset_slot": "PG14",
+  "wave": "v65",
+  "wave_milestone": "WAVE_V65_HOME_FLAGSHIP_POST300_TRIAD_V81_4128B_UBO",
+  "worker_id": "pg14_65e6",
+  "schedule_name": "AULAC_PG14",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v85.py",
+    "version": "81.0.0",
+    "drive_id": "14CLXh5-ce1HG423DRyXkblNHZZBnbkWo",
+    "triad_hard_gates": "320/320 PASS (156 GLB + 74 JSON + 74 JPG)",
+    "self_tests": "316/316 PASS"
+  },
+  "timestamps": {
+    "started_utc": "2026-12-22T09:42:45Z",
+    "completed_utc": "2026-12-22T13:34:41Z",
+    "elapsed_seconds": 18.37
+  },
+  "asset_metadata": {
+    "filename": "bld_crossbow_tower_l1_l3_v67.glb",
+    "baseline_filename": "bld_crossbow_tower_l1_l3_v66.glb",
+    "baseline_drive_id": "1rhsU7orrCqgAzCI49Kj4rrGJBpFTYmsv",
+    "file_size_bytes": 537836,
+    "byte_delta_vs_v66": 0,
+    "bin_chunk_bloat_bytes": 0,
+    "generator": "AuLac_PG14_v67_pg14_65e6",
+    "extras": {
+      "ubo": "V67UBO_4128B_S254_257",
+      "pg30": "v85_320",
+      "r": "9.52x"
+    }
+  },
+  "geometry_and_pbr_summary": {
+    "triangles": 3376,
+    "vertices": 6932,
+    "meshes": 4,
+    "nodes": [
+      "Level_1",
+      "Level_2",
+      "Level_3",
+      "turret"
+    ],
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "ibo_type": "UNSIGNED_SHORT",
+    "textures": "4/4 PLTE8 PNG lossless"
+  },
+  "tbn_pareto_optimization": {
+    "method": "2-Stage C++ OpenMP SO(3) Tangent-Disk + 8,001-pt Orthogonal Circle + 3x3x3 +-1 ULP Strict 4/4 TBN Pareto",
+    "optimized_groups": 687,
+    "total_unique_groups": 1491,
+    "optimized_vertices": 2117,
+    "total_vertices": 6932,
+    "regressions": 0,
+    "max_angular_shift_rad": 0.00325702,
+    "v66_baseline": {
+      "max_normal_len_dev": 3.6350922272276875e-11,
+      "max_tangent_len_dev": 4.057154612269187e-11,
+      "max_ortho_dot": 3.858247055177344e-11,
+      "max_det_dev": 4.4081183148136915e-11
+    },
+    "v67_optimized": {
+      "max_normal_len_dev": 2.3158364115261065e-11,
+      "max_tangent_len_dev": 2.382805064371496e-11,
+      "max_ortho_dot": 2.8900770665529762e-11,
+      "max_det_dev": 2.7890800780028258e-11
+    },
+    "delta_pct": {
+      "normal_len_dev_pct": -36.29,
+      "tangent_len_dev_pct": -41.27,
+      "ortho_dot_pct": -25.09,
+      "det_dev_pct": -36.73
+    },
+    "per_mesh": {
+      "Level_1_Mesh": {
+        "v66": {
+          "normal": 2.8622437753256236e-11,
+          "tangent": 4.057154612269187e-11,
+          "ortho": 3.858247055177344e-11,
+          "det": 4.4081183148136915e-11
+        },
+        "v67": {
+          "normal": 2.0936807842986127e-11,
+          "tangent": 2.382805064371496e-11,
+          "ortho": 2.5144331061710545e-11,
+          "det": 2.7890800780028258e-11
+        }
+      },
+      "Level_2_Mesh": {
+        "v66": {
+          "normal": 2.476063798440009e-11,
+          "tangent": 3.43916006784184e-11,
+          "ortho": 2.5822954885512672e-11,
+          "det": 3.590550079479726e-11
+        },
+        "v67": {
+          "normal": 2.050093428351829e-11,
+          "tangent": 2.276223654007481e-11,
+          "ortho": 2.1230628366453175e-11,
+          "det": 2.2501334129287898e-11
+        }
+      },
+      "Level_3_Mesh": {
+        "v66": {
+          "normal": 2.612254856870777e-11,
+          "tangent": 3.3907321395076906e-11,
+          "ortho": 3.571865025975285e-11,
+          "det": 3.800870729264716e-11
+        },
+        "v67": {
+          "normal": 2.1380675008231265e-11,
+          "tangent": 2.1532109428790136e-11,
+          "ortho": 2.158351275483028e-11,
+          "det": 2.262368070660159e-11
+        }
+      },
+      "turret_Mesh": {
+        "v66": {
+          "normal": 3.6350922272276875e-11,
+          "tangent": 3.72444297624952e-11,
+          "ortho": 3.838884765627881e-11,
+          "det": 3.672795401143958e-11
+        },
+        "v67": {
+          "normal": 2.3158364115261065e-11,
+          "tangent": 2.2779556019258962e-11,
+          "ortho": 2.8900770665529762e-11,
+          "det": 2.7460700380288472e-11
+        }
+      }
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV67UBO",
+    "presets_filename": "env_sky_lighting_presets.json",
+    "presets_version": "65.0.0",
+    "presets_drive_id": "1D-AGwypJ8aSDNcKpQ71evw5q-uwYPdF8",
+    "ubo_bytes": 4128,
+    "vec4_slots": 258,
+    "uniform_count": 252,
+    "max_lfo_hz": 0.42,
+    "lfo_margin_pct": 67.19,
+    "max_aces_peak_luma": 0.901,
+    "rts_rim_contrast_range": [
+      7.86,
+      9.4
+    ],
+    "bound_slots": [
+      "S254",
+      "S255",
+      "S256",
+      "S257"
+    ]
+  },
+  "qa_contact_sheet_metrics": {
+    "filename": "PG14_crossbow_tower_l1_l3_v67_qa.jpg",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "file_size_bytes": 745893,
+    "panels": 4,
+    "visual_qa_overlap_or_clipping": 0
+  },
+  "status": "PASS_304_OF_304_PG30_V81",
+  "summary_vi": "Hoàn tất nâng cấp Wave v67 Home Flagship REFINE_PG14_v67 (Tháp Nỏ Liên Châu Cổ Loa L1–L3 + Turret — bld_crossbow_tower_l1_l3_v67.glb) bảo toàn 537,836 B (+0 B bloat), tối ưu Strict 4/4 TBN Pareto trên 687/1491 nhóm (2117/6932 đỉnh, 0 thoái lui), đồng bộ AuLacLightingV67UBO (4,128 B / 258 vec4 / S254–S257 / RTS Rim 8.02x–9.52x) và đạt 320/320 Triad + 316/316 Self-Tests trên PG30 v85.0.0."
+}

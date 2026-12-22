@@ -1,0 +1,80 @@
+{
+  "task_id": "REFINE_PG26_v56",
+  "worker_id": "pg16_4a8e",
+  "schedule": "AULAC PG16",
+  "asset_id": "env_banner_flags_aulac",
+  "version": "v56",
+  "optimization_mode": "UINT8_IBO_LOSSLESS_SHARED_48B_VBO",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "timestamp_utc": "2026-12-19T21:42:19Z",
+  "source": {
+    "file": "env_banner_flags_aulac_v55.glb",
+    "file_id": "1ddDzGQS13nsDo0WDPRNWDQlScwbpiQZ9",
+    "size_bytes": 177864,
+    "sha256": "dbef384509820a5c2c1137d543fc5d74c84f63d97fc7e2b3a07930f2378dc8cb"
+  },
+  "output": {
+    "file": "env_banner_flags_aulac_v56.glb",
+    "file_id": "1_S3rV4f6NnEqROyQOQdQ5b3BQ3U2d86w",
+    "size_bytes": 176052,
+    "sha256": "1d1c95ed90f524707f9a64cc8519471ac495f62131db73cb3955297060ac1c4a",
+    "delta_bytes": -1812,
+    "delta_pct": -1.02,
+    "ibo_before_bytes": 6120,
+    "ibo_after_bytes": 4308,
+    "bufferViews": 6,
+    "vbo_stride_bytes": 48,
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "strictly_smaller_than_source": true
+  },
+  "ibo_layout": [
+    {"mesh": 0, "offset": 0, "componentType": 5121, "type": "UNSIGNED_BYTE", "count": 864, "max_index": 183},
+    {"mesh": 1, "offset": 864, "componentType": 5123, "type": "UNSIGNED_SHORT", "count": 1248, "max_index": 271},
+    {"mesh": 2, "offset": 3360, "componentType": 5121, "type": "UNSIGNED_BYTE", "count": 948, "max_index": 235}
+  ],
+  "qa_contact_sheet": {
+    "file": "PG26_flags_v56_qa.jpg",
+    "file_id": "1KQMwS01AWhG9sJrMpgTUT8a8ilKDU2Jy",
+    "size_bytes": 441264,
+    "resolution": "1600x1040",
+    "format": "JPEG Q95"
+  },
+  "lock_file": {
+    "file": "REFINE_PG26_v56.lock.json",
+    "file_id": "1GyDXexklMhx5kLvQooSu3PvcCoDdXrAr"
+  },
+  "geometry": {
+    "nodes": 4,
+    "meshes": 3,
+    "draw_calls": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "vec4_tangent_preserved": true,
+    "nan_inf_count": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44]
+  },
+  "pbr": {
+    "max_texture_px": 512,
+    "normal_max_dev": 0.001613,
+    "normal_mean_dev": 0.00011,
+    "normal_scales": [1.55, 1.73, 1.4],
+    "emissive_factor": [1.0, 0.71, 0.47],
+    "texture_bytes": {
+      "albedo_v55": 32378,
+      "albedo_v56": 32378,
+      "normal_v55": 72796,
+      "normal_v56": 72796,
+      "orm_v55": 24402,
+      "orm_v56": 24402,
+      "emissive_v55": 5554,
+      "emissive_v56": 5554
+    },
+    "pixel_loss": "0 px (all 4 textures byte-identical to v50-v55)"
+  },
+  "status": "PASS",
+  "note": "Nen chi so tam giac khong hao hut: chuyen Mesh 0 (max_idx=183) va Mesh 2 (max_idx=235) sang UNSIGNED_BYTE (5121), giu Mesh 1 (max_idx=271) o UNSIGNED_SHORT (5123). Tiet kiem -1,812 B (-1.02%) tren BIN chunk voi 0 px loss."
+}

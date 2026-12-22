@@ -1,0 +1,62 @@
+{
+  "job_id": "REFINE_PG02_v15",
+  "task_id": "PG02",
+  "wave": "Phase2_v15",
+  "schema_version": "15.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg11_f43e",
+  "schedule": "AULAC_PG11",
+  "account": "phiet.gemini@gmail.com",
+  "lock_file_id": "1XWNZkpw-uYrUTs_fg0t2gcoPmDRy30YT",
+  "started_at_utc": "2026-12-18T08:27:53Z",
+  "completed_at_utc": "2026-12-18T08:30:45Z",
+  "status": "completed",
+  "verdict": "PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "spec_json": {
+      "filename": "buildings_catalog_v15.json",
+      "drive_file_id": "1srwGeOur9lBZCfZ3CEKipA4_Ka-otsfB",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "view_url": "https://drive.google.com/file/d/1srwGeOur9lBZCfZ3CEKipA4_Ka-otsfB/view?usp=drivesdk",
+      "size_bytes": 412761,
+      "delta_bytes_vs_v14": 16975,
+      "sha256": "2b2ba09ac830a99fd793b565a787359a2e5959f21cd0af41effea23f0a1ee009",
+      "top_level_keys_total": 83,
+      "v1_v14_keys_preserved": 76,
+      "v15_new_keys_added": 7,
+      "nesting_depth": 7,
+      "supersedes_v14_file_id": "1XelUJYb5YsP_LY1siPkIiMZCLTDc4sT-"
+    },
+    "contact_sheet_jpg": {
+      "filename": "PG02_buildings_catalog_v15_qa.jpg",
+      "drive_file_id": "15COWz0UdKjDdp1uzHdWD4HzwAW90wq_4",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/15COWz0UdKjDdp1uzHdWD4HzwAW90wq_4/view?usp=drivesdk",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "jpeg_quality": 95,
+      "size_bytes": 515098,
+      "sha256": "2fd3cc926e84bfee9f52ab7e6648d2579d5bd641ad2c3de2be314e4e68b938ff",
+      "luma_dynamic_range": 0.6962,
+      "rgb_std": 0.1968,
+      "laplacian_sharpness": 2766.86,
+      "chroma_spread": 0.1522,
+      "visually_inspected": true
+    }
+  },
+  "cross_spec_references": {
+    "pg02_v14_baseline_report_id": "1JNifNhWl2aPwOmXYbaFFVP_fzADbPsoH",
+    "pg01_v15_lore_spec_id": "1y6eAJn3_8z5ZXVymsy-YzZA-J7ZEfukh",
+    "pg28_v15_lighting_spec_id": "1n6nZRqXOudgSzqCdNu4sxeYvUswoJOtM",
+    "pg30_v15_auditor_script_id": "1HRWSeo1azQ2E-KAx4Vw_k1d-54F6zZYg"
+  },
+  "qa_gates": {
+    "pg30_v15_json_J1_to_J8": "8/8 PASS (100.0%: UTF-8 clean, strict JSON, 0 dup keys, depth 7 <= 24, 0 empty keys, UBO 800 B / 50 vec4 std140 16B aligned)",
+    "pg30_v15_jpg_I1_to_I8": "8/8 PASS (100.0%: 1600x1200 Q95 RGB, luma_dyn 0.6962, sharpness 2766.86, chroma_spread 0.1522)",
+    "core_buildings_monotonic": "10/10 PASS (30/30 tiers L1->L3 HP, EHP & cost strictly monotonic)",
+    "pg28_v15_ubo_coupling": "PASS (AuLacLightingV15UBO 52 uniforms / 800 B / 50 vec4 std140, 4/4 presets contrast 5.4:1..6.7:1 >= 4.5:1)"
+  }
+}

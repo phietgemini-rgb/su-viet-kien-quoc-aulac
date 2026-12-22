@@ -1,0 +1,102 @@
+{
+  "version": "69.0.0",
+  "task_id": "REFINE_PG30_v69",
+  "milestone": "256 TRIAD MILESTONE (2^8)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg30_8137",
+  "started_at_utc": "2026-12-21T14:59:18Z",
+  "completed_at_utc": "2026-12-21T15:01:39Z",
+  "status": "PASS",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v69.py",
+    "version": "69.0.0",
+    "bytes": 511789,
+    "lines": 10691,
+    "sha256": "90cd62db8683695cff70732627f3e77e158eaff1b585baaaa45e79b0fd0e44e3",
+    "resolver_range": "v345 -> v1",
+    "triad_hard_gates": {
+      "passed": 256,
+      "total": 256,
+      "glb": {
+        "passed": 132,
+        "total": 132,
+        "range": "G1..G132"
+      },
+      "json": {
+        "passed": 62,
+        "total": 62,
+        "range": "J1..J62"
+      },
+      "jpg": {
+        "passed": 62,
+        "total": 62,
+        "range": "I1..I62"
+      }
+    },
+    "self_tests": {
+      "passed": 252,
+      "total": 252,
+      "range": "T01..T252",
+      "all_pass": true
+    },
+    "new_gates_v69": [
+      "G131_GLB_NODE_TRS_COMPONENTS_FINITE_AND_UNIT_QUATERNION_GUARD",
+      "G132_GLB_PRIMITIVE_ATTRIBUTES_REQUIRED_POSITION_AND_VALID_ACCESSORS_GUARD",
+      "J62_JSON_BOUNDED_STRING_LEN_AND_NO_BIDI_OVERRIDE_CHARS_GUARD",
+      "I62_JPEG_SINGLE_SOF0_MARKER_AND_VALID_SUBSAMPLING_11_GUARD"
+    ],
+    "new_self_tests_v69": [
+      "T249",
+      "T250",
+      "T251",
+      "T252"
+    ]
+  },
+  "ubo_contract": {
+    "name": "AuLacLightingV58UBO",
+    "size_bytes_std140": 3552,
+    "vec4_count": 222,
+    "uniform_count": 224,
+    "active_slots": "S218-S221"
+  },
+  "live_benchmarks": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v58.glb",
+      "bytes": 537836,
+      "tris": 3376,
+      "draw_calls": 1,
+      "gates_passed": 132,
+      "gates_total": 132
+    },
+    "json": {
+      "filename": "aulac_lore_balance_v58.json",
+      "bytes": 433346,
+      "top_keys": 365,
+      "depth": 8,
+      "gates_passed": 62,
+      "gates_total": 62
+    },
+    "jpg": {
+      "filename": "PG30_audit_v69_qa.jpg",
+      "bytes": 1080720,
+      "sha256": "c2e757848746d61758d53148a0ffd115504c3f2c4e10424656a37b63a14639b4",
+      "resolution": "1600x1200",
+      "chroma_subsampling": "4:4:4",
+      "quality": 95,
+      "exif_orientation": 1,
+      "sharpness": 12622.23,
+      "entropy": 4.729,
+      "gates_passed": 62,
+      "gates_total": 62
+    }
+  },
+  "next_milestone": {
+    "task_id": "REFINE_PG30_v70",
+    "title": "PLATINUM v70 MILESTONE",
+    "target_triad": "260/260 (134 GLB + 63 JSON + 63 JPG)",
+    "target_self_tests": "256/256 (T01..T256)",
+    "target_resolver": "v350 -> v1"
+  }
+}

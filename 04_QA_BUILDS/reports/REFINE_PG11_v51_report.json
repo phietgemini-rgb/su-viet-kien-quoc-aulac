@@ -1,0 +1,146 @@
+{
+  "schema_version": "51.0.0",
+  "task_id": "REFINE_PG11_v51",
+  "asset_id": "PG11",
+  "asset_name": "Doanh Trại Luyện Binh Cổ Loa L1–L3 (Barracks L1-L3)",
+  "wave": "v51",
+  "status": "COMPLETED",
+  "worker_id": "pg05_4c8b",
+  "schedule_id": "AULAC_PG05",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-21T01:48:04Z",
+  "completed_at_utc": "2026-12-21T01:54:15Z",
+  "supersedes": {
+    "file_name": "bld_barracks_l1_l3_v50.glb",
+    "drive_file_id": "1deH4woiXXESphIpGxJyUpJwWWid2pFYr",
+    "file_size_bytes": 514804
+  },
+  "deliverables": {
+    "glb": {
+      "file_name": "bld_barracks_l1_l3_v51.glb",
+      "drive_file_id": "1uaNPj0Cu2TECx1uJf7ddwoVAG-gUAgF9",
+      "drive_url": "https://drive.google.com/file/d/1uaNPj0Cu2TECx1uJf7ddwoVAG-gUAgF9/view?usp=drivesdk",
+      "file_size_bytes": 514804,
+      "delta_bytes_vs_v50": 0,
+      "sha256": "51646a0ff453e753191a49ee41abb235f950d2c808fd17e5af465f7502f3e907"
+    },
+    "contact_sheet_jpg": {
+      "file_name": "PG11_barracks_l1_l3_v51_qa.jpg",
+      "drive_file_id": "1B-oN55tTPKp4TwhfTLOghFeVwnymuRLj",
+      "drive_url": "https://drive.google.com/file/d/1B-oN55tTPKp4TwhfTLOghFeVwnymuRLj/view?usp=drivesdk",
+      "file_size_bytes": 577345,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "05901bee424535cdcaaf3a1b649568cefc2f482900d37c8fabbcad84925948ed"
+    }
+  },
+  "geometry_and_pbr_summary": {
+    "architecture": "Unified 52B Interleaved Core VBO + Unified UINT16 IBO (6 bufferViews, 0 extensions)",
+    "total_triangles": 3500,
+    "total_vertices": 7402,
+    "meshes": [
+      {
+        "name": "Barracks_RecruitCamp_L1",
+        "vertices": 1615,
+        "triangles": 753
+      },
+      {
+        "name": "Barracks_GarrisonHall_L2",
+        "vertices": 2253,
+        "triangles": 1056
+      },
+      {
+        "name": "Barracks_RoyalGuardCitadel_L3",
+        "vertices": 3534,
+        "triangles": 1691
+      }
+    ],
+    "draw_calls": 1,
+    "textures_plte8_lossless_bytes": 105027
+  },
+  "tbn_float32_strict_pareto": {
+    "method": "Joint SO(3) B-Axis Rotation + Contiguous-ULP Circle Sweep + Analytical Orthogonal Closure (Zero Regression)",
+    "optimized_groups": 803,
+    "unique_groups": 1259,
+    "optimized_vertices": 3513,
+    "total_vertices": 7402,
+    "max_angular_deviation_rad": 5.3864e-05,
+    "before_v50": {
+      "norm_n_err": 1.3117519515049025e-08,
+      "norm_t_err": 1.64726158269346e-08,
+      "ortho_nt_err": 6.400764362979317e-10,
+      "det_err": 3.128902648086296e-08
+    },
+    "after_v51": {
+      "norm_n_err": 7.291459436231662e-09,
+      "norm_t_err": 1.3599732895386296e-08,
+      "ortho_nt_err": 5.263377511610656e-10,
+      "det_err": 2.6870654368238434e-08
+    },
+    "reduction_pct": {
+      "norm_n_pct": -44.41,
+      "norm_t_pct": -17.44,
+      "ortho_nt_pct": -17.77,
+      "det_pct": -14.12
+    },
+    "regressions": 0
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV51UBO",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_drive_id": "1tuPXxUjgnWBWJqIMwGU3xaAMrRteBWnS",
+    "schema_version": "51.0.0",
+    "std140_bytes": 3104,
+    "vec4_slots": 194,
+    "total_uniforms": 196,
+    "new_v51_slots": [
+      190,
+      191,
+      192,
+      193
+    ],
+    "primary_bound_slots": [
+      {
+        "slot": 193,
+        "uniform": "uCoLoaInnerCitadelTorchlightSiegeRim",
+        "lfo_hz": 0.7,
+        "aces_peak_luma": 0.882,
+        "rts_rim_contrast": 8.56
+      },
+      {
+        "slot": 192,
+        "uniform": "uDongSonCrossbowBronzeTriggerGleam",
+        "lfo_hz": 0.62,
+        "aces_peak_luma": 0.88,
+        "rts_rim_contrast": 8.08
+      },
+      {
+        "slot": 190,
+        "uniform": "uCoLoaRamEarthBastionDawnOchre",
+        "lfo_hz": 0.38,
+        "aces_peak_luma": 0.872,
+        "rts_rim_contrast": 6.82
+      }
+    ]
+  },
+  "pg30_audit_v55": {
+    "audit_pack": "qa_buildings_env_audit_pack_v55.py",
+    "audit_pack_drive_id": "1fdrslpC5kHpaiYuW13XBZJjjIYK8-WOR",
+    "milestone": "DOUBLE-CENTURY 200/200 Triad Hard Gates",
+    "glb_gates_passed": 104,
+    "glb_gates_total": 104,
+    "jpg_gates_passed": 48,
+    "jpg_gates_total": 48,
+    "json_gates_passed": 48,
+    "json_gates_total": 48,
+    "triad_total_passed": 200,
+    "triad_total_gates": 200,
+    "verdict": "PASS"
+  },
+  "wave_v51_progress": {
+    "completed_assets": 25,
+    "total_assets": 30
+  }
+}

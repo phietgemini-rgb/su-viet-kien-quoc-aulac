@@ -1,0 +1,106 @@
+{
+  "schema_version": "32.0.0",
+  "version": "32.0.0",
+  "task_id": "REFINE_PG25_v32",
+  "asset_id": "PG25_ENV_VILLAGE_PROPS",
+  "asset_name": "Bộ 5 Đạo Cụ Làng Âu Lạc (Prop_Torch_Stand, Prop_Stone_Well, Prop_Haystack, Prop_Wooden_Cart, Prop_Water_Jar)",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG11",
+  "worker_id": "pg11_8b3a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "DONE",
+  "verdict": "PASS",
+  "wave": "Wave v32 — Priority Pool",
+  "started_at_utc": "2026-12-19T13:27:30Z",
+  "completed_at_utc": "2026-12-19T13:30:45Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "supersedes": {
+    "job_id": "REFINE_PG25_v31",
+    "filename": "env_village_props_v31.glb",
+    "drive_file_id": "16ufJIqgEe-0haIfL0hilSB3nJmiDAc4T",
+    "size_bytes": 394576
+  },
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v31.py",
+    "version": "31.0.0",
+    "drive_file_id": "1vjNcPRb9p2v-foN-kBQ_ppjIdnlKD9J4",
+    "drive_url": "https://drive.google.com/file/d/1vjNcPRb9p2v-foN-kBQ_ppjIdnlKD9J4/view?usp=drivesdk",
+    "triad_hard_gates": "104/104 PASS (56/56 GLB + 24/24 JSON + 24/24 JPG)"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_village_props_v32.glb",
+      "drive_file_id": "1Pkmwfqk1drmBfbrbsR46lRH-vY29Y0he",
+      "drive_url": "https://drive.google.com/file/d/1Pkmwfqk1drmBfbrbsR46lRH-vY29Y0he/view?usp=drivesdk",
+      "folder": "02_ASSETS_3D/environment",
+      "size_bytes": 394404,
+      "size_kb": 385.16,
+      "sha256": "c68b042ba1e7cc3f82062bd4191b6be0e349420bcb3112a81c65de537e85b346",
+      "baseline_v31_bytes": 394576,
+      "delta_bytes": -172,
+      "delta_pct": -0.04,
+      "triangles": 2075,
+      "vertices": 3668,
+      "props": 5,
+      "draw_calls": 1,
+      "bin_bloat_bytes": 0,
+      "normal_map_max_dev": 1.5e-05,
+      "png_optimization": {
+        "method": "Bit-Exact 0px-diff Multi-Ordering (Spatial Co-Occurrence 2-Opt TSP / Morton3D) + Zopfli-60 PLTE8",
+        "orig_png_bytes": 183718,
+        "new_png_bytes": 183687,
+        "delta_png_bytes": -31,
+        "map_bytes": {
+          "albedo": 45140,
+          "normal": 96193,
+          "orm": 22443,
+          "emissive": 19911
+        }
+      },
+      "ray_traced_vertex_ao": {
+        "method": "Per-Prop 256-Ray Fibonacci Hemisphere Moller-Trumbore COLOR_0 Vertex AO",
+        "rays_per_vertex": 256,
+        "total_rays": 939008,
+        "ao_mean": 0.4985
+      },
+      "tbn_refinement": {
+        "method": "3-Pass Float64 Gram-Schmidt Orthonormal TBN",
+        "max_ortho_err": 3.164e-08,
+        "max_unit_dev": 4.018e-08
+      }
+    },
+    "qa_contact_sheet": {
+      "filename": "PG25_env_village_props_v32_qa.jpg",
+      "drive_file_id": "1V3JL9QjvjXyOKCF5TSdJF1paNoS7Sfn6",
+      "drive_url": "https://drive.google.com/file/d/1V3JL9QjvjXyOKCF5TSdJF1paNoS7Sfn6/view?usp=drivesdk",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "size_bytes": 496098,
+      "size_kb": 484.47,
+      "sha256": "e7d7bd58584bf69ca066c44cfca0998cd79467190e5bbf0c2f20bff9af68d672",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "chroma_444": true,
+      "laplacian_sharpness": 1193.78,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0296,
+      "visual_inspection": "PASS (6 panels verified via view_file: full 5-prop lineup, Stone Well & Wooden Cart close-up, RTS isometric, night emissive, 256-ray AO+wireframe, 4-map PBR atlas)"
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV31UBO",
+    "extends": "AuLacLightingV30UBO",
+    "layout": "std140",
+    "total_bytes": 1824,
+    "vec4_slots": 114,
+    "total_uniforms": 116,
+    "source_spec_drive_id": "1X1NezRL5uQHbgUGqqP_qTlpZGCxYvQ0a",
+    "new_slots_110_113": [
+      "Slot 110 (1760 B): uCoLoaLateriteMoatCausticBounce (LFO 0.72 Hz)",
+      "Slot 111 (1776 B): uDongSonLacquerGoldLeafSpec (LFO 0.98 Hz)",
+      "Slot 112 (1792 B): uHoangGiangMorningMistScattering (LFO 1.02 Hz)",
+      "Slot 113 (1808 B): uAuLacSiegeArrowFireTrailRim (LFO 1.08 Hz)"
+    ]
+  },
+  "lock_file_id": "1Bmm5jZwNJDZfJI5ki_cugrUnTm8QInKW"
+}

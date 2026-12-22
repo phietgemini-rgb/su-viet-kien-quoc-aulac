@@ -1,0 +1,154 @@
+{
+  "task_id": "REFINE_PG23_v56",
+  "schema_version": "56.0.0",
+  "version": "56.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG05",
+  "worker_id": "pg05_9b7e",
+  "completed_at_utc": "2026-12-21T10:30:30Z",
+  "wave": "v56",
+  "wave_progress": "Priority Pool 10/13 DONE (PG24, PG25, PG28 remaining in Priority Pool)",
+  "asset": {
+    "asset_id": "PG23",
+    "name": "Đá & Vách Sông Hoàng Giang (Hoàng Giang River Rocks & Cliffs)",
+    "category": "environment",
+    "style_contract": "Stylized PBR Painterly Realism v2.0 (AoE IV / Manor Lords)",
+    "baseline_file": "env_river_rocks_cliffs_v55.glb",
+    "baseline_drive_id": "163zu5c6Q_klv2wM41RYTVkdUNQvbex7c",
+    "deliverable_file": "env_river_rocks_cliffs_v56.glb",
+    "deliverable_drive_id": "1TOSLVQqmZi9xmlNsplYW-74tdedTeDCX",
+    "deliverable_url": "https://drive.google.com/file/d/1TOSLVQqmZi9xmlNsplYW-74tdedTeDCX/view?usp=drivesdk",
+    "file_size_bytes": 282044,
+    "byte_delta_vs_v55": 0,
+    "bin_bloat_bytes": 0,
+    "sha256": "3a7d30ce31768ed3cd4c45b1c4c8ade28014d5ecc4babc7f350b6965c2550d59",
+    "triangles": 1500,
+    "vertices": 3178,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "extensions_used": 0,
+    "radiosity_ao": "2,048-Ray 20-Bounce Sky-Horizon AO (6,508,544 rays preserved bit-exact)",
+    "textures": {
+      "count": 4,
+      "format": "PLTE8 Lossless PNG"
+    }
+  },
+  "tbn_strict_pareto": {
+    "algorithm": "2-Stage Analytical Orthogonal Circle + 3x3x3 +/-1 ULP Bottleneck Sniper",
+    "stage1_groups": 592,
+    "stage2_groups": 73,
+    "updated_groups": 637,
+    "total_groups": 1456,
+    "updated_vertices": 1099,
+    "total_vertices": 3178,
+    "max_angular_deviation_rad": 0.0005896698317428251,
+    "regressions": 0,
+    "milestone_badge": "HISTORIC GLOBAL QUAD-SUB-2.50e-10 (4/4 AXES CRUSHED)",
+    "global_max_v55": {
+      "n_len_err": 1.748312605798219e-10,
+      "t_len_err": 1.5033552180909737e-10,
+      "n_dot_t_err": 1.5023460253615895e-10,
+      "det_err": 3.759614841669645e-10
+    },
+    "global_max_v56": {
+      "n_len_err": 1.68996150406997e-10,
+      "t_len_err": 1.4181977814331503e-10,
+      "n_dot_t_err": 1.1193268534270828e-10,
+      "det_err": 2.4995649994252744e-10
+    },
+    "delta_percent": {
+      "n_len_err": -3.34,
+      "t_len_err": -5.66,
+      "n_dot_t_err": -25.49,
+      "det_err": -33.52
+    },
+    "per_mesh": {
+      "Rocks_Cliffs_And_Riprap_Mesh": {
+        "verts": 843,
+        "n_err": 1.2465206644662885e-10,
+        "t_err": 1.1636913654911041e-10,
+        "nt_err": 1.0048684107033523e-10,
+        "det_err": 2.49125609030898e-10
+      },
+      "Riverbank_Rammed_Earth_Mesh": {
+        "verts": 181,
+        "n_err": 1.0787992721361661e-10,
+        "t_err": 8.609546409132918e-11,
+        "nt_err": 8.850831179074703e-11,
+        "det_err": 1.925850590112077e-10
+      },
+      "Embankment_Ironwood_Bamboo_Mesh": {
+        "verts": 2154,
+        "n_err": 1.68996150406997e-10,
+        "t_err": 1.4181977814331503e-10,
+        "nt_err": 1.1193268534270828e-10,
+        "det_err": 2.4995649994252744e-10
+      }
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV55UBO",
+    "source_spec": "env_sky_lighting_presets.json",
+    "version": "55.0.0",
+    "source_drive_id": "17vYsmmOLmZr1kaQuiMWF21SB-EX6G8Wo",
+    "std140_bytes": 3360,
+    "vec4_slots": 210,
+    "uniform_count": 212,
+    "v55_slots": [
+      "S206",
+      "S207",
+      "S208",
+      "S209"
+    ],
+    "primary_bound_slots": [
+      {
+        "slot": "S207",
+        "offset_bytes": 3312,
+        "uniform": "uHoangGiangReedBankCausticShimmer",
+        "lfo_hz": 0.44,
+        "aces_peak": 0.882,
+        "rts_rim_x": 7.92
+      },
+      {
+        "slot": "S209",
+        "offset_bytes": 3344,
+        "uniform": "uCoLoaOuterMoatTorchVigilRim",
+        "lfo_hz": 0.62,
+        "aces_peak": 0.888,
+        "rts_rim_x": 8.8
+      }
+    ],
+    "secondary_bound_slots": [
+      {
+        "slot": "S206",
+        "offset_bytes": 3296,
+        "uniform": "uCoLoaPalaceCourtyardAmberMist",
+        "lfo_hz": 0.3,
+        "aces_peak": 0.878,
+        "rts_rim_x": 7.12
+      }
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG23_env_river_rocks_cliffs_v56_qa.jpg",
+    "drive_id": "1BpZSNiefTCVVgNV-RhjPPbsVs8Ks1mVe",
+    "url": "https://drive.google.com/file/d/1BpZSNiefTCVVgNV-RhjPPbsVs8Ks1mVe/view?usp=drivesdk",
+    "file_size_bytes": 460084,
+    "sha256": "46a084e67087a452d41bbb28251e55322aeedf883000d9df249c84f27063a4e7",
+    "resolution": "1600x1200",
+    "encoding": "Baseline SOF0 Q95 4:4:4 EXIF Orientation=1"
+  },
+  "audit_pack": {
+    "pack_file": "qa_buildings_env_audit_pack_v63.py",
+    "version": "63.0.0",
+    "milestone": "120 GLB MILESTONE",
+    "drive_id": "1ygGVa50aalWyMSe53-Kol47LYMIfsQSi",
+    "glb_gates": "120/120",
+    "jpg_gates": "56/56",
+    "json_gates": "56/56",
+    "triad_total": "232/232 PASS"
+  },
+  "status": "COMPLETED"
+}

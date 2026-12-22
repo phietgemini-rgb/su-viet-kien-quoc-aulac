@@ -1,0 +1,180 @@
+{
+  "schema_version": "33.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG05_v33",
+  "asset_id": "PG05",
+  "asset_name": "Dai Dien An Duong Vuong Co Loa (L1-L3)",
+  "category": "buildings",
+  "wave": "v33",
+  "version": "33.0.0",
+  "worker_id": "pg20_1fab",
+  "schedule": "Chay tu dong AULAC PG20",
+  "status": "COMPLETED_PASS",
+  "created_at_utc": "2026-12-19T15:22:23Z",
+  "supersedes": {
+    "task_id": "REFINE_PG05_v32",
+    "glb_filename": "bld_palace_l1_l3_v32.glb",
+    "glb_drive_id": "1PvRgfFYY9PM1NqzPT1o3-CQqZWyWpxPT",
+    "glb_bytes": 382856,
+    "report_drive_id": "1rQXWMejK731PuPItjnW7cdCimsNTgMSY"
+  },
+  "style_contract": {
+    "contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "art_direction": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords)"
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV32UBO",
+    "extends": "AuLacLightingV31UBO",
+    "source_task": "REFINE_PG28_v32",
+    "presets_drive_id": "16XBH9mMydbGGW3hmaxjtMNTAH531Xiug",
+    "layout": "std140",
+    "byte_size": 1888,
+    "vec4_slots": 118,
+    "uniform_count": 120,
+    "active_slots": {
+      "slot_114_1824B": "uCoLoaTerracottaRoofMossDampGlint",
+      "slot_115_1840B": "uDongSonPatinaVerdigrisFresnelShift",
+      "slot_116_1856B": "uHoangGiangReedMarshHorizonHaze",
+      "slot_117_1872B": "uAuLacCitadelBeaconEmberPlume"
+    }
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v33.glb",
+      "drive_folder": "02_ASSETS_3D/buildings",
+      "size_bytes": 382752,
+      "size_kb": 373.78,
+      "delta_bytes_vs_v32": -104,
+      "delta_pct_vs_v32": -0.03,
+      "sha256": "edf15f8aff5fe34acad193fb58036f31ca3f0da3361aa6f4d60537f32ff8ff93"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_l1_l3_v33_qa.jpg",
+      "drive_folder": "04_QA_BUILDS/contact_sheets",
+      "size_bytes": 648036,
+      "size_kb": 632.85,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1 Upright",
+      "sha256": "24c4f5c3cf8a05f84a4def63218548e6e3736f386954a626f5d7dcde4e957d6f"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "total_tris": 3500,
+    "total_verts": 6411,
+    "draw_calls": 1,
+    "total_primitives": 4,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 2.87e-08,
+    "max_tangent_len_err": 2.96e-08,
+    "max_normal_len_err": 2.97e-08,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_neg_z_pct": 0.0,
+    "bin_bloat_bytes": 0,
+    "vertex_ao_meshes": 4,
+    "vertex_ao_rays_per_vertex": 512,
+    "vertex_ao_mean": 0.4247,
+    "total_ao_rays": 3282432,
+    "png_lossless_optimization": {
+      "total_v32_bytes": 22003,
+      "total_v33_bytes": 21993,
+      "total_delta_bytes": -10,
+      "bit_exact_0px_diff": true,
+      "maps": {
+        "albedo": {
+          "v32_bytes": 14003,
+          "v33_bytes": 13993,
+          "delta_bytes": -10,
+          "codec": "first_occ_b8_f0_ZOPFLI65"
+        },
+        "normal": {
+          "v32_bytes": 3215,
+          "v33_bytes": 3215,
+          "delta_bytes": 0,
+          "codec": "orig_kept"
+        },
+        "orm": {
+          "v32_bytes": 4288,
+          "v33_bytes": 4288,
+          "delta_bytes": 0,
+          "codec": "orig_kept"
+        },
+        "emissive": {
+          "v32_bytes": 497,
+          "v33_bytes": 497,
+          "delta_bytes": 0,
+          "codec": "orig_kept"
+        }
+      }
+    },
+    "tiers": [
+      {
+        "name": "Mesh_Level_1",
+        "tris": 572,
+        "verts": 984,
+        "ao_rays": 503808,
+        "ao_mean": 0.4514,
+        "ortho_err": 1.98e-08,
+        "tlen_err": 2.87e-08,
+        "nlen_err": 2.97e-08
+      },
+      {
+        "name": "Mesh_Level_2",
+        "tris": 716,
+        "verts": 1281,
+        "ao_rays": 655872,
+        "ao_mean": 0.4268,
+        "ortho_err": 2.87e-08,
+        "tlen_err": 2.96e-08,
+        "nlen_err": 2.78e-08
+      },
+      {
+        "name": "Mesh_Level_3",
+        "tris": 1850,
+        "verts": 3396,
+        "ao_rays": 1738752,
+        "ao_mean": 0.3827,
+        "ortho_err": 2.45e-08,
+        "tlen_err": 2.86e-08,
+        "nlen_err": 2.7e-08
+      },
+      {
+        "name": "Mesh_Palace_Emissive_FX",
+        "tris": 362,
+        "verts": 750,
+        "ao_rays": 384000,
+        "ao_mean": 0.5759,
+        "ortho_err": 2.33e-08,
+        "tlen_err": 2.46e-08,
+        "nlen_err": 2.92e-08
+      }
+    ]
+  },
+  "upgrades_v32_to_v33": [
+    "Doubled Ray-Traced COLOR_0 Vertex AO from 256-Ray (1,641,216 rays) to 512-Ray Cosine-Weighted Fibonacci Hemisphere Moller-Trumbore (3,282,432 rays across 4 meshes, mean 0.4247) packed as VEC4 UNSIGNED_BYTE normalized (0 B BIN bloat).",
+    "Upgraded 3-Pass Float64 Gram-Schmidt TBN with Joint +-1 ULP Float32 optimization, lowering max_ortho_err from 4.025e-08 to 2.87e-08, max_tlen_err from 4.038e-08 to 2.96e-08, and max_nlen_err from 4.223e-08 to 2.97e-08 (all <3e-08).",
+    "Achieved bit-exact (0px-diff) Zopfli-65 PLTE8 lossless PNG compression (-10 B on Albedo) + compact glTF JSON chunk, reducing GLB by -104 B (-0.03%) to 382,752 B (373.78 KB) with 0 B BIN bloat.",
+    "Synced lighting to AuLacLightingV32UBO (1,888 B std140 / 118 vec4 / 120 uniforms / Slots 114-117), upgraded QA sheet to 1600x1200 6-panel JPEG Q95 4:4:4 EXIF=1, and certified 108/108 PASS on Official PG30 Audit Pack v32.0.0."
+  ],
+  "completed_at_utc": "2026-12-19T15:22:23Z",
+  "drive_outputs": {
+    "glb_file_id": "1thDuOILTCHYsNN2Ex2wVbSk4_Ln52VJH",
+    "glb_view_url": "https://drive.google.com/file/d/1thDuOILTCHYsNN2Ex2wVbSk4_Ln52VJH/view?usp=drivesdk",
+    "qa_jpg_file_id": "1UfMvJWEUsIwtVwKElsW2jfGhnRD5tFVe",
+    "qa_jpg_view_url": "https://drive.google.com/file/d/1UfMvJWEUsIwtVwKElsW2jfGhnRD5tFVe/view?usp=drivesdk",
+    "lock_file_id": "1-9xwGAHDlX8wo8d1nYp2i1MoikP28Wfa",
+    "lock_view_url": "https://drive.google.com/file/d/1-9xwGAHDlX8wo8d1nYp2i1MoikP28Wfa/view?usp=drivesdk"
+  },
+  "audit_v32": {
+    "audit_pack": "qa_buildings_env_audit_pack_v32.py",
+    "audit_pack_version": "32.0.0",
+    "audit_pack_drive_id": "1-VoN7GFa17zAk7BUztlVs2I9z4-litMg",
+    "triad_hard_gates": "108/108 PASS",
+    "glb_gates": "58/58 PASS",
+    "json_gates": "25/25 PASS",
+    "jpg_gates": "25/25 PASS",
+    "visual_inspection_via_view_file": "PASS",
+    "certified_at_utc": "2026-12-19T15:22:23Z"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "job_id": "REFINE_PG10_v14",
+  "task_id": "PG10",
+  "asset_name": "Cho lang Au Lac / Ben trao doi (L1-L3)",
+  "asset_file": "bld_market_l1_l3.glb",
+  "asset_version": "14.0.0",
+  "worker_id": "pg10_98c2",
+  "schedule_id": "AULAC_PG10",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "QA_PASS",
+  "completed_at_utc": "2026-12-18T05:27:10Z",
+  "drive_outputs": {
+    "glb_file_id": "1yS2iZ8TwYNbZxKz4KuP6ZniKmrnMI-PO",
+    "glb_view_url": "https://drive.google.com/file/d/1yS2iZ8TwYNbZxKz4KuP6ZniKmrnMI-PO/view?usp=drivesdk",
+    "qa_image_file_id": "1ksEFgbD6ipiYDI0IrdCbk0rYQX8dvTZ6",
+    "qa_image_view_url": "https://drive.google.com/file/d/1ksEFgbD6ipiYDI0IrdCbk0rYQX8dvTZ6/view?usp=drivesdk",
+    "lock_file_id": "1HLYMeOs3xsz6aGUs9siRNsRmBLF8JVqR"
+  },
+  "checksums": {
+    "glb_sha256": "e57bbdb46b4f405c3da53ab48275dfc2e9088969d19bb58203550e15b0412c9a",
+    "qa_jpg_sha256": "cec81233795fa7585b7d2e64440266de0a03a79724b308d53e729d60c477e566"
+  },
+  "geometry_metrics": {
+    "modules": {
+      "Level_1": {
+        "triangles": 532,
+        "vertices": 1021,
+        "bounds_m": [5.218, 3.73, 4.75],
+        "min_y": 0.0
+      },
+      "Level_2": {
+        "triangles": 606,
+        "vertices": 1146,
+        "bounds_m": [6.195, 4.74, 4.875],
+        "min_y": 0.0
+      },
+      "Level_3": {
+        "triangles": 1000,
+        "vertices": 1884,
+        "bounds_m": [7.296, 7.77, 5.675],
+        "min_y": 0.0
+      }
+    },
+    "total_triangles": 2138,
+    "triangle_budget_building": "400-3500",
+    "total_shared_vertices": 4051,
+    "vertex_reduction_vs_v13_pct": -26.5,
+    "glb_size_bytes": 748304,
+    "glb_size_kb": 730.77,
+    "qa_jpg_size_bytes": 350111,
+    "qa_jpg_size_kb": 341.91,
+    "qa_jpg_resolution": "1600x1080",
+    "draw_calls": 1,
+    "material_name": "mat_aulac_market_pbr_v14",
+    "pbr_atlas_resolution": "512x512",
+    "pbr_maps": ["Albedo JPEG Q92", "Tangent Normal PNG", "ORM PNG", "Emissive JPEG Q90"],
+    "crease_angle_deg": 36.0,
+    "nan_inf_count": 0,
+    "coordinate_system": "+Y up, +Z forward, 1m scale",
+    "pivot": [0.0, 0.0, 0.0]
+  },
+  "v14_upgrades": [
+    "Shared-vertex smooth indexing reducing vertex count by 26.5% vs v13 (4,051 vs 5,514 verts) and GLB size to 730.77 KB while adding +300 tris of architectural props",
+    "Level_1: diagonal ironwood roof knee braces, wooden steering oar across dugout canoe, moored bamboo trade raft with ceramic jar, reed Emissive lantern",
+    "Level_2: hanging crimson-gold market signboard, upturned bronze gable ridge finials, twin timber stair balustrades, bronze counterweight stack beside balance scale, 2 glowing silk lanterns",
+    "Level_3: imperial carved horizontal plaque (hoanh phi), 4 bronze corner eave ornaments, central stone merchant dais, 2 glowing bronze courtyard braziers + 4 glowing silk lanterns (6 Emissive light sources at night)"
+  ],
+  "visual_qa_inspection": "Passed visual inspection via view_file: clean silhouettes across L1-L3, zero clipping/overlap, crisp 512x512 painterly PBR atlas, and 6 distinct warm Emissive light sources on L3 Night view."
+}

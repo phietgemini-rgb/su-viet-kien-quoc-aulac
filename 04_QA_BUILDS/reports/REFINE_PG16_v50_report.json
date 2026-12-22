@@ -1,0 +1,118 @@
+{
+  "schema_version": "50.0.0",
+  "task_id": "REFINE_PG16_v50",
+  "asset_id": "PG16",
+  "asset_name": "Cống Đê & Cống Thoát Nước Cổ Loa L1–L3 (Level_1 / Level_2 / Level_3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "chapter": "Chương I: Âu Lạc",
+  "schedule_id": "AULAC_PG12",
+  "worker_id": "pg12_9b4d",
+  "milestone": "First Wave v50 Priority Pool 3D Building certified 188/188 Triad Hard Gates PASS (98 GLB + 45 JSON + 45 JPG) + 184/184 Self-Tests PASS on Official PG30 Audit Pack v52.0.0 AND synced to AuLacLightingV49UBO (2,976 B std140 / Slots 182–185)",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-20T22:14:25Z",
+  "completed_at_utc": "2026-12-20T22:22:43Z",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "supersedes_asset": {
+    "file_name": "bld_dyke_sluice_v49.glb",
+    "drive_file_id": "1W-Gw3YUpmvczqPF6ITDGG-gaWgchgpdb",
+    "file_size_bytes": 561396
+  },
+  "deliverables": {
+    "glb": {
+      "file_name": "bld_dyke_sluice_v50.glb",
+      "file_size_bytes": 561396,
+      "file_size_kb": 548.24,
+      "size_delta_vs_v49_bytes": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "356fa54250e3c970f0f1cf38f0f152a49a0158b51de4686e3ca7166287243376"
+    },
+    "contact_sheet": {
+      "file_name": "PG16_dyke_sluice_v50_qa.jpg",
+      "file_size_bytes": 744040,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 4:4:4 EXIF Orientation=1",
+      "sha256": "c501455207d27049651b2cc8e7dd046bb059f9ad75a2d785df38d98cd0d20841"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "total_tris": 3500,
+    "total_verts": 7170,
+    "tiers": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "textures": "4/4 PLTE8 PNG Lossless (163,786 B total, normal_map_max_dev=0.000015)",
+    "radiosity_ao": {
+      "method": "2,048-Ray 20-Bounce Sky-Horizon Radiosity COLOR_0 Vertex AO",
+      "total_rays": 14684160,
+      "b20_delta": 0.0
+    }
+  },
+  "tbn_optimization_v50": {
+    "algorithm": "4-Pass SO(3) Tangent-Plane Closure (N.T=0) + Concentric ULP-Ring (<=4.5e-5 rad) + All-Axis +/-1 ULP Det-Cancellation Strict Pareto Float32 TBN",
+    "max_angular_deviation_rad": 4.458416721836178e-05,
+    "vertices_modified": "339/7170",
+    "total_improvements": 659,
+    "zero_regression_verified": true,
+    "before_v49": {
+      "max_n": 1.2532762050376789e-08,
+      "max_t": 1.3238435125906278e-08,
+      "max_nt": 3.2083227741175335e-09,
+      "max_det": 5.0346476432316933e-08
+    },
+    "after_v50": {
+      "max_n": 8.527086814424933e-09,
+      "max_t": 9.378959386907582e-09,
+      "max_nt": 2.2820937917167328e-09,
+      "max_det": 3.5811667853380413e-08
+    },
+    "improvements_pct": {
+      "max_n_pct": -31.96,
+      "max_t_pct": -29.15,
+      "max_nt_pct": -28.87,
+      "max_det_pct": -28.87
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV49UBO",
+    "source_spec": "env_sky_lighting_presets.json (v49.0.0)",
+    "source_drive_file_id": "1yxnhqgWlkvdR5yOtIzWM62NPtln3gIHk",
+    "std140_bytes": 2976,
+    "vec4_slots": 186,
+    "total_uniforms": 188,
+    "active_slots": "182-185",
+    "primary_bindings": [
+      {
+        "slot": 183,
+        "uniform": "uHoangGiangBambooWeirMistShimmer",
+        "lfo_hz": 0.56,
+        "role": "Primary canal & bamboo-weir mist shimmer across L1-L3 sluice gates"
+      },
+      {
+        "slot": 182,
+        "uniform": "uCoLoaLimTimberVerandaDawnOchre",
+        "lfo_hz": 0.42,
+        "role": "Warm dawn ochre reflection on L2-L3 Lim timber sluice beam framing"
+      },
+      {
+        "slot": 185,
+        "uniform": "uCoLoaRoyalBeaconTowerEmberRim",
+        "lfo_hz": 0.74,
+        "role": "Evening guard-torch & watchtower rim highlight on L3 fortified dyke"
+      }
+    ]
+  },
+  "official_pg30_audit_v52": {
+    "audit_pack_file": "qa_buildings_env_audit_pack_v52.py",
+    "audit_pack_version": "52.0.0",
+    "audit_pack_drive_id": "1_ppLYkTqpxZgKQRfTc_gdApgOSj7Gu_L",
+    "triad_total_gates": 188,
+    "triad_passed_gates": 188,
+    "glb_gates": "98/98 PASS",
+    "json_gates": "45/45 PASS",
+    "jpg_gates": "45/45 PASS",
+    "self_tests": "184/184 PASS",
+    "status": "PASS"
+  }
+}

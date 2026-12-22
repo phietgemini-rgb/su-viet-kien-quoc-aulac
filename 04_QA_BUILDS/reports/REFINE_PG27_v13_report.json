@@ -1,0 +1,79 @@
+{
+  "task_id": "REFINE_PG27_v13",
+  "asset_id": "PG27",
+  "worker_id": "pg27_e4b2",
+  "version": "13.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism)",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-18T02:05:15Z",
+  "lock_file": {
+    "name": "REFINE_PG27_v13.lock.json",
+    "file_id": "17x33cGlWDxNbb1QMyQ6r2DLiteLa6x-x",
+    "url": "https://drive.google.com/file/d/17x33cGlWDxNbb1QMyQ6r2DLiteLa6x-x/view?usp=drivesdk"
+  },
+  "deliverables": {
+    "glb": {
+      "name": "env_coloa_heightmap.glb",
+      "file_id": "1KOaDgKv-4WaaGMyexvca3kum6FIB2P7L",
+      "url": "https://drive.google.com/file/d/1KOaDgKv-4WaaGMyexvca3kum6FIB2P7L/view?usp=drivesdk",
+      "size_bytes": 387576,
+      "size_kb": 378.49,
+      "delta_vs_v12_bytes": -39400,
+      "delta_vs_v12_pct": -9.23,
+      "sha256": "d3d372afcd10d56d78932d94e9a418378145cac23cbefc13f2931fbace0ad100"
+    },
+    "layout_json": {
+      "name": "env_coloa_terrain_layout.json",
+      "schema_version": "13.0.0",
+      "file_id": "1d174cOQbqsInwlrQBWrw1Qc23yV10Wci",
+      "url": "https://drive.google.com/file/d/1d174cOQbqsInwlrQBWrw1Qc23yV10Wci/view?usp=drivesdk",
+      "size_bytes": 162067,
+      "sha256": "93740476a61da8e900f1f1c13d82ad0a1e8dbdf82a20c4604ef8ec0b2818fe2c"
+    },
+    "qa_contact_sheet": {
+      "name": "PG27_terrain_qa_v13.jpg",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "file_id": "1x8KNSISi4W4Zij9yQxe54vMBoo7f1r9T",
+      "url": "https://drive.google.com/file/d/1x8KNSISi4W4Zij9yQxe54vMBoo7f1r9T/view?usp=drivesdk",
+      "size_bytes": 427475,
+      "sha256": "2cb6499b2cf3186279b2424820d7e14dcb34d54d4863789d0fc89349ef3f07f4"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "triangles": 1490,
+    "terrain_triangles": 1458,
+    "water_triangles": 32,
+    "triangle_budget": 1500,
+    "vertices": 809,
+    "draw_calls": 2,
+    "draw_call_budget": 3,
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min_m": [-120.0, 0.0, -120.0],
+    "bbox_max_m": [120.0, 7.121, 120.0],
+    "water_y_glb_m": 0.6,
+    "water_y_world_m": 0.0,
+    "nan_or_inf_count": 0,
+    "textures_pure_24bit_lossless_png": "7/7 (<= 512px)",
+    "texture_sizes_bytes": {
+      "terrain_basecolor": 91037,
+      "terrain_normal": 100901,
+      "terrain_orm": 66151,
+      "terrain_emissive": 12901,
+      "water_basecolor": 35879,
+      "water_normal": 16632,
+      "water_orm": 12321
+    },
+    "max_normal_dev": 0.003868,
+    "max_normal_dev_limit": 0.004,
+    "night_siege_emissive_anchors": 48
+  },
+  "v13_upgrades": [
+    "Added NE Royal Granary & Rice-Threshing Courtyard at (32, -34) with golden-ochre threshing courtyard and twin circular limestone grain-silo plinths, completing all 4 inner-citadel quadrants symmetrically",
+    "Added 4 Outer Cardinal Signal-Fire Watch-Mounds at (0, -96), (0, 96), (96, 0), and (-96, 0) with stone beacon rings and charred-ash hearth cores",
+    "Expanded Night Siege Emissive anchors from 42 to 48 (+2 NE Royal Granary guard lanterns at (28, -31) and (36, -37); +4 Outer Cardinal Signal-Fire beacons)",
+    "Implemented bit-exact multi-filter PNG optimizer (Sub/Up/Avg/Paeth + Z_DEFAULT/Z_FILTERED) across all 7 pure 24-bit Lossless PNG textures, reducing GLB size by 39,400 B (-9.23%) vs v12 while maintaining max_normal_dev = 0.003868"
+  ],
+  "visual_qa_inspection": "PASS — verified 4-panel contact sheet showing all 4 inner-citadel quadrants (NE Royal Granary, SE Crossbow Yard, SW Bronze Foundry, NW Sacred Shrine), 4 outer signal mounds, 48 Night Siege anchors, 7-texture PBR Atlas, and green QA audit box."
+}

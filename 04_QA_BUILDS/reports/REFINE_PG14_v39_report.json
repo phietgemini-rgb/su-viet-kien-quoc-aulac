@@ -1,0 +1,151 @@
+{
+  "schema_version": "39.0.0",
+  "version": "39.0.0",
+  "job_id": "REFINE_PG14_v39",
+  "task_id": "PG14",
+  "wave": "v39",
+  "pool": "Wave v39 Mainline Buildings (PG08..PG14)",
+  "schedule_id": "AULAC_PG19",
+  "run_number": 62,
+  "worker_id": "pg19_7d3a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "audit_verdict": "PASS",
+  "completed_at_utc": "2026-12-20T03:00:35Z",
+  "create_only_enforced": true,
+  "lock_file_id": "1qpe8iPkBfx92ulcdvuYk0eaNY1c7vO3p",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v39.0.0",
+    "script": "qa_buildings_env_audit_pack_v39.py",
+    "drive_file_id": "1iWpoZTPswmwwL2xu0GAfGr2rk8BqWAG8",
+    "sha256": "36263ce8442266fa2361b21a167ac454c4955addbf821eec4d2d5dfd850b28ac",
+    "triad_score": "136/136 PASS (100%)",
+    "glb_gates": "72/72 PASS (G1..G72)",
+    "json_gates": "32/32 PASS (J1..J32)",
+    "jpg_gates": "32/32 PASS (I1..I32)",
+    "failures": 0
+  },
+  "baseline_v38": {
+    "title": "bld_crossbow_tower_l1_l3_v38.glb",
+    "drive_file_id": "18uUB1GTINM4O4_OgVt8k6S-D1K4t_nUY",
+    "size_bytes": 537856,
+    "sha256": "9cf860c9e68bf04448cb96de52c8c924ec2592d820034c7458321a8a19b21b8d",
+    "ubo": "AuLacLightingV38UBO (2,272 B / 142 vec4 / Slots 138-141)"
+  },
+  "deliverables": {
+    "glb": {
+      "title": "bld_crossbow_tower_l1_l3_v39.glb",
+      "drive_file_id": "1vQVR7HudhYqFnj8_fr_HcHJFNn-Vjlou",
+      "view_url": "https://drive.google.com/file/d/1vQVR7HudhYqFnj8_fr_HcHJFNn-Vjlou/view?usp=drivesdk",
+      "parent_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 537856,
+      "size_kb": 525.25,
+      "delta_bytes_vs_v38": 0,
+      "sha256": "ae9261c91219d31dd745cb1fda9ef3bdd47c9e6a740e962c4bf7e87656509fac",
+      "meshes": [
+        "Level_1_Mesh",
+        "Level_2_Mesh",
+        "Level_3_Mesh",
+        "turret_Mesh"
+      ],
+      "turret_pivot": "Level_3 -> turret [0.0, 5.74, 0.0]",
+      "total_tris": 3376,
+      "total_verts": 6932,
+      "draw_calls": 1,
+      "vbo_stride_bytes": 52,
+      "buffer_views": 6,
+      "bin_bloat_bytes": 0,
+      "alpha_mode": "OPAQUE"
+    },
+    "qa_contact_sheet": {
+      "title": "PG14_crossbow_tower_l1_l3_v39_qa.jpg",
+      "drive_file_id": "1dlcbvNeov1qilS42VzadpGQLyBYDvrCF",
+      "view_url": "https://drive.google.com/file/d/1dlcbvNeov1qilS42VzadpGQLyBYDvrCF/view?usp=drivesdk",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 870912,
+      "size_kb": 850.5,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "laplacian_sharpness": 3736.2,
+      "visual_qa_verified": true,
+      "sha256": "655ec252bdce50ffd940a12fe7a53b273a6669d71aca84c504fe2f86363a4702"
+    }
+  },
+  "geometry_and_shading_telemetry": {
+    "forsyth_lru32": {
+      "acmr_mean": 2.0572,
+      "atvr_mean": 1.0,
+      "per_mesh_acmr": [
+        2.0445,
+        2.0831,
+        2.0223,
+        2.0789
+      ],
+      "per_mesh_atvr": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "radiosity_ao": {
+      "algorithm": "Per-Tier Coupled 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+      "rays_per_vertex": 2048,
+      "bounces": 20,
+      "total_rays_cast": 14196736,
+      "b1_mean": 0.065,
+      "b20_max_delta": 0.0,
+      "final_mean": 0.4093,
+      "mesh_means": {
+        "Level_1_Mesh": 0.3615,
+        "Level_2_Mesh": 0.3702,
+        "Level_3_Mesh": 0.4433,
+        "turret_Mesh": 0.4624
+      }
+    },
+    "tbn_precision": {
+      "algorithm": "Sign-Balanced Hyper-Deep 62,500-Pair (250x250) Coupled Joint 3D (+-7 ULP)^3 Pareto-Monotonic Float32 TBN + Exact Determinant Minimization",
+      "max_n_err": 2.566563961359236e-08,
+      "max_t_err": 2.805869581123943e-08,
+      "max_ortho_err": 2.7032440307050987e-08,
+      "max_det_err": 5.133127967127393e-08,
+      "t_err_improvement_vs_v38_pct": -1.09,
+      "det_err_improvement_vs_v38_pct": -1.5
+    },
+    "textures": {
+      "count": 4,
+      "format": "4x 512px PLTE8 PNG Bit-Exact 0px-diff (PSNR=inf)",
+      "total_bytes": 152110,
+      "normal_map_max_dev": 1.5e-05,
+      "orm_roughness_mean": 0.6415
+    }
+  },
+  "lighting_ubo_sync": {
+    "name": "AuLacLightingV39UBO",
+    "upgraded_from": "AuLacLightingV38UBO (2,272 B / Slots 138-141)",
+    "source_preset_drive_id": "1ROPLWRQqsE88M_2e74izbFYSTICBg6QJ",
+    "source_preset_sha256": "03db7978578706b9180fd5d131a99bdb3c747c5dd3a8494cf0abdc1930877c08",
+    "size_bytes": 2336,
+    "vec4_count": 146,
+    "uniform_count": 148,
+    "slots": "142-145",
+    "highlighted_slots": [
+      {
+        "slot": 142,
+        "uniform": "uCoLoaTerracottaEaveDewGlint",
+        "lfo_hz": 0.62
+      },
+      {
+        "slot": 145,
+        "uniform": "uCoLoaSpiralCitadelMoonRim",
+        "lfo_hz": 0.92
+      }
+    ],
+    "max_lfo_hz": 0.92,
+    "aces_peak_luma": 0.892,
+    "rts_rim_contrast_range": [
+      6.1,
+      7.72
+    ]
+  }
+}

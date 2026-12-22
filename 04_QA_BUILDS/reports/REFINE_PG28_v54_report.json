@@ -1,0 +1,101 @@
+{
+  "report_id": "REFINE_PG28_v54_report",
+  "task_id": "REFINE_PG28_v54",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG06",
+  "worker_id": "pg06_9f1b",
+  "completed_at": "2026-12-21T06:37:30Z",
+  "status": "PASS",
+  "milestone": "DIAMOND_PG30_V60_126_OF_126_AND_AULAC_V54_UBO_206_VEC4_HALF_CAP_LFO_FIRST_7X_FLOOR",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v60.py",
+    "version": "60.0.0",
+    "drive_id": "1hKE4Z9YeeJrZwz4l8qj0ai55E4T0w82R",
+    "triad_total_gates": 220,
+    "json_gates": "53/53 PASS (J1..J53)",
+    "jpg_gates": "53/53 PASS (I1..I53)",
+    "pg28_self_gates": "20/20 PASS (G01..G20)",
+    "combined_score": "126/126 PASS"
+  },
+  "ubo_contract": {
+    "struct_name": "AuLacLightingV54UBO",
+    "std140_bytes": 3296,
+    "vec4_slots": 206,
+    "uniform_count": 208,
+    "new_slots": [
+      {
+        "slot": 202,
+        "offset_bytes": 3232,
+        "name": "uCoLoaInnerCitadelTileMorningHaze",
+        "lfo_hz": 0.32,
+        "aces_peak_luma": 0.875,
+        "rts_rim_contrast": 7.0
+      },
+      {
+        "slot": 203,
+        "offset_bytes": 3248,
+        "name": "uHoangGiangLotusCanalSunGlint",
+        "lfo_hz": 0.46,
+        "aces_peak_luma": 0.88,
+        "rts_rim_contrast": 7.84
+      },
+      {
+        "slot": 204,
+        "offset_bytes": 3264,
+        "name": "uDongSonBronzeDrumNoonPatinaGleam",
+        "lfo_hz": 0.56,
+        "aces_peak_luma": 0.883,
+        "rts_rim_contrast": 8.26
+      },
+      {
+        "slot": 205,
+        "offset_bytes": 3280,
+        "name": "uCoLoaSpiralWatchtowerBeaconEmber",
+        "lfo_hz": 0.64,
+        "aces_peak_luma": 0.885,
+        "rts_rim_contrast": 8.74
+      }
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.64,
+      "lfo_cap_hz": 1.28,
+      "max_aces_peak_luma": 0.885,
+      "aces_cap": 0.93,
+      "rts_rim_min_x": 7.0,
+      "rts_rim_peak_x": 8.74,
+      "rts_rim_floor_x": 5.1
+    }
+  },
+  "artifacts": {
+    "asset_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "version": "54.0.0",
+      "drive_id": "1CFxtz_MoR_9tEKcrzO65OnzN4jWXJ_eb",
+      "url": "https://drive.google.com/file/d/1CFxtz_MoR_9tEKcrzO65OnzN4jWXJ_eb/view?usp=drivesdk",
+      "size_bytes": 410344,
+      "top_level_keys": 315,
+      "preserved_v53_keys": 309,
+      "added_v54_keys": 6,
+      "max_depth": 6,
+      "sha256": "8cb729dbf2aba125ae2092b149d25e078f8dbd8ca48a89522da14911e3038697"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_env_lighting_v54_qa.jpg",
+      "drive_id": "1gzOiBPY_7rmLpebevufAPjOJlv03KwX7",
+      "url": "https://drive.google.com/file/d/1gzOiBPY_7rmLpebevufAPjOJlv03KwX7/view?usp=drivesdk",
+      "size_bytes": 657682,
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_present": true,
+      "laplacian_sharpness": 3556.97,
+      "sha256": "4fb873df6f22b229bdc5ecd7915153ff8845633bfb84976ec10c5e95da493f1a"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG28_v54.lock.json",
+      "drive_id": "1rbP404Qu4IMrnbLXqU1flb0pyNpZ65-w"
+    }
+  },
+  "wave_v54_priority_pool_progress": "8/13 (PG16, PG18, PG23, PG24, PG25 remaining)"
+}

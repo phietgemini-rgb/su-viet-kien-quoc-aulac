@@ -1,0 +1,61 @@
+{
+  "job_id": "REFINE_PG10_v42",
+  "asset_id": "PG10",
+  "asset_name": "Cho_Phien_Au_Lac_L1_L3",
+  "version": "42.0.0",
+  "worker_id": "pg10_b24b",
+  "schedule": "AULAC_PG10",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-19T19:28:35Z",
+  "deliverables": {
+    "glb_title": "bld_market_l1_l3.glb",
+    "glb_file_id": "1Sewk8E6FTLkUx2Hwq3c831-QaxXDcUMZ",
+    "glb_url": "https://drive.google.com/file/d/1Sewk8E6FTLkUx2Hwq3c831-QaxXDcUMZ/view?usp=drivesdk",
+    "qa_jpg_title": "PG10_market_qa_v42.jpg",
+    "qa_jpg_file_id": "1JZqdsXEiNN-qeFfTOXBzzs5NNkF7F53w",
+    "qa_jpg_url": "https://drive.google.com/file/d/1JZqdsXEiNN-qeFfTOXBzzs5NNkF7F53w/view?usp=drivesdk"
+  },
+  "metrics": {
+    "total_tris": 3495,
+    "tri_budget": 3500,
+    "total_verts": 6601,
+    "total_emissive": 56,
+    "draw_calls": 1,
+    "material_name": "mat_aulac_market_pbr_v42",
+    "glb_bytes": 518292,
+    "glb_kb": 506.14,
+    "jpg_bytes": 388069,
+    "jpg_kb": 378.97,
+    "jpg_resolution": "1600x1080",
+    "color_0_ao_modules": "3/3",
+    "ao_rays_per_vertex": 256,
+    "ao_total_rays": 1689856,
+    "ao_bounces": 14,
+    "ao_mean": 0.6863,
+    "ao_b14_delta_max": 2.98e-08,
+    "tbn_method": "Ultra-Deep Coupled Joint 3D (+/-4 ULP)^3 6,400-Pair Float32 Normal+Tangent + Exact Determinant Minimization",
+    "tbn_ortho_err_max": 2.444e-08,
+    "tbn_unit_err_max": 2.883e-08,
+    "tbn_det_err_max": 5.767e-08,
+    "vbo_layout": "Interleaved 52-Byte Core glTF 2.0 VBO (3 unified bufferViews, 0 B BIN bloat, explicit mode=4)",
+    "gpu_cache_method": "Forsyth LRU-32 + Vertex Fetch Reordering",
+    "gpu_acmr_mean": 1.8908,
+    "gpu_atvr_mean": 1.0,
+    "png_encoder": "Spectral Fiedler + 2-Opt TSP + Adaptive 5-Filter + Top-2 Zopfli-125 (0px-diff)",
+    "normal_max_dev": 0.000015,
+    "nan_inf_errors": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "axes": "+Y up, +Z forward, 1m scale",
+    "modules": [
+      {"name": "Level_1", "tris": 927, "verts": 1724, "emissive": 12, "acmr": 1.8598, "atvr": 1.0},
+      {"name": "Level_2", "tris": 946, "verts": 1829, "emissive": 18, "acmr": 1.9334, "atvr": 1.0},
+      {"name": "Level_3", "tris": 1622, "verts": 3048, "emissive": 26, "acmr": 1.8792, "atvr": 1.0}
+    ]
+  },
+  "upgrades_vs_v41": [
+    "Upgraded explicit VEC4 TANGENT & NORMAL solver to Ultra-Deep Coupled Joint 3D (+/-4 ULP)^3 6,400-Pair optimization with Exact Determinant Minimization (tbn_det_err_max = 5.767e-08 < 6.0e-08, tbn_ortho_err_max = 2.444e-08, tbn_unit_err_max = 2.883e-08).",
+    "Extended 256-Ray Fibonacci MT Indirect Radiosity AO (1,689,856 rays) to 14-Bounce convergence, reaching the Float32 machine-epsilon floor at ao_b14_delta_max = 2.98e-08 (2.1x tighter than v41).",
+    "Upgraded bit-exact Top-2 PLTE8 PNG compression to Zopfli-125, setting a new all-time compact VEC4 TANGENT GLB record of 518,292 B (506.14 KB, -8 B vs v41)."
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "33.0.0",
+  "version": "33.0.0",
+  "job_id": "REFINE_PG20_v33",
+  "task_id": "REFINE_PG20_v33",
+  "asset_id": "PG20",
+  "asset_name": "Xưởng Khí Giới & Máy Công Thành Cổ Loa L1–L3 (Co Loa Armory & Siege Workshop L1–L3)",
+  "wave": "v33",
+  "pool": "PRIORITY_POOL",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG08",
+  "worker_id": "pg08_7f3d",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-19T15:17:00Z",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "baseline_v32": {
+    "filename": "bld_armory_siege_workshop_v32.glb",
+    "drive_file_id": "1hi7oosfheA8EuHUGxpUTLqHz-xkzug8_",
+    "size_bytes": 617412,
+    "sha256": "f8f6316c800d0ab017f93eea9414f68c9f9864dff30a5cae99a2bcc0b3ace562"
+  },
+  "deliverables": {
+    "glb_asset": {
+      "filename": "bld_armory_siege_workshop_v33.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "size_bytes": 617284,
+      "size_kb": 602.82,
+      "delta_vs_v32_bytes": -128,
+      "delta_vs_v32_pct": -0.02,
+      "sha256": "ff1357f85b5844629abfac6db586aa25bb426b7680595b5b61e5e9e31c0177fd",
+      "triangles": 3500,
+      "vertices": 7022,
+      "draw_calls": 1,
+      "bin_bloat_bytes": 0,
+      "normal_map_max_dev": 1.5e-05
+    },
+    "qa_contact_sheet": {
+      "filename": "PG20_armory_siege_workshop_v33_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "size_bytes": 369719,
+      "size_kb": 361.05,
+      "sha256": "c8b80ebc90f8cd8ffb67e5cee3e3a085dc20c1f9b32fd4b28d8a3204804551f7",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1"
+    }
+  },
+  "upgrades_v33": {
+    "color0_vertex_ao": {
+      "method": "512-Ray Per-Level Fibonacci Hemisphere Moller-Trumbore Ray-Traced Vertex AO",
+      "total_rays": 3595264,
+      "multiplier_vs_v32": "2x",
+      "tier_means": [
+        0.5124,
+        0.4909,
+        0.475
+      ],
+      "overall_mean": 0.4927
+    },
+    "tbn_orthonormalization": {
+      "method": "3-Pass Float64 Gram-Schmidt TBN",
+      "max_len_error": 3.744e-08,
+      "max_ortho_error": 1.793e-08
+    },
+    "bitexact_png_optimization": {
+      "PG20_v33_Albedo": {
+        "old_bytes": 64647,
+        "new_bytes": 64647,
+        "delta_bytes": 0,
+        "strategy": "orig_keep",
+        "psnr": "inf"
+      },
+      "PG20_v33_Normal": {
+        "old_bytes": 59974,
+        "new_bytes": 59974,
+        "delta_bytes": 0,
+        "strategy": "orig_keep",
+        "psnr": "inf"
+      },
+      "PG20_v33_ORM": {
+        "old_bytes": 81396,
+        "new_bytes": 81396,
+        "delta_bytes": 0,
+        "strategy": "orig_keep",
+        "psnr": "inf"
+      },
+      "PG20_v33_Emissive": {
+        "old_bytes": 20409,
+        "new_bytes": 20409,
+        "delta_bytes": 0,
+        "strategy": "orig_keep",
+        "psnr": "inf"
+      }
+    },
+    "total_png_saved_bytes": 0,
+    "lighting_ubo_sync": {
+      "preset_file": "env_sky_lighting_presets.json",
+      "preset_version": "32.0.0",
+      "preset_drive_id": "16XBH9mMydbGGW3hmaxjtMNTAH531Xiug",
+      "ubo_name": "AuLacLightingV32UBO",
+      "layout": "std140",
+      "total_bytes": 1888,
+      "vec4_slots": 118,
+      "total_uniforms": 120,
+      "v32_slots": [
+        "114:uCoLoaTerracottaRoofMossDampGlint",
+        "115:uDongSonPatinaVerdigrisFresnelShift",
+        "116:uHoangGiangReedMarshHorizonHaze",
+        "117:uAuLacCitadelBeaconEmberPlume"
+      ]
+    }
+  },
+  "audit_verification": {
+    "audit_pack_filename": "qa_buildings_env_audit_pack_v32.py",
+    "audit_pack_drive_id": "1-VoN7GFa17zAk7BUztlVs2I9z4-litMg",
+    "audit_pack_sha256": "1f2473ded79ad271fad46822ad25ecd5b0cdba5ffe473d942ef43de6975be39c",
+    "glb_hard_gates": "58/58 PASS",
+    "json_hard_gates": "25/25 PASS",
+    "jpg_hard_gates": "25/25 PASS",
+    "triad_total": "108/108 PASS (100.0%)"
+  },
+  "lock_file_id": "1XveLXFyKWDSWRnTUulhktzUXYedAas61"
+}

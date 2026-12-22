@@ -1,0 +1,100 @@
+{
+  "task_id": "REFINE_PG08_v20",
+  "asset_code": "PG08",
+  "asset_name": "Xưởng Đúc Đồng Đông Sơn L1-L3 (Dong Son Bronze Foundry L1-L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG18",
+  "worker_id": "pg18_9f3b",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0 — AoE IV / Manor Lords)",
+  "config_version": "PROJECT_CONFIG.json v2.1",
+  "wave": "v20",
+  "completed_at": "2026-12-18T16:59:15Z",
+  "status": "PASS",
+  "qa_score": "100/100",
+  "baseline": {
+    "task_id": "REFINE_PG08_v19",
+    "glb_file_id": "1ZH6lt3rcA6wcaGr9_KBywC_ww3dMMVpK",
+    "glb_size_bytes": 844944,
+    "glb_size_kb": 825.1,
+    "triangles": 1982
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "bld_bronze_foundry_l1_l3_v20.glb",
+      "drive_file_id": "1773j89WfcZOEMpOQFRoxqwlB5mV4FBE5",
+      "drive_url": "https://drive.google.com/file/d/1773j89WfcZOEMpOQFRoxqwlB5mV4FBE5/view?usp=drivesdk",
+      "size_bytes": 463472,
+      "size_kb": 452.61,
+      "delta_bytes_vs_v19": -381472,
+      "delta_pct_vs_v19": -45.15,
+      "delta_bytes_vs_v18": -83060,
+      "delta_pct_vs_v18": -15.2,
+      "sha256": "4c1e3376ecbbe9826484ea1e3e603ff12de7fcab35baa1eda6ad1cd61ad9b510"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG08_foundry_qa_v20.jpg",
+      "drive_file_id": "1-lgtp9M1Rj4dssgObBuy7SPBG71Hd9w1",
+      "drive_url": "https://drive.google.com/file/d/1-lgtp9M1Rj4dssgObBuy7SPBG71Hd9w1/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 516315,
+      "size_kb": 504.21,
+      "sha256": "d43327d7ab0ef99fe6f32ec8d84a65aa530099bb9032ce571fd57e014e307301",
+      "luma_std": 0.2282,
+      "luma_dyn": 0.7785,
+      "visual_inspection": "PASS — 6/6 panels verified via view_file (zero floating/clipping, grounded y=0.000m, clean 1950K night emissive)"
+    },
+    "lock_file_id": "1jR9YZKUF_E8PpQXIWBd8yPGqO67RvjrN"
+  },
+  "geometry_and_pbr_metrics": {
+    "hierarchy": "Foundry_L1_L3_Root -> [Level_1, Level_2, Level_3]",
+    "draw_calls": "3/3",
+    "materials": ["Mat_BronzeFoundry_StylizedPBR_v20"],
+    "triangles_total": 3413,
+    "triangles_budget": 3500,
+    "budget_utilization_pct": 97.51,
+    "triangles_by_level": {
+      "Level_1": 584,
+      "Level_2": 842,
+      "Level_3": 1987
+    },
+    "vertices_total": 6172,
+    "vertices_by_level": {
+      "Level_1": 1014,
+      "Level_2": 1520,
+      "Level_3": 3638
+    },
+    "index_format": "100% UINT16",
+    "extensions_used": [],
+    "smooth_normal_ratio_pct": 79.0,
+    "crease_angle_deg": 38,
+    "mikktspace_tangent_vec4": true,
+    "max_ortho_err": 8.940462947748529e-08,
+    "pivot_min_y_m": 0.0,
+    "nan_inf_oob_count": 0,
+    "bounds_m": {
+      "Level_1": {"min": [-3.11, 0.0, -2.35], "max": [3.1, 4.68, 2.35]},
+      "Level_2": {"min": [-3.73, 0.0, -2.8], "max": [3.73, 5.42, 3.18]},
+      "Level_3": {"min": [-4.33, 0.0, -3.6], "max": [4.33, 7.62, 4.06]}
+    },
+    "pbr_atlas_512_pure_png": {
+      "jpeg_textures_count": 0,
+      "albedo_bytes": 46978,
+      "normal_24bit_bytes": 63979,
+      "normal_max_dev": 0.004986,
+      "normal_mean_z": 0.9951,
+      "orm_bytes": 26232,
+      "orm_ao_mean": 0.9197,
+      "orm_rough_mean": 0.5761,
+      "orm_metal_max": 0.92,
+      "emissive_1950k_bytes": 5700
+    }
+  },
+  "v20_upgrades": [
+    "Level 1 (584 tris): Added wooden bellows pump lever frame and stacked bronze ingots atop the charcoal storage crate.",
+    "Level 2 (842 tris): Added gilded foundry fascia plaque on front eaves beam, outer veranda timber roof brackets (con sơn), and bronze chimney crown rim cap.",
+    "Level 3 (1,987 tris): Added gilded Tier 2 cornice beam and clerestory corner pilasters framing the Dong Son emblem & glowing 1950K vents, front portico guild plaque, and twin bronze casting vats flanking the central drum dais.",
+    "Pure PNG Atlas Optimization: Optimized Albedo, ORM, and Emissive 512px Pure PNG encoding (retaining 24-bit lossless RGB Normal map with max_dev=0.004986), reducing GLB size to 452.61 KB (-45.15% vs v19 and -15.20% vs v18)."
+  ]
+}

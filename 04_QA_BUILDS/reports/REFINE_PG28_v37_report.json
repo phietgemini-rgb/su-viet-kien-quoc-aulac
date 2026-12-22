@@ -1,0 +1,102 @@
+{
+  "job_id": "REFINE_PG28_v37",
+  "wave": "v37",
+  "pool": "Wave v37 Priority Pool",
+  "schedule_id": "AULAC_PG14",
+  "worker_id": "pg14_e9df",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "audit_verdict": "PASS",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v37.0.0",
+    "script": "qa_buildings_env_audit_pack_v37.py",
+    "drive_file_id": "1IlgrzE8CicyxvHFQzBSFKsL4SfYIW41Z",
+    "sha256": "40e06b1c9c6bc5d869687b3914a39fefcd34f677db578bf90be378d4d1ae9247",
+    "triad_hard_gates_total": 128,
+    "applicable_score": "80/80 PASS (100%)",
+    "breakdown": {
+      "json_hard_gates": "30/30 PASS (J1..J30)",
+      "jpg_hard_gates": "30/30 PASS (I1..I30)",
+      "pg28_self_gates": "20/20 PASS (SG01..SG20)",
+      "failures": 0
+    }
+  },
+  "baseline_v36": {
+    "title": "env_sky_lighting_presets.json",
+    "drive_file_id": "1uDZoMVOFDrpBaz36oV3xHNzpceiJFmI5",
+    "size_bytes": 313112,
+    "keys": 207,
+    "ubo": "AuLacLightingV36UBO (2,144 B / 134 vec4 / 136 uniforms / Slots 130-133)",
+    "sha256": "1c0a79db3015dd08e8602ef6edd9e83babb40d1748adefddfbea5feeddf45334"
+  },
+  "deliverables": {
+    "json": {
+      "title": "env_sky_lighting_presets.json",
+      "schema_version": "v37.0.0",
+      "drive_file_id": "1JOnhsFzfRKvaY5drrlZSMvGh0fzMHgKp",
+      "view_url": "https://drive.google.com/file/d/1JOnhsFzfRKvaY5drrlZSMvGh0fzMHgKp/view?usp=drivesdk",
+      "parent_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "size_bytes": 318747,
+      "keys": 213,
+      "keys_delta_vs_v36": "+6",
+      "max_depth": 6,
+      "sha256": "b48debacb007902d7a0964a64db6fdbd0bdb94d2987763826359146ea0239987"
+    },
+    "qa_contact_sheet": {
+      "title": "PG28_env_lighting_v37_qa.jpg",
+      "drive_file_id": "14CJMMTYXRr4uXeq2BwSec3oA113oZ27y",
+      "view_url": "https://drive.google.com/file/d/14CJMMTYXRr4uXeq2BwSec3oA113oZ27y/view?usp=drivesdk",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 438632,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "visual_qa_verified": true,
+      "sha256": "d10ee4b76238a63abf73e487fd267a55732c6273b40dad3bee672dc1e5f598ac"
+    }
+  },
+  "ubo_contract": {
+    "name": "AuLacLightingV37UBO",
+    "extends": "AuLacLightingV36UBO",
+    "layout": "std140",
+    "size_bytes": 2208,
+    "vec4_count": 138,
+    "uniform_count": 140,
+    "new_slots": [
+      {
+        "slot": 134,
+        "offset_bytes": 2144,
+        "uniform": "uCoLoaClayEarthBastionSunbake",
+        "lfo_hz": 0.66
+      },
+      {
+        "slot": 135,
+        "offset_bytes": 2160,
+        "uniform": "uLacVietReedThatchBreezeAnisotropy",
+        "lfo_hz": 0.80
+      },
+      {
+        "slot": 136,
+        "offset_bytes": 2176,
+        "uniform": "uDongSonBronzeArrowGlintHorizon",
+        "lfo_hz": 0.90
+      },
+      {
+        "slot": 137,
+        "offset_bytes": 2192,
+        "uniform": "uHoangGiangNightBeaconSmokeScatter",
+        "lfo_hz": 0.96
+      }
+    ],
+    "safety_envelope": {
+      "max_v37_lfo_hz": 0.96,
+      "lfo_safety_cap_hz": 1.28,
+      "aces_peak_luma": 0.896,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [5.96, 7.56],
+      "rts_rim_floor": 5.10
+    }
+  },
+  "lock_file_id": "1pKI0ewQyTVIqAwYxFKkcD7EHXzvmmLcb",
+  "create_only_enforced": true,
+  "completed_at_utc": "2026-12-19T22:36:50Z"
+}

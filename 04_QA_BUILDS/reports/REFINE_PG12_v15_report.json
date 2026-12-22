@@ -1,0 +1,88 @@
+{
+  "job_id": "REFINE_PG12_v15",
+  "task_id": "PG12",
+  "asset_name": "Thanh Co Loa - Tuong dat & Goc tuong (L1-L3)",
+  "asset_file": "bld_wall_straight_corner.glb",
+  "asset_version": "15.0.0",
+  "worker_id": "pg10_9130",
+  "schedule_id": "AULAC_PG10",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "QA_PASS",
+  "completed_at_utc": "2026-12-18T08:07:00Z",
+  "drive_outputs": {
+    "glb_file_id": "125Vsu278jrzPSj5RJWZWfnMicrrXTaxT",
+    "glb_view_url": "https://drive.google.com/file/d/125Vsu278jrzPSj5RJWZWfnMicrrXTaxT/view?usp=drivesdk",
+    "qa_image_file_id": "1cIjPO91NF089lYlCWWexPeu1xQLGxKnM",
+    "qa_image_view_url": "https://drive.google.com/file/d/1cIjPO91NF089lYlCWWexPeu1xQLGxKnM/view?usp=drivesdk",
+    "lock_file_id": "1sX63oeSyQ6PmpnL4rwPLK5bJyk-ed7Qy"
+  },
+  "checksums": {
+    "glb_sha256": "fab2823ad46edceb16031750dc13132e5d40ffc7cdf8986a766b800b437328b6",
+    "qa_jpg_sha256": "287bb90f3c1de7cbeb17534353dcac0868ca54a12c4327852963cadd7de88679"
+  },
+  "geometry_metrics": {
+    "modules": {
+      "Straight_L1": {
+        "triangles": 450,
+        "vertices": 982,
+        "min_y": 0.0,
+        "dimensions_m": [4.0, 2.42, 2.565]
+      },
+      "Straight_L2": {
+        "triangles": 444,
+        "vertices": 907,
+        "min_y": 0.0,
+        "dimensions_m": [4.0, 3.25, 3.078]
+      },
+      "Straight_L3": {
+        "triangles": 486,
+        "vertices": 982,
+        "min_y": 0.0,
+        "dimensions_m": [4.08, 5.42, 3.3]
+      },
+      "Corner_L1": {
+        "triangles": 328,
+        "vertices": 719,
+        "min_y": 0.0,
+        "dimensions_m": [3.46, 2.82, 3.46]
+      },
+      "Corner_L2": {
+        "triangles": 354,
+        "vertices": 715,
+        "min_y": 0.0,
+        "dimensions_m": [3.74, 4.75, 3.74]
+      },
+      "Corner_L3": {
+        "triangles": 771,
+        "vertices": 1562,
+        "min_y": 0.0,
+        "dimensions_m": [4.16, 7.05, 4.16]
+      }
+    },
+    "total_triangles": 2833,
+    "triangle_budget_building": "400-3500",
+    "total_shared_vertices": 5867,
+    "glb_size_bytes": 553796,
+    "glb_size_kb": 540.82,
+    "qa_jpg_size_bytes": 283419,
+    "qa_jpg_size_kb": 276.78,
+    "qa_jpg_resolution": "1600x1080",
+    "draw_calls": 1,
+    "material_name": "mat_coloa_wall_pbr_v15",
+    "pbr_atlas_resolution": "512x512",
+    "pbr_maps": ["Albedo JPEG Q92", "Tangent Normal PNG", "ORM PNG", "Emissive JPEG Q90"],
+    "crease_angle_deg": 36.0,
+    "nan_inf_count": 0,
+    "coordinate_system": "+Y up, +Z forward, 1m scale",
+    "pivot": [0.0, 0.0, 0.0]
+  },
+  "v15_upgrades": [
+    "Retained 1 shared PBR draw call & 16-tile 512x512 Stylized PBR Atlas while adding +322 tris of tactical fortification props across all 6 modular nodes (2,833 tris, 540.82 KB)",
+    "Level 1: added rear bamboo access ladder & woven reed shield on Straight_L1, plus woven reed sun-canopy over Corner_L1 watch-platform",
+    "Level 2: added rear patrol ladder & spear/arrow rack on Straight_L2, plus Dong Son bronze signal drum on Corner_L2 fighting deck",
+    "Level 3: added 2 glowing gallery eaves lanterns + crossbowman arrow crate on Straight_L3 and glowing watchtower interior beacon on Corner_L3, upgrading night lighting to 8 Emissive sources total"
+  ],
+  "visual_qa_inspection": "Passed visual inspection via view_file: clean silhouettes across all 6 wall modules, zero clipping or text overlap, crisp 512x512 4-map PBR atlas, and 8 warm Emissive light sources on L3 Night view."
+}

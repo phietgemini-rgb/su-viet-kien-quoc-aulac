@@ -1,0 +1,193 @@
+{
+  "schema_version": "30.0.0",
+  "job_id": "REFINE_PG14_v30",
+  "task_id": "PG14",
+  "asset_name": "Tháp Nỏ Thần / Liên Châu Nỏ Cổ Loa (L1–L3 + Turret)",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG08",
+  "worker_id": "pg08_d3e6",
+  "version": "30.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v30.py (Official PG30 v30.0.0 Milestone)",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-19T10:48:30Z",
+  "generated_at_utc": "2026-12-19T10:48:30Z",
+  "deliverables": {
+    "glb_filename": "bld_crossbow_tower_l1_l3_v30.glb",
+    "glb_size_bytes": 542380,
+    "glb_size_kb": 529.67,
+    "glb_sha256": "fa62cb42f20c9f40e231a9e0777957bcae07d8150f04b52923e056c243188a93",
+    "contact_sheet_filename": "PG14_crossbow_tower_v30_qa.jpg",
+    "contact_sheet_size_bytes": 569082,
+    "contact_sheet_sha256": "649819b0df6391be5247c8eb37bf83ccd3244f40130c6a00dcabc4efc028923d",
+    "contact_sheet_dimensions": "1600x1200",
+    "contact_sheet_chroma": "4:4:4"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV30UBO",
+    "extends": "AuLacLightingV29UBO",
+    "layout": "std140",
+    "total_bytes": 1760,
+    "vec4_slots": 110,
+    "total_uniforms": 112,
+    "source_file": "env_sky_lighting_presets.json",
+    "source_drive_id": "17szUNuE3FYrVMeLkqdFmN_UlkhpA9vo7",
+    "source_sha256": "22568d820e38d121753cca5e1c4fed0438bffba288c2251f15433f1fa4e45382",
+    "slots_v30": [
+      "Slot 106 (1696 B): uCoLoaTimberJoineryOccludedSheen",
+      "Slot 107 (1712 B): uDongSonBronzeBellHarmonicRim",
+      "Slot 108 (1728 B): uHoangGiangMonsoonRainStreakGlare",
+      "Slot 109 (1744 B): uAuLacNightCitadelLanternHalo"
+    ]
+  },
+  "vertex_ao_bake": {
+    "method": "64-Ray Fibonacci Hemisphere Moller-Trumbore Ray-Traced COLOR_0",
+    "total_rays": 443648,
+    "mean_ao": 0.5453
+  },
+  "baseline_comparison": {
+    "baseline_version": "29.0.0",
+    "baseline_glb": "bld_crossbow_tower_l1_l3_v29.glb",
+    "baseline_size_bytes": 545180,
+    "v30_size_bytes": 542380,
+    "delta_bytes": -2800,
+    "delta_pct": -0.51,
+    "forsyth_acmr": 2.0533,
+    "bin_bloat_bytes": 2
+  },
+  "geometry_and_pbr_metrics": {
+    "filename": "bld_crossbow_tower_l1_l3_v30.glb",
+    "size_bytes": 542380,
+    "size_kb": 529.67,
+    "sha256": "fa62cb42f20c9f40e231a9e0777957bcae07d8150f04b52923e056c243188a93",
+    "total_tris": 3376,
+    "total_verts": 6932,
+    "draw_calls": 1,
+    "total_primitives": 4,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 3.66e-08,
+    "max_tangent_len_err": 3.53e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 28,
+    "buffer_views_used": 28,
+    "mean_winding_dot": 0.9998,
+    "bin_bloat_bytes": 2,
+    "orm_roughness_mean": 0.6415,
+    "vertex_ao_meshes": 4,
+    "vertex_ao_mean": 0.5377,
+    "max_axis_extent_m": 7.85
+  },
+  "texture_metrics": {
+    "albedo": {
+      "orig_bytes": 66595,
+      "new_bytes": 64079,
+      "delta_bytes": -2516,
+      "uniq_colors": 148,
+      "mode": "P",
+      "strategy": "cooc_2opt_fadapt_zopfli35",
+      "psnr_db": "inf (bit-exact)"
+    },
+    "normal": {
+      "orig_bytes": 63275,
+      "new_bytes": 63258,
+      "delta_bytes": -17,
+      "uniq_colors": 213,
+      "mode": "P",
+      "strategy": "cooc_f0_zopfli35",
+      "psnr_db": "inf (bit-exact)"
+    },
+    "orm": {
+      "orig_bytes": 20591,
+      "new_bytes": 20243,
+      "delta_bytes": -348,
+      "uniq_colors": 51,
+      "mode": "P",
+      "strategy": "cooc_2opt_f4_zopfli35",
+      "psnr_db": "inf (bit-exact)"
+    },
+    "emissive": {
+      "orig_bytes": 7069,
+      "new_bytes": 6990,
+      "delta_bytes": -79,
+      "uniq_colors": 64,
+      "mode": "P",
+      "strategy": "morton_2opt_f2_zopfli35",
+      "psnr_db": "inf (bit-exact)"
+    }
+  },
+  "contact_sheet_metrics": {
+    "filename": "PG14_crossbow_tower_v30_qa.jpg",
+    "size_bytes": 569082,
+    "size_kb": 555.74,
+    "sha256": "649819b0df6391be5247c8eb37bf83ccd3244f40130c6a00dcabc4efc028923d",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.8159,
+    "rgb_std": 0.1704,
+    "laplacian_sharpness": 2685.39,
+    "chroma_spread": 0.1164,
+    "luma_entropy_bits": 6.123,
+    "midtone_spread": 0.3861,
+    "rgb_channel_ratio": 1.126,
+    "edge_density": 0.1516,
+    "bytes_per_pixel": 2.3712,
+    "min_quadrant_std": 0.116,
+    "contrast_span_90": 0.4962,
+    "mean_rgb_val": 0.2141,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0096,
+    "saturation_mean": 0.4192,
+    "color_cast_ratio": 1.1261,
+    "top_border_luma": 0.099,
+    "bot_border_luma": 0.0953,
+    "center_std": 0.1521,
+    "center_edge_density": 0.0759,
+    "neon_clip_pct": 0.0024,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  },
+  "hierarchy": {
+    "levels": [
+      "Level_1",
+      "Level_2",
+      "Level_3",
+      "turret"
+    ],
+    "turret_parent": "Level_3",
+    "turret_translation": [
+      0.0,
+      5.74,
+      0.0
+    ],
+    "total_tris": 3376,
+    "poly_budget_tris": 3500,
+    "draw_calls": 1,
+    "material": "mat_aulac_crossbow_tower_pbr_v30",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m"
+  },
+  "qa_audit_summary": {
+    "audit_pack_version": "30.0.0",
+    "glb_gates_passed": 54,
+    "glb_gates_total": 54,
+    "jpg_gates_passed": 23,
+    "jpg_gates_total": 23,
+    "json_gates_passed": 23,
+    "json_gates_total": 23,
+    "triad_gates_passed": 100,
+    "triad_gates_total": 100,
+    "overall_score": 100.0,
+    "verdict": "PASS"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "job_id": "REFINE_PG12_v17",
+  "base_package_id": "PG12",
+  "asset_name": "Tường thành Đất Nện & Góc Cổ Loa (Straight_L1..L3, Corner_L1..L3)",
+  "version": "17.0.0",
+  "worker_id": "pg10_471a",
+  "schedule": "AULAC_PG10",
+  "account": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-18T11:07:25Z",
+  "status": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_wall_straight_corner.glb",
+      "drive_file_id": "1vHUXOuUMTLgnL-JeXvF_rYTK7bT5YG6-",
+      "drive_view_url": "https://drive.google.com/file/d/1vHUXOuUMTLgnL-JeXvF_rYTK7bT5YG6-/view?usp=drivesdk",
+      "file_size_bytes": 432436,
+      "file_size_kb": 422.3,
+      "sha256": "723c1f1fed082d9efd4a1a95fcfb240679b34f77d6010113a23e2209323efd52"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG12_wall_qa_v17.jpg",
+      "drive_file_id": "1OB2NhhXloqCtJTpcaRrd5etKg6VVsytn",
+      "drive_view_url": "https://drive.google.com/file/d/1OB2NhhXloqCtJTpcaRrd5etKg6VVsytn/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "file_size_bytes": 304423,
+      "file_size_kb": 297.29,
+      "sha256": "bcc4e64d56823a4decdd0007456210de4fe9f92886f8270a1349e8969e5bfcdc"
+    },
+    "lock_file_id": "1IpjveXjEAu5gFRkVwwEpTriRgal3qw58"
+  },
+  "geometry_telemetry": {
+    "modules_count": 6,
+    "modules": {
+      "Straight_L1": {"triangles": 369, "shared_vertices": 752, "bounds_m": [4.0, 2.54, 1.963], "min_y": 0.0},
+      "Straight_L2": {"triangles": 276, "shared_vertices": 555, "bounds_m": [4.0, 3.48, 2.628], "min_y": 0.0},
+      "Straight_L3": {"triangles": 476, "shared_vertices": 940, "bounds_m": [4.44, 5.77, 2.65], "min_y": 0.0},
+      "Corner_L1": {"triangles": 301, "shared_vertices": 621, "bounds_m": [2.55, 4.15, 2.55], "min_y": 0.0},
+      "Corner_L2": {"triangles": 208, "shared_vertices": 419, "bounds_m": [2.95, 3.5, 2.95], "min_y": 0.0},
+      "Corner_L3": {"triangles": 574, "shared_vertices": 1158, "bounds_m": [3.72, 7.19, 3.55], "min_y": 0.0}
+    },
+    "total_triangles": 2204,
+    "total_shared_vertices": 4445,
+    "draw_calls": 1,
+    "material_name": "mat_aulac_wall_pbr_v17",
+    "crease_angle_deg": 36.0,
+    "nan_inf_count": 0,
+    "coordinate_system": "+Y up, +Z forward, 1m scale",
+    "pivot": [0.0, 0.0, 0.0]
+  },
+  "pbr_textures": {
+    "atlas_resolution": "512x512",
+    "tiles": 16,
+    "maps": [
+      "Albedo (JPEG Q92)",
+      "Tangent Normal (PNG)",
+      "ORM (AO/Roughness/Metallic PNG)",
+      "Emissive (JPEG Q90)"
+    ]
+  },
+  "v17_enhancements": [
+    "Straight_L1 & Corner_L1: bổ sung thùng ống tên nỏ gỗ trên hành lang tuần tra, đuốc tre Emissive đầu tường và khiên mây đan mặt ngoài chòi góc.",
+    "Straight_L2 & Corner_L2: bổ sung giá treo chuông đồng báo động tuần thành trên tường đất nện, đống đá ném phòng thủ ở pháo đài góc cạnh trống đồng Đông Sơn và 2 đỉnh lửa Emissive.",
+    "Straight_L3 & Corner_L3: bổ sung hệ cờ lệnh đỏ-vàng thành Cổ Loa ở cả đoạn thẳng lẫn chòi góc, bệ nỏ đồng phòng thủ, chim Lạc trên đỉnh mái chòi canh và nâng lên 10 nguồn sáng Emissive ban đêm (4 đèn lồng hành lang + 4 đèn lồng góc mái + đèn hải đăng chòi canh + đỉnh lửa báo hiệu)."
+  ],
+  "qa_gates": {
+    "triangle_budget_400_3500": "PASS (2,204 tris)",
+    "file_size_under_1_5mb": "PASS (422.30 KB)",
+    "draw_call_single_atlas": "PASS (1 draw call)",
+    "zero_nan_inf": "PASS (0)",
+    "bottom_center_pivot_min_y_0": "PASS (6/6 nodes)",
+    "visual_inspection_jpg": "PASS (zero clipping, crisp AoE IV silhouette, clean 10-Emissive night render)"
+  }
+}

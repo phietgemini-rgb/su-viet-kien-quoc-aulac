@@ -1,0 +1,109 @@
+{
+  "task_id": "REFINE_PG30_v39",
+  "worker_id": "pg30_5107",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_name": "Official PG30 Triad Hard-Gate Audit Pack v39.0.0",
+  "version": "39.0.0",
+  "previous_version": "38.0.0",
+  "style_contract": "Stylized PBR Painterly Realism v2.0",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-20T02:25:35Z",
+  "started_at_utc": "2026-12-20T02:22:30Z",
+  "upgrade_summary": {
+    "triad_hard_gates_total": 136,
+    "triad_hard_gates_passed": 136,
+    "triad_hard_gates_delta_vs_v38": 4,
+    "glb_gates": "72/72 (G1..G72)",
+    "json_gates": "32/32 (J1..J32)",
+    "jpg_gates": "32/32 (I1..I32)",
+    "self_tests_total": 132,
+    "self_tests_passed": 132,
+    "self_tests_range": "T01..T132",
+    "multi_version_resolver_range": "v195 -> v1",
+    "new_v39_gates": [
+      {
+        "id": "G71",
+        "name": "G71_GLB_PRIMITIVE_MODE_AND_MATERIAL_INDEX_BOUNDS_GUARD",
+        "self_test": "T129_GLB_G71_OUT_OF_RANGE_PRIMITIVE_MATERIAL_INDEX_REJECTED",
+        "scope": "GLB mesh primitive mode (0..6), material index bounds, and attribute accessor index bounds"
+      },
+      {
+        "id": "G72",
+        "name": "G72_GLB_NODE_TRS_OR_MATRIX_EXCLUSIVITY_AND_UNIT_QUAT_GUARD",
+        "self_test": "T130_GLB_G72_NODE_MATRIX_AND_TRS_COEXISTENCE_REJECTED",
+        "scope": "GLB glTF 2.0 node matrix vs TRS mutual exclusivity and unit quaternion norm guard"
+      },
+      {
+        "id": "J32",
+        "name": "J32_JSON_MAX_NESTING_AND_NO_DUPLICATE_ID_ARRAY_GUARD",
+        "self_test": "T131_JSON_J32_DUPLICATE_ID_IN_OBJECT_ARRAY_REJECTED",
+        "scope": "JSON maximum nesting depth <= 16 and zero duplicate id values inside arrays of objects"
+      },
+      {
+        "id": "I32",
+        "name": "I32_JPEG_EXACT_SOF_DIMENSIONS_AND_DQT_PRECISION_GUARD",
+        "self_test": "T132_JPG_I32_INVALID_DQT_PRECISION_PQ_REJECTED",
+        "scope": "JPEG SOF0/SOF2 exact width/height match with decoded image and valid DQT precision Pq in {0, 1}"
+      }
+    ]
+  },
+  "deliverables": {
+    "audit_pack_script": {
+      "filename": "qa_buildings_env_audit_pack_v39.py",
+      "drive_view_url": "https://drive.google.com/file/d/1iWpoZTPswmwwL2xu0GAfGr2rk8BqWAG8/view?usp=drivesdk",
+      "size_bytes": 264862,
+      "size_kb": 258.65,
+      "lines": 5578,
+      "sha256": "36263ce8442266fa2361b21a167ac454c4955addbf821eec4d2d5dfd850b28ac"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v39_qa.jpg",
+      "drive_view_url": "https://drive.google.com/file/d/1jsuPOp_QVL9daJMpk-6CZaw_tvLKWmDi/view?usp=drivesdk",
+      "size_bytes": 964033,
+      "size_kb": 941.44,
+      "dimensions": "1600x1200",
+      "laplacian_sharpness": 11627.08,
+      "edge_density": 0.3177,
+      "bytes_per_pixel": 4.0168,
+      "chroma_444": true,
+      "sha256": "58914d6170d6737865e06a967c4ba2e52c16704fecb3d8a9bbebe8a09cf3a73f"
+    },
+    "lock_file_url": "https://drive.google.com/file/d/1Alo94abgd6nlreihEVEs8V-CwL2UwocW/view?usp=drivesdk"
+  },
+  "live_triad_benchmark": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v36.glb",
+      "gates_passed": 72,
+      "gates_total": 72,
+      "all_pass": true,
+      "size_bytes": 538196,
+      "total_tris": 3376,
+      "draw_calls": 1,
+      "sha256": "b3b2cb62c13e30f2778d5d38858422aa03fccd79b1cb14e9f3cfdbf82670ac65"
+    },
+    "json": {
+      "filename": "aulac_lore_balance_v38.json",
+      "gates_passed": 32,
+      "gates_total": 32,
+      "all_pass": true,
+      "size_bytes": 266792,
+      "top_level_keys": 225,
+      "depth": 8,
+      "sha256": "1d00635b3f0fcdf37e752ae935e7206582b35531e01ff08e5076ffccbc0d73c5"
+    },
+    "jpg": {
+      "filename": "PG30_audit_v39_qa.jpg",
+      "gates_passed": 32,
+      "gates_total": 32,
+      "all_pass": true,
+      "size_bytes": 964033,
+      "dimensions": "1600x1200",
+      "sha256": "58914d6170d6737865e06a967c4ba2e52c16704fecb3d8a9bbebe8a09cf3a73f"
+    },
+    "self_tests": {
+      "passed": 132,
+      "total": 132,
+      "all_pass": true
+    }
+  }
+}

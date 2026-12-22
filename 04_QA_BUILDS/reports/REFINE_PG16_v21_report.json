@@ -1,0 +1,103 @@
+{
+  "task_id": "REFINE_PG16_v21",
+  "pg_id": "PG16",
+  "version": "v21",
+  "asset_name": "Đê Trị Thủy & Cống Hào Nước Âu Lạc (Dyke & Sluice L1-L3)",
+  "category": "buildings",
+  "worker_id": "pg13_5f2d",
+  "schedule_id": "AULAC_PG13",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-18T17:30:35Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v20.py (v20.0.0 — 60 Triad Hard Gates)",
+  "status": "PASS",
+  "score": 100.0,
+  "baseline": {
+    "task_id": "REFINE_PG16_v20",
+    "glb_file": "bld_dyke_sluice_v20.glb",
+    "glb_drive_id": "1TBsg75HoYCTius6fJV-wOibwjbEjpF-r",
+    "glb_size_bytes": 886072,
+    "normal_map_max_dev": 0.003868
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v21.glb",
+      "drive_id": "1x95njQP5n8tGZqX57LWF6NT9c3KImT3p",
+      "url": "https://drive.google.com/file/d/1x95njQP5n8tGZqX57LWF6NT9c3KImT3p/view?usp=drivesdk",
+      "size_bytes": 790280,
+      "size_kb": 771.76,
+      "delta_vs_v20_bytes": -95792,
+      "sha256": "c805a7cc5992652548132417add488cbc2e19725314807097c8262c255d47fc7"
+    },
+    "contact_sheet": {
+      "filename": "PG16_dyke_qa_v21.jpg",
+      "drive_id": "1Zt8NTKvKoJPaNpptqYcP-bbTKPaHMtrv",
+      "url": "https://drive.google.com/file/d/1Zt8NTKvKoJPaNpptqYcP-bbTKPaHMtrv/view?usp=drivesdk",
+      "size_bytes": 604636,
+      "size_kb": 590.46,
+      "dimensions": "1600x1080",
+      "sha256": "ed22bf022e9cf8efabc7ad12062a6dba1488ea0f609d0aec18a2ed667e311073"
+    }
+  },
+  "audit_results": {
+    "glb_gates_passed": 34,
+    "glb_gates_total": 34,
+    "jpg_gates_passed": 13,
+    "jpg_gates_total": 13,
+    "total_gates_passed": 47,
+    "total_gates_checked": 47,
+    "glb_metrics": {
+      "total_tris": 3490,
+      "poly_budget": 3500,
+      "total_verts": 7140,
+      "draw_calls": 1,
+      "total_primitives": 3,
+      "nodes": ["Level_1", "Level_2", "Level_3"],
+      "min_y": 0.0,
+      "pivot_xz_offset_m": 0.0,
+      "max_ortho_err": 4.03e-08,
+      "max_tangent_len_err": 3.78e-08,
+      "bbox_meta_max_drift_m": 0.0,
+      "normal_map_max_dev": 0.0002,
+      "normal_map_mean_dev": 2.9e-05,
+      "normal_neg_z_pct": 0.0,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0,
+      "mean_winding_dot": 0.9999,
+      "bin_bloat_bytes": 0,
+      "orm_roughness_mean": 0.6753,
+      "vertex_ao_meshes": 3,
+      "vertex_ao_mean": 0.8052,
+      "embedded_textures": [
+        {"name": "PG16_v21_Albedo_Lossless", "size": [512, 512], "format": "PNG", "bytes": 192562},
+        {"name": "PG16_v21_Normal_15x15x15_Lossless", "size": [512, 512], "format": "PNG", "bytes": 84459},
+        {"name": "PG16_v21_ORM_Lossless", "size": [512, 512], "format": "PNG", "bytes": 95051},
+        {"name": "PG16_v21_Emissive_Lossless", "size": [512, 512], "format": "PNG", "bytes": 21072}
+      ]
+    },
+    "jpg_metrics": {
+      "luma_dynamic_range": 0.7255,
+      "rgb_std": 0.2644,
+      "laplacian_sharpness": 1942.67,
+      "chroma_spread": 0.176,
+      "luma_entropy_bits": 6.387,
+      "midtone_spread": 0.6006,
+      "rgb_channel_ratio": 1.227,
+      "edge_density": 0.1467,
+      "bytes_per_pixel": 2.7992,
+      "min_quadrant_std": 0.0797,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0041,
+      "saturation_mean": 0.4027,
+      "color_cast_ratio": 1.2268,
+      "top_border_luma": 0.0939,
+      "bot_border_luma": 0.0939
+    }
+  },
+  "v20_to_v21_upgrades": [
+    "Mở màn Wave v21 nhóm ưu tiên (sau khi Wave v20 đạt 30/30) và chứng nhận PG16 lần đầu trên bộ kiểm định chính thức PG30 v20.0.0 với 47/47 PASS (34/34 GLB + 13/13 JPG, 100.0/100).",
+    "Lượng tử hóa pháp tuyến 15x15x15 chính xác trên mặt cầu đơn vị: giảm normal_map_max_dev từ 0.003868 xuống 0.000200 (-94.8%), mean_dev 0.000029, 0.0% negZ; đồng thời giảm Normal PNG từ 153,688 B xuống 84,459 B (-69,229 B / -45.0%).",
+    "Tối ưu nén 4/4 Pure Lossless 512x512 PNG đa chiến lược trên toàn bộ 4 bản đồ (Albedo -13,650 B, Normal -69,229 B, ORM -10,969 B, Emissive -1,986 B), đưa tổng dung lượng GLB từ 886,072 B (865.30 KB) xuống 790,280 B (771.76 KB) — nhẹ hơn v20 tới -95,792 B (-10.81%).",
+    "Tái trực chuẩn Gram-Schmidt float64 cho NORMAL & VEC4 TANGENT giảm max_ortho_err từ 7.79e-08 xuống 4.03e-08 (-48.3%) và max_tangent_len_err từ 8.15e-08 xuống 3.78e-08 (-53.6%)."
+  ]
+}

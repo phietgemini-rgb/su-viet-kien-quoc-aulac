@@ -1,0 +1,78 @@
+{
+  "task_id": "VO28",
+  "title": "Module Minimap chiến thuật 3 vòng thành Cổ Loa (v14.0.0)",
+  "worker_email": "phiet.veo01@gmail.com",
+  "worker_id": "vo28_v14_7b2c5e",
+  "lock_file": "REFINE_VO28_v14.lock.json",
+  "lock_file_id": "1yuCnTkdHVjjnYwdAM_4cLqo2Y4sscPN5",
+  "version": "14.0.0",
+  "phase": "phase_14_nextgen_community_mod_v14",
+  "release_channel": "rc-steam-1.4-v14",
+  "release_tag": "nextgen-community-mod-v14",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-18T04:51:45Z",
+  "deliverables": {
+    "source_code": {
+      "title": "code_minimap_tactical.js",
+      "file_id": "1U5jdAUSCnfLIHWVAI4SY-zkEfqeI2-xp",
+      "view_url": "https://drive.google.com/file/d/1U5jdAUSCnfLIHWVAI4SY-zkEfqeI2-xp/view?usp=drivesdk",
+      "folder": "03_SOURCE_CODE/ui",
+      "lines": 6148,
+      "bytes": 250083,
+      "sha256": "2070ef8dfddd1dbd20bd07ca453caf1deabc86b083a9c4c4c9eb7418f3dddd1c",
+      "utf8_replacement_chars": 0
+    },
+    "qa_contact_sheet": {
+      "title": "VO28_minimap_tactical_qa_v14.jpg",
+      "file_id": "1THOEHbYFrkkVDF3e4kgd7V4QJgJFavh9",
+      "view_url": "https://drive.google.com/file/d/1THOEHbYFrkkVDF3e4kgd7V4QJgJFavh9/view?usp=drivesdk",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "resolution": "1600x920",
+      "format": "JPEG Q95",
+      "bytes": 421185,
+      "sha256": "d66c42b00a4a538a2e723373cc73c27df92912aa2921350fb47324236fe01a4e"
+    }
+  },
+  "verification": {
+    "node_syntax_check": "PASS",
+    "self_check": "runNextGenCommunitySelfCheck: 54/54 PASS (0 errors)",
+    "auditor": "qa_units_ui_audit_pack.py v13.0.0 (--tasks VO28 --strict-pbr --strict-v3..--strict-v13 --require-all --no-write)",
+    "auditor_result": "PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0",
+    "visual_inspection": "PASS (1600x920 JPEG Q95, zero clipping, exact metrics match)"
+  },
+  "metrics": {
+    "releaseSignature": "aa4b136c",
+    "communityModApiVersion": "1.4.0",
+    "rtProbeOverlaySupported": true,
+    "cloudSchema": "svkq.minimap.v14",
+    "cloudPayloadBytes": 358,
+    "cloudPayloadMaxBytes": 2048,
+    "cloudMigrationV8ToV14": "LOSSLESS",
+    "targetPlatforms": [
+      "SteamDeck_OLED_60FPS",
+      "SteamDeck_OLED_90Hz",
+      "Desktop_4K_Ready",
+      "Ultrawide_21_9_HDR",
+      "PhotoMode_ReplayScrub",
+      "DLC_Expansion_Ready",
+      "NextGen_120Hz_RT_Ready"
+    ],
+    "siegeBenchmarkNextGen": {
+      "waves": 9,
+      "unitRange": "96..512",
+      "totalUnits": 2672,
+      "peakFrameMs": 0.1179,
+      "budgetMs120Hz": 0.95,
+      "nanInfCount": 0,
+      "deterministicHash": "013528b7"
+    }
+  },
+  "v14_features": [
+    "V14_NEXTGEN_COMMUNITY_MANIFEST (14.0.0, rc-steam-1.4-v14, nextgen-community-mod-v14, 7 platforms)",
+    "registerCommunityHudThemeV14 / unregisterCommunityHudThemeV14 / listCommunityHudThemesV14 (up to 16 OLED-safe themes)",
+    "computeNextGenRtProbeLayoutV14 (16 GI bounce samples, 0.95 ms 120Hz budget)",
+    "exportCloudSettingsV14 / importCloudSettingsV14 (lossless migration from v8..v13)",
+    "runNextGenSiegeBenchmarkV14 (9 waves, 2,672 units)",
+    "runNextGenCommunitySelfCheck (54/54 PASS)"
+  ]
+}

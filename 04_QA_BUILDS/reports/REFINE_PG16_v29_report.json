@@ -1,0 +1,117 @@
+{
+  "schema_version": "29.0.0",
+  "version": "29.0.0",
+  "task_id": "REFINE_PG16_v29",
+  "asset_id": "PG16",
+  "asset_name": "Cong De va Cong Thoat Nuoc Co Loa L1-L3 (Dyke and Sluice Gate)",
+  "wave": "v29",
+  "pool": "Priority Pool (PG16..PG26, PG28, PG30)",
+  "worker_id": "pg14_b0fe",
+  "schedule_slot": "AULAC_PG14",
+  "started_at_utc": "2026-12-19T07:49:48Z",
+  "completed_at_utc": "2026-12-19T07:52:15Z",
+  "status": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v28.0.0",
+    "filename": "qa_buildings_env_audit_pack_v28.py",
+    "drive_file_id": "1f29I80S1OZIjXcdkpGxWqJ-X0zGfKcf3",
+    "sha256": "60834459d0b66882f44766d0d57988e8c82b06e3b1e2109507decd540c3bbb3f",
+    "triad_total_gates": 92,
+    "glb_gates_passed": 50,
+    "glb_gates_total": 50,
+    "jpg_gates_passed": 21,
+    "jpg_gates_total": 21,
+    "json_gates_passed": 21,
+    "json_gates_total": 21,
+    "triad_score": "92/92 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV28UBO",
+    "std140_bytes": 1632,
+    "vec4_count": 102,
+    "uniform_count": 104,
+    "slots_98_101": [
+      "Slot 98 uCoLoaMoatLotusCaustics",
+      "Slot 99 uDongSonLacquerGoldSheen",
+      "Slot 100 uRedRiverDawnMistScattering",
+      "Slot 101 uAuLacBrazierEmberFlicker"
+    ],
+    "reference_preset_file": "env_sky_lighting_presets.json",
+    "reference_drive_file_id": "1-ntPVuixzcGkv_PX_ivDuFXkYO2TFOTB"
+  },
+  "baseline_v28": {
+    "filename": "bld_dyke_sluice_v28.glb",
+    "drive_file_id": "12f8HeaUt08Y2mMDJi_K7g5hwaS-AxXY-",
+    "size_bytes": 579648,
+    "size_kb": 566.06,
+    "sha256": "772e80bc91f1fbcc2c2e09c5e279097051c62e4e92a08f3da1c40c2cdc5bdbab"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v29.glb",
+      "drive_file_id": "1-OF1cRH0wMuD6i7vpSzbij6rRdm-r2dJ",
+      "drive_url": "https://drive.google.com/file/d/1-OF1cRH0wMuD6i7vpSzbij6rRdm-r2dJ/view?usp=drivesdk",
+      "size_bytes": 566328,
+      "size_kb": 553.05,
+      "delta_bytes_vs_v28": -13320,
+      "delta_pct_vs_v28": -2.3,
+      "sha256": "a658cb5f5389967148c1c1d8ef6f6ad8d07e4b60c5f43d25409809c0bb45fa31"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG16_dyke_sluice_v29_qa.jpg",
+      "drive_file_id": "1Rz3O4dknFlgO4ZbnGDPFNJ9fagGXR8Fy",
+      "drive_url": "https://drive.google.com/file/d/1Rz3O4dknFlgO4ZbnGDPFNJ9fagGXR8Fy/view?usp=drivesdk",
+      "size_bytes": 335309,
+      "dimensions": "1600x1200",
+      "chroma_444": true,
+      "exif_orientation": 1,
+      "sha256": "a1be07ac34c980ac322b467710b617fb63cf6e6d61ca5a5c5e70f9e92fd5b8d2",
+      "visual_inspection": "PASS (zero overlap/clipping across all 6 panels)"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG16_v29.lock.json",
+      "drive_file_id": "13po4My2o5d-PCsZKxXD5WbDrmTQUA6qc"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "total_tris": 3500,
+    "total_verts": 7170,
+    "tier_breakdown": {
+      "Level_1": {"tris": 676, "verts": 1402},
+      "Level_2": {"tris": 1046, "verts": 2142},
+      "Level_3": {"tris": 1778, "verts": 3626}
+    },
+    "draw_calls": 1,
+    "min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_axis_extent_m": 13.0,
+    "max_ortho_err": 4.03e-08,
+    "max_tangent_len_err": 3.78e-08,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_neg_z_pct": 0.0,
+    "orm_roughness_mean": 0.6734,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.8107,
+    "bin_bloat_bytes": 0,
+    "mean_winding_dot": 0.9999,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0
+  },
+  "texture_optimization_bit_exact": {
+    "albedo": {"v28_bytes": 79995, "v29_bytes": 74722, "delta_bytes": -5273, "strategy": "Zopfli-15 PLTE8(235c)/morton3d/f5", "bit_exact_0px_diff": true},
+    "normal": {"v28_bytes": 49521, "v29_bytes": 45553, "delta_bytes": -3968, "strategy": "Zopfli-15 PLTE8(97c)/freq/f0", "bit_exact_0px_diff": true},
+    "orm": {"v28_bytes": 42144, "v29_bytes": 38717, "delta_bytes": -3427, "strategy": "Zopfli-15 PLTE8(189c)/morton3d/f0", "bit_exact_0px_diff": true},
+    "emissive": {"v28_bytes": 8834, "v29_bytes": 8113, "delta_bytes": -721, "strategy": "Zopfli-15 PLTE8(96c)/luma/f2", "bit_exact_0px_diff": true}
+  },
+  "jpg_qa_metrics": {
+    "luma_dynamic_range": 0.7792,
+    "laplacian_sharpness": 1054.18,
+    "luma_entropy_bits": 3.665,
+    "rgb_std": 0.1712,
+    "white_clip_pct": 0.0002,
+    "black_clip_pct": 0.0196,
+    "chroma_444": true
+  }
+}

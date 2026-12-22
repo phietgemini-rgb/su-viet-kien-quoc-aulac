@@ -1,0 +1,79 @@
+{
+  "schema_version": "38.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG01_v38",
+  "base_task_id": "PG01",
+  "wave": "v38",
+  "worker_id": "pg30_64d7",
+  "schedule_id": "AULAC_PG30",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-20T01:20:10Z",
+  "completed_at_utc": "2026-12-20T01:22:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 — Stylized PBR Painterly Realism v38.0",
+  "status": "PASS",
+  "lock_file": {
+    "file_name": "REFINE_PG01_v38.lock.json",
+    "file_id": "1nis2CTYsKvvuHdF3yPLzl7FGW3tDLR63",
+    "view_url": "https://drive.google.com/file/d/1nis2CTYsKvvuHdF3yPLzl7FGW3tDLR63/view?usp=drivesdk"
+  },
+  "baseline_v37": {
+    "file_name": "aulac_lore_balance_v37.json",
+    "file_id": "1CrGugvXrmbj1Tou4WDNNn3bH9zbjwGFv",
+    "view_url": "https://drive.google.com/file/d/1CrGugvXrmbj1Tou4WDNNn3bH9zbjwGFv/view?usp=drivesdk",
+    "size_bytes": 259914,
+    "top_level_keys": 218
+  },
+  "deliverables": {
+    "spec_json": {
+      "file_name": "aulac_lore_balance_v38.json",
+      "file_id": "10_tPBDyDiSivTu0-VIwYmZrQ0uVmjEci",
+      "view_url": "https://drive.google.com/file/d/10_tPBDyDiSivTu0-VIwYmZrQ0uVmjEci/view?usp=drivesdk",
+      "size_bytes": 266792,
+      "sha256": "1d00635b3f0fcdf37e752ae935e7206582b35531e01ff08e5076ffccbc0d73c5",
+      "top_level_keys": 225,
+      "preserved_v37_keys": 218,
+      "added_v38_keys": 7
+    },
+    "qa_contact_sheet_jpg": {
+      "file_name": "PG01_lore_balance_v38_qa.jpg",
+      "file_id": "1YP6BjM93xq3WU73WCue77oFA-1kzkGDR",
+      "view_url": "https://drive.google.com/file/d/1YP6BjM93xq3WU73WCue77oFA-1kzkGDR/view?usp=drivesdk",
+      "size_bytes": 436116,
+      "sha256": "33cfd8472f64c778421a0b42cf64809830d6ba1e4d55e14dccbb509114cb67ab",
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1
+    }
+  },
+  "pg28_v38_lighting_sync": {
+    "file_name": "env_sky_lighting_presets.json",
+    "file_id": "1u5jnLopNDCTa6Yq9SKRXisHFP3kIO9ii",
+    "ubo_name": "AuLacLightingV38UBO",
+    "std140_bytes": 2272,
+    "vec4_slots": 142,
+    "total_uniforms": 144,
+    "synced_slots": [
+      "Slot 138 (2208 B): uCoLoaMoatEveningMistCaustic (0.64 Hz)",
+      "Slot 139 (2224 B): uLacVietIronwoodLacquerRainSheen (0.78 Hz)",
+      "Slot 140 (2240 B): uDongSonSunbirdDrumGoldRim (0.88 Hz)",
+      "Slot 141 (2256 B): uAnDuongVuongCitadelDawnHaze (0.94 Hz)"
+    ],
+    "max_lfo_hz": 0.94,
+    "aces_peak_luma": 0.894,
+    "rts_rim_contrast_range": [
+      6.02,
+      7.64
+    ]
+  },
+  "qa_audit_summary": {
+    "audit_pack": "qa_buildings_env_audit_pack_v38.py",
+    "audit_pack_file_id": "1NlD9D01jGAcx9GdiiDuTPIiq7Bv-yMR0",
+    "audit_pack_version": "38.0.0",
+    "spec_json_gates": "31/31 PASS (J1-J31)",
+    "qa_jpg_gates": "31/31 PASS (I1-I31)",
+    "pg01_self_gates": "20/20 PASS (SG01-SG20)",
+    "combined_applicable_gates": "82/82 PASS",
+    "visual_qa_verdict": "PASS"
+  }
+}

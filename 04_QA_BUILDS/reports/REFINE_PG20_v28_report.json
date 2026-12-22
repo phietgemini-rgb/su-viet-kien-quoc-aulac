@@ -1,0 +1,176 @@
+{
+  "schema_version": "27.0.0",
+  "job_id": "REFINE_PG20_v28",
+  "task_id": "PG20",
+  "asset_name": "Xưởng Khí Giới & Máy Công Thành Cổ Loa L1–L3 (Au Lac Armory & Siege Workshop L1–L3)",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG20",
+  "worker_id": "pg20_991c",
+  "version": "28.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v27.py (Official PG30 v27.0.0)",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-19T06:07:22Z",
+  "generated_at_utc": "2026-12-19T06:07:22Z",
+  "deliverables": {
+    "glb_filename": "bld_armory_siege_workshop_v28.glb",
+    "glb_size_bytes": 664804,
+    "glb_size_kb": 649.22,
+    "glb_sha256": "5e79a185caf9ec1cff635f7d8f5ec9350a2f18880b985697cdc127eeb92df09c",
+    "contact_sheet_filename": "PG20_armory_v28_qa.jpg",
+    "contact_sheet_size_bytes": 723024,
+    "contact_sheet_sha256": "d5cdb0b4b7a2a67587c0bdf1719fdc82de4a3d58e928f7934c6c7094971308e8",
+    "contact_sheet_dimensions": "1600x1200",
+    "contact_sheet_chroma": "4:4:4"
+  },
+  "baseline_comparison": {
+    "baseline_version": "27.0.0",
+    "baseline_glb": "bld_armory_siege_workshop_v27.glb",
+    "baseline_size_bytes": 673220,
+    "v28_size_bytes": 664804,
+    "delta_bytes": -8416,
+    "delta_pct": -1.25,
+    "upgrade_highlights": [
+      "32-Ray Möller-Trumbore Hemisphere Ray-Traced COLOR_0 Vertex AO (224,704 rays across 3/3 tiers, mean=0.7827) casting true self-occlusion under eaves, arrow racks, and trebuchet frame",
+      "Greedy Spatial-Adjacency PLTE8 palette ordering + adaptive 5-filter PNG compression optimizing GLB by -8,416 B (-1.25%) bit-exact (PSNR=inf) from 673,220 B to 664,804 B",
+      "Double-pass Float64 Gram-Schmidt TBN orthonormalization, 0 B BIN bloat, and normal_map_max_dev=0.000015 (0.0% negZ)",
+      "Upgraded lighting contract sync to AuLacLightingV27UBO (std140, 1,568 B, 98 vec4, 100 uniforms, Slots 94-97)",
+      "Certified Official PG30 Audit Pack v27.0.0 88/88 Triad Hard Gates PASS (48/48 GLB + 20/20 JPG + 20/20 JSON)"
+    ]
+  },
+  "geometry_and_pbr_metrics": {
+    "filename": "bld_armory_siege_workshop_v28.glb",
+    "size_bytes": 664804,
+    "size_kb": 649.22,
+    "sha256": "5e79a185caf9ec1cff635f7d8f5ec9350a2f18880b985697cdc127eeb92df09c",
+    "total_tris": 3500,
+    "total_verts": 7022,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 1.79e-08,
+    "max_tangent_len_err": 3.09e-08,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_neg_z_pct": 0.0,
+    "bin_bloat_bytes": 0,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.7827,
+    "vertex_ao_rays_traced": 224704
+  },
+  "texture_metrics": {
+    "albedo": {
+      "orig_bytes": 90205,
+      "new_bytes": 87314,
+      "delta_bytes": -2891,
+      "orig_uniq": 240,
+      "new_uniq": 240,
+      "mode": "P",
+      "psnr_db": "inf (bit-exact)"
+    },
+    "normal": {
+      "orig_bytes": 64632,
+      "new_bytes": 64632,
+      "delta_bytes": 0,
+      "orig_uniq": 120,
+      "new_uniq": 120,
+      "mode": "P",
+      "psnr_db": "inf (bit-exact)"
+    },
+    "orm": {
+      "orig_bytes": 105421,
+      "new_bytes": 99135,
+      "delta_bytes": -6286,
+      "orig_uniq": 251,
+      "new_uniq": 251,
+      "mode": "P",
+      "psnr_db": "inf (bit-exact)"
+    },
+    "emissive": {
+      "orig_bytes": 21943,
+      "new_bytes": 21943,
+      "delta_bytes": 0,
+      "orig_uniq": 256,
+      "new_uniq": 256,
+      "mode": "P",
+      "psnr_db": "inf (bit-exact)"
+    }
+  },
+  "contact_sheet_metrics": {
+    "filename": "PG20_armory_v28_qa.jpg",
+    "size_bytes": 723024,
+    "size_kb": 706.08,
+    "sha256": "d5cdb0b4b7a2a67587c0bdf1719fdc82de4a3d58e928f7934c6c7094971308e8",
+    "dimensions": "1600x1200",
+    "mode": "RGB",
+    "chroma_444": true,
+    "luma_dynamic_range": 0.8914,
+    "laplacian_sharpness": 3331.2,
+    "luma_entropy_bits": 6.644
+  },
+  "ubo_v27_sync": {
+    "ubo_name": "AuLacLightingV27UBO",
+    "layout": "std140",
+    "ubo_bytes": 1568,
+    "vec4_slots": 98,
+    "total_uniforms": 100,
+    "pg28_v27_file_id": "1egFtBmKLAExMfJsXK-OWDmc9-GSFGWzL",
+    "new_v27_slots": [
+      "Slot 94 (1504 B): uCoLoaTerracottaGlazeDew",
+      "Slot 95 (1520 B): uDongSonBronzeDrumFresnel",
+      "Slot 96 (1536 B): uRedRiverMonsoonCanopySSS",
+      "Slot 97 (1552 B): uAuLacTorchSmokeVolumetric"
+    ]
+  },
+  "hierarchy": {
+    "levels": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "total_tris": 3500,
+    "poly_budget_tris": 3500,
+    "draw_calls": 1,
+    "material": "mat_aulac_armory_pbr_v28",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m"
+  },
+  "qa_audit_summary": {
+    "audit_pack_version": "27.0.0",
+    "glb_gates_passed": 48,
+    "glb_gates_total": 48,
+    "jpg_gates_passed": 20,
+    "jpg_gates_total": 20,
+    "json_gates_passed": 20,
+    "json_gates_total": 20,
+    "triad_gates_passed": 88,
+    "triad_gates_total": 88,
+    "overall_score": 100.0,
+    "verdict": "PASS"
+  },
+  "completed_at_utc": "2026-12-19T06:08:39Z",
+  "drive_artifacts": {
+    "glb": {
+      "filename": "bld_armory_siege_workshop_v28.glb",
+      "file_id": "1LNXB1OjmU6GjXyukNx6bE-wxFG_OIzMa",
+      "url": "https://drive.google.com/file/d/1LNXB1OjmU6GjXyukNx6bE-wxFG_OIzMa/view?usp=drivesdk",
+      "size_bytes": 664804
+    },
+    "qa_contact_sheet": {
+      "filename": "PG20_armory_v28_qa.jpg",
+      "file_id": "1f-Dkpub2-U-F1AFeimluT5uk6MrEsrvi",
+      "url": "https://drive.google.com/file/d/1f-Dkpub2-U-F1AFeimluT5uk6MrEsrvi/view?usp=drivesdk",
+      "size_bytes": 723024
+    },
+    "active_lock": {
+      "filename": "REFINE_PG20_v28.lock.json",
+      "file_id": "1cgUQRiXzANtYfC3OkhJqKDdKZuJ2Yqs3",
+      "url": "https://drive.google.com/file/d/1cgUQRiXzANtYfC3OkhJqKDdKZuJ2Yqs3/view?usp=drivesdk"
+    }
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "task_id": "REFINE_PG03_v13",
+  "base_task_id": "PG03",
+  "wave": "v13",
+  "title": "Dữ liệu 6 wave chiến dịch & 8 tuyến hành quân 3D (Waves Campaign Spec v13.0)",
+  "schedule_name": "AULAC_PG06",
+  "worker_id": "pg06_f82d",
+  "account": "phiet.gemini@gmail.com",
+  "project_code": "SU_VIET_KIEN_QUOC_AULAC",
+  "completed_at_utc": "2026-12-18T04:38:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "schema_version": "13.0.0",
+  "supersedes_report_id": "1hTBfQQ5rUK8H5Dy71ykQar0e_kKRDXUi",
+  "supersedes_spec_id": "18OMb_aUg7pQHvs_Ep24vGCA8wk58puMN",
+  "lock_file_id": "16eTzIdvq9BS9TGn2YcUCrVnA2mzmE9g8",
+  "status": "QA_PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "waves_campaign_spec_v13": {
+      "filename": "waves_campaign_aulac_v13.json",
+      "drive_file_id": "1D98c_kFYwY9za-xINgiuu31v3VVxgia6",
+      "view_url": "https://drive.google.com/file/d/1D98c_kFYwY9za-xINgiuu31v3VVxgia6/view?usp=drivesdk",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "bytes": 324598,
+      "size_kb": 316.99,
+      "sha256": "b141aa00b233a9fbf392a9aad17aa63c2e8180d23bf0c8d1da75a0e904abdd14",
+      "top_level_keys": 56,
+      "inherited_v1_v12_keys": 51,
+      "added_v13_keys": 5,
+      "max_nesting_depth": 8
+    },
+    "qa_contact_sheet": {
+      "filename": "PG03_waves_campaign_v13_qa.jpg",
+      "drive_file_id": "1w1nNnZfi8NE0z1nDtV0z9khtzU_Cw_Vx",
+      "view_url": "https://drive.google.com/file/d/1w1nNnZfi8NE0z1nDtV0z9khtzU_Cw_Vx/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1080",
+      "aspect_ratio": 1.481,
+      "format": "JPEG Q95",
+      "bytes": 521874,
+      "sha256": "5f46b3cf817ff3f4efe5c67483f67a643c83c578f68b1bdf3204b666227959a4",
+      "visually_inspected": true
+    }
+  },
+  "pg30_v13_audit": {
+    "audit_script_id": "1c_IAnmNXcmLbKGpz4DM4hxpQHn1xe5hA",
+    "json_gates_passed": "6/6 (J1..J6)",
+    "json_score": 100.0,
+    "jpg_gates_passed": "6/6 (I1..I6)",
+    "jpg_score": 100.0,
+    "luma_dyn": 0.8545,
+    "total_campaign_raw_ehp": 121703.2,
+    "total_campaign_post_trap_ehp": 95048.5,
+    "total_trap_ehp_reduction": 26654.7,
+    "avg_trap_ehp_reduction_pct": 21.9,
+    "peak_webgl2_draw_calls_v13": 68,
+    "peak_webgl2_vram_mb_v13": 32.45,
+    "pg_v13_to_v16_synced_count": 22
+  },
+  "upgrades_over_v12": [
+    "Bảo toàn 100% 51/51 khóa cấp cao v1..v12, bổ sung 5 khóa/khối v13 (tổng 56 khóa, độ sâu tối đa 8 <= 24), đạt trọn vẹn 6/6 JSON Gates (J1..J6) & 6/6 JPG Gates (I1..I6) của PG30 v13.",
+    "Tích hợp trực tiếp tài sản bẫy PG17 v13 (bld_trap_stakes_caltrops.glb — 608.36 KB, 3,044 tris, 20/20 GLB Gates) vào cả 6 wave và 8 tuyến hành quân 3D: mô phỏng tiêu hao trung bình -21.9% EHP toàn chiến dịch (-26,654.7 EHP, từ 121,703.2 xuống 95,048.5 EHP).",
+    "Tối ưu ngân sách GPU WebGL2 v13 (G19 0 opaque doubleSided overdraw & G20 frustum culling drift 0mm): giảm đỉnh Draw Calls Wave 6 từ 73 xuống 68/140 DC (-6.8%) và VRAM từ 35.39 xuống 32.45/48.0 MB (-8.3%).",
+    "Đồng bộ trực tiếp với 22/30 tài sản PG đã đạt Wave v13–v16 (73.3%) trên Google Drive và kết xuất bản đồ top-down thực tế 8 tuyến hành quân 3D Cổ Loa kèm điểm neo bẫy PG17."
+  ]
+}

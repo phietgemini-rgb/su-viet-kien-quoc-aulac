@@ -1,0 +1,153 @@
+{
+  "task_id": "REFINE_PG16_v57",
+  "schema_version": "57.0.0",
+  "version": "57.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG05",
+  "worker_id": "pg05_e41c",
+  "completed_at_utc": "2026-12-21T11:53:30Z",
+  "wave": "v57",
+  "wave_progress": "WAVE v57 PRIORITY POOL OPENER (11/30 DONE)",
+  "asset": {
+    "asset_id": "PG16",
+    "name": "Đê Bao & Cống Thoát Nước Cổ Loa L1-L3 (Cổ Loa Dyke & Sluice Gate L1-L3)",
+    "category": "buildings",
+    "style_contract": "Stylized PBR Painterly Realism v2.0 (AoE IV / Manor Lords)",
+    "baseline_file": "bld_dyke_sluice_v56.glb",
+    "baseline_drive_id": "1o-RKgL_XL978pZEXNvx4XDooVEDD_HLY",
+    "deliverable_file": "bld_dyke_sluice_v57.glb",
+    "deliverable_drive_id": "14Zo6EtR95pMKfhN_ZwUwM58Xulbui_RK",
+    "deliverable_url": "https://drive.google.com/file/d/14Zo6EtR95pMKfhN_ZwUwM58Xulbui_RK/view?usp=drivesdk",
+    "file_size_bytes": 561396,
+    "byte_delta_vs_v56": 0,
+    "bin_bloat_bytes": 0,
+    "sha256": "db516d431845ef547177b9db9696dfda41e6c5edf5125f78a6786224ddf39234",
+    "triangles": 3500,
+    "vertices": 7170,
+    "tiers": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "extensions_used": 0,
+    "textures": {
+      "count": 4,
+      "format": "PLTE8 Lossless PNG"
+    }
+  },
+  "tbn_strict_pareto": {
+    "algorithm": "2-Stage Analytical Orthogonal Circle + 3x3x3 +/-1 ULP Bottleneck Sniper",
+    "stage1_groups": 1126,
+    "stage2_groups": 130,
+    "updated_groups": 1157,
+    "total_groups": 1750,
+    "updated_vertices": 3041,
+    "total_vertices": 7170,
+    "max_angular_deviation_rad": 0.0007722176111724213,
+    "regressions": 0,
+    "milestone_badge": "GLOBAL QUAD-SUB-8.38e-10 & DUAL-SUB-1.35e-10 (4/4 AXES IMPROVED)",
+    "global_max_v56": {
+      "n_len_err": 1.3706480395114795e-10,
+      "t_len_err": 4.94520757676753e-10,
+      "n_dot_t_err": 1.4980383600260438e-10,
+      "det_err": 9.46259182121878e-10
+    },
+    "global_max_v57": {
+      "n_len_err": 1.3484613425873704e-10,
+      "t_len_err": 4.916164142443336e-10,
+      "n_dot_t_err": 1.3423856470851092e-10,
+      "det_err": 8.370708570737406e-10
+    },
+    "delta_percent": {
+      "n_len_err": -1.62,
+      "t_len_err": -0.59,
+      "n_dot_t_err": -10.39,
+      "det_err": -11.54
+    },
+    "per_mesh": {
+      "Level_1": {
+        "verts": 1402,
+        "n_err": 1.2198486665226937e-10,
+        "t_err": 4.4568726487170807e-10,
+        "nt_err": 1.3423856470851092e-10,
+        "det_err": 8.231726411622731e-10
+      },
+      "Level_2": {
+        "verts": 2142,
+        "n_err": 1.3484613425873704e-10,
+        "t_err": 4.916164142443336e-10,
+        "nt_err": 1.2699685747463718e-10,
+        "det_err": 8.370708570737406e-10
+      },
+      "Level_3": {
+        "verts": 3626,
+        "n_err": 1.2655110293025018e-10,
+        "t_err": 4.2516956622051794e-10,
+        "nt_err": 1.217977385614688e-10,
+        "det_err": 7.770639687265657e-10
+      }
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV56UBO",
+    "source_spec": "env_sky_lighting_presets.json",
+    "version": "56.0.0",
+    "source_drive_id": "1qSs95EoY2Oz3xXNjMuHL0WR2idcLWW_5",
+    "std140_bytes": 3424,
+    "vec4_slots": 214,
+    "uniform_count": 216,
+    "v56_slots": [
+      "S210",
+      "S211",
+      "S212",
+      "S213"
+    ],
+    "primary_bound_slots": [
+      {
+        "slot": "S211",
+        "offset_bytes": 3376,
+        "uniform": "uHoangGiangBambooPierMistReflection",
+        "lfo_hz": 0.42,
+        "aces_peak": 0.883,
+        "rts_rim_x": 7.98
+      },
+      {
+        "slot": "S210",
+        "offset_bytes": 3360,
+        "uniform": "uCoLoaEarthenRampartDawnDew",
+        "lfo_hz": 0.28,
+        "aces_peak": 0.879,
+        "rts_rim_x": 7.2
+      }
+    ],
+    "secondary_bound_slots": [
+      {
+        "slot": "S213",
+        "offset_bytes": 3408,
+        "uniform": "uCoLoaCitadelBeaconNightEmber",
+        "lfo_hz": 0.6,
+        "aces_peak": 0.89,
+        "rts_rim_x": 8.86
+      }
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG16_dyke_sluice_v57_qa.jpg",
+    "drive_id": "1NLH2M20Mjx0zjSLJzkm4GB0heWz3QcjZ",
+    "url": "https://drive.google.com/file/d/1NLH2M20Mjx0zjSLJzkm4GB0heWz3QcjZ/view?usp=drivesdk",
+    "file_size_bytes": 463990,
+    "sha256": "a1601949a1b3cd5e6da1d81419f2707bcf92292507f45c705412ec659d9832cb",
+    "resolution": "1600x1200",
+    "encoding": "Baseline SOF0 Q95 4:4:4 EXIF Orientation=1"
+  },
+  "audit_pack": {
+    "pack_file": "qa_buildings_env_audit_pack_v65.py",
+    "version": "65.0.0",
+    "milestone": "240 TRIAD MILESTONE",
+    "drive_id": "150JW-0dlEtmc5UwzaxYDfsrpgvu68rl1",
+    "glb_gates": "124/124",
+    "jpg_gates": "58/58",
+    "json_gates": "58/58",
+    "triad_total": "240/240 PASS"
+  },
+  "status": "COMPLETED"
+}

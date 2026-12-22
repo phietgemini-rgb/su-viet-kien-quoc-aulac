@@ -1,0 +1,153 @@
+{
+  "task_id": "REFINE_PG11_v20",
+  "base_task_id": "PG11",
+  "asset_name": "bld_barracks_l1_l3_v20.glb",
+  "asset_title": "Doanh Trai Quan Doi Au Lac (L1-L3)",
+  "asset_category": "buildings",
+  "version": "20.0.0",
+  "previous_version": "19.0.0",
+  "wave": 20,
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg11_9d4a",
+  "schedule_id": "AULAC_PG11",
+  "status": "QA_PASS",
+  "started_at_utc": "2026-12-18T17:08:50Z",
+  "completed_at_utc": "2026-12-18T17:10:40Z",
+  "baseline": {
+    "glb_file_name": "bld_barracks_l1_l3_v19.glb",
+    "glb_drive_id": "19z6ngK22Mc7TRnxITODl-SCzj7apZnoi",
+    "glb_url": "https://drive.google.com/file/d/19z6ngK22Mc7TRnxITODl-SCzj7apZnoi/view?usp=drivesdk",
+    "glb_size_bytes": 942104,
+    "glb_sha256": "d972bb0eba9e7cfb5227e27339ef55dee0781c13d5a54fd823e781db944271bf",
+    "report_drive_id": "1cSX_9kV9t3sj162LjLHK6BiGzLVR8qwQ",
+    "report_url": "https://drive.google.com/file/d/1cSX_9kV9t3sj162LjLHK6BiGzLVR8qwQ/view?usp=drivesdk",
+    "triangles": 3500,
+    "vertices": 6677
+  },
+  "deliverables": {
+    "glb": {
+      "file_name": "bld_barracks_l1_l3_v20.glb",
+      "drive_id": "1Z0JEx1__npsjOb690wXb45IlDVpTJuVE",
+      "url": "https://drive.google.com/file/d/1Z0JEx1__npsjOb690wXb45IlDVpTJuVE/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 874032,
+      "size_kb": 853.55,
+      "delta_vs_v19_bytes": -68072,
+      "sha256": "c844865c3a33887bb80180c66ed4f047b96fd86af4150f0af7e2910d5500f1ce"
+    },
+    "contact_sheet": {
+      "file_name": "PG11_barracks_v20_qa.jpg",
+      "drive_id": "19_uGjw-Nv5u3hiXnzK5xAndID7isp5WJ",
+      "url": "https://drive.google.com/file/d/19_uGjw-Nv5u3hiXnzK5xAndID7isp5WJ/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 536960,
+      "size_kb": 524.38,
+      "resolution": "1600x1200",
+      "sha256": "6b8352d94c755911c07d95470ab704eaac072e5ef353a61cb37b0fbb463b1183"
+    },
+    "lock": {
+      "file_name": "REFINE_PG11_v20.lock.json",
+      "drive_id": "11qwD0LHtP5ycI1VZYipou8RXwDAW7_jY",
+      "url": "https://drive.google.com/file/d/11qwD0LHtP5ycI1VZYipou8RXwDAW7_jY/view?usp=drivesdk"
+    }
+  },
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v20.py",
+    "version": "20.0.0",
+    "drive_id": "10CpTsjGia4y6IDssBV-SOT23h61QYw5c",
+    "url": "https://drive.google.com/file/d/10CpTsjGia4y6IDssBV-SOT23h61QYw5c/view?usp=drivesdk",
+    "sha256": "12f2973ad36506cfe1d300887559bb6b5a64cb720d52c1751e04a4de074b043f",
+    "triad_hard_gates": "60/60",
+    "glb_gates_passed": 34,
+    "glb_gates_total": 34,
+    "jpg_gates_passed": 13,
+    "jpg_gates_total": 13,
+    "json_gates_passed": 13,
+    "json_gates_total": 13
+  },
+  "upgrades_v20": [
+    "Quantized COLOR_0 Vertex AO across all 4 meshes (6,677 verts) from FLOAT32 VEC4 to compact normalized UNSIGNED_BYTE VEC4 (G33 compliant), reducing GLB payload by -68,072 B (-66.48 KB: 942,104 B -> 874,032 B) with 0 B binary bloat.",
+    "Re-calibrated painterly Stylized PBR Vertex AO (grounded contact occlusion + sky-visibility gradient, vertex_ao_mean 0.5648 -> 0.7151) so ironwood beams, boat-curved terracotta tiles, and Dong Son bronze finials read crisply in-engine.",
+    "Preserved exact 100% Hero poly budget (3,500 / 3,500 tris across Level_1 720, Level_2 946, Level_3 1,474, Barracks_Emissive_FX 360) and 2/4 Draw Calls with improved tangent orthogonality (max_ortho_err 3.83e-08 -> 3.24e-08).",
+    "Renormalized tangent-space 512x512 Normal Map (normal_map_max_dev 0.001429, 0.0% negative-Z texels) and re-packed all 4 lossless PNG PBR maps.",
+    "Generated and visually verified 6-panel 1600x1200 Q95 RGB multi-angle QA contact sheet (13/13 JPG gates including I13 color cast and border frame integrity)."
+  ],
+  "geometry_metrics": {
+    "triangles": 3500,
+    "triangle_budget": 3500,
+    "vertices": 6677,
+    "index_type": "UINT16",
+    "draw_calls": 2,
+    "draw_call_budget": 4,
+    "primitives": 4,
+    "meshes": [
+      {
+        "name": "Level_1",
+        "triangles": 720,
+        "vertices": 1358
+      },
+      {
+        "name": "Level_2",
+        "triangles": 946,
+        "vertices": 1763
+      },
+      {
+        "name": "Level_3",
+        "triangles": 1474,
+        "vertices": 2740
+      },
+      {
+        "name": "Barracks_Emissive_FX",
+        "triangles": 360,
+        "vertices": 816
+      }
+    ],
+    "min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "bbox_meta_max_drift_m": 0.0,
+    "max_ortho_err": 3.24e-08,
+    "max_tangent_len_err": 3.9e-08,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "mean_winding_dot": 0.9977,
+    "buffer_views_total": 28,
+    "buffer_views_used": 28,
+    "bin_bloat_bytes": 0,
+    "vertex_ao_meshes": 4,
+    "vertex_ao_format": "UNSIGNED_BYTE_VEC4_NORMALIZED",
+    "vertex_ao_mean": 0.7151
+  },
+  "pbr_metrics": {
+    "texture_format": "PNG_LOSSLESS_512x512",
+    "albedo_bytes": 159281,
+    "normal_bytes": 176357,
+    "orm_bytes": 140224,
+    "emissive_bytes": 23240,
+    "normal_map_max_dev": 0.001429,
+    "normal_neg_z_pct": 0.0,
+    "orm_roughness_mean": 0.6628
+  },
+  "jpg_metrics": {
+    "resolution": "1600x1200",
+    "aspect_ratio": 1.333,
+    "size_bytes": 536960,
+    "bytes_per_pixel": 2.2373,
+    "luma_dynamic_range": 0.79,
+    "rgb_std": 0.2024,
+    "laplacian_sharpness": 1332.01,
+    "chroma_spread": 0.1531,
+    "luma_entropy_bits": 5.962,
+    "midtone_spread": 0.4448,
+    "rgb_channel_ratio": 1.216,
+    "edge_density": 0.0793,
+    "min_quadrant_std": 0.1147,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0229,
+    "saturation_mean": 0.3905,
+    "color_cast_ratio": 1.2157,
+    "top_border_luma": 0.0954,
+    "bot_border_luma": 0.1214
+  }
+}

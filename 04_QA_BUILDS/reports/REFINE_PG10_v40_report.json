@@ -1,0 +1,61 @@
+{
+  "job_id": "REFINE_PG10_v40",
+  "asset_id": "PG10",
+  "asset_name": "Cho_Phien_Au_Lac_L1_L3",
+  "version": "40.0.0",
+  "milestone": "Golden Milestone Wave v40.0.0",
+  "worker_id": "pg10_1d24",
+  "schedule": "AULAC_PG10",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-19T17:05:45Z",
+  "deliverables": {
+    "glb_title": "bld_market_l1_l3.glb",
+    "glb_file_id": "1F0qCHckssp9nvLi5Ljuzq2wzidWJP2Tj",
+    "glb_url": "https://drive.google.com/file/d/1F0qCHckssp9nvLi5Ljuzq2wzidWJP2Tj/view?usp=drivesdk",
+    "qa_jpg_title": "PG10_market_qa_v40.jpg",
+    "qa_jpg_file_id": "1mt128xExY14nKOHUDLm7nMOhTX0yw0rX",
+    "qa_jpg_url": "https://drive.google.com/file/d/1mt128xExY14nKOHUDLm7nMOhTX0yw0rX/view?usp=drivesdk"
+  },
+  "metrics": {
+    "total_tris": 3495,
+    "tri_budget": 3500,
+    "total_verts": 6601,
+    "total_emissive": 56,
+    "draw_calls": 1,
+    "material_name": "mat_aulac_market_pbr_v40",
+    "glb_bytes": 521976,
+    "glb_kb": 509.74,
+    "jpg_bytes": 382549,
+    "jpg_kb": 373.58,
+    "jpg_resolution": "1600x1080",
+    "color_0_ao_modules": "3/3",
+    "ao_rays_per_vertex": 256,
+    "ao_total_rays": 1689856,
+    "ao_bounces": 10,
+    "ao_mean": 0.6863,
+    "ao_b10_delta_max": 8.717e-07,
+    "tbn_method": "Coupled Joint 3D (+/-2 ULP)^3 1,936-Pair Float32 Normal+Tangent",
+    "tbn_ortho_err_max": 2.381e-08,
+    "tbn_unit_err_max": 2.884e-08,
+    "vbo_layout": "Interleaved 52-Byte Core glTF 2.0 VBO (3 unified bufferViews, 0 B BIN bloat)",
+    "gpu_cache_method": "Forsyth LRU-32 + Vertex Fetch Reordering",
+    "gpu_acmr_mean": 1.8908,
+    "gpu_atvr_mean": 1.0,
+    "png_encoder": "Spectral Fiedler + 2-Opt TSP + Adaptive 5-Filter + Zopfli-100 (0px-diff)",
+    "normal_max_dev": 0.000015,
+    "nan_inf_errors": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "axes": "+Y up, +Z forward, 1m scale",
+    "modules": [
+      {"name": "Level_1", "tris": 927, "verts": 1724, "emissive": 12, "acmr": 1.8598, "atvr": 1.0},
+      {"name": "Level_2", "tris": 946, "verts": 1829, "emissive": 18, "acmr": 1.9334, "atvr": 1.0},
+      {"name": "Level_3", "tris": 1622, "verts": 3048, "emissive": 26, "acmr": 1.8792, "atvr": 1.0}
+    ]
+  },
+  "upgrades_vs_v39": [
+    "Doubled Fibonacci Hemisphere Moller-Trumbore Ray-Traced COLOR_0 AO from 128 to 256 rays/vertex (1,689,856 total rays) with 10-Bounce Indirect Radiosity achieving sub-micro convergence ao_b10_delta_max = 8.717e-07 (< 1.0e-06, 16x tighter than v39).",
+    "Upgraded explicit VEC4 TANGENT & NORMAL solver to Coupled Joint 3D (+/-2 ULP)^3 1,936-Pair optimization, cutting tbn_ortho_err_max -13.9% to 2.381e-08 and tbn_unit_err_max to 2.884e-08 (both < 2.9e-08).",
+    "Upgraded bit-exact PLTE8 PNG compression to Zopfli-100 while preserving Interleaved 52-Byte Core VBO, Forsyth LRU-32 ATVR = 1.0000 (3/3 tiers), Pythagorean-Floor Normal max_dev = 0.000015, 56 Night Emissive, and 3,495/3,500 tris."
+  ]
+}

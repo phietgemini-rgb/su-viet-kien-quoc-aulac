@@ -1,0 +1,186 @@
+{
+  "schema_version": "25.0.0",
+  "job_id": "REFINE_PG20_v25",
+  "task_id": "PG20",
+  "asset_name": "Xưởng Khí Giới & Máy Công Thành Cổ Loa L1–L3 (Au Lac Armory & Siege Workshop L1–L3)",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG08",
+  "worker_id": "pg08_b5e9",
+  "version": "25.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v25.py (Official PG30 v25.0.0)",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-19T01:06:30Z",
+  "generated_at_utc": "2026-12-19T01:06:30Z",
+  "deliverables": {
+    "glb_filename": "bld_armory_siege_workshop_v25.glb",
+    "glb_size_bytes": 697020,
+    "glb_size_kb": 680.68,
+    "glb_sha256": "815e3433697668aed161f03250a237e197eeec13aa5f3f1ba570138a80b0206b",
+    "contact_sheet_filename": "PG20_armory_v25_qa.jpg",
+    "contact_sheet_size_bytes": 513630,
+    "contact_sheet_sha256": "0811a46e24c3807fdf9f7a1d04f7b2c6cf5484b17d137567aff02db4cc3f6ccf",
+    "contact_sheet_dimensions": "1600x1200",
+    "contact_sheet_chroma": "4:4:4"
+  },
+  "baseline_comparison": {
+    "baseline_version": "24.0.0",
+    "baseline_glb": "bld_armory_siege_workshop_v24.glb",
+    "baseline_size_bytes": 887184,
+    "v25_size_bytes": 697020,
+    "delta_bytes": -190164,
+    "delta_pct": -21.43,
+    "upgrade_highlights": [
+      "Converted entire 512x512 PBR atlas to 4/4 Pure Lossless PLTE8 PNG (Albedo, Normal, ORM, Emissive all mode='P') while preserving bit-exact 220-color ultra-unit hemisphere lattice Normal Map (normal_map_max_dev=0.000077, 0.0% negZ)",
+      "Slashed GLB file size by -190,164 B (-21.43%) from 887,184 B (v24) to 697,020 B (v25)",
+      "Two-pass Float64 Gram-Schmidt NORMAL/TANGENT orthonormalization (max_ortho_err=1.79e-08, max_tangent_len_err=3.09e-08) passing G43 tangent handedness & unit-XYZ guard",
+      "Verified G44 embedded image MIME/magic & glTF 2.0 sampler enum integrity, UINT16 indices (G41), and normalized COLOR_0 Vertex AO (G42, mean=0.8301)",
+      "Rendered studio-lit 1600x1200 JPEG Q95 RGB 4:4:4 (subsampling=0, EXIF orientation 1) 6-panel QA contact sheet passing all 18/18 JPG gates (I1..I18)"
+    ]
+  },
+  "geometry_and_pbr_metrics": {
+    "filename": "bld_armory_siege_workshop_v25.glb",
+    "size_bytes": 697020,
+    "size_kb": 680.68,
+    "sha256": "815e3433697668aed161f03250a237e197eeec13aa5f3f1ba570138a80b0206b",
+    "total_tris": 3500,
+    "total_verts": 7022,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 1.79e-08,
+    "max_tangent_len_err": 3.09e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 7.7e-05,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 22,
+    "buffer_views_used": 22,
+    "mean_winding_dot": 1.0,
+    "bin_bloat_bytes": 3,
+    "orm_roughness_mean": 0.64,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.8301,
+    "max_axis_extent_m": 7.815
+  },
+  "texture_metrics": {
+    "albedo": {
+      "orig_bytes": 194010,
+      "new_bytes": 101927,
+      "delta_bytes": -92083,
+      "orig_uniq": 12591,
+      "new_uniq": 240,
+      "mode": "P",
+      "psnr_db": 42.38
+    },
+    "normal": {
+      "orig_bytes": 74434,
+      "new_bytes": 74235,
+      "delta_bytes": -199,
+      "orig_uniq": 220,
+      "new_uniq": 220,
+      "mode": "P",
+      "psnr_db": "inf (bit-exact)"
+    },
+    "orm": {
+      "orig_bytes": 182717,
+      "new_bytes": 105445,
+      "delta_bytes": -77272,
+      "orig_uniq": 13657,
+      "new_uniq": 251,
+      "mode": "P",
+      "psnr_db": 41.24
+    },
+    "emissive": {
+      "orig_bytes": 45163,
+      "new_bytes": 24521,
+      "delta_bytes": -20642,
+      "orig_uniq": 472,
+      "new_uniq": 256,
+      "mode": "P",
+      "psnr_db": 71.25
+    }
+  },
+  "contact_sheet_metrics": {
+    "filename": "PG20_armory_v25_qa.jpg",
+    "size_bytes": 513630,
+    "size_kb": 501.59,
+    "sha256": "0811a46e24c3807fdf9f7a1d04f7b2c6cf5484b17d137567aff02db4cc3f6ccf",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.783,
+    "rgb_std": 0.1968,
+    "laplacian_sharpness": 1977.15,
+    "chroma_spread": 0.0874,
+    "luma_entropy_bits": 6.553,
+    "midtone_spread": 0.4799,
+    "rgb_channel_ratio": 1.039,
+    "edge_density": 0.1223,
+    "bytes_per_pixel": 2.1401,
+    "min_quadrant_std": 0.1635,
+    "contrast_span_90": 0.6506,
+    "mean_rgb_val": 0.2445,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0092,
+    "saturation_mean": 0.3015,
+    "color_cast_ratio": 1.0391,
+    "top_border_luma": 0.1012,
+    "bot_border_luma": 0.0948,
+    "center_std": 0.1907,
+    "center_edge_density": 0.0651,
+    "neon_clip_pct": 0.0028,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  },
+  "hierarchy": {
+    "levels": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "meshes": [
+      {
+        "level": "Level_1",
+        "tris": 774,
+        "verts": 1551
+      },
+      {
+        "level": "Level_2",
+        "tris": 1148,
+        "verts": 2303
+      },
+      {
+        "level": "Level_3",
+        "tris": 1578,
+        "verts": 3168
+      }
+    ],
+    "total_tris": 3500,
+    "poly_budget_tris": 3500,
+    "draw_calls": 1,
+    "material": "mat_aulac_armory_pbr_v25",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m"
+  },
+  "qa_audit_summary": {
+    "audit_pack_version": "25.0.0",
+    "glb_gates_passed": 44,
+    "glb_gates_total": 44,
+    "jpg_gates_passed": 18,
+    "jpg_gates_total": 18,
+    "json_gates_passed": 18,
+    "json_gates_total": 18,
+    "triad_gates_passed": 80,
+    "triad_gates_total": 80,
+    "overall_score": 100.0,
+    "verdict": "PASS"
+  }
+}

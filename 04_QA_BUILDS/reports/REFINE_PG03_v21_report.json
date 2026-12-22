@@ -1,0 +1,78 @@
+{
+  "job_id": "REFINE_PG03_v21",
+  "task_id": "PG03",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_7e4c",
+  "owner": "phiet.gemini@gmail.com",
+  "version": "21.0.0",
+  "wave": "v21",
+  "status": "PASS",
+  "score": 100.0,
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "started_at_utc": "2026-12-18T19:08:21Z",
+  "completed_at_utc": "2026-12-18T19:10:30Z",
+  "supersedes": {
+    "job_id": "REFINE_PG03_v20",
+    "version": "20.0.0",
+    "asset_url": "https://drive.google.com/file/d/1W-fSn5WTHyKjaFkL2pbmylGOKqc1g1lD/view?usp=drivesdk"
+  },
+  "deliverables": {
+    "waves_campaign_json": {
+      "filename": "waves_campaign_aulac_v21.json",
+      "url": "https://drive.google.com/file/d/1WfeIENvD5Uou_PqoQ45KnARcf7gi4hQ3/view?usp=drivesdk",
+      "size_bytes": 395997,
+      "delta_bytes_vs_v20": 7766,
+      "top_level_keys": 103,
+      "inherited_keys_preserved": "96/96 (100%)",
+      "nesting_depth": 8,
+      "sha256": "a23792e6992cc99948b7d540441284ed0c4ace18d7ac9c3811041fc1f66f3fc8"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG03_waves_campaign_v21_qa.jpg",
+      "url": "https://drive.google.com/file/d/1oRMk_V59asgOFrFZuhq-u185HFf7yFic/view?usp=drivesdk",
+      "size_bytes": 696897,
+      "size_kb": 680.56,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4",
+      "sha256": "b7bccad027d7a2f47fb437db48b50ae551df0e571f550201886b0d6cabf8954b",
+      "laplacian_sharpness": 5034.07,
+      "edge_density": 0.1726,
+      "bytes_per_pixel": 2.9037,
+      "center_std": 0.1665,
+      "center_edge_density": 0.0925
+    }
+  },
+  "cross_spec_sync": {
+    "pg01_v21_url": "https://drive.google.com/file/d/1nLpDWA6RWmmPi1RGd65t3_XlG3OKoAaQ/view?usp=drivesdk",
+    "pg28_v21_url": "https://drive.google.com/file/d/1nUjHPoMcAssemzKsF2wBJyJHwR8KT7CN/view?usp=drivesdk",
+    "pg30_v21_url": "https://drive.google.com/file/d/1p6wK5qJ89K_EkXSbe23O8KslXGzXWXCM/view?usp=drivesdk",
+    "ubo_name": "AuLacLightingV21UBO",
+    "ubo_bytes": 1184,
+    "ubo_vec4_slots": 74,
+    "ubo_uniforms": 76,
+    "slots_coupled": [
+      "slot 70 (1120 B): uIronwoodTimberPatina",
+      "slot 71 (1136 B): uRedRiverDeltaMistScatter",
+      "slot 72 (1152 B): uLacBirdBannerSubsurface",
+      "slot 73 (1168 B): uCitadelBrazierBounceAO"
+    ]
+  },
+  "campaign_balance_telemetry": {
+    "waves_count": 6,
+    "total_raw_ehp": 163500.0,
+    "total_v20_ehp": 91420.0,
+    "total_v21_ehp": 90510.0,
+    "ehp_delta_vs_v20_pct": -1.0,
+    "ehp_reduction_vs_raw_pct": -44.64,
+    "survival_margin_range": [1.094, 1.198],
+    "survival_envelope_bounds": [1.05, 1.25],
+    "webgl2_wave6_peak_draw_calls": 48,
+    "webgl2_draw_call_budget": 50
+  },
+  "verification_gates": {
+    "auditor": "qa_buildings_env_audit_pack_v21.py",
+    "pg30_v21_json_gates": "14/14 PASS (J1..J14)",
+    "pg30_v21_jpg_gates": "14/14 PASS (I1..I14)",
+    "total_gates": "28/28 PASS (100.0%)"
+  }
+}

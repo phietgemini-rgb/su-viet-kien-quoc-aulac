@@ -1,0 +1,228 @@
+{
+  "schema_version": "49.0.0",
+  "task_id": "REFINE_PG02_v49",
+  "worker_id": "pg13_1a0f",
+  "schedule_slot": "AULAC_PG13",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "status": "COMPLETED_100PCT_PASS",
+  "completed_at_utc": "2026-12-20T22:40:29Z",
+  "aesthetic_standard": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+  "wave_progress": {
+    "wave": "v49",
+    "wave_v49_completed_after_this_run": "28/30",
+    "remaining_open_in_wave_v49": [
+      "PG03",
+      "PG04"
+    ],
+    "wave_v49_3d_assets": "22/22 (100%)"
+  },
+  "artifacts": {
+    "catalog_json": {
+      "filename": "buildings_catalog_v49.json",
+      "drive_file_id": "16kLDQ0faaQyo3E-VmRqYrYli87RqIdbr",
+      "drive_url": "https://drive.google.com/file/d/16kLDQ0faaQyo3E-VmRqYrYli87RqIdbr/view?usp=drivesdk",
+      "size_bytes": 792281,
+      "delta_vs_v48_bytes": 9581,
+      "sha256": "aea0313ad753da6486b8fc51c83cc3b92f67a112a78bb90ec443900f0ecfb435",
+      "top_level_keys": 321,
+      "preserved_v1_v48_keys": 314,
+      "added_v49_keys": 7,
+      "max_depth": 8
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG02_buildings_catalog_v49_qa.jpg",
+      "drive_file_id": "1jKNuzRMrIGLrLdO2TQcNQBa1-OEnTBps",
+      "drive_url": "https://drive.google.com/file/d/1jKNuzRMrIGLrLdO2TQcNQBa1-OEnTBps/view?usp=drivesdk",
+      "size_bytes": 568166,
+      "sha256": "e26fde4db6b5074e7f268e48951c750b559c87241f5712f4f2673653b29a4e14",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1"
+    },
+    "baseline_catalog_v48": {
+      "filename": "buildings_catalog_v48.json",
+      "drive_file_id": "1Quakos6KThpzg7rbU6iBsWK-on4ihE6j",
+      "size_bytes": 782700,
+      "top_level_keys": 314
+    },
+    "lock_file": {
+      "filename": "REFINE_PG02_v49.lock.json",
+      "drive_file_id": "15J4zpxM2f_5qIS55lY7dSUcpA6N0cEA3"
+    }
+  },
+  "lighting_sync": {
+    "ubo_struct": "AuLacLightingV49UBO",
+    "extends": "AuLacLightingV48UBO",
+    "std140_bytes": 2976,
+    "vec4_slots": 186,
+    "uniform_count": 188,
+    "slots_v49": [
+      "S182 uCoLoaLimTimberVerandaDawnOchre (0.42 Hz, ACES 0.870, Rim 6.70x)",
+      "S183 uHoangGiangBambooWeirMistShimmer (0.56 Hz, ACES 0.875, Rim 7.54x)",
+      "S184 uLacVietBronzeDrumStarHaloSheen (0.66 Hz, ACES 0.878, Rim 7.96x)",
+      "S185 uCoLoaRoyalBeaconTowerEmberRim (0.74 Hz, ACES 0.880, Rim 8.44x)"
+    ]
+  },
+  "audit_results": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v52.py (v52.0.0 — 188 Triad Hard Gates, 184 Self-Tests)",
+    "official_audit_pack_drive_id": "1_ppLYkTqpxZgKQRfTc_gdApgOSj7Gu_L",
+    "json_hard_gates": "45/45 PASS",
+    "jpg_hard_gates": "45/45 PASS",
+    "pg02_self_gates": "24/24 PASS",
+    "combined_applicable_gates": "114/114 PASS",
+    "buildings_audited": 10,
+    "tiers_audited": 30,
+    "all_ehp_and_cost_monotonic_pass": true
+  },
+  "per_building_monotonic_verification": {
+    "bld_palace": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        2860.0,
+        5700.0,
+        10500.0
+      ],
+      "cost_l1_l2_l3": [
+        0.0,
+        405.0,
+        820.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_house": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        441.0,
+        792.0,
+        1380.0
+      ],
+      "cost_l1_l2_l3": [
+        75.0,
+        150.0,
+        265.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_rice_farm": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        360.0,
+        651.0,
+        1078.0
+      ],
+      "cost_l1_l2_l3": [
+        65.0,
+        130.0,
+        240.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_bronze_foundry": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        632.5,
+        1150.0,
+        1957.5
+      ],
+      "cost_l1_l2_l3": [
+        105.0,
+        200.0,
+        340.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_river_dock": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        660.0,
+        1224.0,
+        2080.0
+      ],
+      "cost_l1_l2_l3": [
+        110.0,
+        210.0,
+        360.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_market": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        504.0,
+        902.0,
+        1536.0
+      ],
+      "cost_l1_l2_l3": [
+        120.0,
+        225.0,
+        385.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_barracks": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        900.0,
+        1755.0,
+        3150.0
+      ],
+      "cost_l1_l2_l3": [
+        125.0,
+        245.0,
+        425.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_gatehouse": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        1687.5,
+        3642.5,
+        7380.0
+      ],
+      "cost_l1_l2_l3": [
+        85.0,
+        185.0,
+        345.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_crossbow_tower": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        624.0,
+        1296.0,
+        2557.5
+      ],
+      "cost_l1_l2_l3": [
+        85.0,
+        185.0,
+        365.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_armory_siege_workshop": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        816.0,
+        1552.5,
+        2700.0
+      ],
+      "cost_l1_l2_l3": [
+        160.0,
+        300.0,
+        495.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    }
+  }
+}

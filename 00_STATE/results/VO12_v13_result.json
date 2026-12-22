@@ -1,0 +1,89 @@
+{
+  "schema_version": "13.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "phase_13_expansion_dlc_v13",
+  "release_tier": "expansion-dlc-v13",
+  "release_candidate": "rc-steam-1.3-v13",
+  "expansion_dlc_v13_ready": true,
+  "definitive_edition_v12_ready": true,
+  "dlc_api_version": "1.3.0",
+  "target_platforms": [
+    "SteamDeck_OLED_60FPS",
+    "SteamDeck_OLED_90Hz",
+    "SteamDeck_OLED_120Hz",
+    "Desktop_4K_Ready",
+    "Ultrawide_21_9_HDR"
+  ],
+  "task_id": "VO12",
+  "refine_task_id": "REFINE_VO12_v13",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo12loop_v13_4b7e",
+  "schedule_name": "AULAC_VO12",
+  "lock_file_id": "1_X2giW84b9Op81JJ6b_DAuBCGfORSoJc",
+  "proposed_status": "ready_for_qa",
+  "submitted_at_utc": "2026-12-18T03:10:15Z",
+  "previous_result_id": "1AYsU0FtHabgwBYIx-LNHh4DYlNhZLjOz",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_rig_pose_pack_aulac.json",
+      "file_id": "1ngLKLY7ks3YMM_CYUJHecRTPbyV7A2Hp",
+      "view_url": "https://drive.google.com/file/d/1ngLKLY7ks3YMM_CYUJHecRTPbyV7A2Hp/view?usp=drivesdk",
+      "bytes": 377121,
+      "sha256": "6f68c97a8c3474c41c850c39d46eb2b3aeb9036fefff65d85efb5dad8170343b"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO12_pose_pack_v13_qa.jpg",
+      "file_id": "1aZeygkFkkXzxJJOgjra7qmZfKP2f9NiT",
+      "view_url": "https://drive.google.com/file/d/1aZeygkFkkXzxJJOgjra7qmZfKP2f9NiT/view?usp=drivesdk",
+      "bytes": 299784,
+      "sha256": "7c0ffd9b8c160819c762ccf17e5cfc8c1700dbeda4612e2bf2a23d7d073cded0",
+      "dimensions": "1600x1040",
+      "format": "JPEG_Q95"
+    }
+  ],
+  "qa_verification": {
+    "auditor": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "auditor_version": "12.0.0",
+    "auditor_file_id": "1-2OTN5yzwG013VvQhkTSASHASjmF6HEe",
+    "flags": "--tasks VO12 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --strict-v12 --require-all --no-write",
+    "exit_code": 0,
+    "passed": 1,
+    "warn": 0,
+    "fail": 0,
+    "missing": 0,
+    "visual_qa_inspected": true
+  },
+  "metrics": {
+    "total_verified_mat4": 760,
+    "procedural_verified_mat4": 400,
+    "prebaked_v5_to_v13_mat4": 360,
+    "nan_or_inf_count": 0,
+    "prebaked_determinant_min": 0.9899,
+    "prebaked_determinant_max": 1.029997,
+    "per_frame_heap_alloc_bytes": 0,
+    "deterministic_replay_seed": 20261221,
+    "zero_desync_verified": true,
+    "coop_2p_lockstep_zero_desync": true,
+    "dlc_hot_swap_skin_zero_hitch": true,
+    "steam_deck_60hz_peak_ms": 14.38,
+    "steam_deck_90hz_peak_ms": 10.02,
+    "steam_deck_120hz_peak_ms": 7.74,
+    "desktop_4k_peak_ms": 9.31,
+    "ultrawide_21_9_hdr_peak_ms": 8.85,
+    "glb_socket_standard_count": 22,
+    "glb_scene_nodes_standard_count": 26,
+    "dlc_packs": [
+      "dlc_nam_hai_naval",
+      "dlc_co_loa_chronicles",
+      "DLC_CH2_TRIEU_DA",
+      "DLC_BOSS_RUSH_LEGEND"
+    ],
+    "steam_cloud_schema": "svkq.pose_pack.v13",
+    "cloud_migration_v8_to_v13": "LOSSLESS",
+    "v13_new_states": [
+      "dlc_nam_hai_naval_boarding_v13",
+      "dlc_boss_rush_legend_stance_v13"
+    ]
+  },
+  "summary_vi": "Nâng cấp VO12 char_rig_pose_pack_aulac.json lên Pha 13 Expansion & DLC Ready v13.0.0 (rc-steam-1.3-v13): bổ sung 2 trạng thái DLC mới (dlc_nam_hai_naval_boarding_v13, dlc_boss_rush_legend_stance_v13) với 40 ma trận Mat4 mới nâng tổng lên 760 Mat4 hợp lệ (0 NaN/Inf, det [0.9899, 1.0300]), kiểm chuẩn 5 nền tảng gồm SteamDeck OLED 120Hz (7.74 ms <= 8.33 ms), đồng bộ 22 socket / 26 nodes GLB, DLC API v1.3.0 (Nam Hải, Cổ Loa, Triệu Đà, Boss Rush), Steam Cloud v13 lossless, đạt PASS 1/1 trên bộ kiểm định VO30 v12.0.0 (--strict-v12)."
+}

@@ -1,0 +1,70 @@
+{
+  "schema_version": "30.0.0",
+  "version": "30.0.0",
+  "job_id": "REFINE_PG30_v30",
+  "task_id": "REFINE_PG30_v30",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg12_8a2f",
+  "schedule": "AULAC_PG12",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-19T10:26:31Z",
+  "completed_at_utc": "2026-12-19T10:29:15Z",
+  "wave_milestone": "Priority Pool 13/13 COMPLETE in Wave v30 + 100/100 TRIAD HARD GATES MILESTONE",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "supersedes": {
+    "previous_job_id": "REFINE_PG30_v29",
+    "previous_script": "qa_buildings_env_audit_pack_v29.py",
+    "previous_script_drive_id": "16un2I-J-vDQ3hONAIbTfqY7-lZsqAZvU",
+    "previous_report_drive_id": "1qU-Ba8O3NC67-gWYnzHcBFdSwynLlBSj"
+  },
+  "deliverables": {
+    "audit_pack_script": {
+      "filename": "qa_buildings_env_audit_pack_v30.py",
+      "drive_file_id": "15hSfXMfhWqXIMKHYve_23hGPnIpmcahp",
+      "view_url": "https://drive.google.com/file/d/15hSfXMfhWqXIMKHYve_23hGPnIpmcahp/view?usp=drivesdk",
+      "size_bytes": 171695,
+      "lines": 3608,
+      "sha256": "2bce8a81258f6b377dee7d9ccf269fb4b19b9997913ead5773e5164bd690ac0d",
+      "version": "30.0.0",
+      "resolver_range": "v140 -> v1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v30_qa.jpg",
+      "drive_file_id": "1hSXQKRs7N04sUeFqtgqanUoGyMkMFtT-",
+      "view_url": "https://drive.google.com/file/d/1hSXQKRs7N04sUeFqtgqanUoGyMkMFtT-/view?usp=drivesdk",
+      "size_bytes": 858615,
+      "sha256": "b317557f2661d717ea8945d7d709d575de86c323406a239f3b6a5690a8f6d8fe",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "chroma_444": true,
+      "laplacian_sharpness": 9488.19,
+      "edge_density": 0.2639,
+      "bytes_per_pixel": 3.5776,
+      "visual_inspection": "PASS (zero overlap/clipping across all 4 panels)"
+    }
+  },
+  "audit_results": {
+    "triad_hard_gates": "100/100 PASS (+4 vs v29: 54 GLB + 23 JSON + 23 JPG)",
+    "self_test_suite": "96/96 PASS (T01..T96 deterministic PASS/FAIL mutation fixtures)",
+    "new_v30_hard_gates": [
+      "G53_GLB_ACCESSOR_BYTEOFFSET_AND_STRIDE_BOUNDS_GUARD",
+      "G54_GLB_MATERIAL_PBR_FACTORS_AND_INDEX_BOUNDS_GUARD",
+      "J23_JSON_NO_SURROGATE_CODEPOINTS_AND_STRICT_NESTING_GUARD",
+      "I23_JPEG_SOF_DIMENSIONS_MATCH_DECODED_IMAGE_GUARD"
+    ],
+    "new_v30_self_tests": [
+      "T93_GLB_G53_OOB_ACCESSOR_BYTEOFFSET",
+      "T94_GLB_G54_INVALID_PBR_ROUGHNESS_FACTOR",
+      "T95_JSON_J23_EXCESSIVE_NESTING_DEPTH",
+      "T96_JPG_I23_SPOOFED_SOF_DIMENSIONS"
+    ],
+    "live_triad_benchmark": {
+      "glb": "env_wooden_boats_civil_v30.glb (1S3YEP3-DOrYb91fjYbu7hoathBPmTZc_) — 54/54 PASS (2,847 tris, 1 DC, 561.11 KB, normal_map_max_dev=1.5e-05, BIN bloat=0 B)",
+      "json": "env_sky_lighting_presets_v30.json v30 (17szUNuE3FYrVMeLkqdFmN_UlkhpA9vo7) — 23/23 PASS (269,591 B, 171 keys, depth=6, AuLacLightingV30UBO 1,760 B / 110 vec4 / Slots 106-109)",
+      "jpg": "PG30_audit_v30_qa.jpg (1hSXQKRs7N04sUeFqtgqanUoGyMkMFtT-) — 23/23 PASS (838.49 KB, 1600x1200 Q95 4:4:4)"
+    }
+  },
+  "lock_file_id": "12X0L7g9Grwl6kY_8L_HUE2vtaPGbsPXp"
+}

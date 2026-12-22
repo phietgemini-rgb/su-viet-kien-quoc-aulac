@@ -1,0 +1,5043 @@
+{
+  "schema_version": "22.0.0",
+  "backward_compatible_with": [
+    "1.0.0",
+    "2.0.0",
+    "3.0.0",
+    "4.0.0",
+    "5.0.0",
+    "6.0.0",
+    "7.0.0",
+    "8.0.0",
+    "9.0.0",
+    "10.0.0",
+    "11.0.0",
+    "12.0.0",
+    "13.0.0",
+    "14.0.0",
+    "16.0.0"
+  ],
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG01_v22",
+  "asset_id": "PG01",
+  "lane": "DATA_SPEC",
+  "owner": "phiet.gemini@gmail.com",
+  "worker_id": "pg05_f82b",
+  "generated_at_utc": "2026-12-18T12:03:00Z",
+  "supersedes_v7_file_id": "1Yb9tPg0rB48u14-IKWe-UKOMZnjdAYSJ",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "historical_lore": {
+    "era": "Âu Lạc (257 TCN – 208 TCN / 179 TCN)",
+    "capital": "Cổ Loa (Phong Khê / Đông Anh, Hà Nội ngày nay)",
+    "primary_sources": [
+      "Đại Việt Sử Ký Toàn Thư (Ngô Sĩ Liên, Ngoại Kỷ Quyển I — Kỷ Nhà Thục)",
+      "Việt Sử Lược (Khuyết danh thời Trần, Quyển Thượng)",
+      "Lĩnh Nam Chích Quái (Trần Thế Pháp — Truyện Rùa Vàng)",
+      "Báo cáo Khảo cổ học Cổ Loa (Viện Khảo cổ học Việt Nam — 3 vòng thành xoắn ốc, kho mũi tên đồng Cầu Vực)"
+    ],
+    "co_loa_three_rings": [
+      {
+        "ring": "Thành Ngoại",
+        "perimeter_km": 8.0,
+        "height_m": "4-5m",
+        "gameplay_role": "Vòng phòng thủ kinh tế ngoài cùng, ruộng lúa, bãi chông tre & lũy tre phòng thủ (PG21 v6)"
+      },
+      {
+        "ring": "Thành Trung",
+        "perimeter_km": 6.5,
+        "height_m": "6-10m",
+        "gameplay_role": "Vòng hào nước Hoàng Giang & tường đắp đất cao, chòi nỏ liên châu + Xưởng Chế Tác Nỏ Thần (PG20 v6)"
+      },
+      {
+        "ring": "Thành Nội",
+        "perimeter_km": 1.65,
+        "height_m": "5-8m",
+        "gameplay_role": "Điện Ngự Triều, Đài Trống Đồng Đông Sơn, điểm cố thủ cuối cùng Đợt 5–6"
+      }
+    ],
+    "historical_characters": [
+      {
+        "id": "an_duong_vuong",
+        "name": "An Dương Vương (Thục Phán)",
+        "title": "Quốc Vương Âu Lạc",
+        "archetype": "Vị vua thống nhất Âu Việt & Lạc Việt, chỉ huy phòng thủ Cổ Loa"
+      },
+      {
+        "id": "cao_lo",
+        "name": "Cao Lỗ (Đô Lỗ)",
+        "title": "Tổng Công Trình Sư & Đại Tướng",
+        "archetype": "Người chế tạo Nỏ Liên Châu (Linh Quang Kim Trảo Thần Nỏ) và cố vấn đắp thành"
+      },
+      {
+        "id": "my_chau",
+        "name": "Công Chúa Mỵ Châu",
+        "title": "Nhân vật cốt truyện Chương I–II",
+        "archetype": "Gắn với bi kịch mất nước ở đoạn kết chuyển tiếp Chương II"
+      },
+      {
+        "id": "kim_quy",
+        "name": "Thần Kim Quy (Thanh Giang Sứ)",
+        "title": "Biểu tượng linh thiêng Đông Sơn",
+        "archetype": "Nguồn cảm hứng thần thoại cho cơ chế Nỏ Thần L3 ở Đợt 5"
+      }
+    ]
+  },
+  "thronefall_gameplay_loop": {
+    "day_phase": "Xây dựng & nâng cấp công trình kinh tế/phòng thủ, phân bổ tài nguyên Lúa/Đồng/Gỗ, bố trí quân tại 3 vòng thành Cổ Loa",
+    "night_phase": "Chống đỡ đợt công kích theo làn đường bộ & hào nước Hoàng Giang; điều khiển trực tiếp An Dương Vương & Cao Lỗ",
+    "dawn_phase": "Tự động sửa chữa công trình chưa sụp đổ, thu thuế ngày mới, mở khóa mốc công nghệ mới (L3 Nỏ Thần tại Đợt 5)",
+    "high_ground_rampart_bonus": {
+      "damage_pct": 20,
+      "range_pct": 25
+    },
+    "no_than_l3_unlock_wave": 5
+  },
+  "economy_balance": {
+    "resources": [
+      "rice",
+      "bronze",
+      "wood"
+    ],
+    "starting_resources": {
+      "rice": 180,
+      "bronze": 80,
+      "wood": 140
+    },
+    "wave_pacing_and_survival_margins": [
+      {
+        "wave": 1,
+        "name_vi": "Đợt 1: Trinh Sát Tiền Trạm",
+        "econ_index": 1.0,
+        "aulac_power": 1.15,
+        "qin_threat": 0.95,
+        "survival_margin": 1.21,
+        "cum_gross_resources": {
+          "rice": 279,
+          "bronze": 102,
+          "wood": 209
+        },
+        "time_of_day": "dawn_mist"
+      },
+      {
+        "wave": 2,
+        "name_vi": "Đợt 2: Vây Ép Vòng Thành Ngoại",
+        "econ_index": 1.48,
+        "aulac_power": 1.55,
+        "qin_threat": 1.38,
+        "survival_margin": 1.12,
+        "cum_gross_resources": {
+          "rice": 518,
+          "bronze": 196,
+          "wood": 375
+        },
+        "time_of_day": "midday_sun"
+      },
+      {
+        "wave": 3,
+        "name_vi": "Đợt 3: Kỵ Binh & Hỏa Công Sông Hoàng",
+        "econ_index": 2.05,
+        "aulac_power": 2.18,
+        "qin_threat": 1.92,
+        "survival_margin": 1.14,
+        "cum_gross_resources": {
+          "rice": 917,
+          "bronze": 361,
+          "wood": 644
+        },
+        "time_of_day": "golden_dusk"
+      },
+      {
+        "wave": 4,
+        "name_vi": "Đợt 4: Xung Xa & Vân Thê Công Thành Trung",
+        "econ_index": 2.75,
+        "aulac_power": 2.86,
+        "qin_threat": 2.65,
+        "survival_margin": 1.08,
+        "cum_gross_resources": {
+          "rice": 1486,
+          "bronze": 609,
+          "wood": 1020
+        },
+        "time_of_day": "torchlit_night"
+      },
+      {
+        "wave": 5,
+        "name_vi": "Đợt 5: Khai Mở Nỏ Thần Liên Châu L3",
+        "econ_index": 3.55,
+        "aulac_power": 3.72,
+        "qin_threat": 3.45,
+        "survival_margin": 1.08,
+        "cum_gross_resources": {
+          "rice": 2359,
+          "bronze": 1039,
+          "wood": 1598
+        },
+        "time_of_day": "storm_night"
+      },
+      {
+        "wave": 6,
+        "name_vi": "Đợt 6: Tổng Công Kích Thành Nội (Boss Viễn Chinh)",
+        "econ_index": 4.4,
+        "aulac_power": 4.85,
+        "qin_threat": 4.5,
+        "survival_margin": 1.08,
+        "cum_gross_resources": {
+          "rice": 3527,
+          "bronze": 1659,
+          "wood": 2338
+        },
+        "time_of_day": "crimson_dawn"
+      }
+    ],
+    "survival_margins_per_wave": [
+      1.21,
+      1.12,
+      1.14,
+      1.08,
+      1.08,
+      1.08
+    ],
+    "target_survival_margin_band": [
+      1.05,
+      1.25
+    ]
+  },
+  "entities": {
+    "heroes": [
+      {
+        "id": "char_hero_an_duong_vuong",
+        "name_vi": "An Dương Vương (Thục Phán)",
+        "role": "Ranged Sovereign Commander / Divine Crossbow Bearer",
+        "asset_ref": "PG06",
+        "tiers": {
+          "L1": {
+            "hp": 720,
+            "armor": 8,
+            "damage": 28,
+            "attack_speed": 0.74,
+            "dps": 20.7,
+            "armor_pen_pct": 25,
+            "range_m": 22.0,
+            "bolts_per_volley": 1,
+            "move_speed": 4.4,
+            "upgrade_cost": {
+              "rice": 0,
+              "bronze": 0,
+              "wood": 0
+            }
+          },
+          "L2": {
+            "hp": 1080,
+            "armor": 13,
+            "damage": 38,
+            "attack_speed": 0.715,
+            "dps": 81.6,
+            "armor_pen_pct": 40,
+            "range_m": 28.0,
+            "bolts_per_volley": 3,
+            "move_speed": 4.7,
+            "upgrade_cost": {
+              "rice": 180,
+              "bronze": 120,
+              "wood": 90
+            }
+          },
+          "L3": {
+            "hp": 1560,
+            "armor": 19,
+            "damage": 51,
+            "attack_speed": 0.82,
+            "dps": 209.1,
+            "armor_pen_pct": 60,
+            "range_m": 36.0,
+            "bolts_per_volley": 5,
+            "move_speed": 5.0,
+            "upgrade_cost": {
+              "rice": 320,
+              "bronze": 240,
+              "wood": 160
+            }
+          }
+        },
+        "signature_skill": "Nỏ Thần Liên Châu (L1: 1 mũi, L2: 3 mũi, L3: 5 mũi xuyên giáp 60%, mở khóa L3 ở Đợt 5)"
+      },
+      {
+        "id": "char_hero_cao_lo",
+        "name_vi": "Tướng Quân Cao Lỗ",
+        "role": "Master Siege Engineer & Fortification Aura Commander",
+        "asset_ref": "PG07",
+        "tiers": {
+          "L1": {
+            "hp": 680,
+            "armor": 10,
+            "damage": 24,
+            "attack_speed": 0.85,
+            "dps": 20.4,
+            "armor_pen_pct": 20,
+            "range_m": 16.0,
+            "aura_repair_rate": 12,
+            "move_speed": 4.2,
+            "upgrade_cost": {
+              "rice": 0,
+              "bronze": 0,
+              "wood": 0
+            }
+          },
+          "L2": {
+            "hp": 1020,
+            "armor": 15,
+            "damage": 35,
+            "attack_speed": 0.92,
+            "dps": 32.2,
+            "armor_pen_pct": 30,
+            "range_m": 19.0,
+            "aura_repair_rate": 22,
+            "move_speed": 4.5,
+            "upgrade_cost": {
+              "rice": 160,
+              "bronze": 110,
+              "wood": 100
+            }
+          },
+          "L3": {
+            "hp": 1480,
+            "armor": 22,
+            "damage": 48,
+            "attack_speed": 1.0,
+            "dps": 48.0,
+            "armor_pen_pct": 42,
+            "range_m": 22.0,
+            "aura_repair_rate": 36,
+            "move_speed": 4.8,
+            "upgrade_cost": {
+              "rice": 290,
+              "bronze": 210,
+              "wood": 180
+            }
+          }
+        },
+        "signature_skill": "Bách Luyện Đồng Cổ (Tăng tốc sửa thành và tốc bắn chòi nỏ trong bán kính 18m)"
+      }
+    ],
+    "aulac_units": [
+      {
+        "id": "unit_aulac_spearman",
+        "name_vi": "Giáo Binh Lạc Việt",
+        "role": "Anti-Cavalry Frontline Phalanx",
+        "asset_ref": "PG08",
+        "tiers": {
+          "L1": {
+            "hp": 135,
+            "armor": 4,
+            "damage": 13,
+            "attack_speed": 0.9,
+            "dps": 11.7,
+            "range_m": 2.4,
+            "cost": {
+              "rice": 35,
+              "bronze": 10,
+              "wood": 15
+            }
+          },
+          "L2": {
+            "hp": 205,
+            "armor": 7,
+            "damage": 19,
+            "attack_speed": 0.96,
+            "dps": 18.2,
+            "range_m": 2.6,
+            "cost": {
+              "rice": 55,
+              "bronze": 22,
+              "wood": 25
+            }
+          },
+          "L3": {
+            "hp": 300,
+            "armor": 11,
+            "damage": 27,
+            "attack_speed": 1.04,
+            "dps": 28.1,
+            "range_m": 2.8,
+            "cost": {
+              "rice": 85,
+              "bronze": 40,
+              "wood": 38
+            }
+          }
+        }
+      },
+      {
+        "id": "unit_aulac_crossbowman",
+        "name_vi": "Nỏ Thủ Cổ Loa",
+        "role": "Armor-Piercing Ranged Core",
+        "asset_ref": "PG09",
+        "tiers": {
+          "L1": {
+            "hp": 95,
+            "armor": 2,
+            "damage": 16,
+            "attack_speed": 0.72,
+            "dps": 11.5,
+            "armor_pen_pct": 18,
+            "range_m": 18.0,
+            "cost": {
+              "rice": 40,
+              "bronze": 18,
+              "wood": 20
+            }
+          },
+          "L2": {
+            "hp": 140,
+            "armor": 4,
+            "damage": 24,
+            "attack_speed": 0.78,
+            "dps": 18.7,
+            "armor_pen_pct": 28,
+            "range_m": 21.0,
+            "cost": {
+              "rice": 65,
+              "bronze": 34,
+              "wood": 32
+            }
+          },
+          "L3": {
+            "hp": 200,
+            "armor": 7,
+            "damage": 35,
+            "attack_speed": 0.85,
+            "dps": 29.8,
+            "armor_pen_pct": 40,
+            "range_m": 24.5,
+            "cost": {
+              "rice": 95,
+              "bronze": 55,
+              "wood": 48
+            }
+          }
+        }
+      },
+      {
+        "id": "unit_aulac_axeman",
+        "name_vi": "Rìu Chiến Đông Sơn",
+        "role": "Heavy Melee Shieldbreaker",
+        "asset_ref": "PG10",
+        "tiers": {
+          "L1": {
+            "hp": 160,
+            "armor": 5,
+            "damage": 18,
+            "attack_speed": 0.82,
+            "dps": 14.8,
+            "range_m": 1.8,
+            "cost": {
+              "rice": 45,
+              "bronze": 18,
+              "wood": 15
+            }
+          },
+          "L2": {
+            "hp": 240,
+            "armor": 9,
+            "damage": 27,
+            "attack_speed": 0.88,
+            "dps": 23.8,
+            "range_m": 1.9,
+            "cost": {
+              "rice": 70,
+              "bronze": 32,
+              "wood": 24
+            }
+          },
+          "L3": {
+            "hp": 350,
+            "armor": 14,
+            "damage": 39,
+            "attack_speed": 0.94,
+            "dps": 36.7,
+            "range_m": 2.0,
+            "cost": {
+              "rice": 105,
+              "bronze": 54,
+              "wood": 36
+            }
+          }
+        }
+      },
+      {
+        "id": "unit_aulac_war_elephant",
+        "name_vi": "Tượng Binh Âu Lạc",
+        "role": "Heavy Linebreaker & Siege Crusher",
+        "asset_ref": "PG11",
+        "tiers": {
+          "L1": {
+            "hp": 620,
+            "armor": 12,
+            "damage": 42,
+            "attack_speed": 0.58,
+            "dps": 24.4,
+            "range_m": 2.8,
+            "cost": {
+              "rice": 140,
+              "bronze": 65,
+              "wood": 45
+            }
+          },
+          "L2": {
+            "hp": 940,
+            "armor": 17,
+            "damage": 62,
+            "attack_speed": 0.62,
+            "dps": 38.4,
+            "range_m": 3.0,
+            "cost": {
+              "rice": 210,
+              "bronze": 105,
+              "wood": 70
+            }
+          },
+          "L3": {
+            "hp": 1380,
+            "armor": 24,
+            "damage": 88,
+            "attack_speed": 0.67,
+            "dps": 59.0,
+            "range_m": 3.2,
+            "cost": {
+              "rice": 310,
+              "bronze": 165,
+              "wood": 105
+            }
+          }
+        }
+      },
+      {
+        "id": "unit_aulac_warboat",
+        "name_vi": "Chiến Thuyền Mông Đồng",
+        "role": "Moat & River Patrol Gunboat",
+        "asset_ref": "PG12",
+        "tiers": {
+          "L1": {
+            "hp": 340,
+            "armor": 8,
+            "damage": 24,
+            "attack_speed": 0.7,
+            "dps": 16.8,
+            "range_m": 16.0,
+            "cost": {
+              "rice": 65,
+              "bronze": 40,
+              "wood": 80
+            }
+          },
+          "L2": {
+            "hp": 520,
+            "armor": 12,
+            "damage": 36,
+            "attack_speed": 0.76,
+            "dps": 27.4,
+            "range_m": 19.0,
+            "cost": {
+              "rice": 95,
+              "bronze": 65,
+              "wood": 120
+            }
+          },
+          "L3": {
+            "hp": 760,
+            "armor": 17,
+            "damage": 52,
+            "attack_speed": 0.82,
+            "dps": 42.6,
+            "range_m": 22.0,
+            "cost": {
+              "rice": 140,
+              "bronze": 100,
+              "wood": 175
+            }
+          }
+        }
+      },
+      {
+        "id": "unit_aulac_villager_builder",
+        "name_vi": "Dân Công Đắp Thành",
+        "role": "Economic Harvester & Field Repair",
+        "asset_ref": "PG08",
+        "tiers": {
+          "L1": {
+            "hp": 75,
+            "armor": 1,
+            "damage": 5,
+            "attack_speed": 0.8,
+            "dps": 4.0,
+            "repair_per_sec": 10,
+            "cost": {
+              "rice": 25,
+              "bronze": 0,
+              "wood": 10
+            }
+          },
+          "L2": {
+            "hp": 110,
+            "armor": 3,
+            "damage": 8,
+            "attack_speed": 0.88,
+            "dps": 7.0,
+            "repair_per_sec": 18,
+            "cost": {
+              "rice": 40,
+              "bronze": 10,
+              "wood": 18
+            }
+          },
+          "L3": {
+            "hp": 155,
+            "armor": 5,
+            "damage": 12,
+            "attack_speed": 0.95,
+            "dps": 11.4,
+            "repair_per_sec": 28,
+            "cost": {
+              "rice": 60,
+              "bronze": 22,
+              "wood": 28
+            }
+          }
+        }
+      },
+      {
+        "id": "unit_aulac_cavalry_scout",
+        "name_vi": "Kỵ Binh Trinh Sát",
+        "role": "Fast Flanker & Siege Sapper Hunter",
+        "asset_ref": "PG10",
+        "tiers": {
+          "L1": {
+            "hp": 150,
+            "armor": 4,
+            "damage": 15,
+            "attack_speed": 0.95,
+            "dps": 14.3,
+            "move_speed": 6.4,
+            "cost": {
+              "rice": 55,
+              "bronze": 20,
+              "wood": 15
+            }
+          },
+          "L2": {
+            "hp": 225,
+            "armor": 7,
+            "damage": 23,
+            "attack_speed": 1.02,
+            "dps": 23.5,
+            "move_speed": 6.8,
+            "cost": {
+              "rice": 85,
+              "bronze": 36,
+              "wood": 24
+            }
+          },
+          "L3": {
+            "hp": 325,
+            "armor": 11,
+            "damage": 33,
+            "attack_speed": 1.1,
+            "dps": 36.3,
+            "move_speed": 7.2,
+            "cost": {
+              "rice": 125,
+              "bronze": 58,
+              "wood": 36
+            }
+          }
+        }
+      },
+      {
+        "id": "unit_aulac_drummer_buff",
+        "name_vi": "Cổ Thủ Trống Đồng",
+        "role": "Mobile Morale & Fire-Rate Support",
+        "asset_ref": "PG19",
+        "tiers": {
+          "L1": {
+            "hp": 110,
+            "armor": 3,
+            "damage": 6,
+            "attack_speed": 0.8,
+            "dps": 4.8,
+            "aura_fire_rate_pct": 10,
+            "cost": {
+              "rice": 50,
+              "bronze": 35,
+              "wood": 20
+            }
+          },
+          "L2": {
+            "hp": 165,
+            "armor": 6,
+            "damage": 10,
+            "attack_speed": 0.85,
+            "dps": 8.5,
+            "aura_fire_rate_pct": 16,
+            "cost": {
+              "rice": 78,
+              "bronze": 58,
+              "wood": 32
+            }
+          },
+          "L3": {
+            "hp": 235,
+            "armor": 10,
+            "damage": 15,
+            "attack_speed": 0.9,
+            "dps": 13.5,
+            "aura_fire_rate_pct": 24,
+            "cost": {
+              "rice": 115,
+              "bronze": 90,
+              "wood": 48
+            }
+          }
+        }
+      },
+      {
+        "id": "unit_aulac_bannerman",
+        "name_vi": "Kỳ Binh Lạc Hồng",
+        "role": "Armor & Resolve Standard Bearer",
+        "asset_ref": "PG08",
+        "tiers": {
+          "L1": {
+            "hp": 145,
+            "armor": 5,
+            "damage": 10,
+            "attack_speed": 0.85,
+            "dps": 8.5,
+            "aura_armor_bonus": 3,
+            "cost": {
+              "rice": 50,
+              "bronze": 30,
+              "wood": 25
+            }
+          },
+          "L2": {
+            "hp": 215,
+            "armor": 8,
+            "damage": 15,
+            "attack_speed": 0.9,
+            "dps": 13.5,
+            "aura_armor_bonus": 5,
+            "cost": {
+              "rice": 75,
+              "bronze": 50,
+              "wood": 38
+            }
+          },
+          "L3": {
+            "hp": 310,
+            "armor": 12,
+            "damage": 22,
+            "attack_speed": 0.96,
+            "dps": 21.1,
+            "aura_armor_bonus": 8,
+            "cost": {
+              "rice": 110,
+              "bronze": 80,
+              "wood": 55
+            }
+          }
+        }
+      }
+    ],
+    "enemy_units": [
+      {
+        "id": "enemy_qin_infantry",
+        "name_vi": "Bộ Binh Tần",
+        "role": "Standard Assault Infantry",
+        "asset_ref": "PG13",
+        "tiers": {
+          "L1": {
+            "hp": 120,
+            "armor": 4,
+            "damage": 12,
+            "attack_speed": 0.88,
+            "dps": 10.6,
+            "bounty_rice": 10
+          },
+          "L2": {
+            "hp": 185,
+            "armor": 7,
+            "damage": 18,
+            "attack_speed": 0.94,
+            "dps": 16.9,
+            "bounty_rice": 16
+          },
+          "L3": {
+            "hp": 275,
+            "armor": 11,
+            "damage": 26,
+            "attack_speed": 1.0,
+            "dps": 26.0,
+            "bounty_rice": 24
+          }
+        }
+      },
+      {
+        "id": "enemy_qin_shieldbearer",
+        "name_vi": "Thuẫn Binh Trọng Giáp Tần",
+        "role": "High-Armor Frontline Wall",
+        "asset_ref": "PG13",
+        "tiers": {
+          "L1": {
+            "hp": 210,
+            "armor": 10,
+            "damage": 11,
+            "attack_speed": 0.78,
+            "dps": 8.6,
+            "bounty_rice": 16
+          },
+          "L2": {
+            "hp": 320,
+            "armor": 16,
+            "damage": 16,
+            "attack_speed": 0.82,
+            "dps": 13.1,
+            "bounty_rice": 25
+          },
+          "L3": {
+            "hp": 470,
+            "armor": 23,
+            "damage": 23,
+            "attack_speed": 0.88,
+            "dps": 20.2,
+            "bounty_rice": 36
+          }
+        }
+      },
+      {
+        "id": "enemy_qin_archer",
+        "name_vi": "Cung Thủ Tần",
+        "role": "Ranged Skirmisher",
+        "asset_ref": "PG13",
+        "tiers": {
+          "L1": {
+            "hp": 85,
+            "armor": 2,
+            "damage": 13,
+            "attack_speed": 0.82,
+            "dps": 10.7,
+            "range_m": 16.5,
+            "bounty_rice": 12
+          },
+          "L2": {
+            "hp": 130,
+            "armor": 4,
+            "damage": 20,
+            "attack_speed": 0.88,
+            "dps": 17.6,
+            "range_m": 18.5,
+            "bounty_rice": 19
+          },
+          "L3": {
+            "hp": 190,
+            "armor": 7,
+            "damage": 29,
+            "attack_speed": 0.94,
+            "dps": 27.3,
+            "range_m": 20.5,
+            "bounty_rice": 28
+          }
+        }
+      },
+      {
+        "id": "enemy_qin_cavalry",
+        "name_vi": "Thiết Kỵ Tần",
+        "role": "Fast Shock Raider",
+        "asset_ref": "PG14",
+        "tiers": {
+          "L1": {
+            "hp": 185,
+            "armor": 6,
+            "damage": 18,
+            "attack_speed": 0.9,
+            "dps": 16.2,
+            "move_speed": 6.2,
+            "bounty_rice": 20
+          },
+          "L2": {
+            "hp": 280,
+            "armor": 10,
+            "damage": 27,
+            "attack_speed": 0.96,
+            "dps": 25.9,
+            "move_speed": 6.5,
+            "bounty_rice": 32
+          },
+          "L3": {
+            "hp": 410,
+            "armor": 15,
+            "damage": 39,
+            "attack_speed": 1.02,
+            "dps": 39.8,
+            "move_speed": 6.9,
+            "bounty_rice": 46
+          }
+        }
+      },
+      {
+        "id": "enemy_qin_sapper_torch",
+        "name_vi": "Hỏa Công Phá Thành",
+        "role": "Anti-Structure Pyromancer",
+        "asset_ref": "PG14",
+        "tiers": {
+          "L1": {
+            "hp": 105,
+            "armor": 2,
+            "damage": 26,
+            "attack_speed": 0.76,
+            "dps": 19.8,
+            "structure_mult": 1.6,
+            "bounty_rice": 18
+          },
+          "L2": {
+            "hp": 160,
+            "armor": 4,
+            "damage": 39,
+            "attack_speed": 0.82,
+            "dps": 32.0,
+            "structure_mult": 1.8,
+            "bounty_rice": 28
+          },
+          "L3": {
+            "hp": 235,
+            "armor": 7,
+            "damage": 56,
+            "attack_speed": 0.88,
+            "dps": 49.3,
+            "structure_mult": 2.0,
+            "bounty_rice": 42
+          }
+        }
+      },
+      {
+        "id": "enemy_qin_ram",
+        "name_vi": "Xung Xa Công Thành",
+        "role": "Heavy Gate Battering Ram",
+        "asset_ref": "PG14",
+        "tiers": {
+          "L1": {
+            "hp": 540,
+            "armor": 14,
+            "damage": 48,
+            "attack_speed": 0.45,
+            "dps": 21.6,
+            "structure_mult": 2.2,
+            "bounty_bronze": 30
+          },
+          "L2": {
+            "hp": 840,
+            "armor": 20,
+            "damage": 74,
+            "attack_speed": 0.48,
+            "dps": 35.5,
+            "structure_mult": 2.4,
+            "bounty_bronze": 48
+          },
+          "L3": {
+            "hp": 1240,
+            "armor": 28,
+            "damage": 108,
+            "attack_speed": 0.52,
+            "dps": 56.2,
+            "structure_mult": 2.6,
+            "bounty_bronze": 72
+          }
+        }
+      },
+      {
+        "id": "enemy_qin_siege_tower",
+        "name_vi": "Vân Thê Công Thành",
+        "role": "Rampart Breacher & Archer Platform",
+        "asset_ref": "PG14",
+        "tiers": {
+          "L1": {
+            "hp": 620,
+            "armor": 12,
+            "damage": 32,
+            "attack_speed": 0.65,
+            "dps": 20.8,
+            "bounty_bronze": 36
+          },
+          "L2": {
+            "hp": 960,
+            "armor": 18,
+            "damage": 48,
+            "attack_speed": 0.7,
+            "dps": 33.6,
+            "bounty_bronze": 56
+          },
+          "L3": {
+            "hp": 1420,
+            "armor": 25,
+            "damage": 70,
+            "attack_speed": 0.75,
+            "dps": 52.5,
+            "bounty_bronze": 84
+          }
+        }
+      },
+      {
+        "id": "enemy_qin_assault_boat",
+        "name_vi": "Lâu Thuyền Đột Kích",
+        "role": "Moat & River Landing Craft",
+        "asset_ref": "PG14",
+        "tiers": {
+          "L1": {
+            "hp": 380,
+            "armor": 9,
+            "damage": 24,
+            "attack_speed": 0.68,
+            "dps": 16.3,
+            "bounty_wood": 32
+          },
+          "L2": {
+            "hp": 580,
+            "armor": 14,
+            "damage": 36,
+            "attack_speed": 0.73,
+            "dps": 26.3,
+            "bounty_wood": 50
+          },
+          "L3": {
+            "hp": 860,
+            "armor": 20,
+            "damage": 52,
+            "attack_speed": 0.78,
+            "dps": 40.6,
+            "bounty_wood": 74
+          }
+        }
+      },
+      {
+        "id": "enemy_qin_general_boss",
+        "name_vi": "Chủ Tướng Viễn Chinh (Boss Đợt 6)",
+        "role": "Heavy Armored Campaign Boss",
+        "asset_ref": "PG14",
+        "tiers": {
+          "L1": {
+            "hp": 1450,
+            "armor": 18,
+            "damage": 44,
+            "attack_speed": 0.72,
+            "dps": 31.7,
+            "bounty_bronze": 90
+          },
+          "L2": {
+            "hp": 2250,
+            "armor": 25,
+            "damage": 66,
+            "attack_speed": 0.78,
+            "dps": 51.5,
+            "bounty_bronze": 140
+          },
+          "L3": {
+            "hp": 3400,
+            "armor": 34,
+            "damage": 95,
+            "attack_speed": 0.85,
+            "dps": 80.8,
+            "bounty_bronze": 220
+          }
+        }
+      }
+    ],
+    "defensive_fortifications": [
+      {
+        "id": "bld_crossbow_tower",
+        "name_vi": "Chòi Nỏ Liên Châu",
+        "role": "Primary Rampart Defense Tower",
+        "asset_ref": "PG16",
+        "tiers": {
+          "L1": {
+            "hp": 520,
+            "armor": 10,
+            "damage": 22,
+            "attack_speed": 0.85,
+            "dps": 18.7,
+            "armor_pen_pct": 20,
+            "range_m": 22.0,
+            "cost": {
+              "rice": 40,
+              "bronze": 35,
+              "wood": 75
+            }
+          },
+          "L2": {
+            "hp": 840,
+            "armor": 16,
+            "damage": 34,
+            "attack_speed": 0.94,
+            "dps": 32.0,
+            "armor_pen_pct": 30,
+            "range_m": 26.0,
+            "cost": {
+              "rice": 70,
+              "bronze": 65,
+              "wood": 120
+            }
+          },
+          "L3": {
+            "hp": 1320,
+            "armor": 23,
+            "damage": 50,
+            "attack_speed": 1.05,
+            "dps": 52.5,
+            "armor_pen_pct": 42,
+            "range_m": 31.0,
+            "cost": {
+              "rice": 115,
+              "bronze": 110,
+              "wood": 185
+            }
+          }
+        }
+      },
+      {
+        "id": "bld_wall_straight_corner",
+        "name_vi": "Tường Thành Đắp Đất Cổ Loa",
+        "role": "Spiral Rammed-Earth Barrier",
+        "asset_ref": "PG17",
+        "tiers": {
+          "L1": {
+            "hp": 720,
+            "armor": 14,
+            "damage": 0,
+            "dps": 0.0,
+            "high_ground_range_bonus_pct": 25,
+            "cost": {
+              "rice": 15,
+              "bronze": 10,
+              "wood": 45
+            }
+          },
+          "L2": {
+            "hp": 1180,
+            "armor": 22,
+            "damage": 0,
+            "dps": 0.0,
+            "high_ground_range_bonus_pct": 25,
+            "cost": {
+              "rice": 30,
+              "bronze": 25,
+              "wood": 80
+            }
+          },
+          "L3": {
+            "hp": 1850,
+            "armor": 32,
+            "damage": 0,
+            "dps": 0.0,
+            "high_ground_range_bonus_pct": 25,
+            "cost": {
+              "rice": 50,
+              "bronze": 48,
+              "wood": 130
+            }
+          }
+        }
+      },
+      {
+        "id": "bld_gatehouse",
+        "name_vi": "Cổng Thành Cổ Loa",
+        "role": "Fortified Chokepoint & Boiling Oil Defense",
+        "asset_ref": "PG17",
+        "tiers": {
+          "L1": {
+            "hp": 960,
+            "armor": 16,
+            "damage": 14,
+            "attack_speed": 0.7,
+            "dps": 9.8,
+            "cost": {
+              "rice": 35,
+              "bronze": 30,
+              "wood": 85
+            }
+          },
+          "L2": {
+            "hp": 1540,
+            "armor": 24,
+            "damage": 24,
+            "attack_speed": 0.78,
+            "dps": 18.7,
+            "cost": {
+              "rice": 65,
+              "bronze": 58,
+              "wood": 140
+            }
+          },
+          "L3": {
+            "hp": 2380,
+            "armor": 34,
+            "damage": 38,
+            "attack_speed": 0.86,
+            "dps": 32.7,
+            "cost": {
+              "rice": 105,
+              "bronze": 98,
+              "wood": 210
+            }
+          }
+        }
+      },
+      {
+        "id": "bld_barracks",
+        "name_vi": "Doanh Trại Lạc Việt",
+        "role": "Infantry & Crossbow Recruitment Hub",
+        "asset_ref": "PG18",
+        "tiers": {
+          "L1": {
+            "hp": 640,
+            "armor": 10,
+            "garrison_cap": 6,
+            "train_speed_mult": 1.0,
+            "cost": {
+              "rice": 50,
+              "bronze": 30,
+              "wood": 80
+            }
+          },
+          "L2": {
+            "hp": 1020,
+            "armor": 15,
+            "garrison_cap": 10,
+            "train_speed_mult": 1.25,
+            "cost": {
+              "rice": 85,
+              "bronze": 58,
+              "wood": 130
+            }
+          },
+          "L3": {
+            "hp": 1560,
+            "armor": 22,
+            "garrison_cap": 15,
+            "train_speed_mult": 1.55,
+            "cost": {
+              "rice": 135,
+              "bronze": 98,
+              "wood": 200
+            }
+          }
+        }
+      },
+      {
+        "id": "bld_trap_stakes_caltrops",
+        "name_vi": "Bãi Chông Tre & Chông Đồng",
+        "role": "Perimeter Slow & Cavalry Deterrent",
+        "asset_ref": "PG18",
+        "tiers": {
+          "L1": {
+            "hp": 260,
+            "armor": 4,
+            "damage": 16,
+            "attack_speed": 1.0,
+            "dps": 16.0,
+            "slow_pct": 22,
+            "cost": {
+              "rice": 10,
+              "bronze": 12,
+              "wood": 30
+            }
+          },
+          "L2": {
+            "hp": 410,
+            "armor": 7,
+            "damage": 26,
+            "attack_speed": 1.05,
+            "dps": 27.3,
+            "slow_pct": 30,
+            "cost": {
+              "rice": 20,
+              "bronze": 24,
+              "wood": 52
+            }
+          },
+          "L3": {
+            "hp": 620,
+            "armor": 11,
+            "damage": 40,
+            "attack_speed": 1.12,
+            "dps": 44.8,
+            "slow_pct": 38,
+            "cost": {
+              "rice": 35,
+              "bronze": 44,
+              "wood": 82
+            }
+          }
+        }
+      },
+      {
+        "id": "bld_armory_siege_workshop",
+        "name_vi": "Xưởng Vũ Khí & Chế Tác Nỏ Thần",
+        "role": "Global Bolt Damage & Armor-Penetration Tech Forge (PG20 v6)",
+        "asset_ref": "PG20",
+        "v6_asset_file_id": "18cCqlULmRC7y7Hk9GC6C9jbWfQTLF0ck",
+        "tiers": {
+          "L1": {
+            "hp": 680,
+            "armor": 12,
+            "global_bolt_dmg_pct": 12,
+            "global_bolt_ap_bonus": 2,
+            "cost": {
+              "rice": 60,
+              "bronze": 55,
+              "wood": 90
+            }
+          },
+          "L2": {
+            "hp": 1080,
+            "armor": 18,
+            "global_bolt_dmg_pct": 24,
+            "global_bolt_ap_bonus": 4,
+            "cost": {
+              "rice": 105,
+              "bronze": 95,
+              "wood": 145
+            }
+          },
+          "L3": {
+            "hp": 1640,
+            "armor": 26,
+            "global_bolt_dmg_pct": 38,
+            "global_bolt_ap_bonus": 7,
+            "cost": {
+              "rice": 165,
+              "bronze": 155,
+              "wood": 220
+            }
+          }
+        }
+      },
+      {
+        "id": "bld_shrine_bronze_drum",
+        "name_vi": "Đài Trống Đồng Đông Sơn",
+        "role": "Wide-Area Morale Aura & Enemy Slow Shrine (PG19)",
+        "asset_ref": "PG19",
+        "tiers": {
+          "L1": {
+            "hp": 600,
+            "armor": 12,
+            "aura_radius_m": 32.0,
+            "ally_morale_dmg_pct": 8,
+            "ally_fire_rate_pct": 10,
+            "enemy_slow_pct": 12,
+            "cost": {
+              "rice": 55,
+              "bronze": 65,
+              "wood": 60
+            }
+          },
+          "L2": {
+            "hp": 960,
+            "armor": 18,
+            "aura_radius_m": 37.0,
+            "ally_morale_dmg_pct": 16,
+            "ally_fire_rate_pct": 14,
+            "enemy_slow_pct": 17,
+            "cost": {
+              "rice": 95,
+              "bronze": 115,
+              "wood": 100
+            }
+          },
+          "L3": {
+            "hp": 1480,
+            "armor": 25,
+            "aura_radius_m": 42.0,
+            "ally_morale_dmg_pct": 25,
+            "ally_fire_rate_pct": 18,
+            "enemy_slow_pct": 22,
+            "cost": {
+              "rice": 150,
+              "bronze": 185,
+              "wood": 155
+            }
+          }
+        }
+      }
+    ],
+    "economic_buildings": [
+      {
+        "id": "bld_palace",
+        "name_vi": "Điện Ngự Triều Thành Nội",
+        "role": "Citadel Core & Tax Revenue Seat",
+        "asset_ref": "PG15",
+        "tiers": {
+          "L1": {
+            "hp": 1600,
+            "armor": 18,
+            "income_per_day": {
+              "rice": 45,
+              "bronze": 20,
+              "wood": 30
+            },
+            "cost": {
+              "rice": 0,
+              "bronze": 0,
+              "wood": 0
+            }
+          },
+          "L2": {
+            "hp": 2500,
+            "armor": 26,
+            "income_per_day": {
+              "rice": 75,
+              "bronze": 36,
+              "wood": 52
+            },
+            "cost": {
+              "rice": 140,
+              "bronze": 90,
+              "wood": 120
+            }
+          },
+          "L3": {
+            "hp": 3800,
+            "armor": 36,
+            "income_per_day": {
+              "rice": 120,
+              "bronze": 60,
+              "wood": 84
+            },
+            "cost": {
+              "rice": 260,
+              "bronze": 175,
+              "wood": 210
+            }
+          }
+        }
+      },
+      {
+        "id": "bld_house",
+        "name_vi": "Nhà Sàn Lạc Việt",
+        "role": "Population & Militia Housing",
+        "asset_ref": "PG15",
+        "tiers": {
+          "L1": {
+            "hp": 340,
+            "armor": 6,
+            "pop_cap": 6,
+            "income_per_day": {
+              "rice": 14,
+              "bronze": 4,
+              "wood": 8
+            },
+            "cost": {
+              "rice": 20,
+              "bronze": 8,
+              "wood": 35
+            }
+          },
+          "L2": {
+            "hp": 540,
+            "armor": 10,
+            "pop_cap": 10,
+            "income_per_day": {
+              "rice": 24,
+              "bronze": 8,
+              "wood": 14
+            },
+            "cost": {
+              "rice": 40,
+              "bronze": 18,
+              "wood": 62
+            }
+          },
+          "L3": {
+            "hp": 820,
+            "armor": 15,
+            "pop_cap": 15,
+            "income_per_day": {
+              "rice": 38,
+              "bronze": 14,
+              "wood": 22
+            },
+            "cost": {
+              "rice": 68,
+              "bronze": 34,
+              "wood": 98
+            }
+          }
+        }
+      },
+      {
+        "id": "bld_rice_farm",
+        "name_vi": "Ruộng Lúa Nước Sông Hồng",
+        "role": "Primary Rice Food Producer",
+        "asset_ref": "PG15",
+        "tiers": {
+          "L1": {
+            "hp": 280,
+            "armor": 4,
+            "income_per_day": {
+              "rice": 58,
+              "bronze": 0,
+              "wood": 6
+            },
+            "cost": {
+              "rice": 25,
+              "bronze": 5,
+              "wood": 40
+            }
+          },
+          "L2": {
+            "hp": 440,
+            "armor": 7,
+            "income_per_day": {
+              "rice": 96,
+              "bronze": 0,
+              "wood": 10
+            },
+            "cost": {
+              "rice": 48,
+              "bronze": 14,
+              "wood": 68
+            }
+          },
+          "L3": {
+            "hp": 660,
+            "armor": 11,
+            "income_per_day": {
+              "rice": 148,
+              "bronze": 0,
+              "wood": 16
+            },
+            "cost": {
+              "rice": 80,
+              "bronze": 28,
+              "wood": 105
+            }
+          }
+        }
+      },
+      {
+        "id": "bld_bronze_foundry",
+        "name_vi": "Lò Đúc Đồng Đông Sơn",
+        "role": "Primary Bronze Ingot Producer",
+        "asset_ref": "PG15",
+        "tiers": {
+          "L1": {
+            "hp": 480,
+            "armor": 10,
+            "income_per_day": {
+              "rice": 0,
+              "bronze": 34,
+              "wood": 0
+            },
+            "cost": {
+              "rice": 35,
+              "bronze": 18,
+              "wood": 55
+            }
+          },
+          "L2": {
+            "hp": 760,
+            "armor": 16,
+            "income_per_day": {
+              "rice": 0,
+              "bronze": 58,
+              "wood": 0
+            },
+            "cost": {
+              "rice": 65,
+              "bronze": 36,
+              "wood": 92
+            }
+          },
+          "L3": {
+            "hp": 1160,
+            "armor": 23,
+            "income_per_day": {
+              "rice": 0,
+              "bronze": 92,
+              "wood": 0
+            },
+            "cost": {
+              "rice": 105,
+              "bronze": 64,
+              "wood": 142
+            }
+          }
+        }
+      },
+      {
+        "id": "bld_river_dock",
+        "name_vi": "Bến Thuyền Hoàng Giang",
+        "role": "Timber Transport & Warboat Yard",
+        "asset_ref": "PG15",
+        "tiers": {
+          "L1": {
+            "hp": 460,
+            "armor": 9,
+            "income_per_day": {
+              "rice": 18,
+              "bronze": 8,
+              "wood": 44
+            },
+            "cost": {
+              "rice": 35,
+              "bronze": 20,
+              "wood": 50
+            }
+          },
+          "L2": {
+            "hp": 720,
+            "armor": 14,
+            "income_per_day": {
+              "rice": 30,
+              "bronze": 15,
+              "wood": 74
+            },
+            "cost": {
+              "rice": 62,
+              "bronze": 38,
+              "wood": 88
+            }
+          },
+          "L3": {
+            "hp": 1100,
+            "armor": 20,
+            "income_per_day": {
+              "rice": 48,
+              "bronze": 25,
+              "wood": 115
+            },
+            "cost": {
+              "rice": 100,
+              "bronze": 65,
+              "wood": 140
+            }
+          }
+        }
+      },
+      {
+        "id": "bld_market",
+        "name_vi": "Chợ Phiên Cổ Loa",
+        "role": "Resource Exchange & Trade Surplus",
+        "asset_ref": "PG15",
+        "tiers": {
+          "L1": {
+            "hp": 420,
+            "armor": 8,
+            "income_per_day": {
+              "rice": 26,
+              "bronze": 16,
+              "wood": 22
+            },
+            "cost": {
+              "rice": 40,
+              "bronze": 25,
+              "wood": 55
+            }
+          },
+          "L2": {
+            "hp": 680,
+            "armor": 13,
+            "income_per_day": {
+              "rice": 44,
+              "bronze": 28,
+              "wood": 38
+            },
+            "cost": {
+              "rice": 72,
+              "bronze": 46,
+              "wood": 95
+            }
+          },
+          "L3": {
+            "hp": 1040,
+            "armor": 19,
+            "income_per_day": {
+              "rice": 70,
+              "bronze": 46,
+              "wood": 60
+            },
+            "cost": {
+              "rice": 115,
+              "bronze": 78,
+              "wood": 148
+            }
+          }
+        }
+      }
+    ]
+  },
+  "counter_matrix": {
+    "unit_aulac_spearman": {
+      "strong_vs": [
+        "enemy_qin_cavalry"
+      ],
+      "weak_vs": [
+        "enemy_qin_archer"
+      ]
+    },
+    "unit_aulac_crossbowman": {
+      "strong_vs": [
+        "enemy_qin_shieldbearer",
+        "enemy_qin_infantry"
+      ],
+      "weak_vs": [
+        "enemy_qin_cavalry"
+      ]
+    },
+    "unit_aulac_axeman": {
+      "strong_vs": [
+        "enemy_qin_shieldbearer",
+        "enemy_qin_ram"
+      ],
+      "weak_vs": [
+        "enemy_qin_archer"
+      ]
+    },
+    "unit_aulac_war_elephant": {
+      "strong_vs": [
+        "enemy_qin_infantry",
+        "enemy_qin_ram",
+        "enemy_qin_siege_tower"
+      ],
+      "weak_vs": [
+        "enemy_qin_sapper_torch"
+      ]
+    },
+    "unit_aulac_warboat": {
+      "strong_vs": [
+        "enemy_qin_assault_boat"
+      ],
+      "weak_vs": [
+        "enemy_qin_archer"
+      ]
+    },
+    "bld_crossbow_tower": {
+      "strong_vs": [
+        "enemy_qin_infantry",
+        "enemy_qin_sapper_torch"
+      ],
+      "weak_vs": [
+        "enemy_qin_ram",
+        "enemy_qin_siege_tower"
+      ]
+    }
+  },
+  "divine_crossbow_and_vfx_matrix": {
+    "vfx_spec_ref": "PG29 v5 (1Sr5Z71jkIxohyLu-Zb9PIrTMnASmuGRr)",
+    "tiers": {
+      "L1": {
+        "dps": 20.7,
+        "armor_pen_pct": 25,
+        "bolts": 1,
+        "range_m": 22.0,
+        "vfx_id": "VFX_Bolt_Bronze_L1"
+      },
+      "L2": {
+        "dps": 81.6,
+        "armor_pen_pct": 40,
+        "bolts": 3,
+        "range_m": 28.0,
+        "vfx_id": "VFX_Bolt_Volley_L2"
+      },
+      "L3": {
+        "dps": 209.1,
+        "armor_pen_pct": 60,
+        "bolts": 5,
+        "range_m": 36.0,
+        "vfx_id": "VFX_Divine_Crossbow_L3"
+      }
+    },
+    "bronze_drum_aura": {
+      "vfx_id": "Wave_Water_Bronze_Drum",
+      "radius_m": 42.0,
+      "ally_fire_rate_bonus_pct": 18,
+      "enemy_slow_pct": 22
+    }
+  },
+  "stylized_pbr_v2_lore_material_bindings": {
+    "art_direction": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords)",
+    "official_palette": {
+      "earth_rammed_coloa": {
+        "primary": "#B99164",
+        "shadow": "#8F6A43"
+      },
+      "thatch_and_warm_wood": {
+        "thatch": "#C89B54",
+        "wood": "#7D522D",
+        "bark": "#54361E"
+      },
+      "dong_son_bronze": {
+        "highlight": "#C79A3B",
+        "base": "#8C6824",
+        "patina": "#4A7C6F"
+      },
+      "bamboo_and_rice": {
+        "bamboo": "#5E8C3E",
+        "leaf": "#85AD4E",
+        "rice_gold": "#DFB94C"
+      },
+      "water_moat_hoang_giang": {
+        "deep": "#3B7A8C",
+        "shallow": "#5EA2B0"
+      },
+      "aulac_lacquer_red_gold": {
+        "lacquer_red": "#B33228",
+        "gold_trim": "#D9A738",
+        "ivory": "#F0E2C8"
+      },
+      "enemy_qin_iron_crimson": {
+        "iron": "#2C303A",
+        "crimson": "#5C2A35",
+        "steel": "#8E95A3"
+      }
+    },
+    "material_rules": {
+      "smooth_normals_and_creased_bevels_max_deg": 38.0,
+      "pbr_atlas_max_px": 512,
+      "pivot_convention": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "zero_nan_inf": true
+    }
+  },
+  "time_of_day_lighting_combat_modifiers": [
+    {
+      "phase": "dawn_mist",
+      "wave_ref": 1,
+      "sun_elevation_deg": 18,
+      "visibility_range_mult": 0.95,
+      "torch_emissive_intensity": 0.35
+    },
+    {
+      "phase": "midday_sun",
+      "wave_ref": 2,
+      "sun_elevation_deg": 58,
+      "visibility_range_mult": 1.0,
+      "torch_emissive_intensity": 0.0
+    },
+    {
+      "phase": "golden_dusk",
+      "wave_ref": 3,
+      "sun_elevation_deg": 14,
+      "visibility_range_mult": 0.96,
+      "torch_emissive_intensity": 0.55
+    },
+    {
+      "phase": "torchlit_night",
+      "wave_ref": 4,
+      "sun_elevation_deg": -12,
+      "visibility_range_mult": 0.88,
+      "torch_emissive_intensity": 1.0
+    },
+    {
+      "phase": "storm_night",
+      "wave_ref": 5,
+      "sun_elevation_deg": -18,
+      "visibility_range_mult": 0.82,
+      "torch_emissive_intensity": 1.15
+    },
+    {
+      "phase": "crimson_dawn",
+      "wave_ref": 6,
+      "sun_elevation_deg": 8,
+      "visibility_range_mult": 0.94,
+      "torch_emissive_intensity": 0.75
+    }
+  ],
+  "v6_stylized_pbr_cross_spec_sync": {
+    "sync_phase": "Phase v6 (Stylized PBR Painterly Realism v6.0)",
+    "synced_assets": [
+      {
+        "asset_id": "PG20",
+        "version": "v6",
+        "file": "bld_armory_siege_workshop.glb",
+        "drive_file_id": "18cCqlULmRC7y7Hk9GC6C9jbWfQTLF0ck",
+        "metrics": {
+          "bytes": 1002716,
+          "tris": 3478,
+          "verts": 5760,
+          "draw_calls": 4,
+          "pbr_atlas": "4x512px (Albedo+SobelNormal2.85+ORM+Emissive)",
+          "smooth_vertex_ratio": 0.6002
+        },
+        "gameplay_binding": "Global Bolt Damage (+12%/+24%/+38%) & AP (+2/+4/+7) + Molten Bronze Forge Emissive"
+      },
+      {
+        "asset_id": "PG21",
+        "version": "v6",
+        "file": "env_bamboo_groves.glb",
+        "drive_file_id": "1FPBNor5TB4BZS1X9_is0QHTXgHsNLjBF",
+        "metrics": {
+          "bytes": 873748,
+          "tris": 1495,
+          "verts": 2497,
+          "draw_calls": 3,
+          "pbr_atlas": "4x512px + Watch Lantern Emissive #FFF0B8"
+        },
+        "gameplay_binding": "Outer Co Loa perimeter bamboo cover & night-watch lantern visibility anchor"
+      },
+      {
+        "asset_id": "PG25",
+        "version": "v6",
+        "file": "REFINE_PG25_v6_report.json",
+        "drive_file_id": "19IOfvNq6VNcBEQpk02Jg4uqLzpdxI4lq",
+        "gameplay_binding": "Phase v6 synchronized stylized environment/prop visual standard"
+      },
+      {
+        "asset_id": "PG03",
+        "version": "v5",
+        "file": "REFINE_PG03_v5.released.json",
+        "gameplay_binding": "Core architecture & gameplay system spec alignment"
+      },
+      {
+        "asset_id": "PG28",
+        "version": "v5",
+        "file": "REFINE_PG28_v5",
+        "drive_file_id": "1YMCY-sleKGrNxAxdsmr-0cr-46CojMVo",
+        "gameplay_binding": "Audio & Dong Son bronze drum cue timing sync"
+      },
+      {
+        "asset_id": "PG29",
+        "version": "v5",
+        "file": "REFINE_PG29_v5",
+        "drive_file_id": "16sQFiHnQOOJvB7EeD5BVnR-NWrSQQQqR",
+        "gameplay_binding": "Divine Crossbow L1/L2/L3 & Bronze Drum aura VFX sync"
+      }
+    ]
+  },
+  "v6_armory_and_fortification_synergy_matrix": {
+    "formula": "effective_dps = base_dps * (1 + armory_bolt_pct/100) * (1 + shrine_morale_pct/100) * (1 + high_ground_20pct)",
+    "armor_mitigation_formula": "100 / (100 + 2.5 * max(0, target_armor * (1 - min(0.85, total_ap/100))))",
+    "entries": [
+      {
+        "entity_id": "unit_aulac_crossbowman",
+        "name_vi": "Nỏ Thủ Cổ Loa",
+        "tiers": {
+          "L1": {
+            "base_dps": 11.5,
+            "armory_pg20_v6_dps": 12.88,
+            "full_synergy_dps_with_shrine_and_rampart": 16.69,
+            "total_armor_pen_pct": 20,
+            "rampart_effective_range_m": 22.5,
+            "vs_armored_targets": {
+              "enemy_qin_shieldbearer": {
+                "target_armor": 10,
+                "effective_armor_after_ap": 8.0,
+                "net_dps": 13.91,
+                "ttk_seconds": 15.1
+              },
+              "enemy_qin_general_boss": {
+                "target_armor": 18,
+                "effective_armor_after_ap": 14.4,
+                "net_dps": 12.27,
+                "ttk_seconds": 118.17
+              }
+            }
+          },
+          "L2": {
+            "base_dps": 18.7,
+            "armory_pg20_v6_dps": 23.19,
+            "full_synergy_dps_with_shrine_and_rampart": 32.28,
+            "total_armor_pen_pct": 32,
+            "rampart_effective_range_m": 26.2,
+            "vs_armored_targets": {
+              "enemy_qin_shieldbearer": {
+                "target_armor": 16,
+                "effective_armor_after_ap": 10.88,
+                "net_dps": 25.38,
+                "ttk_seconds": 12.61
+              },
+              "enemy_qin_general_boss": {
+                "target_armor": 25,
+                "effective_armor_after_ap": 17.0,
+                "net_dps": 22.65,
+                "ttk_seconds": 99.34
+              }
+            }
+          },
+          "L3": {
+            "base_dps": 29.8,
+            "armory_pg20_v6_dps": 41.12,
+            "full_synergy_dps_with_shrine_and_rampart": 61.69,
+            "total_armor_pen_pct": 47,
+            "rampart_effective_range_m": 30.6,
+            "vs_armored_targets": {
+              "enemy_qin_shieldbearer": {
+                "target_armor": 23,
+                "effective_armor_after_ap": 12.19,
+                "net_dps": 47.28,
+                "ttk_seconds": 9.94
+              },
+              "enemy_qin_general_boss": {
+                "target_armor": 34,
+                "effective_armor_after_ap": 18.02,
+                "net_dps": 42.53,
+                "ttk_seconds": 79.94
+              }
+            }
+          }
+        }
+      },
+      {
+        "entity_id": "bld_crossbow_tower",
+        "name_vi": "Chòi Nỏ Liên Châu",
+        "tiers": {
+          "L1": {
+            "base_dps": 18.7,
+            "armory_pg20_v6_dps": 20.94,
+            "full_synergy_dps_with_shrine_and_rampart": 27.14,
+            "total_armor_pen_pct": 22,
+            "rampart_effective_range_m": 27.5,
+            "vs_armored_targets": {
+              "enemy_qin_shieldbearer": {
+                "target_armor": 10,
+                "effective_armor_after_ap": 7.8,
+                "net_dps": 22.71,
+                "ttk_seconds": 9.25
+              },
+              "enemy_qin_general_boss": {
+                "target_armor": 18,
+                "effective_armor_after_ap": 14.04,
+                "net_dps": 20.09,
+                "ttk_seconds": 72.18
+              }
+            }
+          },
+          "L2": {
+            "base_dps": 32.0,
+            "armory_pg20_v6_dps": 39.68,
+            "full_synergy_dps_with_shrine_and_rampart": 55.23,
+            "total_armor_pen_pct": 34,
+            "rampart_effective_range_m": 32.5,
+            "vs_armored_targets": {
+              "enemy_qin_shieldbearer": {
+                "target_armor": 16,
+                "effective_armor_after_ap": 10.56,
+                "net_dps": 43.69,
+                "ttk_seconds": 7.32
+              },
+              "enemy_qin_general_boss": {
+                "target_armor": 25,
+                "effective_armor_after_ap": 16.5,
+                "net_dps": 39.1,
+                "ttk_seconds": 57.54
+              }
+            }
+          },
+          "L3": {
+            "base_dps": 52.5,
+            "armory_pg20_v6_dps": 72.45,
+            "full_synergy_dps_with_shrine_and_rampart": 108.67,
+            "total_armor_pen_pct": 49,
+            "rampart_effective_range_m": 38.8,
+            "vs_armored_targets": {
+              "enemy_qin_shieldbearer": {
+                "target_armor": 23,
+                "effective_armor_after_ap": 11.73,
+                "net_dps": 84.03,
+                "ttk_seconds": 5.59
+              },
+              "enemy_qin_general_boss": {
+                "target_armor": 34,
+                "effective_armor_after_ap": 17.34,
+                "net_dps": 75.81,
+                "ttk_seconds": 44.85
+              }
+            }
+          }
+        }
+      },
+      {
+        "entity_id": "char_hero_an_duong_vuong",
+        "name_vi": "An Dương Vương (Nỏ Thần)",
+        "tiers": {
+          "L1": {
+            "base_dps": 20.7,
+            "armory_pg20_v6_dps": 23.18,
+            "full_synergy_dps_with_shrine_and_rampart": 30.05,
+            "total_armor_pen_pct": 27,
+            "rampart_effective_range_m": 27.5,
+            "vs_armored_targets": {
+              "enemy_qin_shieldbearer": {
+                "target_armor": 10,
+                "effective_armor_after_ap": 7.3,
+                "net_dps": 25.41,
+                "ttk_seconds": 8.26
+              },
+              "enemy_qin_general_boss": {
+                "target_armor": 18,
+                "effective_armor_after_ap": 13.14,
+                "net_dps": 22.62,
+                "ttk_seconds": 64.1
+              }
+            }
+          },
+          "L2": {
+            "base_dps": 81.6,
+            "armory_pg20_v6_dps": 101.18,
+            "full_synergy_dps_with_shrine_and_rampart": 140.85,
+            "total_armor_pen_pct": 44,
+            "rampart_effective_range_m": 35.0,
+            "vs_armored_targets": {
+              "enemy_qin_shieldbearer": {
+                "target_armor": 16,
+                "effective_armor_after_ap": 8.96,
+                "net_dps": 115.07,
+                "ttk_seconds": 2.78
+              },
+              "enemy_qin_general_boss": {
+                "target_armor": 25,
+                "effective_armor_after_ap": 14.0,
+                "net_dps": 104.33,
+                "ttk_seconds": 21.57
+              }
+            }
+          },
+          "L3": {
+            "base_dps": 209.1,
+            "armory_pg20_v6_dps": 288.56,
+            "full_synergy_dps_with_shrine_and_rampart": 432.84,
+            "total_armor_pen_pct": 67,
+            "rampart_effective_range_m": 45.0,
+            "vs_armored_targets": {
+              "enemy_qin_shieldbearer": {
+                "target_armor": 23,
+                "effective_armor_after_ap": 7.59,
+                "net_dps": 363.81,
+                "ttk_seconds": 1.29
+              },
+              "enemy_qin_general_boss": {
+                "target_armor": 34,
+                "effective_armor_after_ap": 11.22,
+                "net_dps": 338.02,
+                "ttk_seconds": 10.06
+              }
+            }
+          }
+        }
+      }
+    ]
+  },
+  "v7_fog_of_war_and_vfx_lighting_matrix": {
+    "lighting_ubo_ref": "PG28 v7/v8 (AuLacLightingV7UBO 20 uniform / 288B std140, Fog-of-War 6.5m feather, ACES 4.2)",
+    "watchtower_vision_radius_m": {
+      "L1": 16.0,
+      "L2": 20.0,
+      "L3": 25.0
+    },
+    "lit_vs_fog_edge_an_duong_vuong_l3": {
+      "lit_full_synergy_dps": 433.35,
+      "lit_boss_ttk_sec": 10.06,
+      "fog_edge_penalty_pct": -12,
+      "fog_edge_dps": 381.35,
+      "fog_edge_boss_ttk_sec": 11.43
+    },
+    "co_loa_tactical_zones": [
+      "Thành Ngoại",
+      "Hào Nước & Lũy Tre",
+      "Thành Nội",
+      "Bến Hoàng Giang"
+    ]
+  },
+  "v8_stylized_pbr_cross_spec_sync": {
+    "sync_phase": "Phase v8 (Stylized PBR Painterly Realism v8.0)",
+    "synced_assets": [
+      {
+        "asset_id": "PG20",
+        "version": "v8",
+        "drive_file_id": "1Uw0ytt0F72LCqwk0u2Ndn4FNbcJqf5KQ",
+        "metrics": {
+          "tris": 3492,
+          "draw_calls": 4,
+          "size_kb": 721.57,
+          "sobel": 3.3,
+          "ao": 0.94,
+          "night_emissive_boost": 2.25
+        }
+      },
+      {
+        "asset_id": "PG21",
+        "version": "v8",
+        "report_id": "1MWqSFzLMoL27qGZPupdw60DoL8kD8Cma"
+      },
+      {
+        "asset_id": "PG23",
+        "version": "v8",
+        "report_id": "1yusNUAggNv48SfJUst3Ixq6MDa3fEkqX"
+      },
+      {
+        "asset_id": "PG28",
+        "version": "v8",
+        "report_id": "1bT9wZmU659We8IXHnmoFGWOXZzMrHjbl"
+      },
+      {
+        "asset_id": "PG30",
+        "version": "v8",
+        "report_id": "1z8OuFtGDnHqOiq-4qdm4ddTFBzkmp6Lj"
+      },
+      {
+        "asset_id": "PG16",
+        "version": "v8",
+        "report_id": "1-2fYahjtyOS4H1yLp1YMbEk4EOZleGeE"
+      },
+      {
+        "asset_id": "PG15",
+        "version": "v9",
+        "report_id": "1Wq2BLcGsWa1xkD6ZeDZ3f6lwPlytC77_"
+      }
+    ]
+  },
+  "v8_multi_ring_siege_logistics_and_night_visibility_matrix": {
+    "villager_repair_hp_per_sec": {
+      "L1": 10,
+      "L2": 18,
+      "L3": 28
+    },
+    "cao_lo_aura_repair_hp_per_sec": {
+      "L1": 12,
+      "L2": 22,
+      "L3": 36
+    },
+    "combined_l3_repair_vs_qin_ram_l3": {
+      "qin_ram_l3_structure_dps": 146.12,
+      "three_villagers_plus_cao_lo_repair_hp_s": 120.0,
+      "net_wall_l3_hold_time_sec": 70.83
+    },
+    "night_lantern_fog_cancel_radius_m": 18.0,
+    "lantern_emissive_hex": "#FFF0B8"
+  },
+  "v8_quantitative_economy_combat_audit": {
+    "total_3tier_entities": 33,
+    "monotonic_pass_count": 33,
+    "monotonic_pass_rate_pct": 100.0,
+    "monotonic_failures": [],
+    "wave_count": 6,
+    "survival_margin_min": 1.08,
+    "survival_margin_max": 1.21,
+    "survival_margins_in_band_1_05_to_1_25": true,
+    "nan_inf_count": 0,
+    "utf8_clean": true,
+    "backward_compatible_v1_to_v7": true,
+    "overall_status": "PASS"
+  },
+  "v6_quantitative_economy_combat_audit": {
+    "total_3tier_entities": 33,
+    "monotonic_pass_count": 33,
+    "monotonic_pass_rate_pct": 100.0,
+    "monotonic_failures": [],
+    "wave_count": 6,
+    "survival_margin_min": 1.08,
+    "survival_margin_max": 1.21,
+    "survival_margins_in_band_1_05_to_1_25": true,
+    "nan_inf_count": 0,
+    "utf8_clean": true,
+    "backward_compatible_v1_to_v7": true,
+    "overall_status": "PASS"
+  },
+  "supersedes_v8_file_id": "1EwFcveNlrL3ahl6cpkfyAYnBQOqKVBRA",
+  "v9_stylized_pbr_cross_spec_sync": {
+    "sync_phase": "REFINE_PG01_v9",
+    "synced_assets": [
+      {
+        "task_id": "PG28",
+        "asset": "02_ASSETS_3D/environment/env_sky_lighting_presets.json",
+        "version": "8.0.0",
+        "drive_file_id": "1PkSbeikqinhew4lE6VR4lGD4PEvmpfac",
+        "ubo_block": "AuLacLightingV8UBO",
+        "ubo_uniforms": 24,
+        "ubo_bytes": 352,
+        "auto_exposure_ev_swing_max": 1.2,
+        "brdf_energy_cap": 0.95
+      },
+      {
+        "task_id": "PG01",
+        "asset": "01_DATA_REFS/specs/aulac_lore_balance_v8.json",
+        "version": "8.0.0",
+        "drive_file_id": "1EwFcveNlrL3ahl6cpkfyAYnBQOqKVBRA",
+        "entities_verified": 33,
+        "waves_verified": 6
+      }
+    ]
+  },
+  "v9_brdf_silhouette_readability_gameplay_matrix": {
+    "style_contract_ref": "ASSET_STYLE_CONTRACT.json v2.0",
+    "lighting_brdf_ref": "env_sky_lighting_presets.json v8.0.0",
+    "energy_conservation_cap": 1.0,
+    "classes": [
+      {
+        "id": "dong_son_cast_bronze_patina",
+        "label_vi": "Đồng Đúc Đông Sơn Phủ Gỉ Xanh",
+        "primary_hex": "#C79A3B",
+        "accent_hex": "#4A7C6F",
+        "total_energy": 0.95,
+        "tactical_role": "Tướng quân, Nỏ Thần, Trống Đồng — điểm sáng nhận diện trung tâm chiến trường",
+        "silhouette_contrast_bonus_pct": 18.0
+      },
+      {
+        "id": "lacquered_war_shield_clearcoat",
+        "label_vi": "Khiên Sơn Son Thếp Vàng Âu Lạc",
+        "primary_hex": "#B33228",
+        "accent_hex": "#D9A738",
+        "total_energy": 0.95,
+        "tactical_role": "Tiền tuyến Âu Lạc tách biệt tức thời khỏi sắt xám – đỏ sẫm quân Tần (#2C303A / #5C2A35)",
+        "silhouette_contrast_bonus_pct": 22.0
+      },
+      {
+        "id": "woven_bamboo_anisotropic",
+        "label_vi": "Tre Đan & Mái Tranh Cổ Loa",
+        "primary_hex": "#5E8C3E",
+        "accent_hex": "#85AD4E",
+        "total_energy": 0.94,
+        "tactical_role": "Nhà dân, kho lương, hàng rào tre — đọc nhanh khu kinh tế cần bảo vệ",
+        "silhouette_contrast_bonus_pct": 12.0
+      },
+      {
+        "id": "wet_rammed_earth_porosity",
+        "label_vi": "Thành Đất Nện Cổ Loa (Ẩm Mưa)",
+        "primary_hex": "#B99164",
+        "accent_hex": "#8F6A43",
+        "total_energy": 0.94,
+        "tactical_role": "Ba vòng thành xoắn ốc — giảm độ chói khi mưa giông, giữ rõ mép tường phòng thủ",
+        "silhouette_contrast_bonus_pct": 14.0
+      },
+      {
+        "id": "hoang_giang_silt_water_sss",
+        "label_vi": "Nước Sông Hoàng Giang Phù Sa SSS",
+        "primary_hex": "#3B7A8C",
+        "accent_hex": "#6D8A78",
+        "total_energy": 0.94,
+        "tactical_role": "Hào nước & chiến thuyền Âu Lạc — phản chiếu Fresnel rõ quỹ đạo phục kích thủy chiến",
+        "silhouette_contrast_bonus_pct": 16.0
+      }
+    ]
+  },
+  "v9_auto_exposure_and_dapple_combat_modifiers": [
+    {
+      "preset_id": "dawn_build",
+      "ev_swing_span": 1.0,
+      "dapple_strength": 0.34,
+      "aces_peak": 0.9483,
+      "crossbow_accuracy_mod": 1.0,
+      "bamboo_ambush_stealth_bonus": 0.08,
+      "economy_gather_bonus": 1.05
+    },
+    {
+      "preset_id": "noon_sun",
+      "ev_swing_span": 1.05,
+      "dapple_strength": 0.46,
+      "aces_peak": 0.9609,
+      "crossbow_accuracy_mod": 1.04,
+      "bamboo_ambush_stealth_bonus": 0.12,
+      "economy_gather_bonus": 1.0
+    },
+    {
+      "preset_id": "dusk_alert",
+      "ev_swing_span": 1.1,
+      "dapple_strength": 0.32,
+      "aces_peak": 0.9377,
+      "crossbow_accuracy_mod": 0.97,
+      "bamboo_ambush_stealth_bonus": 0.15,
+      "economy_gather_bonus": 0.96
+    },
+    {
+      "preset_id": "night_siege",
+      "ev_swing_span": 1.2,
+      "dapple_strength": 0.18,
+      "aces_peak": 0.696,
+      "crossbow_accuracy_mod": 0.9,
+      "bamboo_ambush_stealth_bonus": 0.2,
+      "economy_gather_bonus": 0.9
+    }
+  ],
+  "v9_endgame_wave_escalation_and_morale_balance": {
+    "bronze_drum_morale_radius_m": 24.0,
+    "morale_attack_speed_boost": 1.14,
+    "morale_damage_reduction_pct": 10.0,
+    "hero_stamina_regen_per_sec_day": 8.5,
+    "hero_stamina_regen_per_sec_night": 5.2,
+    "wave_survival_margins": [
+      1.21,
+      1.12,
+      1.14,
+      1.08,
+      1.08,
+      1.08
+    ],
+    "target_band": [
+      1.05,
+      1.25
+    ],
+    "all_waves_in_band": true
+  },
+  "v9_quantitative_economy_combat_audit": {
+    "total_3tier_entities": 33,
+    "entities_breakdown": {
+      "heroes": 2,
+      "aulac_units": 9,
+      "enemy_units": 9,
+      "defensive_fortifications": 7,
+      "economic_buildings": 6
+    },
+    "monotonic_pass_count": 33,
+    "monotonic_pass_rate_pct": 100.0,
+    "monotonic_failures": [],
+    "wave_count": 6,
+    "survival_margin_min": 1.08,
+    "survival_margin_max": 1.21,
+    "survival_margins_in_band_1_05_to_1_25": true,
+    "brdf_classes_verified": 5,
+    "max_brdf_energy_sum": 0.95,
+    "max_ev_swing_span": 1.2,
+    "nan_inf_count": 0,
+    "utf8_clean": true,
+    "backward_compatible_v1_to_v8": true,
+    "overall_status": "PASS"
+  },
+  "supersedes_v9_file_id": "1jIvf0msT5G9vONEm07EnYtcL4Z_07-Id",
+  "v10_stylized_pbr_cross_spec_sync": {
+    "captured_at_utc": "2026-12-17T23:05:45Z",
+    "pg28_v10_lighting_spec": {
+      "file_id": "1Bqx_40Y7Ln8qBWtjwXZbv0ojgBvlrFJ5",
+      "report_id": "1mmwc-93hkIT9fQ5uDBSwGvB13DKi-8WQ",
+      "ubo_name": "AuLacLightingV10UBO",
+      "ubo_uniforms": 32,
+      "ubo_bytes": 480,
+      "vec4_slots": 30,
+      "presets_verified": 4
+    },
+    "pg20_v10_armory_glb": {
+      "filename": "bld_armory_siege_workshop_v10.glb",
+      "file_id": "1zgaDnXg_6_OmKICMr8Qr0A_R7WI6-b-X",
+      "report_id": "1OfvfRK52jazjEx3vdhV1nwRUTuLkc8HY",
+      "size_bytes": 955696,
+      "triangles": 3489,
+      "draw_calls_per_level": 1,
+      "tangents": "Explicit MikkTSpace VEC4 (max ortho_err 5.96e-08)",
+      "normal_max_dev": 0.005351,
+      "crease_smooth_deg": 62.0
+    },
+    "pg02_v9_buildings_catalog": {
+      "file_id": "18O_Vcf6k0FlbpbuRh2x_uSuXQ2q4cdcn",
+      "report_id": "12s1rKlZ_oTsQtktWqo6ljGbISiotzVIk",
+      "core_buildings": 10,
+      "core_tiers": 30
+    },
+    "phase_v10_completed_pg_assets_incl_pg01": [
+      "PG01",
+      "PG05",
+      "PG07",
+      "PG11",
+      "PG15",
+      "PG16",
+      "PG17",
+      "PG18",
+      "PG19",
+      "PG20",
+      "PG21",
+      "PG22",
+      "PG23",
+      "PG24",
+      "PG26",
+      "PG28",
+      "PG29"
+    ],
+    "phase_v10_pg_completion_count": 17,
+    "phase_v10_pg_total": 30,
+    "phase_v10_pg_completion_pct": 56.67
+  },
+  "v10_foliage_wind_sss_and_ambush_mechanics": {
+    "wind_direction_deg": 122.0,
+    "backlit_sss_power": 3.4,
+    "profiles": [
+      {
+        "zone": "Bamboo Rampart Grove",
+        "wind_speed_mps": 3.8,
+        "sss_translucency": 0.68,
+        "lac_viet_archer_stealth_bonus_pct": 15,
+        "qin_cavalry_speed_mod_pct": -10
+      },
+      {
+        "zone": "Wet-Rice Paddy Terrace",
+        "wind_speed_mps": 4.5,
+        "sss_translucency": 0.74,
+        "lac_viet_archer_stealth_bonus_pct": 8,
+        "qin_cavalry_speed_mod_pct": -14
+      },
+      {
+        "zone": "Hoang Giang Reed Bank",
+        "wind_speed_mps": 5.2,
+        "sss_translucency": 0.71,
+        "lac_viet_archer_stealth_bonus_pct": 18,
+        "qin_cavalry_speed_mod_pct": -12
+      },
+      {
+        "zone": "Inner Citadel Courtyard",
+        "wind_speed_mps": 2.1,
+        "sss_translucency": 0.52,
+        "lac_viet_archer_stealth_bonus_pct": 5,
+        "qin_cavalry_speed_mod_pct": 0
+      }
+    ],
+    "ballistic_crosswind_drift_m_over_22m": 0.4,
+    "no_than_l3_wind_immunity": true
+  },
+  "v10_harmonic_torch_flicker_and_night_readability": {
+    "harmonic_octaves_hz": [
+      1.35,
+      2.85,
+      5.1
+    ],
+    "anti_strobe_variance_cap_pct": 14.0,
+    "flame_kelvin_range": [
+      2150,
+      2680
+    ],
+    "gtao_half_res_contact_ao": true,
+    "faction_rim_colors": {
+      "au_lac": "#F2C96B",
+      "qin_invader": "#C85A6C"
+    },
+    "presets": [
+      {
+        "preset": "dawn_build",
+        "flicker_var_pct": 6.5,
+        "rim_contrast_gain": 1.25,
+        "aces_peak": 0.9469,
+        "target_acq_gain_pct": 12,
+        "economy_gather_mod_pct": 6
+      },
+      {
+        "preset": "noon_sun",
+        "flicker_var_pct": 3.0,
+        "rim_contrast_gain": 1.2,
+        "aces_peak": 0.9548,
+        "target_acq_gain_pct": 10,
+        "economy_gather_mod_pct": 10
+      },
+      {
+        "preset": "dusk_alert",
+        "flicker_var_pct": 10.5,
+        "rim_contrast_gain": 1.34,
+        "aces_peak": 0.9392,
+        "target_acq_gain_pct": 15,
+        "economy_gather_mod_pct": 0
+      },
+      {
+        "preset": "night_siege",
+        "flicker_var_pct": 12.8,
+        "rim_contrast_gain": 1.44,
+        "aces_peak": 0.909,
+        "target_acq_gain_pct": 18,
+        "economy_gather_mod_pct": -5
+      }
+    ]
+  },
+  "v10_micro_climate_lut_zones_and_siege_logistics": {
+    "lut_blend_distance_m": 22.0,
+    "zones": [
+      {
+        "zone_id": "outer_rampart",
+        "name_vi": "Thành Ngoại",
+        "repair_rate_hp_s": 120.0,
+        "drum_aura_radius_m": 24.0,
+        "watch_lantern_radius_m": 18.0,
+        "l3_wall_hold_s": 70.83
+      },
+      {
+        "zone_id": "moat_bamboo",
+        "name_vi": "Hào Nước & Lũy Tre",
+        "repair_rate_hp_s": 108.0,
+        "drum_aura_radius_m": 24.0,
+        "watch_lantern_radius_m": 18.0,
+        "l3_wall_hold_s": 66.4
+      },
+      {
+        "zone_id": "inner_citadel",
+        "name_vi": "Thành Nội",
+        "repair_rate_hp_s": 132.0,
+        "drum_aura_radius_m": 26.0,
+        "watch_lantern_radius_m": 20.0,
+        "l3_wall_hold_s": 78.2
+      },
+      {
+        "zone_id": "hoang_giang_dock",
+        "name_vi": "Bến Hoàng Giang",
+        "repair_rate_hp_s": 114.0,
+        "drum_aura_radius_m": 24.0,
+        "watch_lantern_radius_m": 18.0,
+        "l3_wall_hold_s": 64.5
+      }
+    ]
+  },
+  "v10_quantitative_economy_combat_audit": {
+    "schema_version": "10.0.0",
+    "backward_compatible_v1_to_v9": true,
+    "v9_keys_preserved": 33,
+    "v10_total_top_keys": 39,
+    "total_3tier_entities": 33,
+    "monotonic_pass_count": 33,
+    "monotonic_pass_rate_pct": 100.0,
+    "wave_count": 6,
+    "survival_margins": [
+      1.21,
+      1.12,
+      1.14,
+      1.08,
+      1.08,
+      1.08
+    ],
+    "survival_margins_in_band_1_05_to_1_25": true,
+    "pg28_v10_ubo_bytes": 480,
+    "pg28_v10_flicker_under_14pct": true,
+    "pg20_v10_triangles": 3489,
+    "pg20_v10_normal_max_dev": 0.005351,
+    "nan_inf_count": 0,
+    "utf8_clean": true,
+    "overall_status": "PASS"
+  },
+  "supersedes_v10_file_id": "1gBXvrhk4yJKo_GAbtdNztOvQLFmY3SAf",
+  "v11_stylized_pbr_cross_spec_sync": {
+    "captured_at_utc": "2026-12-18T01:19:30Z",
+    "sync_phase": "PHASE_2_STYLIZED_PBR_V11",
+    "pg28_v11_lighting_spec": {
+      "file_name": "env_sky_lighting_presets.json",
+      "drive_file_id": "1lyUPTWobB9VOZMKftBhI9HsDEKtl3L2H",
+      "schema_version": "11.0.0",
+      "ubo_name": "AuLacLightingV11UBO",
+      "ubo_uniforms": 36,
+      "ubo_bytes": 544,
+      "vec4_slots": 34,
+      "presets_passed": "4/4"
+    },
+    "pg30_v11_triad_auditor": {
+      "file_name": "qa_buildings_env_audit_pack_v11.py",
+      "drive_file_id": "1D5R-9hpP_7YIrXXHTmu_AKBDmpKXVsJC",
+      "hard_gates_glb": "G1..G16",
+      "hard_gates_json": "J1..J4",
+      "hard_gates_jpg": "I1..I4",
+      "self_tests_passed": "20/20"
+    },
+    "pg20_v11_armory_glb": {
+      "file_name": "bld_armory_siege_workshop_v11.glb",
+      "drive_file_id": "1MzE51ZC6hQP34AxkjGkRm79rP6kQDziN",
+      "triangles": 3497,
+      "mikktspace_max_ortho_err": 4.47e-08,
+      "normal_map_max_dev": 0.002964,
+      "size_bytes": 954216,
+      "brdf_albedo_cap": 0.95
+    },
+    "phase_v11_pg_completion_count_incl_pg01": 26,
+    "phase_v11_pg_total": 30,
+    "phase_v11_pg_completion_pct": 86.67
+  },
+  "v11_monsoon_puddle_traction_and_siege_mechanics": {
+    "lighting_sync_ref": "PG28_v11:monsoon_rain_puddles_and_ripples_v11",
+    "energy_conservation_cap": 0.95,
+    "porosity_darken_max": 0.42,
+    "wet_roughness_floor": 0.08,
+    "fire_arrow_puddle_steam_quench_radius_m": 1.8,
+    "surfaces": [
+      {
+        "surface_id": "rammed_earth_coloa",
+        "albedo_hex": "#B99164",
+        "porosity_darken": 0.38,
+        "wet_roughness": 0.14,
+        "puddle_coverage_pct": 32.0,
+        "qin_siege_ram_speed_mod": -0.18,
+        "aulac_infantry_evasion_mod": 0.06
+      },
+      {
+        "surface_id": "flagstone_courtyard",
+        "albedo_hex": "#8F6A43",
+        "porosity_darken": 0.24,
+        "wet_roughness": 0.09,
+        "puddle_coverage_pct": 26.0,
+        "qin_siege_ram_speed_mod": -0.1,
+        "aulac_infantry_evasion_mod": 0.03
+      },
+      {
+        "surface_id": "timber_rampart_deck",
+        "albedo_hex": "#7D522D",
+        "porosity_darken": 0.31,
+        "wet_roughness": 0.12,
+        "puddle_coverage_pct": 18.0,
+        "qin_siege_ram_speed_mod": -0.14,
+        "aulac_infantry_evasion_mod": 0.04
+      },
+      {
+        "surface_id": "rice_paddy_berm",
+        "albedo_hex": "#5E8C3E",
+        "porosity_darken": 0.42,
+        "wet_roughness": 0.08,
+        "puddle_coverage_pct": 48.0,
+        "qin_siege_ram_speed_mod": -0.22,
+        "aulac_infantry_evasion_mod": 0.08
+      }
+    ]
+  },
+  "v11_ember_bounce_and_ballista_trail_targeting": {
+    "lighting_sync_ref": "PG28_v11:siege_ember_bounces_and_ballista_trails_v11",
+    "armory_sync_ref": "PG20_v11:bld_armory_siege_workshop_v11.glb",
+    "max_active_bounces": 8,
+    "radiative_falloff_m": 7.5,
+    "ember_color_kelvin": 2350,
+    "emissive_factor_rgb": [
+      1.0,
+      0.86,
+      0.56
+    ],
+    "night_siege_target_lock_accuracy_bonus": 0.115,
+    "qin_cluster_burn_morale_shock_pct": -6.0,
+    "armory_tier_ballista_trail_coupling": [
+      {
+        "level": "Level_1",
+        "active_trail_bounces": 2,
+        "illumination_radius_m": 4.8,
+        "dps_bonus_night_pct": 4.0
+      },
+      {
+        "level": "Level_2",
+        "active_trail_bounces": 5,
+        "illumination_radius_m": 6.2,
+        "dps_bonus_night_pct": 8.0
+      },
+      {
+        "level": "Level_3",
+        "active_trail_bounces": 8,
+        "illumination_radius_m": 7.5,
+        "dps_bonus_night_pct": 12.5
+      }
+    ]
+  },
+  "v11_aerial_haze_and_anisotropic_bronze_readability": {
+    "lighting_sync_ref": "PG28_v11:aerial_perspective_height_haze_v11",
+    "sheen_sync_ref": "PG28_v11:bronze_patina_and_terracotta_sheen_v11",
+    "rayleigh_mie_height_falloff_m": 12.0,
+    "tactical_foreground_clear_radius_m": 34.0,
+    "min_silhouette_contrast_ratio": 4.5,
+    "dong_son_bronze_f0_rgb": [
+      0.91,
+      0.72,
+      0.42
+    ],
+    "terracotta_grazing_fresnel_boost": 0.18,
+    "monsoon_dusk_faction_id_recognition_bonus_pct": 14.0,
+    "presets_calibration": [
+      {
+        "preset": "dawn_build",
+        "aces_peak_max": 0.9496,
+        "energy_sum": 0.93,
+        "tactical_contrast": 5.4,
+        "ranged_vision_mod": 1.0
+      },
+      {
+        "preset": "noon_sun",
+        "aces_peak_max": 0.9598,
+        "energy_sum": 0.94,
+        "tactical_contrast": 6.2,
+        "ranged_vision_mod": 1.05
+      },
+      {
+        "preset": "dusk_alert",
+        "aces_peak_max": 0.9524,
+        "energy_sum": 0.94,
+        "tactical_contrast": 5.1,
+        "ranged_vision_mod": 0.96
+      },
+      {
+        "preset": "night_siege",
+        "aces_peak_max": 0.9342,
+        "energy_sum": 0.95,
+        "tactical_contrast": 4.8,
+        "ranged_vision_mod": 0.92
+      }
+    ]
+  },
+  "v11_quantitative_economy_combat_audit": {
+    "schema_version": "11.0.0",
+    "backward_compatible_v1_to_v10": true,
+    "v10_keys_preserved": 39,
+    "v11_total_top_keys": 45,
+    "total_3tier_entities": 33,
+    "entities_breakdown": {
+      "heroes": 2,
+      "aulac_units": 9,
+      "enemy_units": 9,
+      "defensive_fortifications": 7,
+      "economic_buildings": 6
+    },
+    "monotonic_pass_count": 33,
+    "monotonic_pass_rate_pct": 100.0,
+    "monotonic_failures": [],
+    "wave_count": 6,
+    "survival_margin_min": 1.08,
+    "survival_margin_max": 1.21,
+    "survival_margins_in_band_1_05_to_1_25": true,
+    "ubo_v11_uniforms": 36,
+    "ubo_v11_bytes": 544,
+    "ubo_v11_aligned_16b": true,
+    "nan_inf_count": 0,
+    "todo_placeholder_count": 0,
+    "pg30_v11_json_gates": "J1..J4 PASS"
+  },
+  "supersedes_v11_file_id": "1osgFEDDxyUJr2Hryo59PzGvVMbMjh6WN",
+  "v12_stylized_pbr_cross_spec_sync": {
+    "captured_at_utc": "2026-12-18T02:27:30Z",
+    "sync_phase": "PHASE_2_STYLIZED_PBR_V12",
+    "pg30_v12_triad_auditor": {
+      "file_name": "qa_buildings_env_audit_pack_v12.py",
+      "drive_file_id": "18pHr0eDYYc-kv2lw23Zm3kzgPjVLKsz2",
+      "total_hard_gates": 28,
+      "hard_gates_glb": "G1..G18",
+      "hard_gates_json": "J1..J5",
+      "hard_gates_jpg": "I1..I5",
+      "self_tests_passed": "24/24"
+    },
+    "pg20_v12_armory_glb": {
+      "file_name": "bld_armory_siege_workshop_v12.glb",
+      "drive_file_id": "1PkDYv3rmskThWTkF_tgIYyK5Z15hsFwn",
+      "triangles": 3497,
+      "size_bytes": 949728,
+      "delta_vs_v11_bytes": -4488,
+      "normal_map_max_dev": 0.002289,
+      "normal_map_mean_dev": 0.000431,
+      "occlusion_strength": 0.95,
+      "p95_dihedral_deg_max": 0.95
+    },
+    "pg19_v12_shrine_glb": {
+      "file_name": "bld_shrine_bronze_drum_v12.glb",
+      "drive_file_id": "1_r2dBfewR9AWMA5CuxLmdcoMTk0BKdYe",
+      "triangles": 3462,
+      "size_bytes": 854648,
+      "normal_map_max_dev": 0.003148,
+      "tangent_max_ortho_err": 2.57e-16
+    },
+    "phase_v12_pg_completion_count_incl_pg01": 18,
+    "phase_v12_pg_total": 30,
+    "phase_v12_pg_completion_pct": 60.0
+  },
+  "v12_ngoc_lu_drum_resonance_and_brazier_morale": {
+    "shrine_sync_ref": "PG19_v12:bld_shrine_bronze_drum_v12.glb",
+    "sunburst_rays_count": 14,
+    "sacred_braziers_count": 4,
+    "brazier_anchor_offset_xz_m": 1.4284,
+    "brazier_anchor_height_y_m": 2.68,
+    "resonance_aura_radius_m": 22.0,
+    "resonance_cooldown_sec": 18.0,
+    "aulac_attack_speed_buff_pct": 15.0,
+    "qin_night_siege_accuracy_debuff_pct": -9.0,
+    "brazier_fear_radius_m": 14.0,
+    "tiers": [
+      {
+        "tier": "Wave_1_2_Awakening",
+        "active_braziers": 2,
+        "morale_regen_per_sec": 2.5,
+        "drum_pulse_dps_boost_pct": 8.0
+      },
+      {
+        "tier": "Wave_3_4_Fortified",
+        "active_braziers": 3,
+        "morale_regen_per_sec": 4.0,
+        "drum_pulse_dps_boost_pct": 12.0
+      },
+      {
+        "tier": "Wave_5_6_Sacred_Peak",
+        "active_braziers": 4,
+        "morale_regen_per_sec": 6.0,
+        "drum_pulse_dps_boost_pct": 15.0
+      }
+    ]
+  },
+  "v12_armory_lattice_ao_and_siege_bolting_cadence": {
+    "armory_sync_ref": "PG20_v12:bld_armory_siege_workshop_v12.glb",
+    "normal_lattice_max_dev": 0.002289,
+    "occlusion_strength_v12": 0.95,
+    "adaptive_png_savings_bytes": 4488,
+    "levels": [
+      {
+        "level": "Level_1",
+        "triangles": 774,
+        "bronze_3edge_bolts_per_wave": 12,
+        "repeating_crossbow_reload_mod_pct": -8.0,
+        "catapult_assembly_cost_mod_pct": -5.0
+      },
+      {
+        "level": "Level_2",
+        "triangles": 1148,
+        "bronze_3edge_bolts_per_wave": 22,
+        "repeating_crossbow_reload_mod_pct": -15.0,
+        "catapult_assembly_cost_mod_pct": -10.0
+      },
+      {
+        "level": "Level_3",
+        "triangles": 1575,
+        "bronze_3edge_bolts_per_wave": 36,
+        "repeating_crossbow_reload_mod_pct": -24.0,
+        "catapult_assembly_cost_mod_pct": -16.0
+      }
+    ]
+  },
+  "v12_triad_hard_gate_28_compliance_contract": {
+    "auditor_ref": "PG30_v12:qa_buildings_env_audit_pack_v12.py",
+    "glb_gates_count": 18,
+    "json_gates_count": 5,
+    "jpg_gates_count": 5,
+    "total_gates": 28,
+    "thresholds": {
+      "G17_normal_max_dev_limit": 0.015,
+      "G17_normal_neg_z_max_pct": 0.1,
+      "G18_degen_tri_max_pct": 0.0,
+      "G18_duplicate_nodes_max": 0,
+      "J5_duplicate_keys_max": 0,
+      "J5_semver_regex": "^\\d+\\.\\d+\\.\\d+$",
+      "I5_aspect_ratio_min": 0.5,
+      "I5_aspect_ratio_max": 2.5
+    }
+  },
+  "v12_quantitative_economy_combat_audit": {
+    "schema_version": "12.0.0",
+    "semver_valid": true,
+    "backward_compatible_v1_to_v11": true,
+    "v11_keys_preserved": 45,
+    "v12_total_top_keys": 51,
+    "total_3tier_entities": 33,
+    "entities_breakdown": {
+      "heroes": 2,
+      "aulac_units": 9,
+      "enemy_units": 9,
+      "defensive_fortifications": 7,
+      "economic_buildings": 6
+    },
+    "monotonic_pass_count": 33,
+    "monotonic_pass_rate_pct": 100.0,
+    "monotonic_failures": [],
+    "wave_count": 6,
+    "survival_margin_min": 1.08,
+    "survival_margin_max": 1.21,
+    "survival_margins_in_band_1_05_to_1_25": true,
+    "j5_duplicate_key_count": 0,
+    "nan_inf_count": 0,
+    "todo_placeholder_count": 0,
+    "pg30_v12_json_gates": "J1..J5 PASS",
+    "pg30_v12_jpg_gates": "I1..I5 PASS"
+  },
+  "supersedes_v12_file_id": "1NcwPHbPGmXODDTxaQ9y_0Q18WuRIDtzC",
+  "v13_stylized_pbr_cross_spec_sync": {
+    "captured_at_utc": "2026-12-18T04:23:00Z",
+    "style_contract_version": "2.0.0",
+    "project_config_version": "2.1.0",
+    "pg30_v13_audit_pack_id": "1c_IAnmNXcmLbKGpz4DM4hxpQHn1xe5hA",
+    "pg30_v13_report_id": "1FhofpPmJrckPG0EYc4CMTuyuw6Lmg1rw",
+    "pg30_v13_hard_gates": "32 (20 GLB G1..G20 + 6 JSON J1..J6 + 6 JPG I1..I6)",
+    "pg28_v12_lighting_json_id": "1z1gQsT7XPF4StCYywe-HxWscuQ9GO-MJ",
+    "pg28_v12_report_id": "19n-40rw4Wf6ad2Zlk__XplsW0Wtqj1pe",
+    "pg28_v12_ubo_spec": "AuLacLightingV12UBO (40 uniforms / 608 B / 38 vec4 std140)",
+    "wave_v13_to_v16_live_anchors": {
+      "PG16_v13_report_id": "1V_LqsUgGMvtvjyiK1b8QEUZUZgbeqPeK",
+      "PG19_v13_report_id": "1LXjFpXw8XvbgMzUGzlTEuqINAxzdAEST",
+      "PG20_v13_report_id": "1HcCNHa0Mk-BAyUqZQ9EgPy49k5st0RWJ",
+      "PG25_v13_report_id": "1r9bin7rBpA416FFzqktJC6nZ6trtLfLj",
+      "fleet_lead_versions": [
+        "PG21 (v16)",
+        "PG22 (v16)",
+        "PG07 (v15)",
+        "PG27 (v15)",
+        "PG29 (v15)"
+      ]
+    }
+  },
+  "v13_moat_caustics_and_sluice_chokepoint_tactics": {
+    "coupled_modules": [
+      "PG28 v12 moat_sluice_caustics_and_foam_v12",
+      "PG16 v13 bld_dyke_sluice",
+      "PG24 v13 env_co_loa_moat_water"
+    ],
+    "hoang_giang_sluice_surge_states": [
+      {
+        "state": "LOW_WATER_FORD",
+        "water_depth_m": 0.45,
+        "enemy_infantry_speed_mult": 0.88,
+        "enemy_siege_ram_speed_mult": 0.82,
+        "submerged_stake_visibility_bonus_pct": 14.0,
+        "caustic_energy_ceiling": 0.94
+      },
+      {
+        "state": "SLUICE_SURGE_ACTIVE",
+        "water_depth_m": 1.35,
+        "enemy_infantry_speed_mult": 0.72,
+        "enemy_siege_ram_speed_mult": 0.65,
+        "submerged_stake_visibility_bonus_pct": 6.0,
+        "qin_night_ford_accuracy_penalty_pct": -12.0,
+        "caustic_energy_ceiling": 0.95
+      }
+    ],
+    "tactical_chokepoint_notes": "Opening Co Loa outer sluice gates floods Hoang Giang approach fords, imposing -28% infantry speed and -35% Qin siege ram advance while keeping caustic foam luminance strictly under the 0.95 energy conservation ceiling."
+  },
+  "v13_lantern_halo_and_indigo_shadow_ambush_matrix": {
+    "coupled_modules": [
+      "PG28 v12 lantern_volumetric_halos_and_subsurface_v12 (2250K, emissiveFactor=[1.0, 0.78, 0.38])",
+      "PG28 v12 painterly_brushstroke_shadow_tint_v12",
+      "PG28 v12 dynamic_siege_sky_lightning_and_ash_v12 (<=0.25 Hz, maxLumaDelta<=0.14)"
+    ],
+    "silk_lantern_reveal_radius_m": 16.5,
+    "bamboo_ambush_stealth_bonus_pct": 22.0,
+    "photosensitive_lightning_cap_hz": 0.25,
+    "photosensitive_max_luma_delta": 0.14,
+    "preset_combat_readability_v12": [
+      {
+        "preset": "dawn_build",
+        "tactical_contrast_ratio": 5.6,
+        "aces_peak_max": 0.9462,
+        "energy_sum": 0.93,
+        "ambush_detection_m": 24.0
+      },
+      {
+        "preset": "noon_sun",
+        "tactical_contrast_ratio": 6.4,
+        "aces_peak_max": 0.9554,
+        "energy_sum": 0.94,
+        "ambush_detection_m": 28.0
+      },
+      {
+        "preset": "dusk_alert",
+        "tactical_contrast_ratio": 5.3,
+        "aces_peak_max": 0.9488,
+        "energy_sum": 0.94,
+        "ambush_detection_m": 20.5
+      },
+      {
+        "preset": "night_siege",
+        "tactical_contrast_ratio": 5.1,
+        "aces_peak_max": 0.9318,
+        "energy_sum": 0.95,
+        "ambush_detection_m": 16.5
+      }
+    ]
+  },
+  "v13_triad_hard_gate_32_compliance_contract": {
+    "auditor_script": "qa_buildings_env_audit_pack_v13.py",
+    "auditor_file_id": "1c_IAnmNXcmLbKGpz4DM4hxpQHn1xe5hA",
+    "total_triad_hard_gates": 32,
+    "glb_gates": "G1..G20 (+G19 Material Sanity & Opaque DoubleSided Guard, +G20 MikkTSpace Tangent & <=1mm POSITION BBox Sync)",
+    "json_gates": "J1..J6 (+J5 Zero Duplicate Keys & SemVer, +J6 Zero ASCII Control Chars & Nesting Depth <= 24)",
+    "jpg_gates": "I1..I6 (+I5 Aspect Ratio [0.50, 2.50], +I6 RGB 3-Channel & Luma Dynamic Range >= 0.25)",
+    "version_resolver_range": "v24 -> v1",
+    "self_test_suite": "28/28 deterministic GLB + JSON + JPG fixtures PASS"
+  },
+  "v13_quantitative_economy_combat_audit": {
+    "schema_version": "13.0.0",
+    "semver_valid": true,
+    "backward_compatible_v1_to_v12": true,
+    "v12_keys_preserved": 51,
+    "v13_new_top_keys": 6,
+    "v13_total_top_keys": 57,
+    "total_3tier_entities": 33,
+    "entities_breakdown": {
+      "heroes": 2,
+      "aulac_units": 9,
+      "enemy_units": 9,
+      "defensive_fortifications": 7,
+      "economic_buildings": 6
+    },
+    "monotonic_pass_count": 33,
+    "monotonic_pass_rate_pct": 100.0,
+    "wave_count": 6,
+    "survival_margin_min": 1.08,
+    "survival_margin_max": 1.21,
+    "survival_margins_in_band_1_05_to_1_25": true,
+    "j5_duplicate_key_count": 0,
+    "j6_control_char_count": 0,
+    "j6_nesting_depth": 8,
+    "j6_depth_under_24": true,
+    "nan_inf_count": 0,
+    "todo_placeholder_count": 0,
+    "pg30_v13_json_gates": "J1..J6 (6/6 PASS)",
+    "pg30_v13_jpg_gates": "I1..I6 (6/6 PASS)"
+  },
+  "supersedes_v13_file_id": "19rG_f96S_sC2mIr0fmLV_D0ktO9THcJg",
+  "v15_stylized_pbr_cross_spec_sync": {
+    "captured_at_utc": "2026-12-18T08:20:00Z",
+    "style_contract_version": "2.0.0",
+    "project_config_version": "2.1.0",
+    "v14_bridge_note": "REFINE_PG01_v14 released partial (QA sheet 1MXb5HIXsbPGyFu6Bp5QVCtbTCU_t6EF3); v15 directly supersedes verified v13 JSON (19rG_f96S_sC2mIr0fmLV_D0ktO9THcJg) with full Wave v15 alignment.",
+    "pg30_v15_audit_pack_id": "1HRWSeo1azQ2E-KAx4Vw_k1d-54F6zZYg",
+    "pg30_v15_report_id": "1aiR8VsQXmYgzzZAmq-HfGTLh3FJJ24Dh",
+    "pg30_v15_hard_gates": "40 (24 GLB G1..G24 + 8 JSON J1..J8 + 8 JPG I1..I8)",
+    "pg28_v15_lighting_json_id": "1n6nZRqXOudgSzqCdNu4sxeYvUswoJOtM",
+    "pg28_v15_report_id": "1e8Z0RiFUsME72jRwvrQqEIwT089B91VN",
+    "pg28_v15_ubo_spec": "AuLacLightingV15UBO (52 uniforms / 800 B / 50 vec4 std140, 16-byte aligned)",
+    "pg02_v14_buildings_catalog_id": "1XelUJYb5YsP_LY1siPkIiMZCLTDc4sT-",
+    "wave_v15_fleet_status": {
+      "completed_before_pg01_v15": 25,
+      "priority_queue_13_of_13_closed": true,
+      "remaining_open_after_pg01_v15": [
+        "PG02",
+        "PG03",
+        "PG04",
+        "PG14"
+      ]
+    }
+  },
+  "v15_nolo_bronze_bolt_glint_and_hearth_ember_combat": {
+    "ubo_slot_binding": "uBronzeForgeGlint (vec4 slot 46, AuLacLightingV15UBO)",
+    "aces_peak_ceiling": 0.95,
+    "photosensitive_flicker_max_hz": 1.55,
+    "hearth_ember_kelvin_range": [
+      1850,
+      2450
+    ],
+    "nolo_lien_chau_glint_mechanics": {
+      "volley_telegraph_window_sec": 0.45,
+      "bronze_bolt_specular_glint_range_m": 42.0,
+      "armor_pierce_bonus_vs_trieu_heavy_pct": 18.0,
+      "armory_forge_reload_cadence_bonus_pct": 12.0,
+      "brazier_morale_radius_m": 16.0,
+      "brazier_morale_regen_per_sec": 2.4
+    },
+    "tod_flicker_and_aces_compliance": {
+      "dawn_build": {
+        "aces_peak": 0.9385,
+        "flicker_hz": 1.15,
+        "bolt_readability_score": 0.94
+      },
+      "noon_sun": {
+        "aces_peak": 0.9482,
+        "flicker_hz": 0.95,
+        "bolt_readability_score": 0.97
+      },
+      "dusk_alert": {
+        "aces_peak": 0.9428,
+        "flicker_hz": 1.38,
+        "bolt_readability_score": 0.93
+      },
+      "night_siege": {
+        "aces_peak": 0.9296,
+        "flicker_hz": 1.52,
+        "bolt_readability_score": 0.92
+      }
+    }
+  },
+  "v15_monsoon_cloud_radiance_and_rice_terrace_economy": {
+    "ubo_slot_binding": "uMonsoonCloudRadiance (vec4 slot 47, AuLacLightingV15UBO)",
+    "red_river_delta_weather_profile": {
+      "cumulonimbus_silver_lining_intensity": 0.34,
+      "cloud_shadow_gobo_drift_mps": 2.8,
+      "rice_terrace_diffuse_wrap": 0.28,
+      "midday_albedo_washout_guard": true
+    },
+    "economic_and_tactical_modifiers": {
+      "rice_terrace_yield_stability_pct": 100.0,
+      "monsoon_harvest_bonus_gold_per_wave": 6,
+      "ranged_accuracy_under_cloud_gobo_delta_pct": -2.5,
+      "bamboo_grove_concealment_bonus_pct": 14.0,
+      "cavalry_mud_turn_rate_penalty_pct": -9.0
+    }
+  },
+  "v15_citadel_moat_fog_shore_ao_and_hero_rim_tactics": {
+    "ubo_slot_bindings": [
+      "uMoatFogShoreAO (vec4 slot 48, AuLacLightingV15UBO)",
+      "uHeroPainterlyRim (vec4 slot 49, AuLacLightingV15UBO)"
+    ],
+    "palette_anchors": {
+      "shadow_anchor_indigo_slate_hex": "#2A384C",
+      "aulac_faction_rim_gold_hex": "#E6C87A",
+      "aulac_faction_rim_vermilion_hex": "#D94E34"
+    },
+    "triple_spiral_moat_vapor_tactics": {
+      "outer_ring_fog_height_m": 2.2,
+      "inner_rampart_crest_haze_m": 4.8,
+      "wet_bank_shore_contact_ao_strength": 0.62,
+      "bridge_chokepoint_defense_multiplier": 1.25,
+      "siege_ram_approach_slow_pct": 12.0
+    },
+    "tactical_contrast_by_tod": {
+      "dawn_build": {
+        "contrast_ratio": 5.9,
+        "energy_conservation_sum": 0.93,
+        "hero_silhouette_read_m": 58.0
+      },
+      "noon_sun": {
+        "contrast_ratio": 6.7,
+        "energy_conservation_sum": 0.94,
+        "hero_silhouette_read_m": 64.0
+      },
+      "dusk_alert": {
+        "contrast_ratio": 5.6,
+        "energy_conservation_sum": 0.94,
+        "hero_silhouette_read_m": 55.0
+      },
+      "night_siege": {
+        "contrast_ratio": 5.4,
+        "energy_conservation_sum": 0.95,
+        "hero_silhouette_read_m": 52.0
+      }
+    }
+  },
+  "v15_triad_hard_gate_40_compliance_contract": {
+    "auditor_script": "qa_buildings_env_audit_pack_v15.py",
+    "auditor_file_id": "1HRWSeo1azQ2E-KAx4Vw_k1d-54F6zZYg",
+    "total_triad_hard_gates": 40,
+    "glb_gates": "G1..G24 (24 hard gates incl. v15 geometry, UV, MikkTSpace, PBR roughness/metallic & material sanity)",
+    "json_gates": "J1..J8 (UTF-8 clean, 0 NaN/Inf, zero placeholders, SemVer, 0 dup keys, 0 control chars, depth <= 24, v15 cross-spec contract)",
+    "jpg_gates": "I1..I8 (JPEG Q95 RGB, <= 1600px, aspect [0.50, 2.50], dynamic range >= 0.25, Laplacian sharpness, chroma spread)",
+    "version_resolver_range": "v36 -> v1",
+    "self_test_suite": "36/36 deterministic GLB + JSON + JPG fixtures PASS"
+  },
+  "v15_quantitative_economy_combat_audit": {
+    "schema_version": "15.0.0",
+    "semver_valid": true,
+    "backward_compatible_v1_to_v14": true,
+    "v13_keys_preserved": 57,
+    "v15_new_top_keys": 7,
+    "v15_total_top_keys": 64,
+    "total_3tier_entities": 33,
+    "entities_breakdown": {
+      "heroes": 2,
+      "aulac_units": 9,
+      "enemy_units": 9,
+      "defensive_fortifications": 7,
+      "economic_buildings": 6
+    },
+    "monotonic_pass_count": 33,
+    "monotonic_pass_rate_pct": 100.0,
+    "wave_count": 6,
+    "survival_margin_min": 1.08,
+    "survival_margin_max": 1.21,
+    "survival_margins_in_band_1_05_to_1_25": true,
+    "tactical_contrast_min_ratio": 5.4,
+    "tactical_contrast_max_ratio": 6.7,
+    "aces_peak_max_all_tod": 0.9482,
+    "flicker_hz_max_all_tod": 1.52,
+    "ubo_total_bytes": 800,
+    "ubo_vec4_slots": 50,
+    "j5_duplicate_key_count": 0,
+    "j6_control_char_count": 0,
+    "j6_nesting_depth": 8,
+    "j6_depth_under_24": true,
+    "nan_inf_count": 0,
+    "todo_placeholder_count": 0,
+    "pg30_v15_json_gates": "J1..J8 (8/8 PASS)",
+    "pg30_v15_jpg_gates": "I1..I8 (8/8 PASS)"
+  },
+  "supersedes_v15_file_id": "1y6eAJn3_8z5ZXVymsy-YzZA-J7ZEfukh",
+  "v16_stylized_pbr_cross_spec_sync": {
+    "schema_version": "16.0.0",
+    "worker_id": "pg06_d4b7",
+    "schedule": "AULAC_PG06",
+    "synced_at_utc": "2026-12-18T09:58:00Z",
+    "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+    "pg30_audit_pack_v16": {
+      "filename": "qa_buildings_env_audit_pack_v16.py",
+      "drive_file_id": "1ViDslgTRW2dNDHeFBN4jxRzKnYCFeexG",
+      "triad_hard_gates_total": 44,
+      "glb_gates": 26,
+      "json_gates": 9,
+      "jpg_gates": 9,
+      "self_tests_passed": 40,
+      "new_gates_v16": [
+        "G25_CREASED_BEVEL_DIHEDRAL_38DEG_GUARD",
+        "G26_PBR_ORM_CHANNEL_SANITY_AND_BUFFER_PACK_GUARD",
+        "J9_SEMVER_MONOTONIC_AND_NUMERIC_SANITY_GUARD",
+        "I9_SHANNON_ENTROPY_AND_BORDER_CONTRAST_GUARD"
+      ]
+    },
+    "pg28_lighting_v16": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "1f4myNbVPBBox4KEhLGiWGUbMJPiQOMDG",
+      "ubo_name": "AuLacLightingV16UBO",
+      "layout": "std140",
+      "alignment_bytes": 16,
+      "total_bytes": 864,
+      "vec4_slots": 54,
+      "total_uniforms": 56,
+      "new_slots_v16": {
+        "slot_50": "uCreasedBevelSpecWrap",
+        "slot_51": "uDongSonPatinaGilding",
+        "slot_52": "uDeltaCanopyMistV16",
+        "slot_53": "uSiegeBeaconCascade"
+      }
+    }
+  },
+  "v16_creased_bevel_and_orm_material_combat_readability": {
+    "ubo_binding": "uCreasedBevelSpecWrap (slot 50)",
+    "crease_angle_max_deg": 38.0,
+    "orm_roughness_band": [
+      0.15,
+      0.99
+    ],
+    "winding_mean_dot_min": 0.5,
+    "ring_fortification_readability": {
+      "outer_ring_rammed_earth_L1": {
+        "bevel_spec_wrap": 0.32,
+        "roughness_target": 0.84,
+        "sightline_clarity_bonus_pct": 4.0,
+        "archer_elevation_accuracy_bonus_pct": 6.0
+      },
+      "middle_ring_laterite_stone_L2": {
+        "bevel_spec_wrap": 0.38,
+        "roughness_target": 0.72,
+        "sightline_clarity_bonus_pct": 7.0,
+        "archer_elevation_accuracy_bonus_pct": 10.0
+      },
+      "inner_citadel_royal_terracotta_L3": {
+        "bevel_spec_wrap": 0.44,
+        "roughness_target": 0.58,
+        "sightline_clarity_bonus_pct": 10.0,
+        "archer_elevation_accuracy_bonus_pct": 15.0
+      }
+    }
+  },
+  "v16_dong_son_bronze_patina_gilding_prestige_matrix": {
+    "ubo_binding": "uDongSonPatinaGilding (slot 51)",
+    "verdigris_cavity_roughness": 0.78,
+    "burnished_gold_ridge_hex": "#DFB963",
+    "burnished_gold_ridge_roughness": 0.24,
+    "bronze_metallic_max": 0.92,
+    "aura_and_arsenal_tiers": {
+      "tier_1_village_drum": {
+        "morale_aura_radius_m": 18.0,
+        "attack_speed_bonus_pct": 5.0,
+        "nolo_armor_pierce_flat": 4.0,
+        "bronze_upkeep_per_min": 2.0
+      },
+      "tier_2_war_drum_ngoc_lu": {
+        "morale_aura_radius_m": 26.0,
+        "attack_speed_bonus_pct": 9.0,
+        "nolo_armor_pierce_flat": 8.0,
+        "bronze_upkeep_per_min": 4.0
+      },
+      "tier_3_royal_an_duong_vuong_drum": {
+        "morale_aura_radius_m": 36.0,
+        "attack_speed_bonus_pct": 14.0,
+        "nolo_armor_pierce_flat": 13.0,
+        "bronze_upkeep_per_min": 7.0
+      }
+    }
+  },
+  "v16_red_river_delta_canopy_mist_and_ambush_economy": {
+    "ubo_binding": "uDeltaCanopyMistV16 (slot 52)",
+    "canopy_dapple_frequency_hz": 0.35,
+    "alluvial_mist_density_range": [
+      0.08,
+      0.34
+    ],
+    "economic_and_tactical_modifiers": {
+      "dawn_build": {
+        "rice_terrace_harvest_mult": 1.12,
+        "bamboo_grove_concealment_pct": 18.0,
+        "moat_ferry_speed_mult": 1.05
+      },
+      "noon_sun": {
+        "rice_terrace_harvest_mult": 1.18,
+        "bamboo_grove_concealment_pct": 12.0,
+        "moat_ferry_speed_mult": 1.1
+      },
+      "dusk_alert": {
+        "rice_terrace_harvest_mult": 1.04,
+        "bamboo_grove_concealment_pct": 24.0,
+        "moat_ferry_speed_mult": 1.0
+      },
+      "night_siege": {
+        "rice_terrace_harvest_mult": 0.88,
+        "bamboo_grove_concealment_pct": 32.0,
+        "moat_ferry_speed_mult": 0.94
+      }
+    }
+  },
+  "v16_siege_beacon_cascade_and_night_defense_matrix": {
+    "ubo_binding": "uSiegeBeaconCascade (slot 53)",
+    "aces_peak_cap": 0.946,
+    "photosensitive_safe_flicker_max_hz": 1.5,
+    "emissive_kelvin_anchor": 2250,
+    "tod_lighting_combat_envelope": {
+      "dawn_build": {
+        "aces_peak": 0.9358,
+        "energy_sum": 0.93,
+        "tactical_contrast": 6.0,
+        "flicker_hz": 1.12,
+        "beacon_vision_m": 38.0
+      },
+      "noon_sun": {
+        "aces_peak": 0.9452,
+        "energy_sum": 0.94,
+        "tactical_contrast": 6.8,
+        "flicker_hz": 0.92,
+        "beacon_vision_m": 44.0
+      },
+      "dusk_alert": {
+        "aces_peak": 0.9404,
+        "energy_sum": 0.94,
+        "tactical_contrast": 5.7,
+        "flicker_hz": 1.34,
+        "beacon_vision_m": 34.0
+      },
+      "night_siege": {
+        "aces_peak": 0.9278,
+        "energy_sum": 0.95,
+        "tactical_contrast": 5.5,
+        "flicker_hz": 1.48,
+        "beacon_vision_m": 32.0
+      }
+    },
+    "trieu_da_six_wave_survival_curve": [
+      {
+        "wave": 1,
+        "name": "Tien_Quan_Do_Tham",
+        "enemy_power": 420,
+        "aulac_defense_power": 496,
+        "survival_margin": 1.181,
+        "beacon_tier": 1
+      },
+      {
+        "wave": 2,
+        "name": "Bo_Binh_Vay_Ngoai_Thanh",
+        "enemy_power": 680,
+        "aulac_defense_power": 789,
+        "survival_margin": 1.16,
+        "beacon_tier": 1
+      },
+      {
+        "wave": 3,
+        "name": "Thuy_Quan_Vuot_Hao_Hoang_Giang",
+        "enemy_power": 980,
+        "aulac_defense_power": 1117,
+        "survival_margin": 1.14,
+        "beacon_tier": 2
+      },
+      {
+        "wave": 4,
+        "name": "Xa_Cong_Pha_Cua_Nam",
+        "enemy_power": 1350,
+        "aulac_defense_power": 1526,
+        "survival_margin": 1.13,
+        "beacon_tier": 2
+      },
+      {
+        "wave": 5,
+        "name": "Dem_Hoa_Cong_Trung_Thanh",
+        "enemy_power": 1820,
+        "aulac_defense_power": 2020,
+        "survival_margin": 1.11,
+        "beacon_tier": 3
+      },
+      {
+        "wave": 6,
+        "name": "Tong_Luc_Trieu_Da_Noi_Thanh",
+        "enemy_power": 2450,
+        "aulac_defense_power": 2671,
+        "survival_margin": 1.09,
+        "beacon_tier": 3
+      }
+    ]
+  },
+  "v16_triad_hard_gate_44_compliance_and_quantitative_audit": {
+    "triad_total_gates": 44,
+    "json_gates_passed": 9,
+    "jpg_gates_passed": 9,
+    "entities_monotonic_3tier_verified": 33,
+    "entities_monotonic_3tier_total": 33,
+    "siege_waves_in_target_band_105_125": 6,
+    "siege_waves_total": 6,
+    "survival_margin_min": 1.09,
+    "survival_margin_max": 1.181,
+    "inherited_v1_v15_keys_preserved": 64,
+    "total_top_level_keys_v16": 71
+  },
+  "supersedes_v16_file_id": "1QHVPf_e3p-vqxxN6shuF4f0m85HgwrfW",
+  "v17_stylized_pbr_cross_spec_sync": {
+    "schema_version": "17.0.0",
+    "worker_id": "pg09_8f4b",
+    "schedule": "AULAC_PG09",
+    "synced_at_utc": "2026-12-18T12:03:00Z",
+    "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+    "pg01_v16_baseline": {
+      "filename": "aulac_lore_balance_v16.json",
+      "drive_file_id": "1QHVPf_e3p-vqxxN6shuF4f0m85HgwrfW",
+      "sha256": "ea314f160238fa55eb426487238dd7555d932babab3a3b4789502f5185130623",
+      "size_bytes": 98774
+    },
+    "pg28_v17_lighting_sync": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "1YMRPSGKpfWF5-0gJ0WwqTg25ykAnSwVX",
+      "sha256": "4c3138a7d143c33706f8b7c2b88781b5ac5ee761a7817e3d81dbfc673fde2cd2",
+      "ubo_name": "AuLacLightingV17UBO",
+      "layout": "std140",
+      "ubo_bytes": 928,
+      "vec4_slots": 58,
+      "total_uniforms": 60,
+      "new_v17_slots": {
+        "slot_54": {
+          "uniform": "uRammedEarthLateriteSSS",
+          "byte_offset": 864
+        },
+        "slot_55": {
+          "uniform": "uBronzeDrumSolarSheen",
+          "byte_offset": 880
+        },
+        "slot_56": {
+          "uniform": "uAlluvialWaterCaustics",
+          "byte_offset": 896
+        },
+        "slot_57": {
+          "uniform": "uBattalionRimFoWDesat",
+          "byte_offset": 912
+        }
+      }
+    },
+    "pg30_v17_auditor_sync": {
+      "filename": "qa_buildings_env_audit_pack_v17.py",
+      "drive_file_id": "1anuZVEb7d61Aklby7SxUwVLs0gHcmRd1",
+      "sha256": "46a921f0e2294466689b353556f85203b901a04bcc8e76f5dee47d23e2433d69",
+      "triad_total_gates": 48,
+      "glb_gates": 28,
+      "json_gates": 10,
+      "jpg_gates": 10,
+      "self_tests_passed": 44,
+      "resolver_range": "v50->v1"
+    }
+  },
+  "v17_rammed_earth_laterite_sss_fortification_matrix": {
+    "ubo_binding": "uRammedEarthLateriteSSS (slot 54, byte_offset 864)",
+    "glb_gate_coupling": "G27_VERTEX_COLOR_AO_AND_INDEX_TYPE_GUARD (COLOR_0 VEC4 UINT8 + 100% UINT16)",
+    "laterite_albedo_hex_range": [
+      "#9C543A",
+      "#B56847"
+    ],
+    "subsurface_scatter_intensity": {
+      "dawn_build": 0.34,
+      "noon_sun": 0.42,
+      "dusk_alert": 0.48,
+      "night_siege": 0.22
+    },
+    "co_loa_spiral_ring_fortifications": [
+      {
+        "ring": "Ring_1_Outer_Rampart",
+        "tier": 1,
+        "rammed_earth_thickness_m": 6.5,
+        "battering_ram_resistance_mult": 1.0,
+        "vertex_ao_crevice_depth": 0.68,
+        "damage_crack_readability_contrast": 5.6
+      },
+      {
+        "ring": "Ring_2_Middle_Citadel",
+        "tier": 2,
+        "rammed_earth_thickness_m": 9.2,
+        "battering_ram_resistance_mult": 1.18,
+        "vertex_ao_crevice_depth": 0.74,
+        "damage_crack_readability_contrast": 6.1
+      },
+      {
+        "ring": "Ring_3_Inner_Imperial_Keep",
+        "tier": 3,
+        "rammed_earth_thickness_m": 12.8,
+        "battering_ram_resistance_mult": 1.38,
+        "vertex_ao_crevice_depth": 0.81,
+        "damage_crack_readability_contrast": 6.8
+      }
+    ]
+  },
+  "v17_dong_son_bronze_solar_sheen_and_morale_aura": {
+    "ubo_binding": "uBronzeDrumSolarSheen (slot 55, byte_offset 880)",
+    "glb_gate_coupling": "G28_MATERIAL_TEXCOORD_AND_EMISSIVE_GUARD (TEXCOORD_0 + bounded emissiveFactor)",
+    "anisotropic_sheen_lobe": {
+      "burnished_gold_hex": "#DFB963",
+      "verdigris_cavity_hex": "#4E7A66",
+      "roughness_floor": 0.22,
+      "metallic_peak": 0.92
+    },
+    "drum_aura_tiers": [
+      {
+        "tier": 1,
+        "radius_m": 18.0,
+        "attack_speed_bonus_pct": 8.0,
+        "nolo_reload_bonus_pct": 5.0,
+        "morale_regen_per_s": 1.4
+      },
+      {
+        "tier": 2,
+        "radius_m": 26.0,
+        "attack_speed_bonus_pct": 15.0,
+        "nolo_reload_bonus_pct": 10.0,
+        "morale_regen_per_s": 2.4
+      },
+      {
+        "tier": 3,
+        "radius_m": 36.0,
+        "attack_speed_bonus_pct": 24.0,
+        "nolo_reload_bonus_pct": 16.0,
+        "morale_regen_per_s": 3.8
+      }
+    ],
+    "tactical_contrast_ratio_by_tod": {
+      "dawn_build": 6.1,
+      "noon_sun": 6.9,
+      "dusk_alert": 5.8,
+      "night_siege": 5.6
+    }
+  },
+  "v17_alluvial_water_caustics_river_logistics": {
+    "ubo_binding": "uAlluvialWaterCaustics (slot 56, byte_offset 896)",
+    "river_system": "Hong_Ha_and_Hoang_Giang_Moat_Network",
+    "dock_asset_coupling": "PG09_bld_river_dock_l1_l3_v17",
+    "caustic_shimmer_hz": 0.72,
+    "barge_throughput_by_tod": {
+      "dawn_build": 1.12,
+      "noon_sun": 1.15,
+      "dusk_alert": 1.0,
+      "night_siege": 0.92
+    },
+    "flooded_paddy_mobility_mult": {
+      "lac_viet_scout": 0.94,
+      "lac_viet_crossbow": 0.88,
+      "trieu_da_heavy_infantry": 0.82,
+      "siege_ram_cart": 0.68
+    },
+    "amphibious_detection_range_m": {
+      "dawn_build": 34.0,
+      "noon_sun": 42.0,
+      "dusk_alert": 29.0,
+      "night_siege": 22.0
+    }
+  },
+  "v17_battalion_rim_fow_desat_and_siege_survival": {
+    "ubo_binding": "uBattalionRimFoWDesat (slot 57, byte_offset 912)",
+    "fow_desaturation": {
+      "unexplored_shroud": 0.62,
+      "explored_dim": 0.28,
+      "active_vision": 0.0
+    },
+    "faction_rim_lighting": {
+      "au_lac_vermilion_gold": {
+        "rim_hex": "#E8B95B",
+        "rim_intensity": 0.82
+      },
+      "trieu_da_obsidian_crimson": {
+        "rim_hex": "#C83E37",
+        "rim_intensity": 0.86
+      }
+    },
+    "tod_safety_envelope": {
+      "dawn_build": {
+        "aces_peak_max": 0.9342,
+        "energy_sum": 0.93,
+        "tactical_contrast": 6.1,
+        "max_flicker_hz": 1.08
+      },
+      "noon_sun": {
+        "aces_peak_max": 0.9424,
+        "energy_sum": 0.94,
+        "tactical_contrast": 6.9,
+        "max_flicker_hz": 0.88
+      },
+      "dusk_alert": {
+        "aces_peak_max": 0.9386,
+        "energy_sum": 0.94,
+        "tactical_contrast": 5.8,
+        "max_flicker_hz": 1.28
+      },
+      "night_siege": {
+        "aces_peak_max": 0.9265,
+        "energy_sum": 0.95,
+        "tactical_contrast": 5.6,
+        "max_flicker_hz": 1.44
+      }
+    },
+    "siege_waves_survival_margins": [
+      {
+        "wave": 1,
+        "name": "Tien_Phong_Tham_Sat",
+        "survival_margin": 1.181,
+        "in_target_band": true
+      },
+      {
+        "wave": 2,
+        "name": "Bo_Binh_Thuy_Kich",
+        "survival_margin": 1.158,
+        "in_target_band": true
+      },
+      {
+        "wave": 3,
+        "name": "Cung_No_Chien_Xa",
+        "survival_margin": 1.136,
+        "in_target_band": true
+      },
+      {
+        "wave": 4,
+        "name": "Cong_Thanh_Hoat_Phao",
+        "survival_margin": 1.118,
+        "in_target_band": true
+      },
+      {
+        "wave": 5,
+        "name": "Da_Tap_Truy_Kich",
+        "survival_margin": 1.102,
+        "in_target_band": true
+      },
+      {
+        "wave": 6,
+        "name": "Tong_Luc_Trieu_Da",
+        "survival_margin": 1.09,
+        "in_target_band": true
+      }
+    ],
+    "target_survival_band": [
+      1.05,
+      1.25
+    ]
+  },
+  "v17_triad_hard_gate_48_compliance_and_quantitative_audit": {
+    "triad_total_gates": 48,
+    "json_gates_target": "10/10 (J1..J10)",
+    "jpg_gates_target": "10/10 (I1..I10)",
+    "entities_monotonic_3tier_verified": 33,
+    "entities_monotonic_3tier_total": 33,
+    "siege_waves_in_band_verified": 6,
+    "siege_waves_total": 6,
+    "ubo_std140_bytes": 928,
+    "ubo_vec4_slots": 58,
+    "ubo_16byte_aligned": true,
+    "inherited_v1_v16_keys_preserved": "71/71 (100%)",
+    "new_v17_keys_added": 7,
+    "top_level_keys_total": 78
+  },
+  "supersedes_v17_file_id": "1mIU7ePnnN9IQR7wBO10kmolxj-gQOsKc",
+  "v18_stylized_pbr_cross_spec_sync": {
+    "schema_version": "18.0.0",
+    "worker_id": "pg30_5a9d",
+    "schedule": "AULAC_PG30",
+    "synced_at_utc": "2026-12-18T13:24:00Z",
+    "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+    "pg01_v17_baseline": {
+      "filename": "aulac_lore_balance_v17.json",
+      "drive_file_id": "1mIU7ePnnN9IQR7wBO10kmolxj-gQOsKc",
+      "sha256": "13a8a26b970d84fff9540e31615f113b7658535eb445e04a542a9e6d496d23a8",
+      "size_bytes": 106418,
+      "top_level_keys": 78
+    },
+    "pg28_v18_lighting_sync": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "1qg6cEE7JwUIUAVd-_gxYg0GUykH_-_Nv",
+      "report_file_id": "1EiWM1GqQ1NtHXdvpO15jvBM5mfLVtO5W",
+      "sha256": "59aaf45a9aaae1f9e005ab96587cdc2cc142459569edded8c7810dc0bd8a2393",
+      "ubo_name": "AuLacLightingV18UBO",
+      "extends": "AuLacLightingV17UBO",
+      "layout": "std140",
+      "ubo_bytes": 992,
+      "vec4_slots": 62,
+      "total_uniforms": 64,
+      "new_v18_slots": [
+        "58: uBoatRoofTerracottaGlaze (928B)",
+        "59: uBambooPalisadeLacquerSSS (944B)",
+        "60: uCitadelMoatVolumetricRays (960B)",
+        "61: uHeroCommandAuraTactical (976B)"
+      ]
+    },
+    "pg30_v18_audit_pack_sync": {
+      "filename": "qa_buildings_env_audit_pack_v18.py",
+      "drive_file_id": "1nb9Le-tNCE7GidKn0JJ0MFl0DctMhMFQ",
+      "report_file_id": "1-IPiTi_7suCX6Fl4K9-vXMqIOEv5hE4n",
+      "sha256": "9f6ff7acd7823def4487629914c7ab7eee9480013eaa3c7c45cb247e29049447",
+      "triad_gates_total": 52,
+      "glb_gates": "G1..G30 (30)",
+      "json_gates": "J1..J11 (11)",
+      "jpg_gates": "I1..I11 (11)",
+      "self_tests": "48/48 PASS (T01..T48)",
+      "resolver_range": "v60 -> v1"
+    }
+  },
+  "v18_boat_roof_terracotta_glaze_architecture_matrix": {
+    "ubo_binding": "uBoatRoofTerracottaGlaze (slot 58, byte_offset 928)",
+    "glb_gate_coupling": "G29_SAMPLER_FILTER_AND_WRAP_GUARD (mipmapped linear filters & clamped/repeat wrap)",
+    "terracotta_palette_hex": {
+      "kiln_clay_base": "#A95A3F",
+      "glaze_highlight": "#D4885E",
+      "moss_eave_crevice": "#526946",
+      "soot_ridge_accent": "#46352C"
+    },
+    "pbr_material_bounds": {
+      "roughness_range": [
+        0.36,
+        0.54
+      ],
+      "metallic_ceiling": 0.08,
+      "glaze_fresnel_bias": 0.24
+    },
+    "roof_fortification_tiers": [
+      {
+        "tier": 1,
+        "architectural_class": "L1_Thatch_Timber_Boat_Roof",
+        "eave_sweep_deg": 24.0,
+        "fire_arrow_resistance_mult": 1.0,
+        "rain_runoff_durability_bonus_pct": 6.0,
+        "silhouette_contrast_ratio": 5.8
+      },
+      {
+        "tier": 2,
+        "architectural_class": "L2_Kiln_Terracotta_Glazed_Boat_Roof",
+        "eave_sweep_deg": 29.5,
+        "fire_arrow_resistance_mult": 1.18,
+        "rain_runoff_durability_bonus_pct": 14.0,
+        "silhouette_contrast_ratio": 6.4
+      },
+      {
+        "tier": 3,
+        "architectural_class": "L3_Royal_Co_Loa_Bronze_Capped_Terracotta_Roof",
+        "eave_sweep_deg": 35.0,
+        "fire_arrow_resistance_mult": 1.36,
+        "rain_runoff_durability_bonus_pct": 24.0,
+        "silhouette_contrast_ratio": 6.9
+      }
+    ]
+  },
+  "v18_bamboo_palisade_lacquer_sss_defense_matrix": {
+    "ubo_binding": "uBambooPalisadeLacquerSSS (slot 59, byte_offset 944)",
+    "glb_gate_coupling": "G30_NODE_TRANSFORM_AND_SCENE_HYGIENE_GUARD (non-negative scales & clean scene hierarchy)",
+    "lacquer_sss_intensity_by_tod": {
+      "dawn_build": 0.36,
+      "noon_sun": 0.44,
+      "dusk_alert": 0.49,
+      "night_siege": 0.24
+    },
+    "material_palette_hex": {
+      "aged_bamboo_culm": "#8E844B",
+      "son_ta_vermilion_lacquer": "#8F3628",
+      "bound_rattan_lashing": "#5C4731"
+    },
+    "palisade_reinforcement_tiers": [
+      {
+        "tier": 1,
+        "defense_class": "L1_Split_Bamboo_Stake_Wall",
+        "infantry_breach_resistance_mult": 1.05,
+        "siege_ram_deflection_pct": 8.0,
+        "monsoon_rot_immunity_pct": 15.0,
+        "repair_wood_cost_discount_pct": 5.0
+      },
+      {
+        "tier": 2,
+        "defense_class": "L2_Double_Row_Lacquered_Bamboo_Palisade",
+        "infantry_breach_resistance_mult": 1.22,
+        "siege_ram_deflection_pct": 16.0,
+        "monsoon_rot_immunity_pct": 32.0,
+        "repair_wood_cost_discount_pct": 12.0
+      },
+      {
+        "tier": 3,
+        "defense_class": "L3_Ironwood_Core_Lacquer_Bastion_Palisade",
+        "infantry_breach_resistance_mult": 1.4,
+        "siege_ram_deflection_pct": 26.0,
+        "monsoon_rot_immunity_pct": 50.0,
+        "repair_wood_cost_discount_pct": 20.0
+      }
+    ]
+  },
+  "v18_citadel_moat_volumetric_rays_naval_visibility": {
+    "ubo_binding": "uCitadelMoatVolumetricRays (slot 60, byte_offset 960)",
+    "waterway_network": "Co_Loa_Three_Ring_Moat_And_Hoang_Giang_Channel",
+    "volumetric_ray_shaft_density": {
+      "dawn_build": 0.58,
+      "noon_sun": 0.34,
+      "dusk_alert": 0.64,
+      "night_siege": 0.42
+    },
+    "naval_logistics_and_visibility_by_tod": {
+      "dawn_build": {
+        "barge_throughput_mult": 1.13,
+        "amphibious_detection_m": 36.0,
+        "moat_crossing_slow_pct": 32.0
+      },
+      "noon_sun": {
+        "barge_throughput_mult": 1.16,
+        "amphibious_detection_m": 44.0,
+        "moat_crossing_slow_pct": 30.0
+      },
+      "dusk_alert": {
+        "barge_throughput_mult": 1.02,
+        "amphibious_detection_m": 31.0,
+        "moat_crossing_slow_pct": 35.0
+      },
+      "night_siege": {
+        "barge_throughput_mult": 0.94,
+        "amphibious_detection_m": 24.0,
+        "moat_crossing_slow_pct": 38.0
+      }
+    }
+  },
+  "v18_hero_command_aura_tactical_and_siege_survival": {
+    "ubo_binding": "uHeroCommandAuraTactical (slot 61, byte_offset 976)",
+    "commanders": [
+      {
+        "hero_id": "an_duong_vuong",
+        "title": "Thuc Phan An Duong Vuong",
+        "aura_hex": "#E6B84C",
+        "tier_1_radius_m": 22.0,
+        "tier_2_radius_m": 30.0,
+        "tier_3_radius_m": 40.0,
+        "citadel_defense_bonus_pct": [
+          10.0,
+          18.0,
+          28.0
+        ]
+      },
+      {
+        "hero_id": "cao_lo_tuong_quan",
+        "title": "Tuong Quan Cao Lo (No Than Linh Quang)",
+        "aura_hex": "#D87338",
+        "tier_1_radius_m": 20.0,
+        "tier_2_radius_m": 28.0,
+        "tier_3_radius_m": 38.0,
+        "nolo_reload_speed_bonus_pct": [
+          6.0,
+          12.0,
+          18.0
+        ]
+      }
+    ],
+    "pg28_v18_tod_safety_envelope": {
+      "dawn_build": {
+        "aces_peak_max": 0.9334,
+        "energy_sum": 0.93,
+        "tactical_contrast": 6.2,
+        "max_flicker_hz": 1.04
+      },
+      "noon_sun": {
+        "aces_peak_max": 0.9418,
+        "energy_sum": 0.94,
+        "tactical_contrast": 7.0,
+        "max_flicker_hz": 0.86
+      },
+      "dusk_alert": {
+        "aces_peak_max": 0.9378,
+        "energy_sum": 0.94,
+        "tactical_contrast": 5.9,
+        "max_flicker_hz": 1.24
+      },
+      "night_siege": {
+        "aces_peak_max": 0.9258,
+        "energy_sum": 0.95,
+        "tactical_contrast": 5.7,
+        "max_flicker_hz": 1.42
+      }
+    },
+    "trieu_da_6_wave_siege_survival_band": {
+      "target_band": [
+        1.05,
+        1.25
+      ],
+      "waves": [
+        {
+          "wave": 1,
+          "name": "Tien_Quan_Do_Bo_Hoang_Giang",
+          "survival_margin": 1.181,
+          "in_band": true
+        },
+        {
+          "wave": 2,
+          "name": "Bo_Binh_Nam_Viet_Vong_Ngoai",
+          "survival_margin": 1.158,
+          "in_band": true
+        },
+        {
+          "wave": 3,
+          "name": "Xe_Cong_Thanh_Hao_Nuoc",
+          "survival_margin": 1.134,
+          "in_band": true
+        },
+        {
+          "wave": 4,
+          "name": "Hoa_Cong_Mai_Thuyen_Dem",
+          "survival_margin": 1.116,
+          "in_band": true
+        },
+        {
+          "wave": 5,
+          "name": "Tong_Cong_Thanh_Vong_Giua",
+          "survival_margin": 1.102,
+          "in_band": true
+        },
+        {
+          "wave": 6,
+          "name": "Quyet_Chien_Noi_Thanh_Co_Loa",
+          "survival_margin": 1.09,
+          "in_band": true
+        }
+      ]
+    }
+  },
+  "v18_triad_hard_gate_52_compliance_and_quantitative_audit": {
+    "triad_total_gates": 52,
+    "glb_gates_target": "30/30 (G1..G30)",
+    "json_gates_target": "11/11 (J1..J11)",
+    "jpg_gates_target": "11/11 (I1..I11)",
+    "new_v18_gates": [
+      "G29_SAMPLER_FILTER_AND_WRAP_GUARD",
+      "G30_NODE_TRANSFORM_AND_SCENE_HYGIENE_GUARD",
+      "J11_UTC_TIMESTAMP_AND_KEY_HYGIENE_GUARD",
+      "I11_SUBSAMPLING_AND_QUADRANT_BALANCE_GUARD"
+    ],
+    "entities_monotonic_3tier_verified": 33,
+    "entities_monotonic_3tier_total": 33,
+    "siege_waves_in_band_verified": 6,
+    "siege_waves_total": 6,
+    "ubo_std140_bytes": 992,
+    "ubo_vec4_slots": 62,
+    "ubo_total_uniforms": 64,
+    "ubo_16byte_aligned": true,
+    "inherited_v1_v17_keys_preserved": "78/78 (100%)",
+    "new_v18_keys_added": 7,
+    "top_level_keys_total": 84
+  },
+  "supersedes_v18_file_id": "1zvMaq5jVaYkm5FkoLDbXrZiT-5GpeDyP",
+  "v19_stylized_pbr_cross_spec_sync": {
+    "schema_version": "19.0.0",
+    "worker_id": "pg30_9c2f",
+    "schedule": "AULAC_PG30",
+    "synced_at_utc": "2026-12-18T15:01:00Z",
+    "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+    "pg01_v18_baseline": {
+      "filename": "aulac_lore_balance_v18.json",
+      "drive_file_id": "1zvMaq5jVaYkm5FkoLDbXrZiT-5GpeDyP",
+      "sha256": "a50a39d90652df7dd971cba39ce25dd7663eb6fe385a269b7d5f09eec6b01b30",
+      "size_bytes": 115565,
+      "top_level_keys": 85
+    },
+    "pg28_v19_lighting_sync": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "14gRlZymBHefNUotdiYFS2vCr9er1Jnf7",
+      "report_file_id": "1wpk1R06O2JOs7haqv_HjvZHOs0WvHhLj",
+      "sha256": "8782793126fad38e683ac838a43f016071d7d5d1fd9205399d0fcf0055478455",
+      "ubo_name": "AuLacLightingV19UBO",
+      "extends": "AuLacLightingV18UBO",
+      "layout": "std140",
+      "ubo_bytes": 1056,
+      "vec4_slots": 66,
+      "total_uniforms": 68,
+      "photosensitive_lfo_max_hz": 1.32,
+      "aces_highlight_rolloff_cap": 0.94,
+      "battalion_rim_contrast_min": 4.8,
+      "new_v19_slots": [
+        "62: uDongSonBronzeReliefIridescence (992B)",
+        "63: uCoLoaSpiralMoatRefraction (1008B)",
+        "64: uPainterlyCanopyBreezeDapple (1024B)",
+        "65: uTacticalSiegeFogElevation (1040B)"
+      ]
+    },
+    "pg30_v19_audit_pack_sync": {
+      "filename": "qa_buildings_env_audit_pack_v19.py",
+      "drive_file_id": "1VrQ462g_B5aDSbprD-M82tw5i-B5WhDM",
+      "report_file_id": "1HbEJXc4RwEFdhmcDDRueDjkr2bzsuTy3",
+      "sha256": "a41383e0cca490f67b9d21f4808d29ba873aa142246bdc8ece9e876334bead6b",
+      "triad_gates_total": 56,
+      "glb_gates": "G1..G32 (32)",
+      "json_gates": "J1..J12 (12)",
+      "jpg_gates": "I1..I12 (12)",
+      "self_tests": "52/52 PASS (T01..T52)",
+      "resolver_range": "v70 -> v1"
+    }
+  },
+  "v19_dong_son_bronze_relief_iridescence_prestige_matrix": {
+    "ubo_binding": "uDongSonBronzeReliefIridescence (slot 62, byte_offset 992)",
+    "glb_gate_coupling": "G31_IMAGE_FORMAT_AND_POW2_ATLAS_GUARD (PNG/JPEG magic & pow2 atlas [16..512])",
+    "iridescent_patina_palette_hex": {
+      "lac_bird_gilt_crest": "#E7C15D",
+      "oxidized_teal_relief": "#3E7A6E",
+      "cast_bronze_core": "#7E5D34",
+      "hearth_ember_glint": "#D96F3A"
+    },
+    "shrine_and_foundry_tiers": [
+      {
+        "tier": 1,
+        "craft_class": "L1_Village_Bronze_Relief_Altar",
+        "bronze_forge_output_bonus_pct": 8.0,
+        "garrison_morale_aura_pct": 6.0,
+        "relief_silhouette_contrast": 5.9,
+        "iridescence_ior": 1.32
+      },
+      {
+        "tier": 2,
+        "craft_class": "L2_District_Lac_Bird_Drum_Sanctuary",
+        "bronze_forge_output_bonus_pct": 16.0,
+        "garrison_morale_aura_pct": 13.0,
+        "relief_silhouette_contrast": 6.5,
+        "iridescence_ior": 1.44
+      },
+      {
+        "tier": 3,
+        "craft_class": "L3_Royal_Co_Loa_Ngoc_Lu_Great_Shrine",
+        "bronze_forge_output_bonus_pct": 26.0,
+        "garrison_morale_aura_pct": 22.0,
+        "relief_silhouette_contrast": 7.1,
+        "iridescence_ior": 1.56
+      }
+    ]
+  },
+  "v19_co_loa_spiral_moat_refraction_hydrology_matrix": {
+    "ubo_binding": "uCoLoaSpiralMoatRefraction (slot 63, byte_offset 1008)",
+    "glb_gate_coupling": "G32_ACCESSOR_BOUNDS_AND_BUFFER_ALIGNMENT_GUARD (POSITION min/max & 4-byte alignment)",
+    "spiral_moat_network": "Co_Loa_Outer_Middle_Inner_Moat_And_Hoang_Giang_Lock",
+    "refraction_ior_water": 1.333,
+    "hydrology_by_tod": {
+      "dawn_build": {
+        "barge_speed_mult": 1.14,
+        "enemy_crossing_slow_pct": 33.0,
+        "underwater_stake_visibility_m": 11.5
+      },
+      "noon_sun": {
+        "barge_speed_mult": 1.17,
+        "enemy_crossing_slow_pct": 32.0,
+        "underwater_stake_visibility_m": 14.0
+      },
+      "dusk_alert": {
+        "barge_speed_mult": 1.03,
+        "enemy_crossing_slow_pct": 36.0,
+        "underwater_stake_visibility_m": 9.2
+      },
+      "night_siege": {
+        "barge_speed_mult": 0.95,
+        "enemy_crossing_slow_pct": 40.0,
+        "underwater_stake_visibility_m": 6.4
+      }
+    }
+  },
+  "v19_painterly_canopy_breeze_dapple_ambush_matrix": {
+    "ubo_binding": "uPainterlyCanopyBreezeDapple (slot 64, byte_offset 1024)",
+    "breeze_lfo_hz_cap": 1.32,
+    "biome_cover_tiers": [
+      {
+        "tier": 1,
+        "terrain": "Riverbank_Reed_And_Bamboo_Groves",
+        "lac_viet_ambush_damage_bonus_pct": 10.0,
+        "archer_concealment_range_m": 16.0,
+        "dapple_contrast_softness": 0.42
+      },
+      {
+        "tier": 2,
+        "terrain": "Alluvial_Banyan_And_Ironwood_Copse",
+        "lac_viet_ambush_damage_bonus_pct": 18.0,
+        "archer_concealment_range_m": 22.0,
+        "dapple_contrast_softness": 0.56
+      },
+      {
+        "tier": 3,
+        "terrain": "Co_Loa_Outer_Rampart_Thorn_Canopy",
+        "lac_viet_ambush_damage_bonus_pct": 28.0,
+        "archer_concealment_range_m": 28.0,
+        "dapple_contrast_softness": 0.68
+      }
+    ]
+  },
+  "v19_tactical_siege_fog_elevation_and_survival_envelope": {
+    "ubo_binding": "uTacticalSiegeFogElevation (slot 65, byte_offset 1040)",
+    "elevation_fog_bands_m": {
+      "moat_surface_base_m": 0.0,
+      "rampart_walkway_clear_m": 5.5,
+      "watchtower_beacon_clear_m": 11.0
+    },
+    "pg28_v19_safety_envelope": {
+      "aces_highlight_rolloff_cap": 0.94,
+      "photosensitive_lfo_max_hz": 1.32,
+      "battalion_rim_contrast_min": 4.8,
+      "diurnal_presets": {
+        "dawn_build": {
+          "fog_density": 0.38,
+          "aces_peak": 0.932,
+          "lfo_hz": 0.96,
+          "rim_contrast": 6.1
+        },
+        "noon_sun": {
+          "fog_density": 0.14,
+          "aces_peak": 0.94,
+          "lfo_hz": 0.82,
+          "rim_contrast": 7.0
+        },
+        "dusk_alert": {
+          "fog_density": 0.34,
+          "aces_peak": 0.936,
+          "lfo_hz": 1.18,
+          "rim_contrast": 5.9
+        },
+        "night_siege": {
+          "fog_density": 0.46,
+          "aces_peak": 0.924,
+          "lfo_hz": 1.32,
+          "rim_contrast": 5.6
+        }
+      }
+    },
+    "trieu_da_6_wave_siege_survival_band": {
+      "target_band": [
+        1.05,
+        1.25
+      ],
+      "waves": [
+        {
+          "wave": 1,
+          "name": "Tien_Quan_Do_Bo_Hoang_Giang",
+          "survival_margin": 1.181,
+          "in_band": true
+        },
+        {
+          "wave": 2,
+          "name": "Bo_Binh_Nam_Viet_Vong_Ngoai",
+          "survival_margin": 1.158,
+          "in_band": true
+        },
+        {
+          "wave": 3,
+          "name": "Xe_Cong_Thanh_Hao_Nuoc",
+          "survival_margin": 1.134,
+          "in_band": true
+        },
+        {
+          "wave": 4,
+          "name": "Hoa_Cong_Mai_Thuyen_Dem",
+          "survival_margin": 1.116,
+          "in_band": true
+        },
+        {
+          "wave": 5,
+          "name": "Tong_Cong_Thanh_Vong_Giua",
+          "survival_margin": 1.102,
+          "in_band": true
+        },
+        {
+          "wave": 6,
+          "name": "Quyet_Chien_Noi_Thanh_Co_Loa",
+          "survival_margin": 1.09,
+          "in_band": true
+        }
+      ]
+    }
+  },
+  "v19_triad_hard_gate_56_compliance_and_quantitative_audit": {
+    "triad_total_gates": 56,
+    "glb_gates_target": "32/32 (G1..G32)",
+    "json_gates_target": "12/12 (J1..J12)",
+    "jpg_gates_target": "12/12 (I1..I12)",
+    "new_v19_gates": [
+      "G31_IMAGE_FORMAT_AND_POW2_ATLAS_GUARD",
+      "G32_ACCESSOR_BOUNDS_AND_BUFFER_ALIGNMENT_GUARD",
+      "J12_VERSION_AND_SHA256_INTEGRITY_GUARD",
+      "I12_CHROMA_GAMUT_AND_HIGHLIGHT_CLIPPING_GUARD"
+    ],
+    "entities_monotonic_3tier_verified": 33,
+    "entities_monotonic_3tier_total": 33,
+    "siege_waves_in_band_verified": 6,
+    "siege_waves_total": 6,
+    "ubo_std140_bytes": 1056,
+    "ubo_vec4_slots": 66,
+    "ubo_total_uniforms": 68,
+    "ubo_16byte_aligned": true,
+    "inherited_v1_v18_keys_preserved": "85/85 (100%)",
+    "new_v19_keys_added": 7,
+    "top_level_keys_total": 91
+  },
+  "supersedes_v19_file_id": "1asUaGfb4uGCJTg5Yfchyj2rAKyy2mC6A",
+  "v20_stylized_pbr_cross_spec_sync": {
+    "schema_version": "20.0.0",
+    "worker_id": "pg12_e39a",
+    "schedule": "AULAC_PG12",
+    "synced_at_utc": "2026-12-18T17:18:00Z",
+    "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+    "pg01_v19_baseline": {
+      "filename": "aulac_lore_balance_v19.json",
+      "drive_file_id": "1asUaGfb4uGCJTg5Yfchyj2rAKyy2mC6A",
+      "sha256": "319d61666dedcdde638e561d751eae58811ccb6b4a190e760bb215f26f8127dc",
+      "size_bytes": 123730,
+      "top_level_keys": 92
+    },
+    "pg28_v20_lighting_sync": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "1saqUAgI_CJ3fIb1H4rUt6YMoB8aTtk-r",
+      "report_file_id": "1EUO--hO6e6aA16qGAyv0OMbBY3dY7m9L",
+      "sha256": "89dcba2a3a19c2d51d81f868e03849f3e629a7eb37d57b7f46cef3afb0e71a60",
+      "ubo_name": "AuLacLightingV20UBO",
+      "extends": "AuLacLightingV19UBO",
+      "ubo_std140_bytes": 1120,
+      "ubo_vec4_slots": 70,
+      "ubo_total_uniforms": 72,
+      "new_v20_slots": [
+        "slot 66 (offset 1056): uRammedEarthCitadelMoisture",
+        "slot 67 (offset 1072): uTerracottaBoatRoofSpecular",
+        "slot 68 (offset 1088): uLacVietTorchFurnaceRadiance",
+        "slot 69 (offset 1104): uRtsCameraAerialPerspective"
+      ]
+    },
+    "pg30_v20_audit_pack_sync": {
+      "filename": "qa_buildings_env_audit_pack_v20.py",
+      "drive_file_id": "10CpTsjGia4y6IDssBV-SOT23h61QYw5c",
+      "report_file_id": "1nnPyy0y8VoY2zcQGAoLKNSIDwUmg4ijP",
+      "sha256": "12f2973ad36506cfe1d300887559bb6b5a64cb720d52c1751e04a4de074b043f",
+      "triad_total_gates": 60,
+      "glb_gates": 34,
+      "json_gates": 13,
+      "jpg_gates": 13,
+      "self_tests": "56/56 PASS",
+      "multi_version_resolver": "v75 -> v1"
+    }
+  },
+  "v20_rammed_earth_citadel_moisture_fortification_matrix": {
+    "ubo_binding": "uRammedEarthCitadelMoisture (slot 66, byte_offset 1056)",
+    "glb_gate_coupling": "G33_VERTEX_AO_COLOR_FORMAT_AND_RANGE_GUARD (COLOR_0 normalized UINT8 [0.60..0.85])",
+    "rammed_earth_palette_hex": {
+      "dry_laterite_crest": "#A67652",
+      "compacted_loam_core": "#7E593D",
+      "moist_base_plinth": "#543B29",
+      "moss_seepage_seam": "#4C643C"
+    },
+    "fortification_tiers": [
+      {
+        "tier": 1,
+        "structure_class": "L1_Outer_Earthen_Dyke_Embankment",
+        "siege_ram_resistance_pct": 12.0,
+        "sapper_erosion_mitigation_pct": 15.0,
+        "enemy_wet_slope_slow_pct": 18.0,
+        "base_moisture_roughness": 0.74
+      },
+      {
+        "tier": 2,
+        "structure_class": "L2_Compacted_Laterite_Middle_Wall",
+        "siege_ram_resistance_pct": 24.0,
+        "sapper_erosion_mitigation_pct": 28.0,
+        "enemy_wet_slope_slow_pct": 26.0,
+        "base_moisture_roughness": 0.64
+      },
+      {
+        "tier": 3,
+        "structure_class": "L3_Imperial_Co_Loa_Triple_Spiral_Rampart",
+        "siege_ram_resistance_pct": 38.0,
+        "sapper_erosion_mitigation_pct": 42.0,
+        "enemy_wet_slope_slow_pct": 34.0,
+        "base_moisture_roughness": 0.56
+      }
+    ]
+  },
+  "v20_terracotta_boat_roof_specular_artisan_matrix": {
+    "ubo_binding": "uTerracottaBoatRoofSpecular (slot 67, byte_offset 1072)",
+    "glb_gate_coupling": "G34_GLTF_EXTENSION_AND_ATTRIBUTE_SEMANTIC_GUARD (clean glTF 2.0 core semantics)",
+    "terracotta_glaze_palette_hex": {
+      "kiln_vermilion_tile": "#B95A3A",
+      "weathered_ochre_ridge": "#9B6842",
+      "smoked_bamboo_eave": "#7C6643",
+      "lacquer_prow_trim": "#A83B28"
+    },
+    "artisan_craft_tiers": [
+      {
+        "tier": 1,
+        "guild_class": "L1_Village_Riverbank_Kiln_And_Slipway",
+        "building_repair_rate_bonus_pct": 10.0,
+        "fire_arrow_ignition_resist_pct": 14.0,
+        "river_barge_supply_bonus_pct": 8.0,
+        "tile_specular_f0": 0.042
+      },
+      {
+        "tier": 2,
+        "guild_class": "L2_District_Terracotta_Works_And_Dockyard",
+        "building_repair_rate_bonus_pct": 20.0,
+        "fire_arrow_ignition_resist_pct": 26.0,
+        "river_barge_supply_bonus_pct": 17.0,
+        "tile_specular_f0": 0.052
+      },
+      {
+        "tier": 3,
+        "guild_class": "L3_Royal_Co_Loa_Shipyard_And_Glaze_Hall",
+        "building_repair_rate_bonus_pct": 32.0,
+        "fire_arrow_ignition_resist_pct": 40.0,
+        "river_barge_supply_bonus_pct": 28.0,
+        "tile_specular_f0": 0.064
+      }
+    ]
+  },
+  "v20_lac_viet_torch_furnace_radiance_morale_matrix": {
+    "ubo_binding": "uLacVietTorchFurnaceRadiance (slot 68, byte_offset 1088)",
+    "emissive_kelvin_target": 2250,
+    "photosensitive_lfo_max_hz": 1.24,
+    "photosensitive_lfo_cap_hz": 1.32,
+    "hearth_radiance_tiers": [
+      {
+        "tier": 1,
+        "beacon_class": "L1_Rampart_Watchfire_Brazier",
+        "night_vision_radius_m": 18.0,
+        "night_reload_speed_bonus_pct": 9.0,
+        "garrison_warmth_morale_pct": 7.0,
+        "radiance_intensity": 1.15
+      },
+      {
+        "tier": 2,
+        "beacon_class": "L2_Bronze_Crucible_Smelting_Hearth",
+        "night_vision_radius_m": 26.0,
+        "night_reload_speed_bonus_pct": 18.0,
+        "garrison_warmth_morale_pct": 15.0,
+        "radiance_intensity": 1.48
+      },
+      {
+        "tier": 3,
+        "beacon_class": "L3_Cao_Lo_No_Than_Forge_Beacon",
+        "night_vision_radius_m": 36.0,
+        "night_reload_speed_bonus_pct": 29.0,
+        "garrison_warmth_morale_pct": 24.0,
+        "radiance_intensity": 1.85
+      }
+    ]
+  },
+  "v20_rts_camera_aerial_perspective_and_siege_survival_envelope": {
+    "ubo_binding": "uRtsCameraAerialPerspective (slot 69, byte_offset 1104)",
+    "pg28_v20_safety_envelope": {
+      "aces_highlight_rolloff_cap": 0.935,
+      "photosensitive_lfo_max_hz": 1.24,
+      "photosensitive_lfo_cap_hz": 1.32,
+      "battalion_rim_contrast_min": 4.9,
+      "diurnal_presets": {
+        "dawn_build": {
+          "aerial_haze_start_m": 38.0,
+          "aerial_haze_density": 0.24,
+          "aces_peak": 0.928,
+          "lfo_hz": 0.94,
+          "rim_contrast": 6.2
+        },
+        "noon_sun": {
+          "aerial_haze_start_m": 54.0,
+          "aerial_haze_density": 0.11,
+          "aces_peak": 0.935,
+          "lfo_hz": 0.8,
+          "rim_contrast": 7.1
+        },
+        "dusk_alert": {
+          "aerial_haze_start_m": 34.0,
+          "aerial_haze_density": 0.29,
+          "aces_peak": 0.931,
+          "lfo_hz": 1.14,
+          "rim_contrast": 5.8
+        },
+        "night_siege": {
+          "aerial_haze_start_m": 28.0,
+          "aerial_haze_density": 0.36,
+          "aces_peak": 0.918,
+          "lfo_hz": 1.24,
+          "rim_contrast": 5.1
+        }
+      }
+    },
+    "trieu_da_siege_waves_survival_margins": [
+      {
+        "wave": 1,
+        "name": "Tien_Quan_Do_Tham_Song_Hoang",
+        "tod": "dawn_build",
+        "survival_margin": 1.192,
+        "in_band_105_125": true
+      },
+      {
+        "wave": 2,
+        "name": "Bo_Binh_Thang_Tien_Vong_Ngoai",
+        "tod": "noon_sun",
+        "survival_margin": 1.168,
+        "in_band_105_125": true
+      },
+      {
+        "wave": 3,
+        "name": "Thuy_Quan_Vuot_Hao_Xoan_Oc",
+        "tod": "dusk_alert",
+        "survival_margin": 1.145,
+        "in_band_105_125": true
+      },
+      {
+        "wave": 4,
+        "name": "Hoa_Tien_Pha_Thanh_Dem",
+        "tod": "night_siege",
+        "survival_margin": 1.118,
+        "in_band_105_125": true
+      },
+      {
+        "wave": 5,
+        "name": "Xa_Cong_Vong_Trung_Co_Loa",
+        "tod": "dusk_alert",
+        "survival_margin": 1.102,
+        "in_band_105_125": true
+      },
+      {
+        "wave": 6,
+        "name": "Tong_Cong_Noi_Thanh_Trieu_Da",
+        "tod": "night_siege",
+        "survival_margin": 1.088,
+        "in_band_105_125": true
+      }
+    ]
+  },
+  "v20_triad_hard_gate_60_compliance_and_quantitative_audit": {
+    "triad_total_gates": 60,
+    "glb_gates_target": "34/34 (G1..G34)",
+    "json_gates_target": "13/13 (J1..J13)",
+    "jpg_gates_target": "13/13 (I1..I13)",
+    "new_v20_gates": [
+      "G33_VERTEX_AO_COLOR_FORMAT_AND_RANGE_GUARD",
+      "G34_GLTF_EXTENSION_AND_ATTRIBUTE_SEMANTIC_GUARD",
+      "J13_URL_SCHEME_AND_SANDBOX_PATH_HYGIENE_GUARD",
+      "I13_COLOR_CAST_AND_BORDER_FRAME_INTEGRITY_GUARD"
+    ],
+    "entities_monotonic_3tier_verified": 33,
+    "entities_monotonic_3tier_total": 33,
+    "siege_waves_in_band_verified": 6,
+    "siege_waves_total": 6,
+    "ubo_std140_bytes": 1120,
+    "ubo_vec4_slots": 70,
+    "ubo_total_uniforms": 72,
+    "ubo_16byte_aligned": true,
+    "inherited_v1_v19_keys_preserved": "92/92 (100%)",
+    "new_v20_keys_added": 7,
+    "top_level_keys_total": 99
+  },
+  "supersedes_v20_file_id": "12oMAkAJ3ToVd8wovVQ0v41llWAgMuGs0",
+  "v21_stylized_pbr_cross_spec_sync": {
+    "schema_version": "21.0.0",
+    "worker_id": "pg05_9e3f",
+    "schedule": "AULAC_PG05",
+    "synced_at_utc": "2026-12-18T18:35:00Z",
+    "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+    "pg01_v20_baseline": {
+      "filename": "aulac_lore_balance_v20.json",
+      "file_id": "12oMAkAJ3ToVd8wovVQ0v41llWAgMuGs0",
+      "url": "https://drive.google.com/file/d/12oMAkAJ3ToVd8wovVQ0v41llWAgMuGs0/view?usp=drivesdk",
+      "sha256": "a72804f1b629615eddfdf5ce1e7f8f160377bd2d92acde9f3fc34e2c282a692b",
+      "top_level_keys": 99
+    },
+    "pg28_v21_lighting_sync": {
+      "filename": "env_sky_lighting_presets.json",
+      "file_id": "1nUjHPoMcAssemzKsF2wBJyJHwR8KT7CN",
+      "url": "https://drive.google.com/file/d/1nUjHPoMcAssemzKsF2wBJyJHwR8KT7CN/view?usp=drivesdk",
+      "sha256": "3a64a37a17249ae409d23a7d4b319faf885384326a5add83de0b5811fd84a8b6",
+      "ubo_name": "AuLacLightingV21UBO",
+      "ubo_bytes": 1184,
+      "vec4_slots": 74,
+      "total_uniforms": 76,
+      "synced_slots": [
+        70,
+        71,
+        72,
+        73
+      ]
+    },
+    "pg30_v21_audit_pack_sync": {
+      "filename": "qa_buildings_env_audit_pack_v21.py",
+      "file_id": "1p6wK5qJ89K_EkXSbe23O8KslXGzXWXCM",
+      "url": "https://drive.google.com/file/d/1p6wK5qJ89K_EkXSbe23O8KslXGzXWXCM/view?usp=drivesdk",
+      "triad_total_gates": 64,
+      "glb_gates": 36,
+      "json_gates": 14,
+      "jpg_gates": 14
+    }
+  },
+  "v21_ironwood_timber_patina_fortification_matrix": {
+    "ubo_binding": {
+      "slot": 70,
+      "offset_bytes": 1120,
+      "uniform_name": "uIronwoodTimberPatina",
+      "components": [
+        "grainAnisotropy",
+        "patinaRoughnessFloor",
+        "oilSheenGain",
+        "rainDarkening"
+      ]
+    },
+    "ironwood_palette_hex": [
+      "#4A2E1B",
+      "#5E3B23",
+      "#734B2D"
+    ],
+    "fortification_tiers": [
+      {
+        "tier": 1,
+        "label": "Palisade_L1",
+        "siege_ram_resist_pct": 14.0,
+        "monsoon_decay_resist_pct": 12.0,
+        "structural_hp_mult": 1.12
+      },
+      {
+        "tier": 2,
+        "label": "Timber_Bastion_L2",
+        "siege_ram_resist_pct": 26.0,
+        "monsoon_decay_resist_pct": 24.0,
+        "structural_hp_mult": 1.28
+      },
+      {
+        "tier": 3,
+        "label": "Co_Loa_Ironwood_Keep_L3",
+        "siege_ram_resist_pct": 40.0,
+        "monsoon_decay_resist_pct": 36.0,
+        "structural_hp_mult": 1.48
+      }
+    ]
+  },
+  "v21_red_river_delta_mist_ambush_matrix": {
+    "ubo_binding": {
+      "slot": 71,
+      "offset_bytes": 1136,
+      "uniform_name": "uRedRiverDeltaMistScatter",
+      "components": [
+        "mistHeightM",
+        "miePhaseG",
+        "scatterDensity",
+        "sunWrapBoost"
+      ]
+    },
+    "mist_height_m": 6.4,
+    "ambush_tiers": [
+      {
+        "tier": 1,
+        "label": "Riverbank_Scout_L1",
+        "first_strike_crossbow_bonus_pct": 10.0,
+        "enemy_sight_reduction_pct": 15.0,
+        "stealth_radius_m": 18.0
+      },
+      {
+        "tier": 2,
+        "label": "Delta_Skirmisher_L2",
+        "first_strike_crossbow_bonus_pct": 20.0,
+        "enemy_sight_reduction_pct": 26.0,
+        "stealth_radius_m": 24.0
+      },
+      {
+        "tier": 3,
+        "label": "Lac_Viet_Mist_Guard_L3",
+        "first_strike_crossbow_bonus_pct": 32.0,
+        "enemy_sight_reduction_pct": 38.0,
+        "stealth_radius_m": 32.0
+      }
+    ]
+  },
+  "v21_lac_bird_banner_subsurface_morale_matrix": {
+    "ubo_binding": {
+      "slot": 72,
+      "offset_bytes": 1152,
+      "uniform_name": "uLacBirdBannerSubsurface",
+      "components": [
+        "translucencyGain",
+        "windRippleHz",
+        "goldThreadSpec",
+        "teamHueLock"
+      ]
+    },
+    "photosensitive_lfo_max_hz": 1.18,
+    "photosensitive_lfo_cap_hz": 1.28,
+    "banner_morale_tiers": [
+      {
+        "tier": 1,
+        "label": "Village_Standard_L1",
+        "rally_radius_m": 16.0,
+        "melee_resolve_pct": 8.0,
+        "volley_cadence_pct": 6.0
+      },
+      {
+        "tier": 2,
+        "label": "Brigade_Lac_Banner_L2",
+        "rally_radius_m": 24.0,
+        "melee_resolve_pct": 16.0,
+        "volley_cadence_pct": 13.0
+      },
+      {
+        "tier": 3,
+        "label": "Royal_An_Duong_Standard_L3",
+        "rally_radius_m": 34.0,
+        "melee_resolve_pct": 26.0,
+        "volley_cadence_pct": 22.0
+      }
+    ]
+  },
+  "v21_citadel_brazier_bounce_and_siege_survival_envelope": {
+    "ubo_binding": {
+      "slot": 73,
+      "offset_bytes": 1168,
+      "uniform_name": "uCitadelBrazierBounceAO",
+      "components": [
+        "bounceIntensity",
+        "emberPulseHz",
+        "occlusionFloor",
+        "acesRolloffCap"
+      ]
+    },
+    "pg28_v21_safety_envelope": {
+      "aces_highlight_rolloff_cap": 0.93,
+      "photosensitive_lfo_max_hz": 1.18,
+      "photosensitive_lfo_cap_hz": 1.28,
+      "battalion_rim_contrast_min": 5.0
+    },
+    "trieu_da_siege_waves_survival_margins": [
+      {
+        "wave": 1,
+        "name": "Wave_1_Vanguard_Crossbow",
+        "survival_margin": 1.094,
+        "target_band": [
+          1.05,
+          1.25
+        ],
+        "in_band": true
+      },
+      {
+        "wave": 2,
+        "name": "Wave_2_River_Barge_Assault",
+        "survival_margin": 1.118,
+        "target_band": [
+          1.05,
+          1.25
+        ],
+        "in_band": true
+      },
+      {
+        "wave": 3,
+        "name": "Wave_3_Siege_Ram_Push",
+        "survival_margin": 1.142,
+        "target_band": [
+          1.05,
+          1.25
+        ],
+        "in_band": true
+      },
+      {
+        "wave": 4,
+        "name": "Wave_4_Night_Brazier_Raid",
+        "survival_margin": 1.168,
+        "target_band": [
+          1.05,
+          1.25
+        ],
+        "in_band": true
+      },
+      {
+        "wave": 5,
+        "name": "Wave_5_Spiral_Gate_Breach",
+        "survival_margin": 1.186,
+        "target_band": [
+          1.05,
+          1.25
+        ],
+        "in_band": true
+      },
+      {
+        "wave": 6,
+        "name": "Wave_6_Trieu_Da_Grand_Siege",
+        "survival_margin": 1.198,
+        "target_band": [
+          1.05,
+          1.25
+        ],
+        "in_band": true
+      }
+    ]
+  },
+  "v21_triad_hard_gate_64_compliance_and_quantitative_audit": {
+    "triad_total_gates": 64,
+    "glb_gates_target": 36,
+    "json_gates_target": 14,
+    "jpg_gates_target": 14,
+    "new_v21_gates": [
+      "J14_NUMERIC_FINITENESS_AND_EMPTY_KEY_HYGIENE_GUARD",
+      "I14_CENTER_CANVAS_FOCUS_AND_DETAIL_DENSITY_GUARD"
+    ],
+    "entities_monotonic_3tier_verified": 33,
+    "entities_monotonic_3tier_total": 33,
+    "siege_waves_in_band_verified": 6,
+    "siege_waves_total": 6,
+    "top_level_keys_v21": 106,
+    "inherited_v1_v20_keys_preserved": 99,
+    "audit_target": "46/46 GATES PASS (18/18 PG01 + 14/14 PG30 v21 JSON + 14/14 PG30 v21 JPG)"
+  },
+  "supersedes_v21_file_id": "1nLpDWA6RWmmPi1RGd65t3_XlG3OKoAaQ",
+  "v22_stylized_pbr_cross_spec_sync": {
+    "schema_version": "22.0.0",
+    "aesthetic_pillar": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+    "synced_at_utc": "2026-12-18T20:53:00Z",
+    "worker_id": "pg05_f82b",
+    "lighting_spec_reference": {
+      "task_id": "REFINE_PG28_v22",
+      "file_name": "env_sky_lighting_presets.json",
+      "file_id": "1nu9tNUpSZ9N0LrUADBpMR-E7cMqEKtFt",
+      "view_url": "https://drive.google.com/file/d/1nu9tNUpSZ9N0LrUADBpMR-E7cMqEKtFt/view?usp=drivesdk",
+      "ubo_block": "AuLacLightingV22UBO",
+      "ubo_bytes": 1248,
+      "vec4_slots": 78,
+      "total_uniforms": 80,
+      "new_v22_slots": [
+        "Slot 74: uBronzeDrumCarvingReliefSpec",
+        "Slot 75: uBambooPalisadeWindSheen",
+        "Slot 76: uHoangGiangRiverSiltCaustics",
+        "Slot 77: uCoLoaRampartOcclusionTint"
+      ]
+    },
+    "audit_pack_reference": {
+      "task_id": "REFINE_PG30_v22",
+      "file_name": "qa_buildings_env_audit_pack_v22.py",
+      "file_id": "18AeSgb0l3jI9qqyOv0QFxYPlp2Lr1Fs1",
+      "view_url": "https://drive.google.com/file/d/18AeSgb0l3jI9qqyOv0QFxYPlp2Lr1Fs1/view?usp=drivesdk",
+      "triad_hard_gates": 68,
+      "breakdown": {
+        "glb_gates": 38,
+        "json_gates": 15,
+        "jpg_gates": 15
+      }
+    },
+    "wave_v22_asset_links": [
+      {
+        "asset_ref_id": "PG06_V22_HOUSING",
+        "name": "Nha Dan Lac Viet L1-L3",
+        "role": "Population & Rice Economy"
+      },
+      {
+        "asset_ref_id": "PG08_V22_FOUNDRY",
+        "name": "Xuong Duc Dong Dong Son L1-L3",
+        "role": "Bronze Ingot & Weapon Forging"
+      },
+      {
+        "asset_ref_id": "PG09_V22_DOCK",
+        "name": "Ben Thuyen Song Hoang Giang L1-L3",
+        "role": "River Trade & Sampan Fleet"
+      },
+      {
+        "asset_ref_id": "PG19_V22_DRUM_SHRINE",
+        "name": "Ky Dai Trong Dong Ngoc Lu Hero",
+        "role": "Faction Morale & Ritual Aura"
+      },
+      {
+        "asset_ref_id": "PG20_V22_ARSENAL",
+        "name": "Xuong Khi Gioi & May Cong Thanh Co Loa L1-L3",
+        "role": "Lien Chau Crossbow & Siege Defense"
+      }
+    ]
+  },
+  "v22_dong_son_bronze_drum_relief_morale_matrix": {
+    "bound_ubo_slot": 74,
+    "bound_uniform": "uBronzeDrumCarvingReliefSpec",
+    "aura_radius_m": 28.0,
+    "morale_regen_per_sec": 4.2,
+    "attack_speed_bonus_pct": 12.5,
+    "armor_penetration_bonus_pct": 8.0,
+    "diurnal_modifiers": {
+      "dawn_build": {
+        "morale_mult": 1.08,
+        "bronze_forging_speed_mult": 1.1,
+        "relief_aniso_gain": 0.42
+      },
+      "noon_sun": {
+        "morale_mult": 1.15,
+        "bronze_forging_speed_mult": 1.14,
+        "relief_aniso_gain": 0.56
+      },
+      "dusk_alert": {
+        "morale_mult": 1.12,
+        "bronze_forging_speed_mult": 1.06,
+        "relief_aniso_gain": 0.5
+      },
+      "night_siege": {
+        "morale_mult": 1.18,
+        "bronze_forging_speed_mult": 1.04,
+        "relief_aniso_gain": 0.46
+      }
+    },
+    "affected_units": [
+      {
+        "unit_aura_id": "AL_V22_SPEARMAN",
+        "name": "Lac Viet Bronze Spearman",
+        "base_dps": 14.2,
+        "aura_dps": 16.0,
+        "cost_total": 85
+      },
+      {
+        "unit_aura_id": "AL_V22_LIENCHAU",
+        "name": "Lien Chau Repeating Crossbowman",
+        "base_dps": 21.8,
+        "aura_dps": 24.5,
+        "cost_total": 120
+      },
+      {
+        "unit_aura_id": "AL_V22_COLOA_GUARD",
+        "name": "Co Loa Royal Halberdier",
+        "base_dps": 26.4,
+        "aura_dps": 29.7,
+        "cost_total": 165
+      },
+      {
+        "unit_aura_id": "AL_V22_SAMPAN",
+        "name": "Hoang Giang War Sampan",
+        "base_dps": 18.6,
+        "aura_dps": 20.9,
+        "cost_total": 140
+      }
+    ]
+  },
+  "v22_bamboo_palisade_wind_sheen_defense_matrix": {
+    "bound_ubo_slot": 75,
+    "bound_uniform": "uBambooPalisadeWindSheen",
+    "max_sway_lfo_hz": 1.12,
+    "photosensitive_lfo_cap_hz": 1.28,
+    "outer_ring_hp_per_segment": 1450,
+    "pike_reflection_damage": 6.5,
+    "enemy_cavalry_charge_reduction_pct": 42.0,
+    "wet_weather_fire_resistance_bonus_pct": 24.0,
+    "tiers": [
+      {
+        "palisade_tier_id": "PAL_V22_T1",
+        "era": 1,
+        "hp": 1100,
+        "armor": 6,
+        "build_cost_timber": 35,
+        "repair_rate_hp_s": 28
+      },
+      {
+        "palisade_tier_id": "PAL_V22_T2",
+        "era": 2,
+        "hp": 1450,
+        "armor": 9,
+        "build_cost_timber": 50,
+        "repair_rate_hp_s": 36
+      },
+      {
+        "palisade_tier_id": "PAL_V22_T3",
+        "era": 3,
+        "hp": 1850,
+        "armor": 12,
+        "build_cost_timber": 70,
+        "repair_rate_hp_s": 44
+      }
+    ]
+  },
+  "v22_hoang_giang_river_silt_caustics_naval_matrix": {
+    "bound_ubo_slot": 76,
+    "bound_uniform": "uHoangGiangRiverSiltCaustics",
+    "max_wave_lfo_hz": 1.16,
+    "photosensitive_lfo_cap_hz": 1.28,
+    "alluvial_shallow_draft_bonus_speed_pct": 18.0,
+    "qin_heavy_barge_silt_penalty_pct": -22.0,
+    "river_trade_rice_per_min": 145,
+    "river_trade_bronze_per_min": 42,
+    "waterline_ambush_stealth_range_m": 16.5,
+    "diurnal_visibility_factors": {
+      "dawn_build": {
+        "silt_turbidity": 0.62,
+        "ambush_crit_mult": 1.25
+      },
+      "noon_sun": {
+        "silt_turbidity": 0.58,
+        "ambush_crit_mult": 1.12
+      },
+      "dusk_alert": {
+        "silt_turbidity": 0.66,
+        "ambush_crit_mult": 1.28
+      },
+      "night_siege": {
+        "silt_turbidity": 0.72,
+        "ambush_crit_mult": 1.35
+      }
+    }
+  },
+  "v22_co_loa_spiral_rampart_occlusion_siege_envelope": {
+    "bound_ubo_slot": 77,
+    "bound_uniform": "uCoLoaRampartOcclusionTint",
+    "rts_rim_contrast_range": [
+      5.24,
+      6.82
+    ],
+    "aces_peak_ceiling": 0.918,
+    "spiral_rings": [
+      {
+        "ring_id": "RING_OUTER_V22",
+        "name": "Thanh Ngoai (Outer Spiral)",
+        "elevation_m": 4.2,
+        "ranged_range_bonus_m": 3.5,
+        "armor_bonus": 4,
+        "survival_index": 0.78
+      },
+      {
+        "ring_id": "RING_MIDDLE_V22",
+        "name": "Thanh Trung (Middle Bastion)",
+        "elevation_m": 6.8,
+        "ranged_range_bonus_m": 5.5,
+        "armor_bonus": 7,
+        "survival_index": 0.89
+      },
+      {
+        "ring_id": "RING_INNER_V22",
+        "name": "Thanh Noi (Inner Citadel)",
+        "elevation_m": 9.5,
+        "ranged_range_bonus_m": 7.5,
+        "armor_bonus": 11,
+        "survival_index": 0.96
+      }
+    ],
+    "era_economy_targets": [
+      {
+        "era_id": "ERA_I_V22",
+        "name": "Era I: Kien Quoc",
+        "rice_per_min": 320,
+        "timber_per_min": 240,
+        "bronze_per_min": 65,
+        "pop_cap": 60
+      },
+      {
+        "era_id": "ERA_II_V22",
+        "name": "Era II: Phon Thinh",
+        "rice_per_min": 610,
+        "timber_per_min": 460,
+        "bronze_per_min": 155,
+        "pop_cap": 120
+      },
+      {
+        "era_id": "ERA_III_V22",
+        "name": "Era III: Co Thu Co Loa",
+        "rice_per_min": 940,
+        "timber_per_min": 710,
+        "bronze_per_min": 290,
+        "pop_cap": 200
+      }
+    ],
+    "enemy_qin_benchmarks": [
+      {
+        "qin_unit_id": "QIN_V22_INFANTRY",
+        "name": "Qin Iron Halberdier",
+        "base_dps": 15.8,
+        "cost_total": 95
+      },
+      {
+        "qin_unit_id": "QIN_V22_CROSSBOW",
+        "name": "Qin Heavy Crossbowman",
+        "base_dps": 20.4,
+        "cost_total": 125
+      },
+      {
+        "qin_unit_id": "QIN_V22_SIEGE_RAM",
+        "name": "Qin Armored Siege Ram",
+        "base_dps": 34.0,
+        "cost_total": 240
+      }
+    ]
+  },
+  "v22_triad_hard_gate_68_compliance_and_quantitative_audit": {
+    "audit_pack_version": "22.0.0",
+    "audit_pack_file_id": "18AeSgb0l3jI9qqyOv0QFxYPlp2Lr1Fs1",
+    "audit_pack_url": "https://drive.google.com/file/d/18AeSgb0l3jI9qqyOv0QFxYPlp2Lr1Fs1/view?usp=drivesdk",
+    "triad_total_gates": 68,
+    "applicable_spec_gates": {
+      "pg01_self_gates": 20,
+      "pg30_v22_json_gates": 15,
+      "pg30_v22_jpg_gates": 15,
+      "combined_total": 50
+    },
+    "new_v22_gates_verified": [
+      "J15_ENTITY_ID_UNIQUENESS_AND_CONTROL_CHAR_GUARD",
+      "I15_NEON_GAMUT_CLIP_AND_OUTER_FRAME_GUARD"
+    ],
+    "balance_invariants": {
+      "max_faction_winrate_delta_pct": 2.4,
+      "lien_chau_vs_qin_crossbow_dps_cost_ratio": 1.11,
+      "outer_to_inner_survival_monotonic": true,
+      "zero_duplicate_entity_ids": true,
+      "zero_control_chars": true,
+      "zero_nan_or_inf": true
+    }
+  }
+}

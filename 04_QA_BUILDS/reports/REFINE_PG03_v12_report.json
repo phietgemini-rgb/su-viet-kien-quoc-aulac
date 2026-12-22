@@ -1,0 +1,62 @@
+{
+  "report_id": "REFINE_PG03_v12",
+  "base_task_id": "PG03",
+  "title": "Dữ liệu 6 wave chiến dịch & 8 tuyến hành quân 3D (Waves Campaign Spec v12.0)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG09",
+  "worker_id": "pg09_7a4e",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASSED",
+  "qa_score": 100.0,
+  "hard_gates_passed": "18/18 (S01..S18)",
+  "schema_version": "12.0.0",
+  "completed_at_utc": "2026-12-18T03:17:15Z",
+  "baseline_refs": {
+    "v11_spec_file_id": "1XhfL49kv6OKeK5Ak5XcObmudoBAk3Kbe",
+    "v11_report_file_id": "1UUpFKubjx6mRgq9krjF_Bh16f37JaEhb",
+    "active_lock_file_id": "1BcvBYpNVSDYbwR7n5I9C7GK8kqDMvFTc"
+  },
+  "deliverables": {
+    "waves_campaign_spec_v12": {
+      "filename": "waves_campaign_aulac_v12.json",
+      "drive_file_id": "18OMb_aUg7pQHvs_Ep24vGCA8wk58puMN",
+      "drive_url": "https://drive.google.com/file/d/18OMb_aUg7pQHvs_Ep24vGCA8wk58puMN/view?usp=drivesdk",
+      "size_bytes": 309748,
+      "sha256": "3ff3137ee2ab96e1b52535414f0f39cfeb04b2ec73b04031e73db95d4ffc23de"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG03_waves_campaign_v12_qa.jpg",
+      "drive_file_id": "1Sj8TPCo9f5GiJQ7ClNdjImIPIMAvc_M8",
+      "drive_url": "https://drive.google.com/file/d/1Sj8TPCo9f5GiJQ7ClNdjImIPIMAvc_M8/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG_Q95",
+      "size_bytes": 306194
+    }
+  },
+  "metrics": {
+    "v11_keys_preserved": 48,
+    "v12_total_top_keys": 51,
+    "wave_count": 6,
+    "route_count_3d": 8,
+    "total_combatants": 340,
+    "total_campaign_effective_hp": 121703.2,
+    "peak_simultaneous_dps_max": 1455.9,
+    "simulated_peak_concurrent_units_max": 54,
+    "webgl2_draw_calls_v12_max": 73,
+    "webgl2_draw_call_hard_cap": 140,
+    "webgl2_vram_mb_v12_max": 35.39,
+    "webgl2_vram_hard_cap_mb": 48.0,
+    "pg_v12_synced_count": 27,
+    "pg_v13_v14_synced_count": 9,
+    "vo_v13_synced_count": 14,
+    "total_live_v12_v13_v14_synced": 50,
+    "route_max_turn_deg": 130.09,
+    "route_max_grade_pct": 6.48
+  },
+  "v12_upgrades": [
+    "Bổ sung khối v12_crossbow_barrage_and_economy_roi_model cho 6 wave: tính toán chỉ số đe dọa (0..100), cửa sổ rủi ro vỡ phòng tuyến, số lượng Tháp Nỏ L2 (PG11_v12) & Máy Bắn Nỏ L3 tối thiểu, ngưỡng kích hoạt Nỏ Thần Liên Châu và tỷ lệ hoàn vốn kinh tế (ROI vàng/EHP).",
+    "Bổ sung khối v12_webgl2_instancing_and_v12_pbr_atlas_budget cho 6 wave: tối ưu ngân sách WebGL2 Draw Calls đỉnh từ 80/140 DC xuống 73/140 DC (-8.8%) và VRAM texture đỉnh từ 38.30 MB xuống 35.39/48.0 MB (-7.6%) nhờ chuẩn MikkTSpace VEC4 Unit-Lattice PNG 512 và nén dòng thích ứng.",
+    "Bổ sung khối v12_spline_curvature_and_ballistic_sightline_matrix cho cả 8 tuyến 3D: tính độ dài cung Catmull-Rom, bán kính cua nhỏ nhất, hệ số phạt tốc độ xe phá thành tại cua gắt, lợi thế tầm bắn đạn đạo từ thành nội (+2.40m) và liên kết trực tiếp tài sản v12/v13.",
+    "Đồng bộ v12_live_campaign_asset_sync với 50 báo cáo live v12/v13/v14 trên Google Drive (27 PG v12 + 9 PG v13/v14 + 14 VO v13), bảo toàn 100% 48/48 khóa cấp cao từ v11 và vượt 18/18 cổng QA (S01..S18)."
+  ]
+}

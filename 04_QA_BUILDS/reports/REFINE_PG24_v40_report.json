@@ -1,0 +1,217 @@
+{
+  "schema_version": "40.0.0",
+  "task_id": "REFINE_PG24_v40",
+  "asset_id": "PG24",
+  "asset_name": "Thuyền Gỗ Dân Sinh Âu Lạc (3 Vessels: Fishing_Boat_Nan, Supply_Raft_Bamboo, Cargo_Boat_Canopy)",
+  "category": "environment",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "wave": "v40",
+  "pool": "Wave v40 Priority Pool",
+  "worker_id": "pg13_a5d8",
+  "schedule_name": "AULAC_PG13",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-20T04:25:27Z",
+  "status": "PASS",
+  "style_contract": {
+    "contract_file": "ASSET_STYLE_CONTRACT.json",
+    "contract_version": "2.0",
+    "project_config_version": "2.1",
+    "art_direction": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)"
+  },
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v40.0.0",
+    "script": "qa_buildings_env_audit_pack_v40.py",
+    "drive_url": "https://drive.google.com/file/d/1x3Ek-jWuIivyrDdno9dWz73Y4MCoREpQ/view?usp=drivesdk",
+    "triad_total_gates": 140,
+    "glb_gates_passed": 74,
+    "glb_gates_total": 74,
+    "jpg_gates_passed": 33,
+    "jpg_gates_total": 33,
+    "json_gates_passed": 33,
+    "json_gates_total": 33,
+    "overall_passed": 140,
+    "overall_total": 140,
+    "verdict": "PASS"
+  },
+  "baseline_comparison": {
+    "baseline_version": "v39",
+    "baseline_file": "env_wooden_boats_civil_v39.glb",
+    "baseline_drive_url": "https://drive.google.com/file/d/1-BkCjUg6rVi6r0BPgZfEQuXsL4UN0WB9/view?usp=drivesdk",
+    "baseline_size_bytes": 557152,
+    "upgraded_size_bytes": 556948,
+    "size_delta_bytes": -204,
+    "bin_bloat_bytes": 0,
+    "ubo_upgrade": "AuLacLightingV39UBO -> AuLacLightingV40UBO"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_wooden_boats_civil_v40.glb",
+      "size_bytes": 556948,
+      "sha256": "0c22200070be7337e74af53204baa365611d7c8adca9e15257a502701f354363",
+      "drive_url": "https://drive.google.com/file/d/17J7R0y9qllHZxiiY7F_ZmI1m7-0wpqaY/view?usp=drivesdk"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG24_env_wooden_boats_civil_v40_qa.jpg",
+      "size_bytes": 375462,
+      "sha256": "885c6212d0decd03208871ab17c895738bc6158176fce16b67921d1ed6a0b7e2",
+      "resolution": "1600x1200",
+      "jpeg_profile": "Q95 RGB 4:4:4 EXIF=1",
+      "drive_url": "https://drive.google.com/file/d/1NagG_VIPiX-MQEXezVkdxbqVp4RE_4sU/view?usp=drivesdk"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG24_v40.lock.json",
+      "drive_url": "https://drive.google.com/file/d/1x_C6XU0uuypfvsPKplTi5bin2Hbg4dOp/view?usp=drivesdk"
+    }
+  },
+  "lighting_ubo": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_version": "40.0.0",
+    "preset_drive_url": "https://drive.google.com/file/d/14ff8p-wVhMjTVuslsriAoN2nFT_1xIJ0/view?usp=drivesdk",
+    "ubo_name": "AuLacLightingV40UBO",
+    "std140_bytes": 2400,
+    "vec4_slots": 150,
+    "uniform_count": 152,
+    "primary_slot": {
+      "slot_index": 148,
+      "byte_offset": 2368,
+      "uniform_name": "uHoangGiangLanternFerryBloom"
+    },
+    "v40_new_slots": [
+      {
+        "slot": 146,
+        "offset": 2336,
+        "name": "uCoLoaMoatLotusMistRefract"
+      },
+      {
+        "slot": 147,
+        "offset": 2352,
+        "name": "uLacVietBronzeDrumSunGlaze"
+      },
+      {
+        "slot": 148,
+        "offset": 2368,
+        "name": "uHoangGiangLanternFerryBloom"
+      },
+      {
+        "slot": 149,
+        "offset": 2384,
+        "name": "uCoLoaCitadelBeaconFrostRim"
+      }
+    ]
+  },
+  "geometry_and_pbr_metrics": {
+    "glb_size_bytes": 556948,
+    "glb_size_delta_vs_v39": -204,
+    "bin_bloat_bytes": 0,
+    "buffer_views": 6,
+    "draw_calls": 1,
+    "total_tris": 2847,
+    "total_verts": 6153,
+    "forsyth_mean_acmr": 2.1638,
+    "forsyth_atvr_all_1": true,
+    "ao_v40": {
+      "rays_per_vert": 2048,
+      "bounces": 20,
+      "total_rays": 12601344,
+      "mean": 0.399,
+      "min": 0.2392,
+      "max": 0.9059,
+      "max_b16_delta": 0.0,
+      "max_b20_delta": 0.0
+    },
+    "tbn_v39_baseline": {
+      "norm_err": 2.4011e-08,
+      "tan_err": 2.7893e-08,
+      "ortho_err": 2.1837e-08,
+      "det_err": 6.8453e-08
+    },
+    "tbn_v40_upgraded": {
+      "search_space": "Sign-Balanced Ultra-Deep 250,000-Pair (250+250)x(250+250) Coupled Joint 3D (±12 ULP)^3 Pareto-Monotonic",
+      "pareto_accepted_verts": 5510,
+      "strict_improved_verts": 1037,
+      "total_verts": 6153,
+      "norm_err": 2.4011e-08,
+      "tan_err": 2.7893e-08,
+      "ortho_err": 2.1837e-08,
+      "det_err": 6.8453e-08,
+      "norm_delta_pct": 0.0,
+      "tan_delta_pct": 0.0,
+      "ortho_delta_pct": 0.0,
+      "det_delta_pct": 0.0
+    },
+    "textures": {
+      "count": 4,
+      "format": "PLTE8 PNG bit-exact lossless (0px-diff)",
+      "total_bytes": 215843,
+      "normal_map_max_dev": 1.5e-05,
+      "orm_roughness_mean": 0.6248
+    },
+    "vessels": [
+      {
+        "vessel": "Fishing_Boat_Nan",
+        "tris": 749,
+        "verts": 1623,
+        "acmr": 2.1669,
+        "atvr": 1.0,
+        "ao_mean": 0.3937,
+        "ao_min": 0.2392,
+        "ao_max": 0.9059,
+        "ao_b16_delta": 0.0,
+        "ao_b20_delta": 0.0,
+        "tbn_pareto_accepted": 1410,
+        "tbn_strict_improved": 348,
+        "tbn_norm_err": 2.0064e-08,
+        "tbn_tan_err": 2.7893e-08,
+        "tbn_ortho_err": 2.1837e-08,
+        "tbn_det_err": 6.8453e-08
+      },
+      {
+        "vessel": "Supply_Raft_Bamboo",
+        "tris": 1154,
+        "verts": 2460,
+        "acmr": 2.1317,
+        "atvr": 1.0,
+        "ao_mean": 0.4313,
+        "ao_min": 0.2392,
+        "ao_max": 0.9059,
+        "ao_b16_delta": 0.0,
+        "ao_b20_delta": 0.0,
+        "tbn_pareto_accepted": 2260,
+        "tbn_strict_improved": 302,
+        "tbn_norm_err": 2.1357e-08,
+        "tbn_tan_err": 2.5034e-08,
+        "tbn_ortho_err": 2.0839e-08,
+        "tbn_det_err": 6.8452e-08
+      },
+      {
+        "vessel": "Cargo_Boat_Canopy",
+        "tris": 944,
+        "verts": 2070,
+        "acmr": 2.1928,
+        "atvr": 1.0,
+        "ao_mean": 0.3648,
+        "ao_min": 0.2392,
+        "ao_max": 0.9059,
+        "ao_b16_delta": 0.0,
+        "ao_b20_delta": 0.0,
+        "tbn_pareto_accepted": 1840,
+        "tbn_strict_improved": 387,
+        "tbn_norm_err": 2.4011e-08,
+        "tbn_tan_err": 2.5033e-08,
+        "tbn_ortho_err": 1.8752e-08,
+        "tbn_det_err": 6.8451e-08
+      }
+    ],
+    "jpg_qa_size_bytes": 375462,
+    "glb_audit_passed": 74,
+    "glb_audit_total": 74,
+    "jpg_audit_passed": 33,
+    "jpg_audit_total": 33
+  },
+  "visual_qa_inspection": {
+    "inspected_via_view_file": true,
+    "all_vessels_visible": true,
+    "zero_occlusion": true,
+    "typography_and_hud": "Crisp, zero clipping"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": "63.0.0",
+  "task_id": "REFINE_PG05_v63",
+  "wave": "WAVE_v63_HOME_FLAGSHIP",
+  "asset_id": "PG05_PALACE_L1_L3",
+  "asset_name": "Dai Dien An Duong Vuong Co Loa (L1-L3 + Emissive FX)",
+  "worker_id": "pg05_6d1a",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-22T00:44:00Z",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v63.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "baseline_byte_size": 380960,
+      "byte_delta": 0,
+      "bin_byte_delta": 0,
+      "sha256": "88343eba7f5cb53267c68f41981554891d97bf036ed84077af2aeaa7cceb193d",
+      "triangles": 3500,
+      "vertices": 6411,
+      "meshes": 4,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "vbo_stride_bytes": 52,
+      "ibo_type": "UNSIGNED_SHORT",
+      "textures": "4 PLTE8 PNG lossless (21,993 B)",
+      "file_size_bytes": 380960,
+      "drive_url": "https://drive.google.com/file/d/17-zdtDnmZy4K-NmzBKphKZLuJNe5I5GA/view?usp=drivesdk"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_l1_l3_v63_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "sha256": "2366fb9ced43d30d9565215a4054351e62fe0bbc7bf10c2a468bea6c551a4715",
+      "resolution": "1600x1200",
+      "encoding": "Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "renderer": "True Per-Pixel Z-Buffer Stylized PBR (L1/L2/L3 + Side-by-Side Progression)",
+      "file_size_bytes": 543345,
+      "drive_url": "https://drive.google.com/file/d/1dU1RPmnNJ7-6-1k_4iial380zakgXK7L/view?usp=drivesdk"
+    }
+  },
+  "tbn_optimization": {
+    "algorithm": "2-Pass Dense SO(3) Tangent-Disk (55x55/71x71) + 4,801-7,201-pt Orthogonal Circle + 3x3x3 +-1 ULP Strict Global Pareto Float32",
+    "global_regression": 0,
+    "groups_optimized": 1290,
+    "total_groups": 2214,
+    "verts_optimized": 2062,
+    "total_verts": 6411,
+    "max_angular_drift_rad": 0.0036499,
+    "elapsed_sec": 17.4,
+    "baseline": {
+      "normal_max": 2.498565798703112e-10,
+      "tangent_max": 3.0563862551957754e-10,
+      "ortho_max": 2.2354740281116392e-10,
+      "det_max": 5.506208822225744e-10
+    },
+    "optimized": {
+      "normal_max": 1.8128376577664085e-10,
+      "tangent_max": 1.652938896867795e-10,
+      "ortho_max": 2.0671897527080318e-10,
+      "det_max": 1.7974777222207194e-10
+    },
+    "delta_pct": {
+      "normal_max": -27.44,
+      "tangent_max": -45.92,
+      "ortho_max": -7.53,
+      "det_max": -67.36
+    },
+    "per_mesh": {
+      "Mesh_Level_1": {
+        "verts": 984,
+        "normal_max": 1.5544210363316324e-10,
+        "tangent_max": 1.649724801211505e-10,
+        "ortho_max": 2.0671897527080318e-10,
+        "det_max": 1.505833235881937e-10
+      },
+      "Mesh_Level_2": {
+        "verts": 1281,
+        "normal_max": 1.486450962318031e-10,
+        "tangent_max": 1.652938896867795e-10,
+        "ortho_max": 1.567554974712948e-10,
+        "det_max": 1.6348677966959713e-10
+      },
+      "Mesh_Level_3": {
+        "verts": 3396,
+        "normal_max": 1.8128376577664085e-10,
+        "tangent_max": 1.539079974577362e-10,
+        "ortho_max": 1.7712031841199405e-10,
+        "det_max": 1.7974777222207194e-10
+      },
+      "Mesh_Palace_Emissive_FX": {
+        "verts": 750,
+        "normal_max": 1.3166356893634656e-10,
+        "tangent_max": 1.4708945172969834e-10,
+        "ortho_max": 1.378143155150724e-10,
+        "det_max": 1.725722897916171e-10
+      }
+    }
+  },
+  "lighting_sync": {
+    "ubo_struct": "AuLacLightingV63UBO",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_version": "63.0.0",
+    "vec4_slots": 242,
+    "uniforms": 244,
+    "new_slots": [
+      "S238",
+      "S239",
+      "S240",
+      "S241"
+    ],
+    "lfo_max_hz": 0.46,
+    "lfo_margin_pct": 64.06,
+    "aces_peak": 0.897,
+    "rts_rim_multiplier_range": "7.70x-9.28x",
+    "ubo_bytes": 3872
+  },
+  "audit_summary": {
+    "audit_pack": "qa_buildings_env_audit_pack_v78.py",
+    "audit_pack_version": "78.0.0",
+    "glb_gates": "150/150",
+    "jpg_gates": "71/71",
+    "json_gates": "71/71",
+    "triad_total": "292/292",
+    "status": "PASS"
+  }
+}

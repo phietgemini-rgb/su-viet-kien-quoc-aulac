@@ -1,0 +1,47 @@
+{
+  "schema_version": "13.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO30",
+  "refine_task_id": "REFINE_VO30_v13",
+  "phase": "phase_13_expansion_dlc_v13",
+  "release_candidate": "rc-steam-1.3-v13",
+  "release_tier": "expansion-dlc-v13",
+  "expansion_dlc_v13_ready": true,
+  "definitive_edition_v12_ready": true,
+  "dlc_expansion_api": "1.3.0",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo30loop_v13_e4b8",
+  "completed_at_utc": "2026-12-18T03:25:35Z",
+  "proposed_status": "ready_for_qa",
+  "protocol": "Zero-Overlap Create-Only",
+  "lock_file_id": "1hbHrGZY93abl8CyitsyhVfQoh3_iHt4f",
+  "deliverables": {
+    "auditor_script": {
+      "path": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+      "file_id": "1zMCFbxRNkwY4p1xUr0tmg61Ftlj_H60n",
+      "view_url": "https://drive.google.com/file/d/1zMCFbxRNkwY4p1xUr0tmg61Ftlj_H60n/view?usp=drivesdk",
+      "lines": 3522,
+      "bytes": 187102,
+      "version": "13.0.0"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/VO30_qa_audit_v13.jpg",
+      "file_id": "1nZ261KRUdwqVPfgsgISbgqJzo8UWdUH6",
+      "view_url": "https://drive.google.com/file/d/1nZ261KRUdwqVPfgsgISbgqJzo8UWdUH6/view?usp=drivesdk",
+      "bytes": 327423,
+      "resolution": "1600x1000",
+      "format": "JPEG Q95"
+    }
+  },
+  "qa_audit": {
+    "self_test": "60/60 SELF-TEST PASS (100%)",
+    "new_v13_tests": "Tests 57..60 (GLB v13 PASS, GLB v12-under-v13 FAIL, JS-ESM/JSON v13 PASS vs v12 FAIL, 00_STATE P13 Zero-Overlap)",
+    "live_regression": {
+      "tasks": ["VO09", "VO30"],
+      "flags": "--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --strict-v12 --strict-v13 --require-all --no-write",
+      "exit_code": 0,
+      "summary": "Tasks: 2 | Files: 3 | PASS: 3 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2..v13: 1/1"
+    },
+    "visual_qa_verified": true
+  }
+}

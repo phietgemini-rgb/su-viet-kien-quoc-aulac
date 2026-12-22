@@ -1,0 +1,76 @@
+{
+  "task_id": "REFINE_PG07_v29",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "version": "29.0",
+  "worker_id": "pg07_d29f",
+  "schedule_slot": "AULAC_PG07",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-18T17:54:35Z",
+  "status": "PASSED_29_OF_29_HARD_GATES",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb_file": {
+      "name": "bld_rice_farm_l1_l3_v29.glb",
+      "drive_id": "1LeoUbF-NJAeArenMJhLgcgN0MD7Id6NC",
+      "view_url": "https://drive.google.com/file/d/1LeoUbF-NJAeArenMJhLgcgN0MD7Id6NC/view?usp=drivesdk",
+      "size_bytes": 1571820,
+      "size_mb": 1.499,
+      "sha256": "24f30e6b4bb45187a6b1bd7470c3cb6457f60edf3afb215c72b4e0b3a8c9d0b8"
+    },
+    "qa_contact_sheet": {
+      "name": "PG07_farm_v29_qa.jpg",
+      "drive_id": "1b735FMrfwdnZLv4yMLh3Q5VsUCY-pMZ7",
+      "view_url": "https://drive.google.com/file/d/1b735FMrfwdnZLv4yMLh3Q5VsUCY-pMZ7/view?usp=drivesdk",
+      "size_bytes": 409783,
+      "sha256": "5bd926e4644b2f57a2430503251974f806e324a9f1769557ac094dbbf2ccdcfc"
+    },
+    "lock_file_id": "1rFo4MZCEkwpzzsled5hU7xe85kk2PpYK"
+  },
+  "upgrades_v29": [
+    "Căn tâm đáy tuyệt đối (0.0, min_y=0.0, 0.0) theo trục XZ cho cả 3 cấp công trình (Level_1 dịch +0,06 m Z; Level_2 dịch +0,175 m Z; Level_3 dịch +0,03 m X và +0,25 m Z), đưa sai số lệch tâm XZ về 0,000000 m để chuyển cấp L1 -> L2 -> L3 trên lưới xây dựng RTS khớp khít không xê dịch",
+    "Cập nhật lại biên min/max chính xác cho 60/60 accessors sau khi căn tâm và giảm nhẹ -80 B so với v28 (1.571.820 B)",
+    "Bảo toàn bit-exact không suy hao thế hệ toàn bộ 13 texture đã tối ưu (4 Albedo Q88, 4 Normal PNG lossless normal_max_dev=0,003868, 4 ORM 4:4:4 Q85, 1 Emissive Q92)",
+    "Bổ sung cổng cứng G29 (kiểm định tâm đáy XZ = (0,0) cho cả 3 cấp L1–L3), đạt 29/29 cổng cứng PASS"
+  ],
+  "metrics": {
+    "hard_gates_passed": "29/29",
+    "total_tris": 3500,
+    "total_verts": 6910,
+    "interleaved_vertex_stride_bytes": 48,
+    "vertex_buffer_views": 1,
+    "index_buffer_views": 1,
+    "total_buffer_views": 15,
+    "accessors_with_exact_bounds": 60,
+    "total_accessors": 60,
+    "acmr_fifo32": 1.9743,
+    "atvr_fifo32": 1.0,
+    "degenerate_tris": 0,
+    "flipped_winding_tris": 0,
+    "min_tri_area_m2": 0.000173,
+    "uv_bounds": [[0.02, 0.02], [0.98, 0.98]],
+    "max_vert_normal_dev": 0.0,
+    "max_tangent_ortho_err": 1e-7,
+    "explicit_vec4_tangents_primitives": 12,
+    "materials": 4,
+    "embedded_textures": 13,
+    "normal_maps_lossless_png": 4,
+    "normal_max_dev": 0.003868,
+    "normal_rms_dev": 0.002061,
+    "normal_map_min_z_byte": 139,
+    "orm_chroma_subsampling": "4:4:4",
+    "albedo_jpeg_q": 88,
+    "orm_jpeg_q": 85,
+    "emissive_jpeg_q": 92,
+    "pivot_min_y": 0.0,
+    "max_pivot_xz_err_m": 0.0,
+    "nan_inf_count": 0,
+    "neg_zeros_remaining": 0,
+    "per_level": {
+      "Level_1": {"tris": 644, "verts": 1270, "draw_calls": 4, "bbox_min": [-2.8, 0.0, -2.76], "bbox_max": [2.8, 3.176, 2.76], "pivot_center_xz": [0.0, 0.0]},
+      "Level_2": {"tris": 948, "verts": 1866, "draw_calls": 4, "bbox_min": [-2.8, 0.0, -2.875], "bbox_max": [2.8, 4.72, 2.875], "pivot_center_xz": [0.0, 0.0]},
+      "Level_3": {"tris": 1908, "verts": 3774, "draw_calls": 4, "bbox_min": [-2.83, 0.0, -2.95], "bbox_max": [2.83, 6.26, 2.95], "pivot_center_xz": [0.0, 0.0]}
+    }
+  }
+}

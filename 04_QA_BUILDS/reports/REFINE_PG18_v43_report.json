@@ -1,0 +1,176 @@
+{
+  "job_id": "REFINE_PG18_v43",
+  "task_id": "PG18",
+  "asset_name": "Cau Go / Cau Da Vom / Thuong Gia Ha Kieu Co Loa L1-L3",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "wave": "v43",
+  "version": "43.0.0",
+  "worker_id": "pg08_c41e",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_id": "AULAC_PG08",
+  "status": "COMPLETED_148_OF_148_PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "Official PG30 Audit Pack v42.0.0 (148/148 Triad Hard Gates: 78 GLB + 35 JSON + 35 JPG)",
+  "lock_file_id": "1VFplc5jvdgM8G-KvAOvyRpBsufkiUhG1",
+  "locked_at_utc": "2026-12-20T09:12:44Z",
+  "completed_at_utc": "2026-12-20T09:15:29Z",
+  "baseline": {
+    "version": "42.0.0",
+    "filename": "bld_bridge_wooden_stone_v42.glb",
+    "file_id": "13GXCZZs0N-iwZi06octTnfIifVdlr4jf",
+    "size_bytes": 440756,
+    "tbn_max_n_err": 1.7739058000287855e-08,
+    "tbn_max_t_err": 2.875948668101813e-08,
+    "tbn_max_ortho_err": 2.0040793691222802e-08,
+    "tbn_max_det_err": 6.974967525774645e-08
+  },
+  "output": {
+    "glb_filename": "bld_bridge_wooden_stone_v43.glb",
+    "glb_size_bytes": 440756,
+    "glb_delta_vs_v42_bytes": 0,
+    "glb_sha256": "49f027c03a2d42c8f88292c1bc5240d72fa2584cd5fc0ede8850b8bb61538b5b",
+    "qa_image_filename": "PG18_bridge_wooden_stone_v43_qa.jpg",
+    "qa_image_size_bytes": 814129,
+    "qa_image_resolution": "1600x1200",
+    "qa_image_sha256": "bfb9d40c30cd3f95f6d29f0d847e24a1bfa3d1480c805906136503fbb263213b"
+  },
+  "geometry": {
+    "total_tris": 3372,
+    "total_verts": 6714,
+    "tier_count": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "ibo_type": "UINT16",
+    "bin_bloat_bytes": 0,
+    "mean_acmr_lru32": 1.9895,
+    "mean_atvr_lru32": 1.0,
+    "tiers": [
+      {
+        "name": "Bridge_Timber_L1",
+        "tris": 916,
+        "verts": 1805,
+        "acmr_lru32": 1.9705,
+        "atvr_lru32": 1.0
+      },
+      {
+        "name": "Bridge_StoneArch_L2",
+        "tris": 904,
+        "verts": 1808,
+        "acmr_lru32": 2.0,
+        "atvr_lru32": 1.0
+      },
+      {
+        "name": "Bridge_RoyalPavilion_L3",
+        "tris": 1552,
+        "verts": 3101,
+        "acmr_lru32": 1.9981,
+        "atvr_lru32": 1.0
+      }
+    ]
+  },
+  "radiosity_ao": {
+    "method": "Per-Tier 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+    "rays_per_vertex": 2048,
+    "total_rays": 13750272,
+    "bounces": 20,
+    "mean_ao": 0.5032,
+    "min_ao": 0.328,
+    "max_b16_delta": 2.98e-08,
+    "max_b20_delta": 0.0
+  },
+  "tbn_optimization": {
+    "method": "Bottleneck-Focused Strict Pareto-Monotonic 640,000-Pair (400+400)x(400+400) (±24 ULP)^3 + Exact Det Float32 TBN",
+    "vertices_targeted": 258,
+    "vertices_improved": 184,
+    "regression_count": 0,
+    "max_n_err": 1.7739058000287855e-08,
+    "max_t_err": 2.8673033281023663e-08,
+    "max_ortho_err": 2.0040793691222802e-08,
+    "max_det_err": 6.974967525774645e-08,
+    "delta_pct": {
+      "n_err_pct": 0.0,
+      "t_err_pct": -0.3,
+      "ortho_err_pct": 0.0,
+      "det_err_pct": 0.0
+    }
+  },
+  "textures": {
+    "format": "PLTE8 PNG bit-exact 0px-diff lossless",
+    "count": 4,
+    "total_bytes": 67169,
+    "sizes_bytes": [
+      23328,
+      19382,
+      23411,
+      1048
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV42UBO",
+    "layout": "std140",
+    "total_bytes": 2528,
+    "vec4_slots": 158,
+    "total_uniforms": 160,
+    "source_file": "env_sky_lighting_presets.json",
+    "source_file_id": "1tmpdD-rjUglrHyUVTqA6Ud33TT1FYHfx",
+    "v42_slots_154_157": [
+      {
+        "slot": 154,
+        "offset_bytes": 2464,
+        "uniform": "uCoLoaTerracottaRoofSunSheen",
+        "lfo_hz": 0.56,
+        "aces_peak": 0.878,
+        "rim_contrast": "6.28x",
+        "role": "primary_l3_pavilion_roof"
+      },
+      {
+        "slot": 155,
+        "offset_bytes": 2480,
+        "uniform": "uHoangGiangReedBankJadeBounce",
+        "lfo_hz": 0.7,
+        "aces_peak": 0.882,
+        "rim_contrast": "7.12x",
+        "role": "primary_river_arch_bounce"
+      },
+      {
+        "slot": 156,
+        "offset_bytes": 2496,
+        "uniform": "uDongSonFoundryEmberRimGlow",
+        "lfo_hz": 0.8,
+        "aces_peak": 0.884,
+        "rim_contrast": "7.50x",
+        "role": "secondary_lantern_glow"
+      },
+      {
+        "slot": 157,
+        "offset_bytes": 2512,
+        "uniform": "uCoLoaCitadelMoonlitPalisadeRim",
+        "lfo_hz": 0.86,
+        "aces_peak": 0.886,
+        "rim_contrast": "7.96x",
+        "role": "primary_night_bridge_rim"
+      }
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.86,
+      "max_lfo_limit_hz": 1.28,
+      "aces_peak_luma": 0.886,
+      "aces_peak_limit": 0.93,
+      "rts_rim_contrast_range": "6.28x-7.96x",
+      "rts_rim_min": "5.10x"
+    }
+  },
+  "audit_summary": {
+    "audit_pack": "Official PG30 Audit Pack v42.0.0",
+    "audit_pack_file_id": "1kJH8neriBgz7WZWvZkmGrhuuc3acOY45",
+    "total_passed": 148,
+    "total_gates": 148,
+    "all_pass": true,
+    "glb": "78/78",
+    "json": "35/35",
+    "jpg": "35/35",
+    "jpg_laplacian_sharpness": 2830.48
+  }
+}

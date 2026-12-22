@@ -1,0 +1,103 @@
+{
+  "schema_version": "64.0.0",
+  "job_id": "REFINE_PG19_v64",
+  "task_id": "PG19",
+  "wave": "v64",
+  "milestone": "WAVE_V64_PG19_SHRINE_BRONZE_DRUM_QUAD_SUB1_48E10_ZERO_BLOAT",
+  "worker_id": "pg06_b4e9",
+  "schedule_slot": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "started_at_utc": "2026-12-22T06:42:00Z",
+  "completed_at_utc": "2026-12-22T06:47:18Z",
+  "baseline_asset": {
+    "filename": "bld_shrine_bronze_drum_v63.glb",
+    "bytes": 418720,
+    "sha256": "ace1a3fdbbd27ef8689a66556f6144d8961d05566d2505a4b2ca30a1bb063787",
+    "tbn_max_errors": {
+      "max_en": 1.6168000271932215e-10,
+      "max_et": 1.896931500766641e-10,
+      "max_eo": 1.518612458006885e-10,
+      "max_ed": 2.1660251370292372e-10
+    }
+  },
+  "deliverable_glb": {
+    "filename": "bld_shrine_bronze_drum_v64.glb",
+    "bytes": 418720,
+    "delta_bytes_vs_v63": 0,
+    "json_chunk_bytes": 4704,
+    "bin_chunk_bytes": 413988,
+    "bin_delta_bytes": 0,
+    "sha256": "7f390782b5d662337565217bbca28a3c46902f08f239d84ed22b1095dc0979bf",
+    "triangles": 3500,
+    "vertices": 4822,
+    "meshes": [
+      "Shrine_Sun_Plinth",
+      "Hero_NgocLu_Bronze_Drum",
+      "Ceremonial_Pavilion_Pillars",
+      "Sacred_Braziers_Emissive"
+    ],
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "ibo_type": "UINT16",
+    "textures_plte8_png": 4
+  },
+  "tbn_optimization": {
+    "algorithm": "2-Pass C-Accelerated Dense SO(3) Tangent-Disk + Orthogonal Circle + 3x3x3 +/-1 ULP Global-Zero-Regression Float32",
+    "unique_groups": 2417,
+    "optimized_groups": 822,
+    "optimized_vertices": 1286,
+    "global_regressions": 0,
+    "max_angular_shift_rad": 0.0032999916708972327,
+    "v64_max_errors": {
+      "max_en": 1.2099587998193329e-10,
+      "max_et": 1.3991707792371244e-10,
+      "max_eo": 1.4769768741373923e-10,
+      "max_ed": 1.3855760983005894e-10
+    },
+    "reduction_pct_vs_v63": {
+      "normal_unit_err_pct": -25.16,
+      "tangent_unit_err_pct": -26.24,
+      "orthogonality_err_pct": -2.74,
+      "det_err_pct": -36.03
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV64UBO",
+    "extends": "AuLacLightingV63UBO",
+    "layout": "std140",
+    "ubo_bytes": 3936,
+    "vec4_slots": 246,
+    "total_uniforms": 248,
+    "new_slots": [
+      "S242",
+      "S243",
+      "S244",
+      "S245"
+    ],
+    "rts_rim_contrast_range": [
+      7.78,
+      9.34
+    ],
+    "max_aces_peak_luma": 0.898,
+    "max_lfo_hz": 0.45
+  },
+  "qa_contact_sheet": {
+    "filename": "PG19_shrine_bronze_drum_v64_qa.jpg",
+    "bytes": 868466,
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "laplacian_sharpness": 3158.57,
+    "sha256": "fd7c517ec97babba77de9d6c061cfb9043fd3ab87a78176023a04b06a4917613"
+  },
+  "audit_verification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v78.py",
+    "official_audit_pack_sha256": "88e3a4cdf9363b0add56b86df2a9f1828900cab6bb673331bf8dca9a1916d485",
+    "glb_gates": "150/150 PASS",
+    "json_gates": "71/71 PASS",
+    "jpg_gates": "71/71 PASS",
+    "triad_total": "292/292 PASS",
+    "self_tests": "288/288 PASS"
+  }
+}

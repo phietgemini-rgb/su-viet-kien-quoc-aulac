@@ -1,0 +1,102 @@
+{
+  "job_id": "REFINE_PG24_v67",
+  "task_id": "PG24",
+  "worker_id": "pg18_5c4b",
+  "account": "phiet.gemini@gmail.com",
+  "version": "67.0.0",
+  "status": "completed",
+  "phase": "phase2_stylized_pbr_v67_priority_pool",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "audit_pack": "WAVE v66 GUARD Official PG30 Audit Pack v84.0.0",
+  "finished_at_utc": "2026-12-22T12:51:05Z",
+  "asset": {
+    "filename": "env_wooden_boats_civil_v67.glb",
+    "drive_id": "1ebB1VPsamDlCKuiuo8rxQ_osy0mZDwK8",
+    "drive_url": "https://drive.google.com/file/d/1ebB1VPsamDlCKuiuo8rxQ_osy0mZDwK8/view?usp=drivesdk",
+    "size_bytes": 556792,
+    "bloat_bytes_vs_v66": 0,
+    "sha256": "a2d412bf85d36cf3bc74c6965eb265ad73755ef5dcbc12bb8b463a14ea92b4b2",
+    "meshes": 3,
+    "vessels": [
+      "Fishing_Boat_Nan",
+      "Supply_Raft_Bamboo",
+      "Cargo_Boat_Canopy"
+    ],
+    "triangles": 2847,
+    "vertices": 6153,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_layout": "Unified 52B Interleaved VBO + UINT16 IBO",
+    "textures": "4 PLTE8 PNG Lossless (<=512px)",
+    "ubo_sync": "AuLacLightingV67UBO (4,128 B std140 / 258 vec4 / 260 uniforms / Slots S254-S257 / RTS Rim 8.02x-9.52x / ACES 0.901 / LFO <= 0.42 Hz)"
+  },
+  "tbn_optimization": {
+    "algorithm": "4-Pass Progressive Cap-Tightening C++17 OpenMP SO(3) Tangent-Disk (65..137) + Orthogonal Circle (3,201..16,001-pt) + 3x3x3 +-1 ULP Strict 4/4 Pareto Float32 Sniper",
+    "improved_groups": "690/1472",
+    "improved_vertices": "1736/6153",
+    "regressions": 0,
+    "max_angular_deviation_rad": 0.003303874,
+    "milestone": "FULL GLOBAL QUAD-SUB-5.3e-11 (4/4 CLEAN SWEEP)",
+    "before_v66": {
+      "norm_err": 7.2398976e-11,
+      "tan_err": 6.5024319e-11,
+      "ortho_err": 6.2529752e-11,
+      "det_err": 7.063139e-11
+    },
+    "after_v67": {
+      "norm_err": 5.2091664e-11,
+      "tan_err": 4.9587889e-11,
+      "ortho_err": 5.0116022e-11,
+      "det_err": 4.6418869e-11
+    },
+    "delta_percent": {
+      "norm_err": -28.05,
+      "tan_err": -23.74,
+      "ortho_err": -19.85,
+      "det_err": -34.28
+    },
+    "per_mesh_v67": {
+      "Fishing_Boat_Nan": {
+        "verts": 1623,
+        "tris": 749,
+        "norm_err": 3.9265035667312986e-11,
+        "tan_err": 4.662970010116396e-11,
+        "ortho_err": 4.784132443501343e-11,
+        "det_err": 4.117350904664363e-11
+      },
+      "Supply_Raft_Bamboo": {
+        "verts": 2460,
+        "tris": 1154,
+        "norm_err": 5.2091664315412345e-11,
+        "tan_err": 4.867395375640626e-11,
+        "ortho_err": 5.011602244309188e-11,
+        "det_err": 4.442157752748699e-11
+      },
+      "Cargo_Boat_Canopy": {
+        "verts": 2070,
+        "tris": 944,
+        "norm_err": 4.745537296457769e-11,
+        "tan_err": 4.958788935027769e-11,
+        "ortho_err": 4.530331665364429e-11,
+        "det_err": 4.6418868748787645e-11
+      }
+    }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG24_env_wooden_boats_civil_v67_qa.jpg",
+    "drive_id": "1XRVoYBEJ9XH4W77F9EpmEt9qsTTIfUNX",
+    "drive_url": "https://drive.google.com/file/d/1XRVoYBEJ9XH4W77F9EpmEt9qsTTIfUNX/view?usp=drivesdk",
+    "size_bytes": 430302,
+    "sha256": "f9393a8967efa92742f8cb836bf6fab377fe529216c8d48119b00d8e43f97378",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF Orientation=1",
+    "laplacian_sharpness": 1467.15
+  },
+  "audit_results": {
+    "glb_gates": "162/162",
+    "jpg_gates": "77/77",
+    "json_gates": "77/77",
+    "triad_total": "316/316",
+    "self_tests": "312/312"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "version": "57.0.0",
+  "schema_version": "65.0.0",
+  "job_id": "REFINE_PG24_v57",
+  "task_id": "PG24",
+  "wave": "v57",
+  "pool": "PRIORITY_POOL",
+  "worker_id": "pg12_7e3a",
+  "schedule": "AULAC_PG12",
+  "started_at_utc": "2026-12-21T12:21:15Z",
+  "completed_at_utc": "2026-12-21T12:22:42Z",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "asset": {
+    "filename": "env_wooden_boats_civil_v57.glb",
+    "baseline_filename": "env_wooden_boats_civil_v56.glb",
+    "category": "environment",
+    "title_vi": "Đội Thuyền Gỗ Dân Sự Âu Lạc (Fishing_Boat_Nan, Supply_Raft_Bamboo, Cargo_Boat_Canopy)",
+    "file_size_bytes": 556792,
+    "byte_delta_vs_v56": 0,
+    "sha256": "9bcf126002262ccc9702422d984143df3acdb4648ec0bdada0ccd1155181c20c",
+    "meshes": 3,
+    "triangles": 2847,
+    "vertices": 6153,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "textures": "4/4 PLTE8 PNG lossless embedded"
+  },
+  "tbn_optimization": {
+    "method": "3-Stage Symmetric Dual-Direction (N->T & T->N) Sign-Balanced Dense Spherical-Shell + Exact Analytical Orthogonal Closure + ±2 ULP Det-Cancellation Ultra-Sniper Strict Pareto",
+    "baseline_v56": {
+      "max_n_err": 9.133643841252592e-10,
+      "max_t_err": 1.1452343517959207e-09,
+      "max_dot": 5.11933995195335e-10,
+      "max_det_err": 2.064757032016473e-09
+    },
+    "upgraded_v57": {
+      "max_n_err": 3.530935543949454e-10,
+      "max_t_err": 3.513833668478128e-10,
+      "max_dot": 2.2234351079036818e-10,
+      "max_det_err": 3.5163993938880367e-10
+    },
+    "delta_pct": {
+      "max_n_err": -61.34,
+      "max_t_err": -69.32,
+      "max_dot": -56.57,
+      "max_det_err": -82.97
+    },
+    "stage1_improved_groups": 1032,
+    "stage2_improved_groups": 78,
+    "stage3_improved_groups": 34,
+    "unique_groups_improved": 1051,
+    "improved_vertices": 2755,
+    "max_angular_deviation_rad": 0.0005057206678771395,
+    "regression_count": 0
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV57UBO",
+    "ubo_bytes": 3488,
+    "vec4_slots": 218,
+    "total_uniforms": 220,
+    "active_slots": "214-217",
+    "primary_slot": {
+      "slot": 215,
+      "uniform": "uHoangGiangSluiceRippleSunSheen",
+      "lfo_hz": 0.4,
+      "aces_peak_luma": 0.884,
+      "rts_rim_contrast": 8.04
+    },
+    "secondary_slots": [
+      {
+        "slot": 214,
+        "uniform": "uCoLoaInnerMoatLotusDawnMist",
+        "lfo_hz": 0.26,
+        "aces_peak_luma": 0.88,
+        "rts_rim_contrast": 7.28
+      },
+      {
+        "slot": 216,
+        "uniform": "uDongSonBronzeHalberdNoonGlint",
+        "lfo_hz": 0.5,
+        "aces_peak_luma": 0.887,
+        "rts_rim_contrast": 8.48
+      },
+      {
+        "slot": 217,
+        "uniform": "uCoLoaPalaceGateNightBrazierRim",
+        "lfo_hz": 0.58,
+        "aces_peak_luma": 0.891,
+        "rts_rim_contrast": 8.92
+      }
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG24_env_wooden_boats_civil_v57_qa.jpg",
+    "file_size_bytes": 572727,
+    "resolution": "1600x1200",
+    "subsampling": "4:4:4",
+    "jpeg_quality": 95,
+    "exif_orientation": 1,
+    "sha256": "b1e472d65ebd1b8b50d960b1b11da78e988d505cb80ea09e0093ee07332a863a"
+  },
+  "audit_certification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v65.py",
+    "audit_pack_version": "65.0.0",
+    "milestone": "240 TRIAD MILESTONE 240/240 Triad Hard Gates (124 GLB + 58 JSON + 58 JPG)",
+    "self_tests": "236/236 PASS",
+    "status": "CERTIFIED_240_OF_240_PASS"
+  },
+  "runtime_sec": 14.11
+}

@@ -1,0 +1,69 @@
+{
+  "job_id": "REFINE_PG01_v18",
+  "task_id": "PG01",
+  "wave": "Phase2_v18",
+  "version": "18.0.0",
+  "supersedes_version": "17.0.0",
+  "supersedes_asset_id": "1mIU7ePnnN9IQR7wBO10kmolxj-gQOsKc",
+  "supersedes_report_id": "1lH6Fa_pDKyk9qNU6-jnRmyCyGrkV2uYt",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "worker_id": "pg30_5a9d",
+  "schedule": "AULAC_PG30",
+  "account": "phiet.gemini@gmail.com",
+  "lock_file_id": "1tCn--R4130h2O_BWTPJZWKD2zDD7CFYa",
+  "started_at_utc": "2026-12-18T13:23:00Z",
+  "completed_at_utc": "2026-12-18T13:25:15Z",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "lore_balance_json": {
+      "filename": "aulac_lore_balance_v18.json",
+      "drive_file_id": "1zvMaq5jVaYkm5FkoLDbXrZiT-5GpeDyP",
+      "view_url": "https://drive.google.com/file/d/1zvMaq5jVaYkm5FkoLDbXrZiT-5GpeDyP/view?usp=drivesdk",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "schema_version": "18.0.0",
+      "bytes": 115565,
+      "delta_bytes_vs_v17": 9147,
+      "top_level_keys": 85,
+      "inherited_v1_v17_keys_preserved": "78/78 (100%)",
+      "nesting_depth": 8,
+      "sha256": "a50a39d90652df7dd971cba39ce25dd7663eb6fe385a269b7d5f09eec6b01b30"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG01_lore_balance_v18_qa.jpg",
+      "drive_file_id": "1UdW8FcNc_VAZJWAgnSbaf9P1FRxXB_hF",
+      "view_url": "https://drive.google.com/file/d/1UdW8FcNc_VAZJWAgnSbaf9P1FRxXB_hF/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "format": "JPEG Q95 RGB (4:4:4)",
+      "bytes": 468298,
+      "sha256": "964ee88fae1463829521647b7362cdfe3921f141426d4efdf54ee6dcac3d0306",
+      "luma_dynamic_range": 0.7412,
+      "laplacian_sharpness": 2633.15,
+      "chroma_spread": 0.0927,
+      "luma_entropy_bits": 3.976,
+      "midtone_spread": 0.4153,
+      "rgb_channel_ratio": 1.166,
+      "edge_density": 0.1072,
+      "bytes_per_pixel": 1.9512,
+      "min_quadrant_std": 0.1164,
+      "visually_inspected": true
+    }
+  },
+  "v18_upgrades": [
+    "v18_stylized_pbr_cross_spec_sync: synced 1-to-1 with PG30 v18 (52/52 Triad Hard Gates: 30 GLB + 11 JSON + 11 JPG, 48/48 self-tests, resolver v60->v1) and PG28 v18 (AuLacLightingV18UBO 992 B / 62 vec4 / 64 uniforms, slots 58-61)",
+    "v18_boat_roof_terracotta_glaze_architecture_matrix: bound uBoatRoofTerracottaGlaze (slot 58, 928B) & G29 to 3-tier boat-roof fire-arrow resistance (1.00x/1.18x/1.36x) & silhouette contrast (5.8:1-6.9:1)",
+    "v18_bamboo_palisade_lacquer_sss_defense_matrix: bound uBambooPalisadeLacquerSSS (slot 59, 944B) & G30 to 3-tier lacquered bamboo palisades (1.05x/1.22x/1.40x breach resistance, 15%-50% monsoon rot immunity)",
+    "v18_citadel_moat_volumetric_rays_naval_visibility: bound uCitadelMoatVolumetricRays (slot 60, 960B) to Co Loa 3-ring moat barge throughput (0.94x-1.16x) & amphibious detection (24m-44m)",
+    "v18_hero_command_aura_tactical_and_siege_survival: bound uHeroCommandAuraTactical (slot 61, 976B) to An Duong Vuong & Cao Lo command auras under PG28 v18 ACES <= 0.9418 & flicker <= 1.42 Hz across 6 Trieu Da siege waves (1.090x-1.181x strictly inside [1.05..1.25])"
+  ],
+  "verification_gates": {
+    "pg30_v18_json_gates": "11/11 PASS (J1..J11, 100.0%)",
+    "pg30_v18_jpg_gates": "11/11 PASS (I1..I11, 100.0%)",
+    "entities_monotonic_3tier": "33/33 (100.0%)",
+    "siege_waves_survival_margin": "6/6 in [1.090..1.181] within [1.05..1.25]"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "schema_version": "78.0.0",
+  "task_id": "REFINE_PG24_v64",
+  "asset_code": "PG24",
+  "asset_name": "Đội Thuyền Gỗ Dân Sự Âu Lạc: 3 Thuyền Gỗ & Bè Tre Sông Hoàng Giang",
+  "wave": "v64",
+  "worker_id": "pg19_8d5e",
+  "schedule": "Chạy tự động AULAC PG19",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-22T06:24:23Z",
+  "art_style_contract": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+  "source_artifact": {
+    "filename": "env_wooden_boats_civil_v63.glb",
+    "drive_id": "1GsVGshxosOMUAX0ncZRx2BBBEYURUoSz",
+    "url": "https://drive.google.com/file/d/1GsVGshxosOMUAX0ncZRx2BBBEYURUoSz/view?usp=drivesdk",
+    "size_bytes": 556792
+  },
+  "output_artifact": {
+    "filename": "env_wooden_boats_civil_v64.glb",
+    "folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+    "size_bytes": 556792,
+    "delta_bytes": 0,
+    "bin_delta_bytes": 0,
+    "sha256": "72fe38bf376e1d897193d6289295f257be5c9088e42f10b1434798a121a903b2",
+    "triangles": 2847,
+    "vertices": 6153,
+    "vessels": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "textures_plte8_lossless": 4,
+    "drive_id": "1vQ3-21cDKJV68Fg0mHKhHk0xlmgoGSlP",
+    "url": "https://drive.google.com/file/d/1vQ3-21cDKJV68Fg0mHKhHk0xlmgoGSlP/view?usp=drivesdk"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG24_env_wooden_boats_civil_v64_qa.jpg",
+    "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+    "size_bytes": 584599,
+    "resolution": "1600x1200",
+    "format": "JPEG Baseline SOF0 Q95 RGB 4:4:4 EXIF=1",
+    "sha256": "75deaff51734fc9edf16544f66bee7f11bcc252397932ead79267874d14b4605",
+    "drive_id": "1nst7II_z_DHVOk1pjK54__2AYZRqj8nH",
+    "url": "https://drive.google.com/file/d/1nst7II_z_DHVOk1pjK54__2AYZRqj8nH/view?usp=drivesdk",
+    "visual_qa_status": "PASS"
+  },
+  "tbn_pareto_optimization": {
+    "method": "5-Pass Multi-Scale Dense SO(3) Tangent-Disk (55..95) + Orthogonal Circle (3,201..9,601-pt) Strict Pareto",
+    "optimized_groups": 260,
+    "total_groups": 1479,
+    "optimized_vertices": 597,
+    "total_vertices": 6153,
+    "max_angular_deviation_rad": 0.0031939,
+    "regressions": 0,
+    "elapsed_s": 8.47,
+    "baseline_v63": {
+      "normal_unit_err": 1.2508616364925729e-10,
+      "tangent_unit_err": 1.3979284396725689e-10,
+      "ortho_dot_err": 7.939005008950062e-11,
+      "det_dev_err": 1.4000911541245387e-10
+    },
+    "upgraded_v64": {
+      "normal_unit_err": 1.1283862733080241e-10,
+      "tangent_unit_err": 1.227151713578678e-10,
+      "ortho_dot_err": 7.490635889340069e-11,
+      "det_dev_err": 1.2266143656347595e-10
+    },
+    "delta_pct": {
+      "normal_unit_err": -9.79,
+      "tangent_unit_err": -12.22,
+      "ortho_dot_err": -5.65,
+      "det_dev_err": -12.39
+    },
+    "per_vessel_v64": [
+      {
+        "name": "Fishing_Boat_Nan",
+        "normal_unit_err": 1.1124590137967516e-10,
+        "tangent_unit_err": 1.1185630199861407e-10,
+        "ortho_dot_err": 6.724727025231303e-11,
+        "det_dev_err": 1.1979517378080118e-10
+      },
+      {
+        "name": "Supply_Raft_Bamboo",
+        "normal_unit_err": 1.1283862733080241e-10,
+        "tangent_unit_err": 1.227151713578678e-10,
+        "ortho_dot_err": 6.904932181583945e-11,
+        "det_dev_err": 1.1687095735624098e-10
+      },
+      {
+        "name": "Cargo_Boat_Canopy",
+        "normal_unit_err": 1.1039347214136797e-10,
+        "tangent_unit_err": 1.218964928995092e-10,
+        "ortho_dot_err": 7.490635889340069e-11,
+        "det_dev_err": 1.2266143656347595e-10
+      }
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV63UBO",
+    "presets_file": "env_sky_lighting_presets.json",
+    "presets_version": "63.0.0",
+    "presets_url": "https://drive.google.com/file/d/1a1f7q4aej9pGB3PenoxVNVRkXgAKkzlK/view?usp=drivesdk",
+    "ubo_bytes": 3872,
+    "vec4_slots": 242,
+    "total_uniforms": 244,
+    "active_slots": [
+      238,
+      239,
+      240,
+      241
+    ],
+    "rts_rim_range_x": [
+      7.7,
+      9.28
+    ],
+    "lfo_max_hz": 0.46,
+    "lfo_cap_hz": 1.28,
+    "aces_peak_luma": 0.897,
+    "aces_cap": 0.93
+  },
+  "pg30_audit_v78": {
+    "audit_pack": "qa_buildings_env_audit_pack_v78.py",
+    "audit_pack_version": "78.0.0",
+    "audit_pack_url": "https://drive.google.com/file/d/1E1ryxw_cbipXMiR7QrkSVwu9BwRbMNVw/view?usp=drivesdk",
+    "glb_passed": 150,
+    "glb_total": 150,
+    "jpg_passed": 71,
+    "jpg_total": 71,
+    "json_passed": 71,
+    "json_total": 71,
+    "triad_passed": 292,
+    "triad_total": 292,
+    "self_tests_passed": 288,
+    "self_tests_total": 288
+  },
+  "lock_file": {
+    "filename": "REFINE_PG24_v64.lock.json",
+    "drive_id": "1KQiaoE2MScEbmYEMelkhQYtuQvnD7iwF",
+    "url": "https://drive.google.com/file/d/1KQiaoE2MScEbmYEMelkhQYtuQvnD7iwF/view?usp=drivesdk"
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "schema_version": "25.0.0",
+  "task_id": "REFINE_PG08_v25",
+  "asset_id": "PG08",
+  "asset_name": "Xưởng Đúc Đồng Đông Sơn L1-L3 (Dong Son Bronze Foundry L1-L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG06",
+  "worker_id": "pg06_f3b1",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "version": "25.0.0",
+  "previous_version": "24.0.0",
+  "started_at_utc": "2026-12-19T02:01:00Z",
+  "completed_at_utc": "2026-12-19T02:03:20Z",
+  "style_contract": {
+    "contract_file": "ASSET_STYLE_CONTRACT.json",
+    "contract_version": "2.0.0",
+    "project_config_version": "2.1.0",
+    "art_direction": "Stylized PBR Painterly Realism v2.0",
+    "audit_pack": "qa_buildings_env_audit_pack_v25.py",
+    "audit_pack_version": "25.0.0",
+    "audit_pack_drive_id": "1CAtkuf_E-6YzUvXVssOqqWjBglxnXEZT"
+  },
+  "lighting_sync": {
+    "source_task_id": "REFINE_PG28_v25",
+    "source_report_drive_id": "1OUxxQs3bl6x3RdM-JzCzXWVmTdPKWzvr",
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_drive_id": "1baNZ1zcWvNvLhgIQSCmaI178Oks7CZTL",
+    "preset_schema_version": "25.0.0",
+    "ubo_struct": "AuLacLightingV25UBO",
+    "ubo_layout": "std140",
+    "ubo_size_bytes": 1440,
+    "ubo_vec4_slots": 90,
+    "ubo_uniforms_count": 92,
+    "synced_v25_slots": {
+      "slot_86_offset_1376": "uDongSonBronzePatinaVerdigris",
+      "slot_87_offset_1392": "uCoLoaSpiralEarthworkDewAO",
+      "slot_88_offset_1408": "uRedRiverAlluvialMistParallax",
+      "slot_89_offset_1424": "uLacVietLacquerBannerRim"
+    },
+    "vertex_ao_recalibration": {
+      "method": "PG28 v25 AuLacLightingV25UBO Slot 86/87 bronze patina & Co Loa earthwork dew AO uplift",
+      "v24_mean_ao": 0.843,
+      "v25_mean_ao": 0.8517,
+      "per_level": {
+        "Mesh_Level_1": {
+          "v24_mean": 0.8409,
+          "v25_mean": 0.8496,
+          "min": 0.5647,
+          "max": 0.9843,
+          "verts": 1014,
+          "tris": 584
+        },
+        "Mesh_Level_2": {
+          "v24_mean": 0.8413,
+          "v25_mean": 0.8498,
+          "min": 0.5647,
+          "max": 0.9843,
+          "verts": 1520,
+          "tris": 842
+        },
+        "Mesh_Level_3": {
+          "v24_mean": 0.8469,
+          "v25_mean": 0.8558,
+          "min": 0.5647,
+          "max": 0.9843,
+          "verts": 3638,
+          "tris": 1987
+        }
+      }
+    }
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_bronze_foundry_l1_l3_v25.glb",
+      "drive_id": "1JvlcliFCKBq4aU-uWUbNa_lSYKax7uKY",
+      "drive_url": "https://drive.google.com/file/d/1JvlcliFCKBq4aU-uWUbNa_lSYKax7uKY/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 451516,
+      "size_kb": 440.93,
+      "size_delta_vs_v24_bytes": -2228,
+      "size_delta_vs_v24_pct": -0.49,
+      "sha256": "2a4a87537852dead57c71cedcea2a763139b22cccd84aa32bcbdf3d7995863ad",
+      "mime_type": "model/gltf-binary"
+    },
+    "contact_sheet_jpg": {
+      "filename": "PG08_foundry_qa_v25.jpg",
+      "drive_id": "1uvZjLHyNE1JUsxxYcWonS1cKU7HykS_n",
+      "drive_url": "https://drive.google.com/file/d/1uvZjLHyNE1JUsxxYcWonS1cKU7HykS_n/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 673834,
+      "size_kb": 658.04,
+      "dimensions": "1600x1200",
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "d38c6d10416311b4471f56a9cf7491b6404dd0a407e209c38e1fc6b592145fe2",
+      "mime_type": "image/jpeg"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG08_v25.lock.json",
+      "drive_id": "1AzuQbNmHJ3dVQqdmNnKYXqkHA_mj3QHZ",
+      "drive_url": "https://drive.google.com/file/d/1AzuQbNmHJ3dVQqdmNnKYXqkHA_mj3QHZ/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr": {
+    "triangle_budget_max": 3500,
+    "total_tris": 3413,
+    "total_verts": 6172,
+    "draw_calls": 1,
+    "material_name": "Mat_BronzeFoundry_StylizedPBR_v25",
+    "alpha_mode": "OPAQUE",
+    "levels": {
+      "Mesh_Level_1": {
+        "tris": 584,
+        "verts": 1014,
+        "vertex_ao_mean": 0.8496
+      },
+      "Mesh_Level_2": {
+        "tris": 842,
+        "verts": 1520,
+        "vertex_ao_mean": 0.8498
+      },
+      "Mesh_Level_3": {
+        "tris": 1987,
+        "verts": 3638,
+        "vertex_ao_mean": 0.8558
+      }
+    },
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_axis_extent_m": 8.66,
+    "max_ortho_err": 3.93e-08,
+    "max_tangent_len_err": 3.78e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 7.7e-05,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "mean_winding_dot": 0.9995,
+    "bin_bloat_bytes": 0,
+    "orm_roughness_mean": 0.5718,
+    "vertex_ao_mean": 0.8517,
+    "textures": [
+      {
+        "name": "Tex_PG08_v25_albedo_Lossless",
+        "size": "512x512",
+        "format": "PNG_PLTE8",
+        "bytes": 44643
+      },
+      {
+        "name": "Tex_PG08_v25_normal_Lossless",
+        "size": "512x512",
+        "format": "PNG_RGB_UNIT",
+        "bytes": 34854
+      },
+      {
+        "name": "Tex_PG08_v25_orm_Lossless",
+        "size": "512x512",
+        "format": "PNG_PLTE8",
+        "bytes": 21275
+      },
+      {
+        "name": "Tex_PG08_v25_emissive_Lossless",
+        "size": "512x512",
+        "format": "PNG_PLTE8",
+        "bytes": 4401
+      }
+    ]
+  },
+  "qa_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v25.py",
+    "audit_pack_version": "25.0.0",
+    "triad_gates_passed": 80,
+    "triad_gates_total": 80,
+    "triad_score": 100.0,
+    "triad_all_pass": true,
+    "glb_gates_passed": 44,
+    "glb_gates_total": 44,
+    "glb_all_pass": true,
+    "json_gates_passed": 18,
+    "json_gates_total": 18,
+    "json_all_pass": true,
+    "jpg_gates_passed": 18,
+    "jpg_gates_total": 18,
+    "jpg_all_pass": true,
+    "glb_gates": {
+      "G1_GLTF2_MAGIC": true,
+      "G2_NODE_HIERARCHY": true,
+      "G3_TRI_BUDGET": true,
+      "G4_DRAW_CALLS": true,
+      "G5_FILESIZE_LIMIT": true,
+      "G6_ZERO_NAN_INF": true,
+      "G7_INDEX_TYPE_CLEAN": true,
+      "G8_VEC4_TANGENTS_ORTHO": true,
+      "G9_PBR_TEXTURES_PNG_512": true,
+      "G10_EMISSIVE_NIGHT_SIEGE": true,
+      "G11_BOTTOM_PIVOT_Y0": true,
+      "G12_PBR_MATERIALS_VALID": true,
+      "G13_SMOOTH_UNIT_NORMALS": true,
+      "G14_UV_PACKED_ATLAS": true,
+      "G15_PIVOT_XZ_SYMMETRY": true,
+      "G16_ZERO_DUPLICATE_NODES": true,
+      "G17_NORMAL_ZERO_NEG_Z": true,
+      "G18_NORMAL_LATTICE_DEV": true,
+      "G19_MATERIAL_SANITY_DS": true,
+      "G20_TANGENT_BBOX_SYNC": true,
+      "G21_DEGENERATE_UV_AREA_GUARD": true,
+      "G22_ACCESSOR_ALIGNMENT_ORPHAN_GUARD": true,
+      "G23_SCENE_NODE_TRANSFORM_GUARD": true,
+      "G24_TEXTURE_SAMPLER_PBR_FACTOR_GUARD": true,
+      "G25_CREASED_BEVEL_DIHEDRAL_38DEG_GUARD": true,
+      "G26_PBR_ORM_CHANNEL_SANITY_AND_BUFFER_PACK_GUARD": true,
+      "G27_VERTEX_COLOR_AO_AND_INDEX_TYPE_GUARD": true,
+      "G28_MATERIAL_TEXCOORD_AND_EMISSIVE_GUARD": true,
+      "G29_SAMPLER_FILTER_AND_WRAP_GUARD": true,
+      "G30_NODE_TRANSFORM_AND_SCENE_HYGIENE_GUARD": true,
+      "G31_IMAGE_FORMAT_AND_POW2_ATLAS_GUARD": true,
+      "G32_ACCESSOR_BOUNDS_AND_BUFFER_ALIGNMENT_GUARD": true,
+      "G33_VERTEX_AO_COLOR_FORMAT_AND_RANGE_GUARD": true,
+      "G34_GLTF_EXTENSION_AND_ATTRIBUTE_SEMANTIC_GUARD": true,
+      "G35_GLTF_ASSET_HEADER_AND_SCENE_ROOT_GUARD": true,
+      "G36_INDEX_RANGE_AND_PRIMITIVE_MODE_GUARD": true,
+      "G37_POSITION_BOUNDS_AND_WORLD_SCALE_GUARD": true,
+      "G38_MATERIAL_PBR_FACTORS_AND_ALPHA_GUARD": true,
+      "G39_UV_BOUNDS_AND_FINITE_TEXCOORD_GUARD": true,
+      "G40_NORMAL_UNIT_LENGTH_AND_ZERO_DEGEN_GUARD": true,
+      "G41_INDEX_DTYPE_AND_BOUNDS_GUARD": true,
+      "G42_COLOR0_NORMALIZED_AND_FINITE_GUARD": true,
+      "G43_TANGENT_W_HANDEDNESS_AND_UNIT_XYZ_GUARD": true,
+      "G44_TEXTURE_SAMPLER_AND_MIME_INTEGRITY_GUARD": true
+    },
+    "jpg_gates": {
+      "I1_JPEG_MAGIC_SOI_EOI": true,
+      "I2_DIMENSIONS_BOUNDS": true,
+      "I3_FILESIZE_BOUNDS": true,
+      "I4_NON_BLANK_VARIANCE": true,
+      "I5_EXPOSURE_CLIP_GUARD": true,
+      "I6_RGB_DYNAMIC_RANGE": true,
+      "I7_EDGE_SHARPNESS_ASPECT_GUARD": true,
+      "I8_CLIPPING_AND_CHROMA_BALANCE_GUARD": true,
+      "I9_SHANNON_ENTROPY_AND_BORDER_CONTRAST_GUARD": true,
+      "I10_COLOR_CHANNEL_BALANCE_AND_EDGE_DENSITY_GUARD": true,
+      "I11_SUBSAMPLING_AND_QUADRANT_BALANCE_GUARD": true,
+      "I12_CHROMA_GAMUT_AND_HIGHLIGHT_CLIPPING_GUARD": true,
+      "I13_COLOR_CAST_AND_BORDER_FRAME_INTEGRITY_GUARD": true,
+      "I14_CENTER_CANVAS_FOCUS_AND_DETAIL_DENSITY_GUARD": true,
+      "I15_NEON_GAMUT_CLIP_AND_OUTER_FRAME_GUARD": true,
+      "I16_COLOR_SPACE_AND_CONTRAST_FLOOR_GUARD": true,
+      "I17_JPEG_CHROMA_444_AND_ASPECT_GUARD": true,
+      "I18_JPEG_EXIF_ORIENTATION_AND_RESOLUTION_CAP_GUARD": true
+    },
+    "visual_inspection": {
+      "verified": true,
+      "views_checked": [
+        "L1 3/4",
+        "L2 3/4",
+        "L3 3/4",
+        "L3 Front",
+        "L3 Rear",
+        "L3 Vertex AO Heatmap",
+        "4x 512x512 PBR Maps (Albedo/Normal/ORM/Emissive)",
+        "Verdict Card"
+      ],
+      "notes": "Crisp 6-view orthographic/3/4 layout, bronze furnace crucible glow & patina crisp, zero clipping, 0% white clip, 4:4:4 EXIF=1."
+    }
+  },
+  "improvements_over_v24": [
+    "Upgraded asset & metadata schema to v25.0.0 certified against Official PG30 Audit Pack v25.0.0 (80/80 Triad Hard Gates PASS, incl. G43 Tangent W/Unit XYZ, G44 Texture Sampler/MIME, J18 SemVer & 0 Placeholder, I17 4:4:4 & I18 Resolution Cap/EXIF=1).",
+    "Synchronized COLOR_0 Vertex AO across all 3 levels (0.8409/0.8413/0.8469 -> 0.8496/0.8498/0.8558, overall mean 0.8517) with PG28 v25 AuLacLightingV25UBO (1,440 B, 90 vec4 slots, Slots 86-89).",
+    "Re-orthogonalized MikkTSpace VEC4 tangents (max_ortho_err improved from 4.46e-08 to 3.93e-08, max_tangent_len_err 3.78e-08) and preserved unit normal lattice (normal_map_max_dev 0.000077, 0.0% neg-Z).",
+    "Reduced GLB size from 453,744 B (v24) to 451,516 B (v25, -2,228 B / -0.49%) with 0 bin bloat bytes and 3x PLTE8 + 1x RGB unit lossless 512x512 PNG atlases."
+  ]
+}

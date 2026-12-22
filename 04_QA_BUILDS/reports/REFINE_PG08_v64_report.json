@@ -1,0 +1,142 @@
+{
+  "schema_version": "79.0.0",
+  "version": "64.0.0",
+  "task_id": "REFINE_PG08_v64",
+  "milestone": "WAVE_V64_HOME_FLAGSHIP_PG08_PRE300_TRIAD_V79_296_GATES_AND_V64_UBO_248U",
+  "asset_id": "PG08",
+  "asset_name": "Lò Đúc Đồng Đông Sơn Cổ Loa L1–L3 (Dong Son Bronze Foundry L1–L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG08",
+  "worker_id": "pg08_c59b",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "audit_pack_version": "79.0.0",
+  "completed_at_utc": "2026-12-22T07:08:38Z",
+  "asset": {
+    "filename": "bld_bronze_foundry_l1_l3_v64.glb",
+    "bytes": 418780,
+    "kb": 408.96,
+    "delta_bytes_vs_v63": 0,
+    "bin_bloat_bytes": 0,
+    "sha256": "8c48a7f28398462a1368c42127172fcd77adddd8b29c99e853e7004a27d225fc",
+    "triangles": 3413,
+    "vertices": 6172,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "extensions_used": [],
+    "ao_mean": 0.5406,
+    "per_mesh": [
+      {
+        "name": "Mesh_Level_1",
+        "verts": 1014,
+        "tris": 584,
+        "ao_mean": 0.5597,
+        "tbn_n_max": 1.0621004076227791e-10,
+        "tbn_t_max": 1.0587097865055739e-10,
+        "tbn_dot_max": 1.3087614325613117e-10,
+        "tbn_det_max": 1.2417999961655823e-10
+      },
+      {
+        "name": "Mesh_Level_2",
+        "verts": 1520,
+        "tris": 842,
+        "ao_mean": 0.5383,
+        "tbn_n_max": 1.1031886515411315e-10,
+        "tbn_t_max": 1.0598699695663072e-10,
+        "tbn_dot_max": 1.3193401926514525e-10,
+        "tbn_det_max": 1.2416989658703415e-10
+      },
+      {
+        "name": "Mesh_Level_3",
+        "verts": 3638,
+        "tris": 1987,
+        "ao_mean": 0.5363,
+        "tbn_n_max": 1.1104406283379831e-10,
+        "tbn_t_max": 1.054962783797464e-10,
+        "tbn_dot_max": 1.317492226426964e-10,
+        "tbn_det_max": 1.2456502496149824e-10
+      }
+    ]
+  },
+  "tbn_float32_optimization": {
+    "algorithm": "6-Pass Dense SO(3) Tangent-Disk (up to 105x105) Exact-Unit Triplet + 9,601-pt Orthogonal Circle + 3x3x3 +/-1 ULP Global-Zero-Regression Pareto Sniper",
+    "optimized_vertices": 620,
+    "total_vertices": 6172,
+    "unique_pairs_optimized": 381,
+    "total_unique_pairs": 1867,
+    "max_angular_deviation_rad": 0.003546173899197498,
+    "zero_regressions_verified": true,
+    "baseline_v63": {
+      "n_err": 1.4412127047336298e-10,
+      "t_err": 1.343770650308329e-10,
+      "dot_err": 1.6318474349574785e-10,
+      "det_err": 1.4944501192104553e-10
+    },
+    "achieved_v64": {
+      "n_err": 1.1104406283379831e-10,
+      "t_err": 1.0598699695663072e-10,
+      "dot_err": 1.3193401926514525e-10,
+      "det_err": 1.2456502496149824e-10
+    },
+    "delta_pct": {
+      "n_err": -22.95,
+      "t_err": -21.13,
+      "dot_err": -19.15,
+      "det_err": -16.65
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV64UBO",
+    "extends": "AuLacLightingV63UBO",
+    "presets_file": "env_sky_lighting_presets.json",
+    "presets_version": "64.0.0",
+    "presets_drive_id": "1QGan6yY1dTJY7GlBnB-WdQCVVC7tU_cX",
+    "layout": "std140",
+    "bytes": 3936,
+    "vec4_slots": 246,
+    "uniform_count": 248,
+    "new_slots": [
+      "S242",
+      "S243",
+      "S244",
+      "S245"
+    ],
+    "primary_slots": [
+      "S244",
+      "S245",
+      "S242"
+    ],
+    "max_lfo_hz": 0.45,
+    "lfo_margin_pct": 64.84,
+    "max_aces_peak_luma": 0.898,
+    "rts_rim_contrast_range_x": [
+      7.78,
+      9.34
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG08_bronze_foundry_l1_l3_v64_qa.jpg",
+    "bytes": 511088,
+    "resolution": "1600x1200",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "exif_orientation": 1,
+    "laplacian_sharpness": 2256.48,
+    "sha256": "2263cbde5490cee350820ca382800fce760162b202934c1cf9d53201f4522377"
+  },
+  "pg30_v79_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v79.py",
+    "audit_pack_version": "79.0.0",
+    "audit_pack_drive_id": "1TuuZuc5IlDt314UgSFKkVwYv161ruq7u",
+    "milestone": "PRE_300_TRIAD_WAVE_V64_GUARD_PG30_V79_296_GATES",
+    "glb_gates": "152/152 PASS",
+    "jpg_gates": "72/72 PASS",
+    "json_gates": "72/72 PASS",
+    "triad_total": "296/296 PASS",
+    "failed_gates": [],
+    "certified": true
+  }
+}

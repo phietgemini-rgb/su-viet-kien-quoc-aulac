@@ -1,0 +1,62 @@
+{
+  "job_id": "REFINE_PG28_v14",
+  "task_id": "PG28",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG09",
+  "worker_id": "pg09_4f8a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASS",
+  "schema_version": "14.0.0",
+  "supersedes_version": "13.0.0",
+  "supersedes_report_id": "10LQ25_-Dqvj47hmDY7iA4Iv-6INpWR_W",
+  "milestone": "Advances Priority Queue (PG16..PG26, PG28, PG30) to 12/13 at Wave v14 (only PG30_v14 remaining)",
+  "started_at_utc": "2026-12-18T06:12:29Z",
+  "completed_at_utc": "2026-12-18T06:15:00Z",
+  "deliverables": {
+    "asset_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "1whKuDOsaaBxR3ljVVA3kilpB9_0FRmyq",
+      "view_url": "https://drive.google.com/file/d/1whKuDOsaaBxR3ljVVA3kilpB9_0FRmyq/view?usp=drivesdk",
+      "folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "bytes": 134410,
+      "kb": 131.26,
+      "top_level_keys": 75,
+      "sha256": "ea034983680406ac5fe15828ea5dc9baa468e976ce82b604d6d74def7cbeb0d0"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_lighting_v14_qa.jpg",
+      "drive_file_id": "17j2xFYzTjb2wxZH30s6fC2uPYjI_32Cv",
+      "view_url": "https://drive.google.com/file/d/17j2xFYzTjb2wxZH30s6fC2uPYjI_32Cv/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95",
+      "bytes": 715098,
+      "visually_inspected": true,
+      "inline_displayed": true
+    },
+    "lock_file_id": "1PBVoRmgH1opzmXcU-0n7U2LQKAR6LpdA"
+  },
+  "v14_upgrades": [
+    "bamboo_thatch_sheen_and_micro_ao_v14: Anisotropic grazing sheen (0.28 <= 0.35) & micro-fiber cavity AO (0.62) for golden thatch roofs (PG06 L1, PG11 L1), bamboo walls & lim-wood timber",
+    "citadel_rampart_earth_albedo_bounce_v14: Red River laterite/loam multi-bounce GI (#B56A43 / #8C4E32) lifting stilt underside shadows & Co Loa spiral ramparts with E <= 0.95",
+    "lacquer_vermilion_clearcoat_and_lantern_bloom_v14: Dual-lobe clearcoat BRDF (IOR 1.52, rough 0.18-0.28) for vermilion lacquer banners & gilded bronze trim + photosensitive-safe (<= 1.65 Hz) 2200K-2700K lantern bloom",
+    "hoang_giang_boat_wake_caustics_and_depth_scatter_v14: Beer-Lambert RGB depth absorption ([0.42, 0.21, 0.16]), boat-hull wake foam specular boost (PG24) & sluice caustics (PG16) with Schlick F0=0.02 & ACES <= 0.955",
+    "threejs_uniform_bindings_v14: AuLacLightingV14UBO extending AuLacLightingV13UBO (44 uniforms / 672 B) to 48 uniforms / 736 B (46 vec4 std140, 16-byte aligned, offsets 672/688/704/720)"
+  ],
+  "qa_audit": {
+    "gates_passed": "16/16",
+    "backward_compatibility_v1_to_v13": "100% preserved (69/69 inherited keys)",
+    "nan_inf_count": 0,
+    "todo_placeholder_count": 0,
+    "ubo_uniforms": 48,
+    "ubo_bytes": 736,
+    "vec4_slots": 46,
+    "presets_passed": "4/4",
+    "presets_detail": {
+      "dawn_build": {"acesPeakMax": 0.9412, "energyConservationSum": 0.93, "tacticalContrastRatio": 5.8, "photosensitiveSafe": true, "uboAligned736": true, "passes_v14_gate": true},
+      "noon_sun": {"acesPeakMax": 0.9516, "energyConservationSum": 0.94, "tacticalContrastRatio": 6.6, "photosensitiveSafe": true, "uboAligned736": true, "passes_v14_gate": true},
+      "dusk_alert": {"acesPeakMax": 0.9458, "energyConservationSum": 0.94, "tacticalContrastRatio": 5.5, "photosensitiveSafe": true, "uboAligned736": true, "passes_v14_gate": true},
+      "night_siege": {"acesPeakMax": 0.9324, "energyConservationSum": 0.95, "tacticalContrastRatio": 5.3, "photosensitiveSafe": true, "uboAligned736": true, "passes_v14_gate": true}
+    }
+  }
+}

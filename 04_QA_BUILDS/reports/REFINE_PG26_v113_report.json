@@ -1,0 +1,74 @@
+{
+  "run_id": "REFINE_PG26_v113",
+  "schedule": "AULAC PG16",
+  "asset_id": "env_banner_flags_aulac",
+  "worker": "pg16_8a3f",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "PASS_DUAL_SUB_7.46E12_AND_SUB_7.34E12_ORTHO",
+  "triggered_at_utc": "2026-12-22T08:02:18Z",
+  "completed_at_utc": "2026-12-22T08:04:25Z",
+  "baseline": {
+    "run_id": "REFINE_PG26_v112",
+    "glb_file": "env_banner_flags_aulac_v112.glb",
+    "glb_id": "1Y4-At6qoMDVuT4S6R49lOuLtiUOh4k4G",
+    "sha256": "efc528481c6cea1b7b944f78cf417147afda3ea59978a880c4ab388f77b58f6b",
+    "size_bytes": 176052
+  },
+  "output": {
+    "glb_file": "env_banner_flags_aulac_v113.glb",
+    "glb_id": "1AFmDBLAHhEtVxPq_oEVQSK_fKTE5NPPw",
+    "glb_url": "https://drive.google.com/file/d/1AFmDBLAHhEtVxPq_oEVQSK_fKTE5NPPw/view?usp=drivesdk",
+    "size_bytes": 176052,
+    "delta_bytes": 0,
+    "delta_pct": 0.0,
+    "sha256": "e1b1184154cff2411f11e1d8e5f4e125298b287bc340a54711a341e33a97a8da",
+    "qa_contact_sheet": "PG26_flags_v113_qa.jpg",
+    "qa_contact_sheet_id": "1nPFusUcUtGoPN5KWy5JTr0AiEFy7rPgS",
+    "qa_contact_sheet_url": "https://drive.google.com/file/d/1nPFusUcUtGoPN5KWy5JTr0AiEFy7rPgS/view?usp=drivesdk",
+    "qa_size_bytes": 686637,
+    "lock_id": "18V9k2e5wW2T2N0Exnjj60z9FcipZFVXc"
+  },
+  "tbn_metrics": {
+    "all_692_max_n_err": 8.493095e-12,
+    "w_plus1_407_max_n_err": 7.956746e-12,
+    "w_plus1_407_max_t_err": 7.677081e-12,
+    "w_plus1_407_max_ortho_err": 7.337353e-12,
+    "w_plus1_407_max_ortho_delta_pct": -2.58,
+    "w_plus1_407_max_det_dev": 7.452816e-12,
+    "targets_total": 4,
+    "targets_solved": 2,
+    "regressions": 0,
+    "nan_inf_count": 0,
+    "solved_vertices": [
+      {"mesh": 1, "vertex": 173, "old_max": 7.5318e-12, "new_max": 6.5299e-12},
+      {"mesh": 2, "vertex": 78, "old_max": 7.5193e-12, "new_max": 5.5911e-13}
+    ],
+    "remaining_w_plus1_ge_7_5e12": [
+      {"mesh": 1, "vertex": 189, "max_err": 7.9567e-12},
+      {"mesh": 1, "vertex": 184, "max_err": 7.9567e-12}
+    ],
+    "solver_notes": "Ultra-wide ±1600 ULP Exact Consecutive-ULP Float32 Normal Lattice + 65,536-pt Unit-Circle Orthogonal Tangent Scan (phi ∈ [-0.15, 0.15] rad) solved m=1, v=173 and crushed m=2, v=78 to 5.591e-13 in 82.82s with 0 regressions. Achieved DUAL SUB-7.46e-12 DETDEV (7.4528e-12) & FIRST-EVER SUB-7.34e-12 ORTHO (7.3374e-12, -2.58%). Only twin pair m=1 v=189, 184 remains >= 7.50e-12."
+  },
+  "invariants": {
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 48,
+    "nodes": 4,
+    "meshes": 3,
+    "draw_calls": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44],
+    "textures_512px_lossless_byte_identical": {
+      "albedo_bytes": 32378,
+      "normal_bytes": 72796,
+      "orm_bytes": 24402,
+      "emissive_bytes": 5554
+    }
+  }
+}

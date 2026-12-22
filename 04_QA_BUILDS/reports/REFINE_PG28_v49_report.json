@@ -1,0 +1,97 @@
+{
+  "schema_version": "51.0.0",
+  "version": "49.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "task_id": "REFINE_PG28_v49",
+  "milestone": "WAVE_V49_PRIORITY_POOL_13_OF_13_COMPLETE",
+  "asset_id": "PG28",
+  "asset_name": "Đặc tả Ánh Sáng & Bầu Trời Âu Lạc (env_sky_lighting_presets.json v49.0.0 / AuLacLightingV49UBO)",
+  "wave": "Wave v49 Priority Pool Finale (13/13)",
+  "worker_id": "pg08_c7e2",
+  "schedule": "AULAC_PG08",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-20T21:12:24Z",
+  "create_only_enforced": true,
+  "baseline_v48": {
+    "filename": "env_sky_lighting_presets.json",
+    "version": "48.0.0",
+    "drive_id": "1gazNAy1a0QBKMilGkFvEXaP7ITHZJBH2",
+    "size_bytes": 375379,
+    "top_level_keys": 279,
+    "sha256": "35155aaf6a8a0db837b8a783ed796d49c1ca874526d379987e84ef1cd2ad930f"
+  },
+  "spec_metrics": {
+    "filename": "env_sky_lighting_presets.json",
+    "version": "49.0.0",
+    "drive_id": "1yxnhqgWlkvdR5yOtIzWM62NPtln3gIHk",
+    "view_url": "https://drive.google.com/file/d/1yxnhqgWlkvdR5yOtIzWM62NPtln3gIHk/view?usp=drivesdk",
+    "size_bytes": 380445,
+    "top_level_keys": 285,
+    "added_v49_keys": 6,
+    "max_depth": 6,
+    "sha256": "4c385fb8f1e5aee7d7c5fd02631aa137a6d80b391b399e41e7dfcd44681ff0cb"
+  },
+  "ubo_contract": {
+    "name": "AuLacLightingV49UBO",
+    "extends": "AuLacLightingV48UBO",
+    "std140_bytes": 2976,
+    "vec4_slots": 186,
+    "uniform_count": 188,
+    "new_slots": [
+      {
+        "slot": 182,
+        "offset_bytes": 2912,
+        "uniform": "uCoLoaLimTimberVerandaDawnOchre",
+        "lfo_hz": 0.42,
+        "aces_peak_luma": 0.87,
+        "rts_rim_contrast": 6.7,
+        "tint_srgb": [0.93, 0.72, 0.45]
+      },
+      {
+        "slot": 183,
+        "offset_bytes": 2928,
+        "uniform": "uHoangGiangBambooWeirMistShimmer",
+        "lfo_hz": 0.56,
+        "aces_peak_luma": 0.875,
+        "rts_rim_contrast": 7.54,
+        "tint_srgb": [0.46, 0.87, 0.85]
+      },
+      {
+        "slot": 184,
+        "offset_bytes": 2944,
+        "uniform": "uLacVietBronzeDrumStarHaloSheen",
+        "lfo_hz": 0.66,
+        "aces_peak_luma": 0.878,
+        "rts_rim_contrast": 7.96,
+        "tint_srgb": [0.98, 0.83, 0.38]
+      },
+      {
+        "slot": 185,
+        "offset_bytes": 2960,
+        "uniform": "uCoLoaRoyalBeaconTowerEmberRim",
+        "lfo_hz": 0.74,
+        "aces_peak_luma": 0.88,
+        "rts_rim_contrast": 8.44,
+        "tint_srgb": [0.99, 0.69, 0.3]
+      }
+    ]
+  },
+  "qa_jpg_metrics": {
+    "filename": "PG28_env_lighting_v49_qa.jpg",
+    "drive_id": "1ZawyBXspwqDeuGftNmTZHcAGRdtwPa6H",
+    "view_url": "https://drive.google.com/file/d/1ZawyBXspwqDeuGftNmTZHcAGRdtwPa6H/view?usp=drivesdk",
+    "size_bytes": 385639,
+    "sha256": "a0aa2ead3b9b51b2364219abce22f33e4dfcd3174e3e1a250e44e9026f02c9c3",
+    "dimensions": "1600x1200",
+    "format": "JPEG Q95 4:4:4 EXIF=1"
+  },
+  "official_pg30_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v51.py",
+    "audit_pack_drive_id": "1DE3IDpy6xmzN-6EvkXfKRypu5jgcFbEC",
+    "json_gates": "44/44 PASS",
+    "jpg_gates": "44/44 PASS",
+    "pg28_self_gates": "20/20 PASS",
+    "combined_applicable": "108/108 PASS"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "job_id": "REFINE_PG28_v16",
+  "task_id": "PG28",
+  "wave": "Phase2_v16",
+  "version": "16.0.0",
+  "supersedes_version": "15.0.0",
+  "supersedes_asset_id": "1n6nZRqXOudgSzqCdNu4sxeYvUswoJOtM",
+  "supersedes_report_id": "1e8Z0RiFUsME72jRwvrQqEIwT089B91VN",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "worker_id": "pg05_7f3d",
+  "schedule": "AULAC_PG05",
+  "account": "phiet.gemini@gmail.com",
+  "lock_file_id": "1oKtk6FYW6ibYjQhCGVonPGHoEWb7dFtF",
+  "started_at_utc": "2026-12-18T09:43:36Z",
+  "completed_at_utc": "2026-12-18T09:45:25Z",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100.0,
+  "milestone": "Advances Wave v16 Priority Queue (PG28 Lighting & Atmosphere v16.0.0 synced 1-to-1 with PG30 v16 44/44 Triad Hard Gates)",
+  "deliverables": {
+    "lighting_spec_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "1f4myNbVPBBox4KEhLGiWGUbMJPiQOMDG",
+      "view_url": "https://drive.google.com/file/d/1f4myNbVPBBox4KEhLGiWGUbMJPiQOMDG/view?usp=drivesdk",
+      "folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "schema_version": "16.0.0",
+      "bytes": 151899,
+      "delta_bytes_vs_v15": 8330,
+      "top_level_keys": 87,
+      "inherited_v1_v15_keys_preserved": "81/81 (100%)",
+      "nesting_depth": 6,
+      "sha256": "02eca39b3dbdeb4102b2537f88d6a0fb3d85932138749f89cd378e475614958e"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_lighting_v16_qa.jpg",
+      "drive_file_id": "1p5Qlsuv7UitQypmIMOYJK2l5jMGGEhoF",
+      "view_url": "https://drive.google.com/file/d/1p5Qlsuv7UitQypmIMOYJK2l5jMGGEhoF/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "format": "JPEG Q95 RGB",
+      "bytes": 421463,
+      "sha256": "d6126a4b7b26afff535e4d5e707581fa0f6d76f5d7e51a23b6898e30edbc9542",
+      "luma_dynamic_range": 0.7444,
+      "laplacian_sharpness": 1882.05,
+      "chroma_spread": 0.1349,
+      "luma_entropy_bits": 5.236,
+      "midtone_spread": 0.5049,
+      "visually_inspected": true
+    }
+  },
+  "ubo_spec": {
+    "ubo_name": "AuLacLightingV16UBO",
+    "extends": "AuLacLightingV15UBO",
+    "layout": "std140",
+    "alignment_bytes": 16,
+    "total_uniforms": 56,
+    "total_bytes": 864,
+    "vec4_slots": 54,
+    "new_slots": ["uCreasedBevelSpecWrap (50)", "uDongSonPatinaGilding (51)", "uDeltaCanopyMistV16 (52)", "uSiegeBeaconCascade (53)"]
+  },
+  "v16_upgrades": [
+    "creased_bevel_38deg_specular_wrap_v16: grazing specular highlight softening for <= 38 deg creased bevels & ORM roughness band [0.15, 0.99] synced with PG30 v16 G25/G26",
+    "dong_son_lac_bird_gilding_and_patina_micro_roughness_v16: dual-lobe Dong Son bronze BRDF contrasting verdigris cavities (0.78 roughness) with burnished gold-bronze ridges (#DFB963, 0.24 roughness)",
+    "red_river_delta_canopy_dapple_and_monsoon_mist_v16: animated bamboo/banyan canopy dapple filtering paired with warm Red River alluvial horizon mist",
+    "tactical_siege_beacon_and_torch_cascade_v16: multi-tier Cổ Loa watchtower beacon & torch cascade under ACES <= 0.946 and photosensitive-safe flicker <= 1.50 Hz, lifting tactical contrast to 5.5:1-6.8:1",
+    "AuLacLightingV16UBO: expanded std140 UBO from 800 B (50 vec4 / 52 uniforms) to 864 B (54 vec4 / 56 uniforms), 100% 16-byte aligned"
+  ],
+  "verification_gates": {
+    "pg28_internal_gates": "20/20 PASS",
+    "pg30_v16_json_gates": "9/9 PASS (J1..J9, 100.0%)",
+    "pg30_v16_jpg_gates": "9/9 PASS (I1..I9, 100.0%)",
+    "tod_summary": {
+      "dawn_build": {"acesPeakMax": 0.9358, "energyConservationSum": 0.93, "tacticalContrastRatio": 6.0, "maxFlickerHz": 1.12},
+      "noon_sun": {"acesPeakMax": 0.9452, "energyConservationSum": 0.94, "tacticalContrastRatio": 6.8, "maxFlickerHz": 0.92},
+      "dusk_alert": {"acesPeakMax": 0.9404, "energyConservationSum": 0.94, "tacticalContrastRatio": 5.7, "maxFlickerHz": 1.34},
+      "night_siege": {"acesPeakMax": 0.9278, "energyConservationSum": 0.95, "tacticalContrastRatio": 5.5, "maxFlickerHz": 1.48}
+    }
+  }
+}

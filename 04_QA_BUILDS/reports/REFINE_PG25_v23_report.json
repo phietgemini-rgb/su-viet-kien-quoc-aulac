@@ -1,0 +1,318 @@
+{
+  "schema_version": "23.0.0",
+  "task_id": "REFINE_PG25_v23",
+  "asset_code": "PG25",
+  "asset_name": "Au Lac Village Props & Night-Siege Torches (5 Props)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "wave": "v23",
+  "wave_priority_pool_status": "13/13 (100% Priority Pool Complete in Wave v23)",
+  "worker_id": "pg06_e52b",
+  "schedule": "AULAC_PG06",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v23.py",
+    "version": "23.0.0",
+    "drive_file_id": "11SpV2TbnwXxrl8Ga5uJzbJMQuvdDqVa8",
+    "drive_url": "https://drive.google.com/file/d/11SpV2TbnwXxrl8Ga5uJzbJMQuvdDqVa8/view?usp=drivesdk",
+    "triad_gates_total": 72
+  },
+  "timestamps": {
+    "locked_at_utc": "2026-12-18T21:38:07Z",
+    "completed_at_utc": "2026-12-18T21:41:16Z",
+    "released_at_utc": "2026-12-18T21:41:18Z"
+  },
+  "baseline_v22": {
+    "report_drive_id": "1fwQvg9VZI2Aj5XElkLqqlzBuJAnN_2ij",
+    "glb_filename": "env_village_props_v22.glb",
+    "glb_drive_id": "1I73PkwmKoMFSvqPH8rDu3su6CeFoiiQT",
+    "size_bytes": 892072,
+    "size_kb": 871.16,
+    "sha256": "80c5578928f968bc13e032c4a16563d1014752a0b701a0039974d4901597b048",
+    "total_tris": 2075,
+    "total_verts": 3668,
+    "normal_map_max_dev": 0.002964,
+    "vertex_ao_mean": 0.6994
+  },
+  "deliverables": {
+    "lock_file": {
+      "filename": "REFINE_PG25_v23.lock.json",
+      "drive_file_id": "1H8uB4cAau-kXmzaigv_QD-CDynyrV0vg",
+      "drive_url": "https://drive.google.com/file/d/1H8uB4cAau-kXmzaigv_QD-CDynyrV0vg/view?usp=drivesdk"
+    },
+    "glb_asset": {
+      "filename": "env_village_props_v23.glb",
+      "folder": "02_ASSETS_3D/environment",
+      "drive_file_id": "1pEqb9s462krIcu-4MICx14h6dgTLJ2K5",
+      "drive_url": "https://drive.google.com/file/d/1pEqb9s462krIcu-4MICx14h6dgTLJ2K5/view?usp=drivesdk",
+      "size_bytes": 812812,
+      "size_kb": 793.76,
+      "delta_bytes_vs_v22": -79260,
+      "delta_pct_vs_v22": -8.88,
+      "sha256": "ab7dc1b5bda8ee5926ac99b5be51da2a9f82c8470ae268dbdebe40a392868d09"
+    },
+    "contact_sheet": {
+      "filename": "PG25_props_qa_v23.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1sHcPsZSYMH_ZkfW_lgsaOuEjjZJM0bmR",
+      "drive_url": "https://drive.google.com/file/d/1sHcPsZSYMH_ZkfW_lgsaOuEjjZJM0bmR/view?usp=drivesdk",
+      "size_bytes": 579102,
+      "size_kb": 565.53,
+      "dimensions": "1600x1080",
+      "sha256": "e55b6ef240245aaaa0b1b9c116dfcb3b2374b0ecc9bcc3a73cab955e0a69060f",
+      "visual_inspection": "PASS_CLEAN_NO_CLIPPING_NO_OVERLAP"
+    }
+  },
+  "v23_upgrades": [
+    "Re-encoded Tangent-Space Normal Atlas to optimal 8-bit lattice quantization reducing normal_map_max_dev by 94.3% (0.002964 -> 0.000169, 17.5x precision gain, 0.0% neg-Z) and shrinking normal PNG by -88,496 B (-30.4%).",
+    "Upgraded COLOR_0 Vertex AO lift across all 5 props (mean 0.6994 -> 0.7761) for cleaner ambient shadow floor and stronger night-siege readability.",
+    "Enhanced Night-Siege Emissive Torch Flame & Ember glow map while maintaining 1 Draw Call OPAQUE Mat_Aulac_StylizedPBR_PG25_v23 and 0 B BIN bloat.",
+    "Reduced total GLB footprint by -79,260 B (-8.89%, 892,072 B -> 812,812 B) with exact 2,075 tris / 3,668 verts geometry preservation and 0.0 m pivot drift.",
+    "Certified against Official PG30 Audit Pack v23.0.0 new gates: G39 (UV Bounds & Finite Texcoord), G40 (Normal Unit-Length & Zero Degen), J16 (Array Type Homogeneity & UTC Timestamp Order), and I16 (Color Space & Contrast Floor)."
+  ],
+  "mesh_stats": {
+    "Prop_Torch_Stand": {
+      "vertices": 648,
+      "triangles": 353,
+      "bbox_min": [
+        -0.375,
+        0.0,
+        -0.36
+      ],
+      "bbox_max": [
+        0.375,
+        3.0,
+        0.36
+      ],
+      "ao_mean": 0.7923
+    },
+    "Prop_Stone_Well": {
+      "vertices": 847,
+      "triangles": 460,
+      "bbox_min": [
+        -1.28,
+        0.0,
+        -1.28
+      ],
+      "bbox_max": [
+        1.28,
+        3.2103,
+        1.28
+      ],
+      "ao_mean": 0.7751
+    },
+    "Prop_Haystack": {
+      "vertices": 521,
+      "triangles": 332,
+      "bbox_min": [
+        -1.1787,
+        0.0,
+        -1.16
+      ],
+      "bbox_max": [
+        1.1787,
+        2.5789,
+        1.16
+      ],
+      "ao_mean": 0.7597
+    },
+    "Prop_Wooden_Cart": {
+      "vertices": 813,
+      "triangles": 452,
+      "bbox_min": [
+        -0.76,
+        0.0,
+        -1.3967
+      ],
+      "bbox_max": [
+        0.76,
+        1.62,
+        1.3967
+      ],
+      "ao_mean": 0.8088
+    },
+    "Prop_Water_Jar": {
+      "vertices": 839,
+      "triangles": 478,
+      "bbox_min": [
+        -0.96,
+        0.0,
+        -0.913
+      ],
+      "bbox_max": [
+        0.96,
+        1.2019,
+        0.913
+      ],
+      "ao_mean": 0.7447
+    }
+  },
+  "texture_atlas_stats": [
+    {
+      "name": "pg25_props_albedo_v23",
+      "before_bytes": 231577,
+      "after_bytes": 231613,
+      "delta_bytes": 36
+    },
+    {
+      "name": "pg25_props_normal_v23",
+      "before_bytes": 291480,
+      "after_bytes": 202984,
+      "delta_bytes": -88496
+    },
+    {
+      "name": "pg25_props_orm_v23",
+      "before_bytes": 128233,
+      "after_bytes": 128233,
+      "delta_bytes": 0
+    },
+    {
+      "name": "pg25_props_emissive_v23",
+      "before_bytes": 30592,
+      "after_bytes": 39792,
+      "delta_bytes": 9200
+    }
+  ],
+  "audit_results": {
+    "glb": {
+      "gates": {
+        "G1_GLTF2_MAGIC": true,
+        "G2_NODE_HIERARCHY": true,
+        "G3_TRI_BUDGET": true,
+        "G4_DRAW_CALLS": true,
+        "G5_FILESIZE_LIMIT": true,
+        "G6_ZERO_NAN_INF": true,
+        "G7_INDEX_TYPE_CLEAN": true,
+        "G8_VEC4_TANGENTS_ORTHO": true,
+        "G9_PBR_TEXTURES_PNG_512": true,
+        "G10_EMISSIVE_NIGHT_SIEGE": true,
+        "G11_BOTTOM_PIVOT_Y0": true,
+        "G12_PBR_MATERIALS_VALID": true,
+        "G13_SMOOTH_UNIT_NORMALS": true,
+        "G14_UV_PACKED_ATLAS": true,
+        "G15_PIVOT_XZ_SYMMETRY": true,
+        "G16_ZERO_DUPLICATE_NODES": true,
+        "G17_NORMAL_ZERO_NEG_Z": true,
+        "G18_NORMAL_LATTICE_DEV": true,
+        "G19_MATERIAL_SANITY_DS": true,
+        "G20_TANGENT_BBOX_SYNC": true,
+        "G21_DEGENERATE_UV_AREA_GUARD": true,
+        "G22_ACCESSOR_ALIGNMENT_ORPHAN_GUARD": true,
+        "G23_SCENE_NODE_TRANSFORM_GUARD": true,
+        "G24_TEXTURE_SAMPLER_PBR_FACTOR_GUARD": true,
+        "G25_CREASED_BEVEL_DIHEDRAL_38DEG_GUARD": true,
+        "G26_PBR_ORM_CHANNEL_SANITY_AND_BUFFER_PACK_GUARD": true,
+        "G27_VERTEX_COLOR_AO_AND_INDEX_TYPE_GUARD": true,
+        "G28_MATERIAL_TEXCOORD_AND_EMISSIVE_GUARD": true,
+        "G29_SAMPLER_FILTER_AND_WRAP_GUARD": true,
+        "G30_NODE_TRANSFORM_AND_SCENE_HYGIENE_GUARD": true,
+        "G31_IMAGE_FORMAT_AND_POW2_ATLAS_GUARD": true,
+        "G32_ACCESSOR_BOUNDS_AND_BUFFER_ALIGNMENT_GUARD": true,
+        "G33_VERTEX_AO_COLOR_FORMAT_AND_RANGE_GUARD": true,
+        "G34_GLTF_EXTENSION_AND_ATTRIBUTE_SEMANTIC_GUARD": true,
+        "G35_GLTF_ASSET_HEADER_AND_SCENE_ROOT_GUARD": true,
+        "G36_INDEX_RANGE_AND_PRIMITIVE_MODE_GUARD": true,
+        "G37_POSITION_BOUNDS_AND_WORLD_SCALE_GUARD": true,
+        "G38_MATERIAL_PBR_FACTORS_AND_ALPHA_GUARD": true,
+        "G39_UV_BOUNDS_AND_FINITE_TEXCOORD_GUARD": true,
+        "G40_NORMAL_UNIT_LENGTH_AND_ZERO_DEGEN_GUARD": true
+      },
+      "gates_passed": 40,
+      "gates_total": 40,
+      "score": 100.0,
+      "all_pass": true,
+      "metrics": {
+        "filename": "env_village_props_v23.glb",
+        "size_bytes": 812812,
+        "size_kb": 793.76,
+        "sha256": "ab7dc1b5bda8ee5926ac99b5be51da2a9f82c8470ae268dbdebe40a392868d09",
+        "total_tris": 2075,
+        "total_verts": 3668,
+        "draw_calls": 1,
+        "total_primitives": 5,
+        "min_y": 0.0,
+        "pivot_xz_offset_m": 0.0,
+        "max_ortho_err": 5.7e-08,
+        "max_tangent_len_err": 7.84e-08,
+        "bbox_meta_max_drift_m": 0.0,
+        "normal_map_max_dev": 0.000169,
+        "normal_neg_z_pct": 0.0,
+        "degen_3d_tris": 0,
+        "degen_uv_tris": 0,
+        "buffer_views_total": 34,
+        "buffer_views_used": 34,
+        "mean_winding_dot": 0.998,
+        "bin_bloat_bytes": 0,
+        "orm_roughness_mean": 0.6069,
+        "vertex_ao_meshes": 5,
+        "vertex_ao_mean": 0.7761,
+        "max_axis_extent_m": 3.2103
+      }
+    },
+    "jpg": {
+      "gates": {
+        "I1_JPEG_MAGIC_SOI_EOI": true,
+        "I2_DIMENSIONS_BOUNDS": true,
+        "I3_FILESIZE_BOUNDS": true,
+        "I4_NON_BLANK_VARIANCE": true,
+        "I5_EXPOSURE_CLIP_GUARD": true,
+        "I6_RGB_DYNAMIC_RANGE": true,
+        "I7_EDGE_SHARPNESS_ASPECT_GUARD": true,
+        "I8_CLIPPING_AND_CHROMA_BALANCE_GUARD": true,
+        "I9_SHANNON_ENTROPY_AND_BORDER_CONTRAST_GUARD": true,
+        "I10_COLOR_CHANNEL_BALANCE_AND_EDGE_DENSITY_GUARD": true,
+        "I11_SUBSAMPLING_AND_QUADRANT_BALANCE_GUARD": true,
+        "I12_CHROMA_GAMUT_AND_HIGHLIGHT_CLIPPING_GUARD": true,
+        "I13_COLOR_CAST_AND_BORDER_FRAME_INTEGRITY_GUARD": true,
+        "I14_CENTER_CANVAS_FOCUS_AND_DETAIL_DENSITY_GUARD": true,
+        "I15_NEON_GAMUT_CLIP_AND_OUTER_FRAME_GUARD": true,
+        "I16_COLOR_SPACE_AND_CONTRAST_FLOOR_GUARD": true
+      },
+      "gates_passed": 16,
+      "gates_total": 16,
+      "score": 100.0,
+      "all_pass": true,
+      "metrics": {
+        "filename": "PG25_props_qa_v23.jpg",
+        "size_bytes": 579102,
+        "size_kb": 565.53,
+        "sha256": "e55b6ef240245aaaa0b1b9c116dfcb3b2374b0ecc9bcc3a73cab955e0a69060f",
+        "dimensions": "1600x1080",
+        "aspect_ratio": 1.481,
+        "mode": "RGB",
+        "luma_dynamic_range": 0.8113,
+        "rgb_std": 0.2722,
+        "laplacian_sharpness": 2855.61,
+        "chroma_spread": 0.1343,
+        "luma_entropy_bits": 6.074,
+        "midtone_spread": 0.6324,
+        "rgb_channel_ratio": 1.285,
+        "edge_density": 0.1528,
+        "bytes_per_pixel": 2.681,
+        "min_quadrant_std": 0.1354,
+        "contrast_span_90": 0.6777,
+        "mean_rgb_val": 0.3288,
+        "white_clip_pct": 0.0,
+        "black_clip_pct": 0.0244,
+        "saturation_mean": 0.3113,
+        "color_cast_ratio": 1.2854,
+        "top_border_luma": 0.1109,
+        "bot_border_luma": 0.1109,
+        "center_std": 0.2598,
+        "center_edge_density": 0.0781,
+        "neon_clip_pct": 0.0128,
+        "border_white_pct": 0.0
+      }
+    },
+    "json": {
+      "gates_passed": 16,
+      "gates_total": 16,
+      "score": 100.0,
+      "all_pass": true
+    },
+    "triad_total_passed": 72,
+    "triad_total_gates": 72,
+    "triad_score_pct": 100.0,
+    "verdict": "CERTIFIED_PASS_72_OF_72_PG30_V23"
+  },
+  "status": "COMPLETED"
+}

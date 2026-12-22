@@ -1,0 +1,71 @@
+{
+  "task_id": "REFINE_PG15_v33",
+  "base_task_id": "PG15",
+  "version": "33.0",
+  "worker_id": "pg15_c9de",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-18T20:33:20Z",
+  "artifacts": {
+    "glb_title": "bld_watchtower_bell_v33.glb",
+    "glb_file_id": "1r9tc0l8-j4A84RetIKxBSKm-HLJ1f0hm",
+    "glb_view_url": "https://drive.google.com/file/d/1r9tc0l8-j4A84RetIKxBSKm-HLJ1f0hm/view?usp=drivesdk",
+    "glb_bytes": 1153692,
+    "glb_mb": 1.1,
+    "sha256": "098f79c7077d61a2d2e81bf35347dcde8682c58bb58c7f2d1eec0b87905085db",
+    "v32_bytes": 1150692,
+    "size_delta_bytes": 3000,
+    "qa_title": "PG15_watchtower_qa_v33.jpg",
+    "qa_file_id": "1IXSRvsAFED_wrBchwInZvNN04OGv9Opw",
+    "qa_view_url": "https://drive.google.com/file/d/1IXSRvsAFED_wrBchwInZvNN04OGv9Opw/view?usp=drivesdk",
+    "qa_bytes": 269466,
+    "lock_file_id": "1ya9oBkqfhTnqB4fZPuZUQEZOCetAeAsp"
+  },
+  "metrics": {
+    "total_tris": 3500,
+    "budget_tris": 3500,
+    "free_tris": 0,
+    "total_verts": 7073,
+    "attributes": ["POSITION", "NORMAL", "TANGENT", "TEXCOORD_0", "COLOR_0"],
+    "buffer_views": 28,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "groups": {
+      "Foundation_RammedEarth": 288,
+      "Timber_Tower_Structure": 1086,
+      "Curved_Terracotta_Roof": 390,
+      "DongSon_Drum_And_Beacon": 1736
+    },
+    "atlas": "4x 512x512 PNG (4x2 full-frame TILE 128x256, 0% empty)",
+    "bbox_min": [-3.975, 0.0, -3.22],
+    "bbox_max": [3.975, 11.13, 3.67],
+    "pivot_min_y": 0.0,
+    "vertex_ao_min": 0.663,
+    "vertex_ao_max": 0.99,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "nan_inf": 0,
+    "max_nrm_dev": 5.960464477539063e-08,
+    "max_tan_dev": 5.960464477539063e-08,
+    "max_ortho_err": 3.922235497499926e-08,
+    "normal_map_max_dev_before": 0.00327,
+    "normal_map_max_dev_after": 0.002596,
+    "normal_map_pixels_refined": 45121
+  },
+  "upgrades_v33": [
+    "Reached exact 3,500/3,500 triangle cap (100% budget utilization) by adding 4 symmetric gilded bronze corner crest chevrons on DongSon_Drum_And_Beacon (+4 tris, +12 verts)",
+    "Refined 45,121 quantized RGB normal-map pixels to cut tangent-space deviation from 0.003270 down to 0.002596",
+    "Verified 0 degenerate 3D/UV tris, 0 NaN/Inf, 28/28 aligned bufferViews, Baked Vertex AO [0.663..0.990], TANGENT VEC4 ortho_err=3.92e-08, 1.100 MB (<= 1.5 MB)"
+  ],
+  "visual_qa_inspection": {
+    "front_3_4": "PASS - balanced silhouette, gilded corner chevrons and Vertex AO shadowing crisp",
+    "rear_3_4": "PASS - symmetric rear landing pennants and corner walkway crests",
+    "side_profile": "PASS - crisp upward-swept ridge finials, wind-bells, grounded plinth",
+    "top_down": "PASS - clean footprint and glowing corner beacons",
+    "closeup_belfry": "PASS - crisp terracotta tiles, Dong Son drum relief, warm emissive fire core",
+    "pbr_atlas": "PASS - 4x2 full-frame 512x512 maps populated (Albedo, Normal, ORM, Emissive)"
+  }
+}

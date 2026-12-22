@@ -1,0 +1,182 @@
+{
+  "schema_version": "44.0.0",
+  "task_id": "REFINE_PG24_v44",
+  "asset_id": "PG24",
+  "asset_name": "Thuyền Gỗ Dân Sinh Âu Lạc (3 Vessels: Fishing_Boat_Nan, Supply_Raft_Bamboo, Cargo_Boat_Canopy)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG11",
+  "wave": "v44",
+  "wave_pool": "Wave v44 Priority Pool",
+  "worker_id": "pg11_3a9d",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-20T11:28:00Z",
+  "completed_at_utc": "2026-12-20T11:30:07Z",
+  "create_only_verified": true,
+  "baseline": {
+    "task_id": "REFINE_PG24_v43",
+    "glb_filename": "env_wooden_boats_civil_v43.glb",
+    "glb_drive_id": "1RU7mc_0WzevCX4p6fLAlk76KafLrMZrK",
+    "glb_bytes": 556848,
+    "glb_sha256": "2985e722dfff252a6fbe6cdb35b4d9f9a0d3206bf8596a8e53a560dab838b92c",
+    "audit_pack": "Official PG30 Audit Pack v42.0.0 (148/148 PASS)",
+    "ubo": "AuLacLightingV42UBO"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_wooden_boats_civil_v44.glb",
+      "folder": "02_ASSETS_3D/environment",
+      "drive_id": "1PkBEckEX3va4K0vl52epE7IGGU8sLbqO",
+      "drive_url": "https://drive.google.com/file/d/1PkBEckEX3va4K0vl52epE7IGGU8sLbqO/view?usp=drivesdk",
+      "bytes": 556804,
+      "kilobytes": 543.75,
+      "delta_bytes_vs_v43": -44,
+      "all_time_compact_record": true,
+      "sha256": "5172be4078cc2aa0026e95a1ed6f432f681de6b52979d4c69bfd1f41bfa820a7",
+      "buffer_views": 6,
+      "bin_bloat_bytes": 0,
+      "extensions_used": []
+    },
+    "qa_contact_sheet": {
+      "filename": "PG24_env_wooden_boats_civil_v44_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_id": "1V-mt-gXv4MjiM0dDciHH_rvGueTtp061",
+      "drive_url": "https://drive.google.com/file/d/1V-mt-gXv4MjiM0dDciHH_rvGueTtp061/view?usp=drivesdk",
+      "bytes": 578282,
+      "sha256": "d1f454233812ac0523f73707a807824a8cb24ddc1647230babe2ca64038b22b8",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG24_v44.lock.json",
+      "folder": "00_STATE/locks",
+      "drive_id": "17PefpuNgwUmbQzD4sSx2E5QR-YaUJq2y"
+    }
+  },
+  "geometry_and_pbr": {
+    "triangles": 2847,
+    "vertices": 6153,
+    "vessels": [
+      "Fishing_Boat_Nan",
+      "Supply_Raft_Bamboo",
+      "Cargo_Boat_Canopy"
+    ],
+    "vessel_count": 3,
+    "draw_calls": 1,
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO (6 bufferViews, 0 B BIN bloat)",
+    "forsyth_lru32": {
+      "atvr": 1.0,
+      "mean_acmr": 2.1638,
+      "vessels_atvr_1_0": "3/3"
+    },
+    "textures": {
+      "count": 4,
+      "format": "PLTE8 PNG bit-exact lossless",
+      "total_bytes": 215843,
+      "normal_map_max_dev": 1.5e-05
+    },
+    "radiosity_vertex_ao": {
+      "config": "Per-Vessel 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+      "total_rays": 12601344,
+      "mean_ao": 0.5296,
+      "b20_delta_f32": 0.0,
+      "b20_delta_f64": 2.615e-16
+    },
+    "tbn_optimization": {
+      "method": "Bottleneck-Focused Strict Pareto-Monotonic Guarded Sign-Balanced 1,000,000-Pair (500+500)x(500+500) (+-40 ULP)^3 + Exact Det Float32 TBN",
+      "bottleneck_vertices_improved": 475,
+      "bottleneck_vertices_scanned": 487,
+      "max_n_err": 2.3147e-08,
+      "max_t_err": 2.5033e-08,
+      "max_dot_err": 2.0838e-08,
+      "max_det_err": 6.8294e-08,
+      "baseline_v43": {
+        "max_n_err": 2.3449e-08,
+        "max_t_err": 2.5033e-08,
+        "max_dot_err": 2.0839e-08,
+        "max_det_err": 6.8393e-08
+      },
+      "delta_pct_vs_v43": {
+        "max_n_err_pct": -1.29,
+        "max_t_err_pct": 0.0,
+        "max_dot_err_pct": -0.01,
+        "max_det_err_pct": -0.14
+      },
+      "zero_regression_verified": true
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV43UBO",
+    "extends": "AuLacLightingV42UBO",
+    "layout": "std140",
+    "total_bytes": 2592,
+    "vec4_slots": 162,
+    "total_uniforms": 164,
+    "presets_file": "env_sky_lighting_presets.json",
+    "presets_schema_version": "43.0.0",
+    "presets_bytes": 349271,
+    "presets_sha256": "0e21a0a604bf98171603373830ff50191faae5c4617140c7041e2d70deed843c",
+    "primary_bindings": [
+      "uHoangGiangMoatLotusMistGlow",
+      "uCoLoaInnerCitadelLanternRim"
+    ],
+    "v43_slots_158_to_161": [
+      {
+        "slot": 158,
+        "offset": 2528,
+        "name": "uCoLoaIronwoodBeamDawnSheen",
+        "lfo_hz": 0.54,
+        "aces_peak_luma": 0.876,
+        "rts_rim_contrast": 6.34
+      },
+      {
+        "slot": 159,
+        "offset": 2544,
+        "name": "uHoangGiangMoatLotusMistGlow",
+        "lfo_hz": 0.68,
+        "aces_peak_luma": 0.88,
+        "rts_rim_contrast": 7.18,
+        "binding": "PRIMARY"
+      },
+      {
+        "slot": 160,
+        "offset": 2560,
+        "name": "uNgocLuBronzeDrumGoldPatina",
+        "lfo_hz": 0.78,
+        "aces_peak_luma": 0.882,
+        "rts_rim_contrast": 7.56
+      },
+      {
+        "slot": 161,
+        "offset": 2576,
+        "name": "uCoLoaInnerCitadelLanternRim",
+        "lfo_hz": 0.84,
+        "aces_peak_luma": 0.884,
+        "rts_rim_contrast": 8.04,
+        "binding": "SECONDARY"
+      }
+    ],
+    "safety_envelope": {
+      "max_v43_lfo_hz": 0.84,
+      "lfo_hz_limit": 1.28,
+      "aces_peak_luma": 0.884,
+      "aces_peak_luma_limit": 0.93,
+      "rts_rim_contrast_min": 6.34,
+      "rts_rim_contrast_max": 8.04,
+      "rts_rim_contrast_floor": 5.1
+    }
+  },
+  "audit_verification": {
+    "audit_pack_name": "Official PG30 Audit Pack v44.0.0",
+    "audit_pack_file": "qa_buildings_env_audit_pack_v44.py",
+    "audit_pack_drive_id": "1Kg1-5zWFXNgqdofcGyHpW34eycuQ3Qma",
+    "glb_gates_passed": 82,
+    "glb_gates_total": 82,
+    "json_gates_passed": 37,
+    "json_gates_total": 37,
+    "jpg_gates_passed": 37,
+    "jpg_gates_total": 37,
+    "triad_total_passed": 156,
+    "triad_total_gates": 156,
+    "verdict": "156/156 PASS"
+  }
+}

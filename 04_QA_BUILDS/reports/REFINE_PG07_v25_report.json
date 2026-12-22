@@ -1,0 +1,76 @@
+{
+  "task_id": "REFINE_PG07_v25",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "version": "25.0",
+  "milestone": "Cột mốc v25.0",
+  "worker_id": "pg07_a25d",
+  "schedule_slot": "AULAC_PG07",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-18T13:58:30Z",
+  "status": "PASSED_25_OF_25_MILESTONE_GATES",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb_file": {
+      "name": "bld_rice_farm_l1_l3_v25.glb",
+      "drive_id": "1ej2FZzC7pPTVn5PvzCkSKP5bfuFRgjJ4",
+      "view_url": "https://drive.google.com/file/d/1ej2FZzC7pPTVn5PvzCkSKP5bfuFRgjJ4/view?usp=drivesdk",
+      "size_bytes": 1571356,
+      "size_mb": 1.4986,
+      "sha256": "499908b013f23170437eacf445ea093d4390279bf68420349ec579e047d6ca16"
+    },
+    "qa_contact_sheet": {
+      "name": "PG07_farm_v25_qa.jpg",
+      "drive_id": "1biE4_zQdrxgWklrmK1Ui-j3Rj9ysg-tU",
+      "view_url": "https://drive.google.com/file/d/1biE4_zQdrxgWklrmK1Ui-j3Rj9ysg-tU/view?usp=drivesdk",
+      "size_bytes": 509151,
+      "sha256": "7cd5165581a4c52501ed252707e417f9f0f798a0bec3ab625d14e25f4c087a87"
+    },
+    "lock_file_id": "1isqxvUVB1tjkuOcTdTJ5HBxmONr_R7OU"
+  },
+  "upgrades_v25": [
+    "Khắc phục liên kết nút gốc cảnh glTF 2.0 (scenes[0].nodes: [0] -> [3]) để trỏ chính xác về bld_rice_farm_l1_l3_Root với đầy đủ 3 cấp con [Level_1, Level_2, Level_3]",
+    "Hoàn thiện giới hạn min/max chính xác cho 60/60 accessors (POSITION, NORMAL, TANGENT, TEXCOORD_0, indices) kèm kiểm định UV trong biên [0.02..0.98]",
+    "Hiệu chuẩn Emissive Night Siege: loại bỏ 13.334 điểm ảnh mờ nhiễu nền tối (<10/255 -> 0) và làm sắc lõi sáng ấm đèn lồng/đuốc đêm",
+    "Kiểm định 25/25 cổng cứng Cột mốc v25.0 (1-VBO 48B + 1-IBO tối thiểu 15 bufferViews, 0 NaN/Inf, 0 -0.0, 0 suy biến/đảo mặt, ATVR 1.0000, ACMR 1.9743, giảm nhẹ -780 B so với v24)"
+  ],
+  "metrics": {
+    "milestone_gates_passed": "25/25",
+    "total_tris": 3500,
+    "total_verts": 6910,
+    "interleaved_vertex_stride_bytes": 48,
+    "vertex_buffer_views": 1,
+    "index_buffer_views": 1,
+    "total_buffer_views": 15,
+    "accessors_with_exact_bounds": 60,
+    "total_accessors": 60,
+    "acmr_fifo32": 1.9743,
+    "atvr_fifo32": 1.0,
+    "degenerate_tris": 0,
+    "flipped_winding_tris": 0,
+    "min_tri_area_m2": 0.000173,
+    "uv_bounds": [[0.02, 0.02], [0.98, 0.98]],
+    "max_vert_normal_dev": 0.0,
+    "max_tangent_ortho_err": 1e-7,
+    "explicit_vec4_tangents_primitives": 12,
+    "materials": 4,
+    "embedded_textures": 13,
+    "normal_maps_lossless_png": 4,
+    "normal_max_dev": 0.00609,
+    "normal_map_min_z_byte": 137,
+    "orm_chroma_subsampling": "4:4:4",
+    "albedo_jpeg_q": 88,
+    "orm_jpeg_q": 85,
+    "emissive_jpeg_q": 92,
+    "emissive_haze_pixels_cleaned": 13334,
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "neg_zeros_remaining": 0,
+    "per_level": {
+      "Level_1": {"tris": 644, "verts": 1270, "draw_calls": 4, "dimensions_m": [5.6, 3.176, 5.52]},
+      "Level_2": {"tris": 948, "verts": 1866, "draw_calls": 4, "dimensions_m": [5.6, 4.72, 5.75]},
+      "Level_3": {"tris": 1908, "verts": 3774, "draw_calls": 4, "dimensions_m": [5.66, 6.26, 5.9]}
+    }
+  }
+}

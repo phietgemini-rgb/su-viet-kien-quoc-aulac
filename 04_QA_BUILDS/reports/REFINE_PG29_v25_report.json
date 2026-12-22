@@ -1,0 +1,59 @@
+{
+  "job_id": "REFINE_PG29_v25",
+  "milestone": "v25.0",
+  "worker_id": "pg29_9c5d",
+  "lane": "ASSET_ENV_QA",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-18T14:01:00Z",
+  "contract_version": "ASSET_STYLE_CONTRACT.json v2.0.0 / PROJECT_CONFIG.json v2.1.0",
+  "style": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords)",
+  "deliverables": {
+    "glb": {
+      "title": "vfx_projectiles_traps_v25.glb",
+      "file_id": "1IntCM5Jex7UNP_elGOeIwgiJdUpQSipM",
+      "view_url": "https://drive.google.com/file/d/1IntCM5Jex7UNP_elGOeIwgiJdUpQSipM/view?usp=drivesdk",
+      "file_size_bytes": 243476,
+      "size_delta_vs_v24_bytes": -220,
+      "sha256": "79c7ed7da6a29917c66e9acf4a3a201415e508f91e2ab6319046183294154cab"
+    },
+    "contact_sheet": {
+      "title": "PG29_vfx_v25_qa.jpg",
+      "file_id": "1LOusN8ERqYcS0ue13VCfDUSNFfrpd677",
+      "view_url": "https://drive.google.com/file/d/1LOusN8ERqYcS0ue13VCfDUSNFfrpd677/view?usp=drivesdk",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "file_size_bytes": 370433
+    }
+  },
+  "v25_milestone_upgrades": [
+    "Merged all 3 meshes into 1 Unified 48-byte Interleaved GPU VBO (ARRAY_BUFFER, 85,008 B) and 1 Unified UINT16 IBO (ELEMENT_ARRAY_BUFFER, 9,000 B), reducing total bufferViews from 14 to 10 (-28.6% vs v24, -56.5% vs v23) and shrinking GLB size by -220 B to 243,476 B (237.77 KB).",
+    "Zero texture re-encoding: all 8 embedded 512x512 PBR maps preserved bit-exact with both Normal PNGs at exact 8-bit optimum max deviation 0.000015.",
+    "Milestone v25.0 PBR tuning: Mat_CoLoa_Bronze_DivineVFX_v25 (normalTexture.scale=1.50, emissiveFactor=[1.0, 1.0, 0.76]) and Mat_HoangGiang_NgocLu_WaterDrum_v25 (normalTexture.scale=1.50, emissiveFactor=[1.0, 1.0, 1.0])."
+  ],
+  "geometry_and_pbr_checks": {
+    "total_tris": 1500,
+    "budget_tris": "150-1500",
+    "total_verts": 1771,
+    "draw_calls": 3,
+    "buffer_views_before": 14,
+    "buffer_views_after": 10,
+    "interleaved_vertex_stride_bytes": 48,
+    "unified_vbo_bytes": 85008,
+    "unified_ibo_bytes": 9000,
+    "nodes": {
+      "Bolt_Bronze_3Wing": {"triangles": 288, "vertices": 378, "acmr_fifo16": 1.3125, "acmr_lru32": 1.3125, "fetch_locality_ratio": 1.0, "degenerate_tris": 0},
+      "Volley_Divine_Crossbow_5": {"triangles": 732, "vertices": 1031, "acmr_fifo16": 1.4085, "acmr_lru32": 1.4085, "fetch_locality_ratio": 1.0, "degenerate_tris": 0},
+      "Wave_Water_Bronze_Drum": {"triangles": 480, "vertices": 362, "acmr_fifo16": 0.7542, "acmr_lru32": 0.7542, "fetch_locality_ratio": 1.0, "degenerate_tris": 0}
+    },
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-1.55, 0.0, -1.55],
+    "bbox_max": [1.55, 1.312, 1.55],
+    "nan_inf_count": 0,
+    "max_normal_unit_dev": 5.960464477539063e-08,
+    "max_tangent_unit_dev": 5.960464477539063e-08,
+    "max_nt_orthogonality_dev": 5.681067705154419e-08,
+    "bolt_normal_png_max_dev": 0.000015,
+    "water_normal_png_max_dev": 0.000015,
+    "visual_qa_verified": true
+  }
+}

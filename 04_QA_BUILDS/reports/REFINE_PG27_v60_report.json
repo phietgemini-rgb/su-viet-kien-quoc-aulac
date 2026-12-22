@@ -1,0 +1,151 @@
+{
+  "job_id": "REFINE_PG27_v60",
+  "task_id": "PG27",
+  "version": "v60.0",
+  "milestone": "Milestone v60.0 — 330 Night Siege Emissive Anchors",
+  "worker_id": "pg27_5c54",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-20T00:58:12Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "upgrades_v60": [
+    "Added 4 Outer-Ring Milestone-60 Sovereign Watch-Bastions at (±78.0, ±46.0)m (clearance 8.25m)",
+    "Added Twin Middle-Ring Royal Golden-Turtle Beacon Towers at (42.0, -32.0)m and (-42.0, 32.0)m (clearance 7.21m)",
+    "Reached Milestone v60.0 with 330 Night Siege Emissive warm anchors (+6 vs v59)",
+    "Preserved Unified Single 48-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO (9 bufferViews, 100% bit-exact POSITION/NORMAL/TEXCOORD_0/TANGENT/indices, 0 B BIN bloat, explicit mode=4)",
+    "Preserved 100% pixel-bit-exact unquantized terrain_normal & water_normal (0 px diff, max_normal_dev=0.003868 < 0.004)",
+    "Reduced GLB footprint to 179804 bytes (-2448 B vs v59) with 0px-diff Zopfli-15 lossless recompression on terrain_normal + Dual-Candidate Zopfli-50 on modified 24-bit RGB PNGs <= 512px"
+  ],
+  "verification": {
+    "triangles_total": 1490,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "unified_interleaved_vbo_stride_bytes": 48,
+    "buffer_views_count": 9,
+    "geometry_bit_exact_vs_v59": true,
+    "bbox_min_glb_m": [
+      -120.0,
+      -0.0,
+      -120.0
+    ],
+    "bbox_max_glb_m": [
+      120.0,
+      7.517,
+      120.0
+    ],
+    "pivot_bottom_center": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "nan_inf_count": 0,
+    "max_normal_dev": 0.003868,
+    "all_7_textures_pure_24bit_lossless_png": true,
+    "night_siege_anchors_count": 330,
+    "textures": [
+      {
+        "name": "terrain_basecolor",
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "bytes": 19319,
+        "unique_colors": 4,
+        "pixel_bit_exact_vs_v59": false
+      },
+      {
+        "name": "terrain_normal",
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "bytes": 76529,
+        "unique_colors": 4883,
+        "pixel_bit_exact_vs_v59": true
+      },
+      {
+        "name": "terrain_orm",
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "bytes": 9397,
+        "unique_colors": 3,
+        "pixel_bit_exact_vs_v59": false
+      },
+      {
+        "name": "terrain_emissive",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 4819,
+        "unique_colors": 3,
+        "pixel_bit_exact_vs_v59": false
+      },
+      {
+        "name": "water_basecolor",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 932,
+        "unique_colors": 2,
+        "pixel_bit_exact_vs_v59": true
+      },
+      {
+        "name": "water_normal",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 14849,
+        "unique_colors": 82,
+        "pixel_bit_exact_vs_v59": true
+      },
+      {
+        "name": "water_orm",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 2837,
+        "unique_colors": 2,
+        "pixel_bit_exact_vs_v59": true
+      }
+    ]
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "env_coloa_heightmap.glb",
+      "size_bytes": 179804,
+      "sha256": "a1117ec2b6d3298b0852e7051a80b77bbd13ef2f6846be4d68e4d9abdd7eab95",
+      "delta_vs_v59_bytes": -2448
+    },
+    "layout_json": {
+      "filename": "env_coloa_terrain_layout.json",
+      "schema_version": "60.0.0",
+      "size_bytes": 1517505,
+      "sha256": "9486dc9f597183f1ef1ac33a78da9d229abbfd47dee8138d7c9a860e2f5ff59a"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG27_terrain_qa_v60.jpg",
+      "dimensions": [
+        1600,
+        1040
+      ],
+      "jpeg_quality": 95,
+      "size_bytes": 457413,
+      "sha256": "8359811f47968a2d213a2c3e6213f97b6b70ad598763e94aad13a8c595506868"
+    }
+  }
+}

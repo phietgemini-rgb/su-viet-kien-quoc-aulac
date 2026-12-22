@@ -1,0 +1,166 @@
+{
+  "schema_version": "35.0.0",
+  "job_id": "REFINE_PG13_v35",
+  "task_id": "PG13",
+  "target_version": "v35",
+  "previous_version": "v34",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_name": "Cổng Thành & Cầu Rút Cổ Loa L1-L3 (Co Loa Gatehouse & Drawbridge L1-L3)",
+  "worker_id": "pg13_ee51",
+  "schedule_id": "AULAC_PG13",
+  "account": "phiet.gemini@gmail.com",
+  "status": "passed",
+  "started_at_utc": "2026-12-19T19:37:39Z",
+  "finished_at_utc": "2026-12-19T19:41:21Z",
+  "style_contract": {
+    "contract_file": "ASSET_STYLE_CONTRACT.json",
+    "contract_version": "2.0",
+    "project_config_version": "2.1",
+    "art_style": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+    "coordinate_system": "+Y up, +Z front, 1 unit = 1m, bottom-center pivot (0.0, min_y=0.0, 0.0)"
+  },
+  "audit_pack": {
+    "file": "qa_buildings_env_audit_pack_v35.py",
+    "drive_file_id": "1AMVnSK2KHvYGXpe1ypWKjxHL2eSLXLmq",
+    "version": "35.0.0",
+    "triad_gates_total": 120,
+    "glb_gates": "64/64",
+    "json_gates": "28/28",
+    "jpg_gates": "28/28",
+    "triad_verdict": "120/120 PASS"
+  },
+  "lighting_sync": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "drive_file_id": "1f5tMcadAeLZd7OQyBgmmoYVxzMaAp_9f",
+    "ubo_name": "AuLacLightingV35UBO",
+    "ubo_bytes": 2080,
+    "vec4_slots": 130,
+    "total_uniforms": 132,
+    "new_v35_slots": [
+      "Slot 126: uCoLoaTerracottaTileDewIridescence",
+      "Slot 127: uLacVietBambooWovenScreenSubsurface",
+      "Slot 128: uDongSonBronzeDrumGildedSpecular",
+      "Slot 129: uAuLacRiverFogTorchVolumetricScatter"
+    ],
+    "photosensitive_lfo_cap_hz": 1.28,
+    "max_lfo_hz": 1.0,
+    "aces_peak_luma": 0.9
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_gatehouse_l1_l3_v35.glb",
+      "drive_file_id": "1ekf0CMeFHKPv9_bIThCDW4rhQ9br20US",
+      "folder": "02_ASSETS_3D/buildings",
+      "size_bytes": 476532,
+      "size_kb": 465.36,
+      "delta_vs_v34_bytes": -68,
+      "sha256": "dbcf4e499027c74148c866cb2319acb007f6666cca63dc188112005892c7ed93"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG13_gatehouse_l1_l3_v35_qa.jpg",
+      "drive_file_id": "1gm7y-HUnfwp4pRhATgzUG-J0uJ1ioj7a",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "size_bytes": 388644,
+      "resolution": "1600x1200",
+      "quality": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "49ae5616b8da737b8cf9bafe5d89deb85fc6d64d275502594851b37f74085ebd",
+      "visual_inspection": "PASS (zero overlapping text, zero clipping)"
+    }
+  },
+  "technical_upgrades_v34_to_v35": {
+    "vbo_layout": "52-Byte Interleaved Core glTF 2.0 VBO (10 BufferViews, 0 B BIN bloat, explicit mode=4 G61, acyclic G62, canonical 2-chunk 4B alignment G63, valid byteStride & accessor alignment G64)",
+    "geometry_totals": {
+      "triangles": 3500,
+      "vertices": 6381,
+      "tiers": 3,
+      "draw_calls": 1
+    },
+    "radiosity_ao": {
+      "algorithm": "1,024-Ray 6-Bounce Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+      "primary_rays": 6534144,
+      "ao_mean": 0.445168,
+      "tiers": {
+        "Level_1": {
+          "triangles": 738,
+          "vertices": 1346,
+          "rays": 1378304,
+          "ao_mean": 0.445562,
+          "b6_delta": 1.573647228238753e-05,
+          "max_n_dev": 2.6817453258054513e-08,
+          "max_t_dev": 2.7781023925754766e-08,
+          "max_ortho": 1.5862186564241654e-08,
+          "acmr": 1.8238,
+          "atvr": 1.0
+        },
+        "Level_2": {
+          "triangles": 1120,
+          "vertices": 2031,
+          "rays": 2079744,
+          "ao_mean": 0.457299,
+          "b6_delta": 1.9503151795870073e-05,
+          "max_n_dev": 2.815867738981126e-08,
+          "max_t_dev": 2.9451818761572213e-08,
+          "max_ortho": 1.8599867757096433e-08,
+          "acmr": 1.8134,
+          "atvr": 1.0
+        },
+        "Level_3": {
+          "triangles": 1642,
+          "vertices": 3004,
+          "rays": 3076096,
+          "ao_mean": 0.436791,
+          "b6_delta": 2.2823820672823266e-05,
+          "max_n_dev": 2.766687590138872e-08,
+          "max_t_dev": 2.8275598529248214e-08,
+          "max_ortho": 1.9719920862915075e-08,
+          "acmr": 1.8295,
+          "atvr": 1.0
+        }
+      }
+    },
+    "tbn_precision": {
+      "algorithm": "3-Pass Float64 Gram-Schmidt + 3,600-Pair Coupled Joint 3D (±3 ULP)^3 Float32 TBN",
+      "max_n_unit_dev": 2.815867738981126e-08,
+      "max_t_unit_dev": 2.9451818761572213e-08,
+      "max_n_dot_t": 1.9719920862915075e-08
+    },
+    "vertex_cache_forsyth_lru32": {
+      "mean_acmr": 1.8222,
+      "mean_atvr": 1.0,
+      "atvr_perfect_tiers": "3/3"
+    },
+    "textures": {
+      "count": 4,
+      "bit_exact_lossless": true,
+      "normal_map_max_dev": 1.5e-05,
+      "total_v34_bytes": 119296,
+      "total_v35_bytes": 119296,
+      "maps": {
+        "albedo": {
+          "v34_bytes": 37407,
+          "v35_bytes": 37407,
+          "delta_bytes": 0,
+          "codec": "orig_kept"
+        },
+        "normal": {
+          "v34_bytes": 65530,
+          "v35_bytes": 65530,
+          "delta_bytes": 0,
+          "codec": "orig_kept"
+        },
+        "orm": {
+          "v34_bytes": 11469,
+          "v35_bytes": 11469,
+          "delta_bytes": 0,
+          "codec": "orig_kept"
+        },
+        "emissive": {
+          "v34_bytes": 4890,
+          "v35_bytes": 4890,
+          "delta_bytes": 0,
+          "codec": "orig_kept"
+        }
+      }
+    }
+  }
+}

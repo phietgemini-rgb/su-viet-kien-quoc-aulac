@@ -1,0 +1,67 @@
+{
+  "job_id": "REFINE_PG01_v17",
+  "task_id": "PG01",
+  "wave": "Phase2_v17",
+  "version": "17.0.0",
+  "supersedes_version": "16.0.0",
+  "supersedes_asset_id": "1QHVPf_e3p-vqxxN6shuF4f0m85HgwrfW",
+  "supersedes_report_id": "1ARAWJa-BlSHK5xkMGj7aD4hq-ApakTNE",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "worker_id": "pg09_8f4b",
+  "schedule": "AULAC_PG09",
+  "account": "phiet.gemini@gmail.com",
+  "lock_file_id": "1tfuXM8At7beOjyOXh2Xj7noEuEO4kqDc",
+  "started_at_utc": "2026-12-18T12:01:48Z",
+  "completed_at_utc": "2026-12-18T12:04:05Z",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "lore_balance_json": {
+      "filename": "aulac_lore_balance_v17.json",
+      "drive_file_id": "1mIU7ePnnN9IQR7wBO10kmolxj-gQOsKc",
+      "view_url": "https://drive.google.com/file/d/1mIU7ePnnN9IQR7wBO10kmolxj-gQOsKc/view?usp=drivesdk",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "schema_version": "17.0.0",
+      "bytes": 106418,
+      "delta_bytes_vs_v16": 7644,
+      "top_level_keys": 78,
+      "inherited_v1_v16_keys_preserved": "71/71 (100%)",
+      "nesting_depth": 8,
+      "sha256": "13a8a26b970d84fff9540e31615f113b7658535eb445e04a542a9e6d496d23a8"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG01_lore_balance_v17_qa.jpg",
+      "drive_file_id": "1gqR7ke6TQm99ZaS8FxriK1R-gwsyETVw",
+      "view_url": "https://drive.google.com/file/d/1gqR7ke6TQm99ZaS8FxriK1R-gwsyETVw/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "format": "JPEG Q95 RGB",
+      "bytes": 648416,
+      "sha256": "0c3cef6c88697e7eb91397c8dd20e1b9aaab491911413b9a4dd6eb4c9c52a8b8",
+      "luma_dynamic_range": 0.7849,
+      "laplacian_sharpness": 3951.73,
+      "chroma_spread": 0.1343,
+      "luma_entropy_bits": 4.512,
+      "midtone_spread": 0.497,
+      "rgb_channel_ratio": 1.386,
+      "edge_density": 0.147,
+      "visually_inspected": true
+    }
+  },
+  "v17_upgrades": [
+    "v17_stylized_pbr_cross_spec_sync: synced 1-to-1 with PG30 v17 (48/48 Triad Hard Gates: 28 GLB + 10 JSON + 10 JPG, 44/44 self-tests, resolver v50->v1) and PG28 v17 (AuLacLightingV17UBO 928 B / 58 vec4 / 60 uniforms, slots 54-57)",
+    "v17_rammed_earth_laterite_sss_fortification_matrix: bound uRammedEarthLateriteSSS (slot 54, 864B) & G27 (COLOR_0 Vertex AO + UINT16) to Co Loa 3-ring ram resistance (1.00x/1.18x/1.38x) & crack contrast (5.6:1-6.8:1)",
+    "v17_dong_son_bronze_solar_sheen_and_morale_aura: bound uBronzeDrumSolarSheen (slot 55, 880B) & G28 (TEXCOORD_0 + emissiveFactor) to 3-tier Drum Aura (18m/26m/36m, +8/+15/+24% AS, No Than reload +5/+10/+16%)",
+    "v17_alluvial_water_caustics_river_logistics: bound uAlluvialWaterCaustics (slot 56, 896B) to PG09 River Dock barge throughput (0.92x-1.15x), flooded paddy mobility, and amphibious detection range (22m-42m)",
+    "v17_battalion_rim_fow_desat_and_siege_survival: bound uBattalionRimFoWDesat (slot 57, 912B) under ACES <= 0.9424 & flicker <= 1.44 Hz across 6 Trieu Da siege waves (survival margins 1.090x-1.181x strictly inside [1.05..1.25])"
+  ],
+  "verification_gates": {
+    "pg30_v17_json_gates": "10/10 PASS (J1..J10, 100.0%)",
+    "pg30_v17_jpg_gates": "10/10 PASS (I1..I10, 100.0%)",
+    "entities_monotonic_3tier": "33/33 (100.0%)",
+    "siege_waves_survival_margin": "6/6 in [1.090..1.181] within [1.05..1.25]"
+  }
+}

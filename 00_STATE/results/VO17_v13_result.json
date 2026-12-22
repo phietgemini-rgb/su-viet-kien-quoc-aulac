@@ -1,0 +1,117 @@
+{
+  "schema_version": "13.0.0",
+  "phase": "phase_13_expansion_dlc_v13",
+  "release_candidate": "rc-steam-1.3-v13",
+  "release_tier": "expansion-dlc-v13",
+  "expansion_dlc_v13_ready": true,
+  "definitive_edition_v12_ready": true,
+  "dlc_api_version": "1.3.0",
+  "steam_workshop_mod_api": "1.2.0",
+  "coop_2p_team_tint_ready": true,
+  "target_profile": "SteamDeck_OLED_120Hz_Desktop_4K_Ultrawide_HDR",
+  "target_platforms": [
+    "SteamDeck_OLED_120Hz",
+    "SteamDeck_OLED_90Hz",
+    "Desktop_4K_Ready",
+    "Ultrawide_21_9_HDR"
+  ],
+  "task_id": "VO17",
+  "refine_task_id": "REFINE_VO17_v13",
+  "title": "Mô hình 3D Xe công thành đục cổng Quân Tần (enemy_qin_ram.glb) — Pha 13 Expansion & DLC Ready v13.0.0",
+  "lane": "3D_UNITS_ENEMY",
+  "owner": "phiet.veo01@gmail.com",
+  "worker_id": "vo17loop_vo17_v13_a3c8",
+  "schedule_name": "AULAC_VO17",
+  "lock_file_id": "18x9ymxPsmW5opMiZvWdUK-R7-KKWEO7g",
+  "previous_version_glb_id": "1Wf5GeFRtTB9LnrBC8QFo11EaTZ3oMK7T",
+  "previous_result_id": "14PoW3FkrGcWKxoByRfYrU1frqT6cpKqc",
+  "completed_at_utc": "2026-12-18T03:10:00Z",
+  "completed_at_vn": "2026-12-18T10:10:00+07:00",
+  "proposed_status": "ready_for_qa",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_ram.glb",
+      "file_id": "1_mNgFy4pk5IOWskOD4AOooyA_9kuaIqA",
+      "view_url": "https://drive.google.com/file/d/1_mNgFy4pk5IOWskOD4AOooyA_9kuaIqA/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 575040,
+      "size_kb": 561.56,
+      "sha256": "e36c89dae63f2a681fde438115f216c9650a540041cba365453122a09307e9ac",
+      "metrics": {
+        "triangles": 1186,
+        "triangle_budget": 1200,
+        "vertices_indexed": 2254,
+        "draw_calls": 3,
+        "crease_angle_deg": 38.0,
+        "tangent_vec4_orthonormal": true,
+        "embedded_pbr_maps": 10,
+        "texture_tier": "v13_expansion_dlc_hd_4x512_6x256",
+        "emissive_factor_iron": [0.90, 0.44, 0.125],
+        "socket_count": 22,
+        "scene_nodes_total": 26,
+        "added_v13_sockets": [
+          "Socket_DLC_CoLoa_SiegeSkin",
+          "Socket_DLC_Banner_SkinSlot"
+        ],
+        "expansion_dlc_hooks": [
+          "dlc_nam_hai_naval",
+          "dlc_co_loa_chronicles",
+          "DLC_CH2_TRIEU_DA"
+        ],
+        "sockets": [
+          "Socket_Ram_Impact",
+          "Socket_Ram_Swing_Pivot",
+          "Socket_Brazier_L",
+          "Socket_Brazier_R",
+          "Socket_Roof_Top",
+          "Socket_Wheel_FL_Dust",
+          "Socket_Wheel_FR_Dust",
+          "Socket_Unit_Audio",
+          "Socket_Unit_HUD",
+          "Socket_Unit_Ground",
+          "Socket_Wheel_RL_Dust",
+          "Socket_Wheel_RR_Dust",
+          "Socket_Banner_Mount",
+          "Socket_Siege_Crew_Push",
+          "Socket_Ram_Chain_L",
+          "Socket_Ram_Chain_R",
+          "Socket_Camera_KillCam",
+          "Socket_Canopy_Fire_Damage",
+          "Socket_Mod_AccessorySlot",
+          "Socket_Coop_TeamTintBadge",
+          "Socket_DLC_CoLoa_SiegeSkin",
+          "Socket_DLC_Banner_SkinSlot"
+        ],
+        "bounds_min_m": [-1.15, 0.0, -2.37],
+        "bounds_max_m": [1.15, 3.3616, 2.37],
+        "pivot": [0.0, 0.0, 0.0],
+        "nan_inf_count": 0
+      }
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO17_qin_ram_qa.jpg",
+      "file_id": "1BfWbovtGzUjh2BvzhEdhSZCt5JsQQ1X9",
+      "view_url": "https://drive.google.com/file/d/1BfWbovtGzUjh2BvzhEdhSZCt5JsQQ1X9/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1100",
+      "jpeg_quality": 95,
+      "size_bytes": 392030,
+      "size_kb": 382.84,
+      "sha256": "dc805d8e77275d997c900f79c5b3864930464fbaf76bd2c290262d800772abd1"
+    }
+  ],
+  "v13_upgrades": [
+    "Mở rộng hệ điểm neo từ 20 lên đủ 22 Socket_* (26 scene nodes): bổ sung Socket_DLC_CoLoa_SiegeSkin [0.0, 3.05, 0.0] và Socket_DLC_Banner_SkinSlot [0.0, 3.22, -1.92] chuẩn DLC API 1.3.0",
+    "Hiệu chuẩn emissiveFactor sắt rèn đầu đục/hỏa bồn lên [0.90, 0.44, 0.125] cho chuẩn Expansion & DLC HDR",
+    "Nhúng metadata 3 tầng (gltf.asset.extras + gltf.extras + nodes[0].extras) chuẩn schema_version 13.0.0 / phase_13_expansion_dlc_v13 / rc-steam-1.3-v13 / expansion-dlc-v13, tương thích ngược toàn phần v2..v12",
+    "Cập nhật bảng QA đa góc VO17_qin_ram_qa.jpg (1600x1100 JPEG Q95) lên giao diện Pha 13 Expansion & DLC v13.0.0 và kiểm duyệt thị giác sạch lỗi (chỉnh cỡ chữ chân trang tránh cắt mép)"
+  ],
+  "verification": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v12.0.0",
+    "auditor_file_id": "1-2OTN5yzwG013VvQhkTSASHASjmF6HEe",
+    "flags": "--tasks VO17 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --strict-v12 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "[VO30 QA] Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1 | v7: 1/1 | v8: 1/1 | v9: 1/1 | v10: 1/1 | v11: 1/1 | v12: 1/1",
+    "visual_qa_verified": true
+  }
+}

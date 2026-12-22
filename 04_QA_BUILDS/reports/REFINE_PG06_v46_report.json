@@ -1,0 +1,139 @@
+{
+  "task_id": "REFINE_PG06_v46",
+  "asset_id": "PG06",
+  "asset_name": "bld_house_l1_l3",
+  "asset_title": "Nha Dan Lac Viet Co Loa (L1-L3: Nha San Tranh -> Nha Go Lim -> Tu Dinh Lac Hau)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG18",
+  "worker_id": "pg18_7d3f",
+  "account": "phiet.gemini@gmail.com",
+  "wave": "v46",
+  "version": "46.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-20T16:14:35Z",
+  "status": "PASSED_AND_PUBLISHED",
+  "visual_inspection_passed": true,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v46.0.0",
+    "version": "46.0.0",
+    "file_id": "1d0Lg7_Ynz8Q2wpp8oIwgR1aySaUfiyKw",
+    "triad_gates_total": 164,
+    "triad_score": "164/164 PASS",
+    "glb_gates": "86/86 PASS",
+    "json_gates": "39/39 PASS",
+    "jpg_gates": "39/39 PASS"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_house_l1_l3_v46.glb",
+      "file_id": "1Q_hPvPqt7HNwY7Y3GPjAHF5Rfi6rYgLv",
+      "view_url": "https://drive.google.com/file/d/1Q_hPvPqt7HNwY7Y3GPjAHF5Rfi6rYgLv/view?usp=drivesdk",
+      "bytes": 482764,
+      "size_delta_vs_v45_bytes": 0,
+      "sha256": "a4aca3cdfa67c931218d1ebd79280b6e9477b7181550ce92645a733f4c5c22c0"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG06_house_l1_l3_v46_qa.jpg",
+      "file_id": "1Q1yhllGOHLZXHccLPYj0kCpnfjN8BGYQ",
+      "view_url": "https://drive.google.com/file/d/1Q1yhllGOHLZXHccLPYj0kCpnfjN8BGYQ/view?usp=drivesdk",
+      "bytes": 488373,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "bfa55078044cb7c2f415ec717f11177d3b26618167dadde38209dd53bfb5a87b"
+    },
+    "lock_file_id": "1M-mUcfnDskK1_TkiGs-y5I1QlmQ-rZv8",
+    "lock_url": "https://drive.google.com/file/d/1M-mUcfnDskK1_TkiGs-y5I1QlmQ-rZv8/view?usp=drivesdk"
+  },
+  "geometry_metrics": {
+    "triangles": 3500,
+    "vertices": 6838,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "index_type": "UINT16",
+    "bin_bloat_bytes": 0,
+    "extensions_used": 0,
+    "forsyth_atvr": 1.0
+  },
+  "radiosity_ao": {
+    "method": "Per-Tier 2,048-Ray 20-Bounce Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+    "total_rays": 14004224,
+    "mean_ao": 0.4293,
+    "b20_max_delta_f32": 0.0
+  },
+  "tbn_optimization": {
+    "method": "Two-Pass Bottleneck-Focused Analytical Spherical-Shell |N|=1 + Tangent-Plane Closure N.T=0 Strict Pareto-Monotonic 1,000,000-Pair (+-36/+-56 ULP)^3 + Exact Det Float32 TBN",
+    "bottleneck_vertices_improved": 253,
+    "bottleneck_vertices_checked": 540,
+    "max_angular_deviation_rad": 4.207348866601555e-05,
+    "v45_baseline": {
+      "max_normal_unit_err": 1.9248412086447786e-08,
+      "max_tangent_unit_err": 2.7456512174950376e-08,
+      "max_ortho_dot_err": 2.277542476836203e-08,
+      "max_det_err": 6.47462394809395e-08
+    },
+    "v46_upgraded": {
+      "max_normal_unit_err": 1.9248412086447786e-08,
+      "max_tangent_unit_err": 2.7252845091751965e-08,
+      "max_ortho_dot_err": 2.277542476836203e-08,
+      "max_det_err": 6.42771447179058e-08
+    },
+    "delta_percent": {
+      "normal_unit_err_pct": 0.0,
+      "tangent_unit_err_pct": -0.74,
+      "ortho_dot_err_pct": 0.0,
+      "det_err_pct": -0.72
+    }
+  },
+  "textures": {
+    "count": 4,
+    "format": "PLTE8 PNG lossless",
+    "total_bytes": 101881,
+    "normal_map_max_dev": 1.5e-05
+  },
+  "ubo_sync": {
+    "ubo_name": "AuLacLightingV46UBO",
+    "upgraded_from": "AuLacLightingV45UBO",
+    "std140_bytes": 2784,
+    "vec4_slots": 174,
+    "uniforms_count": 176,
+    "primary_slots_bound": [
+      {
+        "slot": 170,
+        "offset_bytes": 2720,
+        "uniform": "uCoLoaLimTimberCourtyardSunSheen",
+        "lfo_hz": 0.48,
+        "rim_contrast": 6.52,
+        "aces_luma": 0.87
+      },
+      {
+        "slot": 172,
+        "offset_bytes": 2752,
+        "uniform": "uDongSonLacBirdBronzePatinaRim",
+        "lfo_hz": 0.72,
+        "rim_contrast": 7.78,
+        "aces_luma": 0.877
+      },
+      {
+        "slot": 173,
+        "offset_bytes": 2768,
+        "uniform": "uCoLoaSpiralBastionDuskBeacon",
+        "lfo_hz": 0.78,
+        "rim_contrast": 8.26,
+        "aces_luma": 0.879
+      }
+    ],
+    "safety_envelope": {
+      "max_v46_lfo_hz": 0.78,
+      "lfo_cap_hz": 1.28,
+      "aces_peak_luma": 0.879,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [
+        6.52,
+        8.26
+      ],
+      "rts_rim_floor": 5.1
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "job_id": "REFINE_PG01_v57",
+  "task_id": "PG01",
+  "wave": "v57",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG06",
+  "worker_id": "pg06_d3f1",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-21T12:43:35Z",
+  "style_contract": {
+    "asset_style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "standard": "Stylized PBR Painterly Realism v2.0"
+  },
+  "baseline": {
+    "previous_job_id": "REFINE_PG01_v56",
+    "previous_file": "aulac_lore_balance_v56.json",
+    "previous_drive_id": "1Xj872VfgEsjH_ouuoZprsoz4R44fArxh",
+    "previous_bytes": 415149,
+    "previous_keys": 351,
+    "previous_sha256": "99de31318b456da136ea540dccd6c3ab8f042c7a47c5f9341848f6534285f2d1"
+  },
+  "deliverables": {
+    "asset_json": {
+      "filename": "aulac_lore_balance_v57.json",
+      "drive_id": "1_Ecvz-QKFGrI-cCdBuZ6xBz287OpjQMj",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "view_url": "https://drive.google.com/file/d/1_Ecvz-QKFGrI-cCdBuZ6xBz287OpjQMj/view?usp=drivesdk",
+      "bytes": 424215,
+      "delta_bytes_vs_v56": 9066,
+      "top_level_keys": 358,
+      "preserved_v1_to_v56_keys": 351,
+      "new_v57_keys": 7,
+      "max_nesting_depth": 8,
+      "sha256": "2bb773a8b1ccb22bdb5a14e985ec57b21c31330d41b46a19ea7f628379255a1d"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG01_aulac_lore_balance_v57_qa.jpg",
+      "drive_id": "17qNaN3Yl1AqAovErVus_Sot0BtXlbEpz",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/17qNaN3Yl1AqAovErVus_Sot0BtXlbEpz/view?usp=drivesdk",
+      "bytes": 421634,
+      "resolution": "1600x1200",
+      "encoding": "JPEG Q95 4:4:4 Baseline SOF0 EXIF Orientation=1",
+      "sharpness_laplacian": 2540.83,
+      "sha256": "91d9c81b4059b5a39f43ea302c834e6e1da77dbb0338f032a29b9edf596ed416",
+      "visual_qa": "PASS (0 overlap, 0 clipping)"
+    }
+  },
+  "ubo_sync": {
+    "source_job": "REFINE_PG28_v57",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_drive_id": "1p5tijzmYUTKD0oUlLF-MhBPhO7It1B43",
+    "struct_name": "AuLacLightingV57UBO",
+    "std140_bytes": 3488,
+    "vec4_slots": 218,
+    "uniform_count": 220,
+    "new_slots": {
+      "S214": {
+        "offset_bytes": 3424,
+        "uniform": "uCoLoaInnerMoatLotusDawnMist",
+        "lfo_hz": 0.26,
+        "aces_luma": 0.880,
+        "rts_rim": 7.28
+      },
+      "S215": {
+        "offset_bytes": 3440,
+        "uniform": "uHoangGiangSluiceRippleSunSheen",
+        "lfo_hz": 0.40,
+        "aces_luma": 0.884,
+        "rts_rim": 8.04
+      },
+      "S216": {
+        "offset_bytes": 3456,
+        "uniform": "uDongSonBronzeHalberdNoonGlint",
+        "lfo_hz": 0.50,
+        "aces_luma": 0.887,
+        "rts_rim": 8.48
+      },
+      "S217": {
+        "offset_bytes": 3472,
+        "uniform": "uCoLoaPalaceGateNightBrazierRim",
+        "lfo_hz": 0.58,
+        "aces_luma": 0.891,
+        "rts_rim": 8.92
+      }
+    },
+    "safety_envelope": {
+      "max_lfo_hz": 0.58,
+      "lfo_cap_hz": 1.28,
+      "lfo_margin_pct": 54.69,
+      "max_aces_peak_luma": 0.891,
+      "aces_cap": 0.930,
+      "rts_rim_min": 7.28,
+      "rts_rim_max": 8.92,
+      "rts_rim_floor": 5.10
+    }
+  },
+  "audit_verification": {
+    "official_pack": "qa_buildings_env_audit_pack_v66.py",
+    "official_pack_version": "66.0.0",
+    "official_pack_milestone": "240_SELF_TEST_MILESTONE",
+    "official_pack_drive_id": "10VsZ1Rn-TpnEagLdv6yTpKy-xyxJmaQW",
+    "official_pack_sha256": "1eb57ae2468fd16eace9dcfa966b9ee94ac0c395d2bd18cbdb14b4722eab1f57",
+    "json_gates": "59/59 PASS",
+    "jpg_gates": "59/59 PASS",
+    "pg01_self_gates": "20/20 PASS",
+    "total_score": "138/138 PASS",
+    "new_v66_gates_verified": [
+      "J59_JSON_NO_STRING_NAN_INF_LITERAL_VALUES_AND_CLEAN_STRINGS_GUARD",
+      "I59_JPEG_VALID_SOS_COMPONENT_COUNT_3_AND_SPECTRAL_RANGE_GUARD"
+    ]
+  },
+  "lock_file_id": "16Gi2_-ONDig4pG1hrQ6P2Z_qhWEhpimS",
+  "wave_v57_progress": "21/30 COMPLETE (Priority Pool 13/13 COMPLETE)"
+}

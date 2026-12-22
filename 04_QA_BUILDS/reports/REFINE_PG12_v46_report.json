@@ -1,0 +1,216 @@
+{
+  "schema_version": "46.0.0",
+  "version": "46.0.0",
+  "task_id": "REFINE_PG12_v46",
+  "wave": "v46",
+  "pool": "Wave v46 Mainline Buildings",
+  "asset_id": "PG12",
+  "asset_name": "Tuong Thanh Co Loa Thang & Goc L1-L3 (Co Loa Straight & Corner Walls L1-L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG12",
+  "worker_id": "pg12_a94f",
+  "status": "COMPLETED_164_OF_164_PASS",
+  "locked_at_utc": "2026-12-20T16:12:30Z",
+  "lock_file_id": "1H9HFqtQB9iMBSE9CVqTn0mFbKJzrsRzX",
+  "completed_at_utc": "2026-12-20T16:14:53Z",
+  "style_contract": {
+    "contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "art_direction": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)"
+  },
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v46.0.0",
+    "file": "qa_buildings_env_audit_pack_v46.py",
+    "file_id": "1d0Lg7_Ynz8Q2wpp8oIwgR1aySaUfiyKw",
+    "triad_score": "164/164 PASS",
+    "glb_gates": "86/86 PASS",
+    "json_gates": "39/39 PASS",
+    "jpg_gates": "39/39 PASS",
+    "self_tests": "160/160 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV46UBO",
+    "extends": "AuLacLightingV45UBO",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_file_id": "1Ed8ZHKUW-19shhcR_CC_P7q1rdM5FEzi",
+    "source_sha256": "fab86fcc8e6e6586fc0989caff02d71510a89d305447cd3e7f87adc9e02aa7a2",
+    "schema_version": "46.0.0",
+    "layout": "std140",
+    "ubo_bytes": 2784,
+    "vec4_slots": 174,
+    "total_uniforms": 176,
+    "primary_bound_slots": [
+      {
+        "slot": 173,
+        "offset_bytes": 2768,
+        "uniform": "uCoLoaSpiralBastionDuskBeacon",
+        "lfo_hz": 0.78,
+        "aces_peak_luma": 0.879,
+        "rts_rim_contrast": 8.26,
+        "target_role": "wall_corner_watch_lanterns_and_spiral_bastion_brazier_crowns"
+      },
+      {
+        "slot": 170,
+        "offset_bytes": 2720,
+        "uniform": "uCoLoaLimTimberCourtyardSunSheen",
+        "lfo_hz": 0.48,
+        "aces_peak_luma": 0.87,
+        "rts_rim_contrast": 6.52,
+        "target_role": "timber_rampart_walkways_and_palisade_beams"
+      }
+    ],
+    "secondary_slots_synced": [
+      "Slot 171 uHoangGiangSluiceFoamCausticGlint (0.62 Hz)",
+      "Slot 172 uDongSonLacBirdBronzePatinaRim (0.72 Hz)"
+    ]
+  },
+  "baseline_v45": {
+    "filename": "bld_wall_straight_corner_v45.glb",
+    "sha256": "a72c6d542057e18ea44f80a4e5c603f0b6e7a65de4338d027aa57af153c39956",
+    "size_bytes": 429136,
+    "buffer_views": 6,
+    "tbn_max_n_err": 2.6547482323557858e-08,
+    "tbn_max_t_err": 1.6646133360609383e-08,
+    "tbn_max_dot_err": 1.2405059479636549e-08,
+    "tbn_max_det_err": 5.30949503252387e-08
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_wall_straight_corner_v46.glb",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 429136,
+      "size_kb": 419.08,
+      "delta_vs_v45_bytes": 0,
+      "sha256": "cb3da6abda48c4dd8adc90d3cf30c397cea9deee690c64b30fce16a08c9d1882"
+    },
+    "qa_jpg": {
+      "filename": "PG12_wall_straight_corner_v46_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 347138,
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "32a75315df12f61bd33fdf8f93e63a2b071f0ab6961b6bc840826c4237f13d17"
+    },
+    "report_json": {
+      "filename": "REFINE_PG12_v46_report.json",
+      "folder_id": "1v_AIDtexnY-Vej-ryKzjgV15-RIr5oZP"
+    }
+  },
+  "geometry_and_layout": {
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views_total": 6,
+    "bin_bloat_bytes": 0,
+    "extensions_used": [],
+    "total_tris": 3056,
+    "total_verts": 5744,
+    "segments_count": 6,
+    "draw_calls": 1,
+    "forsyth_lru32_mean_acmr": 1.8875,
+    "forsyth_lru32_atvr": 1.0
+  },
+  "radiosity_vertex_ao": {
+    "method": "Per-Segment 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0",
+    "rays_per_vertex": 2048,
+    "bounces": 20,
+    "total_rays": 11763712,
+    "weighted_mean_ao": 0.5564,
+    "min_ao": 0.3608,
+    "max_ao": 0.8902,
+    "max_b20_delta": 0.0,
+    "bit_exact_preserved_vs_v45": true
+  },
+  "tbn_precision": {
+    "method": "3-Pass Bottleneck-Focused Analytical Spherical-Shell (±64/±96 ULP) + Symmetric Tangent-Plane Closure (N.T=0) + All-Axis ±1 ULP Det-Cancellation Strict Pareto Float32 TBN",
+    "improved_verts_count": 701,
+    "total_optimization_ops": 1089,
+    "max_angular_dev_rad": 4.3243e-05,
+    "zero_regression": true,
+    "max_n_len_err": 1.4643967483074505e-08,
+    "max_n_len_err_delta_pct": -44.84,
+    "max_t_len_err": 1.4388003677368033e-08,
+    "max_t_len_err_delta_pct": -13.57,
+    "max_dot_err": 5.626558663429648e-09,
+    "max_dot_err_delta_pct": -54.64,
+    "max_det_err": 2.9287934744104405e-08,
+    "max_det_err_delta_pct": -44.84
+  },
+  "textures_plte8": {
+    "count": 4,
+    "total_png_bytes": 105944,
+    "bit_exact_lossless_vs_v45": true,
+    "pixel_diff_count": 0
+  },
+  "segments": [
+    {
+      "id": "segment_1_straight_l1",
+      "name": "Straight_L1",
+      "verts": 912,
+      "tris": 511,
+      "ao_mean": 0.6109,
+      "tbn_n_max": 1.2379733682621463e-08,
+      "tbn_t_max": 7.104574928362695e-09,
+      "tbn_dot_max": 5.552106913109256e-09,
+      "tbn_det_max": 2.6695879062899053e-08
+    },
+    {
+      "id": "segment_2_corner_l1",
+      "name": "Corner_L1",
+      "verts": 1079,
+      "tris": 595,
+      "ao_mean": 0.5475,
+      "tbn_n_max": 1.4643967483074505e-08,
+      "tbn_t_max": 7.615318153852968e-09,
+      "tbn_dot_max": 5.626558663429648e-09,
+      "tbn_det_max": 2.9287934744104405e-08
+    },
+    {
+      "id": "segment_3_straight_l2",
+      "name": "Straight_L2",
+      "verts": 756,
+      "tris": 378,
+      "ao_mean": 0.5294,
+      "tbn_n_max": 4.171972101119081e-09,
+      "tbn_t_max": 1.6878343167547882e-09,
+      "tbn_dot_max": 1.5310011036717697e-09,
+      "tbn_det_max": 8.343944424282768e-09
+    },
+    {
+      "id": "segment_4_corner_l2",
+      "name": "Corner_L2",
+      "verts": 769,
+      "tris": 404,
+      "ao_mean": 0.5696,
+      "tbn_n_max": 9.596471839401488e-09,
+      "tbn_t_max": 1.4388003677368033e-08,
+      "tbn_dot_max": 5.110139533748281e-09,
+      "tbn_det_max": 2.8776006355535344e-08
+    },
+    {
+      "id": "segment_5_straight_l3",
+      "name": "Straight_L3",
+      "verts": 1019,
+      "tris": 522,
+      "ao_mean": 0.5792,
+      "tbn_n_max": 1.1213746486937737e-08,
+      "tbn_t_max": 7.615318153852968e-09,
+      "tbn_dot_max": 5.423078763833189e-09,
+      "tbn_det_max": 2.2427492196719356e-08
+    },
+    {
+      "id": "segment_6_corner_l3",
+      "name": "Corner_L3",
+      "verts": 1209,
+      "tris": 646,
+      "ao_mean": 0.5127,
+      "tbn_n_max": 1.1740142191740688e-08,
+      "tbn_t_max": 6.115668860218193e-09,
+      "tbn_dot_max": 4.9024835302446945e-09,
+      "tbn_det_max": 2.348028460552598e-08
+    }
+  ]
+}

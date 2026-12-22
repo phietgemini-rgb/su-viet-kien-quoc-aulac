@@ -1,0 +1,155 @@
+{
+  "schema_version": "38.0.0",
+  "version": "38.0.0",
+  "task_id": "REFINE_PG23_v38",
+  "base_task_id": "PG23",
+  "wave": "v38",
+  "pool": "Wave v38 Priority Pool (PG16..PG26)",
+  "schedule": "Chạy tự động AULAC PG19",
+  "run_number": 59,
+  "worker_id": "pg19_f3c7",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "status": "COMPLETED",
+  "audit_verdict": "PASS",
+  "completed_at_utc": "2026-12-20T00:25:30Z",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v38.0.0",
+    "script": "qa_buildings_env_audit_pack_v38.py",
+    "drive_file_id": "1NlD9D01jGAcx9GdiiDuTPIiq7Bv-yMR0",
+    "sha256": "957c4ed0726682fd364ada5589e2acccd75fb1c23c54c89cdfa9ede690ca4a40",
+    "triad_score": "132/132 PASS",
+    "glb_gates": "70/70 PASS (G1..G70)",
+    "json_gates": "31/31 PASS (J1..J31)",
+    "jpg_gates": "31/31 PASS (I1..I31)",
+    "failures": 0
+  },
+  "lighting_ubo": {
+    "name": "AuLacLightingV37UBO",
+    "upgraded_from": "AuLacLightingV36UBO (2,144 B / Slots 130-133)",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_version": "v37.0.0",
+    "drive_file_id": "1JOnhsFzfRKvaY5drrlZSMvGh0fzMHgKp",
+    "sha256": "b48debacb007902d7a0964a64db6fdbd0bdb94d2987763826359146ea0239987",
+    "size_bytes": 2208,
+    "vec4_count": 138,
+    "uniform_count": 140,
+    "slots": "134-137",
+    "featured_slots": [
+      "Slot 134: uCoLoaClayEarthBastionSunbake (0.66 Hz)",
+      "Slot 137: uHoangGiangNightBeaconSmokeScatter (0.96 Hz)"
+    ]
+  },
+  "baseline_v37": {
+    "filename": "env_river_rocks_cliffs_v37.glb",
+    "drive_file_id": "1Kprybt9CHx4QrdKB6pQ8E67XhKvG8__i",
+    "size_bytes": 282244,
+    "sha256": "6957d031b228bf5dac5eb5c33ef665ec2911ac0ca4688b553ea5ae2719ada321",
+    "ao_bounces": 12,
+    "ao_b12_delta": 4.712e-07,
+    "tbn_n_err": 2.768e-08,
+    "tbn_t_err": 3.183e-08,
+    "tbn_det_err": 6.606e-08
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs_v38.glb",
+      "drive_file_id": "1m4GKgUFk5zby8DxoJRzOi1ZqO8JFPa4F",
+      "view_url": "https://drive.google.com/file/d/1m4GKgUFk5zby8DxoJRzOi1ZqO8JFPa4F/view?usp=drivesdk",
+      "size_bytes": 282292,
+      "size_kb": 275.68,
+      "delta_bytes_vs_v37": 48,
+      "sha256": "d3b2e9e4d9afc2bdbed0505beea08c97a7af5e6c17b29306fa53bbc3453346be",
+      "tris": 1500,
+      "verts": 3178,
+      "meshes": 3,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+      "bin_bloat_bytes": 0,
+      "root_node": "HoangGiang_Riverbank_Root"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG23_river_rocks_cliffs_v38_qa.jpg",
+      "drive_file_id": "1OvsDXkrp09vUOvAiO4q2pBC90m1W60tT",
+      "view_url": "https://drive.google.com/file/d/1OvsDXkrp09vUOvAiO4q2pBC90m1W60tT/view?usp=drivesdk",
+      "size_bytes": 654292,
+      "size_kb": 638.96,
+      "sha256": "4ac090f3b28715cb6e5510ba0449d41cf5e07edfcff75f520f458d87546048af",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "laplacian_sharpness": 2680.85,
+      "visual_inspection": "PASS_ZERO_OVERLAP_ZERO_CLIPPING"
+    }
+  },
+  "technical_metrics": {
+    "forsyth_lru32": {
+      "acmr_mean": 1.6509,
+      "atvr_mean": 0.956,
+      "per_mesh_acmr": [
+        1.5382,
+        1.0398,
+        2.3747
+      ],
+      "per_mesh_atvr": [
+        1.0036,
+        1.011,
+        0.8533
+      ]
+    },
+    "radiosity_ao": {
+      "rays_per_vertex": 2048,
+      "bounces": 16,
+      "total_rays": 6508544,
+      "b1_mean": 0.0386,
+      "b16_delta": 5.960464477539063e-08,
+      "final_mean": 0.3667,
+      "final_min": 0.16,
+      "mesh_means": {
+        "Rocks_Cliffs_And_Riprap_Mesh": 0.4969,
+        "Riverbank_Rammed_Earth_Mesh": 0.3476,
+        "Embankment_Ironwood_Bamboo_Mesh": 0.3174
+      }
+    },
+    "tbn_22500_pair_5ulp_pareto": {
+      "max_n_err": 2.7251722434229464e-08,
+      "max_t_err": 3.0768157133209684e-08,
+      "max_ortho_err": 2.9434993553678623e-08,
+      "max_det_err": 5.940557623596021e-08
+    },
+    "textures_plte8_lossless": {
+      "albedo": {
+        "old_bytes": 24941,
+        "new_bytes": 24941,
+        "delta_bytes": 0,
+        "strategy": "orig_zopfli_floor_keep",
+        "psnr": "inf"
+      },
+      "normal": {
+        "old_bytes": 48129,
+        "new_bytes": 48129,
+        "delta_bytes": 0,
+        "strategy": "orig_zopfli_floor_keep",
+        "psnr": "inf"
+      },
+      "orm": {
+        "old_bytes": 26960,
+        "new_bytes": 26960,
+        "delta_bytes": 0,
+        "strategy": "orig_zopfli_floor_keep",
+        "psnr": "inf"
+      },
+      "emissive": {
+        "old_bytes": 3717,
+        "new_bytes": 3717,
+        "delta_bytes": 0,
+        "strategy": "orig_zopfli_floor_keep",
+        "psnr": "inf"
+      }
+    },
+    "normal_map_max_dev": 1.5e-05
+  },
+  "lock_file_id": "17m6IPXnQgc-eBs-zs-Bg8Qa8y9rWoaK2",
+  "create_only_enforced": true
+}

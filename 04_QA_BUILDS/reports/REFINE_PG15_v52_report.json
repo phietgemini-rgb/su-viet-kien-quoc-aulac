@@ -1,0 +1,91 @@
+{
+  "task_id": "REFINE_PG15_v52",
+  "worker_id": "pg15_c912",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_id": "PG15_WATCHTOWER_BELL",
+  "timestamp_utc": "2026-12-19T15:48:25Z",
+  "status": "COMPLETED_QA_PASS",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "base_asset": {
+    "filename": "bld_watchtower_bell_v51.glb",
+    "drive_file_id": "12IjqRIv7PqTKuhj3kqP4ZoR-KmBozSds",
+    "bytes": 680408
+  },
+  "output_asset": {
+    "filename": "bld_watchtower_bell_v52.glb",
+    "drive_file_id": "1iJkj-a9YBLJYjWHU-cXuVbRtCGepjVwT",
+    "bytes": 680408,
+    "kb": 664.46,
+    "mb": 0.6489,
+    "delta_bytes_vs_v51": 0,
+    "delta_pct_vs_v51": 0.0,
+    "sha256": "c069a87236946c3063f49c8465420eaec289afe193edec97f5ef6301e516388b"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG15_watchtower_qa_v52.jpg",
+    "drive_file_id": "1idtBFlIqpwHXmjbjoueEVywD-zj4FrAq",
+    "bytes": 174689,
+    "resolution": "1440x960",
+    "format": "JPEG Q95",
+    "visual_qa_status": "PASS"
+  },
+  "lock_file": {
+    "filename": "REFINE_PG15_v52.lock.json",
+    "drive_file_id": "1Nz6OB7dBcxDFteEXbmruYSVzWBqq4MaL"
+  },
+  "upgrade_highlights": [
+    "Exhaustive 729-pair (27x27) coupled joint 3D +/-1 ULP Float32 Normal+Tangent TBN optimization on 86 vertices where err >= 3.0e-08",
+    "All three TBN error metrics simultaneously brought below 3.0e-08: max_nrm_dev=2.593985e-08, max_tan_dev=2.943465e-08, max_ortho_err=2.989782e-08",
+    "Jacobian determinant deviation verified at max_det_dev=7.739490e-08",
+    "Zero-bloat bit-exact preservation of v51 floor (680,408 B, 0 B delta) and 4/4 PLTE8 atlas maps (0 px diff)"
+  ],
+  "geometry_and_metrics": {
+    "total_tris": 3500,
+    "total_verts": 7073,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "draw_calls": 4,
+    "groups": {
+      "Foundation_RammedEarth": 288,
+      "Timber_Tower_Structure": 1086,
+      "Curved_Terracotta_Roof": 390,
+      "DongSon_Drum_And_Beacon": 1736
+    },
+    "attributes": [
+      "POSITION",
+      "NORMAL",
+      "TANGENT",
+      "TEXCOORD_0",
+      "COLOR_0(UNORM8x4pad)"
+    ],
+    "buffer_views": 28,
+    "json_bytes": 5762,
+    "json_padded_bytes": 5764,
+    "bbox_min": [-3.975, 0.0, -3.445],
+    "bbox_max": [3.975, 11.13, 3.445],
+    "pivot_center_x": 0.0,
+    "pivot_min_y": 0.0,
+    "pivot_center_z": 0.0,
+    "vertex_ao_min": 0.502,
+    "vertex_ao_mean": 0.6812,
+    "vertex_ao_max": 0.9882,
+    "nan_inf": 0,
+    "coupled_729_refined_verts": 86,
+    "max_nrm_dev": 2.5939848491418616e-08,
+    "max_tan_dev": 2.9434653603388483e-08,
+    "max_ortho_err": 2.9897817277468874e-08,
+    "max_det_dev": 7.739489982228065e-08,
+    "cache_misses_32": 7071,
+    "global_atvr": 0.9997,
+    "global_acmr": 2.0203
+  },
+  "textures_plte8_bit_exact": {
+    "img_0_atlas_albedo_bytes": 106057,
+    "img_1_atlas_normal_bytes": 134826,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_map_mean_dev": 1.5e-05,
+    "img_2_atlas_orm_bytes": 37343,
+    "img_3_atlas_emissive_bytes": 7585
+  }
+}

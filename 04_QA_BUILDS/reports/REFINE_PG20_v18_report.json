@@ -1,0 +1,107 @@
+{
+  "schema_version": "18.0.0",
+  "version": "18.0.0",
+  "job_id": "REFINE_PG20_v18",
+  "task_id": "PG20",
+  "wave": "Phase2_v18",
+  "supersedes_version": "17.0.0",
+  "supersedes_asset_id": "1xxOh5r7iikpYuoZNvq5TOdZlKjo__Uvk",
+  "supersedes_report_id": "1ujEYengT2aMzLB3WBZKAGXp8SDHN3cTC",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_name": "Xuong Khi Gioi & May Cong Thanh L1-L3 (Armory & Siege Workshop)",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v17.py",
+    "drive_file_id": "1anuZVEb7d61Aklby7SxUwVLs0gHcmRd1",
+    "version": "17.0.0",
+    "triad_hard_gates": 48
+  },
+  "worker_id": "pg20_9e3a",
+  "schedule": "AULAC_PG20",
+  "account": "phiet.gemini@gmail.com",
+  "lock_file_id": "1zzS6M1R6vcciXDy1xCdVxWh_KBy4Qmt2",
+  "started_at_utc": "2026-12-18T12:03:20Z",
+  "completed_at_utc": "2026-12-18T12:05:45Z",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "glb": {
+      "filename": "bld_armory_siege_workshop_v18.glb",
+      "drive_file_id": "10gYJss6-RSDWQLY3C6LgrHYfBNr16VfV",
+      "view_url": "https://drive.google.com/file/d/10gYJss6-RSDWQLY3C6LgrHYfBNr16VfV/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 908188,
+      "size_kb": 886.9,
+      "delta_bytes_vs_v17": -22804,
+      "sha256": "a37cc69a7658c2d6f9845a2ccbda56e9d32e7a0a624fbd7f1b6c71daa81b5c72"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG20_armory_qa_v18.jpg",
+      "drive_file_id": "1R5qdDtBC_kH1jGHhMQ835LtGBKOKnNeL",
+      "view_url": "https://drive.google.com/file/d/1R5qdDtBC_kH1jGHhMQ835LtGBKOKnNeL/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1080",
+      "aspect_ratio": 1.481,
+      "format": "JPEG Q95 RGB",
+      "size_bytes": 619839,
+      "size_kb": 605.31,
+      "sha256": "2d8257bbd313f36967c12a9ca13dfb70c77e51000a54880708ca8fd4c3f70a18",
+      "luma_dynamic_range": 0.8248,
+      "laplacian_sharpness": 2297.59,
+      "chroma_spread": 0.1375,
+      "luma_entropy_bits": 6.325,
+      "midtone_spread": 0.4666,
+      "rgb_channel_ratio": 1.226,
+      "edge_density": 0.1547,
+      "visually_inspected": true
+    }
+  },
+  "v18_upgrades": [
+    "First PG20 Wave v18 certification under Official PG30 v17 Audit Pack: 48/48 Triad Hard Gates PASS (28/28 GLB + 10/10 JSON + 10/10 JPG)",
+    "Enhanced COLOR_0 (VEC4 UINT8 normalized) Stylized PBR v2.0 ground-contact & under-eave cavity AO across all 7,022 vertices (vertex_ao_mean refined 0.9409 -> 0.9125) for sharper AoE4/Manor Lords architectural grounding",
+    "100% Bit-Exact Lossless Multi-Filter PNG compression (filters 0..4 + adaptive per-row, zlib-9 DEFAULT/FILTERED/RLE) saving -22,804 bytes (-2.45%) vs v17 (930,992 B -> 908,188 B; normal -22,643 B via F0_DEF, emissive -37 B via ADAPT_RLE)",
+    "Preserved exact 100.0% Hero poly budget (3,500/3,500 tris: L1=774, L2=1,148, L3=1,578), 1 draw call, UINT16 indices, float64 Gram-Schmidt VEC4 TANGENT (max_ortho_err=2.58e-08), normal_map_max_dev=0.000138, mean_winding_dot=1.0, pivot=(0,0,0), and 0B BIN bloat"
+  ],
+  "technical_qa": {
+    "v17_pack_glb_audit": "28/28 PASS (100.0%)",
+    "v17_pack_jpg_audit": "10/10 PASS (100.0%)",
+    "total_triangles": 3500,
+    "budget_triangles": 3500,
+    "budget_utilization_pct": 100.0,
+    "total_vertices": 7022,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 2.58e-08,
+    "max_tangent_len_err": 3.94e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 0.000138,
+    "normal_neg_z_pct": 0.0,
+    "mean_winding_dot": 1.0,
+    "orm_roughness_mean": 0.6401,
+    "vertex_ao_mean": 0.9125,
+    "bin_bloat_bytes": 0,
+    "pbr_maps": [
+      "albedo_png_512",
+      "normal_png_512",
+      "orm_png_512",
+      "emissive_png_512"
+    ],
+    "nodes": {
+      "Level_1": {
+        "triangles": 774,
+        "vertices": 1551
+      },
+      "Level_2": {
+        "triangles": 1148,
+        "vertices": 2303
+      },
+      "Level_3": {
+        "triangles": 1578,
+        "vertices": 3168
+      }
+    }
+  }
+}

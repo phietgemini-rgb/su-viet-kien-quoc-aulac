@@ -1,0 +1,76 @@
+{
+  "report_schema": "AULAC_PG19_QA_REPORT_v44.0.0",
+  "task_id": "REFINE_PG04_v44",
+  "asset_code": "PG04",
+  "wave": "v44",
+  "wave_closure_milestone": "WAVE_v44_30_OF_30_COMPLETE",
+  "worker_id": "pg19_7d2b",
+  "schedule": "AULAC PG19",
+  "run_number": 72,
+  "completed_utc": "2026-12-20T12:56:00Z",
+  "create_only_enforced": true,
+  "lock_file_id": "1sfogs26reiwXe96hq0Sxuk7C5eHHH49M",
+  "baseline_v43": {
+    "filename": "audio_sfx_spec_v43.json",
+    "file_id": "1Dpcf86KXL_0whvCtgiA5lpy02imDsPnh",
+    "bytes": 375722,
+    "top_level_keys": 188,
+    "sha256": "44d880c351f0b97fe4f5e3c5f7a323e0dee3f8f9781580c3f0a6a81136cf6a58"
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "audio_sfx_spec_v44.json",
+      "file_id": "1gI8aM9e-gJgZLY4bG_VX_aOjavQjwyvo",
+      "view_url": "https://drive.google.com/file/d/1gI8aM9e-gJgZLY4bG_VX_aOjavQjwyvo/view?usp=drivesdk",
+      "bytes": 389655,
+      "top_level_keys": 193,
+      "new_v44_keys": [
+        "co_loa_rammed_earth_and_bamboo_dock_acoustics_v44",
+        "dong_son_crossbow_glint_and_outer_rampart_torch_audio_v44",
+        "v44_pentatonic_north_vietnam_modal_matrix",
+        "v44_cross_spec_sync_manifest",
+        "v44_dsp_stability_and_qa_gates"
+      ],
+      "max_depth": 7,
+      "sha256": "061bc6cac8e788da3bfb18d8a3b9564d881b03f16a2c485f5419789c867798a6"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG04_audio_sfx_v44_qa.jpg",
+      "file_id": "1xeT4h6_terlUxyMaS_wpeukW5OArWj71",
+      "view_url": "https://drive.google.com/file/d/1xeT4h6_terlUxyMaS_wpeukW5OArWj71/view?usp=drivesdk",
+      "bytes": 628561,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 4210.87,
+      "visual_qa_verified": true,
+      "sha256": "b21b9d03853c5e29967485c3f95d68b38704f47d70b55b52de4aeaea7d9bb9f9"
+    }
+  },
+  "audio_dsp_and_ubo_sync": {
+    "master_bus": "48 kHz / 24-bit PCM / -16.0 LUFS / -1.2 dBTP / DC 0.0 / 48 concurrent voices / 7 mixer buses",
+    "new_v44_procedural_sfx_events": 8,
+    "pentatonic_scale": "Ngu Cung Bac Bo D4-D5 (6 notes + 4 traditional instruments)",
+    "lighting_ubo": {
+      "name": "AuLacLightingV44UBO",
+      "source_file": "env_sky_lighting_presets.json",
+      "file_id": "1RW6H6ebALSO-c2KNOopWJIE0nLaAo51S",
+      "sha256": "dcd5f472f7f9841fd3aea844459219a5fbbc9883135c6f10bca48c118d8f8015",
+      "layout": "2,656 B std140 / 166 vec4 / 168 uniforms / Slots 162-165",
+      "max_coupled_lfo_hz": 0.82,
+      "aces_peak": 0.882,
+      "rts_rim_range": "6.40x-8.12x"
+    }
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v44.py",
+    "audit_pack_file_id": "1Kg1-5zWFXNgqdofcGyHpW34eycuQ3Qma",
+    "audit_pack_version": "44.0.0",
+    "json_hard_gates": "37/37 PASS (J1..J37)",
+    "jpg_hard_gates": "37/37 PASS (I1..I37)",
+    "pg04_self_gates": "20/20 PASS (SG01..SG20)",
+    "combined_applicable_gates": "94/94 PASS",
+    "status": "CERTIFIED_PASS"
+  }
+}

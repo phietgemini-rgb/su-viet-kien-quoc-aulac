@@ -1,0 +1,58 @@
+{
+  "job_id": "REFINE_PG22_v31",
+  "task_id": "PG22",
+  "version": "31.0",
+  "worker_id": "pg22_62a8",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at": "2026-12-18T19:12:15Z",
+  "status": "QA_PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "asset": {
+    "filename": "env_banyan_ancient_trees.glb",
+    "drive_file_id": "1aJOrFz3zU7AhWYSBfueW71gdrxM3R_ty",
+    "drive_url": "https://drive.google.com/file/d/1aJOrFz3zU7AhWYSBfueW71gdrxM3R_ty/view?usp=drivesdk",
+    "bytes": 973592,
+    "sha256": "856b3ae3113825c87211e8852fcad5ed29e18750bad8b58bfcaf24fe38ec7722"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG22_trees_v31_qa.jpg",
+    "drive_file_id": "19Gj66Lg4dxLqOYt3pZ87PGhsUCAbo9xQ",
+    "drive_url": "https://drive.google.com/file/d/19Gj66Lg4dxLqOYt3pZ87PGhsUCAbo9xQ/view?usp=drivesdk",
+    "bytes": 668163,
+    "sha256": "43466cbc3f375add0b6b0ac5851eff9dcfe2a07ccb90f7b2b8835beacc80492b",
+    "resolution": "1600x1080",
+    "jpeg_quality": 95
+  },
+  "metrics": {
+    "total_triangles": 1492,
+    "triangle_budget": 1500,
+    "total_vertices": 2417,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "materials": 1,
+    "textures": 4,
+    "texture_sizes_bytes": {
+      "albedo_512": 295791,
+      "normal_512": 386680,
+      "orm_512": 156371,
+      "emissive_256": 4909
+    },
+    "nan_inf_count": 0,
+    "normal_crease_deg": 35.0,
+    "pivot_min_y": 0.0,
+    "size_budget_bytes": 1048576,
+    "size_delta_vs_v30_bytes": -18456,
+    "validation_passed": true
+  },
+  "nodes": {
+    "Tree_Banyan_Ancient": { "triangles": 445, "vertices": 696, "bounds_m": [7.076, 7.494, 6.423] },
+    "Tree_Kapok_Red": { "triangles": 679, "vertices": 1078, "bounds_m": [6.042, 9.497, 5.912] },
+    "Reeds_Riverbank": { "triangles": 368, "vertices": 643, "bounds_m": [1.869, 2.423, 1.636] }
+  },
+  "upgrades_v31": [
+    "Size & PBR Re-Balance: reduced embedded GLB footprint by -18,456 B (down to 950.8 KB, ~73 KB headroom below 1 MB budget) while re-centering the Manor Lords / AoE IV monsoon-to-autumn palette.",
+    "Q0 Bark/Stone/Bronze: balanced earthy umber banyan bark, rich velvet root moss, Co Loa carved sandstone (roughness 0.76), and antique Dong Son bronze (metallic 0.94).",
+    "Q1/Q2/Q3 Foliage, Kapok & Reeds: refined 760 primary leaf strokes + 245 sunlit dabs (normal relief 5.8), crimson-vermilion Kapok blossom clusters (495 dabs) with warm amber shrine lantern emissive, and dewy riverbank reeds with sunlit ivory plumes and wet silt."
+  ]
+}

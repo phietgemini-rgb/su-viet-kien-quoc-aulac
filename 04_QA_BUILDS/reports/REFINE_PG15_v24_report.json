@@ -1,0 +1,58 @@
+{
+  "task_id": "REFINE_PG15_v24",
+  "base_task_id": "PG15",
+  "version": "24.0",
+  "worker_id": "pg15_50a8",
+  "status": "COMPLETED",
+  "completed_at": "2026-12-18T11:39:25Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "asset": {
+    "filename": "bld_watchtower_bell_v24.glb",
+    "drive_id": "1_LXe9HWrGDHGk9x011hVEvanR05dL7nD",
+    "view_url": "https://drive.google.com/file/d/1_LXe9HWrGDHGk9x011hVEvanR05dL7nD/view?usp=drivesdk",
+    "file_size_bytes": 761312,
+    "file_size_mb": 0.726,
+    "max_mb_budget": 1.5,
+    "format": "glTF 2.0 binary (.glb)"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG15_watchtower_qa_v24.jpg",
+    "drive_id": "1ofSKdnxpxrDvRq5hKLvQadC4Z7QbZXqb",
+    "view_url": "https://drive.google.com/file/d/1ofSKdnxpxrDvRq5hKLvQadC4Z7QbZXqb/view?usp=drivesdk",
+    "file_size_bytes": 258526,
+    "resolution": "1440x960",
+    "format": "JPEG Q92",
+    "visual_qa_passed": true
+  },
+  "geometry_metrics": {
+    "triangles": 3498,
+    "triangle_budget": 3500,
+    "vertices": 7326,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "draw_call_breakdown": {
+      "Foundation_RammedEarth": 290,
+      "Timber_Tower_Structure": 1264,
+      "Curved_Terracotta_Roof": 348,
+      "DongSon_Drum_And_Beacon": 1596
+    },
+    "bbox_min": [-4.83, 0.0, -3.3888],
+    "bbox_max": [4.83, 11.12, 3.67],
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "max_normal_deviation": 1.1920928955078125e-07
+  },
+  "textures": {
+    "packed_maps": 4,
+    "resolution": "512x512 PNG",
+    "atlas_layout": "4x2 full-frame (TILE 128x256, 0% empty)",
+    "channels": ["Albedo (sRGB)", "Normal (TS)", "ORM (AO/R/M)", "Emissive"]
+  },
+  "upgrades_v24": [
+    "Lược bỏ 32 tam giác mặt đáy ẩn dưới nền móng đá (add_box(..., bottom=False) cho các khối bệ góc, 4 bậc thang, 2 thành thang, bục sau và tấm đá cửa trước; Foundation_RammedEarth giảm từ 322 xuống 290 tris).",
+    "Bổ sung cặp ốp đồng bảo vệ trên giá treo cung tên mặt +X và giá thùng nước mặt -X (+24 tris).",
+    "Bổ sung 4 dải nheo đỏ-vàng (pennant streamers) rủ cân đối dưới 2 mặt trống đồng mặt hông +X/-X (+8 tris, double-sided)."
+  ],
+  "lock_file_id": "12QRMQ8Tiv2x4mRwlbkobJaIFidYo0gC1"
+}

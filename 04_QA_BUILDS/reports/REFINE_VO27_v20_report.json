@@ -1,0 +1,93 @@
+{
+  "schema_version": "20.0.0",
+  "task_id": "VO27_v20",
+  "base_task_id": "VO27",
+  "phase": "phase_20_sovereign_platinum_v20",
+  "release_candidate": "rc-steam-2.0-v20",
+  "release_tier": "sovereign-platinum-v20",
+  "sovereign_platinum_api": "2.0.0",
+  "worker_id": "vo27_b7a4",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at_utc": "2026-12-18T11:01:35Z",
+  "style_contract_version": "2.0.0",
+  "v4_masterwork_socket_and_bounds_registry": {
+    "synced_sockets_min": 36,
+    "synced_scene_nodes_min": 40,
+    "new_v20_sockets": [
+      "Socket_Sovereign_PlatinumCrown",
+      "Socket_RoyalHall_Emblem"
+    ],
+    "new_v20_scene_nodes": [
+      "Node_Sovereign_PlatinumCrownRig",
+      "Node_RoyalHall_EmblemStage"
+    ]
+  },
+  "v20_sovereign_platinum": {
+    "global_export": "window.SVKQ_VFX_EXT",
+    "threejs_compat": "r128",
+    "signatures": {
+      "v20": "691facf5",
+      "v19": "fc3fb23a",
+      "v18": "ef3787f0"
+    },
+    "self_check": {
+      "function": "runSovereignPlatinumSelfCheck",
+      "passed": true,
+      "passed_count": 62,
+      "total_count": 62
+    },
+    "sovereign_platinum_suites": [
+      "sovereign_1_an_duong_vuong_crown_aura",
+      "sovereign_2_co_loa_platinum_citadel",
+      "sovereign_3_kim_quy_radiant_halo",
+      "sovereign_4_au_lac_sovereign_finale"
+    ],
+    "steam_cloud": {
+      "schema": "svkq.vfx.v20",
+      "bytes": 138,
+      "max_bytes": 2048,
+      "auto_migration_from": ["v19", "v18", "v17", "v16", "v15", "v14", "v13", "v12", "v11", "v10", "v9", "v8"]
+    },
+    "benchmark": {
+      "frames": 1680,
+      "waves": 14,
+      "total_units": 4400,
+      "seed": 20270820,
+      "fixed_gpu_draw_calls": 4,
+      "desync_count": 0,
+      "nan_inf_count": 0,
+      "dispose_zero_leak": true,
+      "p95_ms": {
+        "SteamDeck_OLED_90Hz": 8.66,
+        "SteamDeck_OLED_60FPS": 12.52,
+        "SteamDeck_OLED_120Hz": 7.66,
+        "NextGen_Console_120Hz_RT": 7.38,
+        "Desktop_4K_HDR": 8.40,
+        "Ultrawide_21_9_HDR": 9.22
+      }
+    },
+    "auditor": {
+      "script": "qa_units_ui_audit_pack.py",
+      "version": "20.0.0",
+      "flags": "--tasks VO27 --strict-pbr --strict-v3..v20 --require-all --no-write",
+      "exit_code": 0,
+      "summary": "PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0"
+    }
+  },
+  "deliverables": {
+    "code_vfx_particles.js": {
+      "file_id": "1lA_gk7gwoHDU6C94RCHE62RrqFKQYy_P",
+      "path": "03_SOURCE_CODE/vfx/code_vfx_particles.js",
+      "bytes": 330846,
+      "lines": 8072,
+      "sha256": "af75848557957e8dcb64e52d43c42aa90909023217e507246c737cd096891dfe"
+    },
+    "VO27_vfx_particles_qa_v20.jpg": {
+      "file_id": "17dc5d5vMHJUpvIAn7NIOIir33buVG_RL",
+      "path": "04_QA_BUILDS/contact_sheets/VO27_vfx_particles_qa_v20.jpg",
+      "bytes": 382145,
+      "dimensions": "1600x1080",
+      "sha256": "c22e62679218a1fbe9c57ee7fea818cf3ffab5b78927cf4e1607dfc9b0e24b6e"
+    }
+  }
+}

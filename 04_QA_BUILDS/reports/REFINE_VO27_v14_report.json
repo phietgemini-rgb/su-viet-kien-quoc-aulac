@@ -1,0 +1,78 @@
+{
+  "task_id": "VO27",
+  "worker_id": "vo27_9f4c",
+  "schedule_name": "AULAC_VO27",
+  "phase": "phase_14_nextgen_ready_v14",
+  "release_channel": "rc-steam-1.4-v14",
+  "release_tier": "nextgen-ready-v14",
+  "version": "14.0.0",
+  "status": "PASS",
+  "generated_at": "2026-12-18T04:41:15Z",
+  "deliverables": {
+    "code_vfx_particles_js": {
+      "file_id": "1ohexEc6g73xYesARgk40Mb9sRzj5Ny7N",
+      "view_url": "https://drive.google.com/file/d/1ohexEc6g73xYesARgk40Mb9sRzj5Ny7N/view?usp=drivesdk",
+      "bytes": 241198,
+      "lines": 6176,
+      "sha256": "70ead7ee019947610ce7d0af0b1fc7d642285d2b070afc687f0c1a98904caa0e",
+      "global_export": "window.SVKQ_VFX_EXT",
+      "threejs_compat": "r128"
+    },
+    "contact_sheet_jpg": {
+      "file_id": "1Fq5LI7z4HT5h6qrErQWYM37Tq0f4tRNx",
+      "view_url": "https://drive.google.com/file/d/1Fq5LI7z4HT5h6qrErQWYM37Tq0f4tRNx/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "bytes": 361569,
+      "sha256": "d4fceb57709c8567e5d03b3299de0ed31750c9ccc42269536e8c52ddbb54b794",
+      "visual_inspection": "PASS_NO_CLIPPING_NO_OVERLAP"
+    }
+  },
+  "signatures": {
+    "v14": "6775fc91",
+    "v13": "c526df98",
+    "v12": "1332ebea"
+  },
+  "nextgen_community_mod_api": {
+    "nextgen_api_version": "1.4.0",
+    "community_mod_api": "1.4.0",
+    "packs": ["core_aulac_nextgen", "community_bronze_storm_v14"],
+    "synced_sockets_min": 24,
+    "new_v14_sockets": ["Socket_NextGen_RT_Probe", "Socket_NextGen_Cloth_SimRoot"],
+    "rt_probe_sync": true,
+    "deterministic_cloth_sim": true,
+    "streamer_safe_zero_dmca": true
+  },
+  "self_check": {
+    "passed": true,
+    "passed_count": 38,
+    "total_count": 38,
+    "inherits": "v13(34/34), v12(30/30), v11(26/26), v10(24/24), v9(20/20), v8(16/16), v7(12/12), v6(8/8)"
+  },
+  "steam_cloud": {
+    "schema": "svkq.vfx.v14",
+    "bytes": 122,
+    "max_bytes": 2048,
+    "auto_migration_from": ["v13", "v12", "v11", "v10", "v9", "v8"]
+  },
+  "benchmark_960_frames": {
+    "seed": 20270214,
+    "waves": 8,
+    "total_units": 1640,
+    "fixed_gpu_draw_calls": 4,
+    "deck_oled_90hz_p95_ms": 9.87,
+    "deck_oled_90hz_limit_ms": 11.11,
+    "deck_60fps_p95_ms": 13.9,
+    "deck_60fps_limit_ms": 16.67,
+    "deck_oled_120hz_p95_ms": 8.83,
+    "desktop_4k_hdr_p95_ms": 9.57,
+    "ultrawide_21_9_hdr_p95_ms": 10.47,
+    "nan_inf_count": 0,
+    "dispose_zero_leak": true
+  },
+  "auditor": {
+    "tool": "VO30 qa_units_ui_audit_pack.py v13.0.0",
+    "flags": "--tasks VO27 --strict-pbr --strict-v3..v13 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0"
+  }
+}

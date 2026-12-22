@@ -1,0 +1,267 @@
+{
+  "schema_version": "34.0.0",
+  "version": "34.0.0",
+  "task_id": "REFINE_PG16_v34",
+  "base_task_id": "PG16",
+  "asset_id": "bld_dyke_sluice_v34",
+  "asset_name": "Cống Đê & Cống Thoát Nước Cổ Loa (L1–L3)",
+  "wave": "Wave v34 Priority Pool",
+  "pool": "PRIORITY_POOL",
+  "schedule_name": "Chạy tự động AULAC PG05",
+  "schedule_id": "AULAC_PG05",
+  "worker_id": "pg05_3d9c",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS_CERTIFIED",
+  "started_at_utc": "2026-12-19T16:52:23Z",
+  "completed_at_utc": "2026-12-19T17:00:05Z",
+  "create_only_enforced": true,
+  "style_contract": {
+    "contract_name": "ASSET_STYLE_CONTRACT.json",
+    "contract_version": "2.0",
+    "project_config_version": "2.1",
+    "visual_target": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)"
+  },
+  "audit_pack": {
+    "script": "qa_buildings_env_audit_pack_v33.py",
+    "version": "33.0.0",
+    "drive_id": "17jQgEUZzNl4dMzzx45N_pZvCo1JigMEd",
+    "sha256": "87392ad7710d51e0859b44d962f87a7c7f06c58a1ddcec5be0014d0eca533404",
+    "triad_score": "112/112 PASS",
+    "glb_score": "60/60 PASS",
+    "json_score": "26/26 PASS",
+    "jpg_score": "26/26 PASS"
+  },
+  "lighting_ubo_sync": {
+    "spec_file": "env_sky_lighting_presets.json",
+    "spec_version": "33.0.0",
+    "spec_drive_id": "1bYEKZB9j2LSlaid287ZuEjFJEGkF6Fgl",
+    "spec_sha256": "ca97d439ed406b6ecbc8c00f1a5c7ed7fe0b2fb23b42260f89175ee0ca43e786",
+    "struct_name": "AuLacLightingV33UBO",
+    "extends": "AuLacLightingV32UBO",
+    "layout": "std140",
+    "size_bytes": 1952,
+    "vec4_slots": 122,
+    "uniform_count": 124,
+    "max_lfo_hz": 1.04,
+    "aces_peak": 0.904,
+    "new_slots": [
+      {
+        "slot": 118,
+        "offset": 1888,
+        "uniform": "uCoLoaSpiralMoatSiltTurbiditySheen",
+        "lfo_hz": 0.72
+      },
+      {
+        "slot": 119,
+        "offset": 1904,
+        "uniform": "uLacVietIronwoodLacquerRainAnisotropy",
+        "lfo_hz": 0.9
+      },
+      {
+        "slot": 120,
+        "offset": 1920,
+        "uniform": "uDongSonBronzeFurnaceSlagIridescence",
+        "lfo_hz": 0.98
+      },
+      {
+        "slot": 121,
+        "offset": 1936,
+        "uniform": "uAuLacMonsoonCanopyDappledShaft",
+        "lfo_hz": 1.04
+      }
+    ]
+  },
+  "baseline_v33": {
+    "filename": "bld_dyke_sluice_v33.glb",
+    "drive_id": "1r2j26gmEtZQy6Gn7kpqGcoW9cVHcm3_M",
+    "size_bytes": 562676,
+    "sha256": "b5af8658d5440651c18b8f3adc6ad03f4a4f435f3e4698b063a8fea11f60ead8",
+    "report_drive_id": "1pWfX9FytWNSuTnHIUfJLp2I2k_e-bbg0"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v34.glb",
+      "drive_id": "1FLxiwRYQN70XzMVApEi_Lml2gabTEGTt",
+      "drive_url": "https://drive.google.com/file/d/1FLxiwRYQN70XzMVApEi_Lml2gabTEGTt/view?usp=drivesdk",
+      "size_bytes": 562172,
+      "size_kb": 549.0,
+      "delta_bytes_vs_v33": -504,
+      "delta_pct_vs_v33": -0.09,
+      "sha256": "1273bf5d86c173de6dc1669a12509dd7b0b407ce5ed084108c6d82abc4981372"
+    },
+    "contact_sheet": {
+      "filename": "PG16_dyke_sluice_v34_qa.jpg",
+      "drive_id": "1BZ3w4uZR_8Xe7VOK4ixaJWPkJcm7Reup",
+      "drive_url": "https://drive.google.com/file/d/1BZ3w4uZR_8Xe7VOK4ixaJWPkJcm7Reup/view?usp=drivesdk",
+      "size_bytes": 629508,
+      "size_kb": 614.75,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "51ce2ef0c6e76432b3d2d34142b05eaa92bfc6a5e8686684b192fb40db0058d7"
+    },
+    "lock": {
+      "filename": "REFINE_PG16_v34.lock.json",
+      "drive_id": "1QmExzhemfrkgm9RGePcsrKDBl3WZ9a2F",
+      "drive_url": "https://drive.google.com/file/d/1QmExzhemfrkgm9RGePcsrKDBl3WZ9a2F/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_upgrades": {
+    "vbo_layout": "52-Byte Interleaved Core glTF 2.0 (POSITION+NORMAL+TEXCOORD_0+TANGENT+COLOR_0)",
+    "buffer_views": 10,
+    "bin_bloat_bytes": 0,
+    "triangles": 3500,
+    "vertices": 7170,
+    "tiers": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "draw_calls": 1,
+    "tbn_joint_2ulp": {
+      "method": "3-Pass Float64 Gram-Schmidt + 1,936-Pair Coupled Joint 3D (+-2 ULP)^3 Float32 TBN",
+      "max_normal_len_err": 2.96e-08,
+      "max_tangent_len_err": 2.96e-08,
+      "max_ortho_err": 2.523e-08
+    },
+    "vertex_ao_radiosity": {
+      "method": "1,024-Ray Per-Tier 4-Bounce Sky-Horizon Indirect Radiosity Fibonacci Moller-Trumbore COLOR_0",
+      "total_rays": 7342080,
+      "ray_multiplier_vs_v33": 2.0,
+      "final_mean": 0.4781,
+      "per_tier": {
+        "Level_1": {
+          "verts": 1402,
+          "tris": 676,
+          "rays": 1435648,
+          "b1_mean": 0.3637,
+          "b2_delta": 0.14228,
+          "b3_delta": 0.02095,
+          "b4_delta": 0.003874,
+          "final_mean": 0.6037
+        },
+        "Level_2": {
+          "verts": 2142,
+          "tris": 1046,
+          "rays": 2193408,
+          "b1_mean": 0.1843,
+          "b2_delta": 0.12943,
+          "b3_delta": 0.03406,
+          "b4_delta": 0.005539,
+          "final_mean": 0.457
+        },
+        "Level_3": {
+          "verts": 3626,
+          "tris": 1778,
+          "rays": 3713024,
+          "b1_mean": 0.1823,
+          "b2_delta": 0.11472,
+          "b3_delta": 0.03086,
+          "b4_delta": 0.007158,
+          "final_mean": 0.442
+        }
+      }
+    },
+    "png_zopfli80_bit_exact": {
+      "pixel_diff": 0,
+      "psnr": "inf",
+      "total_saved_bytes": -519,
+      "normal_map_max_dev": 1.5e-05,
+      "maps": {
+        "albedo": {
+          "old_bytes": 72256,
+          "new_bytes": 71756,
+          "delta_bytes": -500,
+          "strategy": "identity+adaptive+zopfli80",
+          "psnr": "inf"
+        },
+        "normal": {
+          "old_bytes": 45519,
+          "new_bytes": 45508,
+          "delta_bytes": -11,
+          "strategy": "identity+none+zopfli80",
+          "psnr": "inf"
+        },
+        "orm": {
+          "old_bytes": 38640,
+          "new_bytes": 38637,
+          "delta_bytes": -3,
+          "strategy": "identity+none+zopfli80",
+          "psnr": "inf"
+        },
+        "emissive": {
+          "old_bytes": 7890,
+          "new_bytes": 7885,
+          "delta_bytes": -5,
+          "strategy": "identity+up+zopfli80",
+          "psnr": "inf"
+        }
+      }
+    }
+  },
+  "glb_audit_metrics": {
+    "filename": "bld_dyke_sluice_v34.glb",
+    "size_bytes": 562172,
+    "size_kb": 549.0,
+    "sha256": "1273bf5d86c173de6dc1669a12509dd7b0b407ce5ed084108c6d82abc4981372",
+    "total_tris": 3500,
+    "total_verts": 7170,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 2.52e-08,
+    "max_tangent_len_err": 2.96e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 10,
+    "buffer_views_used": 10,
+    "mean_winding_dot": 0.9999,
+    "bin_bloat_bytes": 0,
+    "orm_roughness_mean": 0.6734,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.501,
+    "max_axis_extent_m": 13.0
+  },
+  "jpg_audit_metrics": {
+    "filename": "PG16_dyke_sluice_v34_qa.jpg",
+    "size_bytes": 629508,
+    "size_kb": 614.75,
+    "sha256": "51ce2ef0c6e76432b3d2d34142b05eaa92bfc6a5e8686684b192fb40db0058d7",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.7685,
+    "rgb_std": 0.1807,
+    "laplacian_sharpness": 2408.78,
+    "chroma_spread": 0.1051,
+    "luma_entropy_bits": 6.503,
+    "midtone_spread": 0.4587,
+    "rgb_channel_ratio": 1.132,
+    "edge_density": 0.1254,
+    "bytes_per_pixel": 2.6229,
+    "min_quadrant_std": 0.1335,
+    "contrast_span_90": 0.5548,
+    "mean_rgb_val": 0.215,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.006,
+    "saturation_mean": 0.3992,
+    "color_cast_ratio": 1.1322,
+    "top_border_luma": 0.0836,
+    "bot_border_luma": 0.1034,
+    "center_std": 0.1876,
+    "center_edge_density": 0.072,
+    "neon_clip_pct": 0.0017,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  },
+  "visual_qa_verification": {
+    "inspected_via": "view_file",
+    "panels_verified": 6,
+    "clipping_or_overlap": "none",
+    "grounding": "Y_min=0.000m, pivot (0,0,0) verified across L1-L3",
+    "night_siege_emissive": "2250K warm lantern tower & bronze torch glow verified"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "run_id": "REFINE_PG26_v103",
+  "schedule": "AULAC PG16",
+  "asset_id": "env_banner_flags_aulac",
+  "worker": "pg16_8f4d",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "PASS_HISTORIC_FULL_GLOBAL_QUAD_SUB_8.50E12",
+  "triggered_at_utc": "2026-12-21T21:58:29Z",
+  "completed_at_utc": "2026-12-21T22:00:12Z",
+  "baseline": {
+    "run_id": "REFINE_PG26_v102",
+    "glb_file": "env_banner_flags_aulac_v102.glb",
+    "glb_id": "1jxBXz10XlI2j2XVAVt9V8luaNQWvy_-_",
+    "sha256": "5920b1e007df2559bb151406a5a6fabef9d7d7f40b3e36bad920f85b44bd96d2",
+    "size_bytes": 176052
+  },
+  "output": {
+    "glb_file": "env_banner_flags_aulac_v103.glb",
+    "glb_id": "1kkQj2r-4wuhga1PIzWO7iMBAf2XXUkmQ",
+    "glb_url": "https://drive.google.com/file/d/1kkQj2r-4wuhga1PIzWO7iMBAf2XXUkmQ/view?usp=drivesdk",
+    "size_bytes": 176052,
+    "delta_bytes": 0,
+    "delta_pct": 0.0,
+    "sha256": "39065dbfd9c18f76bcaa72e21c14beb7c934de730f0e91986b52322eab0fc2bd",
+    "qa_contact_sheet": "PG26_flags_v103_qa.jpg",
+    "qa_contact_sheet_id": "1I5EOaFTZ4JZHMkfOlI_MCuKy55MNcKxE",
+    "qa_contact_sheet_url": "https://drive.google.com/file/d/1I5EOaFTZ4JZHMkfOlI_MCuKy55MNcKxE/view?usp=drivesdk",
+    "qa_size_bytes": 687271,
+    "lock_id": "130RZkBfu4IAsPy0zEhTFo5shFvD1g1h6"
+  },
+  "tbn_metrics": {
+    "all_692_max_n_err": 8.493095e-12,
+    "all_692_max_n_delta_pct": -14.71,
+    "w_plus1_407_max_n_err": 8.282708e-12,
+    "w_plus1_407_max_n_delta_pct": -16.83,
+    "w_plus1_407_max_t_err": 8.008927e-12,
+    "w_plus1_407_max_t_delta_pct": -9.63,
+    "w_plus1_407_max_ortho_err": 8.499867e-12,
+    "w_plus1_407_max_det_dev": 8.410828e-12,
+    "regressions": 0,
+    "nan_inf_count": 0,
+    "solved_vertex": {
+      "mesh": 2,
+      "mesh_name": "Banner_Lacquer_Cloth_Emissive",
+      "vertex": 152,
+      "handedness_w": 1.0,
+      "old_n_err": 9.958256e-12,
+      "new_n_err": 9.876544e-13,
+      "old_t_err": 8.862688e-12,
+      "new_t_err": 1.218137e-12,
+      "old_ortho_err": 2.762235e-12,
+      "new_ortho_err": 1.438849e-12,
+      "old_det_dev": 2.191136e-12,
+      "new_det_dev": 4.411471e-12,
+      "angular_drift_n_deg": 0.002908,
+      "angular_drift_t_deg": 0.207298
+    },
+    "solver_notes": "Exact Consecutive-ULP Float32 Normal Lattice (±600 ULPs, 676 candidates < 8.40e-12) + 65,536-pt Unit-Circle Orthogonal Tangent Scan solved mesh=2, vert=152 in 2.11s (checked 75 N candidates) with 0 regressions. Achieved FULL GLOBAL QUAD-SUB-8.50e-12 on w=+1 (407 verts) and ALL-692 |N|-1=8.493e-12 (-14.71%!)."
+  },
+  "invariants": {
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 48,
+    "nodes": 4,
+    "meshes": 3,
+    "draw_calls": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44],
+    "textures_512px_lossless_byte_identical": {
+      "albedo_bytes": 32378,
+      "normal_bytes": 72796,
+      "orm_bytes": 24402,
+      "emissive_bytes": 5554
+    }
+  }
+}

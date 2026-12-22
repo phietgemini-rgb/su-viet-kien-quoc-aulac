@@ -1,0 +1,106 @@
+{
+  "report_version": "19.0.0",
+  "task_id": "REFINE_PG11_v19",
+  "asset_code": "PG11",
+  "asset_name": "Doanh Trai Quan Doi Au Lac (L1-L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG11",
+  "worker_id": "pg11_3e8a",
+  "status": "QA_PASS",
+  "created_at_utc": "2026-12-18T15:34:45Z",
+  "lock_acquired_at_utc": "2026-12-18T15:32:13Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v19.py",
+    "version": "19.0.0",
+    "drive_file_id": "1VrQ462g_B5aDSbprD-M82tw5i-B5WhDM",
+    "sha256": "a41383e0cca490f67b9d21f4808d29ba873aa142246bdc8ece9e876334bead6b",
+    "triad_total_gates": 56,
+    "glb_gates": "32/32 PASS (G1..G32)",
+    "jpg_gates": "12/12 PASS (I1..I12)",
+    "visual_inspection": "PASS"
+  },
+  "baseline_v18": {
+    "glb_filename": "bld_barracks_l1_l3_v18.glb",
+    "glb_drive_id": "1A3aU2vwTQJryE2QUhumHVdIAKb1BpPeA",
+    "glb_size_bytes": 856684,
+    "glb_tris": 3466,
+    "glb_sha256": "96a4c3e2603a83ac04ff438c35f56354636b4c38f8fcada7672cb85dd9e20aa9",
+    "report_drive_id": "1vdXMN1hx0RIo0TG6olOtLobrUmAVvmIT"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_barracks_l1_l3_v19.glb",
+      "drive_file_id": "19z6ngK22Mc7TRnxITODl-SCzj7apZnoi",
+      "view_url": "https://drive.google.com/file/d/19z6ngK22Mc7TRnxITODl-SCzj7apZnoi/view?usp=drivesdk",
+      "size_bytes": 942104,
+      "size_kb": 920.02,
+      "delta_vs_v18_bytes": 85420,
+      "sha256": "d972bb0eba9e7cfb5227e27339ef55dee0781c13d5a54fd823e781db944271bf"
+    },
+    "contact_sheet": {
+      "filename": "PG11_barracks_v19_qa.jpg",
+      "drive_file_id": "1VOLGCXwutvs6-MkAUD3SYVaNSfjl68ZZ",
+      "view_url": "https://drive.google.com/file/d/1VOLGCXwutvs6-MkAUD3SYVaNSfjl68ZZ/view?usp=drivesdk",
+      "size_bytes": 514692,
+      "size_kb": 502.63,
+      "dimensions": "1600x1200",
+      "sha256": "1fa902a21ccd1fee273d96312045478e6d0d3c29199a859bfe63df09eb74595b"
+    },
+    "lock_file_id": "1yi6X2nRxHox2Jz_x4rxQuvOEtApFHPnu"
+  },
+  "upgrades_v19": [
+    "Added +34 Dong Son bronze roof ridge hero details on Level_3 (3,466 -> 3,500 / 3,500 tris, 100.00% Hero budget): two bronze ridge end-ornaments (Dau Kim Dong Thau, 2x12 = 24 tris) and one central 6-sided bronze spire finial (Dinh Noc Dong Thau, 10 tris).",
+    "Re-welded vertices across all 4 meshes (6,677 verts, UINT16 indices, 0 B binary bloat, 2/4 Draw Calls), recomputed exact orthogonal VEC4 TANGENT (max_ortho_err 3.83e-08), and re-baked per-vertex COLOR_0 Ambient Occlusion (4/4 meshes, mean 0.5648).",
+    "Verified 100% compliance with Official PG30 v19.0.0 Audit Pack (32/32 GLB G1..G32 + 12/12 JPG I1..I12 PASS), including new G31 pow2 PNG atlas guard, G32 accessor bounds & 4-byte buffer alignment guard, J12 version & SHA-256 integrity guard, and I12 chroma gamut & highlight clipping guard (0.0% white clip)."
+  ],
+  "glb_metrics": {
+    "total_tris": 3500,
+    "tri_budget": 3500,
+    "total_verts": 6677,
+    "draw_calls": 2,
+    "draw_call_budget": 4,
+    "total_primitives": 4,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 3.83e-08,
+    "max_tangent_len_err": 3.53e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 0.001429,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 28,
+    "buffer_views_used": 28,
+    "mean_winding_dot": 0.9977,
+    "bin_bloat_bytes": 0,
+    "orm_roughness_mean": 0.6628,
+    "vertex_ao_meshes": 4,
+    "vertex_ao_mean": 0.5648,
+    "png_sizes_bytes": {
+      "albedo": 152839,
+      "normal": 176333,
+      "orm": 134124,
+      "emissive": 22648
+    }
+  },
+  "jpg_metrics": {
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.8722,
+    "rgb_std": 0.2213,
+    "laplacian_sharpness": 1653.07,
+    "chroma_spread": 0.1512,
+    "luma_entropy_bits": 5.906,
+    "midtone_spread": 0.4893,
+    "rgb_channel_ratio": 1.052,
+    "edge_density": 0.0894,
+    "bytes_per_pixel": 2.1446,
+    "min_quadrant_std": 0.1663,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0232,
+    "saturation_mean": 0.4574
+  }
+}

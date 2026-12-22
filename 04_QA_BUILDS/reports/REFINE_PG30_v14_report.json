@@ -1,0 +1,84 @@
+{
+  "job_id": "REFINE_PG30_v14",
+  "task_id": "PG30",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG11",
+  "worker_id": "pg11_5008",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100,
+  "version": "14.0.0",
+  "supersedes_version": "13.0.0",
+  "supersedes_report_id": "1FhofpPmJrckPG0EYc4CMTuyuw6Lmg1rw",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "started_at_utc": "2026-12-18T06:18:30Z",
+  "completed_at_utc": "2026-12-18T06:22:00Z",
+  "lock_file_id": "1CHM4j_7AO9Q98jywLPQ3dEmiRBtJC9qo",
+  "milestone": "Closed 13/13 Wave v14 Priority Group (PG16..PG26, PG28, PG30)",
+  "deliverables": {
+    "audit_script": {
+      "filename": "qa_buildings_env_audit_pack_v14.py",
+      "drive_file_id": "18-Jcs1v16Dcq-krO9V166CSN2M2PYvgE",
+      "view_url": "https://drive.google.com/file/d/18-Jcs1v16Dcq-krO9V166CSN2M2PYvgE/view?usp=drivesdk",
+      "folder_id": "1v_AIDtexnY-Vej-ryKzjgV15-RIr5oZP",
+      "bytes": 47038,
+      "lines": 1087,
+      "sha256": "07c20257d5dca0252f82ccdabd368128d8d283c69a4cd552b5da22f391e224a4"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v14_qa.jpg",
+      "drive_file_id": "1u8aSDLvczv7-Y5Rsqrrm3UuM3DmYJAcI",
+      "view_url": "https://drive.google.com/file/d/1u8aSDLvczv7-Y5Rsqrrm3UuM3DmYJAcI/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "format": "JPEG Q95",
+      "bytes": 598189,
+      "sha256": "9f8284ab11c36c5d6a576217bf2ca473d218a81dd8304edd0a3a7efc6a582fda",
+      "visually_inspected": true
+    }
+  },
+  "v14_upgrades": [
+    "Expanded Triad Hard-Gate Audit Pack from 32 to 36 Hard Gates (22 GLB G1..G22 + 7 JSON J1..J7 + 7 JPG I1..I7)",
+    "G21_DEGENERATE_UV_AREA_GUARD: rejects zero-area 3D triangles (< 1e-10) and > 2% collapsed UV islands",
+    "G22_ACCESSOR_ALIGNMENT_ORPHAN_GUARD: enforces strict 4-byte binary bufferView alignment, bounds, and zero orphan bufferViews",
+    "J7_UTF8_PLACEHOLDER_SCHEMA_GUARD: rejects U+FFFD replacement chars, TODO/TBD/FIXME placeholders, and missing semantic metadata keys",
+    "I7_EDGE_SHARPNESS_ASPECT_GUARD: validates contact-sheet aspect ratio [1.0, 2.2], min resolution >= 1200x800, and Laplacian sharpness >= 15.0",
+    "Multi-version resolver extended to v30 -> v1 with temp-artifact guard (.tmp/.bak/.lock/.wip/.part)",
+    "Deterministic self-test suite expanded from 28/28 to 32/32 GLB + JSON + JPG fixtures (32/32 PASS)"
+  ],
+  "live_triad_benchmark": {
+    "live_glb": {
+      "filename": "bld_trap_stakes_caltrops_v14.glb",
+      "drive_file_id": "1GzxSj1f9HTZiyH2dtD5wzmU1R6vvGwS5",
+      "gates_passed": "22/22",
+      "score": 100.0,
+      "triangles": 1128,
+      "draw_calls": 3,
+      "normal_map_max_dev": 0.002964,
+      "bbox_meta_max_drift_m": 0.0,
+      "max_ortho_err": 4.99e-08,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0,
+      "buffer_views_used": "49/49"
+    },
+    "live_json": {
+      "filename": "REFINE_PG17_v14_report.json",
+      "drive_file_id": "13BPwaOYKvRNC0O62xmbbCLDJ25jo0Yyg",
+      "gates_passed": "7/7",
+      "score": 100.0,
+      "bytes": 2742,
+      "depth": 3
+    },
+    "self_jpg": {
+      "filename": "PG30_audit_v14_qa.jpg",
+      "gates_passed": "7/7",
+      "score": 100.0,
+      "dimensions": "1600x1200",
+      "bytes": 598189,
+      "luma_dynamic_range": 0.6888,
+      "laplacian_sharpness": 4317.81
+    }
+  }
+}

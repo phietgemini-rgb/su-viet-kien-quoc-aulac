@@ -1,0 +1,65 @@
+{
+  "schema_version": "55.0.0",
+  "job_id": "REFINE_PG02_v55",
+  "task_code": "PG02",
+  "asset_name": "Danh Mục Công Trình Âu Lạc (Buildings Catalog)",
+  "target_version": "v55",
+  "baseline_version": "v54",
+  "wave": "Wave v55 Mainline Specs",
+  "schedule_slot": "AULAC_PG11",
+  "worker_id": "pg11_7d3c",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-21T09:17:04Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "catalog_json": {
+      "filename": "buildings_catalog_v55.json",
+      "drive_file_id": "1Z5F0HEQlLu53ezxPzVGqwrlQZeXrgYWT",
+      "drive_url": "https://drive.google.com/file/d/1Z5F0HEQlLu53ezxPzVGqwrlQZeXrgYWT/view?usp=drivesdk",
+      "bytes": 851428,
+      "delta_bytes_vs_v54": 9868,
+      "top_level_keys_total": 363,
+      "top_level_keys_preserved": 356,
+      "top_level_keys_added_v55": 7,
+      "max_depth": 7,
+      "sha256": "41b29a231d175b1dde1d63e23a5b9ca50465d7e89a0b20805a04544e5f3c03fd"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG02_buildings_catalog_v55_qa.jpg",
+      "drive_file_id": "1v_q15UK5nQjkZ0Ckozb8vRwKFvLGtrjF",
+      "drive_url": "https://drive.google.com/file/d/1v_q15UK5nQjkZ0Ckozb8vRwKFvLGtrjF/view?usp=drivesdk",
+      "bytes": 585325,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "laplacian_sharpness": 3178.9,
+      "color_cast_ratio": 1.4012,
+      "sha256": "5d572b58815b70f933609ed1e18d03495e6a5218210320dc799ed371bc6af9a7"
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV55UBO",
+    "layout": "std140",
+    "ubo_bytes": 3360,
+    "vec4_slots": 210,
+    "total_uniforms": 212,
+    "active_slots": "S206-S209",
+    "slot_sync": [
+      "S206 uCoLoaPalaceCourtyardAmberMist (0.30 Hz, ACES 0.878, RTS Rim 7.12x)",
+      "S207 uHoangGiangReedBankCausticShimmer (0.44 Hz, ACES 0.882, RTS Rim 7.92x)",
+      "S208 uDongSonLacBirdGiltZenithFlash (0.54 Hz, ACES 0.885, RTS Rim 8.36x)",
+      "S209 uCoLoaOuterMoatTorchVigilRim (0.62 Hz, ACES 0.888, RTS Rim 8.80x)"
+    ],
+    "source_preset_file_id": "17vYsmmOLmZr1kaQuiMWF21SB-EX6G8Wo"
+  },
+  "audit_certification": {
+    "audit_pack": "120 GLB MILESTONE Official PG30 Audit Pack v63.0.0",
+    "audit_pack_file_id": "1ygGVa50aalWyMSe53-Kol47LYMIfsQSi",
+    "catalog_json_gates": "56/56 PASS",
+    "qa_jpg_gates": "56/56 PASS",
+    "pg02_self_gates": "26/26 PASS",
+    "combined_score": "138/138 PASS",
+    "verdict": "138/138 PASS (Official PG30 Audit Pack v63.0.0)"
+  }
+}

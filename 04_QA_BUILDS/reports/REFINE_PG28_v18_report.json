@@ -1,0 +1,64 @@
+{
+  "task_id": "REFINE_PG28_v18",
+  "pg_id": "PG28",
+  "version": "18.0.0",
+  "worker_id": "pg05_f7c2",
+  "schedule_id": "AULAC_PG05",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-18T12:49:40Z",
+  "status": "PASS",
+  "art_style_contract": "Stylized PBR Painterly Realism v18.0 (Age of Empires IV / Manor Lords)",
+  "baseline_file_id": "1YMRPSGKpfWF5-0gJ0WwqTg25ykAnSwVX",
+  "audit_pack_file_id": "1anuZVEb7d61Aklby7SxUwVLs0gHcmRd1",
+  "deliverables": {
+    "asset_json": {
+      "title": "env_sky_lighting_presets.json",
+      "file_id": "1qg6cEE7JwUIUAVd-_gxYg0GUykH_-_Nv",
+      "view_url": "https://drive.google.com/file/d/1qg6cEE7JwUIUAVd-_gxYg0GUykH_-_Nv/view?usp=drivesdk",
+      "size_bytes": 167925,
+      "sha256": "59aaf45a9aaae1f9e005ab96587cdc2cc142459569edded8c7810dc0bd8a2393",
+      "schema_version": "18.0.0",
+      "top_level_keys": 99,
+      "preserved_v1_v17_keys": "93/93",
+      "nesting_depth": 6
+    },
+    "contact_sheet_jpg": {
+      "title": "PG28_lighting_v18_qa.jpg",
+      "file_id": "1VXhF8ngaUeVTyGDQqWRbGnGHgpcZzcQL",
+      "view_url": "https://drive.google.com/file/d/1VXhF8ngaUeVTyGDQqWRbGnGHgpcZzcQL/view?usp=drivesdk",
+      "size_bytes": 491634,
+      "sha256": "6f3e477961364b6c740c5abe9fe67af440ba813e57c185e379a65084cdef95ff",
+      "dimensions": "1600x1200",
+      "mode": "RGB",
+      "luma_entropy_bits": 5.758,
+      "midtone_spread": 0.6018,
+      "laplacian_sharpness": 2034.24
+    }
+  },
+  "ubo_contract": {
+    "ubo_name": "AuLacLightingV18UBO",
+    "extends": "AuLacLightingV17UBO",
+    "layout": "std140",
+    "ubo_bytes": 992,
+    "vec4_slots": 62,
+    "total_uniforms": 64,
+    "new_v18_slots": [
+      "58: uBoatRoofTerracottaGlaze (928B)",
+      "59: uBambooPalisadeLacquerSSS (944B)",
+      "60: uCitadelMoatVolumetricRays (960B)",
+      "61: uHeroCommandAuraTactical (976B)"
+    ]
+  },
+  "tod_audits": {
+    "dawn_build": {"acesPeakMax": 0.9334, "energyConservationSum": 0.93, "tacticalContrastRatio": 6.2, "maxFlickerHz": 1.04},
+    "noon_sun": {"acesPeakMax": 0.9418, "energyConservationSum": 0.94, "tacticalContrastRatio": 7.0, "maxFlickerHz": 0.86},
+    "dusk_alert": {"acesPeakMax": 0.9378, "energyConservationSum": 0.94, "tacticalContrastRatio": 5.9, "maxFlickerHz": 1.24},
+    "night_siege": {"acesPeakMax": 0.9258, "energyConservationSum": 0.95, "tacticalContrastRatio": 5.7, "maxFlickerHz": 1.42}
+  },
+  "qa_gates": {
+    "pg28_v18_internal": "20/20 PASS",
+    "pg30_v17_json_gates": "10/10 PASS (100.0)",
+    "pg30_v17_jpg_gates": "10/10 PASS (100.0)",
+    "total": "40/40 PASS"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "task_id": "REFINE_PG18_v15",
+  "asset_code": "PG18",
+  "asset_name": "Cầu gỗ & cầu đá nối 3 vòng thành Cổ Loa L1–L3 (14m x 6m)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC PG18",
+  "worker_id": "pg18_a7e2",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_BUILDING",
+  "category": "buildings",
+  "version": "v15",
+  "baseline_version": "v14",
+  "baseline_report_id": "1yvRQDhltwXUTHIkNMf5xACJ5NjeKWFSV",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "status": "PASS",
+  "qa_score": 100,
+  "completed_at_utc": "2026-12-18T07:16:05Z",
+  "deliverables": {
+    "glb_filename": "bld_bridge_wooden_stone_v15.glb",
+    "glb_drive_id": "1XBDNUV2HS8jYpsU7KPehotB5xzseitRa",
+    "glb_drive_url": "https://drive.google.com/file/d/1XBDNUV2HS8jYpsU7KPehotB5xzseitRa/view?usp=drivesdk",
+    "glb_size_bytes": 442752,
+    "glb_sha256": "0743d000e01d79ded6748d143a19fbe6bfe1e556d932d8c0b277c01a6205cdec",
+    "qa_image_filename": "PG18_bridge_v15_qa.jpg",
+    "qa_image_drive_id": "11TzOGPcuiBBgxuCtM9Q2YWTEbmKK6LcI",
+    "qa_image_drive_url": "https://drive.google.com/file/d/11TzOGPcuiBBgxuCtM9Q2YWTEbmKK6LcI/view?usp=drivesdk",
+    "qa_image_size_bytes": 456206,
+    "qa_image_resolution": "1600x1060",
+    "qa_image_format": "JPEG Q95 (6-panel PBR contact sheet)",
+    "qa_image_sha256": "847fecaee7e83de7dd9824106ba3699891e5a0b9dfcbb1189c59e948f31a1734",
+    "lock_drive_id": "1SeyNu5nw95jgZlCgNcMCCpr5rpLm5V1t"
+  },
+  "geometry_and_pbr_metrics": {
+    "hierarchy": [
+      "CoLoa_Bridge_Root/Level_1/Bridge_Timber_L1",
+      "CoLoa_Bridge_Root/Level_2/Bridge_StoneArch_L2",
+      "CoLoa_Bridge_Root/Level_3/Bridge_RoyalPavilion_L3"
+    ],
+    "total_tris": 3309,
+    "poly_budget_max": 3500,
+    "tris_by_level": {
+      "Level_1": 804,
+      "Level_2": 876,
+      "Level_3": 1629
+    },
+    "total_verts": 6578,
+    "verts_by_level": {
+      "Level_1": 1634,
+      "Level_2": 1788,
+      "Level_3": 3156
+    },
+    "index_type": "UINT16",
+    "draw_calls_per_level": 1,
+    "total_draw_calls": 3,
+    "material_count": 1,
+    "material_name": "mat_coloa_bridge_pbr_v15",
+    "smooth_vertex_ratio": 0.7379,
+    "crease_angle_deg": 38,
+    "tangent_space": "MikkTSpace VEC4 explicit orthonormal",
+    "max_ortho_err": 2.9802e-08,
+    "texture_atlas": {
+      "resolution": "512x512",
+      "tiles": 8,
+      "format": "Pure Lossless PNG (0 JPEG)",
+      "albedo_bytes": 23877,
+      "normal_bytes": 45097,
+      "orm_bytes": 23296,
+      "emissive_bytes": 10561,
+      "normal_map_max_dev": 0.00492,
+      "normal_map_mean_z": 0.9962,
+      "orm_ao_mean": 231.7,
+      "orm_rough_mean": 142.9
+    },
+    "bounds_meters": {
+      "Level_1": {"min": [-2.9, 0.0, -7.1], "max": [2.9, 2.855, 7.1]},
+      "Level_2": {"min": [-3.76, 0.0, -7.0], "max": [3.76, 4.52, 7.0]},
+      "Level_3": {"min": [-4.069, 0.0, -7.1], "max": [4.069, 8.57, 7.1]},
+      "min_y_all_levels": 0.0
+    },
+    "hard_gates": {
+      "up_axis": "+Y",
+      "forward_axis": "+Z",
+      "scale_unit": "1m",
+      "pivot": [0.0, 0.0, 0.0],
+      "nan_inf_oob_count": 0
+    }
+  },
+  "delta_vs_v14": {
+    "glb_size_delta_bytes": -81928,
+    "glb_size_delta_pct": -15.61,
+    "total_tris_delta": -175,
+    "smooth_ratio_delta_pct": 6.12,
+    "upgrades": [
+      "Tăng tỷ lệ đỉnh làm mượt theo góc gãy <= 38° từ 67.67% (v14) lên 73.79% (+6.12%) đồng thời giảm sai số trực giao MikkTSpace xuống 2.98e-08 và sai số pháp tuyến bản đồ Normal xuống 0.00492.",
+      "Hoàn thiện mái Đình Cầu L3 chồng diêm 2 tầng cong hình thuyền đạt đỉnh 8.57m với chóp Chim Lạc đồng mạ vàng, 4 bệ Trống Đồng Đông Sơn, 4 đèn lồng lụa 2250K treo dưới tàu mái và 4 cột đèn đầu cầu; bổ sung 4 hỏa lò đồng ở đầu cầu gỗ L1.",
+      "Tối ưu nén 512x512 8-tile Pure Lossless PNG PBR Atlas (0 JPEG, Normal 24-bit 45.1 KB, Albedo 23.9 KB, ORM 23.3 KB, Emissive 10.6 KB) đưa dung lượng GLB xuống 432.4 KB (nhẹ hơn v14 tới -81.9 KB / -15.6%) trong ngân sách 3,309/3,500 tris."
+    ]
+  }
+}

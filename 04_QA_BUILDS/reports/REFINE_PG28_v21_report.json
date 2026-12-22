@@ -1,0 +1,101 @@
+{
+  "job_id": "REFINE_PG28_v21",
+  "task_id": "PG28",
+  "wave": "v21",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG05",
+  "worker_id": "pg05_b7c2",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "qa_verdict": "PASS",
+  "completed_at_utc": "2026-12-18T17:42:10Z",
+  "lock_file_id": "1WwAw98VSaowfdH9IgGFnwIKbPn-z25vK",
+  "lock_acquired_at_utc": "2026-12-18T17:40:04Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "schema_version": "21.0.0",
+  "baseline_reference": {
+    "file": "env_sky_lighting_presets.json",
+    "version": "20.0.0",
+    "file_id": "1saqUAgI_CJ3fIb1H4rUt6YMoB8aTtk-r",
+    "url": "https://drive.google.com/file/d/1saqUAgI_CJ3fIb1H4rUt6YMoB8aTtk-r/view?usp=drivesdk",
+    "size_bytes": 181379
+  },
+  "audit_pack_reference": {
+    "file": "qa_buildings_env_audit_pack_v20.py",
+    "file_id": "10CpTsjGia4y6IDssBV-SOT23h61QYw5c",
+    "url": "https://drive.google.com/file/d/10CpTsjGia4y6IDssBV-SOT23h61QYw5c/view?usp=drivesdk",
+    "gates": "60/60 Triad Hard Gates (34 GLB + 13 JSON + 13 JPG)"
+  },
+  "deliverables": {
+    "env_lighting_json": {
+      "title": "env_sky_lighting_presets.json",
+      "file_id": "1nUjHPoMcAssemzKsF2wBJyJHwR8KT7CN",
+      "url": "https://drive.google.com/file/d/1nUjHPoMcAssemzKsF2wBJyJHwR8KT7CN/view?usp=drivesdk",
+      "parent_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "size_bytes": 187818,
+      "delta_bytes_vs_v20": 6439,
+      "sha256": "3a64a37a17249ae409d23a7d4b319faf885384326a5add83de0b5811fd84a8b6",
+      "top_level_keys": 117,
+      "v1_to_v20_keys_preserved": "111/111",
+      "nesting_depth": 6
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG28_env_lighting_v21_qa.jpg",
+      "file_id": "1_YyrlGqJ5FjjSlX_jq0BuwA6f_cCwAfD",
+      "url": "https://drive.google.com/file/d/1_YyrlGqJ5FjjSlX_jq0BuwA6f_cCwAfD/view?usp=drivesdk",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 538372,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 4:4:4 RGB",
+      "sha256": "d0b4850c648a9e0764d844051cad1c0512a6cbe88f4cead10e3f50c014452646"
+    }
+  },
+  "ubo_and_lighting_metrics": {
+    "ubo_name": "AuLacLightingV21UBO",
+    "extends": "AuLacLightingV20UBO",
+    "layout": "std140",
+    "alignment_bytes": 16,
+    "ubo_bytes": 1184,
+    "vec4_slots": 74,
+    "total_uniforms": 76,
+    "new_v21_slots": [
+      "slot 70 (offset 1120): uIronwoodTimberPatina",
+      "slot 71 (offset 1136): uRedRiverDeltaMistScatter",
+      "slot 72 (offset 1152): uLacBirdBannerSubsurface",
+      "slot 73 (offset 1168): uCitadelBrazierBounceAO"
+    ],
+    "diurnal_presets_synced": ["dawn_build", "noon_sun", "dusk_alert", "night_siege"],
+    "photosensitive_lfo_max_hz": 1.18,
+    "photosensitive_lfo_cap_hz": 1.28,
+    "aces_highlight_rolloff_cap": 0.93,
+    "battalion_rim_contrast_min": 5.0
+  },
+  "qa_image_metrics": {
+    "luma_dynamic_range": 0.7428,
+    "rgb_std": 0.2491,
+    "laplacian_sharpness": 2957.93,
+    "chroma_spread": 0.1199,
+    "luma_entropy_bits": 4.174,
+    "midtone_spread": 0.6084,
+    "rgb_channel_ratio": 1.225,
+    "edge_density": 0.112,
+    "bytes_per_pixel": 2.2432,
+    "min_quadrant_std": 0.1204,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0,
+    "saturation_mean": 0.3876,
+    "color_cast_ratio": 1.2249,
+    "top_border_luma": 0.1298,
+    "bot_border_luma": 0.1298,
+    "visual_inspection": "PASS"
+  },
+  "audit_scorecard": {
+    "total_passed": 46,
+    "total_gates": 46,
+    "pg28_internal_gates": "20/20 PASS (P01..P20)",
+    "pg30_v20_json_gates": "13/13 PASS (J1..J13, 100.0%)",
+    "pg30_v20_jpg_gates": "13/13 PASS (I1..I13, 100.0%)",
+    "verdict": "PASS"
+  }
+}

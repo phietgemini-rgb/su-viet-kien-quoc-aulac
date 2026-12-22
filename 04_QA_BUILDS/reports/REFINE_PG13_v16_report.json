@@ -1,0 +1,97 @@
+{
+  "task_id": "REFINE_PG13_v16",
+  "asset_id": "PG13",
+  "asset_name": "Cổng Thành & Cầu Rút Cổ Loa (L1-L3)",
+  "category": "buildings",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg13_5a2e",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG13",
+  "status": "PASS",
+  "score": 100,
+  "completed_at_utc": "2026-12-18T09:37:00Z",
+  "baseline": {
+    "version": "REFINE_PG13_v15",
+    "glb_file_id": "11l9e3udjURTDqF7fPy9sesLbBt4mowyK",
+    "report_file_id": "1NfE4rRykBhsQkbCBaO3BQ9y7q-4OUg6c",
+    "total_tris": 3462,
+    "glb_size_bytes": 860456,
+    "normal_map_max_dev": 0.001675
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_gatehouse_l1_l3_v16.glb",
+      "drive_file_id": "1t9Gq3d3TMLwEPR0KIap5Q77rviOFFr1m",
+      "drive_url": "https://drive.google.com/file/d/1t9Gq3d3TMLwEPR0KIap5Q77rviOFFr1m/view?usp=drivesdk",
+      "size_bytes": 863184,
+      "size_kb": 842.95,
+      "sha256": "5b1d733d665a7db9a10cddf3dd73e5b74e4746309f75ae73c655a7f4e2d13523"
+    },
+    "contact_sheet": {
+      "filename": "PG13_gatehouse_v16_qa.jpg",
+      "drive_file_id": "1f8FK791x26K1a8s0Yj5FCdVkA5oyUNbk",
+      "drive_url": "https://drive.google.com/file/d/1f8FK791x26K1a8s0Yj5FCdVkA5oyUNbk/view?usp=drivesdk",
+      "resolution": [1600, 1080],
+      "format": "JPEG Q95 (4:4:4)",
+      "size_bytes": 608796,
+      "sha256": "54f870b3e05558aeda7b8c1f351c44df5cdd5ff1ea8d2a815507188095d5e341"
+    }
+  },
+  "v16_upgrades": [
+    "Added +30 precision architectural triangles (3,462 -> 3,492 / 3,500 tris, 99.77% budget): Level_1 central carved stone threshold step (+10 tris -> 738), Level_2 central bronze-capped drawbridge hoist lintel beam (+10 tris -> 1,120), Level_3 monumental carved stone citadel entrance apron step (+10 tris -> 1,634) with 100% unobstructed golden Dong Son sunburst medallion.",
+    "Upgraded Tangent-Space Normal Map re-quantization from 5x5x5 to 9x9x9 unit-sphere search (729 candidates/px), tightening normal_map_max_dev from 0.001675 to 0.001647 (< 0.002) with 0.0% negative Z.",
+    "Applied optimal per-scanline lossless PNG compression across Normal, ORM, and Emissive 512x512 maps, keeping full GLB compact at 842.95 KB (well under 1.5 MB limit).",
+    "Maintained strict 35.5 deg beveled crease smooth welding (smooth_vertex_ratio=55.29%, p95_welded_dihedral_deg improved 5.21 deg -> 5.19 deg, welded_over_38_pct=0.0%), orthonormal VEC4 TANGENT (ortho_err=6e-08), COLOR_0 Vertex AO, UINT16 indices, and 3 DC / 1 unified PBR material."
+  ],
+  "geometry_and_pbr_metrics": {
+    "total_tris": 3492,
+    "budget_tris": [400, 3500],
+    "per_node_tris": {"Level_1": 738, "Level_2": 1120, "Level_3": 1634},
+    "total_verts": 6357,
+    "per_node_verts": {"Level_1": 1346, "Level_2": 2031, "Level_3": 2980},
+    "index_type": "UINT16",
+    "draw_calls": 3,
+    "materials": 1,
+    "material_name": "AuLac_Gatehouse_StylizedPBR_v16",
+    "bbox_min": [-11.6528, 0.0, -1.917],
+    "bbox_max": [11.61, 8.98, 4.125],
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "bad_normals": 0,
+    "bad_tangents": 0,
+    "smooth_vertex_ratio": 0.5529,
+    "p95_welded_dihedral_deg": 5.19,
+    "welded_over_38_pct": 0.0,
+    "welded_over_55_pct": 0.0,
+    "tangent_ortho_err_max": 6e-08,
+    "normal_map_max_dev": 0.001647,
+    "normal_map_neg_z_pct": 0.0,
+    "embedded_textures": [
+      {"name": "PG13_v16_Albedo", "size": [512, 512], "format": "JPEG", "bytes": 68052},
+      {"name": "PG13_v16_Normal_Lossless", "size": [512, 512], "format": "PNG", "bytes": 276054},
+      {"name": "PG13_v16_ORM", "size": [512, 512], "format": "PNG", "bytes": 68755},
+      {"name": "PG13_v16_Emissive", "size": [512, 512], "format": "PNG", "bytes": 17840}
+    ]
+  },
+  "qa_hard_gates": {
+    "passed": 14,
+    "total": 14,
+    "checks": [
+      {"gate": "gltf2_binary_valid", "status": "PASS"},
+      {"gate": "required_nodes_L1_L2_L3", "status": "PASS"},
+      {"gate": "tri_budget_400_3500", "status": "PASS", "value": 3492},
+      {"gate": "draw_calls_le_4", "status": "PASS", "value": 3},
+      {"gate": "glb_size_le_1536kb", "status": "PASS", "value_kb": 842.95},
+      {"gate": "pivot_min_y_zero", "status": "PASS", "value": 0.0},
+      {"gate": "zero_nan_inf", "status": "PASS", "value": 0},
+      {"gate": "uint16_indices", "status": "PASS", "value": 6357},
+      {"gate": "welded_over_38_pct_zero", "status": "PASS", "value": 0.0},
+      {"gate": "tangent_orthonormal", "status": "PASS", "value": 6e-08},
+      {"gate": "vertex_ao_color_0", "status": "PASS"},
+      {"gate": "lossless_png_normal_max_dev_lt_0_002", "status": "PASS", "value": 0.001647},
+      {"gate": "normal_neg_z_zero", "status": "PASS", "value": 0.0},
+      {"gate": "visual_qa_contact_sheet_1600x1080_unobstructed", "status": "PASS"}
+    ]
+  }
+}

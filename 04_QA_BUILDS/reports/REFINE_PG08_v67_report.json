@@ -1,0 +1,120 @@
+{
+  "schema_version": "67.0.0",
+  "task_id": "REFINE_PG08_v67",
+  "base_task_id": "PG08",
+  "asset_name": "Lò Đúc Đồng Đông Sơn Cổ Loa L1–L3 (Bronze Foundry Tiers 1–3)",
+  "wave": "Wave_v67_Mainline_3D_Building",
+  "worker_id": "pg19_51a8",
+  "schedule": "AULAC PG19",
+  "completed_at_utc": "2026-12-22T13:16:00Z",
+  "deliverables": {
+    "glb_filename": "bld_bronze_foundry_l1_l3_v67.glb",
+    "glb_bytes": 418780,
+    "glb_delta_bytes_vs_v66": 0,
+    "qa_jpg_filename": "PG08_bronze_foundry_l1_l3_v67_qa.jpg",
+    "qa_jpg_bytes": 428108
+  },
+  "geometry": {
+    "triangles": 3413,
+    "vertices": 6172,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "textures_plte8_png": 4,
+    "coordinate_system": "+Y Up, +Z Forward, 1 unit = 1m, pivot bottom-center (0.0, 0.0, 0.0)",
+    "nan_inf_count": 0
+  },
+  "tbn_optimization": {
+    "method": "C++17 OpenMP 4-Pass Dense SO(3) Tangent-Disk (65..131) + Orthogonal Circle (3,601..16,001-pt) + Joint 3x3x3 +-1 ULP Strict 4/4 Pareto",
+    "unique_groups_total": 1835,
+    "groups_optimized": 142,
+    "vertices_optimized": 241,
+    "max_angular_deviation_rad": 0.0034418,
+    "regressions": 0,
+    "baseline_v66": {
+      "normal_unit_max_err": 5.4152238249116635e-11,
+      "tangent_unit_max_err": 5.2521098581337355e-11,
+      "ortho_dot_max_err": 4.974265443991044e-11,
+      "det_unit_max_err": 4.9101611665491873e-11
+    },
+    "upgraded_v67": {
+      "normal_unit_max_err": 5.4152238249116635e-11,
+      "tangent_unit_max_err": 5.1633586295452005e-11,
+      "ortho_dot_max_err": 4.960604149673031e-11,
+      "det_unit_max_err": 4.9101611665491873e-11
+    },
+    "delta_pct_vs_v66": {
+      "normal_pct": 0.0,
+      "tangent_pct": -1.69,
+      "ortho_pct": -0.27,
+      "det_pct": 0.0
+    },
+    "per_mesh": {
+      "Mesh_Level_1": {
+        "baseline_v66": {
+          "n": 5.4152238249116635e-11,
+          "t": 4.725886348921904e-11,
+          "nt": 4.699579614353411e-11,
+          "det": 4.558309285584983e-11
+        },
+        "upgraded_v67": {
+          "n": 5.4152238249116635e-11,
+          "t": 4.725886348921904e-11,
+          "nt": 4.699579614353411e-11,
+          "det": 4.540345877046548e-11
+        }
+      },
+      "Mesh_Level_2": {
+        "baseline_v66": {
+          "n": 5.1739057482791395e-11,
+          "t": 4.91080509590347e-11,
+          "nt": 4.8877013547610204e-11,
+          "det": 4.9101611665491873e-11
+        },
+        "upgraded_v67": {
+          "n": 5.1739057482791395e-11,
+          "t": 4.91080509590347e-11,
+          "nt": 4.8877013547610204e-11,
+          "det": 4.9101611665491873e-11
+        }
+      },
+      "Mesh_Level_3": {
+        "baseline_v66": {
+          "n": 5.177624995411634e-11,
+          "t": 5.2521098581337355e-11,
+          "nt": 4.974265443991044e-11,
+          "det": 4.87700990703388e-11
+        },
+        "upgraded_v67": {
+          "n": 5.177624995411634e-11,
+          "t": 5.1633586295452005e-11,
+          "nt": 4.960604149673031e-11,
+          "det": 4.87700990703388e-11
+        }
+      }
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV67UBO",
+    "schema_version": "67.0.0",
+    "std140_bytes": 4128,
+    "vec4_slots": 258,
+    "total_uniforms": 260,
+    "new_slots": "S254-S257",
+    "rts_rim_contrast_range": "8.02x-9.52x",
+    "max_lfo_hz": 0.42,
+    "aces_peak_luma": 0.901
+  },
+  "audit_certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v85.py",
+    "audit_pack_version": "85.0.0",
+    "glb_gates": "164/164",
+    "jpg_gates": "78/78",
+    "json_gates": "78/78",
+    "triad_total": "320/320",
+    "self_tests": "316/316 PASS",
+    "all_pass": true
+  },
+  "status": "CERTIFIED_PASS",
+  "elapsed_seconds": 60.68
+}

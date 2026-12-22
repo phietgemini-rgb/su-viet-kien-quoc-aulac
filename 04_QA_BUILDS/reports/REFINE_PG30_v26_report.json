@@ -1,0 +1,66 @@
+{
+  "job_id": "REFINE_PG30_v26",
+  "task_id": "PG30",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG30",
+  "worker_id": "pg30_2b97",
+  "account": "phiet.gemini@gmail.com",
+  "version": "26.0.0",
+  "schema_version": "26.0.0",
+  "status": "PASS",
+  "score": 100.0,
+  "started_at_utc": "2026-12-19T02:13:40Z",
+  "completed_at_utc": "2026-12-19T02:16:55Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "supersedes": {
+    "job_id": "REFINE_PG30_v25",
+    "audit_pack_file_id": "1CAtkuf_E-6YzUvXVssOqqWjBglxnXEZT",
+    "report_file_id": "1wSIEojH2PV9tuUs-ir9io4YHhT1HfQUq"
+  },
+  "lock_lifecycle": {
+    "lock_file": "REFINE_PG30_v26.lock.json",
+    "lock_file_id": "1zwyXY4Qu8iybeCYVfpVBGLVMyD39Lvgt",
+    "released_file": "REFINE_PG30_v26.released.json"
+  },
+  "deliverables": {
+    "audit_pack_script": {
+      "title": "qa_buildings_env_audit_pack_v26.py",
+      "folder": "04_QA_BUILDS/reports",
+      "file_id": "1Ajz6j2c6zTtpZhocxyg1svQ2pQ8TdwBJ",
+      "view_url": "https://drive.google.com/file/d/1Ajz6j2c6zTtpZhocxyg1svQ2pQ8TdwBJ/view?usp=drivesdk",
+      "size_bytes": 140526,
+      "lines": 2934,
+      "sha256": "8ebebd19f0eb4e46e3e0f09287cf284c052e48ba7da77416b9b65b47385a5a4a",
+      "resolver_range": "v120 -> v1"
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG30_audit_v26_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "file_id": "1j1Zf3J9CGFkcj_vkd5wxiAC2FuRQ31aI",
+      "view_url": "https://drive.google.com/file/d/1j1Zf3J9CGFkcj_vkd5wxiAC2FuRQ31aI/view?usp=drivesdk",
+      "size_bytes": 813955,
+      "size_kb": 794.88,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "e37aa5d1a1bd43384f5fc3c181b291bbd43c4e2891542997038e45e8ebe4ded3",
+      "laplacian_sharpness": 8290.19,
+      "contrast_span_90": 0.6275,
+      "chroma_444": true
+    }
+  },
+  "new_v26_hard_gates": [
+    "G45_GLB_SCENE_HIERARCHY_DAG_AND_NODE_NAME_GUARD (T77_GLB_G45_CYCLIC_NODE_HIERARCHY)",
+    "G46_PBR_MATERIAL_FACTOR_BOUNDS_AND_ALPHA_CUTOFF_GUARD (T78_GLB_G46_INVALID_PBR_FACTOR)",
+    "J19_JSON_KEY_HYGIENE_AND_SIZE_CAP_GUARD (T79_JSON_J19_BLANK_KEY)",
+    "I19_JPEG_EOI_AND_NO_TRAILING_GARBAGE_GUARD (T80_JPG_I19_TRAILING_GARBAGE)"
+  ],
+  "verification_results": {
+    "triad_hard_gates_total": 84,
+    "glb_gates": "46/46 PASS (live benchmark: bld_house_l1_l3_v25.glb, 502,500 B, 3,500 tris, 1 DC)",
+    "json_gates": "19/19 PASS (live benchmark: waves_campaign_aulac_v25.json, 426,943 B, 131 keys)",
+    "jpg_gates": "19/19 PASS (self benchmark: PG30_audit_v26_qa.jpg, 1600x1200 Q95 4:4:4 EXIF=1)",
+    "self_tests": "80/80 PASS (T01..T80)",
+    "all_pass": true
+  }
+}

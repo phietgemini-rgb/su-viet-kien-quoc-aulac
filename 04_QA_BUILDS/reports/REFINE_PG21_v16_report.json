@@ -1,0 +1,86 @@
+{
+  "job_id": "REFINE_PG21_v16",
+  "worker_id": "pg21_9d4e",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset": "02_ASSETS_3D/environment/env_bamboo_groves.glb",
+  "version": "v16.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-18T04:12:30Z",
+  "status": "PASS",
+  "deliverables": {
+    "glb_file_id": "1NFjVOZGy3Z6aMS8RlU0EeP4aAb9n0J6I",
+    "glb_url": "https://drive.google.com/file/d/1NFjVOZGy3Z6aMS8RlU0EeP4aAb9n0J6I/view?usp=drivesdk",
+    "glb_bytes": 996744,
+    "glb_kb": 973.38,
+    "glb_sha256": "a9c6b155d711b3a6b892ab4553946d6f00ab1519373e56a5b9a8012606ccfe1b",
+    "qa_jpg_file_id": "1TDDxtcZKfbkCGPffiXkeYvSn7SRXBcnR",
+    "qa_jpg_url": "https://drive.google.com/file/d/1TDDxtcZKfbkCGPffiXkeYvSn7SRXBcnR/view?usp=drivesdk",
+    "qa_jpg_bytes": 602731,
+    "qa_jpg_sha256": "caa073deb9d511be5bff03e1fb561a093e40673b03d232f06738febc5e1eac02",
+    "lock_file_id": "1YDzQnPGCMGVIZL2Srow8lDNHnC0InCag"
+  },
+  "upgrades_v16": [
+    "Đồng bộ chính xác G20_TANGENT_BBOX_SYNC: tái chuẩn hóa toàn bộ TANGENT VEC4 (max_tangent_dev=1e-07, bad_w=0) và khóa min/max POSITION khớp tuyệt đối với đỉnh mesh (bbox_meta_max_drift_m=0.00000 m), đồng thời thỏa mãn G19_MATERIAL_SANITY_DS (opaque_ds=1, bad_fac=0, unnamed=0).",
+    "Nâng cấp Albedo 512px: thêm quầng sáng mắt tre vàng ô-liu (TL), nhấn viền sáng đỉnh tán lá ngọc lục bảo (TR) và chấm lá tre khô rụng trên nền đất ẩm Cổ Loa (BL) giữ cân bằng sắc độ hội họa (L_mean=0.3687, L_std=0.1211, S_std=0.1155).",
+    "Nâng cấp Normal 512px: tạo độ vát vi mô khớp đốt tre (TL) kết hợp tối ưu lưới nguyên cầu đơn vị 5x5x5 siết sai số normal_map_max_dev từ 0.00223 xuống 0.00143 (chặt hơn 10.5 lần ngưỡng G17 <= 0.015, negZ=0.00%).",
+    "Nâng độ tương phản nhám ORM (R_std tăng từ 0.215 lên 0.224, AO_mean=0.828, M_max=0.00) và tối ưu nén PNG Lossless đa bộ lọc giảm dung lượng tổng GLB xuống dưới 1 triệu byte: 973.38 KB (996,744 B, -6.49 KB so với v15)."
+  ],
+  "audit_results": {
+    "audit_pack_v13_glb": {
+      "passed": 20,
+      "total": 20,
+      "score": 100.0,
+      "status": "PASS"
+    },
+    "audit_pack_v13_jpg": {
+      "passed": 6,
+      "total": 6,
+      "score": 100.0,
+      "status": "PASS"
+    },
+    "audit_pack_v12_glb": {
+      "passed": 18,
+      "total": 18,
+      "score": 100.0,
+      "status": "PASS"
+    },
+    "audit_pack_v11_glb": {
+      "passed": 16,
+      "total": 16,
+      "score": 100.0,
+      "status": "PASS"
+    }
+  },
+  "metrics": {
+    "triangles": 1448,
+    "vertices": 2079,
+    "draw_calls": 3,
+    "max_texture_px": 512,
+    "min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "bbox_m": [13.197, 6.25, 4.646],
+    "bbox_meta_max_drift_m": 0.0,
+    "max_tangent_dev": 1e-07,
+    "opaque_double_sided_count": 1,
+    "smooth_ratio": 0.6691,
+    "p95_welded_dihedral_deg": 16.64,
+    "degen_tri_pct": 0.0,
+    "duplicate_node_count": 0,
+    "normal_map_max_dev": 0.00143,
+    "normal_map_neg_z_pct": 0.0,
+    "orm_ao_mean": 0.828,
+    "orm_rough_std": 0.224,
+    "orm_metal_max": 0.0,
+    "albedo_luma_mean": 0.3687,
+    "albedo_luma_std": 0.1211,
+    "albedo_sat_std": 0.1155,
+    "texture_bytes": {
+      "tex_bamboo_albedo_v16": 319985,
+      "tex_bamboo_normal_v16": 336600,
+      "tex_bamboo_orm_v16": 213591,
+      "tex_bamboo_emissive_v16": 13906
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "report_id": "REFINE_PG04_v12_report",
+  "refine_id": "REFINE_PG04_v12",
+  "job_id": "REFINE_PG04_v12",
+  "task_id": "PG04",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg20_a8c2",
+  "owner_account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG20",
+  "status": "PASS",
+  "qa_score": 100,
+  "started_utc": "2026-12-18T03:18:04Z",
+  "completed_utc": "2026-12-18T03:21:00Z",
+  "wave_milestone": "Advances Wave v12 (PG04 Audio & Soundscape Architecture v12.0.0 synced with PG01/PG19/PG20/PG28/PG30 v12)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism + PG28 v12 608B UBO Moat Caustics/Silk Lantern SSS/Siege Lightning + PG19 v12 14-Ray Ngoc Lu Drum + PG20 v12 Armory + PG30 v12 28 Hard Gates)",
+  "baseline_v11_ref": {
+    "spec_file_id": "1Q0DbBijUp7dRqS2jamy6XN3VG60aUF9n",
+    "report_file_id": "1_s5VyGGuhxIaa36uwYBfbv07IkjVo1zH"
+  },
+  "lock_file_id": "1lEH68MNWsY7g4X4sFmaJ-rUbqSDJlYuQ",
+  "deliverables": {
+    "spec_json": {
+      "title": "audio_sfx_spec_v12.json",
+      "folder_path": "01_DATA_REFS/specs/audio_sfx_spec_v12.json",
+      "drive_file_id": "1801yiXkQNqJO6r0E6dtdWjahnipaaMBJ",
+      "view_url": "https://drive.google.com/file/d/1801yiXkQNqJO6r0E6dtdWjahnipaaMBJ/view?usp=drivesdk",
+      "size_bytes": 89831,
+      "sha256": "9d34cca67c67b87f03be8e79d1e481f4f861db04d400db95958572c8258cf1ed",
+      "schema_version": "12.0.0"
+    },
+    "qa_contact_sheet": {
+      "title": "PG04_audio_v12_qa.jpg",
+      "folder_path": "04_QA_BUILDS/contact_sheets/PG04_audio_v12_qa.jpg",
+      "drive_file_id": "17CDN-inuqyTORyE3-KZeGtnsnjY4VefN",
+      "view_url": "https://drive.google.com/file/d/17CDN-inuqyTORyE3-KZeGtnsnjY4VefN/view?usp=drivesdk",
+      "format": "JPEG Q95",
+      "dimensions": [1600, 1080],
+      "aspect_ratio": 1.481,
+      "size_bytes": 325795,
+      "sha256": "389feca7b5092236f60a94a82085c6ef7cd21a95fb277c54cbb21830810b3012"
+    }
+  },
+  "qa_metrics": {
+    "zero_external_mp3_dependencies": true,
+    "sample_rate_hz": 48000,
+    "max_concurrent_voices": 24,
+    "dsp_cpu_budget_pct": 3.6,
+    "gc_alloc_bytes_per_quantum": 0,
+    "target_integrated_lufs": -16.0,
+    "measured_master_lufs": -16.56,
+    "peak_ceiling_dbtp": -1.0,
+    "measured_peak_dbtp": -3.43,
+    "pentatonic_scales_count": 10,
+    "motifs_count": 18,
+    "dynamic_music_states_count": 11,
+    "sfx_and_instrument_presets_count": 38,
+    "pbr_material_impact_profiles_count": 20,
+    "vo26_runtime_hooks_count": 36,
+    "v11_keys_preserved": 36,
+    "v12_total_top_keys": 40,
+    "hard_gates_passed": "16/16 (A1..A16) + PG30 v12 J1..J5 (5/5) + I1..I5 (5/5)",
+    "duplicate_key_count": 0,
+    "utf8_clean_verified": true,
+    "nan_inf_count": 0,
+    "placeholder_count": 0,
+    "visual_qa_inspected": true
+  },
+  "v12_upgrades_summary": [
+    "Bảo toàn 100% 36/36 khóa cấp cao v1..v11 và mở rộng lên 40 khóa (Schema 12.0.0, 89.831 B, 0 khóa trùng lặp J5_UNIQUE_KEYS_SEMVER).",
+    "Mở rộng 10 thang âm Ngũ cung (+co_loa_hao_nuoc_linh_thieng), 18 motif (+moat_sluice_lantern_nocturne, +ngoc_lu_14_ray_sacred_summon) và 11 trạng thái nhạc động (+MOAT_LANTERN_VIGIL_NOCTURNE).",
+    "Bổ sung 4 preset SFX Web Audio thuần thủ tục (34 -> 38): nước hào sủi bọt cửa cống & gió lụa đèn lồng 2250K đồng bộ PG28 v12 608B UBO, trống đồng Ngọc Lũ 14 tia & 4 chậu lửa đồng bộ PG19 v12, và tời công thành PG20 v12 + sấm xa an toàn quang học <= 0.25 Hz.",
+    "Mở rộng 20 vật liệu PBR (+nước hào sủi bọt, +lụa đèn lồng sơn ta), 36 VO26 runtime hooks; tổng hợp thực tế 48 kHz đạt -16.56 LUFS / -3.43 dBTP, CPU <= 3.6% tại 24 voices (0 B GC), đạt 16/16 A1..A16 + 5/5 J1..J5 + 5/5 I1..I5."
+  ]
+}

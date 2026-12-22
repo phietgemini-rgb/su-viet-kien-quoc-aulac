@@ -1,0 +1,150 @@
+{
+  "job_id": "REFINE_PG27_v56",
+  "task_id": "PG27",
+  "version": "v56.0",
+  "worker_id": "pg27_c9f5",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-19T21:16:22Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "upgrades_v56": [
+    "Added 4 Outer-Ring Bronze-Arrow Bastions at (±80.0, ±18.0)m (clearance 8.49m)",
+    "Added Twin Middle-Ring Royal Drum-Signal Pavilions at (64.0, -22.0)m and (-64.0, 22.0)m (clearance 7.21m)",
+    "Expanded Night Siege Emissive warm anchors to 306 (+6 vs v55)",
+    "Upgraded geometry to 48-Byte Interleaved Core glTF 2.0 VBO (POSITION+NORMAL+TEXCOORD_0+TANGENT 100% bit-exact, 11 bufferViews vs 17 in v55, 0 B BIN bloat, explicit mode=4)",
+    "Preserved 100% bit-exact unquantized terrain_normal & water_normal (max_normal_dev=0.003868 < 0.004)",
+    "Reduced GLB footprint to 192020 bytes (-16 B vs v55) with 48B Interleaved VBO + Top-3 Zopfli-80 lossless compression on 7/7 pure 24-bit RGB PNGs <= 512px"
+  ],
+  "verification": {
+    "triangles_total": 1490,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "interleaved_vbo_stride_bytes": 48,
+    "buffer_views_count": 11,
+    "geometry_bit_exact_vs_v55": true,
+    "bbox_min_glb_m": [
+      -120.0,
+      -0.0,
+      -120.0
+    ],
+    "bbox_max_glb_m": [
+      120.0,
+      7.517,
+      120.0
+    ],
+    "pivot_bottom_center": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "nan_inf_count": 0,
+    "max_normal_dev": 0.003868,
+    "all_7_textures_pure_24bit_lossless_png": true,
+    "night_siege_anchors_count": 306,
+    "textures": [
+      {
+        "name": "terrain_basecolor",
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "bytes": 19071,
+        "unique_colors": 4,
+        "bit_exact_vs_v55": false
+      },
+      {
+        "name": "terrain_normal",
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "bytes": 87009,
+        "unique_colors": 4883,
+        "bit_exact_vs_v55": true
+      },
+      {
+        "name": "terrain_orm",
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "bytes": 9589,
+        "unique_colors": 3,
+        "bit_exact_vs_v55": false
+      },
+      {
+        "name": "terrain_emissive",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 4612,
+        "unique_colors": 3,
+        "bit_exact_vs_v55": false
+      },
+      {
+        "name": "water_basecolor",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 932,
+        "unique_colors": 2,
+        "bit_exact_vs_v55": true
+      },
+      {
+        "name": "water_normal",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 16632,
+        "unique_colors": 82,
+        "bit_exact_vs_v55": true
+      },
+      {
+        "name": "water_orm",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 2837,
+        "unique_colors": 2,
+        "bit_exact_vs_v55": true
+      }
+    ]
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "env_coloa_heightmap.glb",
+      "size_bytes": 192020,
+      "sha256": "71d230a2412e133252fd78fa6d64c2b8cf2a513ca9d4703af6b6764af03d68df",
+      "delta_vs_v55_bytes": -16
+    },
+    "layout_json": {
+      "filename": "env_coloa_terrain_layout.json",
+      "schema_version": "56.0.0",
+      "size_bytes": 1324157,
+      "sha256": "610f1ef597d4ab2ea7e05f604f3df463be50bf6d6d02f17eac20bc3cb77da444"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG27_terrain_qa_v56.jpg",
+      "dimensions": [
+        1600,
+        1040
+      ],
+      "jpeg_quality": 95,
+      "size_bytes": 448825,
+      "sha256": "d4418ee0a3fe6d84669dff522316cf3f88ff0ad95e4d7a3f4fe58f6066439445"
+    }
+  }
+}

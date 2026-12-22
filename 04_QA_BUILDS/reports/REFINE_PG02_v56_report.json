@@ -1,0 +1,60 @@
+{
+  "schema_version": "56.0.0",
+  "task_id": "REFINE_PG02_v56",
+  "asset_id": "buildings_catalog",
+  "worker_id": "pg11_6f3d",
+  "schedule_slot": "AULAC_PG11",
+  "status": "PASS",
+  "started_at_utc": "2026-12-21T11:27:11Z",
+  "completed_at_utc": "2026-12-21T11:29:00Z",
+  "art_style": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "baseline": {
+    "version": "55.0.0",
+    "file_name": "buildings_catalog_v55.json",
+    "file_id": "1Z5F0HEQlLu53ezxPzVGqwrlQZeXrgYWT",
+    "bytes": 851428,
+    "top_level_keys": 363
+  },
+  "deliverables": {
+    "buildings_catalog_v56_json": {
+      "file_name": "buildings_catalog_v56.json",
+      "file_id": "1-ivlu2D-GJebDQ85m89E4i8fKL-VC7-D",
+      "view_url": "https://drive.google.com/file/d/1-ivlu2D-GJebDQ85m89E4i8fKL-VC7-D/view?usp=drivesdk",
+      "bytes": 861306,
+      "delta_bytes": 9878,
+      "top_level_keys": 370,
+      "preserved_v1_v55_keys": 363,
+      "added_v56_keys": 7,
+      "depth": 7,
+      "sha256": "4fc07c12a3dc1dfd991eb9b2274aa0a0ad7b1f8849d19d005917398c2db491f0"
+    },
+    "qa_contact_sheet_jpg": {
+      "file_name": "PG02_buildings_catalog_v56_qa.jpg",
+      "file_id": "1eqLyEZp9aTSmxrI9jZB2i1_3c4mKBmAO",
+      "view_url": "https://drive.google.com/file/d/1eqLyEZp9aTSmxrI9jZB2i1_3c4mKBmAO/view?usp=drivesdk",
+      "bytes": 576798,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "sha256": "e0f93fbc18ccd2232993b67bbf72721e15a05cc30e4d68c5ec6ec41abed02a67"
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV56UBO",
+    "std140_bytes": 3424,
+    "vec4_slots": 214,
+    "uniform_count": 216,
+    "slots": "S210 (0.28Hz, 7.20x) / S211 (0.42Hz, 7.98x) / S212 (0.52Hz, 8.42x) / S213 (0.60Hz, 8.86x)",
+    "buildings_synced": 10,
+    "tiers_monotonic_ehp_and_cost": "30/30 PASS"
+  },
+  "audit_certification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v64.py",
+    "official_audit_pack_file_id": "1zkOwrWmmajsGL8LIQjzN2JvascNBhVSf",
+    "official_audit_pack_sha256": "abc847b7cf315944ae0bb7ef6ce8d8c8e8a17a29baee0d0e6923674dc32b50fb",
+    "official_json_gates": "57/57 PASS",
+    "official_jpg_gates": "57/57 PASS",
+    "pg02_self_gates": "26/26 PASS",
+    "combined_applicable_gates": "140/140 PASS",
+    "create_only_enforced": true
+  }
+}

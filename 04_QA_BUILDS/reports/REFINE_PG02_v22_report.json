@@ -1,0 +1,54 @@
+{
+  "job_id": "REFINE_PG02_v22",
+  "task_id": "PG02",
+  "version": "22.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG14",
+  "worker_id": "pg14_960a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-18T20:54:20Z",
+  "policy": "CREATE_ONLY_NO_RENAME_NO_DELETE",
+  "deliverables": {
+    "spec_json": {
+      "title": "buildings_catalog_v22.json",
+      "file_id": "1Rj9YPss20hn_anvPhAD679aGt51NIhqg",
+      "view_url": "https://drive.google.com/file/d/1Rj9YPss20hn_anvPhAD679aGt51NIhqg/view?usp=drivesdk",
+      "size_bytes": 513615,
+      "sha256": "f5ef673dd2546295e6e7ba0a6f2b9eb466497fd3e20fcd3340fed85b8c2ac31b",
+      "top_level_keys_total": 132,
+      "preserved_v1_v21_keys": 125,
+      "added_v22_keys": 7,
+      "max_nesting_depth": 7
+    },
+    "qa_contact_sheet": {
+      "title": "PG02_buildings_catalog_v22_qa.jpg",
+      "file_id": "1MxBWc9D5aYn-OQOOBPPY_yn9VJoC7o5-",
+      "view_url": "https://drive.google.com/file/d/1MxBWc9D5aYn-OQOOBPPY_yn9VJoC7o5-/view?usp=drivesdk",
+      "size_bytes": 441013,
+      "sha256": "14827af33aeb7c66735069e9a097b3ed2d17f0cc678dabab1a67e3b5632d9c45",
+      "dimensions": "1600x1200",
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "center_std": 0.1312,
+      "center_edge_density": 0.0556,
+      "neon_clip_pct": 0.0,
+      "border_white_pct": 0.0
+    }
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v22.py",
+    "audit_pack_version": "22.0.0",
+    "audit_pack_file_id": "18AeSgb0l3jI9qqyOv0QFxYPlp2Lr1Fs1",
+    "json_gates": "15/15 PASS (J1..J15 including J15_ENTITY_ID_UNIQUENESS_AND_CONTROL_CHAR_GUARD)",
+    "jpg_gates": "15/15 PASS (I1..I15 including I15_NEON_GAMUT_CLIP_AND_OUTER_FRAME_GUARD)",
+    "total_score": "30/30 PASS (100.0%)",
+    "monotonic_ehp": "30/30 STRICTLY MONOTONIC PASS (10/10 buildings x 3 tiers)"
+  },
+  "cross_spec_sync": {
+    "pg02_v21_baseline_id": "1x3nCCR5LCb5HdmhcNkRfUDoWSRcQuBva",
+    "pg03_v22_waves_campaign_id": "1JsjdNnLseRQ40oS7gX525OVi5175Xfr_",
+    "pg28_v22_lighting_ubo": "AuLacLightingV22UBO (1248 B / 78 vec4 / 80 uniforms, slots 74-77)",
+    "pg30_v22_triad_gates": "68/68 (38 GLB + 15 JSON + 15 JPG)"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "job_id": "REFINE_PG07_v17",
+  "base_task_id": "PG07",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "owner_slot": "AULAC_PG07",
+  "worker_id": "pg07_8e4c",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "version": "v17.0",
+  "status": "PASSED",
+  "completed_at_utc": "2026-12-18T06:03:55Z",
+  "asset_name": "Mô hình 3D Ruộng lúa & kho thóc Cổ Loa L1–L3 (Stylized PBR Painterly Realism v17.0 — Indexed UINT16 & Unit-Normal PNG)",
+  "hierarchy": {
+    "root": "bld_rice_farm_l1_l3_Root",
+    "levels": ["Level_1", "Level_2", "Level_3"]
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_rice_farm_l1_l3_v17.glb",
+      "drive_file_id": "13ValvUj-n0cKktN7VeaE_yJFImp4_1en",
+      "view_url": "https://drive.google.com/file/d/13ValvUj-n0cKktN7VeaE_yJFImp4_1en/view?usp=drivesdk",
+      "size_bytes": 1476100,
+      "sha256": "5380e802c6e242cf554c5a890d40f14577bd0d0d39232adf7e2f1c248f7817c5"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG07_farm_v17_qa.jpg",
+      "drive_file_id": "1aCEXfLBwLzJZQomg5vuAasiV1cE31MjJ",
+      "view_url": "https://drive.google.com/file/d/1aCEXfLBwLzJZQomg5vuAasiV1cE31MjJ/view?usp=drivesdk",
+      "size_bytes": 417434,
+      "sha256": "6274e25074a710de5ea117766ccc260afe0f27abf9c90f8d8cf0cedd0832b66a",
+      "visual_qa_verified": true
+    }
+  },
+  "previous_baseline": {
+    "job_id": "REFINE_PG07_v16",
+    "glb_file_id": "17wQGHcvYdsyle3laWPtbkAtKoO1wjBr7",
+    "glb_view_url": "https://drive.google.com/file/d/17wQGHcvYdsyle3laWPtbkAtKoO1wjBr7/view?usp=drivesdk",
+    "report_file_id": "1LTXUY_tIiUIZ09O8CHFrTtrhXsPHWnMZ",
+    "size_bytes": 1460728,
+    "total_tris": 3500
+  },
+  "metrics": {
+    "total_tris": 3500,
+    "total_verts_before": 10500,
+    "total_verts_after": 6910,
+    "vertex_reduction_pct": 34.19,
+    "indexed_uint16_primitives": 12,
+    "materials": 4,
+    "embedded_textures": 13,
+    "texture_resolution": "512x512",
+    "normal_maps_lossless_png": 4,
+    "normal_max_dev_before": 0.63576,
+    "normal_max_dev_after": 0.00659,
+    "max_draw_calls_per_level": 4,
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "budget_checks": {
+      "tris_400_to_3500": true,
+      "draw_calls_lte_4_per_level": true,
+      "glb_size_lte_1_5mb": true,
+      "textures_lte_512px": true
+    },
+    "per_level": {
+      "Level_1": {
+        "tris": 644,
+        "verts_before": 1932,
+        "verts_after": 1270,
+        "draw_calls": 4,
+        "dimensions_m": [5.6, 3.176, 5.52]
+      },
+      "Level_2": {
+        "tris": 948,
+        "verts_before": 2844,
+        "verts_after": 1866,
+        "draw_calls": 4,
+        "dimensions_m": [5.6, 4.72, 5.75]
+      },
+      "Level_3": {
+        "tris": 1908,
+        "verts_before": 5724,
+        "verts_after": 3774,
+        "draw_calls": 4,
+        "dimensions_m": [5.66, 6.26, 5.9]
+      }
+    }
+  },
+  "v17_upgrades": [
+    "Hàn đỉnh chia sẻ & chỉ mục hóa toàn bộ 12/12 primitive sang Indexed UNSIGNED_SHORT (UINT16): giảm 34.19% tổng số đỉnh (từ 10,500 xuống 6,910 đỉnh) giúp tối ưu GPU vertex cache mà giữ nguyên 100% 3,500 tam giác và toàn bộ đường nét UV/pháp tuyến.",
+    "Tái chuẩn hóa đơn vị toàn bộ 4/4 bản đồ Normal Map 512px PNG không mất dữ liệu (lossless): giảm độ lệch vectơ đơn vị tối đa max_dev gấp 96.5 lần từ 0.63576 xuống 0.00659 (< 0.01) để ánh sáng PBR hoàn toàn chính xác trên engine.",
+    "Duy trì 13 bản đồ PBR 512px (4 Normal PNG lossless + Albedo/ORM/Emissive JPEG Q95), 4 draw calls/level, dung lượng 1,476,100 B (1.41 MB <= 1.50 MB), pivot min_y = 0.0 và đã kiểm định trực quan đủ 6 góc nhìn."
+  ]
+}

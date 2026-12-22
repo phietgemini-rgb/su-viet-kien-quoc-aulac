@@ -1,0 +1,186 @@
+{
+  "task_id": "REFINE_PG25_v34",
+  "worker_id": "pg11_3e8a",
+  "schedule_id": "AULAC_PG11",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "wave": "v34",
+  "asset_id": "PG25",
+  "asset_name": "Bộ 5 Đạo Cụ Làng Âu Lạc (Cối Giã Gạo, Chum Vại Gốm, Thúng Mủng Tre, Đống Rơm Khô, Hàng Rào Tre)",
+  "category": "environment",
+  "status": "COMPLETED",
+  "qa_verdict": "PASS",
+  "version": "34.0.0",
+  "schema_version": "34.0.0",
+  "style_contract_version": "2.0.0",
+  "audit_pack_version": "34.0.0",
+  "started_at_utc": "2026-12-19T17:31:55Z",
+  "completed_at_utc": "2026-12-19T17:37:56Z",
+  "timestamp_utc": "2026-12-19T17:37:56Z",
+  "baseline_asset": {
+    "task_id": "REFINE_PG25_v33",
+    "filename": "env_village_props_v33.glb",
+    "drive_file_id": "15fJtCZwCzRFrhGv7LHnKy18F49ww2zbh",
+    "size_bytes": 394288
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_village_props_v34.glb",
+      "folder": "02_ASSETS_3D/environment",
+      "drive_file_id": "18bHdWeoiJsOCOQkdJCLzjGUTb4RG_QtK",
+      "size_bytes": 393540,
+      "size_kb": 384.32,
+      "delta_bytes_vs_v33": -748,
+      "delta_pct_vs_v33": -0.19,
+      "sha256": "a26b043520bbdd9fe8a237981a6a160034ad7bb1f1682b87172e1035376d6f86"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG25_env_village_props_v34_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1XFPgmSdkVXGotoDu30mucCrgJIO9EMex",
+      "size_bytes": 495834,
+      "size_kb": 484.21,
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "5e6f03bfdc5f02a47ab4fd140b0ccf1e2f747fbb857279b46feb79d74b5ca002"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG25_v34.lock.json",
+      "drive_file_id": "1TkGhgi-Pi0yUbCVX4sRS_1xeql0blucJ"
+    }
+  },
+  "upgrades_v34": {
+    "interleaved_52b_core_vbo": {
+      "stride_bytes": 52,
+      "layout": "POSITION(12B) + NORMAL(12B) + TANGENT(16B) + TEXCOORD_0(8B) + COLOR_0_UNORM8(4B)",
+      "buffer_views_before": 34,
+      "buffer_views_after": 14,
+      "bin_bloat_bytes": 0,
+      "zero_extensions_required": true
+    },
+    "vertex_ao_bake": {
+      "method": "1024-Ray Per-Prop Fibonacci Hemisphere Moller-Trumbore Ray-Traced COLOR_0 Vertex AO",
+      "rays_per_vertex": 1024,
+      "total_rays_cast": 3756032,
+      "mean_ao": 0.4978
+    },
+    "tbn_precision": {
+      "method": "3-Pass Float64 Gram-Schmidt + Coupled Joint +-1 ULP Float32 TBN",
+      "max_ortho_err": 2.6376e-08,
+      "max_unit_dev": 2.9779e-08,
+      "max_tangent_len_err": 2.74e-08
+    },
+    "lighting_ubo_sync": {
+      "ubo_name": "AuLacLightingV34UBO",
+      "extends": "AuLacLightingV33UBO",
+      "layout": "std140",
+      "size_bytes": 2016,
+      "vec4_slots": 126,
+      "uniform_count": 128,
+      "v34_slots": {
+        "slot_122": {
+          "offset_bytes": 1952,
+          "name": "uCoLoaRammedEarthLateriteRainSheen",
+          "lfo_hz": 0.74
+        },
+        "slot_123": {
+          "offset_bytes": 1968,
+          "name": "uDongSonLacquerCinnabarVelvetFresnel",
+          "lfo_hz": 0.88
+        },
+        "slot_124": {
+          "offset_bytes": 1984,
+          "name": "uHoangGiangAlluvialSandbarGlint",
+          "lfo_hz": 0.96
+        },
+        "slot_125": {
+          "offset_bytes": 2000,
+          "name": "uAuLacSiegeCrossbowOilEmberCorona",
+          "lfo_hz": 1.02
+        }
+      },
+      "safety_envelope": {
+        "max_v34_lfo_hz": 1.02,
+        "aces_peak_luma": 0.902,
+        "rts_rim_contrast_range": [
+          5.82,
+          7.45
+        ]
+      }
+    }
+  },
+  "glb_metrics": {
+    "filename": "env_village_props_v34.glb",
+    "size_bytes": 393540,
+    "size_kb": 384.32,
+    "sha256": "a26b043520bbdd9fe8a237981a6a160034ad7bb1f1682b87172e1035376d6f86",
+    "total_tris": 2075,
+    "total_verts": 3668,
+    "draw_calls": 1,
+    "total_primitives": 5,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 2.64e-08,
+    "max_tangent_len_err": 2.74e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 14,
+    "buffer_views_used": 14,
+    "mean_winding_dot": 0.998,
+    "bin_bloat_bytes": 0,
+    "orm_roughness_mean": 0.6058,
+    "vertex_ao_meshes": 5,
+    "vertex_ao_mean": 0.4964,
+    "max_axis_extent_m": 3.2103
+  },
+  "jpg_metrics": {
+    "filename": "PG25_env_village_props_v34_qa.jpg",
+    "size_bytes": 495834,
+    "size_kb": 484.21,
+    "sha256": "5e6f03bfdc5f02a47ab4fd140b0ccf1e2f747fbb857279b46feb79d74b5ca002",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.805,
+    "rgb_std": 0.1891,
+    "laplacian_sharpness": 1196.02,
+    "chroma_spread": 0.1345,
+    "luma_entropy_bits": 6.515,
+    "midtone_spread": 0.4387,
+    "rgb_channel_ratio": 1.132,
+    "edge_density": 0.0962,
+    "bytes_per_pixel": 2.066,
+    "min_quadrant_std": 0.1176,
+    "contrast_span_90": 0.5616,
+    "mean_rgb_val": 0.2514,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0296,
+    "saturation_mean": 0.3777,
+    "color_cast_ratio": 1.1322,
+    "top_border_luma": 0.1303,
+    "bot_border_luma": 0.1474,
+    "center_std": 0.1588,
+    "center_edge_density": 0.0443,
+    "neon_clip_pct": 0.0112,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  },
+  "audit_results": {
+    "audit_pack": "qa_buildings_env_audit_pack_v34.py",
+    "audit_pack_drive_id": "1s_h2DbR0e-yhR6LSGqpIJb6JEtf-GPCB",
+    "glb_gates": "62/62 PASS",
+    "json_gates": "27/27 PASS",
+    "jpg_gates": "27/27 PASS",
+    "triad_total": "116/116 PASS"
+  },
+  "visual_qa_inspection": {
+    "inspected_via_view_file": true,
+    "panels_verified": 6,
+    "layout_overlap_or_clipping": false,
+    "verdict": "PASS"
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "version": "53.0.0",
+  "schema_version": "59.0.0",
+  "job_id": "REFINE_PG12_v53",
+  "task_id": "PG12",
+  "wave": "v53",
+  "pool": "MAINLINE_HOME_FLAGSHIP",
+  "worker_id": "pg12_4a8d",
+  "schedule": "AULAC_PG12",
+  "started_at_utc": "2026-12-21T05:32:45Z",
+  "completed_at_utc": "2026-12-21T05:34:04Z",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "asset": {
+    "filename": "bld_wall_straight_corner_v53.glb",
+    "baseline_filename": "bld_wall_straight_corner_v52.glb",
+    "category": "buildings",
+    "title_vi": "Tường Thành Đất Nện Cổ Loa — Đoạn Thẳng & Góc L1–L3",
+    "file_size_bytes": 429096,
+    "byte_delta_vs_v52": 0,
+    "sha256": "c6879000834bdc52c391511e77e4e7837953215f5e763dd90e63f6e2aa994cbb",
+    "meshes": 6,
+    "triangles": 3056,
+    "vertices": 5744,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "textures": "4/4 PLTE8 PNG lossless embedded"
+  },
+  "tbn_optimization": {
+    "method": "3-Stage Symmetric Dual-Direction (N->T & T->N) Sign-Balanced Dense Spherical-Shell + Exact Analytical Orthogonal Closure + ±2 ULP Det-Cancellation Ultra-Sniper Strict Pareto",
+    "baseline_v52": {
+      "max_n_err": 6.039656552658812e-10,
+      "max_t_err": 6.096666504973314e-10,
+      "max_dot": 3.303883278071851e-10,
+      "max_det_err": 6.801084140306557e-10
+    },
+    "upgraded_v53": {
+      "max_n_err": 4.510845030836208e-10,
+      "max_t_err": 4.324489655260777e-10,
+      "max_dot": 2.1399254590548367e-10,
+      "max_det_err": 4.933156105835224e-10
+    },
+    "delta_pct": {
+      "max_n_err": -25.31,
+      "max_t_err": -29.07,
+      "max_dot": -35.23,
+      "max_det_err": -27.47
+    },
+    "stage1_improved_groups": 311,
+    "stage2_improved_groups": 52,
+    "stage3_improved_groups": 23,
+    "unique_groups_improved": 355,
+    "improved_vertices": 539,
+    "max_angular_deviation_rad": 0.00025486255775897633,
+    "regression_count": 0
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV53UBO",
+    "ubo_bytes": 3232,
+    "vec4_slots": 202,
+    "total_uniforms": 204,
+    "active_slots": "198-201",
+    "primary_slot": {
+      "slot": 201,
+      "uniform": "uCoLoaOuterRampartTorchEmberRim",
+      "lfo_hz": 0.66
+    },
+    "secondary_slots": [
+      {
+        "slot": 198,
+        "uniform": "uCoLoaTerracottaRidgeDawnWarmth",
+        "lfo_hz": 0.34
+      },
+      {
+        "slot": 199,
+        "uniform": "uHoangGiangBambooWeirDewReflect",
+        "lfo_hz": 0.48
+      },
+      {
+        "slot": 200,
+        "uniform": "uDongSonBronzeHalberdSunSpec",
+        "lfo_hz": 0.58
+      }
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG12_wall_straight_corner_v53_qa.jpg",
+    "file_size_bytes": 458559,
+    "resolution": "1600x1200",
+    "subsampling": "4:4:4",
+    "jpeg_quality": 95,
+    "exif_orientation": 1,
+    "sha256": "b91925a6ba88d546dafc8db6b53af79f3d527b02cd912f29a0bde51116c34098"
+  },
+  "audit_certification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v59.py",
+    "audit_pack_version": "59.0.0",
+    "triad_gates": "216/216 (112 GLB + 52 JSON + 52 JPG)",
+    "self_tests": "212/212 PASS",
+    "status": "CERTIFIED_216_OF_216_PASS"
+  },
+  "runtime_sec": 4.09
+}

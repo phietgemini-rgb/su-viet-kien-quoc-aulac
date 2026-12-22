@@ -1,0 +1,152 @@
+{
+  "task_id": "REFINE_PG25_v20",
+  "base_task_id": "PG25",
+  "asset_name": "env_village_props_v20.glb",
+  "asset_category": "environment",
+  "version": "20.0.0",
+  "previous_version": "19.0.0",
+  "wave": 20,
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg11_7c2f",
+  "schedule_id": "AULAC_PG11",
+  "status": "QA_PASS",
+  "started_at_utc": "2026-12-18T16:22:30Z",
+  "completed_at_utc": "2026-12-18T16:26:00Z",
+  "baseline": {
+    "glb_file_name": "env_village_props_v19.glb",
+    "glb_drive_id": "1k2hTJOz9j_JaAWlf28VFGMJ9bCPlWFGk",
+    "glb_url": "https://drive.google.com/file/d/1k2hTJOz9j_JaAWlf28VFGMJ9bCPlWFGk/view?usp=drivesdk",
+    "glb_size_bytes": 853084,
+    "glb_sha256": "90ae7be630858d55520f63200d3cf7e1632017790496110de493117a33129f35",
+    "report_drive_id": "1joU680rZFZUadhKj07rgmG2JbVdSgPzA",
+    "report_url": "https://drive.google.com/file/d/1joU680rZFZUadhKj07rgmG2JbVdSgPzA/view?usp=drivesdk",
+    "triangles": 1619,
+    "vertices": 2756
+  },
+  "deliverables": {
+    "glb": {
+      "file_name": "env_village_props_v20.glb",
+      "drive_id": "1cqns67acXljhL5tt5IPbjGTArlnhgMfZ",
+      "url": "https://drive.google.com/file/d/1cqns67acXljhL5tt5IPbjGTArlnhgMfZ/view?usp=drivesdk",
+      "folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "size_bytes": 878104,
+      "size_kb": 857.52,
+      "sha256": "5a8506d66bb6d6ed11949b68e729efc160a9d97b063c33860e66d6327bcb8c54"
+    },
+    "contact_sheet": {
+      "file_name": "PG25_props_qa_v20.jpg",
+      "drive_id": "1RRcHGoFaKwwobov67o3eyvJ6f2gBrXLJ",
+      "url": "https://drive.google.com/file/d/1RRcHGoFaKwwobov67o3eyvJ6f2gBrXLJ/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 554354,
+      "size_kb": 541.36,
+      "resolution": "1600x1200",
+      "sha256": "bb7418c1e7a3bc59b49530807ad6bd050f489dacaf8438faebeb51fe6561c915"
+    },
+    "lock": {
+      "file_name": "REFINE_PG25_v20.lock.json",
+      "drive_id": "1K9YVJbHT_mrexVZu5UdNtz8amKcpHn2m",
+      "url": "https://drive.google.com/file/d/1K9YVJbHT_mrexVZu5UdNtz8amKcpHn2m/view?usp=drivesdk"
+    }
+  },
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v20.py",
+    "version": "20.0.0",
+    "drive_id": "10CpTsjGia4y6IDssBV-SOT23h61QYw5c",
+    "url": "https://drive.google.com/file/d/10CpTsjGia4y6IDssBV-SOT23h61QYw5c/view?usp=drivesdk",
+    "sha256": "12f2973ad36506cfe1d300887559bb6b5a64cb720d52c1751e04a4de074b043f",
+    "triad_hard_gates": "60/60",
+    "glb_gates_passed": 34,
+    "glb_gates_total": 34,
+    "jpg_gates_passed": 13,
+    "jpg_gates_total": 13,
+    "json_gates_passed": 13,
+    "json_gates_total": 13
+  },
+  "upgrades_v20": [
+    "Added +216 hero micro-detail triangles across all 5 Au Lac village props (1,619 -> 1,835 / 3,500 tris): Prop_Torch_Stand (+48 base struts), Prop_Stone_Well (+48 plinths), Prop_Haystack (+36 bamboo stakes), Prop_Wooden_Cart (+48 stanchions), Prop_Water_Jar (+36 cradle beams).",
+    "Preserved single-draw-call atlas architecture (1/4 draw calls) with 4x512 lossless PNG PBR textures (Albedo, Normal, ORM, Emissive) and 0 B binary bloat.",
+    "Re-encoded normalized UINT8 VEC4 COLOR_0 Vertex AO across all 5 meshes (mean 0.6886) for G33 compliance.",
+    "Renormalized tangent-space normal map reducing normal_map_max_dev by -37.7% (0.006209 -> 0.003868) with 0.0% negative-Z texels.",
+    "Verified visual framing across 6-panel 1600x1200 Q95 contact sheet (13/13 JPG gates including I13 color cast and border frame integrity).",
+    "Closes 11/11 3D Priority Pool (PG16..PG26) in Wave v20."
+  ],
+  "geometry_metrics": {
+    "triangles": 1835,
+    "triangle_budget": 3500,
+    "vertices": 3188,
+    "index_type": "UINT16",
+    "draw_calls": 1,
+    "draw_call_budget": 4,
+    "primitives": 5,
+    "meshes": [
+      {
+        "name": "Prop_Torch_Stand",
+        "triangles": 305
+      },
+      {
+        "name": "Prop_Stone_Well",
+        "triangles": 412
+      },
+      {
+        "name": "Prop_Haystack",
+        "triangles": 284
+      },
+      {
+        "name": "Prop_Wooden_Cart",
+        "triangles": 404
+      },
+      {
+        "name": "Prop_Water_Jar",
+        "triangles": 430
+      }
+    ],
+    "min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "bbox_meta_max_drift_m": 0.0,
+    "max_ortho_err": 6.48e-08,
+    "max_tangent_len_err": 3.94e-08,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "mean_winding_dot": 0.9978,
+    "buffer_views_total": 34,
+    "buffer_views_used": 34,
+    "bin_bloat_bytes": 0,
+    "vertex_ao_meshes": 5,
+    "vertex_ao_format": "UNSIGNED_BYTE_VEC4_NORMALIZED",
+    "vertex_ao_mean": 0.6886
+  },
+  "pbr_metrics": {
+    "texture_format": "PNG_LOSSLESS_512x512",
+    "albedo_bytes": 231613,
+    "normal_bytes": 293140,
+    "orm_bytes": 128260,
+    "emissive_bytes": 39792,
+    "normal_map_max_dev": 0.003868,
+    "normal_neg_z_pct": 0.0,
+    "orm_roughness_mean": 0.6069
+  },
+  "jpg_metrics": {
+    "resolution": "1600x1200",
+    "aspect_ratio": 1.3333,
+    "size_bytes": 554354,
+    "bytes_per_pixel": 2.3098,
+    "luma_dynamic_range": 0.8269,
+    "rgb_std": 0.205,
+    "laplacian_sharpness": 1517.34,
+    "chroma_spread": 0.1263,
+    "luma_entropy_bits": 5.742,
+    "midtone_spread": 0.4484,
+    "rgb_channel_ratio": 1.123,
+    "edge_density": 0.1091,
+    "min_quadrant_std": 0.143,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0232,
+    "saturation_mean": 0.3298,
+    "color_cast_ratio": 1.1233,
+    "top_border_luma": 0.1456,
+    "bot_border_luma": 0.1391
+  }
+}

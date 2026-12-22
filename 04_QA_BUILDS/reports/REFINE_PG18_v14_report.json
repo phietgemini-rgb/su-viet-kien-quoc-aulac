@@ -1,0 +1,98 @@
+{
+  "task_id": "REFINE_PG18_v14",
+  "asset_code": "PG18",
+  "asset_name": "Cầu gỗ & cầu đá nối 3 vòng thành Cổ Loa L1–L3 (14m x 6m)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC PG18",
+  "worker_id": "pg18_d9a2",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_BUILDING",
+  "category": "buildings",
+  "version": "v14",
+  "baseline_version": "v13",
+  "baseline_report_id": "1tjEjR3W9feLYRS3Ir57eeFQNvGSNhOsP",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "status": "PASS",
+  "qa_score": 100,
+  "completed_at_utc": "2026-12-18T05:20:05Z",
+  "deliverables": {
+    "glb_filename": "bld_bridge_wooden_stone_v14.glb",
+    "glb_drive_id": "1j_kc7ja0hG-pe4SMiAYEr3Od5fy69QNp",
+    "glb_drive_url": "https://drive.google.com/file/d/1j_kc7ja0hG-pe4SMiAYEr3Od5fy69QNp/view?usp=drivesdk",
+    "glb_size_bytes": 524680,
+    "glb_sha256": "0ce055f3fe2f47b8d247d6c3f9942a95c2bd7fd7b547e118afca9f79c2733706",
+    "qa_image_filename": "PG18_bridge_v14_qa.jpg",
+    "qa_image_drive_id": "1g7RFUKPOb0vHnGIILnkgaSL9JfeAdYVs",
+    "qa_image_drive_url": "https://drive.google.com/file/d/1g7RFUKPOb0vHnGIILnkgaSL9JfeAdYVs/view?usp=drivesdk",
+    "qa_image_size_bytes": 641292,
+    "qa_image_resolution": "1600x1060",
+    "qa_image_format": "JPEG Q95 (6-panel contact sheet)",
+    "qa_image_sha256": "ecb75d658e3076ae080ed36543b1a1ca3eacfa69b3aa9d25797ddd52bea057b7",
+    "lock_drive_id": "1CklUvaoz-577c_umrQcio-3uu_5S4oiH"
+  },
+  "geometry_and_pbr_metrics": {
+    "hierarchy": [
+      "CoLoa_Bridge_Root/Level_1/Bridge_Timber_L1",
+      "CoLoa_Bridge_Root/Level_2/Bridge_StoneArch_L2",
+      "CoLoa_Bridge_Root/Level_3/Bridge_RoyalPavilion_L3"
+    ],
+    "total_tris": 3484,
+    "poly_budget_max": 3500,
+    "tris_by_level": {
+      "Level_1": 696,
+      "Level_2": 992,
+      "Level_3": 1796
+    },
+    "total_verts": 6742,
+    "verts_by_level": {
+      "Level_1": 1346,
+      "Level_2": 1890,
+      "Level_3": 3506
+    },
+    "index_type": "UINT16",
+    "draw_calls_per_level": 1,
+    "total_draw_calls": 3,
+    "material_count": 1,
+    "material_name": "mat_coloa_bridge_pbr_v14",
+    "smooth_vertex_ratio": 0.6767,
+    "crease_angle_deg": 38,
+    "tangent_space": "MikkTSpace VEC4 explicit orthonormal",
+    "max_ortho_err": 3.986e-08,
+    "texture_atlas": {
+      "resolution": "512x512",
+      "tiles": 8,
+      "format": "Pure Lossless PNG (0 JPEG)",
+      "albedo_bytes": 27798,
+      "normal_bytes": 121770,
+      "orm_bytes": 20737,
+      "emissive_bytes": 5573,
+      "normal_map_max_dev": 0.00597,
+      "normal_map_mean_z": 0.9831,
+      "orm_ao_mean": 216.6,
+      "orm_rough_mean": 151.8
+    },
+    "bounds_meters": {
+      "Level_1": {"min": [-3.1, 0.0, -7.05], "max": [3.1, 3.05, 7.05]},
+      "Level_2": {"min": [-3.75, 0.0, -7.0], "max": [3.75, 4.59, 7.0]},
+      "Level_3": {"min": [-4.1, 0.0, -7.1], "max": [4.1, 7.76, 7.1]},
+      "min_y_all_levels": 0.0
+    },
+    "hard_gates": {
+      "up_axis": "+Y",
+      "forward_axis": "+Z",
+      "scale_unit": "1m",
+      "pivot": [0.0, 0.0, 0.0],
+      "nan_inf_oob_count": 0
+    }
+  },
+  "delta_vs_v13": {
+    "glb_size_delta_bytes": -11084,
+    "glb_size_delta_pct": -2.07,
+    "total_tris_delta": 134,
+    "upgrades": [
+      "Nâng cấp Đình Cầu L3 lên kiến trúc mái chồng diêm 2 tầng cong hình thuyền (cao 7.76m), bổ sung 4 bệ Trống Đồng Đông Sơn chầu hai đầu đình cầu và tối ưu mật độ chi tiết lên 3,484/3,500 tris.",
+      "Bổ sung mũ trụ vát chống lũ (chamfered cutwater pier caps) và khóa vòm đồng trên cả 3 nhịp vòm đá ở L2–L3, cùng thanh gờ chắn bánh gỗ lim trên mặt cầu L1.",
+      "Nén tối ưu Pure Lossless PNG 512x512 8-tile PBR Atlas (Albedo 27.8 KB, Normal 121.8 KB, ORM 20.7 KB, Emissive 5.6 KB) đưa dung lượng GLB xuống còn 512.4 KB (-2.1% nhẹ hơn v13 dù tăng thêm kiến trúc mái 2 tầng & trống đồng)."
+    ]
+  }
+}

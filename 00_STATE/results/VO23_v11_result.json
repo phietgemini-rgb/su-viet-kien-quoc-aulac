@@ -1,0 +1,61 @@
+{
+  "task_id": "VO23",
+  "refine_task_id": "REFINE_VO23_v11",
+  "phase": "phase_11_post_launch_v11",
+  "schema_version": "11.0.0",
+  "release_candidate": "rc-steam-1.1-v11",
+  "release_tier": "post-launch-v11",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo09loop_vo23_v11_7f4a",
+  "completed_at_utc": "2026-12-18T02:06:50Z",
+  "proposed_status": "ready_for_qa",
+  "lock_file_id": "1yfk3McQeU5rYJ5aR5coo-JvHrymnwsI6",
+  "previous_result_id": "1K7Trv_5OUI3YOMcEc6oT_IOstaWpSlBe",
+  "deliverables": {
+    "primary_asset": {
+      "title": "ui_icons_buildings_svg.json",
+      "drive_path": "03_SOURCE_CODE/ui/ui_icons_buildings_svg.json",
+      "file_id": "1fb-aFBBkzSSJMnRq9YQtRxs75J-7HLlJ",
+      "view_url": "https://drive.google.com/file/d/1fb-aFBBkzSSJMnRq9YQtRxs75J-7HLlJ/view?usp=drivesdk",
+      "bytes": 480259,
+      "size_kb": 469.0,
+      "sha256": "432412f22f254993cd48c84dd4b0167e66396c4617a213ff3366b8040ebc260b",
+      "icon_count": 16,
+      "svg_gradient_shaders": 176
+    },
+    "qa_contact_sheet": {
+      "title": "VO23_icons_buildings_qa_v11.jpg",
+      "drive_path": "04_QA_BUILDS/contact_sheets/VO23_icons_buildings_qa_v11.jpg",
+      "file_id": "1FB9b0e_RJ30nxreFxmn1uel0qa_uJW0S",
+      "view_url": "https://drive.google.com/file/d/1FB9b0e_RJ30nxreFxmn1uel0qa_uJW0S/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "bytes": 396920,
+      "size_kb": 387.62,
+      "sha256": "ddc9c81f93ad6a263a725b845808f76b1bb07fed979d348afef50ce4af66b7fa"
+    },
+    "qa_report": {
+      "title": "REFINE_VO23_v11_report.json",
+      "drive_path": "04_QA_BUILDS/reports/REFINE_VO23_v11_report.json",
+      "file_id": "1qWy-KLa8JFmpywhggoRDlPjW00Vw8aa4",
+      "view_url": "https://drive.google.com/file/d/1qWy-KLa8JFmpywhggoRDlPjW00Vw8aa4/view?usp=drivesdk",
+      "bytes": 1167
+    }
+  },
+  "v11_post_launch_upgrades": [
+    "Nâng cấp toàn bộ 16/16 thẻ gốc <svg> với data-version=\"11.0.0\", data-release-tier=\"rc-steam-1.1-v11\" và tọa độ atlas 4x4 data-atlas-cell=\"r0c0..r3c3\"; kiểm định XML well-formed 16/16, tính lại 16/16 svg_data_uri chuẩn RFC (# -> %23) và svg_sha256.",
+    "Bổ sung khối v11_post_launch_signoff trên từng icon và v11_post_launch_hud_manifest ở cấp gốc: Photo Mode Hide (hud_root_fade_0ms), Replay Scrub deterministic (0.25x..8.0x), Ultrawide 21:9 HDR safe margin 320px / 240 nits paper-white / bloom clamp 1.15, Steam Deck OLED 90Hz/120Hz (1 draw call, <= 0.35ms, DPI 1.0x..2.0x), 5 chế độ LUT mù màu/OLED và tương thích ngược v5..v10.",
+    "Xuất ảnh QA contact sheet VO23_icons_buildings_qa_v11.jpg 1600x1080 JPEG Q95 hiển thị đầy đủ 16/16 icon công trình & bẫy Cổ Loa ở 5 cỡ/trạng thái (76px, 48px, 32px, 24px, Off) và đã kiểm tra trực quan đạt chuẩn."
+  ],
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v11.0.0",
+    "auditor_file_id": "1iLtiFz1Hh3_A-Xv55saF3gLQw91Bb7xZ",
+    "flags": "--tasks VO23 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --require-all --no-write",
+    "exit_code": 0,
+    "pass": 1,
+    "warn": 0,
+    "fail": 0,
+    "missing": 0,
+    "visual_qa_verified": true
+  }
+}

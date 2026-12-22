@@ -1,0 +1,86 @@
+{
+  "job_id": "REFINE_PG30_v15",
+  "task_id": "PG30",
+  "wave": "Phase2_v15",
+  "version": "15.0.0",
+  "supersedes_version": "14.0.0",
+  "supersedes_report_id": "1Ho6ofaxa5DBgxzPw1e3fn3b8bzSeicUT",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "worker_id": "pg30_9c2e",
+  "account": "phiet.gemini@gmail.com",
+  "lock_file_id": "1v4TSHJaN49ISlb7yALAMeDE7F9-MHBX6",
+  "started_at_utc": "2026-12-18T07:12:58Z",
+  "completed_at_utc": "2026-12-18T07:16:15Z",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "audit_script": {
+      "filename": "qa_buildings_env_audit_pack_v15.py",
+      "drive_file_id": "1HRWSeo1azQ2E-KAx4Vw_k1d-54F6zZYg",
+      "view_url": "https://drive.google.com/file/d/1HRWSeo1azQ2E-KAx4Vw_k1d-54F6zZYg/view?usp=drivesdk",
+      "folder_id": "1v_AIDtexnY-Vej-ryKzjgV15-RIr5oZP",
+      "bytes": 53631,
+      "lines": 1215,
+      "sha256": "b768a3b4c84ad8345c087a3abe42a428c4252b839d904df64f67374db29a7955"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v15_qa.jpg",
+      "drive_file_id": "16XCu1NiRtPFgAwljAOYOBfLxRttd-5H1",
+      "view_url": "https://drive.google.com/file/d/16XCu1NiRtPFgAwljAOYOBfLxRttd-5H1/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "format": "JPEG Q95",
+      "bytes": 491010,
+      "sha256": "d5c94ffd759751982e99b7fa77ddc557b4d17025101f22533343495ca18a382c",
+      "visually_inspected": true
+    }
+  },
+  "v15_upgrades": [
+    "Expanded Triad Hard-Gate Audit Pack from 36 to 40 Hard Gates (24 GLB G1..G24 + 8 JSON J1..J8 + 8 JPG I1..I8)",
+    "G23_SCENE_NODE_TRANSFORM_GUARD: enforces scene root nodes, positive-determinant scale/matrix (det > 0), unit quaternions (||q|| within 1.0 +/- 1e-3), and 0 NaN/Inf in node transforms",
+    "G24_TEXTURE_SAMPLER_PBR_FACTOR_GUARD: enforces valid image MIME (image/png or image/jpeg), valid glTF sampler wrap modes, and PBR metallic/roughness/baseColor/emissive factors strictly in [0.0, 1.0]",
+    "J8_UBO_ALIGNMENT_AND_KEY_HYGIENE_GUARD: enforces zero empty string keys and strict 16-byte std140 UBO alignment (ubo_bytes % 16 == 0 and vec4_slots * 16 == ubo_bytes)",
+    "I8_CLIPPING_AND_CHROMA_BALANCE_GUARD: enforces highlight/shadow clipping ceilings (white <= 35%, black <= 65%) and non-monochrome chroma spread >= 0.015",
+    "Multi-version resolver extended from v30 -> v1 to v36 -> v1 with temp-artifact guard (.tmp/.bak/.lock/.wip/.part)",
+    "Deterministic self-test suite expanded from 32/32 to 36/36 PASS/FAIL mutation fixtures (36/36 PASS)"
+  ],
+  "live_triad_benchmark": {
+    "self_tests": "36/36 PASS",
+    "live_glb": {
+      "filename": "bld_house_l1_l3_v14.glb",
+      "drive_file_id": "1NjCVxZ1rgMX8gyDi0KLnabJ9SgKYdgbU",
+      "gates_passed": "24/24",
+      "score": 100.0,
+      "triangles": 3390,
+      "draw_calls": 1,
+      "normal_map_max_dev": 0.001429,
+      "bbox_meta_max_drift_m": 0.0,
+      "max_ortho_err": 3.95e-08,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0,
+      "buffer_views_used": "22/22"
+    },
+    "live_json": {
+      "filename": "env_sky_lighting_presets.json (v14)",
+      "drive_file_id": "1whKuDOsaaBxR3ljVVA3kilpB9_0FRmyq",
+      "gates_passed": "8/8",
+      "score": 100.0,
+      "bytes": 134410,
+      "depth": 6,
+      "top_level_keys": 75
+    },
+    "self_jpg": {
+      "filename": "PG30_audit_v15_qa.jpg",
+      "gates_passed": "8/8",
+      "score": 100.0,
+      "dimensions": "1600x1200",
+      "bytes": 491010,
+      "luma_dynamic_range": 0.8006,
+      "laplacian_sharpness": 4603.9,
+      "chroma_spread": 0.1043
+    }
+  }
+}

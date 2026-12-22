@@ -1,0 +1,109 @@
+{
+  "schema_version": "17.0.0",
+  "version": "17.0.0",
+  "job_id": "REFINE_PG14_v17",
+  "task_id": "PG14",
+  "wave": "Phase2_v17",
+  "supersedes_version": "16.0.0",
+  "supersedes_asset_id": "1UrwGeZW3n9ImRB6AiddK-43gNOFYff6R",
+  "supersedes_report_id": "1doHIS-OJI4XrmQ0K8Yk-QhtGvIW3SJIZ",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_name": "Thap No Than Co Loa (Crossbow Tower L1-L3 + Turret)",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v17.py",
+    "drive_file_id": "1anuZVEb7d61Aklby7SxUwVLs0gHcmRd1",
+    "version": "17.0.0",
+    "triad_hard_gates": 48
+  },
+  "worker_id": "pg19_8a4e",
+  "schedule": "AULAC_PG19",
+  "account": "phiet.gemini@gmail.com",
+  "lock_file_id": "1SxaJzsXCsnyMaz7m66crOpM0gDUUL-xt",
+  "started_at_utc": "2026-12-18T12:00:24Z",
+  "completed_at_utc": "2026-12-18T12:04:30Z",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v17.glb",
+      "drive_file_id": "1F79EQg28uccU4sqyFe_y-P5ozlW8Os5u",
+      "view_url": "https://drive.google.com/file/d/1F79EQg28uccU4sqyFe_y-P5ozlW8Os5u/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 754984,
+      "size_kb": 737.29,
+      "sha256": "ca8043cc757ba368c013faa86291c7402a6ef749b002941d127edbb716982fa6"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG14_tower_qa_v17.jpg",
+      "drive_file_id": "1cj7jQIoYjX5illyAejWbTph919d49A2o",
+      "view_url": "https://drive.google.com/file/d/1cj7jQIoYjX5illyAejWbTph919d49A2o/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1080",
+      "aspect_ratio": 1.481,
+      "format": "JPEG Q95 RGB",
+      "size_bytes": 673365,
+      "size_kb": 657.58,
+      "sha256": "bbffefba9f87f02470d2e138f7d80279ff872de2e43a77c66cacae96483c11c7",
+      "luma_dynamic_range": 0.8249,
+      "rgb_std": 0.2798,
+      "laplacian_sharpness": 2456.47,
+      "chroma_spread": 0.1083,
+      "luma_entropy_bits": 7.168,
+      "midtone_spread": 0.6911,
+      "rgb_channel_ratio": 1.106,
+      "edge_density": 0.1694,
+      "visually_inspected": true
+    }
+  },
+  "v17_vs_v16_upgrades": [
+    "Bo sung lan dau tien kenh Vertex AO khong gian 3D (COLOR_0 VEC4 UINT8 normalized) cho ca 4/4 luoi (Level_1, Level_2, Level_3, turret; vertex_ao_mean=0.6667) mo phong do bong chan thap, gam mai va anh lua hoa dai Co Loa — dat chuan cong moi G27 PG30 v17.",
+    "Nang cap hinh hoc kien truc tu 1.824 len 2.184/3.500 tam giac (+360 tris): bo sung 4 tang da chan cot L1, 4 tru chong da + 4 cua sap chau mai L2, 4 tru da talus + 4 dinh dong Dong Son goc lan can L3 va 2 ong ten dong + 2 ma go lim chan giat cho be Lien Chau Than No turret.",
+    "Toi uu luoi phap tuyen 11x11x11 Neighborhood Lattice: ha do lech don vi cuc dai G18 tu 0,003868 xuong 0,000630 (-83,7%, chat hon 6,14x; do lech trung binh 0,000048) voi 0,0% Z am, dong thoi rut gon anh Normal PNG tu 208.012 B xuong 167.263 B (-19,6%).",
+    "Khai bao tuong minh texCoord=0 cho toan bo kenh vat lieu PBR (dat cong moi G28), tai truc giao hoa MikkTSpace VEC4 float64 (max_ortho_err=6,38e-08), giu nguyen he phan cap Level_3 -> turret [0.0, 5.74, 0.0], 1 draw call, mean_winding_dot=0,9997, 0 B phinh nhi phan, dat tron 28/28 GLB + 10/10 JPG PG30 v17."
+  ],
+  "technical_qa": {
+    "v17_glb_audit_pg30_v17": "28/28 PASS (100.0%)",
+    "v17_jpg_audit_pg30_v17": "10/10 PASS (100.0%)",
+    "total_triangles": 2184,
+    "tri_budget": [500, 3500],
+    "total_vertices": 4790,
+    "index_type": "UINT16",
+    "draw_calls": 1,
+    "total_primitives": 4,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 6.38e-08,
+    "max_tangent_len_err": 4.08e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev_v16": 0.003868,
+    "normal_map_max_dev_v17": 0.000630,
+    "normal_map_mean_dev_v17": 0.000048,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "mean_winding_dot": 0.9997,
+    "orm_roughness_mean": 0.6413,
+    "vertex_ao_meshes": 4,
+    "vertex_ao_mean": 0.6667,
+    "bin_bloat_bytes": 0,
+    "buffer_views_used": "28/28",
+    "pbr_maps": [
+      "PG14_v17_albedo_Lossless (239,072 B)",
+      "PG14_v17_normal_11x11x11_Lossless (167,263 B)",
+      "PG14_v17_orm_Lossless (55,813 B)",
+      "PG14_v17_emissive_Lossless (24,817 B)"
+    ],
+    "turret_hierarchy": {
+      "parent": "Level_3",
+      "translation": [0.0, 5.74, 0.0]
+    },
+    "nodes": {
+      "Level_1": {"triangles": 494, "vertices": 1061},
+      "Level_2": {"triangles": 390, "vertices": 873},
+      "Level_3": {"triangles": 674, "vertices": 1493},
+      "turret": {"triangles": 626, "vertices": 1363}
+    }
+  }
+}

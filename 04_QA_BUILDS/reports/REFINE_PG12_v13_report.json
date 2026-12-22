@@ -1,0 +1,70 @@
+{
+  "job_id": "REFINE_PG12_v13",
+  "task_id": "PG12",
+  "wave": "v13",
+  "lane": "ASSET_BUILDING",
+  "title": "Mô hình 3D Module tường đất Cổ Loa & lũy tre",
+  "worker_id": "pg12_8e5a",
+  "schedule": "AULAC_PG12",
+  "status": "PASSED",
+  "completed_at": "2026-12-18T04:28:35Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_wall_straight_corner.glb",
+      "drive_file_id": "1FlygWbykRARcpsoZ9J-EQgboe1k_g26W",
+      "drive_url": "https://drive.google.com/file/d/1FlygWbykRARcpsoZ9J-EQgboe1k_g26W/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 301804,
+      "size_kb": 294.73
+    },
+    "qa_contact_sheet": {
+      "filename": "PG12_wall_qa_v13.jpg",
+      "drive_file_id": "1jYDAIUpe77AIPgyX5BlRU6nhNbWTzxTl",
+      "drive_url": "https://drive.google.com/file/d/1jYDAIUpe77AIPgyX5BlRU6nhNbWTzxTl/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1560x1020",
+      "size_bytes": 387509,
+      "size_kb": 378.43,
+      "displayed_inline": true
+    }
+  },
+  "metrics": {
+    "total_triangles": 1972,
+    "triangle_budget": "400-3500",
+    "total_vertices": 3951,
+    "draw_calls": 3,
+    "draw_call_budget": "<= 4",
+    "materials": [
+      "Mat_CoLoa_RammedEarth_Stone",
+      "Mat_Ironwood_Bamboo_Roof",
+      "Mat_DongSon_Bronze_Emissive"
+    ],
+    "pbr_atlas": "512x512 4-map (Albedo, Normal lossless PNG, ORM, Emissive)",
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "nodes": {
+      "Straight_L1": { "triangles": 199, "vertices": 411, "min_y": 0.0, "dimensions_m": [4.0, 2.27, 2.5] },
+      "Straight_L2": { "triangles": 281, "vertices": 571, "min_y": 0.0, "dimensions_m": [4.0, 3.03, 2.9] },
+      "Straight_L3": { "triangles": 468, "vertices": 953, "min_y": 0.0, "dimensions_m": [4.0, 4.92, 3.33] },
+      "Corner_L1": { "triangles": 193, "vertices": 391, "min_y": 0.0, "dimensions_m": [3.47, 2.28, 3.47] },
+      "Corner_L2": { "triangles": 261, "vertices": 523, "min_y": 0.0, "dimensions_m": [3.75, 2.8, 3.75] },
+      "Corner_L3": { "triangles": 570, "vertices": 1102, "min_y": 0.0, "dimensions_m": [4.17, 6.72, 4.17] }
+    }
+  },
+  "qa_gates": {
+    "triangle_budget_pass": true,
+    "draw_calls_pass": true,
+    "file_size_pass": true,
+    "pivot_grounded_pass": true,
+    "watertight_smooth_normals_pass": true,
+    "pbr_4map_embedded_pass": true,
+    "visual_inspection_6panel_pass": true
+  },
+  "highlights": [
+    "Đủ 6 node biến thể tường thẳng và tường góc 3 cấp (Straight_L1..L3, Corner_L1..L3) chuẩn neo đáy min_y = 0.0m.",
+    "Tường đất nện phân tầng vát taluy kết hợp móng đá rêu Cổ Loa, cột gỗ lim gia cố, sàn gỗ đi tuần, chông tre bịt đồng, cờ đỏ Đông Sơn, chảo lửa Emissive và chòi góc mái ngói cong hình thuyền trên Corner_L3.",
+    "Ảnh kiểm định đa góc 6 khung hình 1560x1020 rõ nét không cắt góc, kèm lưới Wireframe và 4 bản đồ PBR (ALB/NRM/ORM/EMI)."
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "refinement_id": "REFINE_PG17_v25",
+  "task_id": "PG17",
+  "wave": "v25",
+  "milestone": "Milestone v25.0",
+  "worker_id": "pg17_8e1f",
+  "owner": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-18T16:59:45Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb_file": {
+      "name": "bld_trap_stakes_caltrops.glb",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "file_id": "1Jb_q_EfVcClK-XBKDYjEJzCWguSGO75A",
+      "view_url": "https://drive.google.com/file/d/1Jb_q_EfVcClK-XBKDYjEJzCWguSGO75A/view?usp=drivesdk",
+      "size_bytes": 969432,
+      "size_kb": 946.71,
+      "sha256": "3c4552a8a94533eb868f53905237c52663e9fe5a11f6320753223c8d00c67a6d"
+    },
+    "qa_contact_sheet": {
+      "name": "PG17_traps_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "file_id": "1_598EaU9oLIZ6aAhT89XQT7eDQOWM-U4",
+      "view_url": "https://drive.google.com/file/d/1_598EaU9oLIZ6aAhT89XQT7eDQOWM-U4/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 384382
+    },
+    "lock_file_id": "1agZO6HO-2HVtV7vfYsrvP0Cg81hM8hV1"
+  },
+  "pg30_audit": {
+    "status": "PASS",
+    "errors": [],
+    "warnings": [],
+    "total_tris": 3500,
+    "triangle_budget": "400-3500",
+    "budget_utilization_pct": 100.0,
+    "total_verts": 5812,
+    "draw_calls": 4,
+    "draw_call_limit": 4,
+    "index_component_type": "UNSIGNED_SHORT (5123)",
+    "per_node_tris": {
+      "Trap_Bamboo_Pit": 1184,
+      "Trap_River_Stakes": 1010,
+      "Trap_Bronze_Caltrops": 944,
+      "Trap_Emissive_FX": 362
+    },
+    "bbox_min_m": [-4.9455, 0.0, -1.4691],
+    "bbox_max_m": [4.9455, 2.5769, 1.4691],
+    "pivot_xz": [0.0, 0.0],
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "scale_unit": "1 unit = 1m",
+    "crease_angle_deg": 38.0,
+    "nan_inf_count": 0,
+    "bad_normals_count": 0,
+    "embedded_pbr_atlas": {
+      "count": 4,
+      "resolution": "512x512",
+      "maps": ["Albedo (Indexed 256-color PNG)", "Normal (Lossless 24-bit RGB Sobel 3.0x)", "ORM (Indexed 256-color PNG)", "Emissive (Indexed 256-color PNG)"]
+    }
+  },
+  "v25_milestone_upgrades": [
+    "Cột mốc Milestone v25.0: Tăng cường tương phản rãnh đổ bóng AO (0.64..0.98) và dải độ nhám gờ nổi đồng Đông Sơn (roughness 0.25 trên gờ nổi, 0.78 trong rãnh gỉ xanh verdigris) cho 22 chông đồng 4 cánh và bệ trống đồng.",
+    "Làm nóng lõi phát sáng than hồng vàng cam trên Trap_Emissive_FX (emissive core R=0.98, G=0.52, B=0.14) tăng độ nhận diện bẫy chiến thuật từ góc camera RTS.",
+    "Duy trì chính xác 3.500/3.500 tam giác (100% ngân sách), 5.812 vertices sạch 100%, 4/4 draw calls, bộ đệm chỉ mục UINT16, dung lượng 946,71 KB (<= 1,5 MB) và PASS 100% ngưỡng cứng PG30."
+  ]
+}

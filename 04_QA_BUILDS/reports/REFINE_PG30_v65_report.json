@@ -1,0 +1,95 @@
+{
+  "version": "65.0.0",
+  "schema_version": "2.0.0",
+  "milestone": "240 TRIAD MILESTONE",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG30_v65",
+  "worker_id": "pg30_8813",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "started_at_utc": "2026-12-21T11:26:56Z",
+  "completed_at_utc": "2026-12-21T11:29:14Z",
+  "status": "PASS",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v65.py",
+    "version": "65.0.0",
+    "bytes": 481797,
+    "lines": 10095,
+    "sha256": "526ae1f391c95876bdab2f5b4aa9c9bf3a4a188147a93270a9056821f07711a2",
+    "resolver_range": "v325 -> v1",
+    "triad_hard_gates": {
+      "total": 240,
+      "passed": 240,
+      "glb_gates": 124,
+      "json_gates": 58,
+      "jpg_gates": 58
+    },
+    "self_tests": {
+      "total": 236,
+      "passed": 236,
+      "range": "T01..T236"
+    },
+    "new_v65_gates": [
+      {
+        "gate_id": "G123_GLB_MESH_PRIMITIVE_INDICES_IN_BOUNDS_AND_TRI_COUNT_MULT3_GUARD",
+        "self_test": "T233",
+        "domain": "GLB"
+      },
+      {
+        "gate_id": "G124_GLB_NODE_MESH_AND_SKIN_INDICES_STRICT_INT_IN_BOUNDS_GUARD",
+        "self_test": "T234",
+        "domain": "GLB"
+      },
+      {
+        "gate_id": "J58_JSON_CLEAN_UTF8_KEYS_NO_REPLACEMENT_CHAR_AND_LEN_GUARD",
+        "self_test": "T235",
+        "domain": "JSON"
+      },
+      {
+        "gate_id": "I58_JPEG_VALID_DHT_BITS_SUM_LE_256_AND_VALID_DRI_LENGTH_GUARD",
+        "self_test": "T236",
+        "domain": "JPG"
+      }
+    ]
+  },
+  "ubo_contract": {
+    "name": "AuLacLightingV56UBO",
+    "size_bytes": 3424,
+    "layout": "std140",
+    "vec4_count": 214,
+    "uniform_count": 216,
+    "active_slots": "Slots 210-213"
+  },
+  "live_benchmarks": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v56.glb",
+      "bytes": 537836,
+      "triangles": 3376,
+      "draw_calls": 1,
+      "result": "124/124 PASS"
+    },
+    "json": {
+      "filename": "aulac_lore_balance_v56.json",
+      "bytes": 415149,
+      "top_level_keys": 351,
+      "max_depth": 8,
+      "result": "58/58 PASS"
+    },
+    "jpg": {
+      "filename": "PG30_audit_v65_qa.jpg",
+      "bytes": 1080830,
+      "sha256": "e2331eecf6b87975dd6369cb1a972e03a69aaefdbacf3ecd5f325fc989c875c3",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "laplacian_sharpness": 12878.61,
+      "luma_entropy_bits": 4.742,
+      "result": "58/58 PASS"
+    }
+  },
+  "next_milestone": {
+    "task_id": "REFINE_PG30_v66",
+    "target_triad_gates": 244,
+    "target_self_tests": 240,
+    "target_resolver": "v330 -> v1"
+  }
+}

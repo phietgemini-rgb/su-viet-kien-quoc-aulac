@@ -1,0 +1,81 @@
+{
+  "schema_version": "44.0.0",
+  "task_id": "REFINE_PG03_v44",
+  "asset_code": "PG03",
+  "asset_name": "Chiến Dịch & Đợt Tấn Công Âu Lạc (Waves Campaign Spec v44.0.0)",
+  "worker_id": "pg08_a91d",
+  "schedule_id": "AULAC_PG08",
+  "timestamp_utc": "2026-12-20T12:52:20Z",
+  "status": "COMPLETE",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v44.0.0",
+    "file": "qa_buildings_env_audit_pack_v44.py",
+    "drive_file_id": "1Kg1-5zWFXNgqdofcGyHpW34eycuQ3Qma",
+    "triad_total_gates": 156,
+    "applicable_combined_gates": "94/94 PASS",
+    "breakdown": {
+      "json_gates": "37/37 PASS (J1-J37 incl. new J37)",
+      "jpg_gates": "37/37 PASS (I1-I37 incl. new I37)",
+      "pg03_self_gates": "20/20 PASS"
+    }
+  },
+  "baseline_v43": {
+    "file": "waves_campaign_aulac_v43.json",
+    "drive_file_id": "1abgIAdsbWxwm5sSd8HJ9oMufu-JSKp-L",
+    "bytes": 574553,
+    "top_level_keys": 257,
+    "max_depth": 8,
+    "sha256": "2733ba4677378f35021ee20203e0911e36190982936b4e2fa92569f5cd80aba6"
+  },
+  "output_v44": {
+    "spec_json": {
+      "file": "waves_campaign_aulac_v44.json",
+      "drive_file_id": "1dj9uBt7L_Ydp8fWwaCki-uXf4h-dkOyT",
+      "view_url": "https://drive.google.com/file/d/1dj9uBt7L_Ydp8fWwaCki-uXf4h-dkOyT/view?usp=drivesdk",
+      "bytes": 584365,
+      "delta_bytes_vs_v43": 9812,
+      "top_level_keys": 264,
+      "preserved_keys": 257,
+      "new_v44_keys": 7,
+      "max_depth": 8,
+      "sha256": "19b808cb2cf78e1a0668fa30cc6c40615109064e6c8886f156ce15069371b781"
+    },
+    "qa_contact_sheet": {
+      "file": "PG03_waves_campaign_v44_qa.jpg",
+      "drive_file_id": "12RdztJztVopIradFQC09udoC7m9g1kMk",
+      "view_url": "https://drive.google.com/file/d/12RdztJztVopIradFQC09udoC7m9g1kMk/view?usp=drivesdk",
+      "bytes": 406880,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "1ee776cabf978952f10ab6039ae2019f5ef495ba7f73fcc1efa7bba0dfbe8632"
+    }
+  },
+  "technical_highlights": {
+    "lighting_ubo_sync": {
+      "ubo_name": "AuLacLightingV44UBO",
+      "presets_file_id": "1RW6H6ebALSO-c2KNOopWJIE0nLaAo51S",
+      "std140_bytes": 2656,
+      "vec4_count": 166,
+      "uniform_count": 168,
+      "new_slots": [
+        "S162 uCoLoaRammedEarthDawnWarmth (0.52 Hz)",
+        "S163 uHoangGiangBambooDockMistSheen (0.66 Hz)",
+        "S164 uDongSonCrossbowBronzeGlint (0.76 Hz)",
+        "S165 uCoLoaOuterRampartTorchRim (0.82 Hz)"
+      ],
+      "lfo_max_hz": 0.82,
+      "aces_peak": 0.882,
+      "rts_rim_ratio_range": "6.40x-8.12x"
+    },
+    "campaign_balance_v44": {
+      "six_wave_ehp_total": 79570.0,
+      "ehp_delta_vs_v43_pct": -0.35,
+      "survival_margin_range": "1.162-1.248",
+      "webgl2_wave6_peak_draw_calls": 25,
+      "webgl2_wave6_peak_vram_mb": 150.6
+    },
+    "wave_v44_progress": "29/30 COMPLETE (only PG04 remaining)"
+  }
+}

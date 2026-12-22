@@ -1,0 +1,279 @@
+{
+  "task_id": "REFINE_PG05_v46",
+  "asset_id": "PG05",
+  "asset_name": "bld_palace_l1_l3",
+  "asset_title": "Dai Dien An Duong Vuong Co Loa (L1-L3 + Emissive FX)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG05",
+  "worker_id": "pg05_9b4e",
+  "account": "phiet.gemini@gmail.com",
+  "wave": "v46",
+  "version": "46.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-20T13:55:45Z",
+  "status": "PASSED_AND_PUBLISHED",
+  "visual_inspection_passed": true,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v46.0.0",
+    "script": "qa_buildings_env_audit_pack_v46.py",
+    "script_file_id": "1d0Lg7_Ynz8Q2wpp8oIwgR1aySaUfiyKw",
+    "version": "46.0.0",
+    "triad_total_gates": 164,
+    "triad_passed_gates": 164,
+    "glb_gates": "86/86 PASS",
+    "json_gates": "39/39 PASS",
+    "jpg_gates": "39/39 PASS",
+    "status": "164/164 PASS"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v45.glb",
+      "file_id": "177mb-ZAncVmDUyKG7nDot_KPzsA7nDaO",
+      "view_url": "https://drive.google.com/file/d/177mb-ZAncVmDUyKG7nDot_KPzsA7nDaO/view?usp=drivesdk",
+      "bytes": 380960,
+      "size_delta_vs_v44_bytes": 0,
+      "sha256": "da9153c4f89c2418a5bae56efab877ea91865ccd91a19cc72a8e502040d49e99"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_l1_l3_v45_qa.jpg",
+      "file_id": "1FLwTC0hzWYJz_AjkaJPm7dRxUX7ot4BA",
+      "view_url": "https://drive.google.com/file/d/1FLwTC0hzWYJz_AjkaJPm7dRxUX7ot4BA/view?usp=drivesdk",
+      "bytes": 512615,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "b884fd6c1cefdb17ed0daed7fdb82c46b2231ab3177aae1b98b28b9865f126d3"
+    },
+    "lock_file_id": "1f9KPoQ3vwlEJPPTuXFN_AR5gfdEEBz_x",
+    "lock_url": "https://drive.google.com/file/d/1f9KPoQ3vwlEJPPTuXFN_AR5gfdEEBz_x/view?usp=drivesdk"
+  },
+  "geometry_metrics": {
+    "triangles": 3500,
+    "vertices": 6411,
+    "meshes": 4,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "index_type": "UINT16",
+    "bin_bloat_bytes": 0,
+    "extensions_used": 0,
+    "forsyth_atvr": 1.0
+  },
+  "radiosity_ao": {
+    "method": "Per-Mesh 2,048-Ray 20-Bounce Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+    "total_rays": 13129728,
+    "mean_ao": 0.4281,
+    "b20_max_delta_f32": 0.0
+  },
+  "tbn_optimization": {
+    "algorithm": "Bottleneck-Focused Extreme-Deep 1,000,000-Pair (500+500)x(500+500) (±64 ULP)^3 Strict Pareto-Monotonic Float32 TBN Optimizer",
+    "ulp_radius": 64,
+    "grid_size": "129^3 = 2,146,689",
+    "pairs_per_vertex": 1000000,
+    "improved_vertices": 556,
+    "total_vertices": 6411,
+    "regression_count": 0,
+    "before_v45": {
+      "max_eN": 2.794512421466777e-08,
+      "max_eT": 2.7649039613386606e-08,
+      "max_eNT": 1.9538350770620383e-08,
+      "max_eDet": 3.252247360308047e-08
+    },
+    "after_v46": {
+      "max_eN": 2.7228254095845728e-08,
+      "max_eT": 2.7491456999761965e-08,
+      "max_eNT": 1.9538350770620383e-08,
+      "max_eDet": 3.229494360823537e-08
+    },
+    "delta_percent": {
+      "max_eN_pct": -2.57,
+      "max_eT_pct": -0.57,
+      "max_eNT_pct": 0.0,
+      "max_eDet_pct": -0.7
+    },
+    "max_eN": 2.7228254095845728e-08,
+    "max_eT": 2.7491456999761965e-08,
+    "max_eNT": 1.9538350770620383e-08,
+    "max_eDet": 3.229494360823537e-08
+  },
+  "textures": {
+    "count": 4,
+    "format": "PLTE8 PNG lossless",
+    "total_bytes": 21993,
+    "normal_map_max_dev": 1.5e-05
+  },
+  "ubo_sync": {
+    "ubo_name": "AuLacLightingV45UBO",
+    "std140_bytes": 2720,
+    "vec4_slots": 170,
+    "uniforms_count": 172,
+    "primary_slots_bound": [
+      {
+        "slot": 166,
+        "offset_bytes": 2656,
+        "uniform": "uCoLoaTerracottaRoofSunWarmth",
+        "lfo_hz": 0.5,
+        "rim_contrast": 6.46,
+        "aces_luma": 0.872
+      },
+      {
+        "slot": 168,
+        "offset_bytes": 2688,
+        "uniform": "uLacVietBronzeHalberdSpecular",
+        "lfo_hz": 0.74,
+        "rim_contrast": 7.72,
+        "aces_luma": 0.878
+      },
+      {
+        "slot": 169,
+        "offset_bytes": 2704,
+        "uniform": "uCoLoaCitadelWatchfireAmberRim",
+        "lfo_hz": 0.8,
+        "rim_contrast": 8.2,
+        "aces_luma": 0.88
+      }
+    ],
+    "safety_envelope": {
+      "max_v45_lfo_hz": 0.8,
+      "lfo_cap_hz": 1.28,
+      "aces_peak_luma": 0.88,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [
+        6.46,
+        8.2
+      ],
+      "rts_rim_floor": 5.1
+    }
+  },
+  "pg_id": "PG05",
+  "generated_at_utc": "2026-12-20T15:51:00Z",
+  "milestone": "First Wave v46 Mainline 3D Building synced to BOTH Official PG30 Audit Pack v46.0.0 (164/164) & AuLacLightingV46UBO (2,784 B std140 / Slots 170-173)",
+  "asset_file": "bld_palace_l1_l3_v46.glb",
+  "glb_file": "bld_palace_l1_l3_v46.glb",
+  "glb_file_id": "1q3UqIG2WNBKqqXFK3AVzi5kriYDEJseO",
+  "glb_view_url": "https://drive.google.com/file/d/1q3UqIG2WNBKqqXFK3AVzi5kriYDEJseO/view?usp=drivesdk",
+  "glb_bytes": 380960,
+  "glb_delta_bytes": 0,
+  "glb_sha256": "02c7f78b012aae62c310c404e711f681f1c65bfd66caba06c8489c0095aa70cf",
+  "json_chunk_bytes": 4560,
+  "bin_chunk_bytes": 376372,
+  "bin_delta_bytes": 0,
+  "baseline_glb": "bld_palace_l1_l3_v45.glb",
+  "baseline_glb_file_id": "177mb-ZAncVmDUyKG7nDot_KPzsA7nDaO",
+  "contact_sheet": "PG05_palace_l1_l3_v46_qa.jpg",
+  "contact_sheet_file_id": "1EWaq8iIR_5UXHOt_dfP2rySMRFO-l6Ey",
+  "contact_sheet_view_url": "https://drive.google.com/file/d/1EWaq8iIR_5UXHOt_dfP2rySMRFO-l6Ey/view?usp=drivesdk",
+  "contact_sheet_bytes": 576557,
+  "contact_sheet_sha256": "81120bc100d01f1f4c96755e876c9e55927fae3de2f25d69650839661f86b565",
+  "lock_file_id": "1fZS3G4OqJSKFKN2ulLe6FGySqnR_5iPd",
+  "lighting_ubo": {
+    "name": "AuLacLightingV46UBO",
+    "spec_file": "env_sky_lighting_presets.json",
+    "spec_version": "46.0.0",
+    "spec_file_id": "1Ed8ZHKUW-19shhcR_CC_P7q1rdM5FEzi",
+    "std140_bytes": 2784,
+    "vec4_count": 174,
+    "uniform_count": 176,
+    "slots": "170-173",
+    "slot_bindings": {
+      "slot_170": {
+        "offset_bytes": 2720,
+        "uniform": "uCoLoaLimTimberCourtyardSunSheen",
+        "freq_hz": 0.48
+      },
+      "slot_171": {
+        "offset_bytes": 2736,
+        "uniform": "uHoangGiangSluiceFoamCausticGlint",
+        "freq_hz": 0.62
+      },
+      "slot_172": {
+        "offset_bytes": 2752,
+        "uniform": "uDongSonLacBirdBronzePatinaRim",
+        "freq_hz": 0.72
+      },
+      "slot_173": {
+        "offset_bytes": 2768,
+        "uniform": "uCoLoaSpiralBastionDuskBeacon",
+        "freq_hz": 0.78
+      }
+    },
+    "primary_bindings": [
+      "Slot 170 (uCoLoaLimTimberCourtyardSunSheen) - palace_lim_timber_colonnades & courtyard sheen",
+      "Slot 172 (uDongSonLacBirdBronzePatinaRim) - L3 roof Lac Bird bronze ornaments & finial patina",
+      "Slot 173 (uCoLoaSpiralBastionDuskBeacon) - Night Siege palace lantern emissive & dusk rim"
+    ]
+  },
+  "pg30_audit_v46": {
+    "name": "Official PG30 Audit Pack v46.0.0",
+    "script": "qa_buildings_env_audit_pack_v46.py",
+    "script_file_id": "1d0Lg7_Ynz8Q2wpp8oIwgR1aySaUfiyKw",
+    "version": "46.0.0",
+    "triad_total_gates": 164,
+    "triad_passed_gates": 164,
+    "glb_gates": "86/86 PASS",
+    "json_gates": "39/39 PASS",
+    "jpg_gates": "39/39 PASS",
+    "status": "164/164 PASS"
+  },
+  "per_mesh": [
+    {
+      "name": "Mesh_Level_1",
+      "tris": 572,
+      "verts": 984,
+      "bmin": [
+        -3.32,
+        0.0,
+        -2.677
+      ],
+      "bmax": [
+        3.307,
+        5.68,
+        2.253
+      ]
+    },
+    {
+      "name": "Mesh_Level_2",
+      "tris": 716,
+      "verts": 1281,
+      "bmin": [
+        -3.97,
+        0.0,
+        -3.177
+      ],
+      "bmax": [
+        3.97,
+        5.82,
+        3.043
+      ]
+    },
+    {
+      "name": "Mesh_Level_3",
+      "tris": 1850,
+      "verts": 3396,
+      "bmin": [
+        -5.0,
+        0.0,
+        -3.753
+      ],
+      "bmax": [
+        5.0,
+        8.34,
+        3.753
+      ]
+    },
+    {
+      "name": "Mesh_Palace_Emissive_FX",
+      "tris": 362,
+      "verts": 750,
+      "bmin": [
+        -4.16,
+        0.78,
+        -3.467
+      ],
+      "bmax": [
+        4.12,
+        5.82,
+        3.717
+      ]
+    }
+  ]
+}

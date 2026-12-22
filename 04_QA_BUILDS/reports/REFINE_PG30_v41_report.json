@@ -1,0 +1,108 @@
+{
+  "task_id": "REFINE_PG30_v41",
+  "version": "41.0.0",
+  "status": "COMPLETED",
+  "worker_id": "pg30_4d51",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "started_at_utc": "2026-12-20T06:18:30Z",
+  "completed_at_utc": "2026-12-20T06:21:48Z",
+  "upgrade_summary": {
+    "previous_version": "40.0.0",
+    "new_version": "41.0.0",
+    "triad_hard_gates_total": 144,
+    "glb_hard_gates_total": 76,
+    "json_hard_gates_total": 34,
+    "jpg_hard_gates_total": 34,
+    "self_tests_total": 140,
+    "multi_version_resolver_range": "v205 -> v1",
+    "new_v41_hard_gates": [
+      {
+        "gate": "G75_GLB_NODE_TRS_FINITE_AND_VALID_QUATERNION_GUARD",
+        "self_test": "T137_GLB_G75_NON_UNIT_NODE_QUATERNION_REJECTED",
+        "domain": "GLB"
+      },
+      {
+        "gate": "G76_GLB_BUFFER_VIEW_BYTE_LENGTH_AND_STRIDE_MULTIPLE_GUARD",
+        "self_test": "T138_GLB_G76_INVALID_BUFFER_VIEW_BYTESTRIDE_REJECTED",
+        "domain": "GLB"
+      },
+      {
+        "gate": "J34_JSON_NO_STRIPPED_KEY_COLLISION_AND_PRINTABLE_STRINGS_GUARD",
+        "self_test": "T139_JSON_J34_STRIPPED_KEY_COLLISION_REJECTED",
+        "domain": "JSON"
+      },
+      {
+        "gate": "I34_JPEG_UNIQUE_DQT_IDS_AND_SOF_TQ_SELECTOR_REF_GUARD",
+        "self_test": "T140_JPG_I34_DUPLICATE_DQT_TABLE_ID_REJECTED",
+        "domain": "JPG"
+      }
+    ]
+  },
+  "deliverables": {
+    "audit_pack_py": {
+      "filename": "qa_buildings_env_audit_pack_v41.py",
+      "folder": "04_QA_BUILDS/reports",
+      "drive_id": "1hxpv4sKwJFL-5Ah85Qzj_QoUYhP6Kzjh",
+      "view_url": "https://drive.google.com/file/d/1hxpv4sKwJFL-5Ah85Qzj_QoUYhP6Kzjh/view?usp=drivesdk",
+      "size_bytes": 283966,
+      "line_count": 5964,
+      "sha256": "f7278f382ad88ae7913e788bfeb570a88336dff289b51a464a76313659bea0f5"
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG30_audit_v41_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_id": "1wc2h8a-_wVFTqLc-IE46c0IZqmbDgzo8",
+      "view_url": "https://drive.google.com/file/d/1wc2h8a-_wVFTqLc-IE46c0IZqmbDgzo8/view?usp=drivesdk",
+      "size_bytes": 991627,
+      "sha256": "356b3c561ea4513e99ec4650311ac545811b22f18edb07dc5661fd440c025d9a",
+      "dimensions": "1600x1200",
+      "chroma_444": true,
+      "exif_orientation": 1,
+      "laplacian_sharpness": 12051.5,
+      "visual_qa_verified": true
+    },
+    "lock_file": {
+      "filename": "REFINE_PG30_v41.lock.json",
+      "drive_id": "1vs1GD7Kt77K8_q5rbJfCYM15tVP_0o_Q",
+      "view_url": "https://drive.google.com/file/d/1vs1GD7Kt77K8_q5rbJfCYM15tVP_0o_Q/view?usp=drivesdk"
+    }
+  },
+  "live_triad_benchmark": {
+    "live_glb": {
+      "filename": "bld_house_l1_l3_v41.glb",
+      "drive_id": "1XVdUmJ_IXfxQkcd2wpAyHRj56ivz222e",
+      "view_url": "https://drive.google.com/file/d/1XVdUmJ_IXfxQkcd2wpAyHRj56ivz222e/view?usp=drivesdk",
+      "gates_passed": 76,
+      "gates_total": 76,
+      "all_pass": true,
+      "total_tris": 3500,
+      "draw_calls": 1,
+      "bin_bloat_bytes": 0,
+      "sha256": "1577cbbd3e7ebda2cdc7acc2c804a2122183b195d073e0c937adb00cc7e62821"
+    },
+    "live_json": {
+      "filename": "buildings_catalog_v40.json",
+      "drive_id": "1tZzTO_nz7JgPccVQe3VI32ZiwGXMpZQf",
+      "view_url": "https://drive.google.com/file/d/1tZzTO_nz7JgPccVQe3VI32ZiwGXMpZQf/view?usp=drivesdk",
+      "gates_passed": 34,
+      "gates_total": 34,
+      "all_pass": true,
+      "size_bytes": 703264,
+      "top_level_keys": 258,
+      "depth": 7,
+      "sha256": "b995f882cb0a71af3946c134bc72d6d268f55388ddcbd8ae4680e80fbc5dc982"
+    },
+    "self_jpg": {
+      "filename": "PG30_audit_v41_qa.jpg",
+      "gates_passed": 34,
+      "gates_total": 34,
+      "all_pass": true
+    },
+    "self_tests_passed": 140,
+    "self_tests_total": 140,
+    "triad_gates_passed": 144,
+    "triad_gates_total": 144,
+    "all_pass": true
+  }
+}

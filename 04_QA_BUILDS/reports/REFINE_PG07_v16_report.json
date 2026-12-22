@@ -1,0 +1,85 @@
+{
+  "job_id": "REFINE_PG07_v16",
+  "base_task_id": "PG07",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "owner_slot": "AULAC_PG07",
+  "worker_id": "pg07_3f1b",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "version": "v16.0",
+  "status": "PASSED",
+  "completed_at_utc": "2026-12-18T04:51:10Z",
+  "asset_name": "Mô hình 3D Ruộng lúa & kho thóc Cổ Loa L1–L3 (Stylized PBR Painterly Realism v16.0)",
+  "hierarchy": {
+    "root": "bld_rice_farm_l1_l3_Root",
+    "levels": ["Level_1", "Level_2", "Level_3"]
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_rice_farm_l1_l3_v16.glb",
+      "drive_file_id": "17wQGHcvYdsyle3laWPtbkAtKoO1wjBr7",
+      "view_url": "https://drive.google.com/file/d/17wQGHcvYdsyle3laWPtbkAtKoO1wjBr7/view?usp=drivesdk",
+      "size_bytes": 1460728,
+      "sha256": "fe465b231e75acc2761520c32ecba1d66e07e52913bc0515e0ad4cfe6996a2c2"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG07_farm_v16_qa.jpg",
+      "drive_file_id": "1pFhAl_s1gTEQ-REMHdhd55eFBcYr-cyU",
+      "view_url": "https://drive.google.com/file/d/1pFhAl_s1gTEQ-REMHdhd55eFBcYr-cyU/view?usp=drivesdk",
+      "size_bytes": 577995,
+      "sha256": "d7fe91e4dcb2fbbde958a116f5062eec618c3c0044fddfae7a5bc221185425b2",
+      "visual_qa_verified": true
+    }
+  },
+  "previous_baseline": {
+    "job_id": "REFINE_PG07_v15",
+    "glb_file_id": "17z3_InxhJcQbtaWWRsbbqG752ZLuMW7T",
+    "glb_view_url": "https://drive.google.com/file/d/17z3_InxhJcQbtaWWRsbbqG752ZLuMW7T/view?usp=drivesdk",
+    "report_file_id": "1Oq7V4_yc3G5Kyx9HtkRFRdN0IVQUn1Ab",
+    "size_bytes": 723252,
+    "total_tris": 3500
+  },
+  "metrics": {
+    "total_tris": 3500,
+    "total_verts": 10500,
+    "materials": 4,
+    "embedded_textures": 13,
+    "texture_resolution": "512x512",
+    "normal_maps_lossless_png": 4,
+    "albedo_orm_emissive_jpeg_q": 95,
+    "max_draw_calls_per_level": 4,
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "budget_checks": {
+      "tris_400_to_3500": true,
+      "draw_calls_lte_4_per_level": true,
+      "glb_size_lte_1_5mb": true,
+      "textures_lte_512px": true
+    },
+    "per_level": {
+      "Level_1": {
+        "tris": 644,
+        "verts": 1932,
+        "draw_calls": 4,
+        "dimensions_m": [5.6, 3.176, 5.52]
+      },
+      "Level_2": {
+        "tris": 948,
+        "verts": 2844,
+        "draw_calls": 4,
+        "dimensions_m": [5.6, 4.72, 5.75]
+      },
+      "Level_3": {
+        "tris": 1908,
+        "verts": 5724,
+        "draw_calls": 4,
+        "dimensions_m": [5.66, 6.26, 5.9]
+      }
+    }
+  },
+  "v16_upgrades": [
+    "Nâng cấp toàn bộ 4/4 bản đồ Normal Map 512px (bờ đá ong-nước, ruộng lúa-mái tranh, gỗ lim-ngói âm dương, đồng Đông Sơn) sang định dạng PNG không mất dữ liệu (lossless) loại bỏ hoàn toàn nhiễu nén khối trên tiếp tuyến bề mặt.",
+    "Tăng chất lượng nén Albedo, ORM và Emissive lên JPEG Q95 cùng độ nổi khối Normal Map strength 5.6, giữ tổng dung lượng GLB đạt 1,460,728 B (1.39 MB <= 1.50 MB).",
+    "Duy trì chính xác 3,500 tam giác (100% trần ngân sách), 4 draw calls/level, trục +Y/+Z chuẩn, pivot min_y = 0.0 và đã kiểm định trực quan đủ 6 góc nhìn (3/4 các cấp, mặt sau, Night Siege, cận cảnh mái)."
+  ]
+}

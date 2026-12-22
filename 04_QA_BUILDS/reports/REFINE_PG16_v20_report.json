@@ -1,0 +1,82 @@
+{
+  "task_id": "REFINE_PG16_v20",
+  "pg_id": "PG16",
+  "version": "v20",
+  "asset_name": "Đê Trị Thủy & Cống Hào Nước Âu Lạc (Dyke & Sluice L1-L3)",
+  "worker_id": "pg06_5a1e",
+  "schedule_id": "AULAC_PG06",
+  "completed_at_utc": "2026-12-18T15:48:58Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v19.py (v19.0 — 56 Triad Hard Gates)",
+  "status": "PASS",
+  "score": 100.0,
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v20.glb",
+      "drive_id": "1TBsg75HoYCTius6fJV-wOibwjbEjpF-r",
+      "url": "https://drive.google.com/file/d/1TBsg75HoYCTius6fJV-wOibwjbEjpF-r/view?usp=drivesdk",
+      "size_bytes": 886072,
+      "size_kb": 865.3,
+      "delta_vs_v19_bytes": -86656,
+      "sha256": "6924fb49fe6be5c99ac82496ec03cf606dba630e475fa2b631433a6b2cad17f5"
+    },
+    "contact_sheet": {
+      "filename": "PG16_dyke_qa_v20.jpg",
+      "drive_id": "1IWiYzLpT2bbHW5-Byq8-iqWUec8_vidI",
+      "url": "https://drive.google.com/file/d/1IWiYzLpT2bbHW5-Byq8-iqWUec8_vidI/view?usp=drivesdk",
+      "size_bytes": 469294,
+      "size_kb": 458.29,
+      "dimensions": "1600x1080",
+      "sha256": "cbcc7ca5fffbd98d0e7b61ad8631a7fd68bff48f0073bea7294320c3f936132d"
+    }
+  },
+  "audit_results": {
+    "glb_gates_passed": 32,
+    "glb_gates_total": 32,
+    "jpg_gates_passed": 12,
+    "jpg_gates_total": 12,
+    "total_gates_passed": 44,
+    "total_gates_checked": 44,
+    "glb_metrics": {
+      "total_tris": 3490,
+      "poly_budget": 3500,
+      "total_verts": 7140,
+      "draw_calls": 1,
+      "total_primitives": 3,
+      "min_y": 0.0,
+      "pivot_xz_offset_m": 0.0,
+      "max_ortho_err": 7.79e-08,
+      "max_tangent_len_err": 8.15e-08,
+      "bbox_meta_max_drift_m": 0.0,
+      "normal_map_max_dev": 0.003868,
+      "normal_neg_z_pct": 0.0,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0,
+      "mean_winding_dot": 0.9999,
+      "bin_bloat_bytes": 0,
+      "orm_roughness_mean": 0.6753,
+      "vertex_ao_meshes": 3,
+      "vertex_ao_mean": 0.8052
+    },
+    "jpg_metrics": {
+      "luma_dynamic_range": 0.8309,
+      "rgb_std": 0.2851,
+      "laplacian_sharpness": 2218.97,
+      "chroma_spread": 0.1775,
+      "luma_entropy_bits": 6.291,
+      "midtone_spread": 0.6327,
+      "rgb_channel_ratio": 1.14,
+      "edge_density": 0.0951,
+      "bytes_per_pixel": 2.1727,
+      "min_quadrant_std": 0.2025,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0302,
+      "saturation_mean": 0.3952
+    }
+  },
+  "v19_to_v20_upgrades": [
+    "Opened Wave v20 priority group (after 30/30 Wave v19 closure) and certified PG16 on Official Audit Pack v19.0 (32/32 GLB + 12/12 JPG = 44/44 PASS, 100.0/100).",
+    "Quantized COLOR_0 Vertex AO from VEC4 float32 to compact normalized VEC4 uint8 across all 3 levels (Level_1..Level_3), cutting GLB size from 972,728 B to 886,072 B (-86,656 B / -84.6 KB) while preserving exact 3,490/3,500 tris (99.71% Hero budget).",
+    "Rebalanced Vertex AO contrast (mean 0.6171 -> 0.8052) with Red River waterline moisture gradient (y < 0.90m), warm sluice-lantern bounce, and upper watchtower crest lift."
+  ]
+}

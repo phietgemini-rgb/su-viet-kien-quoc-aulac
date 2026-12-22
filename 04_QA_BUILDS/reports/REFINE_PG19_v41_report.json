@@ -1,0 +1,228 @@
+{
+  "schema_version": "41.0.0",
+  "version": "41.0.0",
+  "task_id": "REFINE_PG19_v41",
+  "wave": "v41",
+  "pool": "Wave v41 Priority Pool",
+  "asset_id": "PG19",
+  "asset_name": "Ky Dai Trong Dong Ngoc Lu Hero (Ngoc Lu Bronze Drum Shrine Hero)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG08",
+  "worker_id": "pg08_d74e",
+  "status": "COMPLETED_140_OF_140_PASS",
+  "locked_at_utc": "2026-12-20T05:56:00Z",
+  "lock_file_id": "1WPKdbdoClZNFmxxi9mv8BdScAsoWzKT0",
+  "completed_at_utc": "2026-12-20T05:57:59Z",
+  "style_contract": {
+    "contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "art_direction": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)"
+  },
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v40.0.0",
+    "file": "qa_buildings_env_audit_pack_v40.py",
+    "file_id": "1x3Ek-jWuIivyrDdno9dWz73Y4MCoREpQ",
+    "triad_score": "140/140 PASS",
+    "glb_gates": "74/74 PASS",
+    "json_gates": "33/33 PASS",
+    "jpg_gates": "33/33 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV41UBO",
+    "extends": "AuLacLightingV40UBO",
+    "generation_jump": "AuLacLightingV39UBO -> AuLacLightingV41UBO (+2 generations)",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_file_id": "1Uwr-g2ir3ssvTu-J-3kL8ZAeJbRa4w_8",
+    "source_sha256": "1571b74368422f6e7a553be780581652bc489c9e2392c0ed917e0d96fd499342",
+    "schema_version": "41.0.0",
+    "layout": "std140",
+    "ubo_bytes": 2464,
+    "vec4_slots": 154,
+    "total_uniforms": 156,
+    "new_v41_slots": [
+      {
+        "slot": 150,
+        "offset_bytes": 2400,
+        "uniform": "uCoLoaClayGranaryOchreWarmth",
+        "lfo_hz": 0.58,
+        "aces_peak_luma": 0.88,
+        "rts_rim_contrast": 6.22
+      },
+      {
+        "slot": 151,
+        "offset_bytes": 2416,
+        "uniform": "uHoangGiangBambooFishWeirGlint",
+        "lfo_hz": 0.72,
+        "aces_peak_luma": 0.884,
+        "rts_rim_contrast": 7.06
+      },
+      {
+        "slot": 152,
+        "offset_bytes": 2432,
+        "uniform": "uAnDuongVuongBrazierAmberHalo",
+        "lfo_hz": 0.82,
+        "aces_peak_luma": 0.886,
+        "rts_rim_contrast": 7.42
+      },
+      {
+        "slot": 153,
+        "offset_bytes": 2448,
+        "uniform": "uCoLoaOuterRampartMistCrest",
+        "lfo_hz": 0.88,
+        "aces_peak_luma": 0.888,
+        "rts_rim_contrast": 7.88
+      }
+    ],
+    "safety_envelope": {
+      "max_v41_lfo_hz": 0.88,
+      "lfo_cap_hz": 1.28,
+      "aces_peak_luma": 0.888,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [
+        6.22,
+        7.88
+      ],
+      "rts_rim_floor": 5.1
+    }
+  },
+  "baseline_v40": {
+    "filename": "bld_shrine_bronze_drum_v40.glb",
+    "file_id": "1CGbv-UrRaET-fnLMO7aw_7O2leKCMWAr",
+    "size_bytes": 419128,
+    "buffer_views": 6,
+    "tbn_max_n_err": 2.6584231260784463e-08,
+    "tbn_max_t_err": 2.869432080832013e-08,
+    "tbn_max_dot_err": 2.5693619128998313e-08,
+    "tbn_max_det_err": 8.527363892785189e-08
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_shrine_bronze_drum_v41.glb",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 418768,
+      "size_kb": 408.95,
+      "delta_vs_v40_bytes": -360,
+      "sha256": "1ae969410cc18cb9dbbf972a855a6b6b444548867610425777892a1d24edb065"
+    },
+    "contact_sheet": {
+      "filename": "PG19_shrine_bronze_drum_v41_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 658119,
+      "dimensions": "1600x1200",
+      "quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "4a637b0ad5878daef14228e5620d015931844487665bbf1d59e734ee3a99a7ab"
+    }
+  },
+  "geometry_and_layout": {
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views_total": 6,
+    "bin_bloat_bytes": 0,
+    "extensions_used": [],
+    "total_tris": 3500,
+    "total_verts": 4822,
+    "hero_meshes_count": 4,
+    "draw_calls": 1,
+    "forsyth_lru32_mean_acmr": 1.3789,
+    "forsyth_lru32_mean_atvr": 1.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0
+  },
+  "radiosity_vertex_ao": {
+    "method": "Full-Scene Coupled 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0",
+    "rays_per_vertex": 2048,
+    "bounces": 20,
+    "total_rays": 9875456,
+    "weighted_mean_ao": 0.4952,
+    "min_ao": 0.3342,
+    "max_ao": 1.0,
+    "max_b16_delta": 2.9802322387695312e-08,
+    "max_b20_delta": 0.0
+  },
+  "tbn_precision": {
+    "method": "Strict Pareto-Monotonic Sign-Balanced Ultra-Deep 62,500-Pair (125+125)x(125+125) Coupled Joint 3D (±7 ULP)^3 + Exact Det Float32 TBN",
+    "improved_verts_count": 2325,
+    "max_n_len_err": 2.6584231260784463e-08,
+    "max_t_len_err": 2.8591585765624927e-08,
+    "max_nt_dot_err": 2.5693619128998313e-08,
+    "max_det_err": 7.874031004995174e-08,
+    "v40_max_n_len_err": 2.6584231260784463e-08,
+    "v40_max_t_len_err": 2.869432080832013e-08,
+    "v40_max_nt_dot_err": 2.5693619128998313e-08,
+    "v40_max_det_err": 8.527363892785189e-08,
+    "pareto_monotonic_vs_v40": true
+  },
+  "textures_plte8": {
+    "count": 4,
+    "total_png_bytes": 142236,
+    "bit_exact_lossless_vs_v40": true,
+    "pixel_diff_count": 0
+  },
+  "meshes": [
+    {
+      "name": "Shrine_Sun_Plinth",
+      "verts": 1321,
+      "tris": 912,
+      "rays": 2705408,
+      "ao_mean": 0.577,
+      "ao_min": 0.3342,
+      "tbn_n_max": 2.5430824557304277e-08,
+      "tbn_t_max": 2.8591585765624927e-08,
+      "tbn_dot_max": 2.5693619128998313e-08,
+      "tbn_det_max": 7.538433544063139e-08,
+      "tbn_v40_det_max": 8.527363892785189e-08,
+      "tbn_improved_verts": 681,
+      "acmr": 1.4485,
+      "atvr": 1.0
+    },
+    {
+      "name": "Hero_NgocLu_Bronze_Drum",
+      "verts": 1257,
+      "tris": 916,
+      "rays": 2574336,
+      "ao_mean": 0.4572,
+      "ao_min": 0.3383,
+      "tbn_n_max": 2.170290347436321e-08,
+      "tbn_t_max": 2.5381754920061894e-08,
+      "tbn_dot_max": 2.2002458344855258e-08,
+      "tbn_det_max": 7.874031004995174e-08,
+      "tbn_v40_det_max": 8.206267332333539e-08,
+      "tbn_improved_verts": 717,
+      "acmr": 1.3723,
+      "atvr": 1.0
+    },
+    {
+      "name": "Ceremonial_Pavilion_Pillars",
+      "verts": 1332,
+      "tris": 1008,
+      "rays": 2727936,
+      "ao_mean": 0.5002,
+      "ao_min": 0.3383,
+      "tbn_n_max": 2.6584231260784463e-08,
+      "tbn_t_max": 2.7617831466208997e-08,
+      "tbn_dot_max": 2.452949811326821e-08,
+      "tbn_det_max": 7.15423935648829e-08,
+      "tbn_v40_det_max": 7.94675095727726e-08,
+      "tbn_improved_verts": 528,
+      "acmr": 1.3214,
+      "atvr": 1.0
+    },
+    {
+      "name": "Sacred_Braziers_Emissive",
+      "verts": 912,
+      "tris": 664,
+      "rays": 1867776,
+      "ao_mean": 0.4219,
+      "ao_min": 0.3383,
+      "tbn_n_max": 1.711391572900567e-08,
+      "tbn_t_max": 1.711391572900567e-08,
+      "tbn_dot_max": 1.972005542194566e-08,
+      "tbn_det_max": 2.670213938849031e-08,
+      "tbn_v40_det_max": 2.670213938849031e-08,
+      "tbn_improved_verts": 399,
+      "acmr": 1.3735,
+      "atvr": 1.0
+    }
+  ]
+}

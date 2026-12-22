@@ -1,0 +1,93 @@
+{
+  "job_id": "REFINE_PG11_v12",
+  "base_task_id": "PG11",
+  "title": "Nâng cấp Stylized PBR v12.0 — Doanh trại & Trường bắn Cao Lỗ (L1–L3)",
+  "phase": "PHASE_2_STYLIZED_PBR_UPGRADE",
+  "lane": "ASSET_BUILDING",
+  "version": 12,
+  "worker_id": "pg11_4005",
+  "schedule_id": "AULAC_PG11",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-18T03:08:50Z",
+  "completed_at_utc": "2026-12-18T03:13:10Z",
+  "status": "COMPLETED",
+  "qa_verdict": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "triad_standard": "PG30 v11 G1..G16 (16/16 PASS)",
+  "supersedes_report_id": "1uDppEupT2aoYTc7J6ZLK1EVRllyhtsD_",
+  "lock_file_id": "1XoZUXKF2y6Kh8Bh8RGNxKfh_guPqHtW6",
+  "deliverables": {
+    "glb_asset": {
+      "filename": "bld_barracks_l1_l3_v12.glb",
+      "drive_file_id": "1qrNtqfpw9PVku0Ux3GrpvAEMAzx3PNzy",
+      "view_url": "https://drive.google.com/file/d/1qrNtqfpw9PVku0Ux3GrpvAEMAzx3PNzy/view?usp=drivesdk",
+      "size_bytes": 1123368,
+      "size_kb": 1097.04,
+      "sha256": "59e9f0215b7298f57d2a149f7d6c70b5286fe12ac40ba77b7e67f28ab3392ef9"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG11_barracks_qa_v12.jpg",
+      "drive_file_id": "1YSLEeGOgXdkn4hO0fYQDz7fjui4j2-5W",
+      "view_url": "https://drive.google.com/file/d/1YSLEeGOgXdkn4hO0fYQDz7fjui4j2-5W/view?usp=drivesdk",
+      "size_bytes": 458412,
+      "size_kb": 447.67,
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95",
+      "sha256": "c8087fec302cc4fa7eaa844632eb75381e1ffa9dc2573dea4e811dd98828ab1f"
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "gltf_magic_valid": true,
+    "axes": "+Y up, +Z forward, 1 unit = 1m",
+    "nodes": ["bld_barracks_l1_l3_root", "Level_1", "Level_2", "Level_3"],
+    "total_tris": 3296,
+    "budget_max_tris": 3500,
+    "total_verts": 9888,
+    "draw_calls": 3,
+    "budget_max_draw_calls": 4,
+    "materials": [
+      "Mat_Barracks_Architecture_PBR",
+      "Mat_Barracks_DongSon_Bronze_PBR",
+      "Mat_Barracks_Torch_Emissive_PBR"
+    ],
+    "pbr_atlas_resolution": "512x512",
+    "pbr_textures": "4/4 Pure Lossless PNG (Albedo, Normal, ORM, Emissive)",
+    "normal_crease_deg": 38.0,
+    "tangent_format": "VEC4 (Gram-Schmidt)",
+    "max_tangent_ortho_err": 3e-08,
+    "nan_inf_count": 0,
+    "g15_max_pivot_xz_m": 0.0,
+    "g16_4byte_aligned_zero_orphans": true,
+    "triad_gates_passed": "16/16",
+    "levels": {
+      "Level_1": {
+        "tris": 644,
+        "verts": 1932,
+        "dims_m": [6.24, 3.77, 5.2],
+        "pivot_min_y": 0.0,
+        "pivot_xz_offset_m": [0.0, 0.0]
+      },
+      "Level_2": {
+        "tris": 1170,
+        "verts": 3510,
+        "dims_m": [7.64, 4.86, 6.205],
+        "pivot_min_y": 0.0,
+        "pivot_xz_offset_m": [0.0, 0.0]
+      },
+      "Level_3": {
+        "tris": 1482,
+        "verts": 4446,
+        "dims_m": [8.8, 6.9, 7.115],
+        "pivot_min_y": 0.0,
+        "pivot_xz_offset_m": [0.0, 0.0]
+      }
+    }
+  },
+  "upgrade_notes": [
+    "Chuẩn hóa toàn diện bộ PG30 v11 16/16 cổng kiểm định (G1..G16): chỉ số UINT16, pháp tuyến mượt vát cạnh <=38 độ, tiếp tuyến VEC4 trực giao (sai số tối đa 3.00e-08 < 1e-5), căn chỉnh 4-byte bufferView và 0 ảnh mồ côi (G16), tâm trục G15 đối xứng tuyệt đối 0.0m trên cả 3 cấp độ L1–L3.",
+    "Tái cấu trúc 512x512 4/4 Pure Lossless PNG PBR Atlas (Albedo, Normal Sobel cường độ 4.5, ORM, Emissive) với mái tranh cong đầu thuyền đóng kín trần gỗ dưới mái (zero underside holes), bệ Nỏ Liên Châu Cao Lỗ trên L2–L3, bia rơm đồng tâm đỏ son, chiêng đồng Đông Sơn, giá giáo khiên, cờ đuôi nheo Lạc Việt và hệ đuốc/đèn lồng phát sáng Night-Siege.",
+    "Tối ưu mật độ tam giác còn 3.296/3.500 tris (giảm 188 tris so với v11 nhưng tăng độ sắc nét kiến trúc 2 tầng mái L3) trong 3/4 draw calls và dung lượng 1.097,04 KB (<= 1.500 KB)."
+  ]
+}

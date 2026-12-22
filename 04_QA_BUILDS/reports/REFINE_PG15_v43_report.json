@@ -1,0 +1,72 @@
+{
+  "task_id": "REFINE_PG15_v43",
+  "base_task_id": "PG15",
+  "worker_id": "pg15_1cfe",
+  "owner": "phiet.gemini@gmail.com",
+  "completed_at": "2026-12-19T06:42:35Z",
+  "status": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "deliverables": {
+    "glb_file": "bld_watchtower_bell_v43.glb",
+    "glb_drive_id": "1bu6510oJUjv81Yma2Ys4gqy92khCAH-m",
+    "glb_view_url": "https://drive.google.com/file/d/1bu6510oJUjv81Yma2Ys4gqy92khCAH-m/view?usp=drivesdk",
+    "glb_bytes": 710304,
+    "glb_kb": 693.66,
+    "glb_mb": 0.6774,
+    "sha256": "eae5ca1cbdf2999b4ac2ae61d3cc930a829a5e9618b3a30150e2b00fef28a829",
+    "qa_file": "PG15_watchtower_qa_v43.jpg",
+    "qa_drive_id": "1KNJTzPeRwzdQAbNd6Ei4g_a7_kPAkmOo",
+    "qa_view_url": "https://drive.google.com/file/d/1KNJTzPeRwzdQAbNd6Ei4g_a7_kPAkmOo/view?usp=drivesdk",
+    "qa_bytes": 264146
+  },
+  "delta_vs_v42": {
+    "v42_bytes": 710304,
+    "v43_bytes": 710304,
+    "delta_bytes": 0,
+    "delta_pct": 0.0
+  },
+  "gpu_vertex_cache_audit": {
+    "algorithm": "Forsyth post-transform vertex cache reordering (cache_size=32)",
+    "global_acmr": 2.0203,
+    "global_atvr": 0.9997,
+    "total_misses": 7071,
+    "total_verts": 7073,
+    "note": "Theoretical optimum ATVR <= 1.0 already achieved across all 4 meshes (0 redundant vertex shader invocations).",
+    "per_mesh": {
+      "Foundation_RammedEarth": {"acmr": 1.9653, "atvr": 1.0, "misses": 566},
+      "Timber_Tower_Structure": {"acmr": 1.9936, "atvr": 1.0, "misses": 2165},
+      "Curved_Terracotta_Roof": {"acmr": 2.0051, "atvr": 0.9974, "misses": 782},
+      "DongSon_Drum_And_Beacon": {"acmr": 2.0495, "atvr": 1.0, "misses": 3558}
+    }
+  },
+  "geometry": {
+    "total_tris": 3500,
+    "tri_cap": 3500,
+    "total_verts": 7073,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "draw_calls": 4,
+    "groups": {
+      "Foundation_RammedEarth": 288,
+      "Timber_Tower_Structure": 1086,
+      "Curved_Terracotta_Roof": 390,
+      "DongSon_Drum_And_Beacon": 1736
+    },
+    "attributes": ["POSITION", "NORMAL", "TANGENT", "TEXCOORD_0", "COLOR_0(UNORM8x4pad)"],
+    "buffer_views": 28,
+    "bbox_min": [-3.975, 0.0, -3.445],
+    "bbox_max": [3.975, 11.13, 3.445],
+    "pivot_center_x": 0.0,
+    "pivot_min_y": 0.0,
+    "pivot_center_z": 0.0,
+    "vertex_ao_min": 0.502,
+    "vertex_ao_mean": 0.6573,
+    "vertex_ao_max": 0.9882,
+    "nan_inf": 0,
+    "max_nrm_dev": 5.960464477539063e-08,
+    "max_tan_dev": 5.960464477539063e-08,
+    "max_ortho_err": 3.922235497499926e-08
+  },
+  "visual_qa": "PASS - Verified theoretical-optimal ATVR 0.9997 GPU vertex cache locality, 4/4 bit-exact PLTE8, 0.000015 Normal, and 32-ray AO preserved."
+}

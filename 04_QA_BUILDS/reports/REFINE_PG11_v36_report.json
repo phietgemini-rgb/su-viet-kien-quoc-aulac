@@ -1,0 +1,108 @@
+{
+  "schema_version": "36.0.0",
+  "task_id": "REFINE_PG11_v36",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG11",
+  "worker_id": "pg11_9a4e",
+  "wave": "v36",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-19T21:18:50Z",
+  "completed_at_utc": "2026-12-19T21:21:57Z",
+  "target_asset": {
+    "asset_code": "PG11",
+    "asset_name": "Doanh Trại Luyện Binh Cổ Loa L1-L3 (Barracks)",
+    "baseline_file": "bld_barracks_l1_l3_v35.glb",
+    "baseline_drive_id": "1hgtGiNkMP2TAF3cZHQm-QIKwNQACZM0-",
+    "baseline_size_bytes": 515480,
+    "output_file": "bld_barracks_l1_l3_v36.glb",
+    "output_drive_id": "1W3nduY-exR83WCUV0MF1Vw3oHK-OgTB3",
+    "output_drive_url": "https://drive.google.com/file/d/1W3nduY-exR83WCUV0MF1Vw3oHK-OgTB3/view?usp=drivesdk",
+    "output_size_bytes": 515524,
+    "output_delta_bytes": 44,
+    "output_sha256": "60a76c90752079e6fd7c9a3a023044c1d1acf6ee7caa8740641196225124e97f",
+    "triangles": 3500,
+    "vertices": 7402,
+    "tiers": 3,
+    "draw_calls": 1,
+    "vbo_layout": "52-Byte Interleaved Core glTF 2.0 (10 BVs, 0 B BIN bloat)",
+    "normal_map_max_dev": 1.5e-05,
+    "forsyth_lru32_atvr_all_tiers": 1.0
+  },
+  "radiosity_vertex_ao": {
+    "algorithm": "Per-Tier 2,048-Ray 8-Bounce Converged Sky-Horizon Indirect Radiosity",
+    "rays_per_vertex": 2048,
+    "bounces": 8,
+    "total_rays": 15159296,
+    "mean_ao": 0.5862,
+    "max_b8_delta": 6.808e-07
+  },
+  "tbn_optimization": {
+    "algorithm": "3,600-Pair Coupled Joint 3D (+-3 ULP)^3 x (+-3 ULP)^3 Float32 nextafter",
+    "max_n_len_err": 2.413122002220547e-08,
+    "max_t_len_err": 2.78068635894968e-08,
+    "max_nt_dot_err": 1.569421942404503e-08,
+    "max_det_err": 9.027986458409742e-08
+  },
+  "lighting_ubo_sync": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_drive_id": "1uDZoMVOFDrpBaz36oV3xHNzpceiJFmI5",
+    "preset_sha256": "1c0a79db3015dd08e8602ef6edd9e83babb40d1748adefddfbea5feeddf45334",
+    "ubo_name": "AuLacLightingV36UBO",
+    "ubo_layout": "std140",
+    "ubo_size_bytes": 2144,
+    "ubo_vec4_count": 134,
+    "ubo_uniform_count": 136,
+    "slots_synced": [
+      {
+        "slot": 130,
+        "offset_bytes": 2080,
+        "uniform": "uCoLoaLimWoodLacquerRainSheen",
+        "lfo_hz": 0.68
+      },
+      {
+        "slot": 131,
+        "offset_bytes": 2096,
+        "uniform": "uDongSonPatinaVerdigrisMossRim",
+        "lfo_hz": 0.82
+      },
+      {
+        "slot": 132,
+        "offset_bytes": 2112,
+        "uniform": "uHoangGiangLotusWaterCausticBounce",
+        "lfo_hz": 0.92
+      },
+      {
+        "slot": 133,
+        "offset_bytes": 2128,
+        "uniform": "uAuLacCitadelEmberAshUpdraft",
+        "lfo_hz": 0.98
+      }
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG11_barracks_v36_qa.jpg",
+    "drive_id": "1XEoE_P5F61sdjoo0TlXc2DvtgZo5IZ5l",
+    "drive_url": "https://drive.google.com/file/d/1XEoE_P5F61sdjoo0TlXc2DvtgZo5IZ5l/view?usp=drivesdk",
+    "size_bytes": 640674,
+    "sha256": "e45a1bf8dbdb92a7f49443eacff15fcb8c893e0953f456f700ee9c23028a9403",
+    "dimensions": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+    "laplacian_sharpness": 2962.54,
+    "visual_inspection": "PASS_VERIFIED_VIA_VIEW_FILE"
+  },
+  "official_audit_pack": {
+    "audit_pack_file": "qa_buildings_env_audit_pack_v36.py",
+    "audit_pack_version": "36.0.0",
+    "audit_pack_drive_id": "1VXcPViIrIdEun7KJ10UNhd234GT0t8vz",
+    "audit_pack_sha256": "1d6dd059b8de4b59192fda9524888e9fca66076eb58de8399777040a425ad321",
+    "glb_gates": "66/66 PASS",
+    "report_json_gates": "29/29 PASS",
+    "qa_jpg_gates": "29/29 PASS",
+    "triad_total_gates": "124/124 PASS"
+  },
+  "lock_tracking": {
+    "lock_file": "REFINE_PG11_v36.lock.json",
+    "lock_drive_id": "15vkyiHQZS7P3Tg4_Ow7AaJuOUmgbcw5B",
+    "released_file": "REFINE_PG11_v36.released.json"
+  }
+}

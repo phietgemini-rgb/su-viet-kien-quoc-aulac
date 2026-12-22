@@ -1,0 +1,154 @@
+{
+  "task_id": "REFINE_PG11_v55",
+  "schema_version": "55.0.0",
+  "version": "55.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG05",
+  "worker_id": "pg05_d42a",
+  "completed_at_utc": "2026-12-21T09:42:00Z",
+  "wave": "v55",
+  "wave_progress": "28/30 DONE (Priority Pool 13/13 COMPLETE; Mainline Buildings active)",
+  "asset": {
+    "asset_id": "PG11",
+    "name": "Doanh Trại Luyện Binh Cổ Loa L1-L3",
+    "category": "buildings",
+    "style_contract": "Stylized PBR Painterly Realism v2.0 (AoE IV / Manor Lords)",
+    "baseline_file": "bld_barracks_l1_l3_v54.glb",
+    "baseline_drive_id": "106YXNnAxcEECDqrFBZ0sjUJ3vev-d-Eq",
+    "deliverable_file": "bld_barracks_l1_l3_v55.glb",
+    "deliverable_drive_id": "1yZqEq6czXxNiL3RUnl2UHi0n31Sdud3p",
+    "deliverable_url": "https://drive.google.com/file/d/1yZqEq6czXxNiL3RUnl2UHi0n31Sdud3p/view?usp=drivesdk",
+    "file_size_bytes": 514804,
+    "byte_delta_vs_v54": 0,
+    "bin_bloat_bytes": 0,
+    "sha256": "7e659f9b505d1311e2676c245b6132214a5849ab063dffdc6fac8ba2670c5854",
+    "triangles": 3500,
+    "vertices": 7402,
+    "tiers": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "extensions_used": 0,
+    "textures": {
+      "count": 4,
+      "format": "PLTE8 Lossless PNG",
+      "total_bytes": 105027
+    }
+  },
+  "tbn_strict_pareto": {
+    "algorithm": "2-Stage Analytical Orthogonal Circle + 3x3x3 +/-1 ULP Bottleneck Sniper",
+    "stage1_groups": 552,
+    "stage2_groups": 14,
+    "updated_groups": 558,
+    "total_groups": 1235,
+    "updated_vertices": 1440,
+    "total_vertices": 7402,
+    "max_angular_deviation_rad": 0.00048816743014174223,
+    "regressions": 0,
+    "milestone_badge": "GLOBAL QUAD-SUB-2.91e-09 & SUB-5.9e-11 ORTHO",
+    "global_max_v54": {
+      "n_len_err": 1.4679706339393306e-09,
+      "t_len_err": 2.901152651446637e-09,
+      "n_dot_t_err": 1.1699929913788765e-10,
+      "det_err": 4.924541219253342e-09
+    },
+    "global_max_v55": {
+      "n_len_err": 1.4679706339393306e-09,
+      "t_len_err": 2.901152651446637e-09,
+      "n_dot_t_err": 5.850403494989109e-11,
+      "det_err": 2.8663640350146125e-09
+    },
+    "delta_percent": {
+      "n_len_err": 0.0,
+      "t_len_err": 0.0,
+      "n_dot_t_err": -50.0,
+      "det_err": -41.79
+    },
+    "per_mesh": {
+      "Barracks_RecruitCamp_L1": {
+        "verts": 1615,
+        "n_err": 1.4679706339393306e-09,
+        "t_err": 2.901152651446637e-09,
+        "nt_err": 5.1353310492885385e-11,
+        "det_err": 2.8663640350146125e-09
+      },
+      "Barracks_GarrisonHall_L2": {
+        "verts": 2253,
+        "n_err": 1.357016277125922e-09,
+        "t_err": 1.3437402301974544e-09,
+        "nt_err": 5.850403494989109e-11,
+        "det_err": 2.3131851989433017e-09
+      },
+      "Barracks_RoyalGuardCitadel_L3": {
+        "verts": 3534,
+        "n_err": 1.357016277125922e-09,
+        "t_err": 9.471867734589523e-10,
+        "nt_err": 5.351502574413303e-11,
+        "det_err": 2.423734102308117e-09
+      }
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV55UBO",
+    "source_spec": "env_sky_lighting_presets.json",
+    "version": "55.0.0",
+    "source_drive_id": "17vYsmmOLmZr1kaQuiMWF21SB-EX6G8Wo",
+    "std140_bytes": 3360,
+    "vec4_slots": 210,
+    "uniform_count": 212,
+    "v55_slots": [
+      "S206",
+      "S207",
+      "S208",
+      "S209"
+    ],
+    "primary_bound_slots": [
+      {
+        "slot": "S206",
+        "offset_bytes": 3296,
+        "uniform": "uCoLoaPalaceCourtyardAmberMist",
+        "lfo_hz": 0.3,
+        "aces_peak": 0.878,
+        "rts_rim_x": 7.12
+      },
+      {
+        "slot": "S209",
+        "offset_bytes": 3344,
+        "uniform": "uCoLoaOuterMoatTorchVigilRim",
+        "lfo_hz": 0.62,
+        "aces_peak": 0.888,
+        "rts_rim_x": 8.8
+      }
+    ],
+    "secondary_bound_slots": [
+      {
+        "slot": "S208",
+        "offset_bytes": 3328,
+        "uniform": "uDongSonLacBirdGiltZenithFlash",
+        "lfo_hz": 0.54,
+        "aces_peak": 0.885,
+        "rts_rim_x": 8.36
+      }
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG11_barracks_l1_l3_v55_qa.jpg",
+    "drive_id": "1kpZ_HkaDLWeV6CytdoEAqYWOsO48PFh4",
+    "url": "https://drive.google.com/file/d/1kpZ_HkaDLWeV6CytdoEAqYWOsO48PFh4/view?usp=drivesdk",
+    "file_size_bytes": 493821,
+    "sha256": "38e417eb67489f39cf48f4c0b981ebb1c2b137107a7d92e6c74a6a568cdce584",
+    "resolution": "1600x1200",
+    "encoding": "Baseline SOF0 Q95 4:4:4 EXIF Orientation=1"
+  },
+  "audit_pack": {
+    "pack_file": "qa_buildings_env_audit_pack_v63.py",
+    "version": "63.0.0",
+    "milestone": "120 GLB MILESTONE",
+    "drive_id": "1ygGVa50aalWyMSe53-Kol47LYMIfsQSi",
+    "glb_gates": "120/120",
+    "jpg_gates": "56/56",
+    "json_gates": "56/56",
+    "triad_total": "232/232 PASS"
+  },
+  "status": "COMPLETED"
+}

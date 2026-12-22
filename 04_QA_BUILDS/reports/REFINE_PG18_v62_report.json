@@ -1,0 +1,145 @@
+{
+  "schema_version": "75.0.0",
+  "task_id": "REFINE_PG18_v62",
+  "worker_id": "pg18_9c4a",
+  "scheduler": "AULAC_PG18",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "wave": "v62",
+  "lane": "WAVE_v62_HOME_FLAGSHIP_PRIORITY_POOL",
+  "asset_name": "Cau Go & Cau Da Noi 3 Vong Thanh Co Loa L1-L3",
+  "target_file": "bld_bridge_wooden_stone_v62.glb",
+  "baseline_file": "bld_bridge_wooden_stone_v61.glb",
+  "baseline_drive_id": "1F1hf-hvMYlOUABuqBHV2lwHDEgMf56ay",
+  "target_drive_id": "1Muiuim4bVuoiKhMynsQrxHJDYFkKGVLK",
+  "target_drive_url": "https://drive.google.com/file/d/1Muiuim4bVuoiKhMynsQrxHJDYFkKGVLK/view?usp=drivesdk",
+  "qa_jpg_file": "PG18_bridge_wooden_stone_v62_qa.jpg",
+  "qa_jpg_drive_id": "187g0mUt24X3Nokeh0v6ngcoMU_xC-hbD",
+  "qa_jpg_drive_url": "https://drive.google.com/file/d/187g0mUt24X3Nokeh0v6ngcoMU_xC-hbD/view?usp=drivesdk",
+  "qa_jpg_bytes": 527108,
+  "qa_jpg_resolution": "1600x1200",
+  "qa_jpg_encoding": "JPEG_Q95_RGB_444_BASELINE_SOF0_EXIF1",
+  "generated_at_utc": "2026-12-21T22:01:45Z",
+  "geometry_metrics": {
+    "file_size_bytes": 440452,
+    "baseline_size_bytes": 440452,
+    "bloat_bytes": 0,
+    "json_chunk_bytes": 3892,
+    "bin_chunk_bytes": 436532,
+    "triangles": 3372,
+    "vertices": 6714,
+    "tiers": 3,
+    "span_meters": {
+      "length_z": 14.0,
+      "width_x": 7.68,
+      "height_y": 7.87
+    },
+    "meshes": [
+      {
+        "name": "Bridge_Timber_L1",
+        "triangles": 916,
+        "vertices": 1805
+      },
+      {
+        "name": "Bridge_StoneArch_L2",
+        "triangles": 904,
+        "vertices": 1808
+      },
+      {
+        "name": "Bridge_RoyalPavilion_L3",
+        "triangles": 1552,
+        "vertices": 3101
+      }
+    ],
+    "draw_calls_per_tier": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "index_type": "UINT16",
+    "plte8_png_lossless_count": 4,
+    "vertex_ao_mean": 0.5308
+  },
+  "tbn_strict_pareto_v62": {
+    "solver": "Dense_96x96_SO3_TangentDisk_12001pt_OrthoCircle_StrictPareto_Float32",
+    "groups_optimized": 265,
+    "groups_total": 538,
+    "vertices_optimized": 449,
+    "vertices_total": 6714,
+    "regressions": 0,
+    "max_angular_drift_rad": 0.00293734,
+    "baseline_v61": {
+      "max_normal_err": 9.71294156215663e-11,
+      "max_tangent_err": 1.7837753496507958e-10,
+      "max_ortho_err": 1.5411516507413126e-10,
+      "max_det_err": 1.7811707664350251e-10
+    },
+    "upgraded_v62": {
+      "max_normal_err": 9.207457019044796e-11,
+      "max_tangent_err": 9.937517475577806e-11,
+      "max_ortho_err": 1.5229628669288786e-10,
+      "max_det_err": 1.3883338922937583e-10
+    },
+    "delta_percent": {
+      "max_normal_err_pct": -5.2,
+      "max_tangent_err_pct": -44.29,
+      "max_ortho_err_pct": -1.18,
+      "max_det_err_pct": -22.05
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV62UBO",
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_version": "62.0.0",
+    "preset_drive_id": "1Ak9rmUqY_-__cO40_QaeZreQHBHlF77D",
+    "ubo_bytes": 3808,
+    "vec4_slots": 238,
+    "total_uniforms": 240,
+    "active_slots": [
+      234,
+      235,
+      236,
+      237
+    ],
+    "primary_slots": {
+      "S234": {
+        "offset_bytes": 3744,
+        "uniform": "uCoLoaClayEaveDawnOchre",
+        "lfo_hz": 0.18,
+        "aces": 0.885,
+        "rim_mult": 7.62
+      },
+      "S235": {
+        "offset_bytes": 3760,
+        "uniform": "uHoangGiangTimberWeirNoonJade",
+        "lfo_hz": 0.3,
+        "aces": 0.889,
+        "rim_mult": 8.38
+      },
+      "S236": {
+        "offset_bytes": 3776,
+        "uniform": "uDongSonLacBirdDuskGilt",
+        "lfo_hz": 0.4,
+        "aces": 0.892,
+        "rim_mult": 8.84
+      },
+      "S237": {
+        "offset_bytes": 3792,
+        "uniform": "uCoLoaCitadelWatchfireNightRim",
+        "lfo_hz": 0.48,
+        "aces": 0.896,
+        "rim_mult": 9.22
+      }
+    },
+    "lfo_cap_hz": 1.28,
+    "aces_cap": 0.93
+  },
+  "pg30_audit_verification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v75.py",
+    "audit_pack_version": "75.0.0",
+    "audit_pack_drive_id": "1Mzcg8FDkoNdUmd1G4aITFX3RpnkgVLtY",
+    "glb_gates": "144/144 PASS",
+    "json_gates": "68/68 PASS",
+    "jpg_gates": "68/68 PASS",
+    "triad_total": "280/280 PASS",
+    "self_tests": "276/276 PASS"
+  },
+  "status": "PASSED"
+}

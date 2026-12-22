@@ -1,0 +1,83 @@
+{
+  "schema_version": "50.0.0",
+  "task_id": "REFINE_PG12_v50",
+  "worker_id": "pg05_7e4a",
+  "schedule": "AULAC_PG05",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-20T23:54:10Z",
+  "wave": "Wave v50 Mainline Buildings",
+  "wave_progress": "24/30 Wave v50 DONE (PG13, PG14 & PG01..PG04 remaining)",
+  "aesthetic_pillar": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+  "deliverables": {
+    "glb_asset": {
+      "filename": "bld_wall_straight_corner_v50.glb",
+      "drive_file_id": "1nMGfE7y8p7LKIIZYbIUHOKqib7xfn2Zl",
+      "view_url": "https://drive.google.com/file/d/1nMGfE7y8p7LKIIZYbIUHOKqib7xfn2Zl/view?usp=drivesdk",
+      "bytes": 429096,
+      "delta_bytes_vs_v49": 0,
+      "sha256": "f6c6bb89024812d3984938172ecc133c8c08cc89cb97cabe0aaa165efa893f02",
+      "triangles": 3056,
+      "vertices": 5744,
+      "meshes": 6,
+      "buffer_views": 6,
+      "vbo_layout": "Unified 52-byte Interleaved Core VBO + UINT16 IBO"
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG12_wall_straight_corner_v50_qa.jpg",
+      "drive_file_id": "1CAA-FDSrDhp2pkL2taFdpV3ncYPDXFw7",
+      "view_url": "https://drive.google.com/file/d/1CAA-FDSrDhp2pkL2taFdpV3ncYPDXFw7/view?usp=drivesdk",
+      "bytes": 399259,
+      "sha256": "245f3a110a140cfa5df09d95b06afa5e9ac5c8da71e55a6b789971d4fbd5c2f8",
+      "resolution": "1600x1200",
+      "jpeg_profile": "Baseline Q95 4:4:4 EXIF Orientation=1"
+    },
+    "lock_json": {
+      "filename": "REFINE_PG12_v50.lock.json",
+      "drive_file_id": "1pMVeXDt0A_3gvIlOWcDbssdbut_RSDKr"
+    }
+  },
+  "supersedes": {
+    "filename": "bld_wall_straight_corner_v49.glb",
+    "drive_file_id": "1Xu9DncH7BEuF_kIm1VUm-7WZobSSFK6W",
+    "bytes": 429096,
+    "sha256": "89c50a899cb7cfe63a4e11fd76bceeb3f0798d20dbab9814320046414baf7818"
+  },
+  "tbn_optimization": {
+    "algorithm": "Symmetric 3-Pass Strict Pareto Float32 TBN + Bottleneck 121-Angle Analytical Closure + Joint +-1 ULP Det-Cancellation",
+    "optimized_vertices": 1715,
+    "total_vertices": 5744,
+    "before_v49": {
+      "max_normal_err": 2.2604003113713134e-09,
+      "max_tangent_err": 1.5225345428859782e-09,
+      "max_dot_err": 9.011631996180824e-10,
+      "max_det_err": 6.2584248894381744e-09
+    },
+    "after_v50": {
+      "max_normal_err": 2.2604003113713134e-09,
+      "max_tangent_err": 1.5225345428859782e-09,
+      "max_dot_err": 9.011510426759628e-10,
+      "max_det_err": 4.873962788920494e-09
+    },
+    "det_err_reduction_pct": -22.12,
+    "zero_regression_verified": true
+  },
+  "upstream_sync": {
+    "lighting_ubo": "AuLacLightingV50UBO (3,040 B std140 / 190 vec4 / 192 uniforms / Slots 186–189)",
+    "lighting_preset_file_id": "1VCWWMPJZ-g9oMWcSyCLhPdvn98R8PUpR",
+    "primary_bound_slots": [
+      186,
+      188,
+      189
+    ],
+    "official_audit_pack": "qa_buildings_env_audit_pack_v53.py (CENTURY v53.0.0 — 192/192 Triad Hard Gates)",
+    "official_audit_pack_file_id": "14ffe09R87AGQ4Tz_O89go86dRWKHH0ig"
+  },
+  "qa_audit_results": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v53.py",
+    "glb_gates": "100/100 PASS (G1..G100)",
+    "qa_jpg_gates": "46/46 PASS (I1..I46)",
+    "report_json_gates": "46/46 PASS (J1..J46)",
+    "triad_total": "192/192 PASS"
+  }
+}

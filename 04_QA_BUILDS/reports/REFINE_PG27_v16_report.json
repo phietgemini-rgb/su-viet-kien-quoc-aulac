@@ -1,0 +1,79 @@
+{
+  "task_id": "REFINE_PG27_v16",
+  "asset_id": "PG27",
+  "worker_id": "pg27_3b8e",
+  "version": "16.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism)",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-18T04:41:45Z",
+  "lock_file": {
+    "name": "REFINE_PG27_v16.lock.json",
+    "file_id": "1vYHZAo6rzuWJayyg8dgjAvltpO4waeZx",
+    "url": "https://drive.google.com/file/d/1vYHZAo6rzuWJayyg8dgjAvltpO4waeZx/view?usp=drivesdk"
+  },
+  "deliverables": {
+    "glb": {
+      "name": "env_coloa_heightmap.glb",
+      "file_id": "1YWHR05ZsiCd8ZFts4ZeOAfh_-mnBZCuV",
+      "url": "https://drive.google.com/file/d/1YWHR05ZsiCd8ZFts4ZeOAfh_-mnBZCuV/view?usp=drivesdk",
+      "size_bytes": 380332,
+      "size_kb": 371.42,
+      "delta_vs_v15_bytes": -1728,
+      "delta_vs_v15_pct": -0.45,
+      "sha256": "028d2dc939b0299e7f8a558e24c9be5186009a7129e24e64c70826fd5b7024f9"
+    },
+    "layout_json": {
+      "name": "env_coloa_terrain_layout.json",
+      "schema_version": "16.0.0",
+      "file_id": "1XxsvRGlJ37GYrcCmx5P2CY7Dcs18AD3W",
+      "url": "https://drive.google.com/file/d/1XxsvRGlJ37GYrcCmx5P2CY7Dcs18AD3W/view?usp=drivesdk",
+      "size_bytes": 189336,
+      "sha256": "4c726cb0bd92a3b6b536718fb646d12319a0354e7502746d0e80b6e5c60d9d15"
+    },
+    "qa_contact_sheet": {
+      "name": "PG27_terrain_qa_v16.jpg",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "file_id": "1zuC129S5SlD0tH0jgenwcvsnX_b7WNWW",
+      "url": "https://drive.google.com/file/d/1zuC129S5SlD0tH0jgenwcvsnX_b7WNWW/view?usp=drivesdk",
+      "size_bytes": 433564,
+      "sha256": "bfda2e3a9fc558086333bc68c83ff04d8fa24ac4655731d8f5aaa7d4b2d7d717"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "triangles": 1490,
+    "terrain_triangles": 1458,
+    "water_triangles": 32,
+    "triangle_budget": 1500,
+    "vertices": 809,
+    "draw_calls": 2,
+    "draw_call_budget": 3,
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min_m": [-120.0, 0.0, -120.0],
+    "bbox_max_m": [120.0, 7.121, 120.0],
+    "water_y_glb_m": 0.6,
+    "water_y_world_m": 0.0,
+    "nan_or_inf_count": 0,
+    "textures_pure_24bit_lossless_png": "7/7 (<= 512px)",
+    "texture_sizes_bytes": {
+      "terrain_basecolor": 91797,
+      "terrain_normal": 100901,
+      "terrain_orm": 63222,
+      "terrain_emissive": 7894,
+      "water_basecolor": 35813,
+      "water_normal": 16632,
+      "water_orm": 12321
+    },
+    "max_normal_dev": 0.003868,
+    "max_normal_dev_limit": 0.004,
+    "night_siege_emissive_anchors": 66
+  },
+  "v16_upgrades": [
+    "Added Twin Riverbank Watch-Piers & Signal Docks (East & West Hoang Giang approaches) at (54, 108) and (-54, 108) with cut-limestone and ironwood jetties",
+    "Added Inner Royal Courtyard Sacred Drum-Stand Aprons at (20, 0) and (-20, 0) flanking the Central Bronze-Drum Sun Plaza with gold lacquer inlays",
+    "Expanded Night Siege Emissive anchors from 60 to 66 (+4 twin river watch-pier lanterns and +2 inner royal drum-stand braziers)",
+    "Optimized painterly palette quantization + per-scanline adaptive lossless PNG compression, reducing GLB size by 1,728 B (-0.45%) vs v15 while keeping both normal maps 100% unquantized (max_normal_dev = 0.003868)"
+  ],
+  "visual_qa_inspection": "PASS — verified 4-panel contact sheet showing Twin River Watch-Piers, Inner Drum-Stands, E/W Garrisons, 4 diagonal bastions, 66 Night Siege anchors, 7-texture PBR Atlas, and green QA audit box."
+}

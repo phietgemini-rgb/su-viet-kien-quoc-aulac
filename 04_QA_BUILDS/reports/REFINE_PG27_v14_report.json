@@ -1,0 +1,79 @@
+{
+  "task_id": "REFINE_PG27_v14",
+  "asset_id": "PG27",
+  "worker_id": "pg27_9c4f",
+  "version": "14.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism)",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-18T02:57:50Z",
+  "lock_file": {
+    "name": "REFINE_PG27_v14.lock.json",
+    "file_id": "1OMNWNoXSZlaH46dJ7kMAepPsOlfYitQd",
+    "url": "https://drive.google.com/file/d/1OMNWNoXSZlaH46dJ7kMAepPsOlfYitQd/view?usp=drivesdk"
+  },
+  "deliverables": {
+    "glb": {
+      "name": "env_coloa_heightmap.glb",
+      "file_id": "1cBjqHtTER29amiEhFiRuHumvkVRRJk9t",
+      "url": "https://drive.google.com/file/d/1cBjqHtTER29amiEhFiRuHumvkVRRJk9t/view?usp=drivesdk",
+      "size_bytes": 383520,
+      "size_kb": 374.53,
+      "delta_vs_v13_bytes": -4056,
+      "delta_vs_v13_pct": -1.05,
+      "sha256": "68cafc87cbbcc822f794e6766fb9337e078685d8863980c61eff71f8fedbb144"
+    },
+    "layout_json": {
+      "name": "env_coloa_terrain_layout.json",
+      "schema_version": "14.0.0",
+      "file_id": "1BQKQ78ipq1ZnvFLi53bcFnH3LrzT0uTZ",
+      "url": "https://drive.google.com/file/d/1BQKQ78ipq1ZnvFLi53bcFnH3LrzT0uTZ/view?usp=drivesdk",
+      "size_bytes": 170310,
+      "sha256": "5ed5acca2e1b5387894bef2a965805751a7beac0f1f82b9dceaef5583d4bacd4"
+    },
+    "qa_contact_sheet": {
+      "name": "PG27_terrain_qa_v14.jpg",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "file_id": "10xdUcaDVy_gjRZJTXrpZay_EjbHJFH30",
+      "url": "https://drive.google.com/file/d/10xdUcaDVy_gjRZJTXrpZay_EjbHJFH30/view?usp=drivesdk",
+      "size_bytes": 429435,
+      "sha256": "d7c8bdf1901dfc00d5c40a17d83ffe4795e788c4603626f85c9a1192bf764015"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "triangles": 1490,
+    "terrain_triangles": 1458,
+    "water_triangles": 32,
+    "triangle_budget": 1500,
+    "vertices": 809,
+    "draw_calls": 2,
+    "draw_call_budget": 3,
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min_m": [-120.0, 0.0, -120.0],
+    "bbox_max_m": [120.0, 7.121, 120.0],
+    "water_y_glb_m": 0.6,
+    "water_y_world_m": 0.0,
+    "nan_or_inf_count": 0,
+    "textures_pure_24bit_lossless_png": "7/7 (<= 512px)",
+    "texture_sizes_bytes": {
+      "terrain_basecolor": 92279,
+      "terrain_normal": 100901,
+      "terrain_orm": 66789,
+      "terrain_emissive": 6971,
+      "water_basecolor": 35879,
+      "water_normal": 16632,
+      "water_orm": 12321
+    },
+    "max_normal_dev": 0.003868,
+    "max_normal_dev_limit": 0.004,
+    "night_siege_emissive_anchors": 54
+  },
+  "v14_upgrades": [
+    "Added 4 Diagonal Outer Patrol Bastion Pads (NE, NW, SE, SW) at (+/-66, +/-66) with cut-limestone platforms and bronze-inlaid sighting rings",
+    "Added South Hoang Giang Royal Ferry Landing & Barge Slipway at (0, 114) linking the South Ngu Dao axis to the riverfront",
+    "Expanded Night Siege Emissive anchors from 48 to 54 (+4 diagonal bastion braziers at (+/-66, +/-66) and +2 ferry quay lanterns at (-6, 114) and (6, 114))",
+    "Upgraded lossless PNG encoder with per-scanline adaptive filtering (filters 0..4 + Z_DEFAULT/Z_FILTERED/Z_RLE), cutting GLB size by 4,056 B (-1.05%) vs v13 while keeping 7/7 pure 24-bit Lossless PNGs and max_normal_dev = 0.003868"
+  ],
+  "visual_qa_inspection": "PASS — verified 4-panel contact sheet showing 4 diagonal outer bastions, South Hoang Giang ferry quay, all 4 inner-citadel quadrants, 54 Night Siege anchors, 7-texture PBR Atlas, and green QA audit box."
+}

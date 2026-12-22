@@ -1,0 +1,107 @@
+{
+  "job_id": "REFINE_PG24_v14",
+  "task_id": "PG24",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_name": "Chạy tự động AULAC PG06",
+  "worker_id": "pg06_b3e7",
+  "account": "phiet.gemini@gmail.com",
+  "target_version": "v14.0",
+  "supersedes_version": "v13.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v13.py (20 GLB + 6 JPG Hard Gates)",
+  "status": "PASS",
+  "qa_score": 100,
+  "completed_at_utc": "2026-12-18T05:51:00Z",
+  "lock_file_id": "1pASjw11zLc-IMOMBQcyEojVXjkVZdhDz",
+  "baseline_v13_ref": {
+    "glb_file_id": "1AOcbg5zC7tSjQcNYuHF_g0seUSLG8DM3",
+    "report_file_id": "1Ai-swG5f8FE496aL2S-ZjCqjqFel-dUP",
+    "audit_v13_score": "19/20 (95/100 - failed G5_VERTEX_NORMALS at smooth=43.8%)"
+  },
+  "deliverables": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_wooden_boats_civil_v14.glb",
+      "drive_file_id": "1VDgCciLRUBbcal6wlWVc97fn_Eukv1-i",
+      "view_url": "https://drive.google.com/file/d/1VDgCciLRUBbcal6wlWVc97fn_Eukv1-i/view?usp=drivesdk",
+      "size_bytes": 466108,
+      "size_kb": 455.18,
+      "sha256": "10c6721ce62913064caa42967717845698662eb5300e07bebddebe86e1e91731"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG24_boats_qa_v14.jpg",
+      "drive_file_id": "1M3dvuHlkjHTyzTeKwuKoG73_lrMwviUE",
+      "view_url": "https://drive.google.com/file/d/1M3dvuHlkjHTyzTeKwuKoG73_lrMwviUE/view?usp=drivesdk",
+      "size_bytes": 492821,
+      "size_kb": 481.27,
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "visually_inspected": true
+    }
+  },
+  "geometry_metrics": {
+    "gltf_spec": "2.0 Core (0 extensions)",
+    "nodes": [
+      "Env_Wooden_Boats_Civil_Root",
+      "Boat_Sampan_Fishing",
+      "Raft_Bamboo_Grain",
+      "Boat_Cargo_Skiff"
+    ],
+    "triangles_total": 1492,
+    "triangles_budget": "150..1500",
+    "triangles_breakdown": {
+      "Boat_Sampan_Fishing": 436,
+      "Raft_Bamboo_Grain": 580,
+      "Boat_Cargo_Skiff": 476
+    },
+    "vertices_total": 1539,
+    "index_type": "100% UINT16 (5123)",
+    "draw_calls": 3,
+    "draw_calls_budget": 3,
+    "smooth_ratio": 0.8181,
+    "smooth_ratio_v13": 0.4378,
+    "max_vtx_nrm_dev": 1.19e-7,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "pivot_xz_offset_m": 0.0,
+    "pivot_xz_offset_m_v13": 0.1078,
+    "min_y_per_node": {
+      "Boat_Sampan_Fishing": 0.0,
+      "Raft_Bamboo_Grain": 0.0,
+      "Boat_Cargo_Skiff": 0.0
+    },
+    "p95_welded_dihedral_deg": 36.49,
+    "welded_over_55_pct": 1.99,
+    "degen_tri_pct": 0.0,
+    "tangents": "Explicit MikkTSpace VEC4 (max_tangent_dev 1.0e-7, bad_w=0, bbox_drift=0.00000m)",
+    "nan_inf_count": 0
+  },
+  "pbr_atlas_metrics": {
+    "material_name": "Mat_WoodenBoatsCivil_StylizedPBR_v14",
+    "normal_scale": 1.15,
+    "occlusion_strength": 0.92,
+    "emissive_factor": [1.0, 0.72, 0.28],
+    "double_sided": false,
+    "resolution": "512x512",
+    "format": "4/4 Pure Lossless 24-bit TrueColor PNG (0 JPEG)",
+    "normal_max_dev": 0.002964,
+    "normal_neg_z_pct": 0.0,
+    "orm_ao_mean": 0.8709,
+    "orm_rough_std": 0.1737,
+    "orm_metal_max": 0.902,
+    "albedo_luma_mean": 0.4734,
+    "albedo_luma_std": 0.1313,
+    "albedo_sat_std": 0.0697,
+    "maps_bytes": {
+      "albedo": 173595,
+      "normal": 107268,
+      "orm": 85516,
+      "emissive": 12628
+    }
+  },
+  "audit_pack_v13_verdict": "20/20 GLB PASS (100/100) + 6/6 JPG PASS (100/100)",
+  "v14_upgrades": [
+    "Khắc phục triệt để lỗi cổng G5_VERTEX_NORMALS của bản v13 (19/20, smooth_ratio = 43,8% < 50%): tái thiết kế thân thuyền nan, thuyền ván chở hàng, mui vòm cói, 5 thân tre tròn 10 cạnh, thúng thóc, chum gốm và đèn lồng mũi thuyền giúp nâng smooth_ratio lên 81,8% trong khi giữ góc nhị diện p95 = 36,49 độ (<= 38 độ, đạt G13) và 0,00% tam giác suy biến.",
+    "Nâng mật độ chi tiết hình học lên 1.492 tris / 1.539 verts UINT16 (từ 1.154 tris v13) nhưng giảm dung lượng gói GLB xuống còn 455,18 KB (-26,4% so với 618,25 KB v13), căn chỉnh tâm XZ về đúng 0,000 m (từ 0,108 m ở v13) và min_y = 0,00000 m cho cả 3 node.",
+    "Tạo mới bộ 4 bản đồ PBR 512x512 PNG không mất dữ liệu chuẩn Stylized PBR Painterly Realism v2.0 (gỗ tếch ướt mớn nước, tre buộc mây, cói đan, chum đất nung, đồng Đông Sơn oxy hóa ánh kim 0,90 và đèn dầu giấy 2250K) kèm tối ưu lưới pháp tuyến 8-bit max_dev = 0,002964 và vượt 20/20 GLB + 6/6 JPG (100/100)."
+  ]
+}

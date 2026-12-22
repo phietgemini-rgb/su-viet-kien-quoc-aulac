@@ -1,0 +1,152 @@
+{
+  "task_id": "REFINE_PG25_v21",
+  "base_task_id": "PG25",
+  "asset_name": "env_village_props_v21.glb",
+  "asset_title": "Dao Cu Lang Co & Den Duoc Au Lac (5 Props)",
+  "asset_category": "environment",
+  "version": "21.0.0",
+  "previous_version": "20.0.0",
+  "wave": 21,
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "worker_id": "pg11_4b8e",
+  "schedule_id": "AULAC_PG11",
+  "status": "QA_PASS",
+  "started_at_utc": "2026-12-18T18:15:56Z",
+  "completed_at_utc": "2026-12-18T18:18:40Z",
+  "baseline": {
+    "glb_file_name": "env_village_props_v20.glb",
+    "glb_drive_id": "1cqns67acXljhL5tt5IPbjGTArlnhgMfZ",
+    "glb_url": "https://drive.google.com/file/d/1cqns67acXljhL5tt5IPbjGTArlnhgMfZ/view?usp=drivesdk",
+    "glb_size_bytes": 878104,
+    "glb_sha256": "5a8506d66bb6d6ed11949b68e729efc160a9d97b063c33860e66d6327bcb8c54",
+    "report_drive_id": "1OgX68ZOBjrOEVsLrsOjII5PjNsijAbi3",
+    "report_url": "https://drive.google.com/file/d/1OgX68ZOBjrOEVsLrsOjII5PjNsijAbi3/view?usp=drivesdk",
+    "triangles": 1835,
+    "vertices": 3188
+  },
+  "deliverables": {
+    "glb": {
+      "file_name": "env_village_props_v21.glb",
+      "drive_id": "1f1NgJHe2RsLHqeCE0DK9sUCiSokETSiJ",
+      "url": "https://drive.google.com/file/d/1f1NgJHe2RsLHqeCE0DK9sUCiSokETSiJ/view?usp=drivesdk",
+      "folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "size_bytes": 903612,
+      "size_kb": 882.43,
+      "sha256": "52d801a8d920614e0c82e6626b4d729545d82c112148a892230a07b67074b972"
+    },
+    "contact_sheet": {
+      "file_name": "PG25_props_qa_v21.jpg",
+      "drive_id": "1o2Gb4Ib74nEVdJ1VB1kuX4dZtED4L-nZ",
+      "url": "https://drive.google.com/file/d/1o2Gb4Ib74nEVdJ1VB1kuX4dZtED4L-nZ/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 578183,
+      "size_kb": 564.63,
+      "resolution": "1600x1200",
+      "sha256": "c9fde5f701b423d5ffba2e4215c3fc676dc307280c0d7b2b3554e66b392dc5b2"
+    },
+    "lock": {
+      "file_name": "REFINE_PG25_v21.lock.json",
+      "drive_id": "1IzI7fQ8XiZhoO8KFs8R6vEhXz8KYIoK4",
+      "url": "https://drive.google.com/file/d/1IzI7fQ8XiZhoO8KFs8R6vEhXz8KYIoK4/view?usp=drivesdk"
+    }
+  },
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v21.py",
+    "version": "21.0.0",
+    "drive_id": "1p6wK5qJ89K_EkXSbe23O8KslXGzXWXCM",
+    "url": "https://drive.google.com/file/d/1p6wK5qJ89K_EkXSbe23O8KslXGzXWXCM/view?usp=drivesdk",
+    "sha256": "e3fa089072991acf164197b06e24cef79269021313fbe93be5378b43f6558f5a",
+    "triad_hard_gates": "64/64",
+    "glb_gates_passed": 36,
+    "glb_gates_total": 36,
+    "jpg_gates_passed": 14,
+    "jpg_gates_total": 14,
+    "json_gates_passed": 14,
+    "json_gates_total": 14
+  },
+  "upgrades_v21": [
+    "Added +240 symmetric hero micro-detail triangles across all 5 Au Lac village props (1,835 -> 2,075 / 3,500 tris): Prop_Torch_Stand (+48 Dong Son bronze brazier corner brackets), Prop_Stone_Well (+48 carved ironwood canopy eave rafter tails), Prop_Haystack (+48 leaning bamboo wind-brace poles), Prop_Wooden_Cart (+48 wheel-hub axle caps and undercarriage bolster cross-beams), and Prop_Water_Jar (+48 carved stone plinth corner curb blocks).",
+    "Preserved single-draw-call atlas architecture (1/4 draw calls), UINT16 index buffers, 0 B binary bloat, exact bottom pivot (min_y = 0.0, pivot_xz_offset_m = 0.0), and compact normalized UINT8 VEC4 COLOR_0 Vertex AO across all 5 meshes.",
+    "Verified 100% compliance with Official PG30 v21.0.0 Audit Pack (64/64 Triad Hard Gates: 36/36 GLB + 14/14 JPG + 14/14 JSON), including new G35 glTF header/scene root guard, G36 index range/triangle mode guard, J14 finiteness/key hygiene guard, and I14 center canvas focus/detail density guard."
+  ],
+  "geometry_metrics": {
+    "triangles": 2075,
+    "triangle_budget": 3500,
+    "vertices": 3668,
+    "index_type": "UINT16",
+    "draw_calls": 1,
+    "draw_call_budget": 4,
+    "primitives": 5,
+    "meshes": [
+      {
+        "name": "Prop_Torch_Stand",
+        "triangles": 353
+      },
+      {
+        "name": "Prop_Stone_Well",
+        "triangles": 460
+      },
+      {
+        "name": "Prop_Haystack",
+        "triangles": 332
+      },
+      {
+        "name": "Prop_Wooden_Cart",
+        "triangles": 452
+      },
+      {
+        "name": "Prop_Water_Jar",
+        "triangles": 478
+      }
+    ],
+    "min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "bbox_meta_max_drift_m": 0.0,
+    "max_ortho_err": 3.86e-08,
+    "max_tangent_len_err": 3.57e-08,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "mean_winding_dot": 0.998,
+    "buffer_views_total": 34,
+    "buffer_views_used": 34,
+    "bin_bloat_bytes": 0,
+    "vertex_ao_meshes": 5,
+    "vertex_ao_format": "UNSIGNED_BYTE_VEC4_NORMALIZED",
+    "vertex_ao_mean": 0.6994
+  },
+  "pbr_metrics": {
+    "texture_format": "PNG_LOSSLESS_512x512",
+    "albedo_bytes": 231613,
+    "normal_bytes": 293140,
+    "orm_bytes": 128260,
+    "emissive_bytes": 39792,
+    "normal_map_max_dev": 0.003868,
+    "normal_neg_z_pct": 0.0,
+    "orm_roughness_mean": 0.6069
+  },
+  "jpg_metrics": {
+    "resolution": "1600x1200",
+    "aspect_ratio": 1.333,
+    "size_bytes": 578183,
+    "bytes_per_pixel": 2.4091,
+    "luma_dynamic_range": 0.8773,
+    "rgb_std": 0.2136,
+    "laplacian_sharpness": 1425.26,
+    "chroma_spread": 0.1456,
+    "luma_entropy_bits": 5.935,
+    "midtone_spread": 0.4678,
+    "rgb_channel_ratio": 1.116,
+    "edge_density": 0.1072,
+    "min_quadrant_std": 0.1479,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0229,
+    "saturation_mean": 0.3718,
+    "color_cast_ratio": 1.1156,
+    "top_border_luma": 0.0954,
+    "bot_border_luma": 0.1203,
+    "center_std": 0.1719,
+    "center_edge_density": 0.0605
+  }
+}

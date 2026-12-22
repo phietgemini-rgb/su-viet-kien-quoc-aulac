@@ -1,0 +1,69 @@
+{
+  "task_id": "VO21",
+  "refine_task_id": "REFINE_VO21_v15",
+  "version": "15.0.0",
+  "iteration": 15,
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "phase_15_crossplay_remaster_v15",
+  "schema_version": "15.0.0",
+  "release_candidate": "rc-steam-1.5-v15",
+  "release_tier": "crossplay-remaster-v15",
+  "crossplay_remaster_api": "1.5.0",
+  "community_mod_pack_v14_compat": "rc-steam-1.4-v14",
+  "lts_support_tier": "LTS-2026-2030",
+  "crossplay_remaster_v15_ready": true,
+  "worker_id": "vo21_v15_7a4e",
+  "account": "phiet.veo01@gmail.com",
+  "proposed_status": "ready_for_qa",
+  "submitted_at_utc": "2026-12-18T05:07:05Z",
+  "lock_file_id": "1evmhdbDV4ZBf9CzyZdkhdrNDJbBh7xNV",
+  "previous_result_id": "1VVxhVVH243VLSCX83JQeXWkENGvMUKss",
+  "previous_version_glb_id": "1lgD68URAdCTuZj6eaL6cYc0irlW_pPow",
+  "deliverables": {
+    "glb": {
+      "title": "enemy_qin_sapper_torch.glb",
+      "file_id": "1oHGqR07LKP1s4cJJxKDwcxyK6fgv8LG7",
+      "folder_id": "1jX0SnJSgQJTvTMYsOemsngJ6Leov96jj",
+      "view_url": "https://drive.google.com/file/d/1oHGqR07LKP1s4cJJxKDwcxyK6fgv8LG7/view?usp=drivesdk",
+      "size_bytes": 545324,
+      "size_kb": 532.54,
+      "sha256": "647e2ba059417d7b8b4ad315834b2070518ef08f48723fbcf8a1ebb5cf5a657c"
+    },
+    "qa_contact_sheet": {
+      "title": "VO21_qin_sapper_qa.jpg",
+      "file_id": "17fyptF4GQL7McOL3vIuNhU1lAmqxR_hA",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/17fyptF4GQL7McOL3vIuNhU1lAmqxR_hA/view?usp=drivesdk",
+      "format": "JPEG Q95 1600x1200",
+      "size_bytes": 331369,
+      "size_kb": 323.6,
+      "sha256": "e6daf7c30166104472f28e9a34e8334d080db58b5d157543228e61f6e8cf7802"
+    }
+  },
+  "metrics": {
+    "triangles": 1139,
+    "triangle_budget": "250..1200",
+    "vertices": 1715,
+    "draw_calls": 3,
+    "draw_call_budget": "<= 3",
+    "size_kb_budget": "<= 600 KB",
+    "bounds_min": [-0.4416, 0.0, -0.3679],
+    "bounds_max": [0.4515, 2.2649, 0.7947],
+    "max_nrm_unit_err": 1e-7,
+    "max_tan_dot_n": 1e-7,
+    "embedded_pbr_maps": 10,
+    "pbr_map_spec": "4x 512x512 HD (3 Remaster v15 Albedo Q92 + 1 HDR Emissive PNG) + 6x 256x256 PNG (Normal + ORM)",
+    "emissive_factor": [1.0, 0.49, 0.12],
+    "scene_nodes_total": 30,
+    "socket_count": 26,
+    "new_sockets_v15": ["Socket_Crossplay_PlatformTag", "Socket_Remaster_LOD_Anchor"],
+    "deterministic_seed": 20261225
+  },
+  "qa_audit": {
+    "auditor": "qa_units_ui_audit_pack.py v13.0.0",
+    "auditor_file_id": "1zMCFbxRNkwY4p1xUr0tmg61Ftlj_H60n",
+    "flags": "--tasks VO21 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --strict-v12 --strict-v13 --require-all --no-write",
+    "result": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2..v13: 1/1",
+    "visual_inspection": "PASS - 6 camera angles, wireframe + 26 socket anchors (XPlayTag & RemLOD highlighted gold), 10 PBR thumbnails verified cleanly"
+  }
+}

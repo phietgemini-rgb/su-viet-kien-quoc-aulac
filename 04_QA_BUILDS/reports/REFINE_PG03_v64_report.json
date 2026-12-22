@@ -1,0 +1,83 @@
+{
+  "schema_version": "79.0.0",
+  "version": "64.0.0",
+  "job_id": "REFINE_PG03_v64",
+  "task_id": "PG03",
+  "milestone": "WAVE_V64_MAINLINE_SPECS_PENULTIMATE_29_OF_30_AND_404_KEY_MILESTONE",
+  "worker_id": "pg08_9f3d",
+  "schedule": "AULAC PG08",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at": "2026-12-22T08:06:42Z",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v79.py",
+    "version": "79.0.0",
+    "milestone": "PRE_300_TRIAD_WAVE_V64_GUARD",
+    "drive_id": "1TuuZuc5IlDt314UgSFKkVwYv161ruq7u",
+    "sha256": "1045a511bf1631b4707eb3047da1180aabdda5a8421d70a9403953e9ab0651f1",
+    "triad_gates_total": 296,
+    "self_tests_total": 292,
+    "pg03_score": "164/164 PASS (72/72 JSON + 72/72 JPG + 20/20 PG03 Self-Gates)"
+  },
+  "lighting_ubo_sync": {
+    "source_file": "env_sky_lighting_presets.json",
+    "source_version": "64.0.0",
+    "source_drive_id": "1QGan6yY1dTJY7GlBnB-WdQCVVC7tU_cX",
+    "struct_name": "AuLacLightingV64UBO",
+    "std140_bytes": 3936,
+    "vec4_count": 246,
+    "uniform_count": 248,
+    "slots": [
+      "S242",
+      "S243",
+      "S244",
+      "S245"
+    ],
+    "lfo_max_hz": 0.45,
+    "lfo_margin_pct": 64.84,
+    "aces_peak": 0.898,
+    "rts_rim_range": "7.78x-9.34x"
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "waves_campaign_aulac_v64.json",
+      "bytes": 766059,
+      "delta_bytes_vs_v63": 9321,
+      "top_level_keys": 404,
+      "preserved_v1_v63_keys": 397,
+      "added_v64_keys": 7,
+      "max_depth": 8,
+      "sha256": "3c9891eb0f9879bc7dabb8837bac3d45a5758eecbe868fb2e5910726dc1b446f",
+      "pg30_v79_json_gates": "72/72 PASS"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG03_waves_campaign_v64_qa.jpg",
+      "bytes": 516731,
+      "resolution": "1600x1200",
+      "encoding": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "sharpness": 2598.03,
+      "sha256": "536c3e999203548e113a5bc0905481b61404014723e50d789e5666925d531e71",
+      "pg30_v79_jpg_gates": "72/72 PASS"
+    }
+  },
+  "campaign_metrics_v64": {
+    "wave_count": 6,
+    "total_ehp_v64": 74480.0,
+    "total_ehp_v63": 74710.0,
+    "ehp_delta_pct": -0.31,
+    "ehp_strictly_monotonic": true,
+    "survival_margin_range": [
+      1.203,
+      1.249
+    ],
+    "survival_margin_corridor": [
+      1.08,
+      1.25
+    ],
+    "peak_webgl2_vram_mb": 140.6,
+    "webgl2_vram_cap_mb": 256.0,
+    "peak_draw_calls": 24,
+    "synced_3d_wave_v64_assets": 15,
+    "pg03_self_gates": "20/20 PASS"
+  }
+}

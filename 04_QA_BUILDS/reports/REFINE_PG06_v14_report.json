@@ -1,0 +1,61 @@
+{
+  "task_id": "REFINE_PG06_v14",
+  "base_task_id": "PG06",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG19",
+  "worker_id": "pg19_4a7d",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-18T06:18:30Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "config_version": "PROJECT_CONFIG.json v2.1",
+  "triad_standard": "PG30 v13 G01..G16 (16/16 PASS)",
+  "asset": {
+    "name": "bld_house_l1_l3_v14.glb",
+    "category": "buildings",
+    "drive_id": "1NjCVxZ1rgMX8gyDi0KLnabJ9SgKYdgbU",
+    "view_url": "https://drive.google.com/file/d/1NjCVxZ1rgMX8gyDi0KLnabJ9SgKYdgbU/view?usp=drivesdk",
+    "size_bytes": 673592,
+    "size_kb": 657.8,
+    "sha256": "52a57758d08012943cac47afee0fef31acfe9a867dff4992b4f703d61b9e3b16"
+  },
+  "contact_sheet": {
+    "name": "PG06_house_qa_v14.jpg",
+    "drive_id": "1vBixs8J_4evD53UvYd__ySN4PDt1NHVU",
+    "view_url": "https://drive.google.com/file/d/1vBixs8J_4evD53UvYd__ySN4PDt1NHVU/view?usp=drivesdk",
+    "resolution": "1600x1080",
+    "format": "JPEG Q95",
+    "size_bytes": 343404,
+    "sha256": "58b0c5f2782c04621c864a9de4eef90ce753ff2684c0ca045d9b1c2a8d03f1de"
+  },
+  "baseline_comparison_v13_to_v14": {
+    "baseline_asset": "bld_house_l1_l3_v13.glb",
+    "baseline_report_drive_id": "1moV1_dq1O1mVFh7Ig41bZ2h4LpGzLYLD",
+    "size_kb": { "before": 652.12, "after": 657.8, "delta": 5.68 },
+    "triangles": { "before": 3306, "after": 3390, "delta": 84, "budget": "400..3500" },
+    "vertices": { "before": 6626, "after": 6711, "delta": 85 },
+    "level_breakdown": {
+      "Level_1": { "node": "House_Stilt_Thatch_L1", "triangles": 958, "vertices": 1791, "draw_calls": 1 },
+      "Level_2": { "node": "House_LimWood_Veranda_L2", "triangles": 974, "vertices": 1941, "draw_calls": 1 },
+      "Level_3": { "node": "House_Noble_LacHau_L3", "triangles": 1458, "vertices": 2979, "draw_calls": 1 }
+    },
+    "vertex_ao_color_0": { "before": "None", "after": "VEC4 UNSIGNED_BYTE normalized (min 0.5616, mean 0.8511)" },
+    "normal_map_max_dev": { "before": 0.002964, "after": 0.001429, "improvement_pct": -51.79 },
+    "normal_map_bytes": { "before": 130257, "after": 104200, "delta_bytes": -26057 },
+    "tangent_mikkt_ortho_err": { "before": 5.96e-08, "after": 2.57e-16 },
+    "welded_dihedral_gt55_pct": { "before": 0.0, "after": 0.0 },
+    "p95_welded_dihedral_deg": 12.29,
+    "max_welded_dihedral_deg": 44.8,
+    "g15_max_pivot_xz_m": 0.0,
+    "min_y": 0.0
+  },
+  "qa_triad_g01_g16": {
+    "passed": "16/16",
+    "score": 100.0,
+    "g16_4byte_aligned_zero_orphans": true
+  },
+  "upgrades_summary": [
+    "Baked Painterly Vertex AO (COLOR_0 VEC4 UINT8 normalized, min 0.56, mean 0.85) across all 3 levels L1-L3 (ground-contact stilt darkening, under-eave crevices, sunlit curved Dong Son roof ridges) with 0 extra draw calls (3/3 DC).",
+    "Added +84 symmetric, flush-anchored (0.000m gap) Dong Son architectural details (3,390/3,500 tris): L1 bamboo ridge saddle cap & river-stone stilt pads (+24), L2 ironwood ridge medallion & corner bolsters (+24), L3 2-tier Dong Son Bronze Sunburst Ridge Finial & courtyard stone bosses (+36), maintaining exact G15 XZ=0.000m symmetry and 0.00% >55 deg creases.",
+    "Upgraded G11 Normal Map quantization to 7x7x7 lattice search, cutting normal_map_max_dev by 51.8% (0.002964 -> 0.001429, negZ=0.00%) while shrinking the Normal PNG by -26,057 B, and re-orthogonalized MikkTSpace TANGENT VEC4 from 5.96e-08 down to 2.57e-16."
+  ]
+}

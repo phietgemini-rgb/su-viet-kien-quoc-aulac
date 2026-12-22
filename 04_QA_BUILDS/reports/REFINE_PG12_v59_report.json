@@ -1,0 +1,119 @@
+{
+  "schema_version": "70.0.0",
+  "task_id": "REFINE_PG12_v59",
+  "asset_code": "PG12",
+  "asset_name": "Tường Thành Đất Nện Cổ Loa Đoạn Thẳng & Góc (L1–L3)",
+  "wave": "v59",
+  "worker_id": "pg18_a91d",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "visual_inspection_passed": true,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v70.py",
+  "audit_pack_version": "70.0.0",
+  "baseline": {
+    "file_name": "bld_wall_straight_corner_v58.glb",
+    "drive_file_id": "1fKJyKV_HVhb96ci-4jTKu-q7KeV6Jg1r",
+    "size_bytes": 429096,
+    "tbn_max_errors": {
+      "normal_unit_err": 2.2860113801925763e-10,
+      "tangent_unit_err": 2.3570478902001923e-10,
+      "ortho_dot_err": 1.3068446325092964e-10,
+      "det_unit_err": 2.5425883620755485e-10
+    }
+  },
+  "output_glb": {
+    "file_name": "bld_wall_straight_corner_v59.glb",
+    "drive_file_id": "1mMVowCRXCHUWdCarA6eqHQx5fjD-CJ6y",
+    "drive_url": "https://drive.google.com/file/d/1mMVowCRXCHUWdCarA6eqHQx5fjD-CJ6y/view?usp=drivesdk",
+    "size_bytes": 429096,
+    "size_delta_bytes": 0,
+    "sha256": "dbf6fc133d0aa7f3b41a6c831d6a4f15bec701357d5e2ff555ef735decbfae27",
+    "meshes": [
+      "Straight_L1",
+      "Corner_L1",
+      "Straight_L2",
+      "Corner_L2",
+      "Straight_L3",
+      "Corner_L3"
+    ],
+    "triangles": 3056,
+    "vertices": 5744,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "plte8_png_bytes": 105944,
+    "vertex_ao_mean": 0.5918
+  },
+  "output_qa_jpg": {
+    "file_name": "PG12_wall_straight_corner_v59_qa.jpg",
+    "drive_file_id": "1DJBI8qLtMY_o2XNONyMMHlAEaoTvy1pE",
+    "drive_url": "https://drive.google.com/file/d/1DJBI8qLtMY_o2XNONyMMHlAEaoTvy1pE/view?usp=drivesdk",
+    "size_bytes": 418299,
+    "dimensions": "1600x1080",
+    "quality": 95,
+    "subsampling": "4:4:4",
+    "exif_orientation": 1,
+    "sha256": "204e9e97cf2b1adf8b6ddb3863edb804aec5e2b701c43df7e15e43af959ce3c1"
+  },
+  "tbn_optimization_v59": {
+    "method": "2-Stage Deduplicated Vectorized SO(3) Tangent-Disk Exact-Unit Float32 (44x44) + 12,001-pt Orthogonal Circle Strict Pareto Sniper",
+    "groups_optimized": 267,
+    "vertices_optimized": 389,
+    "max_angular_drift_rad": 0.0017917838512313132,
+    "regressions": 0,
+    "tbn_max_errors": {
+      "normal_unit_err": 2.1484836132401597e-10,
+      "tangent_unit_err": 2.2278501266015382e-10,
+      "ortho_dot_err": 1.1569806224187573e-10,
+      "det_unit_err": 2.0980350790011926e-10
+    },
+    "improvements_pct": {
+      "normal_unit_err": -6.02,
+      "tangent_unit_err": -5.48,
+      "ortho_dot_err": -11.47,
+      "det_unit_err": -17.48
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV59UBO",
+    "source_file": "env_sky_lighting_presets.json (v59.0.0)",
+    "source_file_id": "1ZrRowYPdwcFExdf7O5IT1vAirlHdUabx",
+    "ubo_bytes": 3616,
+    "vec4_slots": 226,
+    "total_uniforms": 228,
+    "primary_slots": [
+      {
+        "slot": 225,
+        "uniform": "uCoLoaCitadelTorchNightEmberRim",
+        "lfo_hz": 0.54,
+        "aces_peak": 0.893,
+        "rts_rim": 9.04
+      },
+      {
+        "slot": 222,
+        "uniform": "uCoLoaIronwoodPillarsDawnDew",
+        "lfo_hz": 0.22,
+        "aces_peak": 0.882,
+        "rts_rim": 7.42
+      },
+      {
+        "slot": 224,
+        "uniform": "uDongSonBronzeBellNoonResonance",
+        "lfo_hz": 0.46,
+        "aces_peak": 0.889,
+        "rts_rim": 8.64
+      }
+    ]
+  },
+  "audit_summary": {
+    "audit_pack": "qa_buildings_env_audit_pack_v70.py",
+    "version": "70.0.0",
+    "triad_passed": 260,
+    "triad_total": 260,
+    "glb_gates": "134/134 PASS",
+    "json_gates": "63/63 PASS",
+    "jpg_gates": "63/63 PASS",
+    "self_tests": "256/256 PASS"
+  }
+}

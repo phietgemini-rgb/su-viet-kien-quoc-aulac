@@ -1,0 +1,77 @@
+{
+  "job_id": "REFINE_PG10_v23",
+  "base_asset_id": "PG10",
+  "asset_name": "Chợ Phiên / Kho Thóc Lạc Việt L1–L3",
+  "version": "23.0.0",
+  "worker_id": "pg10_9561",
+  "schedule_id": "AULAC_PG10",
+  "completed_at": "2026-12-18T20:58:05Z",
+  "status": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "artifacts": {
+    "glb": {
+      "filename": "bld_market_l1_l3.glb",
+      "drive_file_id": "1aSAvcU_WOc2e8IQdLtTOAdEiC5mUpdRM",
+      "view_url": "https://drive.google.com/file/d/1aSAvcU_WOc2e8IQdLtTOAdEiC5mUpdRM/view?usp=drivesdk",
+      "size_bytes": 600136,
+      "size_kb": 586.07,
+      "sha256": "48c4a78013387e9e54821f4e958e3f7b8d6a40d5edae2237a64ae35a49bc6135"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG10_market_qa_v23.jpg",
+      "drive_file_id": "1Jk_5vTY2uEMjsDaASK0u-FCaWrWp7xwC",
+      "view_url": "https://drive.google.com/file/d/1Jk_5vTY2uEMjsDaASK0u-FCaWrWp7xwC/view?usp=drivesdk",
+      "format": "JPEG Q95",
+      "resolution": "1600x1080",
+      "size_bytes": 376529,
+      "size_kb": 367.7,
+      "sha256": "97258550b09356546d0d3d26899ed4971519e0998410cacbb2331068f3005f5c"
+    },
+    "lock_file_id": "15Qt2V-Hk9L4sC8yc6VHSlTLWax_U5eJw"
+  },
+  "geometry_metrics": {
+    "total_triangles": 3028,
+    "triangle_budget": "400-3500",
+    "total_shared_vertices": 5642,
+    "draw_calls": 1,
+    "shared_material": "mat_aulac_market_pbr_v23",
+    "crease_angle_deg": 36.0,
+    "normal_map_max_dev": 0.00584,
+    "nan_inf_count": 0,
+    "coordinate_system": "+Y up, +Z forward, 1m scale",
+    "pivot": [0.0, 0.0, 0.0],
+    "modules": [
+      {"name": "Level_1", "triangles": 892, "vertices": 1610, "size_m": [5.015, 3.74, 4.631], "min_y": 0.0},
+      {"name": "Level_2", "triangles": 686, "vertices": 1296, "size_m": [6.039, 4.48, 4.7], "min_y": 0.0},
+      {"name": "Level_3", "triangles": 1450, "vertices": 2736, "size_m": [7.378, 7.69, 6.2], "min_y": 0.0}
+    ]
+  },
+  "pbr_textures": {
+    "atlas_resolution": "512x512",
+    "tiles": 16,
+    "maps": [
+      "Albedo (JPEG Q92)",
+      "Tangent Normal (PNG)",
+      "ORM Occlusion-Roughness-Metallic (PNG)",
+      "Emissive (JPEG Q90)"
+    ],
+    "night_emissive_sources": 26
+  },
+  "v23_enhancements": [
+    "Level_1: Bổ sung cầu ván gỗ lên xuống hàng ven sông và nơm cá đan tre cạnh sạp chợ phiên.",
+    "Level_2: Bổ sung cặp mái hắt ngói thông gió cửa hông kho thóc và đấu đồng Đông Sơn đong thóc bên thúng lúa.",
+    "Level_3: Bổ sung cặp đỉnh đồng đốt lửa trên bệ đá hai bên cổng chào thương quán, mở rộng lên 26 nguồn sáng Emissive ban đêm với ánh sáng ấm 360 độ."
+  ],
+  "qa_gates": {
+    "poly_budget_pass": true,
+    "file_size_under_1_5mb": true,
+    "single_draw_call": true,
+    "pbr_4_maps_512px": true,
+    "smooth_beveled_crease_le_38": true,
+    "normal_map_unit_dev_under_0_01": true,
+    "zero_nan_inf": true,
+    "pivot_ground_locked_min_y_0": true,
+    "visual_inspection_pass": true
+  }
+}

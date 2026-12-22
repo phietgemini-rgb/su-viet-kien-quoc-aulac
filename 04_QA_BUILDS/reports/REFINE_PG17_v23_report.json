@@ -1,0 +1,69 @@
+{
+  "refinement_id": "REFINE_PG17_v23",
+  "task_id": "PG17",
+  "wave": "v23",
+  "worker_id": "pg17_6d2a",
+  "owner": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-18T14:45:35Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb_file": {
+      "name": "bld_trap_stakes_caltrops.glb",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "file_id": "1RdxneaETzk54-UdqULpX8QfPyGyyMRr_",
+      "view_url": "https://drive.google.com/file/d/1RdxneaETzk54-UdqULpX8QfPyGyyMRr_/view?usp=drivesdk",
+      "size_bytes": 965764,
+      "size_kb": 943.13,
+      "size_delta_vs_v22_bytes": -12700,
+      "sha256": "f2b3c4bc1849dd5e6dce138a4c533b7ca3be168ce533770723b1c16082400661"
+    },
+    "qa_contact_sheet": {
+      "name": "PG17_traps_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "file_id": "1l5RcIiNm4nj09NettPpcf42n5kWOUnCn",
+      "view_url": "https://drive.google.com/file/d/1l5RcIiNm4nj09NettPpcf42n5kWOUnCn/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 384298
+    },
+    "lock_file_id": "1AUC7MmTczwPIjwvrFHRYLjsrGLnj0NrP"
+  },
+  "pg30_audit": {
+    "status": "PASS",
+    "errors": [],
+    "warnings": [],
+    "total_tris": 3500,
+    "triangle_budget": "400-3500",
+    "budget_utilization_pct": 100.0,
+    "total_verts": 5812,
+    "draw_calls": 4,
+    "draw_call_limit": 4,
+    "index_component_type": "UNSIGNED_SHORT (5123)",
+    "per_node_tris": {
+      "Trap_Bamboo_Pit": 1184,
+      "Trap_River_Stakes": 1010,
+      "Trap_Bronze_Caltrops": 944,
+      "Trap_Emissive_FX": 362
+    },
+    "bbox_min_m": [-4.9455, 0.0, -1.4691],
+    "bbox_max_m": [4.9455, 2.5769, 1.4691],
+    "pivot_xz": [0.0, 0.0],
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "scale_unit": "1 unit = 1m",
+    "crease_angle_deg": 38.0,
+    "nan_inf_count": 0,
+    "bad_normals_count": 0,
+    "embedded_pbr_atlas": {
+      "count": 4,
+      "resolution": "512x512",
+      "maps": ["Albedo (Indexed 256-color PNG)", "Normal (Lossless 24-bit RGB Sobel 2.85x)", "ORM (Indexed 256-color PNG)", "Emissive (Indexed 256-color PNG)"]
+    }
+  },
+  "v23_upgrades": [
+    "Chuyển toàn bộ bộ đệm chỉ mục glTF từ UINT32 (5125) sang UINT16 (5123) chuẩn tối ưu GPU, giảm một nửa bộ nhớ index buffer và cắt thêm -12.700 bytes (-12,40 KB) đưa tệp .glb xuống còn 943,13 KB.",
+    "Tăng cường độ nổi bản đồ Normal không gian tiếp tuyến (Sobel strength 2.85) kết hợp sắc gỉ xanh đồng Đông Sơn verdigris đậm hơn giúp chi tiết bệ trống đồng và cọc gỗ sắc nét hơn ở góc camera RTS.",
+    "Chỉnh bố cục tiêu đề ảnh kiểm định 6 khung hình vừa khít 1600×1080 không bị cắt mép, duy trì 3.500/3.500 tam giác (100% ngân sách), 4/4 draw calls và PASS 100% ngưỡng cứng PG30."
+  ]
+}

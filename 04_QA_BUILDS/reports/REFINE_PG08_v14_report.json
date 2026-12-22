@@ -1,0 +1,88 @@
+{
+  "job_id": "REFINE_PG08_v14",
+  "task_code": "PG08",
+  "wave": "v14",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC PG20",
+  "worker_id": "pg20_9e3a",
+  "owner": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-18T06:15:40Z",
+  "status": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "audit_standard": "PG30_v13_32_HARD_GATES (20/20 GLB G1..G20 + 6/6 JPG I1..I6)",
+  "baseline_v13": {
+    "glb_file": "bld_bronze_foundry_l1_l3.glb",
+    "glb_id": "1wZg4QZ4mJ9W399Zqiwg7Wii_9HSapbks",
+    "size_bytes": 926156,
+    "sha256": "99c94002bf73a6dc8d8b9c981a2e49ca608061de5d9fb5dc1be9a25ef8a1c2c1",
+    "report_id": "1V-6NyPuflnQeL_zY6jJBXwFYOVIZeYQs",
+    "defects_fixed_in_v14": [
+      "G19: doubleSided=true on opaque material -> fixed to false (0 flipped tris)",
+      "G19: emissiveFactor=[1.25, 0.72, 0.28] out of core glTF [0,1] -> calibrated to [1.0, 0.65, 0.25]",
+      "G20: TANGENT attribute missing on all 3 levels -> computed MikkTSpace-compatible orthonormal VEC4 TANGENT (w in {-1,+1}, ortho_err=8.94e-8)",
+      "G17: normal_512 max_dev=0.012364 -> 5x5x5 8-bit unit-vector lattice refinement reduced max_dev 5.55x to 0.002227",
+      "Added explicit image names (albedo_512, normal_512, orm_512, emissive_512) & lossless vertex welding (7,134 -> 5,195 verts)"
+    ]
+  },
+  "deliverables_v14": {
+    "glb_file": "bld_bronze_foundry_l1_l3_v14.glb",
+    "glb_id": "1AWbGKc61Pz8bKiqO_SD5jEc6jLRP9C5y",
+    "glb_url": "https://drive.google.com/file/d/1AWbGKc61Pz8bKiqO_SD5jEc6jLRP9C5y/view?usp=drivesdk",
+    "size_bytes": 931008,
+    "size_kb": 909.19,
+    "sha256": "22f7c65a7b7e7f4cf1d1b161b892ac4724ae725858b70a178141f8560cb0e7ff",
+    "contact_sheet_file": "PG08_foundry_qa_v14.jpg",
+    "contact_sheet_id": "1qDqO7eGIDiQdT3TcN7DDVP2MzCvSv0Vk",
+    "contact_sheet_url": "https://drive.google.com/file/d/1qDqO7eGIDiQdT3TcN7DDVP2MzCvSv0Vk/view?usp=drivesdk",
+    "contact_sheet_bytes": 617527,
+    "contact_sheet_sha256": "6c0842fd48f0e421666263fdcd66608c63595956cd37ac88686228c3d25257bc",
+    "lock_id": "1pcEB5AS2_Xe7QqkOQCNduRjnfZaymEPk"
+  },
+  "geometry_and_pbr_metrics": {
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "total_tris": 2378,
+    "tri_budget": "400-3500",
+    "total_verts_welded": 5195,
+    "verts_saved_lossless": 1939,
+    "materials_count": 1,
+    "draw_calls_per_level": 1,
+    "opaque_double_sided_count": 0,
+    "level_stats": {
+      "Level_1": {"tris": 516, "verts": 1127, "bbox_m": [5.4, 4.06, 4.8], "min_y": 0.0},
+      "Level_2": {"tris": 738, "verts": 1587, "bbox_m": [6.8, 5.12, 6.545], "min_y": 0.0},
+      "Level_3": {"tris": 1124, "verts": 2481, "bbox_m": [8.2, 7.6, 8.095], "min_y": 0.0}
+    },
+    "textures": {
+      "format": "4/4 512x512 Pure Lossless PNG",
+      "albedo_512_bytes": 212249,
+      "normal_512_bytes": 282671,
+      "orm_512_bytes": 134077,
+      "emissive_512_bytes": 34134
+    },
+    "normal_map_lattice_v14": {
+      "method": "5x5x5 8-bit unit-vector lattice search",
+      "max_dev": 0.002227,
+      "mean_dev": 0.000271,
+      "neg_z_pct": 0.0
+    },
+    "tangent_and_bbox": {
+      "max_normal_err": 5.96e-08,
+      "max_tangent_len_err": 5.96e-08,
+      "max_tangent_ortho_err": 8.94e-08,
+      "tangent_w_set": [-1.0, 1.0],
+      "max_bbox_drift_m": 0.0,
+      "degen_tris": 0,
+      "oob_indices": 0,
+      "nan_inf_cnt": 0
+    }
+  },
+  "qa_gates": {
+    "glb_hard_gates": "20/20 PASS (G1..G20)",
+    "jpg_hard_gates": "6/6 PASS (I1..I6)",
+    "jpg_dimensions": [1600, 1080],
+    "jpg_aspect_ratio": 1.481,
+    "jpg_luma_p01": 0.0,
+    "jpg_luma_p99": 0.8771,
+    "jpg_luma_dynamic_range": 0.8771
+  }
+}

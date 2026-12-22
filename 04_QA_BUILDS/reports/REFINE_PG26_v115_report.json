@@ -1,0 +1,65 @@
+{
+  "task_id": "REFINE_PG26_v115",
+  "asset_id": "env_banner_flags_aulac",
+  "worker_id": "pg16_c51a",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "timestamp": "2026-12-22T09:52:20Z",
+  "milestone": "TRIPLE-SUB-6.96e-12 (|N|-1, |T|-1, |N·T| all < 6.96e-12 on w=+1, 407 verts)",
+  "base_glb": "env_banner_flags_aulac_v114.glb",
+  "output_glb": "env_banner_flags_aulac_v115.glb",
+  "qa_image": "PG26_flags_v115_qa.jpg",
+  "glb_size_bytes": 176052,
+  "glb_size_delta_bytes": 0,
+  "glb_sha256": "dfa3422be36cbf6d0fe1465c932109cdf5b93ee143695668086accab08be6711",
+  "qa_image_size_bytes": 497383,
+  "method": "Exact Consecutive-ULP Float32 Normal Lattice (±2000 ULP, top 600 cands) + 98,304-pt Unit-Circle Orthogonal Tangent Scan (phi in [-0.35, 0.35] rad) with twin-pair caching",
+  "targets_solved": 12,
+  "targets_total": 13,
+  "elapsed_seconds": 198.06,
+  "regressions": 0,
+  "solved_details": [
+    {"mesh": 2, "vert": 88, "cands": 178, "before": 7.2955e-12, "after": 3.7657e-12},
+    {"mesh": 1, "vert": 117, "cands": 309, "before": 7.2389e-12, "after": 5.5023e-12},
+    {"mesh": 1, "vert": 146, "cands": 324, "before": 7.1835e-12, "after": 5.3548e-12},
+    {"mesh": 1, "vert": 128, "cands": 110, "before": 7.1579e-12, "after": 2.5617e-12},
+    {"mesh": 2, "vert": 138, "cands": 9, "before": 7.1188e-12, "after": 2.5633e-12},
+    {"mesh": 1, "vert": 222, "cands": 218, "before": 7.1172e-12, "after": 2.0202e-12},
+    {"mesh": 1, "vert": 214, "cands": 217, "before": 7.1172e-12, "after": 2.0202e-12},
+    {"mesh": 1, "vert": 13, "cands": 109, "before": 7.1148e-12, "after": 3.5492e-12},
+    {"mesh": 1, "vert": 9, "cands": 109, "before": 7.1148e-12, "after": 3.5492e-12},
+    {"mesh": 1, "vert": 5, "cands": 109, "before": 7.1148e-12, "after": 3.5492e-12},
+    {"mesh": 1, "vert": 134, "cands": 74, "before": 7.0863e-12, "after": 6.4873e-12},
+    {"mesh": 1, "vert": 131, "cands": 74, "before": 7.0863e-12, "after": 6.4873e-12}
+  ],
+  "skipped": [
+    {"mesh": 1, "vert": 120, "cands": 600, "err": 7.183809e-12}
+  ],
+  "tbn_metrics_comparison": {
+    "all_692_max_n_err": {"v114": 8.493095e-12, "v115": 8.493095e-12, "delta_pct": 0.0},
+    "wp1_407_max_n_err": {"v114": 6.910028e-12, "v115": 6.910028e-12, "delta_pct": 0.0},
+    "wp1_407_max_t_err": {"v114": 7.117196e-12, "v115": 6.952439e-12, "delta_pct": -2.31},
+    "wp1_407_max_nt_dot": {"v114": 7.295498e-12, "v115": 6.946665e-12, "delta_pct": -4.78},
+    "wp1_407_max_det_err": {"v114": 7.238876e-12, "v115": 7.183809e-12, "delta_pct": -0.76}
+  },
+  "invariants": {
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "nodes": 4,
+    "meshes": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44],
+    "nan_inf_count": 0,
+    "textures_512px": {
+      "albedo_jpeg_bytes": 32378,
+      "normal_png_bytes": 72796,
+      "orm_jpeg_bytes": 24402,
+      "emissive_jpeg_bytes": 5554
+    }
+  },
+  "next_target": "REFINE_PG26_v116: crush sole remaining vertex m=1 v=120 (7.183809e-12) using ±2800 ULP + phi in [-0.60, 0.60] rad to unlock FULL GLOBAL QUAD-SUB-6.96e-12."
+}

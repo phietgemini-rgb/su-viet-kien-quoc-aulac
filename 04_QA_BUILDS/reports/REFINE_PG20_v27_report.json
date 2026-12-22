@@ -1,0 +1,159 @@
+{
+  "schema_version": "26.0.0",
+  "job_id": "REFINE_PG20_v27",
+  "task_id": "PG20",
+  "asset_name": "Xưởng Khí Giới & Máy Công Thành Cổ Loa L1–L3 (Au Lac Armory & Siege Workshop L1–L3)",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG20",
+  "worker_id": "pg20_983d",
+  "version": "27.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v26.py (Official PG30 v26.0.0)",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-19T04:14:06Z",
+  "generated_at_utc": "2026-12-19T04:14:06Z",
+  "deliverables": {
+    "glb_filename": "bld_armory_siege_workshop_v27.glb",
+    "glb_size_bytes": 673220,
+    "glb_size_kb": 657.44,
+    "glb_sha256": "37fd23d40aa1597048093afa169b5d16f772c6cb04a14f465b4fae1f32da93c7",
+    "contact_sheet_filename": "PG20_armory_v27_qa.jpg",
+    "contact_sheet_size_bytes": 766201,
+    "contact_sheet_sha256": "31164ec22fbe0baa5e608ab72f9c0047a8a45191d2033b860720f98cb63234b7",
+    "contact_sheet_dimensions": "1600x1200",
+    "contact_sheet_chroma": "4:4:4",
+    "glb_drive_id": "1Ebie-TZshCyoPm4XCjn0x4dBqnrTZpKo",
+    "glb_drive_url": "https://drive.google.com/file/d/1Ebie-TZshCyoPm4XCjn0x4dBqnrTZpKo/view?usp=drivesdk",
+    "contact_sheet_drive_id": "1SMZUsT2gHpIOGouhaSNi_uASZTAIIlQu",
+    "contact_sheet_drive_url": "https://drive.google.com/file/d/1SMZUsT2gHpIOGouhaSNi_uASZTAIIlQu/view?usp=drivesdk"
+  },
+  "baseline_comparison": {
+    "baseline_version": "26.0.0",
+    "baseline_glb": "bld_armory_siege_workshop_v26.glb",
+    "baseline_size_bytes": 688260,
+    "v27_size_bytes": 673220,
+    "delta_bytes": -15040,
+    "delta_pct": -2.19,
+    "upgrade_highlights": [
+      "Bit-exact PLTE8 palette luminance-sorting + per-row adaptive PNG filtering across 4x 512px textures, shrinking GLB by -15,040 B (-2.19%) from 688,260 B to 673,220 B",
+      "Eliminated BIN padding waste (bin_bloat_bytes: 3 -> 0 B) with strict 4-byte aligned bufferView repacking",
+      "Double-pass Float64 Modified Gram-Schmidt TBN orthonormalization and refined 3/3 COLOR_0 Vertex AO grounding plinth, eaves, arrow racks, and trebuchet frame",
+      "Maintained ultra-unit +Z hemisphere Normal Map lattice (normal_map_max_dev=0.000015, 0.0% negZ) and AuLacLightingV26UBO (1,504 B / 94 vec4 / Slots 90-93) sync",
+      "Rendered 1600x1200 JPEG Q95 RGB 4:4:4 Upright 6-panel QA contact sheet passing 84/84 Official PG30 v26.0.0 Triad Hard Gates"
+    ]
+  },
+  "geometry_and_pbr_metrics": {
+    "filename": "bld_armory_siege_workshop_v27.glb",
+    "size_bytes": 673220,
+    "size_kb": 657.44,
+    "sha256": "37fd23d40aa1597048093afa169b5d16f772c6cb04a14f465b4fae1f32da93c7",
+    "total_tris": 3500,
+    "total_verts": 7022,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 1.79e-08,
+    "max_tangent_len_err": 3.09e-08,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_neg_z_pct": 0.0,
+    "bin_bloat_bytes": 0,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.8226
+  },
+  "texture_metrics": {
+    "albedo": {
+      "orig_bytes": 101927,
+      "new_bytes": 90205,
+      "delta_bytes": -11722,
+      "orig_uniq": 240,
+      "new_uniq": 240,
+      "mode": "P",
+      "psnr_db": "inf (bit-exact)"
+    },
+    "normal": {
+      "orig_bytes": 65473,
+      "new_bytes": 64632,
+      "delta_bytes": -841,
+      "orig_uniq": 120,
+      "new_uniq": 120,
+      "mode": "P",
+      "psnr_db": "inf (bit-exact)"
+    },
+    "orm": {
+      "orig_bytes": 105445,
+      "new_bytes": 105421,
+      "delta_bytes": -24,
+      "orig_uniq": 251,
+      "new_uniq": 251,
+      "mode": "P",
+      "psnr_db": "inf (bit-exact)"
+    },
+    "emissive": {
+      "orig_bytes": 24521,
+      "new_bytes": 21943,
+      "delta_bytes": -2578,
+      "orig_uniq": 256,
+      "new_uniq": 256,
+      "mode": "P",
+      "psnr_db": "inf (bit-exact)"
+    }
+  },
+  "contact_sheet_metrics": {
+    "filename": "PG20_armory_v27_qa.jpg",
+    "size_bytes": 766201,
+    "size_kb": 748.24,
+    "sha256": "31164ec22fbe0baa5e608ab72f9c0047a8a45191d2033b860720f98cb63234b7",
+    "dimensions": "1600x1200",
+    "mode": "RGB",
+    "chroma_444": true,
+    "luma_dynamic_range": 0.8905,
+    "laplacian_sharpness": 3441.93,
+    "luma_entropy_bits": 6.729
+  },
+  "ubo_v26_sync": {
+    "ubo_name": "AuLacLightingV26UBO",
+    "layout": "std140",
+    "ubo_bytes": 1504,
+    "vec4_slots": 94,
+    "total_uniforms": 96,
+    "slots": [
+      "Slot 90 (1440 B): uCoLoaLimTimberOilSheen",
+      "Slot 91 (1456 B): uDongSonKilnHearthRadiance",
+      "Slot 92 (1472 B): uHoangGiangSluiceFoamCaustics",
+      "Slot 93 (1488 B): uAuLacCitadelSilhouetteRim"
+    ]
+  },
+  "hierarchy": {
+    "levels": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "total_tris": 3500,
+    "poly_budget_tris": 3500,
+    "draw_calls": 1,
+    "material": "mat_aulac_armory_pbr_v27",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m"
+  },
+  "qa_audit_summary": {
+    "audit_pack_version": "26.0.0",
+    "glb_gates_passed": 46,
+    "glb_gates_total": 46,
+    "jpg_gates_passed": 19,
+    "jpg_gates_total": 19,
+    "json_gates_passed": 19,
+    "json_gates_total": 19,
+    "triad_gates_passed": 84,
+    "triad_gates_total": 84,
+    "overall_score": 100.0,
+    "verdict": "PASS"
+  },
+  "completed_at_utc": "2026-12-19T04:14:40Z"
+}

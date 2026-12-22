@@ -1,0 +1,57 @@
+{
+  "task_id": "REFINE_PG28_v23",
+  "worker_id": "pg05_a71d",
+  "schedule_id": "AULAC_PG05",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-18T21:29:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "env_sky_lighting_presets_v23": {
+      "title": "env_sky_lighting_presets.json",
+      "schema_version": "23.0.0",
+      "file_id": "1_-CBEg65GgJXf9ALTfIDKNVDZt2BdUVH",
+      "view_url": "https://drive.google.com/file/d/1_-CBEg65GgJXf9ALTfIDKNVDZt2BdUVH/view?usp=drivesdk",
+      "size_bytes": 209509,
+      "sha256": "49db7e75d0bd27000538e1002d4ef2a198a83eb955b9052e04fbf31e8ced2308",
+      "top_level_keys": 129,
+      "preserved_v22_keys": "123/123",
+      "supersedes_v22_file_id": "1nu9tNUpSZ9N0LrUADBpMR-E7cMqEKtFt"
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG28_env_lighting_v23_qa.jpg",
+      "file_id": "1qHzpTLojAVk1q0y3Q7e0-utVJFDQJE7S",
+      "view_url": "https://drive.google.com/file/d/1qHzpTLojAVk1q0y3Q7e0-utVJFDQJE7S/view?usp=drivesdk",
+      "size_bytes": 362280,
+      "resolution": "1600x1200",
+      "sha256": "c3a9afd2090cdd9d0991b449d9a4b1313c5883743591953be90ed412bc2ca19c"
+    }
+  },
+  "ubo_upgrade": {
+    "ubo_name": "AuLacLightingV23UBO",
+    "extends": "AuLacLightingV22UBO",
+    "layout": "std140",
+    "ubo_bytes": 1312,
+    "vec4_slots": 82,
+    "total_uniforms": 84,
+    "new_v23_slots": [
+      "Slot 78 (1248 B): uStoneArchBridgeWetMoss",
+      "Slot 79 (1264 B): uFloodSluiceCanalRefract",
+      "Slot 80 (1280 B): uNgocLuIncenseVolHaze",
+      "Slot 81 (1296 B): uMonsoonCanopySunshaft"
+    ]
+  },
+  "qa_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v23.py (11SpV2TbnwXxrl8Ga5uJzbJMQuvdDqVa8, 72 Triad Hard Gates)",
+    "pg28_self_gates": "20/20 PASS",
+    "pg30_v23_json_gates": "16/16 PASS (J1..J16 incl. J16)",
+    "pg30_v23_jpg_gates": "16/16 PASS (I1..I16 incl. I16)",
+    "total_gates": "52/52 PASS",
+    "max_lfo_hz": 1.15,
+    "lfo_cap_hz": 1.28,
+    "max_aces_peak": 0.916,
+    "aces_cap": 0.930,
+    "min_rim_contrast": 5.28
+  }
+}

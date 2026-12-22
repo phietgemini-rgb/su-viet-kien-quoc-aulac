@@ -1,0 +1,150 @@
+{
+  "schema_version": "53.0.0",
+  "job_id": "REFINE_PG18_v53",
+  "task_id": "PG18",
+  "asset_name": "Cầu Gỗ & Cầu Đá Vòm / Thượng Gia Hạ Kiều Cổ Loa L1-L3 (Co Loa Bridge)",
+  "wave": "v53",
+  "worker_id": "pg13_7a9c",
+  "schedule_slot": "AULAC_PG13",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "finished_at_utc": "2026-12-21T04:44:13Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "lighting_ubo_sync": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_version": "52.0.0",
+    "ubo_name": "AuLacLightingV52UBO",
+    "ubo_bytes_std140": 3168,
+    "vec4_slots": 198,
+    "total_uniforms": 200,
+    "primary_slots": [
+      {
+        "slot": 194,
+        "offset_bytes": 3104,
+        "uniform": "uCoLoaOuterMoatLotusDawnMist",
+        "lfo_hz": 0.36,
+        "aces_peak_luma": 0.871,
+        "rts_rim_contrast": 6.88
+      },
+      {
+        "slot": 195,
+        "offset_bytes": 3120,
+        "uniform": "uLacVietIronwoodRafterNoonResin",
+        "lfo_hz": 0.5,
+        "aces_peak_luma": 0.876,
+        "rts_rim_contrast": 7.72
+      },
+      {
+        "slot": 197,
+        "offset_bytes": 3152,
+        "uniform": "uCoLoaSpiralRampartNightSignalRim",
+        "lfo_hz": 0.68,
+        "aces_peak_luma": 0.884,
+        "rts_rim_contrast": 8.62
+      }
+    ]
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_bridge_wooden_stone_v53.glb",
+      "size_bytes": 440452,
+      "delta_vs_v52_bytes": 0,
+      "sha256": "33cc4be8371b5be6dacfd8fc8595848c2d21168af9cb40625f4d1cf3554f1326",
+      "triangles": 3372,
+      "vertices": 6714,
+      "meshes": 3,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "tiers": [
+        {
+          "name": "Bridge_Timber_L1",
+          "triangles": 916,
+          "vertices": 1805
+        },
+        {
+          "name": "Bridge_StoneArch_L2",
+          "triangles": 904,
+          "vertices": 1808
+        },
+        {
+          "name": "Bridge_RoyalPavilion_L3",
+          "triangles": 1552,
+          "vertices": 3101
+        }
+      ]
+    },
+    "qa_contact_sheet": {
+      "filename": "PG18_bridge_wooden_stone_v53_qa.jpg",
+      "size_bytes": 602857,
+      "sha256": "f407d11fa96ee95e1eef71430b117de0c0e18acdf88aa7258c1a229aa1a12c3b",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "metrics": {
+        "filename": "PG18_bridge_wooden_stone_v53_qa.jpg",
+        "size_bytes": 602857,
+        "size_kb": 588.73,
+        "sha256": "f407d11fa96ee95e1eef71430b117de0c0e18acdf88aa7258c1a229aa1a12c3b",
+        "dimensions": "1600x1200",
+        "aspect_ratio": 1.333,
+        "mode": "RGB",
+        "luma_dynamic_range": 0.7633,
+        "rgb_std": 0.3116,
+        "laplacian_sharpness": 2192.26,
+        "chroma_spread": 0.1018,
+        "luma_entropy_bits": 6.167,
+        "midtone_spread": 0.7349,
+        "rgb_channel_ratio": 1.072,
+        "edge_density": 0.1523,
+        "bytes_per_pixel": 2.5119,
+        "min_quadrant_std": 0.218,
+        "contrast_span_90": 0.7491,
+        "mean_rgb_val": 0.5046,
+        "white_clip_pct": 0.0,
+        "black_clip_pct": 0.0,
+        "saturation_mean": 0.2277,
+        "color_cast_ratio": 1.0716,
+        "top_border_luma": 0.0809,
+        "bot_border_luma": 0.1337,
+        "center_std": 0.2746,
+        "center_edge_density": 0.0903,
+        "neon_clip_pct": 0.0,
+        "border_white_pct": 0.0,
+        "chroma_444": true
+      }
+    }
+  },
+  "tbn_optimization": {
+    "algorithm": "Symmetric 3-Pass Pareto Float32 TBN [N->T, T->N, N->T] (libtbn_v47_sym.so, 4 progressive rounds, 0 regression)",
+    "vertices_modified": 766,
+    "total_vertices": 6714,
+    "total_improvements": 1138,
+    "max_angular_deviation_rad": 2.501242021143394e-05,
+    "before_v52": {
+      "max_n_err": 3.664241132739221e-10,
+      "max_t_err": 2.3193931220077957e-09,
+      "max_nt_err": 5.511581746553418e-10,
+      "max_det_err": 4.506936379655713e-09
+    },
+    "after_v53": {
+      "max_n_err": 3.340341336866004e-10,
+      "max_t_err": 1.518544068268568e-09,
+      "max_nt_err": 4.028626321428419e-10,
+      "max_det_err": 2.9330968764895715e-09
+    },
+    "delta_pct": {
+      "max_n_err_pct": -8.84,
+      "max_t_err_pct": -34.53,
+      "max_nt_err_pct": -26.91,
+      "max_det_err_pct": -34.92
+    }
+  },
+  "official_audit": {
+    "pack": "qa_buildings_env_audit_pack_v58.py",
+    "pack_version": "58.0.0",
+    "milestone": "110 GLB MILESTONE 212/212 Triad Hard Gates (110 GLB + 51 JSON + 51 JPG)",
+    "glb_gates": "110/110",
+    "jpg_gates": "51/51",
+    "json_gates": "51/51",
+    "total_score": "212/212"
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "21.0.0",
+  "version": "21.0.0",
+  "job_id": "REFINE_PG24_v21",
+  "task_id": "PG24",
+  "asset_id": "PG24",
+  "asset_name": "Thuyền Nan & Bè Tre Dân Sự (Civil River Craft)",
+  "category": "environment",
+  "wave": "Phase2_v21",
+  "milestone": "WAVE_V21_PRIORITY_3D_POOL_PG16_PG26_11_OF_11_CLOSED",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG20",
+  "worker_id": "pg20_7a3d",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "qa_verdict": "PASS",
+  "score": 100.0,
+  "started_at_utc": "2026-12-18T18:20:01Z",
+  "completed_at_utc": "2026-12-18T18:22:27Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism - AoE4 / Manor Lords)",
+  "lock_lifecycle": {
+    "lock_file": "REFINE_PG24_v21.lock.json",
+    "lock_file_id": "1FTK6UaStC7lil6XYjl5Fl3qA4Z3xGRjx",
+    "locked_at_utc": "2026-12-18T18:20:01Z",
+    "released_at_utc": "2026-12-18T18:22:27Z"
+  },
+  "supersedes": {
+    "glb_file": "env_wooden_boats_civil_v20.glb",
+    "glb_file_id": "1VJZ5zLgfzx36P8yB-uQSET9EzinGLNg8",
+    "report_file": "REFINE_PG24_v20_report.json",
+    "report_file_id": "1kRiZFzd-QxQvZalPMSnQkkncFXYFqXuZ"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_wooden_boats_civil_v21.glb",
+      "drive_file_id": "13lgfSPPCuFvy_HdEAvef2_W9R--2b8Yy",
+      "view_url": "https://drive.google.com/file/d/13lgfSPPCuFvy_HdEAvef2_W9R--2b8Yy/view?usp=drivesdk",
+      "parent_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "size_bytes": 703076,
+      "delta_bytes_vs_v20": -12,
+      "sha256": "01f455b59342c9f62966eb70091b7dd37832aa489e6d59a1840d64959623078b",
+      "triangles_total": 2021,
+      "vertices_total": 3995,
+      "draw_calls": 1,
+      "vertex_ao_mean": 0.7426,
+      "vessels": {
+        "Fishing_Boat_Nan": {
+          "vertices": 1025,
+          "triangles": 519,
+          "ao_mean": 0.7344,
+          "bbox_min": [
+            -0.9542,
+            0.0,
+            -2.756
+          ],
+          "bbox_max": [
+            0.9542,
+            1.637,
+            2.756
+          ]
+        },
+        "Supply_Raft_Bamboo": {
+          "vertices": 1684,
+          "triangles": 854,
+          "ao_mean": 0.7436,
+          "bbox_min": [
+            -1.32,
+            0.0,
+            -3.652
+          ],
+          "bbox_max": [
+            1.32,
+            2.3054,
+            3.652
+          ]
+        },
+        "Cargo_Boat_Canopy": {
+          "vertices": 1286,
+          "triangles": 648,
+          "ao_mean": 0.7479,
+          "bbox_min": [
+            -1.06,
+            0.0,
+            -3.873
+          ],
+          "bbox_max": [
+            1.06,
+            2.42,
+            3.873
+          ]
+        }
+      }
+    },
+    "contact_sheet": {
+      "filename": "PG24_boats_v21_qa.jpg",
+      "drive_file_id": "1dlYPjrd0l-zNJDZsyzTN27aRjAvQ7MKj",
+      "view_url": "https://drive.google.com/file/d/1dlYPjrd0l-zNJDZsyzTN27aRjAvQ7MKj/view?usp=drivesdk",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1080",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "size_bytes": 505822,
+      "sha256": "fea1af0e4e831e85f0a0d307c2088fbfacedee4f39e1ff04b0011620f11f5e13",
+      "visually_inspected": true,
+      "displayed_inline": true
+    }
+  },
+  "official_pg30_v21_audit": {
+    "auditor_script": "qa_buildings_env_audit_pack_v21.py",
+    "audit_pack_version": "21.0.0",
+    "audit_pack_drive_id": "1p6wK5qJ89K_EkXSbe23O8KslXGzXWXCM",
+    "glb_gates": "36/36 PASS (G1..G36)",
+    "jpg_gates": "14/14 PASS (I1..I14)",
+    "json_gates": "14/14 PASS (J1..J14)",
+    "triad_hard_gates_passed": 64,
+    "triad_hard_gates_total": 64,
+    "pass_rate_pct": 100.0
+  },
+  "v21_upgrades": [
+    "Re-orthonormalized NORMAL and float64 Gram-Schmidt MikkTSpace TANGENT frames across all 3 Hoang Giang vessels (Fishing_Boat_Nan 519t, Supply_Raft_Bamboo 854t, Cargo_Boat_Canopy 648t; total 2,021/3,500 tris, 1 Draw Call).",
+    "Refined waterline damp-hull and under-canopy Stylized PBR Vertex AO (COLOR_0 VEC4 UNSIGNED_BYTE normalized, ao_mean = 0.7426 inside [0.60..0.85]) while trimming -12 B vs v20 (703,076 B) with 0 B BIN bloat.",
+    "Certified 64/64 Triad Hard Gates on Official PG30 v21.0.0 (36/36 GLB including G35/G36, 14/14 JPG including I14 center-canvas detail density, 14/14 JSON including J14 finiteness/hygiene), closing 11/11 Priority 3D Pool PG16..PG26 in Wave v21."
+  ]
+}

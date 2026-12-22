@@ -1,0 +1,98 @@
+{
+  "schema_version": "28.0.0",
+  "job_id": "REFINE_PG04_v28",
+  "task_id": "PG04",
+  "asset_name": "Audio SFX Specification (Sử Việt Kiến Quốc — Chương I: Âu Lạc)",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG05",
+  "worker_id": "pg05_5b8d",
+  "version": "28.0.0",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-19T07:45:42Z",
+  "baseline_reference": {
+    "filename": "audio_sfx_spec_v27.json",
+    "drive_file_id": "1-ccU1c2E5tFH5oDrgSozqIwslhYNx5d1",
+    "size_bytes": 197867,
+    "top_level_keys": 108,
+    "preserved_v27_keys": "108/108 (100%)"
+  },
+  "upstream_sync_references": {
+    "pg28_v28_lighting_presets": {
+      "drive_file_id": "1-ntPVuixzcGkv_PX_ivDuFXkYO2TFOTB",
+      "sha256": "109ee374911c8085a070c4c63d8b22e7e2a1c8eee4372a2a37c0c236a69e382a",
+      "ubo_struct": "AuLacLightingV28UBO",
+      "ubo_bytes": 1632,
+      "ubo_vec4_slots": 102,
+      "ubo_uniforms": 104,
+      "v28_new_slots": [
+        "Slot 98 (1568 B): uCoLoaMoatLotusCaustics",
+        "Slot 99 (1584 B): uDongSonLacquerGoldSheen",
+        "Slot 100 (1600 B): uRedRiverDawnMistScattering",
+        "Slot 101 (1616 B): uAuLacBrazierEmberFlicker"
+      ]
+    },
+    "pg30_v28_audit_pack": {
+      "filename": "qa_buildings_env_audit_pack_v28.py",
+      "drive_file_id": "1f29I80S1OZIjXcdkpGxWqJ-X0zGfKcf3",
+      "version": "28.0.0",
+      "triad_gates": 92
+    },
+    "pg05_v28_palace": {
+      "filename": "bld_palace_l1_l3_v28.glb",
+      "drive_file_id": "1F3QTs08mhZHsZukI4UrhWNTtMzC-msrc"
+    }
+  },
+  "deliverables": {
+    "spec_filename": "audio_sfx_spec_v28.json",
+    "spec_drive_file_id": "1BRAaxWW2XsoZt6pU0hBQn2cALDVfiHhm",
+    "spec_view_url": "https://drive.google.com/file/d/1BRAaxWW2XsoZt6pU0hBQn2cALDVfiHhm/view?usp=drivesdk",
+    "spec_size_bytes": 206574,
+    "spec_sha256": "1cfd1da22e2ee11d4c340d99f1271ceb7b8b922ffd928f6f642863b207992c2d",
+    "top_level_keys": 113,
+    "new_v28_modules": [
+      "v28_moat_lotus_caustics_acoustic_coupling",
+      "v28_dong_son_lacquer_gold_sheen_foley",
+      "v28_red_river_dawn_mist_hf_absorption",
+      "v28_aulac_brazier_ember_flicker_synth",
+      "v28_cross_spec_sync_manifest"
+    ],
+    "contact_sheet_filename": "PG04_audio_sfx_v28_qa.jpg",
+    "contact_sheet_drive_file_id": "1IEO7YQNvZVRF7cLXQ5qyLflrgiTdMBzj",
+    "contact_sheet_view_url": "https://drive.google.com/file/d/1IEO7YQNvZVRF7cLXQ5qyLflrgiTdMBzj/view?usp=drivesdk",
+    "contact_sheet_size_bytes": 527385,
+    "contact_sheet_sha256": "44bc8dc84ce054478689bda8a137fc09f28fca14bbc365b4caf012e40feb062d",
+    "contact_sheet_dimensions": "1600x1200",
+    "contact_sheet_chroma": "4:4:4"
+  },
+  "dsp_mastering_envelope": {
+    "sample_rate_hz": 48000,
+    "bit_depth": 24,
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -1.2,
+    "polyphony_voices_total": 48,
+    "bus_count": 7,
+    "max_lfo_rate_hz": 1.14,
+    "lfo_safety_cap_hz": 1.28,
+    "dc_offset_max": 0.0
+  },
+  "contact_sheet_metrics": {
+    "luma_dynamic_range": 0.7033,
+    "rgb_std": 0.1508,
+    "laplacian_sharpness": 3654.58,
+    "luma_entropy_bits": 5.174,
+    "midtone_spread": 0.182,
+    "edge_density": 0.1225,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0,
+    "chroma_444": true
+  },
+  "qa_audit_summary": {
+    "audit_pack_version": "28.0.0",
+    "pg04_self_gates": "20/20 PASS",
+    "spec_json_gates": "21/21 PASS",
+    "jpg_gates": "21/21 PASS",
+    "report_json_gates": "21/21 PASS",
+    "combined_score": "62/62 PASS (100.0%)",
+    "verdict": "PASS"
+  }
+}

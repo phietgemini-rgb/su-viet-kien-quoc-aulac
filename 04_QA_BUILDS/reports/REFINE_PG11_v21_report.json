@@ -1,0 +1,95 @@
+{
+  "schema_version": "21.0.0",
+  "version": "21.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG08",
+  "task_id": "PG11",
+  "job_id": "REFINE_PG11_v21",
+  "worker_id": "pg08_a7f3",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "asset_name": "Doanh Trại Quân Đội Âu Lạc (L1-L3)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE4 / Manor Lords)",
+  "created_at_utc": "2026-12-18T19:08:40Z",
+  "completed_at_utc": "2026-12-18T19:08:40Z",
+  "supersedes": {
+    "glb_file": "bld_barracks_l1_l3_v20.glb",
+    "glb_drive_id": "1Z0JEx1__npsjOb690wXb45IlDVpTJuVE",
+    "report_file": "REFINE_PG11_v20_report.json",
+    "report_drive_id": "1SKYka8wBMxu2MozVGn-Jdt_sjasZdMXG"
+  },
+  "lock_lifecycle": {
+    "lock_file": "REFINE_PG11_v21.lock.json",
+    "lock_drive_id": "12hMrZLwtlBbh4Bx_BG8VilFNaLt4QzPB",
+    "locked_at_utc": "2026-12-18T19:06:10Z",
+    "released_at_utc": "2026-12-18T19:08:40Z"
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "bld_barracks_l1_l3_v21.glb",
+      "drive_id": "1mZqDtZCBfzaMeOVI4ZBGv8taQaWZiM-H",
+      "drive_url": "https://drive.google.com/file/d/1mZqDtZCBfzaMeOVI4ZBGv8taQaWZiM-H/view?usp=drivesdk",
+      "bytes": 835068,
+      "delta_vs_v20_bytes": -38964,
+      "sha256": "f4554b006d49679df0c1d59cc687176fcaa1cb31b0eabe2ee6ef746d39089116",
+      "triangles_total": 3031,
+      "vertices_total": 5995,
+      "draw_calls": 1,
+      "nan_inf_count": 0,
+      "crease_angle_deg": 36.0,
+      "max_ortho_err": 6e-08,
+      "max_tangent_len_err": 6e-08,
+      "normal_map_neg_z_pct": 0.0,
+      "normal_map_max_dev": 0.0,
+      "levels": {
+        "Level_1": {
+          "mesh_name": "Barracks_RecruitCamp_L1",
+          "vertices": 1231,
+          "triangles": 625,
+          "bbox_min": [-2.8, 0.0, -2.595],
+          "bbox_max": [2.8, 4.118, 2.595],
+          "pivot_xz_err": 0.0,
+          "ao_mean": 0.7856
+        },
+        "Level_2": {
+          "mesh_name": "Barracks_GarrisonHall_L2",
+          "vertices": 1773,
+          "triangles": 896,
+          "bbox_min": [-3.4145, 0.0, -2.855],
+          "bbox_max": [3.4145, 5.024, 2.855],
+          "pivot_xz_err": 0.0,
+          "ao_mean": 0.7906
+        },
+        "Level_3": {
+          "mesh_name": "Barracks_RoyalGuardCitadel_L3",
+          "vertices": 2991,
+          "triangles": 1510,
+          "bbox_min": [-3.87, 0.0, -3.23],
+          "bbox_max": [3.87, 6.734, 3.23],
+          "pivot_xz_err": 0.0,
+          "ao_mean": 0.8086
+        }
+      }
+    },
+    "contact_sheet": {
+      "filename": "PG11_barracks_v21_qa.jpg",
+      "drive_id": "1ciFjw29EZdtySYyZEr4na1SuZc-nthDZ",
+      "drive_url": "https://drive.google.com/file/d/1ciFjw29EZdtySYyZEr4na1SuZc-nthDZ/view?usp=drivesdk",
+      "bytes": 759650,
+      "sha256": "2e1125d2b97cbb92d53b1adbd928789518cb2ef7d830b5b31948865d9a2d1bf4",
+      "resolution": "1600x1040",
+      "chroma_subsampling": "4:4:4",
+      "jpeg_quality": 95
+    }
+  },
+  "upgrades_v21": [
+    "Consolidated PG11 Au Lac Barracks L1-L3 into a single Stylized PBR material (1 draw call vs 2 in v20) and reduced GLB payload by -38,964 B (-4.46%, 874,032 B -> 835,068 B) while preserving full architectural fidelity across Level_1 Recruit Camp (625 tris), Level_2 Garrison Hall (896 tris), and Level_3 Royal Guard Citadel (1,510 tris; 3,031/3,500 tris total).",
+    "Upgraded military landmarks across all tiers: curved Au Lac boat-roofs, timber palisade stakes, straw-and-bronze training dummies, ceremonial Dong Son Bronze War Drum on the drill court, flanking pointed guard towers, 4 bronze-capped corner bastions with emissive beacon braziers, crimson-gold military banners, and Sun-Star bronze gable crest.",
+    "Packed 4 lossless 512x512 PNG PBR textures (0.0% negZ & 0.0 max unit deviation on Normal map, 100% 4x2 atlas coverage), exact 0.0m bottom-center XZ/Y pivot, 36-deg smooth normals, Gram-Schmidt tangents (max ortho err 6e-8), and normalized COLOR_0 Vertex AO; visually verified 6-panel linear PBR QA contact sheet (QA PASS)."
+  ],
+  "qa_audit": {
+    "glb_valid": true,
+    "visual_qa": "PASS",
+    "overall_status": "PASS"
+  }
+}

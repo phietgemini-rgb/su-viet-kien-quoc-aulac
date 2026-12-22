@@ -1,0 +1,85 @@
+{
+  "task_id": "REFINE_PG07_v20",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "version": "20.0",
+  "milestone": "Cột mốc v20.0 (Forsyth GPU Cache + Toksvig Specular AA & Curvature Micro-AO)",
+  "worker_id": "pg07_f20b",
+  "schedule_slot": "AULAC_PG07",
+  "completed_at": "2026-12-18T08:54:10Z",
+  "status": "PASSED",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "previous_baseline": {
+    "task_id": "REFINE_PG07_v19",
+    "glb_file": "bld_rice_farm_l1_l3_v19.glb",
+    "glb_file_id": "1eCNHZ_A58OIKq2-fXSXYy79igxIpNRR0",
+    "report_file_id": "1MwU5gLYHax4la32RNcDGMEFwmyrD9CN9",
+    "size_bytes": 1563784
+  },
+  "outputs": {
+    "glb_file": "bld_rice_farm_l1_l3_v20.glb",
+    "glb_file_id": "1bPR5myN4LXCRjKG3Aiv35a_P_lqkvj2m",
+    "glb_url": "https://drive.google.com/file/d/1bPR5myN4LXCRjKG3Aiv35a_P_lqkvj2m/view?usp=drivesdk",
+    "glb_size_bytes": 1556972,
+    "glb_sha256": "0492afc1f25d5f3e8f812a9548653df9a8d3461c1719d91e9c5c58e34b0182c2",
+    "qa_contact_sheet": "PG07_farm_v20_qa.jpg",
+    "qa_file_id": "1FZiq4E1NvH7t278dKWHD_Ni3Sl24PODE",
+    "qa_url": "https://drive.google.com/file/d/1FZiq4E1NvH7t278dKWHD_Ni3Sl24PODE/view?usp=drivesdk",
+    "qa_size_bytes": 410825,
+    "qa_sha256": "43a3394b616d436f4d4419da788b5f97035ceafc0ff302fd6a227a0a2acfa130",
+    "lock_file_id": "1RCzcMMtguoLASJuQgj4EtEAQUTQNPMUZ"
+  },
+  "v20_upgrades": [
+    "Forsyth Linear-Speed GPU Post-Transform Vertex Cache Optimization (32-entry FIFO) + Vertex Fetch Locality Reordering across all 12/12 primitives: reduced ACMR 1.9871 -> 1.9743 and reached theoretical optimal ATVR 1.0000 (cache misses 6,955 -> 6,910 = exact vertex count)",
+    "Toksvig Specular Anti-Aliasing baked into ORM Roughness (G) channel from 3x3 normal variance (+0.00372 mean roughness delta) to eliminate RTS zoom-out specular shimmering on thatch, ironwood, and boat tiles",
+    "Normal-Curvature Micro-Cavity AO baked into ORM Occlusion (R) channel (-0.00631 mean concave crevice darkening) while preserving Metallic (B) 100% bit-exact",
+    "Retained explicit Lengyel orthogonalized VEC4 TANGENT on 12/12 primitives (max_tangent_ortho_err = 1e-7, max_vert_normal_dev = 0.0), 4/4 Lossless Adaptive 5-Filter PNG Normal Maps (normal_max_dev = 0.00609), and glTF 2.0 asset.extras metadata at 1,556,972 B (1.485 MB <= 1.50 MB, -6,812 B lighter than v19)"
+  ],
+  "metrics": {
+    "total_tris": 3500,
+    "total_verts": 6910,
+    "indexed_uint16_primitives": 12,
+    "explicit_vec4_tangents_primitives": 12,
+    "max_vert_normal_dev": 0.0,
+    "max_tangent_ortho_err": 1e-07,
+    "acmr_before": 1.9871,
+    "acmr_after": 1.9743,
+    "atvr_before": 1.0065,
+    "atvr_after": 1.0,
+    "cache_misses_before": 6955,
+    "cache_misses_after": 6910,
+    "toksvig_mean_roughness_delta": 0.00372,
+    "curvature_mean_ao_delta": -0.00631,
+    "materials": 4,
+    "embedded_textures": 13,
+    "texture_resolution": "512x512",
+    "normal_maps_lossless_png": 4,
+    "albedo_orm_jpeg_q": 89,
+    "emissive_jpeg_q": 94,
+    "normal_max_dev": 0.00609,
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "hierarchy": "bld_rice_farm_l1_l3_Root -> [Level_1, Level_2, Level_3]",
+    "levels": {
+      "Level_1": {
+        "tris": 644,
+        "verts": 1270,
+        "draw_calls": 4,
+        "bounds_m": [5.6, 3.176, 5.52]
+      },
+      "Level_2": {
+        "tris": 948,
+        "verts": 1866,
+        "draw_calls": 4,
+        "bounds_m": [5.6, 4.72, 5.75]
+      },
+      "Level_3": {
+        "tris": 1908,
+        "verts": 3774,
+        "draw_calls": 4,
+        "bounds_m": [5.66, 6.26, 5.9]
+      }
+    }
+  },
+  "visual_qa_verified": true
+}

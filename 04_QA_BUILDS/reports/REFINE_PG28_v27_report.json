@@ -1,0 +1,79 @@
+{
+  "job_id": "REFINE_PG28_v27",
+  "base_task_id": "PG28",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg06_7a3d",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-19T04:34:05Z",
+  "completed_at_utc": "2026-12-19T04:36:30Z",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "supersedes": {
+    "previous_job_id": "REFINE_PG28_v26",
+    "previous_file_id": "1fwHv-JPO5rA_Xu6M6B05sTwj6V-EXRwC",
+    "previous_report_id": "1ObWFCxWThybbgxhzXPtrP5re4SDuX5Td"
+  },
+  "audit_pack_reference": {
+    "task_id": "REFINE_PG30_v27",
+    "script_name": "qa_buildings_env_audit_pack_v27.py",
+    "drive_file_id": "1dKDbSVyL_0eg3OL_gVwzKYTRCQ-Th1FC",
+    "triad_hard_gates": "88/88 (48 GLB + 20 JSON + 20 JPG)"
+  },
+  "deliverables": {
+    "lighting_presets_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "folder": "02_ASSETS_3D/environment",
+      "drive_file_id": "1egFtBmKLAExMfJsXK-OWDmc9-GSFGWzL",
+      "view_url": "https://drive.google.com/file/d/1egFtBmKLAExMfJsXK-OWDmc9-GSFGWzL/view?usp=drivesdk",
+      "size_bytes": 242690,
+      "sha256": "3b68510d935846fd8a9572913b688742c6df3c3496312bd39d20d3c13b38abc1",
+      "schema_version": "27.0.0",
+      "top_level_keys": 153,
+      "preserved_v26_keys": "147/147",
+      "json_depth": 6
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_env_lighting_v27_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1No4HJwkdXd2jRCUNkiKIBbtiNx4BGaur",
+      "view_url": "https://drive.google.com/file/d/1No4HJwkdXd2jRCUNkiKIBbtiNx4BGaur/view?usp=drivesdk",
+      "size_bytes": 444768,
+      "sha256": "b52b93b45d36334c63fcd87382c79d59f6720518ae578ffa3040ad8ef6489b92",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "chroma_444": true,
+      "laplacian_sharpness": 2125.11,
+      "edge_density": 0.112,
+      "visual_inspection": "PASS (zero overlap/clipping across all 4 panels)"
+    }
+  },
+  "ubo_specification": {
+    "ubo_name": "AuLacLightingV27UBO",
+    "extends": "AuLacLightingV26UBO",
+    "layout": "std140",
+    "total_bytes": 1568,
+    "vec4_slots": 98,
+    "total_uniforms": 100,
+    "new_slots": [
+      "Slot 94 (1504 B): uCoLoaTerracottaGlazeDew",
+      "Slot 95 (1520 B): uDongSonBronzeDrumFresnel",
+      "Slot 96 (1536 B): uRedRiverMonsoonCanopySSS",
+      "Slot 97 (1552 B): uAuLacTorchSmokeVolumetric"
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 1.12,
+      "lfo_cap_hz": 1.28,
+      "aces_peak_luma": 0.912,
+      "aces_cap": 0.930,
+      "rts_rim_contrast_range": "5.52x-7.18x (>= 5.10x floor)"
+    }
+  },
+  "audit_results": {
+    "pg28_self_gates": "20/20 PASS",
+    "pg30_v27_json_gates": "20/20 PASS (incl. J20 No-Duplicate-Keys & UTF-8 No-BOM)",
+    "pg30_v27_jpg_gates": "20/20 PASS (incl. I20 SOF 8-bit 3-Ch RGB 4:4:4)",
+    "combined_score": "60/60 PASS (100.0%)"
+  },
+  "lock_file_id": "1dYb0lE3KNuT_Y-BIdyCB15R4M1fA2p_5"
+}

@@ -1,0 +1,78 @@
+{
+  "task_id": "REFINE_PG09_v18",
+  "pg_id": "PG09",
+  "version": "v18",
+  "asset_name": "Bến Đò & Quân Cảng Sông Hồng (River Dock L1-L3)",
+  "worker_id": "pg06_2f8c",
+  "schedule_id": "AULAC_PG06",
+  "completed_at_utc": "2026-12-18T13:46:15Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v18.py (v18.0.0 — 52 Triad Hard Gates)",
+  "status": "PASS",
+  "score": 100.0,
+  "deliverables": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v18.glb",
+      "drive_id": "18oEaCqy9gYWdacRMJ8ZvJM1q2PqegLz3",
+      "url": "https://drive.google.com/file/d/18oEaCqy9gYWdacRMJ8ZvJM1q2PqegLz3/view?usp=drivesdk",
+      "size_bytes": 768520,
+      "size_kb": 750.51,
+      "delta_vs_v17_bytes": -1344,
+      "sha256": "eb6fe9f7de2916337b470aedfb69a5fc85806048f52934b2fb18772fd92c7514"
+    },
+    "contact_sheet": {
+      "filename": "PG09_dock_qa_v18.jpg",
+      "drive_id": "1rhQI-SCjKb-_J8vY-uKN59BOdR67kMHC",
+      "url": "https://drive.google.com/file/d/1rhQI-SCjKb-_J8vY-uKN59BOdR67kMHC/view?usp=drivesdk",
+      "size_bytes": 497423,
+      "size_kb": 485.76,
+      "dimensions": "1600x1080",
+      "sha256": "8b6f3e1ddbd431c7c854ef0905745662c2827ca350a11bbf7a590b00b90b3605"
+    }
+  },
+  "audit_results": {
+    "glb_gates_passed": 30,
+    "glb_gates_total": 30,
+    "jpg_gates_passed": 11,
+    "jpg_gates_total": 11,
+    "total_gates_passed": 41,
+    "total_gates_checked": 41,
+    "glb_metrics": {
+      "total_tris": 3500,
+      "poly_budget": 3500,
+      "total_verts": 7086,
+      "verts_welded_vs_v17": -28,
+      "draw_calls": 1,
+      "min_y": 0.0,
+      "pivot_xz_offset_m": 0.0,
+      "max_ortho_err": 4.88e-08,
+      "max_tangent_len_err": 8.32e-08,
+      "normal_map_max_dev": 0.001031,
+      "normal_neg_z_pct": 0.0,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0,
+      "mean_winding_dot": 0.9998,
+      "bin_bloat_bytes": 0,
+      "orm_roughness_mean": 0.6758,
+      "vertex_ao_meshes": 3,
+      "vertex_ao_mean": 0.8132
+    },
+    "jpg_metrics": {
+      "luma_dynamic_range": 0.8302,
+      "rgb_std": 0.2912,
+      "laplacian_sharpness": 2276.86,
+      "chroma_spread": 0.1723,
+      "luma_entropy_bits": 6.305,
+      "midtone_spread": 0.6515,
+      "rgb_channel_ratio": 1.127,
+      "edge_density": 0.1145,
+      "bytes_per_pixel": 2.3029,
+      "min_quadrant_std": 0.2087
+    }
+  },
+  "v17_to_v18_upgrades": [
+    "Exact-duplicate vertex welding across Level_1..Level_3 (7,114 -> 7,086 verts, -28 verts; GLB 769,864 B -> 768,520 B, -1,344 B) preserving 3,500/3,500 Hero tris.",
+    "Upgraded baked COLOR_0 Vertex AO across 3/3 levels with Red River waterline moisture gradient (y < 0.85m), warm dock lantern-bounce tint, and upper watchtower finial highlight (mean 0.8132).",
+    "Re-orthogonalized MikkTSpace Gram-Schmidt VEC4 tangents (max_ortho_err 4.88e-08) and verified 30/30 GLB + 11/11 JPG = 41/41 PASS on Official Audit Pack v18.0.0."
+  ]
+}

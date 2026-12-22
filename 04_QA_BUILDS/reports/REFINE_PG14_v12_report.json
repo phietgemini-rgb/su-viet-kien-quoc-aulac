@@ -1,0 +1,94 @@
+{
+  "job_id": "REFINE_PG14_v12",
+  "base_task_id": "PG14",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG14",
+  "worker_id": "pg14_3f8a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "qa_status": "PASS",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "wave": "v12",
+  "started_at_utc": "2026-12-18T02:52:15Z",
+  "completed_at_utc": "2026-12-18T02:56:00Z",
+  "asset_name": "Tháp Nỏ Liên Châu Cao Lỗ (L1-L3) kèm node turret xoay 360 độ",
+  "asset_category": "buildings",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3.glb",
+      "drive_file_id": "1dgGUlCtdFKM7VX1Fx7P-RzNAQpm9o6Su",
+      "drive_url": "https://drive.google.com/file/d/1dgGUlCtdFKM7VX1Fx7P-RzNAQpm9o6Su/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 304020,
+      "size_kb": 296.9,
+      "sha256": "3e0135716fb9e19e90e1630c20017c64dfaf207c20d737b5b95e431cc7510ce5"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG14_tower_v12_qa.jpg",
+      "drive_file_id": "1XhLT9fRV426ma8EUD2H7tc6DEt3z6ply",
+      "drive_url": "https://drive.google.com/file/d/1XhLT9fRV426ma8EUD2H7tc6DEt3z6ply/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1040",
+      "format": "JPEG_Q95",
+      "size_bytes": 222231,
+      "size_kb": 217.0,
+      "sha256": "3ae8b499efc5071f278ec2b69d1dd0cd127b6933ba9da073d4e4b0eb23688113"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG14_v12.lock.json",
+      "drive_file_id": "1XcUZB4slEMxoSZ5E-Ne868qv0D6ekxJq",
+      "drive_url": "https://drive.google.com/file/d/1XcUZB4slEMxoSZ5E-Ne868qv0D6ekxJq/view?usp=drivesdk"
+    }
+  },
+  "baseline_comparison": {
+    "baseline_report_id": "15Wwdm6qKfatCITNmCe_i3XtKvxtfK56C",
+    "baseline_job_id": "REFINE_PG14_v11",
+    "baseline_worker_id": "pg17_8b4a",
+    "baseline_completed_at_utc": "2026-12-18T01:09:45Z",
+    "improvements": [
+      "Khôi phục đúng cấu trúc phân cấp CrossbowTower_Root -> [Level_1, Level_2, Level_3, turret] để node turret xoay độc lập 360 độ (bản v11 bị đổi tên thành Turret_Lanterns_Emissive_FX).",
+      "Chuyển toàn bộ lưới từ flat-shaded đỉnh tách rời (5.088 đỉnh, 0,0% smooth shared ở v11) sang smooth shared vertices (935 đỉnh UINT16, 100,0% smooth normal ratio) với góc vát <= 38 độ.",
+      "Chuẩn hóa tâm tọa độ về gốc mặt đất (0.0, 0.0, 0.0) và thu gọn khung bao đối xứng [-2.8768, 0.0, -2.8768] -> [2.8768, 8.78, 2.8768] m (khắc phục lỗi lệch trục X -10.71..+10.71 m ở v11).",
+      "Giảm dung lượng GLB từ 655.052 bytes (639,7 KB) xuống 304.020 bytes (296,9 KB) (-53,6%) trong khi vẫn giữ đầy đủ 4 kênh PBR 512px (Albedo, Normal, ORM, Emissive) và hệ thống phát sáng chiến trận đêm (lò than đồng L3, 4 lồng đèn treo, đầu nỏ lửa 5 mũi Cao Lỗ)."
+    ]
+  },
+  "binary_audit": {
+    "pbr_v12_score": 100.0,
+    "hard_gates_passed": 10,
+    "hard_gates_total": 10,
+    "failed_gates": [],
+    "triangles_total": 1608,
+    "triangles_by_node": {
+      "Level_1": 328,
+      "Level_2": 272,
+      "Level_3": 640,
+      "turret": 368
+    },
+    "active_level_triangles": 1008,
+    "active_level_triangles_limit": 2800,
+    "vertices_total": 935,
+    "index_component_type": "UINT16",
+    "smooth_normal_ratio_pct": 100.0,
+    "draw_calls_total": 4,
+    "active_level_draw_calls": 2,
+    "max_texture_px": 512,
+    "embedded_textures": [
+      "Albedo_512px",
+      "Normal_512px",
+      "ORM_512px",
+      "Emissive_512px"
+    ],
+    "bbox_min_m": [-2.8768, 0.0, -2.8768],
+    "bbox_max_m": [2.8768, 8.78, 2.8768],
+    "pivot_m": [0.0, 0.0, 0.0],
+    "node_names": [
+      "CrossbowTower_Root",
+      "Level_1",
+      "Level_2",
+      "Level_3",
+      "turret"
+    ],
+    "nan_or_inf_count": 0
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "task_id": "REFINE_PG27_v19",
+  "asset_id": "PG27",
+  "asset_name": "env_coloa_heightmap",
+  "worker_id": "pg27_8f2c",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "contract_version": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1",
+  "target_version": "19.0",
+  "completed_at_utc": "2026-12-18T08:09:15Z",
+  "status": "PASS",
+  "deliverables": {
+    "glb": {
+      "filename": "env_coloa_heightmap.glb",
+      "drive_id": "17UONqDhyR6fdzMnOwEFD0AAMiiTfGAY3",
+      "url": "https://drive.google.com/file/d/17UONqDhyR6fdzMnOwEFD0AAMiiTfGAY3/view?usp=drivesdk",
+      "size_bytes": 308928,
+      "size_kb": 301.69,
+      "delta_vs_v18_bytes": -2764,
+      "delta_vs_v18_percent": -0.89,
+      "sha256": "f6ea020cd8b01374488a7223356ad83388a86a9a81c7732fbc6c0dc06dad6517"
+    },
+    "layout_json": {
+      "filename": "env_coloa_terrain_layout.json",
+      "schema_version": "19.0.0",
+      "drive_id": "16OBiKuqC0045V2VazYi2tGtoiGkORVm1",
+      "url": "https://drive.google.com/file/d/16OBiKuqC0045V2VazYi2tGtoiGkORVm1/view?usp=drivesdk",
+      "size_bytes": 223943,
+      "sha256": "5eec48f7df76de7893ceb16e14f44ae850611ff4c4b05d24b123fe0c32b0c69b"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG27_terrain_qa_v19.jpg",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "drive_id": "1LidlZDkTb51WT1I-HwJk0ntX1oUDwVXv",
+      "url": "https://drive.google.com/file/d/1LidlZDkTb51WT1I-HwJk0ntX1oUDwVXv/view?usp=drivesdk",
+      "size_bytes": 431514,
+      "sha256": "9161176d0820d6775b2f0a8c30c17376351758e745152d43329ae95084cab14c"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG27_v19.lock.json",
+      "drive_id": "1IKeJ1B0DtGyRSzOtSbHlo-THbH7QGLnP",
+      "url": "https://drive.google.com/file/d/1IKeJ1B0DtGyRSzOtSbHlo-THbH7QGLnP/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_audit": {
+    "triangles_total": 1490,
+    "triangles_terrain": 1458,
+    "triangles_water": 32,
+    "triangle_budget_max": 1500,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "draw_call_budget_max": 3,
+    "bbox_min_m": [-120.0, 0.0, -120.0],
+    "bbox_max_m": [120.0, 7.121, 120.0],
+    "water_plane_y_glb_m": 0.6,
+    "water_plane_y_world_m": 0.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "nan_or_inf_count": 0,
+    "textures_count": 7,
+    "textures_format": "7/7 pure 24-bit Lossless PNG (<=512px)",
+    "texture_sizes_bytes": {
+      "terrain_basecolor": 67148,
+      "terrain_normal": 87009,
+      "terrain_orm": 32367,
+      "terrain_emissive": 7470,
+      "water_basecolor": 34386,
+      "water_normal": 16632,
+      "water_orm": 12321
+    },
+    "max_normal_dev": 0.003868,
+    "normal_dev_threshold": 0.004,
+    "normal_maps_quantized": false,
+    "night_siege_emissive_anchors": 84
+  },
+  "v19_upgrades": [
+    "Added Twin Northern Moat-Sluice & Floodgate Aprons at (-42, -92) and (42, -92) with bronze-hooped spillway bars",
+    "Added Outer West Gate Guard Barbican Courtyard at (-98, 14) with stone-and-timber staging perimeter",
+    "Expanded Night Siege Emissive network from 78 to 84 warm anchors (+2 Northern Sluice lanterns, +2 Outer West Barbican guard torches at (-102,8)/(-102,20), +2 Inner Causeway lanterns at (0,36)/(0,-36))",
+    "Refined painterly palette quantization (terrain_basecolor=52, terrain_orm=28, water_basecolor=28, water_orm=28, terrain_emissive=22) with per-scanline adaptive lossless PNG encoding while keeping both normal maps 100% unquantized, reducing GLB size by -2,764 B (-0.89%) vs v18"
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "job_id": "REFINE_PG12_v25",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG10",
+  "worker_id": "pg10_02b5",
+  "version": "25.0.0",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-19T01:07:05Z",
+  "asset": {
+    "name": "Tường thành Cổ Loa — Thẳng & Góc L1–L3",
+    "glb_filename": "bld_wall_straight_corner.glb",
+    "glb_drive_url": "https://drive.google.com/file/d/1IPO89mH_hi_HlwMArTJCyauxM4ykiM7X/view?usp=drivesdk",
+    "qa_contact_sheet": "PG12_wall_qa_v25.jpg",
+    "qa_drive_url": "https://drive.google.com/file/d/19-fWR7IgY50Bt9QyOc6KS2YS-gOeEEJg/view?usp=drivesdk"
+  },
+  "style_contract": {
+    "contract_version": "ASSET_STYLE_CONTRACT.json v2.0",
+    "config_version": "PROJECT_CONFIG.json v2.1",
+    "preset": "Stylized PBR Painterly Realism (AoE IV / Manor Lords)"
+  },
+  "metrics": {
+    "total_tris": 2784,
+    "total_verts": 5224,
+    "draw_calls": 1,
+    "material_name": "mat_aulac_wall_pbr_v25",
+    "color_0_vertex_ao": "6/6",
+    "night_emissive_sources": 28,
+    "glb_bytes": 401200,
+    "glb_kb": 391.8,
+    "size_reduction_vs_v24_pct": -35.85,
+    "jpg_bytes": 297507,
+    "jpg_resolution": "1600x1080",
+    "normal_map_max_dev": 0.004115,
+    "nan_inf_errors": 0,
+    "pivot": "(0.0, min_y=0.0, 0.0)",
+    "axes": "+Y up, +Z forward, 1m scale",
+    "textures": {
+      "albedo": "512x512 JPEG Q92 (35,689 B)",
+      "normal": "512x512 Unit-Sphere PLTE-256 PNG (79,890 B)",
+      "orm": "512x512 PLTE-128 PNG (25,675 B)",
+      "emissive": "512x512 JPEG Q90 (6,351 B)"
+    }
+  },
+  "modules": [
+    {"name": "Straight_L1", "tris": 497, "verts": 884, "emissive": 2},
+    {"name": "Corner_L1", "tris": 513, "verts": 915, "emissive": 3},
+    {"name": "Straight_L2", "tris": 342, "verts": 684, "emissive": 4},
+    {"name": "Corner_L2", "tris": 336, "verts": 657, "emissive": 5},
+    {"name": "Straight_L3", "tris": 498, "verts": 971, "emissive": 6},
+    {"name": "Corner_L3", "tris": 598, "verts": 1113, "emissive": 8}
+  ],
+  "v25_upgrades": [
+    "L1: Outer sharpened wooden stake ditch fascia & inner bamboo quiver barrel on Straight_L1 and Corner_L1",
+    "L2: Outer timber buttress braces on Straight_L2/Corner_L2 & twin gilded Lac Bird roof-ridge finials on Corner_L2",
+    "L3: Bronze-reinforced stone machicolation corbels on Straight_L3, hanging Dong Son bronze alarm gong frame in Corner_L3 upper gallery, and 4 corner Tier-1 hanging siege lanterns (28 total Night Emissive sources)"
+  ],
+  "visual_qa_inspection": "PASS — verified all 6 modules via view_file; zero clipping, zero inverted faces, zero text overlap."
+}

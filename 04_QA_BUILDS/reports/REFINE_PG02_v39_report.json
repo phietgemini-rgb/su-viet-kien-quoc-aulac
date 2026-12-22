@@ -1,0 +1,85 @@
+{
+  "version": "39.0.0",
+  "job_id": "REFINE_PG02_v39",
+  "task_id": "PG02",
+  "wave": "v39",
+  "schedule": "AULAC_PG30",
+  "worker_id": "pg30_d0d5",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "started_at_utc": "2026-12-20T03:01:00Z",
+  "completed_at_utc": "2026-12-20T03:03:33Z",
+  "create_only_enforced": true,
+  "lock_file": {
+    "title": "REFINE_PG02_v39.lock.json",
+    "view_url": "https://drive.google.com/file/d/1eZEJX1QBDefB42XdOTDtjGJLq3m7mC9W/view?usp=drivesdk"
+  },
+  "baseline_v38": {
+    "title": "buildings_catalog_v38.json",
+    "size_bytes": 683895,
+    "top_level_keys": 244,
+    "max_depth": 7
+  },
+  "deliverables": {
+    "catalog_json": {
+      "title": "buildings_catalog_v39.json",
+      "folder": "01_DATA_REFS/specs",
+      "view_url": "https://drive.google.com/file/d/1o2LvA0NxuoxVwnMD2ncIQpaVuw_gtdQf/view?usp=drivesdk",
+      "size_bytes": 694089,
+      "sha256": "f654fee540602be94a67b019af5a7ee22ea13bed6cb336bf8edfe93252646493",
+      "schema_version": "39.0.0",
+      "top_level_keys": 251,
+      "v39_keys_added": 7,
+      "max_depth": 7,
+      "buildings_count": 10,
+      "tiers_count": 30,
+      "monotonic_ehp_and_cost": true
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG02_buildings_catalog_v39_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "view_url": "https://drive.google.com/file/d/1680pNjONX5x3BkqVATPpOThZLD0HJMxH/view?usp=drivesdk",
+      "size_bytes": 578152,
+      "sha256": "1fa167b0ebee7bbd0095553ecb89c2c8994c2f01b669c15d4c2c56cc97e43ec5",
+      "dimensions": "1600x1200",
+      "laplacian_sharpness": 3974.49,
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "visual_qa_verified": true
+    }
+  },
+  "wave_v39_sync": {
+    "official_audit_pack": {
+      "title": "qa_buildings_env_audit_pack_v39.py",
+      "view_url": "https://drive.google.com/file/d/1iWpoZTPswmwwL2xu0GAfGr2rk8BqWAG8/view?usp=drivesdk",
+      "triad_hard_gates": 136,
+      "self_tests": 132
+    },
+    "lighting_presets_v39": {
+      "title": "env_sky_lighting_presets.json",
+      "view_url": "https://drive.google.com/file/d/1ROPLWRQqsE88M_2e74izbFYSTICBg6QJ/view?usp=drivesdk",
+      "ubo_name": "AuLacLightingV39UBO",
+      "ubo_bytes_std140": 2336,
+      "ubo_vec4_count": 146,
+      "uniforms_count": 148,
+      "slots_added": [
+        "142: uCoLoaTerracottaEaveDewGlint (0.62 Hz)",
+        "143: uHoangGiangReedBankAmberDrift (0.76 Hz)",
+        "144: uDongSonFoundryEmberSpecular (0.86 Hz)",
+        "145: uCoLoaSpiralCitadelMoonRim (0.92 Hz)"
+      ],
+      "safety_bounds": {
+        "lfo_hz": "0.92 <= 1.28",
+        "aces_peak": "0.892 <= 0.93",
+        "rts_rim_ratio": "6.10x - 7.72x >= 5.10x"
+      }
+    }
+  },
+  "audit_results": {
+    "official_json_gates": "32/32 PASS",
+    "official_jpg_gates": "32/32 PASS",
+    "pg02_self_gates": "24/24 PASS",
+    "combined_applicable_gates": "88/88 PASS"
+  }
+}

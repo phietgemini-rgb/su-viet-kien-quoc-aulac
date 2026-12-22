@@ -1,0 +1,71 @@
+{
+  "task_id": "REFINE_PG30_v18",
+  "base_task": "PG30",
+  "wave": "v18",
+  "version": "18.0.0",
+  "status": "COMPLETED",
+  "worker_id": "pg12_4c7b",
+  "schedule": "AULAC_PG12",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "timestamp_utc": "2026-12-18T13:19:30Z",
+  "lock_file_id": "1FNiJQe7fYt0CC7qIgllBTNTGF1QrL9cu",
+  "deliverables": {
+    "audit_pack_script": {
+      "filename": "qa_buildings_env_audit_pack_v18.py",
+      "file_id": "1nb9Le-tNCE7GidKn0JJ0MFl0DctMhMFQ",
+      "view_url": "https://drive.google.com/file/d/1nb9Le-tNCE7GidKn0JJ0MFl0DctMhMFQ/view?usp=drivesdk",
+      "size_bytes": 80257,
+      "line_count": 1698,
+      "sha256": "9f6ff7acd7823def4487629914c7ab7eee9480013eaa3c7c45cb247e29049447",
+      "resolver_range": "v60 -> v1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v18_qa.jpg",
+      "file_id": "1on1l9sRcdD8WS5XgZOI7VwOjpww-ajem",
+      "view_url": "https://drive.google.com/file/d/1on1l9sRcdD8WS5XgZOI7VwOjpww-ajem/view?usp=drivesdk",
+      "dimensions": "1600x1200",
+      "size_bytes": 704453,
+      "sha256": "bedbe85160042768bea237337b80f2b6eb15d00a9a7f58b3d195051c2dd8b828",
+      "laplacian_sharpness": 6067.5,
+      "edge_density": 0.1793,
+      "bits_per_pixel": 2.9352,
+      "min_quadrant_std": 0.1642
+    }
+  },
+  "triad_audit_summary": {
+    "triad_gates_passed": 52,
+    "triad_gates_total": 52,
+    "glb_gates": "30/30 PASS (G1..G30)",
+    "json_gates": "11/11 PASS (J1..J11)",
+    "jpg_gates": "11/11 PASS (I1..I11)",
+    "self_tests": "48/48 PASS (T01..T48)",
+    "new_v18_gates": [
+      "G29_SAMPLER_FILTER_AND_WRAP_GUARD",
+      "G30_NODE_TRANSFORM_AND_SCENE_HYGIENE_GUARD",
+      "J11_UTC_TIMESTAMP_AND_KEY_HYGIENE_GUARD",
+      "I11_SUBSAMPLING_AND_QUADRANT_BALANCE_GUARD"
+    ],
+    "new_v18_self_tests": [
+      "T45_GLB_G29_INVALID_SAMPLER_FILTER",
+      "T46_GLB_G30_NEGATIVE_NODE_SCALE",
+      "T47_JSON_J11_BAD_UTC_TIMESTAMP",
+      "T48_JPG_I11_BLANK_QUADRANT_RENDER"
+    ]
+  },
+  "live_v18_benchmarks": {
+    "glb_target": "bld_palace_l1_l3_v18.glb",
+    "glb_file_id": "1sv12rJVytPfDcJFlD04LL55B8V7LQiW4",
+    "glb_sha256": "a900033c0533e3a651a9bd67c192f13f30ce3916971e395028285574445c8682",
+    "glb_tris": 3266,
+    "glb_draw_calls": 1,
+    "glb_result": "30/30 PASS",
+    "json_target": "REFINE_PG28_v18_report.json",
+    "json_file_id": "1EiWM1GqQ1NtHXdvpO15jvBM5mfLVtO5W",
+    "json_sha256": "0ca47b925f8ca594a088ee74403bf4b101eea3ecad59d91ada43f32330e1cc21",
+    "json_result": "11/11 PASS",
+    "jpg_target": "PG30_audit_v18_qa.jpg",
+    "jpg_result": "11/11 PASS"
+  },
+  "all_pass": true
+}

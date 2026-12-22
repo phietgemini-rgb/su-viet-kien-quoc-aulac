@@ -1,0 +1,82 @@
+{
+  "task_id": "REFINE_PG11_v35",
+  "wave": "v35",
+  "pool": "WAVE_V35_CLOSING",
+  "worker_id": "pg08_c74e",
+  "schedule": "AULAC_PG08",
+  "status": "COMPLETED_QA_PASS",
+  "completed_at_utc": "2026-12-19T19:58:30Z",
+  "asset_name": "Doanh Trại Luyện Binh Cổ Loa L1–L3 (Barracks)",
+  "baseline": {
+    "task_id": "REFINE_PG11_v34",
+    "glb_file": "bld_barracks_l1_l3_v34.glb",
+    "glb_file_id": "1Tcgrs682sgNuHXJv6F56LBAQ3aZHCp_E",
+    "size_bytes": 515480
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_barracks_l1_l3_v35.glb",
+      "file_id": "1hgtGiNkMP2TAF3cZHQm-QIKwNQACZM0-",
+      "size_bytes": 515480,
+      "delta_bytes_vs_v34": 0,
+      "sha256": "05a1a2da9cab7ba112d9516135a0dfa36ad9e44423c175f33a74286f6aee5c24"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG11_barracks_v35_qa.jpg",
+      "file_id": "12Gm8xJJ4Oc1gUT2HyC7km-jRNU-aH8h3",
+      "size_bytes": 441741,
+      "resolution": "1600x1200",
+      "sha256": "8799c0c10fa8cf83a8c9c96b528f75073da59d807b0083449aa825c4be51f9bb"
+    },
+    "qa_report": {
+      "filename": "REFINE_PG11_v35_report.json",
+      "file_id": "1N8NUT-3ILFhiu6Mx2WQbLYd2FNfxqUMD",
+      "size_bytes": 4631
+    },
+    "lock_released": {
+      "filename": "REFINE_PG11_v35.released.json",
+      "file_id": "1BmVGL3CoogvGwdUrz1lL7yAmkGflDTMT"
+    }
+  },
+  "metrics": {
+    "triangles": 3500,
+    "vertices": 7402,
+    "draw_calls": 1,
+    "buffer_views": 10,
+    "vbo_layout": "52-Byte Interleaved Core glTF 2.0 VBO",
+    "bin_bloat_bytes": 0,
+    "ao": {
+      "rays_per_vertex": 1024,
+      "bounces": 4,
+      "total_primary_rays": 7579648,
+      "l1_mean": 0.4364,
+      "l2_mean": 0.3164,
+      "l3_mean": 0.3304,
+      "global_mean": 0.3493,
+      "b4_delta": 0.00629
+    },
+    "tbn_float32": {
+      "method": "3-Pass Float64 + Deep Coupled Joint 3D (±3 ULP)",
+      "max_normal_len_err": 2.234e-08,
+      "max_tangent_len_err": 2.836e-08,
+      "max_ortho_err": 2.490e-08,
+      "normal_map_max_dev": 0.000015
+    },
+    "lighting_ubo": {
+      "struct": "AuLacLightingV35UBO",
+      "std140_bytes": 2080,
+      "vec4_count": 130,
+      "uniform_count": 132,
+      "new_slots": "126-129",
+      "max_lfo_hz": 1.00
+    }
+  },
+  "qa_audit": {
+    "audit_pack": "Official PG30 Audit Pack v35.0.0",
+    "glb_gates": "64/64 PASS",
+    "json_gates": "28/28 PASS",
+    "jpg_gates": "28/28 PASS",
+    "total_score": "120/120 PASS",
+    "visual_inspection": "PASS"
+  }
+}

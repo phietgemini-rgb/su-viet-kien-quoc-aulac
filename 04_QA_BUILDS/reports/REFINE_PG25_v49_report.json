@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1.0",
+  "version": "49.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "task_id": "REFINE_PG25_v49",
+  "milestone": "WAVE_V49_PRIORITY_POOL_3D_11_OF_11_COMPLETE",
+  "asset_id": "PG25",
+  "asset_name": "Bộ 5 Đạo Cụ Làng Âu Lạc (Village Props 5-Set: Torch Stand, Stone Well, Haystack, Wooden Cart, Water Jar)",
+  "wave": "Wave v49 Priority Pool",
+  "worker_id": "pg20_c7e2",
+  "schedule": "AULAC_PG20",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "locked_at_utc": "2026-12-20T21:04:10Z",
+  "lock_file_id": "167wx8fNH9_NmYZb7yrdP93ZKjKwWYzj_",
+  "completed_at_utc": "2026-12-20T21:07:15Z",
+  "create_only_enforced": true,
+  "baseline_v48": {
+    "filename": "env_village_props_v48.glb",
+    "drive_id": "16UFbiIDPgTTLO-h9lBQNFRhIu7TyeEBd",
+    "size_bytes": 392504,
+    "sha256": "a6467323598abf58100d31b436e8df5d677f48bf6ee26f1925e65d48d052c937"
+  },
+  "glb_metrics": {
+    "filename": "env_village_props_v49.glb",
+    "drive_id": "1y0n0-oPF2yPlYO5z9jKCXBqf3OnKVHdY",
+    "view_url": "https://drive.google.com/file/d/1y0n0-oPF2yPlYO5z9jKCXBqf3OnKVHdY/view?usp=drivesdk",
+    "size_bytes": 392460,
+    "size_kb": 383.26,
+    "delta_vs_v48_bytes": -44,
+    "delta_vs_v48_pct": -0.0112,
+    "sha256": "fef1d970a8b1221bb09f146cf8dd0f771c2a27b252e436ba13916f30d592cc5c",
+    "total_tris": 2075,
+    "total_verts": 3668,
+    "props_count": 5,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "bin_bloat_bytes": 0,
+    "textures_bytes": 183687,
+    "ao_rays_total": 7512064,
+    "ao_mean": 0.6033,
+    "ao_b20_delta": 1.11e-16,
+    "forsyth_atvr": 1.0,
+    "tbn_optimization": {
+      "method": "Symmetric 3-Pass (N->T, T->N, N->T Polish) Analytical Spherical-Shell + Tangent-Plane Closure N.T=0 + All-Axis +/-1 ULP Determinant-Cancellation Strict Global-Safe Pareto-Monotonic Float32",
+      "vertices_improved": 1823,
+      "max_angular_dev_rad": 4.5e-05,
+      "before": {
+        "max_n_err": 1.1763e-08,
+        "max_t_err": 1.4218e-08,
+        "max_o_err": 2.198e-08,
+        "max_det_err": 3.4519e-08
+      },
+      "after": {
+        "max_n_err": 8.8908e-09,
+        "max_t_err": 1.3106e-08,
+        "max_o_err": 2.198e-08,
+        "max_det_err": 3.3553e-08
+      }
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV48UBO",
+    "presets_filename": "env_sky_lighting_presets.json",
+    "presets_version": "48.0.0",
+    "presets_sha256": "35155aaf6a8a0db837b8a783ed796d49c1ca874526d379987e84ef1cd2ad930f",
+    "std140_bytes": 2912,
+    "vec4_slots": 182,
+    "uniforms_count": 184,
+    "primary_slots": [
+      "S178: uCoLoaTerracottaRampartDawnWarmth (0.44 Hz, ACES 0.869, Rim 6.64x)",
+      "S179: uHoangGiangReedEstuaryMistCaustic (0.58 Hz, ACES 0.874, Rim 7.48x)",
+      "S181: uCoLoaSpiralCitadelWatchfireRim (0.75 Hz, ACES 0.879, Rim 8.38x)"
+    ]
+  },
+  "qa_jpg_metrics": {
+    "filename": "PG25_village_props_v49_qa.jpg",
+    "drive_id": "1F_RkCOhS_DO_P0g5U6yCRWGBMr6s06J6",
+    "view_url": "https://drive.google.com/file/d/1F_RkCOhS_DO_P0g5U6yCRWGBMr6s06J6/view?usp=drivesdk",
+    "size_bytes": 351954,
+    "size_kb": 343.71,
+    "sha256": "7cef3dec9a5ff88af6ea6d48462337aa28602359c3c36573e62cfe0b4e5cac70",
+    "dimensions": "1600x1200",
+    "format": "JPEG Q95 4:4:4 EXIF=1",
+    "laplacian_sharpness": 1303.64,
+    "visual_qa": "PASS_ZERO_OVERLAP"
+  },
+  "official_pg30_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v50.py",
+    "audit_pack_version": "50.0.0",
+    "audit_pack_drive_id": "1WmP9cNBEHgJbnkgkrHmFahkCpBbGgVZA",
+    "glb_gates": "94/94 PASS",
+    "json_gates": "43/43 PASS",
+    "jpg_gates": "43/43 PASS",
+    "triad_total": "180/180 PASS"
+  }
+}

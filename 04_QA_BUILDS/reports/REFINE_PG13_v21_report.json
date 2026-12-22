@@ -1,0 +1,152 @@
+{
+  "schema_version": "21.0.0",
+  "job_id": "REFINE_PG13_v21",
+  "task_id": "PG13",
+  "asset_name": "Cổng Thành & Cầu Rút Cổ Loa (L1–L3)",
+  "category": "buildings",
+  "wave": "v21",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG13",
+  "worker_id": "pg13_a3c8",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v21.py",
+    "version": "21.0.0",
+    "url": "https://drive.google.com/file/d/1p6wK5qJ89K_EkXSbe23O8KslXGzXWXCM/view?usp=drivesdk",
+    "triad_gates_spec": "64 Triad Hard Gates (36 GLB + 14 JSON + 14 JPG)"
+  },
+  "status": "PASS",
+  "qa_verdict": "PASS",
+  "score": 100.0,
+  "completed_at_utc": "2026-12-18T18:33:00Z",
+  "baseline": {
+    "task_id": "REFINE_PG13_v20",
+    "glb_filename": "bld_gatehouse_l1_l3_v20.glb",
+    "glb_url": "https://drive.google.com/file/d/1OM8vBAW7eWtdnNnAUls1E-jLIbrNrMpP/view?usp=drivesdk",
+    "glb_size_bytes": 840356,
+    "report_url": "https://drive.google.com/file/d/1cWpqWl1X9S8sN01BX7k11XyaMQ0RdPxF/view?usp=drivesdk"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_gatehouse_l1_l3_v21.glb",
+      "url": "https://drive.google.com/file/d/1eHGLKh9-8R-jUcPj-AtMbwfRwOi7Gtmt/view?usp=drivesdk",
+      "size_bytes": 781704,
+      "size_kb": 763.38,
+      "delta_bytes_vs_v20": -58652,
+      "delta_pct_vs_v20": -6.98,
+      "sha256": "af915c6e73f971833349ccccdb0ebd5bec6d0273cef2efd93acad23b5a1dae71"
+    },
+    "contact_sheet": {
+      "filename": "PG13_gatehouse_v21_qa.jpg",
+      "url": "https://drive.google.com/file/d/10u6Ly92VS3XlQ8BInZifyev5O1OMGlpg/view?usp=drivesdk",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 4:4:4 RGB",
+      "size_bytes": 473696,
+      "size_kb": 462.59,
+      "sha256": "8de5f8a2a1f1bf2045a629e1449ff22e38d12aa565c41a01a6fc31303171a166"
+    }
+  },
+  "audit_scorecard": {
+    "glb_gates": "36/36 PASS (G1..G36, incl. G35 Asset/Root & G36 Tri/Index Bounds)",
+    "jpg_gates": "14/14 PASS (I1..I14, incl. I14 Center Canvas Focus & Edge Density)",
+    "total_asset_gates": "50/50 PASS (100.0%)",
+    "visual_inspection": "PASS"
+  },
+  "glb_metrics": {
+    "total_tris": 3500,
+    "tri_budget_max": 3500,
+    "per_node_tris": {
+      "Level_1": 738,
+      "Level_2": 1120,
+      "Level_3": 1642
+    },
+    "total_verts": 6381,
+    "per_node_verts": {
+      "Level_1": 1346,
+      "Level_2": 2031,
+      "Level_3": 3004
+    },
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 4.17e-08,
+    "max_tangent_len_err": 4.15e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 0.0002,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 22,
+    "buffer_views_used": 22,
+    "mean_winding_dot": 0.9999,
+    "bin_bloat_bytes": 0,
+    "orm_roughness_mean": 0.6091,
+    "occlusion_strength": 0.9,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.8092,
+    "vertex_ao_per_node": {
+      "Level_1": 0.7726,
+      "Level_2": 0.8296,
+      "Level_3": 0.8253
+    },
+    "embedded_textures": [
+      {
+        "name": "PG13_v21_Albedo_Lossless",
+        "size": [512, 512],
+        "format": "PNG",
+        "bytes": 181393,
+        "delta_vs_v20": -33974
+      },
+      {
+        "name": "PG13_v21_Normal_15x15x15_Lossless",
+        "size": [512, 512],
+        "format": "PNG",
+        "bytes": 155880,
+        "delta_vs_v20": -24818
+      },
+      {
+        "name": "PG13_v21_ORM_Lossless",
+        "size": [512, 512],
+        "format": "PNG",
+        "bytes": 68755,
+        "delta_vs_v20": 0
+      },
+      {
+        "name": "PG13_v21_Emissive_Lossless",
+        "size": [512, 512],
+        "format": "PNG",
+        "bytes": 17840,
+        "delta_vs_v20": 0
+      }
+    ]
+  },
+  "jpg_metrics": {
+    "luma_dynamic_range": 0.8704,
+    "rgb_std": 0.3161,
+    "laplacian_sharpness": 2333.59,
+    "chroma_spread": 0.0977,
+    "luma_entropy_bits": 5.788,
+    "midtone_spread": 0.7503,
+    "rgb_channel_ratio": 1.036,
+    "edge_density": 0.1242,
+    "bytes_per_pixel": 2.193,
+    "min_quadrant_std": 0.295,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0122,
+    "saturation_mean": 0.1947,
+    "color_cast_ratio": 1.0355,
+    "top_border_luma": 0.0897,
+    "bot_border_luma": 0.1048,
+    "center_std": 0.2369,
+    "center_edge_density": 0.0638
+  },
+  "upgrades_vs_v20": [
+    "Chứng nhận lần đầu 50/50 PASS (36/36 GLB + 14/14 JPG) theo bộ kiểm định chính thức PG30 v21.0.0 (vượt qua cả 4 cổng mới G35, G36, J14 và I14).",
+    "Tối ưu hóa toàn diện bộ 4/4 ảnh 512x512 Pure Lossless PNG bằng nén đa bộ lọc thích ứng + chiến lược zlib level-9 và chuẩn hóa mạng lưới cầu đơn vị 15x15x15 cho Normal Map, giảm tổng dung lượng GLB xuống 781,704 B (763.38 KB, nhẹ hơn -58,652 B / -6.98% so với v20) mà vẫn giữ nguyên normal_map_max_dev=0.000200 và 0.0% negZ.",
+    "Nâng cấp Vertex AO (COLOR_0 VEC4 UINT8 normalized) theo tâm cục bộ từng cấp độ L1–L3 để tạo chiều sâu tiếp đất chân thành, bóng dưới mái đao và hốc vòm cổng (vertex_ao_mean điều chỉnh từ 0.9147 xuống 0.8092, occlusionTexture.strength=0.90).",
+    "Tái trực giao hóa NORMAL & VEC4 TANGENT độ chính xác float64 (max_ortho_err=4.17e-08), giữ nguyên 3,500/3,500 tris (100% ngân sách), 6,381 verts UINT16, 1 DC / 3 prims, pivot_xz=0.0m, min_y=0.0m và 0 B phình nhị phân."
+  ]
+}

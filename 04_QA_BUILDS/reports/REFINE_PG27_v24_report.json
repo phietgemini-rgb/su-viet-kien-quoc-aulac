@@ -1,0 +1,83 @@
+{
+  "task_id": "REFINE_PG27_v24",
+  "asset_id": "PG27",
+  "asset_name": "env_coloa_heightmap",
+  "worker_id": "pg27_2b7d",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "contract_version": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1",
+  "target_version": "24.0",
+  "milestone": "Sub-260,000 B GLB (258,548 B / 252.49 KB, -5,204 B vs v23) & 114 Night Siege Anchors",
+  "completed_at_utc": "2026-12-18T12:51:20Z",
+  "status": "PASS",
+  "deliverables": {
+    "glb": {
+      "filename": "env_coloa_heightmap.glb",
+      "drive_id": "151pcFQ0GYDLAIWF-4d-_mCGhvXPMzQ_f",
+      "url": "https://drive.google.com/file/d/151pcFQ0GYDLAIWF-4d-_mCGhvXPMzQ_f/view?usp=drivesdk",
+      "size_bytes": 258548,
+      "size_kb": 252.49,
+      "delta_vs_v23_bytes": -5204,
+      "delta_vs_v23_percent": -1.97,
+      "sha256": "30db4e0aa80684e1b3f7b9022c125c3ab5b9d72ebe1da2437ed0d8fde8d91e78"
+    },
+    "layout_json": {
+      "filename": "env_coloa_terrain_layout.json",
+      "schema_version": "24.0.0",
+      "drive_id": "1c3sWKcBo4Ens-zNbxWc4iqzhsKbGSnVD",
+      "url": "https://drive.google.com/file/d/1c3sWKcBo4Ens-zNbxWc4iqzhsKbGSnVD/view?usp=drivesdk",
+      "size_bytes": 148832,
+      "sha256": "a05eb9f27031a9082a2c1bedbaf7f7b34db1bed3ebbdc5054f9623092874fc99"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG27_terrain_qa_v24.jpg",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "drive_id": "12vjoX1fiJXM_Mxmi2VE1kTlxjMqQYeTi",
+      "url": "https://drive.google.com/file/d/12vjoX1fiJXM_Mxmi2VE1kTlxjMqQYeTi/view?usp=drivesdk",
+      "size_bytes": 661757,
+      "sha256": "268b9beb80a8919b30f7ef997977a990387de2c669d3894f35858cf9774d5e75"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG27_v24.lock.json",
+      "drive_id": "15ksHIil4qcNmqcQ1VMxjer82-z2wVvdR",
+      "url": "https://drive.google.com/file/d/15ksHIil4qcNmqcQ1VMxjer82-z2wVvdR/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_audit": {
+    "triangles_total": 1490,
+    "triangles_terrain": 1458,
+    "triangles_water": 32,
+    "triangle_budget_max": 1500,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "draw_call_budget_max": 3,
+    "bbox_min_m": [-120.0, 0.0, -120.0],
+    "bbox_max_m": [120.0, 7.121, 120.0],
+    "water_plane_y_glb_m": 0.6,
+    "water_plane_y_world_m": 0.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "nan_or_inf_count": 0,
+    "textures_count": 7,
+    "textures_format": "7/7 pure 24-bit Lossless PNG (<=512px)",
+    "texture_sizes_bytes": {
+      "terrain_basecolor": 47806,
+      "terrain_normal": 87009,
+      "terrain_orm": 21717,
+      "terrain_emissive": 4915,
+      "water_basecolor": 19228,
+      "water_normal": 16632,
+      "water_orm": 9650
+    },
+    "max_normal_dev": 0.003868,
+    "normal_dev_threshold": 0.004,
+    "normal_maps_quantized": false,
+    "night_siege_emissive_anchors": 114
+  },
+  "v24_upgrades": [
+    "Added 4 Middle-Moat Stone-Timber Causeway Gatehouse Aprons at (0, 74), (0, -74), (74, 0), and (-74, 0) with bronze portcullis thresholds",
+    "Added Twin Inner-Ring Royal Archery & Spear-Drill Courts at (18, -18) and (-18, 18) inside the Inner Citadel",
+    "Expanded Night Siege Emissive network from 108 to 114 warm anchors (+4 Middle-Moat Gatehouse lanterns, +2 Inner-Ring Drill Court braziers)",
+    "Refined painterly palette quantization (terrain_basecolor=32, terrain_orm=14, terrain_emissive=12, water_basecolor=14, water_orm=16) with 5-filter PNG sweep + per-scanline adaptive encoding while keeping both normal maps 100% bit-exact unquantized, reducing GLB size to 258,548 B (252.49 KB, -5,204 B / -1.97% vs v23)"
+  ]
+}

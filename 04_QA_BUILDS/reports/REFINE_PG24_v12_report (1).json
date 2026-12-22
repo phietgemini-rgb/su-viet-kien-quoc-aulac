@@ -1,0 +1,95 @@
+{
+  "job_id": "REFINE_PG24_v12",
+  "task_id": "PG24",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_name": "Chạy tự động AULAC PG11",
+  "worker_id": "pg11_85f7",
+  "account": "phiet.gemini@gmail.com",
+  "target_version": "v12.0",
+  "supersedes_version": "v11.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "PASS",
+  "qa_score": 100,
+  "started_at_utc": "2026-12-18T02:25:45Z",
+  "completed_at_utc": "2026-12-18T02:28:35Z",
+  "lock_file_id": "1PJ7RQqYUBs_FrebT36u9vX2vjqx62nmt",
+  "baseline_v11_ref": {
+    "glb_file_id": "1-kr9if5j4KJbdbK3XYhNRWyHpoJULli8",
+    "report_file_id": "1az_1Tdxf9MEAgTpwJPVxyokZZ1gPYMes"
+  },
+  "deliverables": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_wooden_boats_civil_v12.glb",
+      "drive_file_id": "1S69HKS4rxFz5UTvz9nw2VaOh9vQcUvCt",
+      "view_url": "https://drive.google.com/file/d/1S69HKS4rxFz5UTvz9nw2VaOh9vQcUvCt/view?usp=drivesdk",
+      "size_bytes": 630132,
+      "size_kb": 615.36,
+      "sha256": "8dddd27ef2b5d97f70dc4430d49a0ea2e8b354a0f4543177d0ec36c96b743916"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG24_boats_qa_v12.jpg",
+      "drive_file_id": "1R4yaXrcoRA0tx0wsjfT-ZMRQJjhj6J-D",
+      "view_url": "https://drive.google.com/file/d/1R4yaXrcoRA0tx0wsjfT-ZMRQJjhj6J-D/view?usp=drivesdk",
+      "size_bytes": 608367,
+      "size_kb": 594.11,
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "sha256": "807fdf7478b05983a0a0361bcd81eae6a14a58f1e75c0e213eaffc695c7dca7f",
+      "visually_inspected": true
+    }
+  },
+  "geometry_metrics": {
+    "nodes": [
+      "Env_Wooden_Boats_Civil_Root",
+      "Boat_Sampan_Fishing",
+      "Raft_Bamboo_Grain",
+      "Boat_Cargo_Skiff"
+    ],
+    "triangles_total": 1154,
+    "triangles_budget": "400..1500",
+    "triangles_breakdown": {
+      "Boat_Sampan_Fishing": 314,
+      "Raft_Bamboo_Grain": 436,
+      "Boat_Cargo_Skiff": 404
+    },
+    "vertices_total": 2035,
+    "index_type": "UINT16",
+    "draw_calls": 3,
+    "draw_calls_budget": 3,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "pivot_xz_offset_m": 0.1078,
+    "min_y_per_node": {
+      "Boat_Sampan_Fishing": 0.0,
+      "Raft_Bamboo_Grain": 0.0,
+      "Boat_Cargo_Skiff": 0.0
+    },
+    "bbox_min": [-3.13, 0.0, -2.439],
+    "bbox_max": [3.27, 1.56, 2.275],
+    "crease_angle_deg": 38.0,
+    "tangents": "Explicit MikkTSpace VEC4 (max ortho_err 4.11e-08 < 1e-5)",
+    "nan_inf_count": 0,
+    "oob_indices": 0,
+    "uv_oob_count": 0,
+    "unaligned_buffer_views": 0,
+    "oob_buffer_views": 0,
+    "orphan_images": 0
+  },
+  "pbr_atlas_metrics": {
+    "resolution": "512x512",
+    "tiles": 8,
+    "format": "4/4 Pure Lossless 24-bit TrueColor PNG",
+    "maps_bytes": {
+      "albedo": 190907,
+      "normal": 213087,
+      "orm": 99302,
+      "emissive": 17877
+    }
+  },
+  "pg30_16_gate_verdict": "16/16 PASS (G1..G16)",
+  "v12_upgrades": [
+    "Hoàn thiện trọn bộ 3 thuyền dân sự Âu Lạc (Boat_Sampan_Fishing 314 tris, Raft_Bamboo_Grain 436 tris, Boat_Cargo_Skiff 404 tris = 1.154/1.500 tris, 2.035 đỉnh UINT16, 3/3 DC) với mui lá cọ 2 mặt chống xuyên thấu, nơm cá, bè tre 7 cây buộc lạt mây chở 3 bao lúa & 2 chum gốm Đông Sơn, thuyền hàng chở 3 cuộn lụa đỏ viền vàng Lạc Việt, rương gỗ lim bịt đồng, bánh lái gỗ và 3 đèn lồng sông 2250K Night-Siege.",
+    "Vượt qua trọn bộ 16/16 cổng cứng PG30 v11 (G1..G16): bổ sung kiểm định G15 (đối xứng pivot XZ = 0,1078 m <= 0,35 m, min_y = 0,0 trên cả 3 node) và G16 (0 bufferView lệch 4-byte, 0 OOB, 0 ảnh mồ côi), tiếp tuyến VEC4 max ortho_err = 4,11e-08.",
+    "Đóng gói 4/4 kênh PBR 512x512 Pure Lossless PNG 8 ô vật liệu (Albedo, Normal, ORM, Emissive 2250K sạch 0 lem sáng) trong dung lượng 615,36 KB (dư dả dưới trần 1,5 MB)."
+  ]
+}

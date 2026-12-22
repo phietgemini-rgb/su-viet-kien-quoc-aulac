@@ -1,0 +1,84 @@
+{
+  "task_id": "REFINE_PG25_v19",
+  "pg_id": "PG25",
+  "version": "v19",
+  "asset_name": "Mô hình 3D Đạo cụ làng cổ & đèn đuốc ban đêm (Village Props)",
+  "worker_id": "pg06_8c4a",
+  "schedule_id": "AULAC_PG06",
+  "completed_at_utc": "2026-12-18T14:41:12Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v19.py (v19.0 — 56 Triad Hard Gates)",
+  "status": "PASS",
+  "score": 100.0,
+  "deliverables": {
+    "glb": {
+      "filename": "env_village_props_v19.glb",
+      "drive_id": "1k2hTJOz9j_JaAWlf28VFGMJ9bCPlWFGk",
+      "url": "https://drive.google.com/file/d/1k2hTJOz9j_JaAWlf28VFGMJ9bCPlWFGk/view?usp=drivesdk",
+      "size_bytes": 853084,
+      "size_kb": 833.09,
+      "delta_vs_v18_bytes": -17136,
+      "sha256": "90ae7be630858d55520f63200d3cf7e1632017790496110de493117a33129f35"
+    },
+    "contact_sheet": {
+      "filename": "PG25_props_qa_v19.jpg",
+      "drive_id": "1nnV6b-scq-w4P3cqs_INWjkuRfoXSosI",
+      "url": "https://drive.google.com/file/d/1nnV6b-scq-w4P3cqs_INWjkuRfoXSosI/view?usp=drivesdk",
+      "size_bytes": 494938,
+      "size_kb": 483.34,
+      "dimensions": "1600x1080",
+      "sha256": "f9a31290348faefa7cef7ac15d2d467ee19d94d347da8cc0a09e91ae2c40e1c2"
+    }
+  },
+  "audit_results": {
+    "baseline_v18_on_audit_v19": "29/32 FAIL (90.62% — failed G8, G20, G27)",
+    "glb_gates_passed": 32,
+    "glb_gates_total": 32,
+    "jpg_gates_passed": 12,
+    "jpg_gates_total": 12,
+    "total_gates_passed": 44,
+    "total_gates_checked": 44,
+    "glb_metrics": {
+      "total_tris": 1619,
+      "poly_budget": 3500,
+      "total_verts": 2756,
+      "verts_welded_vs_v18": -2101,
+      "draw_calls": 1,
+      "total_primitives": 5,
+      "min_y": 0.0,
+      "pivot_xz_offset_m": 0.0,
+      "max_ortho_err": 3.81e-08,
+      "max_tangent_len_err": 8.06e-08,
+      "bbox_meta_max_drift_m": 0.0,
+      "normal_map_max_dev": 0.006209,
+      "normal_neg_z_pct": 0.0,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0,
+      "mean_winding_dot": 0.9975,
+      "bin_bloat_bytes": 0,
+      "orm_roughness_mean": 0.6069,
+      "vertex_ao_meshes": 5,
+      "vertex_ao_mean": 0.8299
+    },
+    "jpg_metrics": {
+      "luma_dynamic_range": 0.8452,
+      "rgb_std": 0.2904,
+      "laplacian_sharpness": 2373.89,
+      "chroma_spread": 0.171,
+      "luma_entropy_bits": 6.175,
+      "midtone_spread": 0.6488,
+      "rgb_channel_ratio": 1.097,
+      "edge_density": 0.1069,
+      "bytes_per_pixel": 2.2914,
+      "min_quadrant_std": 0.2103,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0317,
+      "saturation_mean": 0.3749
+    }
+  },
+  "v18_to_v19_upgrades": [
+    "Repaired all 3 Audit Pack v19.0 failures from v18 baseline (29/32 FAIL -> 32/32 PASS): added MikkTSpace Gram-Schmidt VEC4 TANGENT (max_ortho_err 3.81e-08, fixing G8 & G20) and baked COLOR_0 Vertex AO across all 5 village prop meshes (mean 0.8299, fixing G27).",
+    "Eliminated unwelded triangle soup across all 5 props (4,857 -> 2,756 vertices, -2,101 welded verts / -43.3%) and shrank GLB size from 870,220 B to 853,084 B (-17,136 B) even with full TANGENT + COLOR_0 buffers added.",
+    "Recentered XZ pivots to 0.0m (from 0.30174m in v18) with min_y=0.0m, halved normal map unit-length deviation (0.012613 -> 0.006209), and closed 11/11 3D priority group PG16..PG26 for Wave v19."
+  ]
+}

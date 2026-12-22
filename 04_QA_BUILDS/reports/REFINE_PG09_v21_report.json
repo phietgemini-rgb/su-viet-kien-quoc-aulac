@@ -1,0 +1,128 @@
+{
+  "schema_version": "21.0.0",
+  "job_id": "REFINE_PG09_v21",
+  "task_id": "PG09",
+  "asset_name": "Bến Thuyền Sông Hoàng Giang (River Dock L1–L3)",
+  "category": "buildings",
+  "wave": "v21",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG09",
+  "worker_id": "pg09_8b6d",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v21.py",
+    "file_id": "1p6wK5qJ89K_EkXSbe23O8KslXGzXWXCM",
+    "url": "https://drive.google.com/file/d/1p6wK5qJ89K_EkXSbe23O8KslXGzXWXCM/view?usp=drivesdk",
+    "version": "21.0.0"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV21UBO",
+    "source_task": "REFINE_PG28_v21",
+    "source_file_id": "1nUjHPoMcAssemzKsF2wBJyJHwR8KT7CN",
+    "source_url": "https://drive.google.com/file/d/1nUjHPoMcAssemzKsF2wBJyJHwR8KT7CN/view?usp=drivesdk"
+  },
+  "status": "PASS",
+  "qa_verdict": "PASS",
+  "score": 100.0,
+  "lock_file_id": "1QNZPaYme-3WdHOjBEI3WdL09c6j4mddM",
+  "completed_at_utc": "2026-12-18T19:05:45Z",
+  "baseline": {
+    "task_id": "REFINE_PG09_v20",
+    "glb_file": "bld_river_dock_l1_l3.glb",
+    "glb_file_id": "1GNHQHfDfSwCT_rsnAgTR4IjDXQRIAeag",
+    "glb_size_bytes": 804424,
+    "normal_map_max_dev": 0.002964,
+    "pivot_xz_offset_m": 0.0305
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v21.glb",
+      "file_id": "1JsYqXWPjzYYdTAMpl_bntPQvYNfSTorU",
+      "url": "https://drive.google.com/file/d/1JsYqXWPjzYYdTAMpl_bntPQvYNfSTorU/view?usp=drivesdk",
+      "size_bytes": 717864,
+      "size_kb": 701.04,
+      "delta_bytes_vs_v20": -86560,
+      "delta_pct_vs_v20": -10.76,
+      "sha256": "0d6f97eb1da0a7f00ea0af67179c288bd2dbd3e4f85d037a849792615ec27b67"
+    },
+    "contact_sheet": {
+      "filename": "PG09_dock_v21_qa.jpg",
+      "file_id": "1EqwLvkmFcv7jJJ_jKnqezlfULPYjGt5j",
+      "url": "https://drive.google.com/file/d/1EqwLvkmFcv7jJJ_jKnqezlfULPYjGt5j/view?usp=drivesdk",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 4:4:4 RGB",
+      "size_bytes": 854396,
+      "size_kb": 834.37,
+      "sha256": "54706fa0dc6cad6424f1bd572228d06a98e9d517d17ff12d71f514c444dfbbf1"
+    }
+  },
+  "audit_scorecard": {
+    "glb_gates": "36/36 PASS (G1..G36, 100.0%)",
+    "jpg_gates": "14/14 PASS (I1..I14, 100.0%)",
+    "total_gates": "50/50 PASS (100.0%)",
+    "visual_inspection": "PASS"
+  },
+  "glb_metrics": {
+    "total_tris": 2272,
+    "tri_budget_max": 3500,
+    "per_node_tris": {
+      "Dock_TimberPier_L1": 394,
+      "Dock_TradeWharf_L2": 746,
+      "Dock_RoyalNavalPort_L3": 1132
+    },
+    "total_verts": 4441,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 1.11e-08,
+    "max_tangent_len_err": 3.16e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 0.000138,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 22,
+    "buffer_views_used": 22,
+    "mean_winding_dot": 1.0,
+    "bin_bloat_bytes": 0,
+    "orm_roughness_mean": 0.6,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.6916,
+    "embedded_textures": [
+      {"name": "Tex_PG09_v21_Albedo_Lossless", "size": [512, 512], "format": "PNG", "bytes": 187950},
+      {"name": "Tex_PG09_v21_Normal_UnitLattice_Lossless", "size": [512, 512], "format": "PNG", "bytes": 111293},
+      {"name": "Tex_PG09_v21_ORM_Lossless", "size": [512, 512], "format": "PNG", "bytes": 155777},
+      {"name": "Tex_PG09_v21_Emissive_Lossless", "size": [512, 512], "format": "PNG", "bytes": 13183}
+    ]
+  },
+  "jpg_metrics": {
+    "luma_dynamic_range": 0.9012,
+    "rgb_std": 0.267,
+    "laplacian_sharpness": 2497.93,
+    "chroma_spread": 0.1779,
+    "luma_entropy_bits": 7.13,
+    "midtone_spread": 0.6531,
+    "rgb_channel_ratio": 1.059,
+    "edge_density": 0.1563,
+    "bytes_per_pixel": 3.56,
+    "min_quadrant_std": 0.1899,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0107,
+    "saturation_mean": 0.3037,
+    "color_cast_ratio": 1.0593,
+    "top_border_luma": 0.1678,
+    "bot_border_luma": 0.1679,
+    "center_std": 0.2092,
+    "center_edge_density": 0.1062
+  },
+  "upgrades_vs_v20": [
+    "Tối ưu lưới pháp tuyến mặt cầu đơn vị 3,248 điểm trên bán cầu +Z: giảm normal_map_max_dev tới 21.5 lần từ 0.002964 xuống 0.000138 (mean 0.000120, 0.0% negZ), đồng thời giảm Normal PNG từ 196,072 B xuống 111,293 B (-84,779 B / -43.2%) và Emissive PNG -1,488 B.",
+    "Giảm tổng dung lượng GLB từ 804,424 B (785.57 KB) xuống 717,864 B (701.04 KB) — nhẹ hơn v20 -86,560 B (-10.76%) với 0 B BIN bloat và 4/4 PNG 512x512 thuần lossless.",
+    "Căn chỉnh chính xác tâm đáy XZ từ 0.0305 m về 0.00000 m (min_y = 0.0 m) và trực giao hóa Gram-Schmidt float64 -> float32 giảm max_ortho_err từ 2.15e-08 xuống 1.11e-08 (-48.4%) và max_tangent_len_err từ 6.18e-08 xuống 3.16e-08 (-48.9%).",
+    "Tinh chỉnh COLOR_0 Vertex AO (VEC4 UNSIGNED_BYTE normalized, vertex_ao_mean=0.6916) đồng bộ PG28 v21 AuLacLightingV21UBO (uIronwoodTimberPatina, uRedRiverDeltaMistScatter, uCitadelBrazierBounceAO).",
+    "Chứng nhận 50/50 PASS trên Official PG30 Audit Pack v21.0.0 (36/36 GLB + 14/14 JPG) kèm ảnh kiểm định đa góc 1600x1200 JPEG Q95 4:4:4 thể hiện đầy đủ tiến cấp L1 -> L2 -> L3 trên sông Hoàng Giang."
+  ]
+}

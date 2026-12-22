@@ -1,0 +1,60 @@
+{
+  "task_id": "REFINE_PG01_v32",
+  "asset_id": "PG01",
+  "lane": "DATA_SPEC",
+  "worker_id": "pg30_620a",
+  "schedule_id": "AULAC_PG30",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-19T14:09:15Z",
+  "schema_version": "32.0.0",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "supersedes_file_id": "1oHzGr8txwQ3DpE0Vb7xsqdwtXja6AJZs",
+  "deliverables": {
+    "spec_json": {
+      "title": "aulac_lore_balance_v32.json",
+      "file_id": "1aPekzz-HT5t2QF5q1a95TwdswNHKM60q",
+      "view_url": "https://drive.google.com/file/d/1aPekzz-HT5t2QF5q1a95TwdswNHKM60q/view?usp=drivesdk",
+      "bytes": 225011,
+      "keys": 183,
+      "sha256": "de8afa10ef013984972a3296f2fa843cf9c1dcaff1b0c08a3586171198eff411"
+    },
+    "qa_contact_sheet": {
+      "title": "PG01_lore_balance_v32_qa.jpg",
+      "file_id": "1mXvQJMWxPx3Qt94cNtwxXRvjgyb46qMw",
+      "view_url": "https://drive.google.com/file/d/1mXvQJMWxPx3Qt94cNtwxXRvjgyb46qMw/view?usp=drivesdk",
+      "bytes": 456722,
+      "dimensions": "1600x1200",
+      "sha256": "bb314b0ad5db72be35c8f46c036c2555925c9e00a96465c6ed739e1a8dcdeb36"
+    }
+  },
+  "synced_dependencies": {
+    "pg28_v32_lighting": {
+      "file_id": "16XBH9mMydbGGW3hmaxjtMNTAH531Xiug",
+      "ubo": "AuLacLightingV32UBO",
+      "ubo_bytes_std140": 1888,
+      "vec4_slots": 118,
+      "uniforms": 120,
+      "new_slots": [114, 115, 116, 117],
+      "max_lfo_hz": 1.06,
+      "aces_peak_luma": 0.906,
+      "rts_rim_contrast_range": "5.74x-7.40x"
+    },
+    "pg30_v32_audit_pack": {
+      "file_id": "1-VoN7GFa17zAk7BUztlVs2I9z4-litMg",
+      "version": "32.0.0",
+      "triad_hard_gates": 108,
+      "self_tests": 104
+    },
+    "synced_wave_v32_glb_peers": 8
+  },
+  "qa_audit": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v32.py",
+    "json_gates": "25/25 PASS (J1..J25)",
+    "jpg_gates": "25/25 PASS (I1..I25)",
+    "pg01_self_gates": "20/20 PASS (SG01..SG20)",
+    "combined_applicable_gates": "70/70 PASS",
+    "visual_inspection": "PASS (zero overlap, zero clipping, high-contrast legibility)"
+  },
+  "lock_file_id": "1Dc3GVZnfXTkH_cwV82dWufkm3AvwKjKL"
+}

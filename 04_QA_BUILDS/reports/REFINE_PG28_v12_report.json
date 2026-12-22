@@ -1,0 +1,57 @@
+{
+  "job_id": "REFINE_PG28_v12",
+  "task_id": "PG28",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG05",
+  "worker_id": "pg05_9b4d",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASS",
+  "schema_version": "12.0.0",
+  "supersedes_version": "11.0.0",
+  "started_at_utc": "2026-12-18T02:46:45Z",
+  "completed_at_utc": "2026-12-18T02:49:30Z",
+  "deliverables": {
+    "asset_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "1z1gQsT7XPF4StCYywe-HxWscuQ9GO-MJ",
+      "view_url": "https://drive.google.com/file/d/1z1gQsT7XPF4StCYywe-HxWscuQ9GO-MJ/view?usp=drivesdk",
+      "folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "bytes": 120923,
+      "sha256": "e2a662d8864ca962184b29cc8286a0f06ffe9357a2d3f322863516f28c0d823e"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_lighting_v12_qa.jpg",
+      "drive_file_id": "1IgqDD5KAhMZOMYnX1imyLcx20JGlK3KN",
+      "view_url": "https://drive.google.com/file/d/1IgqDD5KAhMZOMYnX1imyLcx20JGlK3KN/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95",
+      "bytes": 655772,
+      "visually_inspected": true
+    },
+    "lock_file_id": "1x3xd5dMOMimVrMXsEBoTGmcet74uEuqA"
+  },
+  "v12_upgrades": [
+    "moat_sluice_caustics_and_foam_v12: Dual-octave projected moat caustics & sluice-gate aeration foam coupled with PG16 v12 & PG24 v11 (silt extinction, energy ceiling <= 0.95)",
+    "lantern_volumetric_halos_and_subsurface_v12: Warm 2250K silk-and-bamboo lantern volumetric halos & silk SSS coupled with PG16 L3/PG15/PG21 (emissiveFactor=[1.0, 0.78, 0.38], 0px bleed guard)",
+    "painterly_brushstroke_shadow_tint_v12: AoE IV / Manor Lords cool-indigo shadow shift + warm terracotta crevice bounce preventing muddy grey shadows",
+    "dynamic_siege_sky_lightning_and_ash_v12: Siege ash ember drift (2150K) & distant monsoon sky flash clamped for photosensitive safety (<= 0.25 Hz, maxLumaDelta <= 0.14)",
+    "threejs_uniform_bindings_v12: AuLacLightingV12UBO extending v11 (36 uniforms / 544 B) to 40 uniforms / 608 B (38 vec4 std140, 16-byte aligned, Three.js r165+ WebGL2/WebGPU TSL)"
+  ],
+  "qa_audit": {
+    "gates_passed": "12/12",
+    "backward_compatibility_v1_to_v11": "100% preserved (55 inherited keys)",
+    "nan_inf_count": 0,
+    "todo_placeholder_count": 0,
+    "ubo_uniforms": 40,
+    "ubo_bytes": 608,
+    "vec4_slots": 38,
+    "presets_passed": "4/4",
+    "presets_detail": {
+      "dawn_build": {"acesPeakMax": 0.9462, "energyConservationSum": 0.93, "tacticalContrastRatio": 5.6, "photosensitiveSafe": true, "uboAligned608": true, "passes_v12_gate": true},
+      "noon_sun": {"acesPeakMax": 0.9554, "energyConservationSum": 0.94, "tacticalContrastRatio": 6.4, "photosensitiveSafe": true, "uboAligned608": true, "passes_v12_gate": true},
+      "dusk_alert": {"acesPeakMax": 0.9488, "energyConservationSum": 0.94, "tacticalContrastRatio": 5.3, "photosensitiveSafe": true, "uboAligned608": true, "passes_v12_gate": true},
+      "night_siege": {"acesPeakMax": 0.9318, "energyConservationSum": 0.95, "tacticalContrastRatio": 5.1, "photosensitiveSafe": true, "uboAligned608": true, "passes_v12_gate": true}
+    }
+  }
+}

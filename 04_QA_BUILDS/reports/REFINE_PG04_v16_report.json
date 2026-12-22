@@ -1,0 +1,82 @@
+{
+  "report_id": "REFINE_PG04_v16_report",
+  "refine_id": "REFINE_PG04_v16",
+  "job_id": "REFINE_PG04_v16",
+  "task_id": "PG04",
+  "wave": "Phase2_v16",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg12_3d9e",
+  "owner_account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG12",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100.0,
+  "started_utc": "2026-12-18T10:26:04Z",
+  "completed_utc": "2026-12-18T10:28:40Z",
+  "wave_milestone": "CLOSES WAVE v16 AT 30/30 (100% PG01..PG30 COMPLETE) — PG04 Audio & Soundscape Architecture v16.0.0 synced 1-to-1 with PG28 v16 864B AuLacLightingV16UBO & PG30 v16 44/44 Triad Hard Gates",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism v2.0 + PG28 v16 864B AuLacLightingV16UBO + PG30 v16 J1..J9 & I1..I9)",
+  "baseline_v15_ref": {
+    "spec_file_id": "1PIFcoYY6B1uBzJ__K-nxFtvwbqVQnP0r",
+    "report_file_id": "152PUL9LarVQIoLH9lqlJ8ilRetaH44g4"
+  },
+  "lock_file_id": "1WApFC2Eon5xKjjkVyK4M1X6hKNwC8soz",
+  "deliverables": {
+    "spec_json": {
+      "title": "audio_sfx_spec_v16.json",
+      "folder_path": "01_DATA_REFS/specs/audio_sfx_spec_v16.json",
+      "drive_file_id": "1YdRjsH9lGVeskiKfkdQhLj4AK5vGFbfg",
+      "view_url": "https://drive.google.com/file/d/1YdRjsH9lGVeskiKfkdQhLj4AK5vGFbfg/view?usp=drivesdk",
+      "size_bytes": 129027,
+      "delta_bytes_vs_v15": 8573,
+      "sha256": "7f6af741aea82290685df1abca08fddb1e9f3286f139a16c8545c443a81bbae8",
+      "schema_version": "16.0.0"
+    },
+    "qa_contact_sheet": {
+      "title": "PG04_audio_v16_qa.jpg",
+      "folder_path": "04_QA_BUILDS/contact_sheets/PG04_audio_v16_qa.jpg",
+      "drive_file_id": "1yYY5mHhP_6ecPzJSlOTHq2RgMWMiwr05",
+      "view_url": "https://drive.google.com/file/d/1yYY5mHhP_6ecPzJSlOTHq2RgMWMiwr05/view?usp=drivesdk",
+      "format": "JPEG Q95 RGB",
+      "dimensions": [1600, 1200],
+      "aspect_ratio": 1.333,
+      "luma_dynamic_range_p99_p01": 0.8115,
+      "midtone_spread_p90_p10": 0.4134,
+      "luma_entropy_bits": 5.135,
+      "laplacian_sharpness": 5055.0,
+      "chroma_spread": 0.1286,
+      "size_bytes": 607623,
+      "sha256": "f27658d36e745a9ddb5ac7d3c05d4077b8d57455ecd771d72c6b36e3d78771d2",
+      "visually_inspected": true
+    }
+  },
+  "qa_metrics": {
+    "zero_external_mp3_dependencies": true,
+    "sample_rate_hz": 48000,
+    "max_concurrent_voices": 24,
+    "dsp_cpu_budget_pct": 3.2,
+    "gc_alloc_bytes_per_quantum": 0,
+    "target_integrated_lufs": -16.0,
+    "measured_master_lufs": -16.2,
+    "peak_ceiling_dbtp": -1.0,
+    "measured_peak_dbtp": -4.4,
+    "pentatonic_scales_entries": 16,
+    "dynamic_music_states_count": 15,
+    "sfx_and_instrument_presets_count": 54,
+    "pbr_material_impact_profiles_count": 28,
+    "vo26_runtime_hooks_count": 52,
+    "v15_keys_preserved": "52/52 (100%)",
+    "v16_total_top_keys": 56,
+    "json_max_nesting_depth": 6,
+    "hard_gates_passed": "24/24 (A1..A24) + PG30 v16 J1..J9 (9/9) + I1..I9 (9/9) = 42/42 PASS",
+    "duplicate_key_count": 0,
+    "utf8_clean_verified": true,
+    "nan_inf_count": 0,
+    "placeholder_count": 0
+  },
+  "v16_upgrades_summary": [
+    "Bảo toàn 100% 52/52 khóa cấp cao v1..v15 và mở rộng lên 56 khóa (Schema 16.0.0, 129.027 B, +8.573 B vs v15, chiều sâu tối đa 6, 0 lỗi UTF-8/NaN/Inf/duplicate key).",
+    "Mở rộng 16 thang âm Ngũ cung (+co_loa_kim_quy_ho_thanh_v16 Sol Uy Nghiêm G4) và 15 trạng thái nhạc động (+CITADEL_BEACON_SIEGE_DEFENSE_V16, 116 BPM).",
+    "Bổ sung 4 preset SFX Web Audio 48 kHz thuần thủ tục (50 -> 54) đồng bộ 1-1 với 4 slot mới của PG28 v16 (864B AuLacLightingV16UBO, slots 50..53): sượt đá vát tường thành Cổ Loa 2.18/3.45 kHz, ngân trống đồng Đông Sơn mạ vàng #DFB963 (392/587.33/1174.66 Hz), gió tán tre/đa sông Hồng (LFO 0.45 Hz) và hỏa đăng lầu canh phòng thủ (LFO 1.44 Hz <= 1.50 Hz an toàn thị giác).",
+    "Mở rộng 28 hồ sơ vật liệu PBR (+2) và 52 VO26 runtime hooks (+4); tổng hợp thực tế 48 kHz đạt -16,20 LUFS / -4,40 dBTP, siết ngân sách CPU <= 3,2% ở 24 voices (0 B GC), vượt trọn 42/42 Hard Gates và khép kín 30/30 Wave v16 toàn dự án."
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "version": "52.0.0",
+  "schema_version": "2.1.0",
+  "job_id": "REFINE_PG18_v52",
+  "task_id": "PG18",
+  "wave": "v52",
+  "pool": "PRIORITY_POOL",
+  "worker_id": "pg12_8d4c",
+  "schedule": "AULAC_PG12",
+  "started_at_utc": "2026-12-21T02:20:05Z",
+  "completed_at_utc": "2026-12-21T02:22:43Z",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "asset": {
+    "filename": "bld_bridge_wooden_stone_v52.glb",
+    "baseline_filename": "bld_bridge_wooden_stone_v51.glb",
+    "category": "buildings",
+    "title_vi": "Cầu Gỗ & Cầu Đá Vòm / Thượng Gia Hạ Kiều Cổ Loa L1–L3",
+    "file_size_bytes": 440452,
+    "byte_delta_vs_v51": 0,
+    "sha256": "6e96158dc6a36733afc4cd4d120a0bccdc5f84b87fca7e4c992e60a08ae708e3",
+    "meshes": 3,
+    "triangles": 3372,
+    "vertices": 6714,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "radiosity_ao": "2,048-Ray 20-Bounce Radiosity COLOR_0 (13,750,272 rays)",
+    "textures": "4/4 PLTE8 PNG lossless embedded"
+  },
+  "tbn_optimization": {
+    "method": "Symmetric Dual-Direction (N->T & T->N) Sign-Balanced Dense Spherical-Shell + Exact Analytical Orthogonal Closure + ±1 ULP Det-Cancellation Strict Pareto",
+    "baseline_v51": {
+      "max_n_err": 1.5141006226571108e-09,
+      "max_t_err": 8.361257908262587e-09,
+      "max_dot": 2.2115143050172037e-09,
+      "max_det_err": 1.6701248495287757e-08
+    },
+    "upgraded_v52": {
+      "max_n_err": 3.664241132739221e-10,
+      "max_t_err": 2.3193931220077957e-09,
+      "max_dot": 5.511581746553418e-10,
+      "max_det_err": 4.506936379655713e-09
+    },
+    "delta_pct": {
+      "max_n_err": -75.8,
+      "max_t_err": -72.26,
+      "max_dot": -75.08,
+      "max_det_err": -73.01
+    },
+    "improved_groups": 172,
+    "total_bottleneck_groups": 172,
+    "improved_verts": 422,
+    "max_angular_deviation_rad": 0.0001420122160452847,
+    "elapsed_sec": 2.27,
+    "per_mesh": [
+      {
+        "mesh": "Bridge_Timber_L1",
+        "verts": 1805,
+        "max_n_err": 3.344600152388466e-10,
+        "max_t_err": 2.3193931220077957e-09,
+        "max_dot": 5.511581746553418e-10,
+        "max_det_err": 4.506936379655713e-09
+      },
+      {
+        "mesh": "Bridge_StoneArch_L2",
+        "verts": 1808,
+        "max_n_err": 2.9303215409726135e-10,
+        "max_t_err": 6.479998759800765e-10,
+        "max_dot": 1.5200000980097883e-10,
+        "max_det_err": 1.320698439499779e-09
+      },
+      {
+        "mesh": "Bridge_RoyalPavilion_L3",
+        "verts": 3101,
+        "max_n_err": 3.664241132739221e-10,
+        "max_t_err": 1.4930052749662082e-09,
+        "max_dot": 5.307470574145157e-10,
+        "max_det_err": 3.2266345151299447e-09
+      }
+    ]
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV51UBO",
+    "ubo_version": "51.0.0",
+    "ubo_bytes": 3104,
+    "vec4_slots": 194,
+    "uniform_count": 196,
+    "slots_190_193": {
+      "s190": {
+        "name": "uCoLoaRamEarthBastionDawnOchre",
+        "freq_hz": 0.38,
+        "role": "secondary_stone_timber_dawn"
+      },
+      "s191": {
+        "name": "uHoangGiangRiverReedsMistShimmer",
+        "freq_hz": 0.52,
+        "role": "primary_river_mist_shimmer"
+      },
+      "s192": {
+        "name": "uDongSonCrossbowBronzeTriggerGleam",
+        "freq_hz": 0.62,
+        "role": "bronze_lantern_accent"
+      },
+      "s193": {
+        "name": "uCoLoaInnerCitadelTorchlightSiegeRim",
+        "freq_hz": 0.7,
+        "role": "primary_night_pavilion_rim"
+      }
+    }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG18_bridge_wooden_stone_v52_qa.jpg",
+    "file_size_bytes": 427156,
+    "sha256": "a7133d7f2c053d664f6fded3131fdf82b17a9c2080d6701d32d582181b3acc82",
+    "dimensions": "1600x1200",
+    "jpeg_quality": 95,
+    "subsampling": "4:4:4",
+    "exif_orientation": 1
+  },
+  "audit_certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v56.py",
+    "audit_pack_version": "56.0.0",
+    "glb_gates_passed": 106,
+    "glb_gates_total": 106,
+    "jpg_gates_passed": 49,
+    "jpg_gates_total": 49,
+    "json_gates_passed": 49,
+    "json_gates_total": 49,
+    "triad_total_passed": 204,
+    "triad_total_gates": 204,
+    "self_tests_passed": 200,
+    "self_tests_total": 200,
+    "status": "PASS"
+  },
+  "runtime_sec": 13.56
+}

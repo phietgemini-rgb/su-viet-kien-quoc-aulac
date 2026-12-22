@@ -1,0 +1,134 @@
+{
+  "schema_version": "38.0.0",
+  "version": "38.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG19_v38",
+  "asset_id": "PG19",
+  "asset_name": "Hero Ngoc Lu Bronze Drum Shrine (Ky Dai Trong Dong Ngoc Lu Hero)",
+  "category": "buildings",
+  "wave": "v38",
+  "pool": "WAVE_V38_PRIORITY_POOL",
+  "worker_id": "pg08_d72e",
+  "schedule": "Chay tu dong AULAC PG08",
+  "account": "phiet.gemini@gmail.com",
+  "status": "QA_PASS_CERTIFIED",
+  "created_at_utc": "2026-12-20T00:14:00Z",
+  "completed_at_utc": "2026-12-20T00:14:00Z",
+  "supersedes": {
+    "task_id": "REFINE_PG19_v37",
+    "glb_filename": "bld_shrine_bronze_drum_v37.glb",
+    "glb_drive_id": "1h17-dPDEaYFHz55s373TTpEMDZ6g1q28",
+    "glb_bytes": 418776,
+    "report_drive_id": "1ISEzpwp_s153FwRA0Z91DLKWwq97vPKx"
+  },
+  "style_contract": {
+    "contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "art_direction": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords)"
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV37UBO",
+    "extends": "AuLacLightingV36UBO",
+    "source_task": "REFINE_PG28_v37",
+    "presets_drive_id": "1JOnhsFzfRKvaY5drrlZSMvGh0fzMHgKp",
+    "layout": "std140",
+    "byte_size": 2208,
+    "vec4_slots": 138,
+    "uniform_count": 140,
+    "active_slots": {
+      "slot_134_2144B": "uCoLoaClayEarthBastionSunbake",
+      "slot_135_2160B": "uLacVietReedThatchBreezeAnisotropy",
+      "slot_136_2176B": "uDongSonBronzeArrowGlintHorizon",
+      "slot_137_2192B": "uHoangGiangNightBeaconSmokeScatter"
+    }
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_shrine_bronze_drum_v38.glb",
+      "drive_folder": "02_ASSETS_3D/buildings",
+      "size_bytes": 419156,
+      "size_kb": 409.33,
+      "delta_bytes_vs_v37": 380,
+      "delta_pct_vs_v37": 0.091,
+      "sha256": "77379cd1c944b06169c2c330519dcb7354e865acf16cfe261e8f630fb8e50fd0"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG19_shrine_bronze_drum_v38_qa.jpg",
+      "drive_folder": "04_QA_BUILDS/contact_sheets",
+      "size_bytes": 516559,
+      "size_kb": 504.45,
+      "dimensions": "1600x1200",
+      "quality": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "9bd37d2acecb34adf799bf3c9c2e785efa9a5a5fa9f1f85f1f56182b7b942b3e"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "triangles": 3500,
+    "vertices": 4822,
+    "hero_meshes": 4,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO (6 BufferViews)",
+    "bin_bloat_bytes": 0,
+    "vertex_ao_mode": "Full-Scene Coupled 2,048-Ray 14-Bounce Sky-Horizon Indirect Radiosity",
+    "vertex_ao_rays_per_vertex": 2048,
+    "vertex_ao_bounces": 14,
+    "vertex_ao_mean": 0.4141,
+    "vertex_ao_b14_delta": 1.476e-07,
+    "total_ao_rays": 9875456,
+    "textures_plte8_bytes": 142236,
+    "meshes_breakdown": [
+      {
+        "mesh": "Shrine_Sun_Plinth",
+        "tris": 912,
+        "verts": 1321,
+        "ao_rays": 2705408,
+        "ao_mean": 0.5258,
+        "n_len_err": 2.51e-08,
+        "t_len_err": 2.893e-08,
+        "ortho_err": 2.574e-08
+      },
+      {
+        "mesh": "Hero_NgocLu_Bronze_Drum",
+        "tris": 916,
+        "verts": 1257,
+        "ao_rays": 2574336,
+        "ao_mean": 0.3745,
+        "n_len_err": 2.168e-08,
+        "t_len_err": 2.645e-08,
+        "ortho_err": 2.089e-08
+      },
+      {
+        "mesh": "Ceremonial_Pavilion_Pillars",
+        "tris": 1008,
+        "verts": 1332,
+        "ao_rays": 2727936,
+        "ao_mean": 0.4139,
+        "n_len_err": 2.663e-08,
+        "t_len_err": 2.774e-08,
+        "ortho_err": 2.453e-08
+      },
+      {
+        "mesh": "Sacred_Braziers_Emissive",
+        "tris": 664,
+        "verts": 912,
+        "ao_rays": 1867776,
+        "ao_mean": 0.3073,
+        "n_len_err": 1.711e-08,
+        "t_len_err": 1.711e-08,
+        "ortho_err": 2.033e-08
+      }
+    ]
+  },
+  "tbn_orthonormalization": {
+    "method": "3-Pass Float64 Gram-Schmidt + Deep Coupled Joint 3D (±4 ULP) Float32 Optimization",
+    "max_normal_len_err": 2.663e-08,
+    "max_tangent_len_err": 2.893e-08,
+    "max_ortho_err": 2.574e-08
+  },
+  "qa_audit": {
+    "audit_pack": "Official PG30 Audit Pack v37.0.0",
+    "audit_pack_drive_id": "1IlgrzE8CicyxvHFQzBSFKsL4SfYIW41Z",
+    "triad_score": "128/128 PASS (68/68 GLB + 30/30 JSON + 30/30 JPG)"
+  }
+}

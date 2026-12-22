@@ -1,0 +1,138 @@
+{
+  "version": "54.0.0",
+  "schema_version": "60.0.0",
+  "job_id": "REFINE_PG18_v54",
+  "task_id": "PG18",
+  "wave": "v54",
+  "pool": "PRIORITY_POOL",
+  "worker_id": "pg12_6e2a",
+  "schedule": "AULAC_PG12",
+  "started_at_utc": "2026-12-21T06:40:15Z",
+  "completed_at_utc": "2026-12-21T06:42:52Z",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "asset": {
+    "filename": "bld_bridge_wooden_stone_v54.glb",
+    "baseline_filename": "bld_bridge_wooden_stone_v53.glb",
+    "category": "buildings",
+    "title_vi": "Cầu Gỗ & Cầu Đá Vòm / Thượng Gia Hạ Kiều Cổ Loa L1–L3",
+    "file_size_bytes": 440452,
+    "byte_delta_vs_v53": 0,
+    "sha256": "e5e71ae77c8ad4acb4ec559405980048de9da02d4eac06d01081c96932f1cc67",
+    "meshes": 3,
+    "triangles": 3372,
+    "vertices": 6714,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "textures": "4/4 PLTE8 PNG lossless embedded",
+    "per_mesh_tbn": {
+      "Bridge_Timber_L1": {
+        "triangles": 916,
+        "vertices": 1805,
+        "max_n_err": 3.325778541451996e-10,
+        "max_t_err": 4.2508863096202276e-10,
+        "max_dot": 2.6843255396258314e-10,
+        "max_det_err": 4.071182280185326e-10
+      },
+      "Bridge_StoneArch_L2": {
+        "triangles": 904,
+        "vertices": 1808,
+        "max_n_err": 1.6300194527474332e-10,
+        "max_t_err": 1.3380763164150267e-10,
+        "max_dot": 4.70400038365959e-11,
+        "max_det_err": 2.7617752529351947e-10
+      },
+      "Bridge_RoyalPavilion_L3": {
+        "triangles": 1552,
+        "vertices": 3101,
+        "max_n_err": 3.29559934897361e-10,
+        "max_t_err": 4.725492219748162e-10,
+        "max_dot": 2.706630475302063e-10,
+        "max_det_err": 5.619257281708201e-10
+      }
+    }
+  },
+  "tbn_optimization": {
+    "method": "3-Stage Symmetric Dual-Direction (N->T & T->N) Dense Spherical-Shell + Exact Analytical Orthogonal Closure + ±2 ULP Det-Cancellation Ultra-Sniper Strict Pareto",
+    "baseline_v53": {
+      "max_n_err": 3.340341336866004e-10,
+      "max_t_err": 1.518544068268568e-09,
+      "max_dot": 4.028626321428419e-10,
+      "max_det_err": 2.9330968764895715e-09
+    },
+    "upgraded_v54": {
+      "max_n_err": 3.325778541451996e-10,
+      "max_t_err": 4.725492219748162e-10,
+      "max_dot": 2.706630475302063e-10,
+      "max_det_err": 5.619257281708201e-10
+    },
+    "delta_pct": {
+      "max_n_err": -0.44,
+      "max_t_err": -68.88,
+      "max_dot": -32.82,
+      "max_det_err": -80.84
+    },
+    "stage1_improved_groups": 303,
+    "stage2_improved_groups": 64,
+    "stage3_improved_groups": 27,
+    "unique_groups_improved": 369,
+    "improved_vertices": 851,
+    "max_angular_deviation_rad": 0.0002680842929800495,
+    "regression_count": 0
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV54UBO",
+    "ubo_bytes": 3296,
+    "vec4_slots": 206,
+    "total_uniforms": 208,
+    "active_slots": "202-205",
+    "primary_slot": {
+      "slot": 203,
+      "uniform": "uHoangGiangLotusCanalSunGlint",
+      "lfo_hz": 0.46,
+      "aces_peak_luma": 0.88,
+      "rts_rim_contrast": 7.84
+    },
+    "secondary_slots": [
+      {
+        "slot": 202,
+        "uniform": "uCoLoaInnerCitadelTileMorningHaze",
+        "lfo_hz": 0.32,
+        "aces_peak_luma": 0.875,
+        "rts_rim_contrast": 7.0
+      },
+      {
+        "slot": 204,
+        "uniform": "uDongSonBronzeDrumNoonPatinaGleam",
+        "lfo_hz": 0.56,
+        "aces_peak_luma": 0.883,
+        "rts_rim_contrast": 8.26
+      },
+      {
+        "slot": 205,
+        "uniform": "uCoLoaSpiralWatchtowerBeaconEmber",
+        "lfo_hz": 0.64,
+        "aces_peak_luma": 0.885,
+        "rts_rim_contrast": 8.74
+      }
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG18_bridge_wooden_stone_v54_qa.jpg",
+    "file_size_bytes": 559831,
+    "resolution": "1600x1200",
+    "subsampling": "4:4:4",
+    "jpeg_quality": 95,
+    "exif_orientation": 1,
+    "sha256": "34a015c1e3bbb36359fba0a2606eac67b90315fdea0fac9ec47f2bc62bdaf71c"
+  },
+  "audit_certification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v60.py",
+    "audit_pack_version": "60.0.0",
+    "milestone": "DIAMOND MILESTONE 220/220 Triad Hard Gates (114 GLB + 53 JSON + 53 JPG)",
+    "self_tests": "216/216 PASS",
+    "status": "CERTIFIED_220_OF_220_PASS"
+  },
+  "runtime_sec": 5.76
+}

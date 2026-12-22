@@ -1,0 +1,104 @@
+{
+  "schema_version": "31.0.0",
+  "version": "31.0.0",
+  "job_id": "REFINE_PG19_v31",
+  "task_id": "REFINE_PG19_v31",
+  "asset_id": "PG19",
+  "asset_name": "Kỳ Đài Trống Đồng Ngọc Lũ Hero (Ngoc Lu Bronze Drum Hero Shrine)",
+  "wave": "v31",
+  "pool": "PRIORITY_POOL",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG05",
+  "worker_id": "pg05_b82e",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-19T11:47:42Z",
+  "completed_at_utc": "2026-12-19T11:53:30Z",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "baseline_v30": {
+    "filename": "bld_shrine_bronze_drum_v30.glb",
+    "drive_file_id": "1kVNzprDKE8j5vHktvEgpDJ2tpRK_8dl1",
+    "size_bytes": 421184,
+    "sha256": "f860f68af93ff9ae78f7ea963869d4ccbdb53c2120c896909953f3587c5a210e"
+  },
+  "deliverables": {
+    "glb_asset": {
+      "filename": "bld_shrine_bronze_drum_v31.glb",
+      "drive_file_id": "1QntlrGKX4fXHldm-BM6wdwiScPTYyHE4",
+      "view_url": "https://drive.google.com/file/d/1QntlrGKX4fXHldm-BM6wdwiScPTYyHE4/view?usp=drivesdk",
+      "size_bytes": 420924,
+      "size_kb": 411.06,
+      "delta_vs_v30_bytes": -260,
+      "delta_vs_v30_pct": -0.06,
+      "sha256": "83125637c54008fc357b82a32a4d211216c8d861bcdcfc19cfe9b181e15554c2",
+      "triangles": 3500,
+      "vertices": 4822,
+      "draw_calls": 1,
+      "bin_bloat_bytes": 0,
+      "normal_map_max_dev": 0.000015,
+      "canonical_meshes": [
+        "Shrine_Sun_Plinth",
+        "Hero_NgocLu_Bronze_Drum",
+        "Ceremonial_Pavilion_Pillars",
+        "Sacred_Braziers_Emissive"
+      ]
+    },
+    "qa_contact_sheet": {
+      "filename": "PG19_shrine_bronze_drum_v31_qa.jpg",
+      "drive_file_id": "1SHMZMaZfcJKNqia6hgNEExPXOYelvUrl",
+      "view_url": "https://drive.google.com/file/d/1SHMZMaZfcJKNqia6hgNEExPXOYelvUrl/view?usp=drivesdk",
+      "size_bytes": 513602,
+      "size_kb": 501.56,
+      "sha256": "cb57399d8df7d942174a9c004d3bff90ec393653d0813ae27837f29d3e0960f8",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "chroma_444": true,
+      "laplacian_sharpness": 2578.56,
+      "white_clip_pct": 0.0,
+      "neon_clip_pct": 0.0013,
+      "visual_inspection": "PASS (zero overlap/clipping across 4 3D views + scorecard)"
+    }
+  },
+  "upgrades_v31": {
+    "color0_vertex_ao": {
+      "method": "Full-Scene 128-Ray Fibonacci Hemisphere Moller-Trumbore Ray-Traced Vertex AO",
+      "total_rays": 617216,
+      "multiplier_vs_v30": "2x",
+      "mesh_means": [0.6846, 0.5727, 0.6264, 0.6579],
+      "overall_mean": 0.5989
+    },
+    "bitexact_png_optimization": {
+      "albedo": {"old_bytes": 34993, "new_bytes": 34985, "delta_bytes": -8, "strategy": "tsp2opt+none+zopfli40", "psnr": "inf"},
+      "orm": {"old_bytes": 39125, "new_bytes": 39122, "delta_bytes": -3, "strategy": "tsp2opt+none+zopfli40", "psnr": "inf"},
+      "normal": {"old_bytes": 63407, "new_bytes": 63392, "delta_bytes": -15, "strategy": "freq_desc+none+zopfli40", "psnr": "inf"},
+      "emissive": {"old_bytes": 4781, "new_bytes": 4775, "delta_bytes": -6, "strategy": "tsp2opt+none+zopfli40", "psnr": "inf"},
+      "total_png_saved_bytes": -32
+    },
+    "lighting_ubo_sync": {
+      "preset_file": "env_sky_lighting_presets.json",
+      "preset_version": "30.0.0",
+      "preset_drive_id": "17szUNuE3FYrVMeLkqdFmN_UlkhpA9vo7",
+      "ubo_name": "AuLacLightingV30UBO",
+      "layout": "std140",
+      "total_bytes": 1760,
+      "vec4_slots": 110,
+      "v30_slots": [
+        "106:uCoLoaTimberJoineryOccludedSheen",
+        "107:uDongSonBronzeBellHarmonicRim",
+        "108:uHoangGiangMonsoonRainStreakGlare",
+        "109:uAuLacNightCitadelLanternHalo"
+      ]
+    }
+  },
+  "audit_verification": {
+    "audit_pack_filename": "qa_buildings_env_audit_pack_v30.py",
+    "audit_pack_drive_id": "15hSfXMfhWqXIMKHYve_23hGPnIpmcahp",
+    "audit_pack_sha256": "2bce8a81258f6b377dee7d9ccf269fb4b19b9997913ead5773e5164bd690ac0d",
+    "glb_hard_gates": "54/54 PASS",
+    "json_hard_gates": "23/23 PASS",
+    "jpg_hard_gates": "23/23 PASS",
+    "triad_total": "100/100 PASS (100.0%)"
+  },
+  "lock_file_id": "1JH5pN0GJE7usvcX9Opkw8VjzzV6oyAi5"
+}

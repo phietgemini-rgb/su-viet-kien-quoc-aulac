@@ -1,0 +1,66 @@
+{
+  "task_id": "VO21",
+  "refinement_version": "v13",
+  "schema_version": "13.0.0",
+  "phase": "phase_13_expansion_dlc_v13",
+  "release_candidate": "rc-steam-1.3-v13",
+  "release_tier": "expansion-dlc-v13",
+  "worker_id": "vo21_v13_5f2a",
+  "account": "phiet.veo01@gmail.com",
+  "submitted_at_utc": "2026-12-18T03:28:40Z",
+  "proposed_status": "ready_for_qa",
+  "lock_file_id": "1eXIxL4LQfNapfb_c9y7lRGGs27G0sM0W",
+  "previous_version_glb_id": "1HUY6quZpIgZadKolKfwSDMLgjsgP_Zg0",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_sapper_torch.glb",
+      "drive_file_id": "1t6ukF48zuHTAuNKq_MvCxYH1Uj9-ZJ7f",
+      "view_url": "https://drive.google.com/file/d/1t6ukF48zuHTAuNKq_MvCxYH1Uj9-ZJ7f/view?usp=drivesdk",
+      "size_bytes": 541192,
+      "size_kb": 528.51,
+      "sha256": "ddc44ccf1b3e5eafd5410722c4d7d69e770fcb2c1e01a0072b4a34eb5c82ce7c"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO21_qin_sapper_qa.jpg",
+      "drive_file_id": "1lYG7Pkhse2TZ_i7GPuvhCk5i92ZYTdch",
+      "view_url": "https://drive.google.com/file/d/1lYG7Pkhse2TZ_i7GPuvhCk5i92ZYTdch/view?usp=drivesdk",
+      "size_bytes": 328274,
+      "size_kb": 320.58,
+      "sha256": "32dc7ccb7ede3d64bd78dc15276c597c35900276807ca7d095260bc0b91dfc20"
+    }
+  ],
+  "metrics": {
+    "triangles": 1139,
+    "triangle_budget": "250..1200",
+    "vertices": 1715,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "size_kb": 528.51,
+    "size_budget_kb": 600,
+    "bounds_min": [-0.4416, 0.0, -0.3679],
+    "bounds_max": [0.4515, 2.2649, 0.7947],
+    "max_nrm_unit_err": 1e-07,
+    "max_tan_dot_n": 1e-07,
+    "embedded_pbr_maps": 10,
+    "pbr_breakdown": "4x 512x512 HD (3 Expansion/DLC Albedo JPEG Q92 + 1 HDR Emissive PNG) + 6x 256x256 PNG (Normal + ORM)",
+    "socket_count": 22,
+    "scene_nodes_total": 26,
+    "new_sockets_v13": [
+      "Socket_DLC_Skin_Anchor",
+      "Socket_Streamer_Badge"
+    ],
+    "deterministic_seed": 20261223
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v13.0.0",
+    "auditor_drive_id": "1zMCFbxRNkwY4p1xUr0tmg61Ftlj_H60n",
+    "flags": "--strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --strict-v12 --strict-v13 --require-all",
+    "status": "PASS",
+    "summary": "Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2..v13: 1/1"
+  },
+  "upgrades_from_v12": [
+    "Expanded Socket_* anchors from 20 -> 22 (26 scene nodes): added Socket_DLC_Skin_Anchor and Socket_Streamer_Badge.",
+    "Applied Phase 13 Expansion & DLC Ready PBR grading (UnsharpMask 138% + Cavity-AO + metallic edge-wear + warm torchlight rim-bounce + 1.12x S-curve; emissiveFactor [1.0, 0.48, 0.11]).",
+    "Embedded 3-tier Expansion & DLC Ready v13.0.0 metadata (gltf.asset.extras + gltf.extras + root extras) with dlc_expansion_api 1.3.0, streamer_safe_zero_dmca_audio true, and full v2..v12 backward compatibility."
+  ]
+}

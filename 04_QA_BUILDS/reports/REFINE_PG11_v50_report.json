@@ -1,0 +1,90 @@
+{
+  "schema_version": "50.0.0",
+  "task_id": "REFINE_PG11_v50",
+  "worker_id": "pg13_389b",
+  "account": "phiet.gemini@gmail.com",
+  "schedule_slot": "AULAC_PG13",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "status": "COMPLETED_CENTURY_192_OF_192_PASS",
+  "completed_at_utc": "2026-12-20T23:37:33Z",
+  "aesthetic_standard": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+  "artifacts": {
+    "glb_asset": {
+      "filename": "bld_barracks_l1_l3_v50.glb",
+      "drive_file_id": "1deH4woiXXESphIpGxJyUpJwWWid2pFYr",
+      "drive_url": "https://drive.google.com/file/d/1deH4woiXXESphIpGxJyUpJwWWid2pFYr/view?usp=drivesdk",
+      "size_bytes": 514804,
+      "delta_vs_v49_bytes": 0,
+      "sha256": "fbdc2fe4b5cc7fb06995c38f7a09338a27243c2debaf57abe5b60e89685f744d",
+      "tris": 3500,
+      "verts": 7402,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "bin_bloat_bytes": 0
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG11_barracks_l1_l3_v50_qa.jpg",
+      "drive_file_id": "1XI7t2wp225MpcFfXxYgjBtfxp4zCPaRp",
+      "drive_url": "https://drive.google.com/file/d/1XI7t2wp225MpcFfXxYgjBtfxp4zCPaRp/view?usp=drivesdk",
+      "size_bytes": 474925,
+      "sha256": "778ce2d1db697a3dd1688eeb523f2fac4f0c7217008739f79ebdaa0eed6d110f",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1"
+    },
+    "baseline_glb_v49": {
+      "filename": "bld_barracks_l1_l3_v49.glb",
+      "drive_file_id": "11-t-KCkA68FPM2FEyKWcAVm4tBym59_Q",
+      "size_bytes": 514804
+    },
+    "lock_file": {
+      "filename": "REFINE_PG11_v50.lock.json",
+      "drive_file_id": "13SMq49xGn4PU87g_gydCzzYutXS8KTpF"
+    }
+  },
+  "tbn_optimization": {
+    "method": "Symmetric 3-Pass Pareto Float32 TBN (libtbn_v47_sym)",
+    "verts_modified": 3618,
+    "total_verts": 7402,
+    "total_improvements": 8522,
+    "max_angular_deviation_rad": 7.6707264838539e-05,
+    "before_v49": {
+      "max_n": 1.5624231020083812e-08,
+      "max_t": 1.6910565059369276e-08,
+      "max_nt": 9.582390159135201e-09,
+      "max_det": 3.276664206630642e-08
+    },
+    "after_v50": {
+      "max_n": 1.3117519515049025e-08,
+      "max_t": 1.64726158269346e-08,
+      "max_nt": 6.400764362979317e-10,
+      "max_det": 3.128902648086296e-08
+    },
+    "improvements_pct": {
+      "max_n_pct": -16.04,
+      "max_t_pct": -2.59,
+      "max_nt_pct": -93.32,
+      "max_det_pct": -4.51
+    },
+    "zero_regression_verified": true
+  },
+  "lighting_sync": {
+    "ubo_struct": "AuLacLightingV50UBO",
+    "extends": "AuLacLightingV49UBO",
+    "std140_bytes": 3040,
+    "vec4_slots": 190,
+    "uniform_count": 192,
+    "primary_slots": [
+      "S186 uCoLoaTerracottaEaveSunriseGlaze (0.40 Hz)",
+      "S188 uDongSonLacBirdBronzeCrestSpecular (0.64 Hz)",
+      "S189 uCoLoaNineRingCitadelNightBeaconRim (0.72 Hz)"
+    ]
+  },
+  "audit_results": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v53.py (v53.0.0 — CENTURY 192 Triad Hard Gates, 188 Self-Tests)",
+    "official_audit_pack_drive_id": "14ffe09R87AGQ4Tz_O89go86dRWKHH0ig",
+    "glb_hard_gates": "100/100 PASS",
+    "jpg_hard_gates": "46/46 PASS",
+    "json_hard_gates": "46/46 PASS",
+    "triad_total": "192/192 PASS"
+  }
+}

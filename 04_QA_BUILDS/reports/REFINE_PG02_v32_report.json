@@ -1,0 +1,85 @@
+{
+  "schema_version": "32.0.0",
+  "version": "32.0.0",
+  "task_id": "REFINE_PG02_v32",
+  "asset_id": "PG02",
+  "asset_name": "Buildings Catalog v32.0.0 (Danh Muc Cong Trinh Au Lac)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "wave": "v32",
+  "schedule_slot": "AULAC_PG14",
+  "worker_id": "pg14_4812",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS_74_OF_74",
+  "verdict": "PASS",
+  "completed_at_utc": "2026-12-19T14:50:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v32.py",
+    "version": "32.0.0",
+    "drive_file_id": "1-VoN7GFa17zAk7BUztlVs2I9z4-litMg",
+    "sha256": "1f2473ded79ad271fad46822ad25ecd5b0cdba5ffe473d942ef43de6975be39c",
+    "triad_total_gates": 108,
+    "official_json_gates": "25/25 PASS (J1..J25)",
+    "official_jpg_gates": "25/25 PASS (I1..I25)",
+    "pg02_self_gates": "24/24 PASS (S01..S24)",
+    "combined_applicable_gates": "74/74 PASS"
+  },
+  "baseline_v31": {
+    "filename": "buildings_catalog_v31.json",
+    "drive_file_id": "1OvzQmg3PNDFjsw3xF9yhBoG7UcYIuJ--",
+    "size_bytes": 617524,
+    "top_level_keys": 195,
+    "sha256": "0855ddbc5f2adc3d944a6a2353e9df8517053a68213175f51d990521c99ec401"
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "buildings_catalog_v32.json",
+      "drive_file_id": "1HYF7HTFKFSVEaWWRylc1O1bglMjS6aUn",
+      "view_url": "https://drive.google.com/file/d/1HYF7HTFKFSVEaWWRylc1O1bglMjS6aUn/view?usp=drivesdk",
+      "size_bytes": 628377,
+      "size_kb": 613.65,
+      "top_level_keys": 202,
+      "v1_v31_keys_preserved": 195,
+      "v32_keys_added": 7,
+      "json_depth": 7,
+      "sha256": "e6cece987bee6c908fd13ee02026b1297320991f35c19966c1a8c914676ba42e"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG02_buildings_catalog_v32_qa.jpg",
+      "drive_file_id": "1kg4iblOz5_U2mrUqexvxp_sIk2yaez2t",
+      "view_url": "https://drive.google.com/file/d/1kg4iblOz5_U2mrUqexvxp_sIk2yaez2t/view?usp=drivesdk",
+      "size_bytes": 643978,
+      "size_kb": 628.88,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "laplacian_sharpness": 4531.13,
+      "edge_density": 0.1716,
+      "bytes_per_pixel": 2.6832,
+      "chroma_444": true,
+      "sha256": "8072d6c3ba164036a4c63711f575468aa0f39d06679e86c79325a8afef71fc55",
+      "visual_qa_verified": true
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV32UBO",
+    "layout": "std140",
+    "total_bytes": 1888,
+    "vec4_slots": 118,
+    "total_uniforms": 120,
+    "presets_drive_id": "16XBH9mMydbGGW3hmaxjtMNTAH531Xiug",
+    "new_v32_slots": [
+      "Slot 114 (1824 B): uCoLoaTerracottaRoofMossDampGlint (0.70 Hz)",
+      "Slot 115 (1840 B): uDongSonPatinaVerdigrisFresnelShift (0.94 Hz)",
+      "Slot 116 (1856 B): uHoangGiangReedMarshHorizonHaze (1.00 Hz)",
+      "Slot 117 (1872 B): uAuLacCitadelBeaconEmberPlume (1.06 Hz)"
+    ],
+    "safety_envelope": {
+      "max_v32_lfo_hz": 1.06,
+      "photosensitive_lfo_cap_hz": 1.28,
+      "aces_peak_luma": 0.906,
+      "rts_rim_contrast_range": [5.74, 7.40]
+    }
+  },
+  "lock_file_id": "182DfVHjND5J_Sjr6XgyN43C284Bz1Qkj"
+}

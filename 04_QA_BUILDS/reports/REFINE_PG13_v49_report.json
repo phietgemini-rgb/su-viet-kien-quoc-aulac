@@ -1,0 +1,115 @@
+{
+  "schema_version": "49.0.0",
+  "version": "49.0.0",
+  "task_id": "REFINE_PG13_v49",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC PG19",
+  "worker_id": "pg19_8d2e",
+  "status": "COMPLETED",
+  "timestamp_utc": "2026-12-20T22:04:30Z",
+  "asset": {
+    "asset_id": "PG13",
+    "name": "Cổng Thành & Cầu Rút Cổ Loa (L1–L3)",
+    "filename": "bld_gatehouse_l1_l3_v49.glb",
+    "drive_file_id": "1YpKAWGQXQ8E1-nC3-O9YNXFW_A3-5pIK",
+    "drive_url": "https://drive.google.com/file/d/1YpKAWGQXQ8E1-nC3-O9YNXFW_A3-5pIK/view?usp=drivesdk",
+    "bytes": 476132,
+    "kb": 464.97,
+    "delta_bytes_vs_v48": 0,
+    "bin_bloat_bytes": 0,
+    "json_chunk_bytes": 3988,
+    "bin_chunk_bytes": 472116,
+    "sha256": "d99e4e08ce0fa3ae76b263ee5d8ce478ca3cbc60e32cadaf117ee98ebdb2e932",
+    "baseline_v48": {
+      "filename": "bld_gatehouse_l1_l3_v48.glb",
+      "drive_file_id": "1ArDb5FNrC-veCHLvfyyvEgkJPP7Zrt55",
+      "bytes": 476132,
+      "sha256": "dc3bc6916765e57c1ffc014424928b77f665fecb775248985c481e87aa3fb38c",
+      "report_drive_file_id": "1KPaPSZiQ-3V3KHxdtp58w16LysT4c-hp"
+    }
+  },
+  "geometry_and_textures": {
+    "triangles": 3500,
+    "vertices": 6381,
+    "tiers": ["Level_1", "Level_2", "Level_3"],
+    "draw_calls": 1,
+    "layout": "Unified Single 52B VBO + UINT16 IBO",
+    "buffer_views": 6,
+    "extensions_used": [],
+    "forsyth_lru32_atvr": 1.0,
+    "textures": {
+      "count": 4,
+      "format": "PLTE8 PNG lossless",
+      "total_bytes": 119296
+    },
+    "radiosity_ao": {
+      "bounces": 20,
+      "total_rays": 13068288,
+      "color_0_ao_mean": 0.6001,
+      "b20_delta": 1.11e-16
+    }
+  },
+  "tbn_optimization": {
+    "method": "Symmetric N->T / T->N Consecutive-ULP Spherical-Shell + 721-Angle Exact Tangent-Plane Closure (N·T = 0) + All-Axis ±1 ULP Strict Global-Safe Pareto-Monotonic Float32 TBN",
+    "optimized_vertices": 1133,
+    "passes": 1883,
+    "max_angular_deviation_rad": 4.399467e-05,
+    "regressions": 0,
+    "records_broken": "4/4",
+    "metrics": {
+      "abs_N_minus_1": { "v48": 1.912354e-08, "v49": 1.337709e-08, "delta_pct": -30.05 },
+      "abs_T_minus_1": { "v48": 1.946937e-08, "v49": 5.526056e-09, "delta_pct": -71.62 },
+      "abs_N_dot_T": { "v48": 1.010980e-08, "v49": 7.057474e-09, "delta_pct": -30.19 },
+      "abs_det_minus_1": { "v48": 4.733784e-08, "v49": 3.121926e-08, "delta_pct": -34.05 }
+    },
+    "per_tier": {
+      "Level_1": { "tris": 738, "verts": 1346, "ao_mean": 0.5908, "abs_N_minus_1": 1.337709e-08, "abs_T_minus_1": 5.526056e-09, "abs_N_dot_T": 7.057474e-09, "abs_det_minus_1": 3.121926e-08 },
+      "Level_2": { "tris": 1120, "verts": 2031, "ao_mean": 0.6047, "abs_N_minus_1": 1.094277e-08, "abs_T_minus_1": 5.526056e-09, "abs_N_dot_T": 3.444171e-09, "abs_det_minus_1": 1.083342e-08 },
+      "Level_3": { "tris": 1642, "verts": 3004, "ao_mean": 0.6011, "abs_N_minus_1": 1.094277e-08, "abs_T_minus_1": 5.524547e-09, "abs_N_dot_T": 4.559973e-09, "abs_det_minus_1": 1.615918e-08 }
+    }
+  },
+  "lighting_ubo_contract": {
+    "ubo_name": "AuLacLightingV49UBO",
+    "std140_bytes": 2976,
+    "vec4_count": 186,
+    "uniform_count": 188,
+    "slots": "182-185",
+    "source_presets_file": "env_sky_lighting_presets.json",
+    "source_presets_version": "49.0.0",
+    "source_presets_drive_id": "1yxnhqgWlkvdR5yOtIzWM62NPtln3gIHk",
+    "source_presets_sha256": "4c385fb8f1e5aee7d7c5fd02631aa137a6d80b391b399e41e7dfcd44681ff0cb",
+    "source_report_drive_id": "1fS9_MOuZRE5DVcUoMJDPxfGRzWXad4DQ",
+    "primary_bound_slots": [
+      { "slot": "S182", "offset_bytes": 2912, "uniform": "uCoLoaLimTimberVerandaDawnOchre", "hz": 0.42, "aces": 0.870, "rim": "6.70x", "role": "Lim-timber & rammed-earth gatehouse" },
+      { "slot": "S183", "offset_bytes": 2928, "uniform": "uHoangGiangBambooWeirMistShimmer", "hz": 0.56, "aces": 0.875, "rim": "7.54x", "role": "Moat drawbridge" },
+      { "slot": "S185", "offset_bytes": 2960, "uniform": "uCoLoaRoyalBeaconTowerEmberRim", "hz": 0.74, "aces": 0.880, "rim": "8.44x", "role": "Gatehouse watchfire braziers" }
+    ],
+    "secondary_slot": { "slot": "S184", "offset_bytes": 2944, "uniform": "uLacVietBronzeDrumStarHaloSheen", "hz": 0.66, "aces": 0.878, "rim": "7.96x" }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG13_gatehouse_l1_l3_v49_qa.jpg",
+    "drive_file_id": "1GvWKDR42tMxP7eOIXAgBruq2SUqLlM-w",
+    "drive_url": "https://drive.google.com/file/d/1GvWKDR42tMxP7eOIXAgBruq2SUqLlM-w/view?usp=drivesdk",
+    "bytes": 540040,
+    "resolution": "1600x1200",
+    "jpeg_quality": 95,
+    "subsampling": "4:4:4",
+    "exif_orientation": 1,
+    "laplacian_sharpness": 1849.85,
+    "sha256": "d713b9405ef0511dff0f1816c37e89013a1e1750fa5c8688a0e128ea4b300b4d",
+    "visual_inspection": "PASS"
+  },
+  "audit": {
+    "pack": "Official PG30 Audit Pack v51.0.0",
+    "pack_filename": "qa_buildings_env_audit_pack_v51.py",
+    "pack_drive_file_id": "1DE3IDpy6xmzN-6EvkXfKRypu5jgcFbEC",
+    "total_gates": 184,
+    "passed_gates": 184,
+    "failed_gates": 0,
+    "glb_gates": "96/96 PASS",
+    "json_gates": "44/44 PASS",
+    "jpg_gates": "44/44 PASS",
+    "verdict": "100% PASS"
+  },
+  "lock_file_id": "1rnhxqieu6tbzpFBDj3QrtN3_dYfRKTnu"
+}

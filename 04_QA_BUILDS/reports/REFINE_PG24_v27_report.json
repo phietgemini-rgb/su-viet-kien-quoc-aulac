@@ -1,0 +1,237 @@
+{
+  "schema_version": "27.0.0",
+  "task_id": "REFINE_PG24_v27",
+  "asset_id": "PG24",
+  "asset_name": "Thuyền Gỗ Dân Sinh Âu Lạc (3 Vessels: Fishing_Boat_Nan, Supply_Raft_Bamboo, Cargo_Boat_Canopy)",
+  "wave": "v27",
+  "worker_id": "pg12_3c31",
+  "schedule_id": "AULAC_PG12",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-19T04:18:58Z",
+  "completed_at_utc": "2026-12-19T04:22:10Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb_asset": {
+      "title": "env_wooden_boats_civil_v27.glb",
+      "file_id": "1ZMnAqJ-0a2d5D2yni3uoJzJnKNkI67H1",
+      "view_url": "https://drive.google.com/file/d/1ZMnAqJ-0a2d5D2yni3uoJzJnKNkI67H1/view?usp=drivesdk",
+      "folder": "02_ASSETS_3D/environment",
+      "size_bytes": 596872,
+      "size_kb": 582.88,
+      "sub_600kb_milestone": true,
+      "sha256": "2cb545bb2287df47f5fe97757bfdae4cfdbf5d5c92220d313b05c379aec6fbf9",
+      "supersedes_v26_file_id": "1AwSEiP1KuqoOEVZ_2UsrEiy_Lg2b7GRK",
+      "delta_vs_v26_bytes": -27852,
+      "delta_vs_v26_pct": -4.46
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG24_boats_v27_qa.jpg",
+      "file_id": "1qemXm-nYUSHZkDen63F9THT4PC9nkjHR",
+      "view_url": "https://drive.google.com/file/d/1qemXm-nYUSHZkDen63F9THT4PC9nkjHR/view?usp=drivesdk",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "size_bytes": 520724,
+      "size_kb": 508.52,
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "a82bffdd68a2d14584c7f68894a0c7a45eea0446f77d93f733e55f7bb4939e60"
+    }
+  },
+  "geometry_and_pbr_specs": {
+    "vessels": [
+      {
+        "name": "Fishing_Boat_Nan",
+        "triangles": 749,
+        "vertices": 1623,
+        "welded_removed": 92,
+        "ao_64ray_mean": 0.6741
+      },
+      {
+        "name": "Supply_Raft_Bamboo",
+        "triangles": 1154,
+        "vertices": 2460,
+        "welded_removed": 124,
+        "ao_64ray_mean": 0.7173
+      },
+      {
+        "name": "Cargo_Boat_Canopy",
+        "triangles": 944,
+        "vertices": 2070,
+        "welded_removed": 104,
+        "ao_64ray_mean": 0.6838
+      }
+    ],
+    "total_triangles": 2847,
+    "triangle_budget": 3500,
+    "total_vertices": 6153,
+    "welded_duplicate_vertices_removed": 320,
+    "draw_calls": 1,
+    "material_name": "Mat_Aulac_CivilBoats_StylizedPBR_v27",
+    "vertex_attributes": [
+      "POSITION",
+      "NORMAL",
+      "TEXCOORD_0",
+      "TANGENT(VEC4)",
+      "COLOR_0(3/3)"
+    ],
+    "vertex_ao_mean": 0.6949,
+    "orm_roughness_mean": 0.6248,
+    "tangent_ortho_err": 3.72e-08,
+    "tangent_len_err": 3.7e-08,
+    "pivot_min_y_m": 0.0,
+    "pivot_xz_drift_m": 0.0,
+    "bin_bloat_bytes": 0,
+    "textures_plte8_pure_lossless_png": {
+      "albedo": {
+        "v26_bytes": 164633,
+        "v27_bytes": 153424,
+        "delta_bytes": -11209,
+        "psnr_db": 99.9,
+        "bit_exact": true,
+        "mode": "P"
+      },
+      "normal": {
+        "v26_bytes": 74593,
+        "v27_bytes": 74593,
+        "delta_bytes": 0,
+        "psnr_db": 99.9,
+        "bit_exact": true,
+        "mode": "P",
+        "max_dev": 1.537858224964772e-05,
+        "mean_z": 0.9524943033854164
+      },
+      "orm": {
+        "v26_bytes": 7438,
+        "v27_bytes": 7438,
+        "delta_bytes": 0,
+        "psnr_db": 99.9,
+        "bit_exact": true,
+        "mode": "P"
+      },
+      "emissive": {
+        "v26_bytes": 19522,
+        "v27_bytes": 19522,
+        "delta_bytes": 0,
+        "psnr_db": 99.9,
+        "bit_exact": true,
+        "mode": "P"
+      }
+    }
+  },
+  "v27_upgrades": {
+    "raytraced_vertex_ao": {
+      "method": "64-Ray Cosine-Weighted Fibonacci Hemisphere Moller-Trumbore Ray-Traced Sky-Bent-Normal AO + Water-Plane Bounce",
+      "meshes_covered": "3/3",
+      "mean_ao": 0.6949,
+      "per_vessel_mean": {
+        "Fishing_Boat_Nan": 0.6741,
+        "Supply_Raft_Bamboo": 0.7173,
+        "Cargo_Boat_Canopy": 0.6838
+      }
+    },
+    "bit_exact_vertex_welding": {
+      "verts_v26": 6473,
+      "verts_v27": 6153,
+      "removed_duplicate_verts": 320,
+      "vbo_stride_bytes": 52,
+      "bin_bloat_bytes": 0
+    },
+    "adaptive_5filter_bit_exact_plte8": {
+      "albedo_delta_bytes": -11209,
+      "normal_delta_bytes": 0,
+      "orm_delta_bytes": 0,
+      "emissive_delta_bytes": 0,
+      "bit_exact_rgb_verified": true,
+      "normal_map_max_dev": 1.5e-05,
+      "total_glb_delta_bytes": -27852,
+      "total_glb_delta_pct": -4.46
+    },
+    "lighting_ubo_sync": {
+      "source_file": "env_sky_lighting_presets.json (schema 26.0.0)",
+      "source_file_id": "1fwHv-JPO5rA_Xu6M6B05sTwj6V-EXRwC",
+      "source_view_url": "https://drive.google.com/file/d/1fwHv-JPO5rA_Xu6M6B05sTwj6V-EXRwC/view?usp=drivesdk",
+      "ubo_name": "AuLacLightingV26UBO",
+      "ubo_layout": "std140",
+      "ubo_bytes": 1504,
+      "vec4_slots": 94,
+      "total_uniforms": 96,
+      "bound_v26_slots": [
+        "Slot 90 (1440 B): uCoLoaLimTimberOilSheen",
+        "Slot 91 (1456 B): uDongSonKilnHearthRadiance",
+        "Slot 92 (1472 B): uHoangGiangSluiceFoamCaustics",
+        "Slot 93 (1488 B): uAuLacCitadelSilhouetteRim"
+      ]
+    }
+  },
+  "qa_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v26.py",
+    "audit_pack_version": "26.0.0",
+    "audit_pack_file_id": "1Ajz6j2c6zTtpZhocxyg1svQ2pQ8TdwBJ",
+    "audit_pack_sha256": "8ebebd19f0eb4e46e3e0f09287cf284c052e48ba7da77416b9b65b47385a5a4a",
+    "triad_total_gates": "84/84 PASS",
+    "glb_gates": "46/46 PASS (G1..G46 incl. G45 DAG & G46 PBR Bounds)",
+    "json_gates": "19/19 PASS (J1..J19 incl. J19 Key Hygiene & <=2MB Cap)",
+    "jpg_gates": "19/19 PASS (I1..I19 incl. I19 Clean EOI & <=32B Trailing)",
+    "glb_metrics": {
+      "filename": "env_wooden_boats_civil_v27.glb",
+      "size_bytes": 596872,
+      "size_kb": 582.88,
+      "sha256": "2cb545bb2287df47f5fe97757bfdae4cfdbf5d5c92220d313b05c379aec6fbf9",
+      "total_tris": 2847,
+      "total_verts": 6153,
+      "draw_calls": 1,
+      "total_primitives": 3,
+      "min_y": 0.0,
+      "pivot_xz_offset_m": 0.0,
+      "max_ortho_err": 3.72e-08,
+      "max_tangent_len_err": 3.7e-08,
+      "bbox_meta_max_drift_m": 0.0,
+      "normal_map_max_dev": 1.5e-05,
+      "normal_neg_z_pct": 0.0,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0,
+      "buffer_views_total": 22,
+      "buffer_views_used": 22,
+      "mean_winding_dot": 0.9999,
+      "bin_bloat_bytes": 0,
+      "orm_roughness_mean": 0.6248,
+      "vertex_ao_meshes": 3,
+      "vertex_ao_mean": 0.6949,
+      "max_axis_extent_m": 7.746
+    },
+    "jpg_metrics": {
+      "filename": "PG24_boats_v27_qa.jpg",
+      "size_bytes": 520724,
+      "size_kb": 508.52,
+      "sha256": "a82bffdd68a2d14584c7f68894a0c7a45eea0446f77d93f733e55f7bb4939e60",
+      "dimensions": "1600x1080",
+      "aspect_ratio": 1.481,
+      "mode": "RGB",
+      "luma_dynamic_range": 0.8624,
+      "rgb_std": 0.2811,
+      "laplacian_sharpness": 3147.78,
+      "chroma_spread": 0.1574,
+      "luma_entropy_bits": 6.625,
+      "midtone_spread": 0.6515,
+      "rgb_channel_ratio": 1.126,
+      "edge_density": 0.1321,
+      "bytes_per_pixel": 2.4108,
+      "min_quadrant_std": 0.2151,
+      "contrast_span_90": 0.6859,
+      "mean_rgb_val": 0.3349,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0244,
+      "saturation_mean": 0.3661,
+      "color_cast_ratio": 1.1263,
+      "top_border_luma": 0.1058,
+      "bot_border_luma": 0.0633,
+      "center_std": 0.2474,
+      "center_edge_density": 0.1145,
+      "neon_clip_pct": 0.0116,
+      "border_white_pct": 0.0,
+      "chroma_444": true
+    }
+  }
+}

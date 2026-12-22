@@ -1,0 +1,150 @@
+{
+  "job_id": "REFINE_PG27_v58",
+  "task_id": "PG27",
+  "version": "v58.0",
+  "worker_id": "pg27_482c",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-19T22:52:36Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "upgrades_v58": [
+    "Added 4 Outer-Ring Bronze-Drum Signal Bastions at (±24.0, ±98.0)m (clearance 8.49m)",
+    "Added Twin Middle-Ring Royal Spirit-Lantern Towers at (44.0, -50.0)m and (-44.0, 50.0)m (clearance 7.21m)",
+    "Expanded Night Siege Emissive warm anchors to 318 (+6 vs v57)",
+    "Preserved Unified Single 48-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO (9 bufferViews, 100% bit-exact POSITION/NORMAL/TEXCOORD_0/TANGENT/indices, 0 B BIN bloat, explicit mode=4)",
+    "Preserved 100% pixel-bit-exact unquantized terrain_normal & water_normal (0 px diff, max_normal_dev=0.003868 < 0.004)",
+    "Reduced GLB footprint to 190296 bytes (-1548 B vs v57) with 0px-diff Zopfli-80 lossless recompression on water_normal + Top-3 Zopfli-80 on modified 24-bit RGB PNGs <= 512px"
+  ],
+  "verification": {
+    "triangles_total": 1490,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "unified_interleaved_vbo_stride_bytes": 48,
+    "buffer_views_count": 9,
+    "geometry_bit_exact_vs_v57": true,
+    "bbox_min_glb_m": [
+      -120.0,
+      -0.0,
+      -120.0
+    ],
+    "bbox_max_glb_m": [
+      120.0,
+      7.517,
+      120.0
+    ],
+    "pivot_bottom_center": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "nan_inf_count": 0,
+    "max_normal_dev": 0.003868,
+    "all_7_textures_pure_24bit_lossless_png": true,
+    "night_siege_anchors_count": 318,
+    "textures": [
+      {
+        "name": "terrain_basecolor",
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "bytes": 19262,
+        "unique_colors": 4,
+        "pixel_bit_exact_vs_v57": false
+      },
+      {
+        "name": "terrain_normal",
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "bytes": 87009,
+        "unique_colors": 4883,
+        "pixel_bit_exact_vs_v57": true
+      },
+      {
+        "name": "terrain_orm",
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "bytes": 9540,
+        "unique_colors": 3,
+        "pixel_bit_exact_vs_v57": false
+      },
+      {
+        "name": "terrain_emissive",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 4745,
+        "unique_colors": 3,
+        "pixel_bit_exact_vs_v57": false
+      },
+      {
+        "name": "water_basecolor",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 932,
+        "unique_colors": 2,
+        "pixel_bit_exact_vs_v57": true
+      },
+      {
+        "name": "water_normal",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 14849,
+        "unique_colors": 82,
+        "pixel_bit_exact_vs_v57": true
+      },
+      {
+        "name": "water_orm",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 2837,
+        "unique_colors": 2,
+        "pixel_bit_exact_vs_v57": true
+      }
+    ]
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "env_coloa_heightmap.glb",
+      "size_bytes": 190296,
+      "sha256": "6af8df5d2f93e50c1d653a4be48ee6586d9cc28a6704e70be58433a106b3c0b8",
+      "delta_vs_v57_bytes": -1548
+    },
+    "layout_json": {
+      "filename": "env_coloa_terrain_layout.json",
+      "schema_version": "58.0.0",
+      "size_bytes": 1418989,
+      "sha256": "8a247b72aeb3481a8e775c635026c93f6a462ec0bf415f678233e57c0eb68337"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG27_terrain_qa_v58.jpg",
+      "dimensions": [
+        1600,
+        1040
+      ],
+      "jpeg_quality": 95,
+      "size_bytes": 453657,
+      "sha256": "2045e33e5044354606589015864cd502c8c8ad48c5d84c797f0e467ffdd76a69"
+    }
+  }
+}

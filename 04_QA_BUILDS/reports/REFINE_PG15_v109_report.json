@@ -1,0 +1,99 @@
+{
+  "task_id": "REFINE_PG15_v109",
+  "asset_id": "PG15",
+  "asset_name": "bld_watchtower_bell",
+  "worker_id": "pg15_0015",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at": "2026-12-22T06:42:10Z",
+  "base_version": "v108",
+  "output_version": "v109",
+  "method": "3-Stage Zero-Stride Exact-ULP +-40/+-48/+-56 Radius + Exact Ortho Plane Sniper (max_ang=1.5e-2/2.0e-2/2.6e-2, top_k=360)",
+  "files": {
+    "glb": {
+      "title": "bld_watchtower_bell_v109.glb",
+      "id": "11RjqA32KKyBkSn2ZrX90N9Cls5JvTQqe",
+      "view_url": "https://drive.google.com/file/d/11RjqA32KKyBkSn2ZrX90N9Cls5JvTQqe/view?usp=drivesdk",
+      "bytes": 679508,
+      "kb": 663.58,
+      "mb": 0.648,
+      "delta_bytes": 0,
+      "delta_pct": 0.0,
+      "sha256": "702b6a6aa605834f51dabb07f65f2e22fc39fb9897be4d3096636dd78bf6b427"
+    },
+    "qa_contact_sheet": {
+      "title": "PG15_watchtower_qa_v109.jpg",
+      "id": "1jR_7m1K0NE-J-SHrCulVaKpa6mELLZIh",
+      "view_url": "https://drive.google.com/file/d/1jR_7m1K0NE-J-SHrCulVaKpa6mELLZIh/view?usp=drivesdk",
+      "bytes": 249772,
+      "resolution": "1440x960",
+      "format": "JPEG Q95"
+    },
+    "lock": {
+      "title": "REFINE_PG15_v109_pg15_0015.lock.json",
+      "id": "1Qf9Tmrz3dqa9lq5tkXOrvIOBYRLE2XtZ",
+      "view_url": "https://drive.google.com/file/d/1Qf9Tmrz3dqa9lq5tkXOrvIOBYRLE2XtZ/view?usp=drivesdk"
+    }
+  },
+  "geometry_invariants": {
+    "draw_calls": 4,
+    "groups": {
+      "Foundation_RammedEarth": 288,
+      "Timber_Tower_Structure": 1086,
+      "Curved_Terracotta_Roof": 390,
+      "DongSon_Drum_And_Beacon": 1736
+    },
+    "total_tris": 3500,
+    "total_verts": 7073,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views": 6,
+    "bin_bytes": 674616,
+    "json_bytes": 4863,
+    "json_padded_bytes": 4864,
+    "acyclic_graph": true,
+    "explicit_mode4": true,
+    "bbox_min": [-3.975, 0.0, -3.445],
+    "bbox_max": [3.975, 11.13, 3.445],
+    "pivot": [0.0, 0.0, 0.0],
+    "vertex_ao_min": 0.502,
+    "vertex_ao_mean": 0.6864,
+    "vertex_ao_max": 0.9882,
+    "nan_inf": 0,
+    "cache_misses_32": 7071,
+    "global_atvr": 0.9997,
+    "global_acmr": 2.0203
+  },
+  "tbn_metrics": {
+    "stage1_refined_verts": 96,
+    "stage2_sniper_verts": 22,
+    "stage3_sniper_verts": 6,
+    "total_refined_updates": 124,
+    "target_bottleneck_verts": 96,
+    "dedup_groups": 37,
+    "regressions": 0,
+    "prev_v108": {
+      "max_nrm_dev": 5.942725644914049e-09,
+      "max_tan_dev": 4.3613601619085784e-09,
+      "max_ortho_err": 8.740701495923986e-10,
+      "max_det_dev": 6.282792952561067e-09
+    },
+    "curr_v109": {
+      "max_nrm_dev": 5.793695967426515e-09,
+      "max_tan_dev": 3.9893611747388036e-09,
+      "max_ortho_err": 8.445961707792549e-10,
+      "max_det_dev": 6.06626693322454e-09
+    }
+  },
+  "textures_plte8_lossless": {
+    "img_0_atlas_albedo": 106057,
+    "img_1_atlas_normal": 134826,
+    "img_2_atlas_orm": 37343,
+    "img_3_atlas_emissive": 7585
+  },
+  "visual_qa": {
+    "result": "PASS",
+    "notes": "All 5 camera angles and 4 PLTE8 lossless atlases inspected cleanly with zero shading seams, zero inverted normals, zero holes, and crisp Lac-bird terracotta roof ornament, bronze drum, and beacon glow."
+  },
+  "next_task": "REFINE_PG15_v110"
+}

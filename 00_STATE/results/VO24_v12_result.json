@@ -1,0 +1,63 @@
+{
+  "schema_version": "12.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "VO24",
+  "refine_task_id": "REFINE_VO24_v12",
+  "phase": "phase_12_definitive_edition_v12",
+  "release_candidate": "definitive-edition-v12",
+  "release_tier": "rc-steam-1.2-v12",
+  "target_platforms": [
+    "SteamDeck_OLED_120Hz",
+    "SteamDeck_OLED_90Hz",
+    "Desktop_4K_Ready",
+    "Ultrawide_21_9_HDR",
+    "PhotoMode_ReplayScrub"
+  ],
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo19_7c4a",
+  "lock_file_id": "16tJv0dbPBH9F_snjRvLNXeI4PoEO8R_P",
+  "previous_result_id": "1i616qJGdOJzahk3-GqCIqYMiHsvBqaqq",
+  "completed_at_utc": "2026-12-18T02:28:15Z",
+  "proposed_status": "ready_for_qa",
+  "deliverables": {
+    "primary_asset": {
+      "title": "ui_icons_units_skills_svg.json",
+      "drive_path": "03_SOURCE_CODE/ui/ui_icons_units_skills_svg.json",
+      "file_id": "13spaf78Pa8lJaQrlO9sGijO3HGOKD3Ti",
+      "view_url": "https://drive.google.com/file/d/13spaf78Pa8lJaQrlO9sGijO3HGOKD3Ti/view?usp=drivesdk",
+      "bytes": 406621,
+      "size_kb": 397.09,
+      "sha256": "f3a61d78443b8d2f883f00c476bac0840cc8e60ad335b22b9aaa3b25a2e99563",
+      "pack_signature_fnv1a32": "3955687c",
+      "icon_count": 16,
+      "version": "12.0.0-rc-steam-1.2-v12"
+    },
+    "qa_contact_sheet": {
+      "title": "VO24_icons_units_skills_qa_v12.jpg",
+      "drive_path": "04_QA_BUILDS/contact_sheets/VO24_icons_units_skills_qa_v12.jpg",
+      "file_id": "1-HhZFSouatFFkubsKLCLYjZToy8Gr-IW",
+      "view_url": "https://drive.google.com/file/d/1-HhZFSouatFFkubsKLCLYjZToy8Gr-IW/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "bytes": 608050,
+      "size_kb": 593.8,
+      "sha256": "eab81a4afad7f529d59ba7ea2f0bf2ac9e5e6bdb812598230180c8125f1f3e23"
+    }
+  },
+  "v12_definitive_edition_upgrades": [
+    "Nâng cấp toàn bộ 16/16 thẻ gốc <svg> lên data-version=\"12.0.0\", data-release-tier=\"rc-steam-1.2-v12\", data-atlas-cell=\"r0c0..r3c3\", data-coop-tint=\"p1-gold-p2-jade\" và data-workshop-slot=\"svkq.workshop.v12.icon.<icon_id>\"; kiểm chứng XML well-formed 16/16, tính lại svg_data_uri (RFC %23) và svg_sha256 + svg_fnv1a32.",
+    "Bổ sung v12_definitive_edition_signoff trên từng icon và v12_definitive_edition_hud_manifest cấp gốc: Co-op 2P lockstep tint (P1 Gold #E8BE5A / P2 Jade #4CC9A0 / Spectator), Steam Workshop Mod API v1.2.0 (SVG sandbox whitelist, <= 32KB), Steam Deck OLED 120Hz (1 draw call, <= 0.30ms, 0 GC), Ultrawide 21:9 HDR 260 nits / bloom clamp 1.12, Steam Cloud migration v8..v12 LOSSLESS và giữ nguyên tương thích ngược v4..v11.",
+    "Xuất và kiểm tra trực quan contact sheet VO24_icons_units_skills_qa_v12.jpg 1600x1080 JPEG Q95 hiển thị 16/16 icon SVG thật ở 5 cỡ/trạng thái (96px, 48px, 32px, 24px, Off)."
+  ],
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v12.0.0",
+    "auditor_file_id": "1-2OTN5yzwG013VvQhkTSASHASjmF6HEe",
+    "flags": "--tasks VO24 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --strict-v12 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "Tasks: 1 | Files: 1 | PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0",
+    "qa_image_audit": "PASS",
+    "utf8_clean": true,
+    "nan_inf_count": 0,
+    "visual_qa_verified": true
+  }
+}

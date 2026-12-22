@@ -1,0 +1,57 @@
+{
+  "task_id": "VO30",
+  "owner": "phiet.veo01@gmail.com",
+  "phase": "phase_22_celestial_mythic_v22",
+  "schema_version": "22.0.0",
+  "release_candidate": "rc-steam-2.2-v22",
+  "release_tier": "celestial-mythic-v22",
+  "celestial_mythic_api": "2.2.0",
+  "worker_id": "vo30loop_vo30_v22_8e3b",
+  "lock_file_id": "1J-_2AKtlb2cBUJ3MnPolr_acsru3AsZ5",
+  "previous_result_id": "1evs9sYMn2XZn2BddGQe7rwXiCIox8cxT",
+  "proposed_status": "ready_for_qa",
+  "completed_at": "2026-12-18T12:26:45Z",
+  "protocol": "zero_overlap_create_only",
+  "deliverables": [
+    {
+      "path": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+      "drive_file_id": "1KxEVGmdBp5l-qveQWiyQId7Z-2JHl5QS",
+      "mime_type": "text/x-python",
+      "lines": 4207,
+      "size_bytes": 252289,
+      "sha256": "6613ff0b9e69db0c77f2e185d07477e4242b2f4d9f6d9f6d74cb762d558540bc"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO30_audit_pack_qa_v22.jpg",
+      "drive_file_id": "1JxwZ0T1ufdyALRTv43HPICM71r5e1tjl",
+      "mime_type": "image/jpeg",
+      "dimensions": "1600x1060",
+      "quality": 95,
+      "size_bytes": 379185,
+      "sha256": "61bc82fd647d15a387128eaae9af5e54c4bf03c91fb555534921ae0c57c691b9"
+    }
+  ],
+  "verification": {
+    "py_compile": "PASS",
+    "self_test": "96/96 PASS (EXIT 0)",
+    "new_cli_flags": ["--strict-v22"],
+    "new_metrics": [
+      "pbr_v22_ready",
+      "celestial_mythic_v22_ready",
+      "v22_celestial_mythic_ready",
+      "glb_pbr_v22_ready",
+      "phase22_v22_results_present",
+      "phase22_active_unreleased_locks",
+      "phase22_completion_pct"
+    ],
+    "live_regression": {
+      "targets": ["VO09_v22", "VO30_v22"],
+      "vo09_glb_id": "1b2566xOXFi6wL-cyfKrKUT1dLCp-zQPs",
+      "vo09_qa_jpg_id": "13ae_P86A7IRoYd1YXEkKsXObWkdo-bCr",
+      "vo09_result_id": "1K5jbXg3rycJwoUWqkBmm7yCIqeIg0L26",
+      "flags": "--strict-pbr --strict-v3..--strict-v22 --require-all --no-write",
+      "result": "EXIT 0 | Tasks: 2 | Files: 3 | PASS: 3 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2..v22: 1/1"
+    },
+    "visual_qa_inspected": true
+  }
+}

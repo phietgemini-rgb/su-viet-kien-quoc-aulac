@@ -1,0 +1,157 @@
+{
+  "schema_version": "34.0.0",
+  "version": "34.0.0",
+  "task_id": "REFINE_PG04_v34",
+  "wave": "v34",
+  "wave_milestone": "Closes 30/30 Wave v34 COMPLETE",
+  "asset_id": "PG04",
+  "asset_name": "Đặc tả Âm thanh & SFX 3D Âu Lạc v34.0.0",
+  "spec_version": "34.0.0",
+  "worker_id": "pg11_6c4f",
+  "schedule_id": "AULAC_PG11",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "qa_verdict": "PASS",
+  "started_at_utc": "2026-12-19T18:24:05Z",
+  "completed_at_utc": "2026-12-19T18:26:56Z",
+  "timestamp_utc": "2026-12-19T18:26:56Z",
+  "create_only_enforced": true,
+  "baseline": {
+    "task_id": "REFINE_PG04_v33",
+    "file": "audio_sfx_spec_v33.json",
+    "drive_id": "1MWdnxGjc4xIOccQI9sYUWc0wUo9XHYY9",
+    "size_bytes": 254689,
+    "top_level_keys": 138,
+    "sha256": "7723cc7ef87de1db9bc700a8251eab4c10b359f4a954fb5372a53a75682bd888"
+  },
+  "lighting_ubo_sync": {
+    "source_task": "REFINE_PG28_v34",
+    "file": "env_sky_lighting_presets.json",
+    "drive_id": "1BrPgxWv1PZ-WgWVmdKzgowpd9i464jMw",
+    "view_url": "https://drive.google.com/file/d/1BrPgxWv1PZ-WgWVmdKzgowpd9i464jMw/view?usp=drivesdk",
+    "sha256": "7463deb6c86cf41c69b5d8ba940a633c93a098c2bcadfffe24fecff15f940dc7",
+    "ubo_struct": "AuLacLightingV34UBO",
+    "std140_bytes": 2016,
+    "vec4_slots": 126,
+    "uniforms": 128,
+    "aces_exposure": 0.902,
+    "rts_rim_ratio_range": [
+      5.82,
+      7.45
+    ],
+    "coupled_slots": [
+      {
+        "slot": 122,
+        "offset_bytes": 1952,
+        "uniform": "uCoLoaRammedEarthLateriteRainSheen",
+        "bus": "BUS_FOLEY_STRUCTURES_DEW",
+        "lfo_hz": 0.74,
+        "sfx_events": [
+          "SFX_FOLEY_RAMMED_EARTH_LATERITE_RAIN_PATTER_V34",
+          "SFX_FOLEY_CO_LOA_EARTHEN_WALL_MUD_SLIP_V34"
+        ]
+      },
+      {
+        "slot": 123,
+        "offset_bytes": 1968,
+        "uniform": "uDongSonLacquerCinnabarVelvetFresnel",
+        "bus": "BUS_FOLEY_STRUCTURES_DEW",
+        "lfo_hz": 0.88,
+        "sfx_events": [
+          "SFX_FOLEY_CINNABAR_LACQUER_WOOD_RESONANCE_V34",
+          "SFX_UI_CITADEL_LACQUER_SEAL_STAMP_V34"
+        ]
+      },
+      {
+        "slot": 124,
+        "offset_bytes": 1984,
+        "uniform": "uHoangGiangAlluvialSandbarGlint",
+        "bus": "BUS_AMBIENCE_MONSOON_RIVER",
+        "lfo_hz": 0.96,
+        "sfx_events": [
+          "SFX_AMB_HOANG_GIANG_SANDBAR_RIPPLE_LAP_V34",
+          "SFX_AMB_RIVER_BOAT_KEEL_GRAVEL_SCRAPE_V34"
+        ]
+      },
+      {
+        "slot": 125,
+        "offset_bytes": 2000,
+        "uniform": "uAuLacSiegeCrossbowOilEmberCorona",
+        "bus": "BUS_COMBAT_SIEGE",
+        "lfo_hz": 1.02,
+        "sfx_events": [
+          "SFX_COMBAT_SIEGE_CROSSBOW_OIL_IGNITE_WHOOSH_V34",
+          "SFX_TORCH_BRONZE_BOLT_EMBER_TRAIL_HISS_V34"
+        ]
+      }
+    ]
+  },
+  "dsp_and_budget": {
+    "sample_rate_hz": 48000,
+    "bit_depth": 24,
+    "integrated_lufs": -16.0,
+    "lufs_window": [
+      -17.0,
+      -15.0
+    ],
+    "true_peak_dbtp": -1.2,
+    "true_peak_cap_dbtp": -1.0,
+    "max_voices": 48,
+    "bus_count": 7,
+    "bus_allocation": [
+      14,
+      8,
+      8,
+      6,
+      5,
+      4,
+      3
+    ],
+    "max_lfo_hz": 1.02,
+    "v33_max_lfo_hz": 1.04,
+    "photosensitive_lfo_cap_hz": 1.28,
+    "dc_offset": 0.0,
+    "new_spatial_sfx_events_v34": 8
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "audio_sfx_spec_v34.json",
+      "drive_id": "1lRIwgQjibr7ejEYqIWOGiprJQtsT4k2U",
+      "view_url": "https://drive.google.com/file/d/1lRIwgQjibr7ejEYqIWOGiprJQtsT4k2U/view?usp=drivesdk",
+      "size_bytes": 265164,
+      "top_level_keys": 143,
+      "new_v34_keys": 5,
+      "json_depth": 7,
+      "sha256": "a8544778e16410d048f7cb9489adda4aaf3c019cb8242ee76971ea79288bca98"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG04_audio_sfx_v34_qa.jpg",
+      "drive_id": "17tWSOB9PafR8thk084LhiIfWBfqMgH1Z",
+      "view_url": "https://drive.google.com/file/d/17tWSOB9PafR8thk084LhiIfWBfqMgH1Z/view?usp=drivesdk",
+      "size_bytes": 453305,
+      "resolution": "1600x1200",
+      "quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 2544.96,
+      "edge_density": 0.1006,
+      "bytes_per_pixel": 1.8888,
+      "sha256": "bf3faa4295d60fe133de77301b94ca9510286fe15c931f261aee80afc18839f2",
+      "visual_inspection": "PASS_ZERO_CLIPPING_ZERO_OVERLAP"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG04_v34.lock.json",
+      "drive_id": "1kj7oeQI4Mr0qslhUergZcqreYjXe5KMB"
+    }
+  },
+  "audit_certification": {
+    "pack": "qa_buildings_env_audit_pack_v34.py",
+    "pack_version": "34.0.0",
+    "pack_drive_id": "1s_h2DbR0e-yhR6LSGqpIJb6JEtf-GPCB",
+    "self_gates": "20/20 PASS",
+    "spec_json_gates": "27/27 PASS (incl. J27_JSON_FINITE_NUMBERS_AND_ZERO_TRAILING_WS_GUARD)",
+    "report_json_gates": "27/27 PASS (incl. J27_JSON_FINITE_NUMBERS_AND_ZERO_TRAILING_WS_GUARD)",
+    "jpg_gates": "27/27 PASS (incl. I27_JPEG_DHT_HUFFMAN_KRAFT_VALIDITY_GUARD)",
+    "total_triad_applicable_score": "81/81 PASS (27 Spec JSON + 27 Report JSON + 27 QA JPG) + 20/20 PG04 Self-Gates = 101/101 PASS"
+  }
+}

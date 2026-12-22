@@ -1,0 +1,113 @@
+{
+  "task_id": "REFINE_PG14_v18",
+  "asset_id": "PG14",
+  "asset_name": "Tháp Nỏ Thần Cổ Loa (Crossbow Tower L1-L3 + Turret)",
+  "category": "buildings",
+  "version": "v18",
+  "status": "PASS",
+  "worker_id": "pg13_f92c",
+  "schedule_name": "AULAC_PG13",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1",
+  "started_at_utc": "2026-12-18T13:41:20Z",
+  "completed_at_utc": "2026-12-18T13:45:00Z",
+  "baseline_version": "REFINE_PG14_v17",
+  "baseline_glb_file_id": "1F79EQg28uccU4sqyFe_y-P5ozlW8Os5u",
+  "outputs": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v18.glb",
+      "file_id": "1p-AF7G_qMrkRUtbOKZ69NDdEwW4ymmXO",
+      "view_url": "https://drive.google.com/file/d/1p-AF7G_qMrkRUtbOKZ69NDdEwW4ymmXO/view?usp=drivesdk",
+      "size_bytes": 843608,
+      "size_kb": 823.84,
+      "sha256": "3ee25a72a585040248e467aaaf3d976d804d0c4ca5cee03b6bc236d14a747140"
+    },
+    "contact_sheet": {
+      "filename": "PG14_tower_qa_v18.jpg",
+      "file_id": "1fhGK_NaeNrvadDvpiOMs8dpuyXHrTPTh",
+      "view_url": "https://drive.google.com/file/d/1fhGK_NaeNrvadDvpiOMs8dpuyXHrTPTh/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "size_bytes": 577572,
+      "sha256": "629cb26e603ed6da2a97a93c474b874b2fdadaa7444ff503453f77ee53c60091"
+    },
+    "lock_file_id": "135IZjbpKHodmUGV7Rl-Mx690sulDE_BX"
+  },
+  "geometry_metrics": {
+    "total_triangles": 3336,
+    "triangle_budget_max": 3500,
+    "budget_utilization_pct": 95.31,
+    "triangles_delta_vs_v17": 1152,
+    "per_node_triangles": {
+      "Level_1": 734,
+      "Level_2": 630,
+      "Level_3": 1106,
+      "turret": 866
+    },
+    "total_vertices": 7382,
+    "per_node_vertices": {
+      "Level_1": 1589,
+      "Level_2": 1401,
+      "Level_3": 2501,
+      "turret": 1891
+    },
+    "index_format": "UINT16",
+    "materials": 1,
+    "primitives": 4,
+    "turret_hierarchy": {
+      "parent": "Level_3",
+      "translation": [0.0, 5.74, 0.0]
+    },
+    "buffer_views": 28,
+    "bin_bloat_bytes": 0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "max_ortho_err": 5.96e-08,
+    "max_tangent_len_err": 5.96e-08,
+    "vertex_ao_mean": 0.6427,
+    "has_vertex_ao_color_0": true,
+    "explicit_texcoord_0": true
+  },
+  "pbr_texture_metrics": {
+    "atlas_policy": "4/4 Pure Lossless 512x512 PNG (0 JPEG)",
+    "normal_map_max_dev": 0.0002,
+    "normal_map_mean_dev": 0.000032,
+    "normal_map_max_dev_delta_vs_v17_pct": -68.25,
+    "normal_map_neg_z_pct": 0.0,
+    "textures": [
+      {
+        "name": "PG14_v18_albedo_Lossless",
+        "size": [512, 512],
+        "format": "PNG",
+        "bytes": 239072
+      },
+      {
+        "name": "PG14_v18_normal_15x15x15_Lossless",
+        "size": [512, 512],
+        "format": "PNG",
+        "bytes": 116649
+      },
+      {
+        "name": "PG14_v18_orm_Lossless",
+        "size": [512, 512],
+        "format": "PNG",
+        "bytes": 55813
+      },
+      {
+        "name": "PG14_v18_emissive_Lossless",
+        "size": [512, 512],
+        "format": "PNG",
+        "bytes": 22303
+      }
+    ]
+  },
+  "upgrades_from_v17": [
+    "Nâng cấp hình học kiến trúc & vũ khí từ 2,184 lên 3,336/3,500 tam giác (+1,152 tris, đạt 95.3% ngân sách) bám khít 100% kết cấu không lơ lửng: chân cột đá + 4 đèn lồng đồng treo mái rạ (Level_1); trụ góc đá + 4 cửa chớp bắn tên sơn son nẹp đồng + 4 đỉnh mái đồng (Level_2); 4 đài lửa chiến bằng đồng phát sáng đặt trên 4 mặt tường đá + 4 phù điêu đồng Đông Sơn + 4 chóp mái đất nung (Level_3); nâng cấp bệ Nỏ Liên Châu turret với khiên chắn xạ thủ sơn son viền đồng, 3 mũi tên đồng xếp tầng trong hộp tiếp đạn, vòng ngắm đồng, bánh răng nâng tầm và đai đồng gia cố cánh cung.",
+    "Tái lượng tử hóa bản đồ pháp tuyến 15x15x15 trên mặt cầu đơn vị, giảm normal_map_max_dev từ 0.000630 (v17) xuống 0.000200 (-68.3%, mean_dev=0.000032, 0.0% negZ) đồng thời rút gọn dung lượng Normal PNG từ 167,263 B xuống 116,649 B (-30.3%).",
+    "Tối ưu nén PNG không mất dữ liệu đa chiến lược cho cả 4/4 kênh 512x512 PNG, giữ tổng dung lượng GLB gọn 823.84 KB (< 1.5 MB) với 0 B phình nhị phân.",
+    "Giữ nguyên phân cấp Level_3 -> turret [0.0, 5.74, 0.0], khai báo texCoord=0 tường minh, COLOR_0 Vertex AO (mean=0.6427), trực giao MikkTSpace tangent 5.96e-08, 0 tam giác suy biến 3D/UV."
+  ],
+  "hard_gates": {
+    "passed": 14,
+    "total": 14,
+    "status": "14/14 PASS"
+  }
+}

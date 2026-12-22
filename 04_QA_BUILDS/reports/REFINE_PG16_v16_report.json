@@ -1,0 +1,83 @@
+{
+  "job_id": "REFINE_PG16_v16",
+  "task_id": "PG16",
+  "wave": "v16",
+  "lane": "ASSET_BUILDING",
+  "title": "Nâng cấp Stylized PBR v16.0 — Đê trị thủy & cống hào nước Cổ Loa (L1–L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG14",
+  "worker_id": "pg14_b82e",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASSED",
+  "qa_score": 100,
+  "triad_standard": "PG30 v15/v16 16/16 Triad Hard Gates PASS",
+  "supersedes_report_id": "1TlLBjoxTCVKsk0K5rVsseBuPktoUs0NF",
+  "completed_at_utc": "2026-12-18T08:41:20Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v16.glb",
+      "drive_file_id": "1bscNuhL-8-ZvN_doHGFws2P-RoTJzRu1",
+      "drive_url": "https://drive.google.com/file/d/1bscNuhL-8-ZvN_doHGFws2P-RoTJzRu1/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 795680,
+      "size_kb": 777.03,
+      "sha256": "b0f1e5c5c36bf7feac9d0217e9bcd765b4bee2241ab9dcdd0aeeefd5f3097fd8"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG16_dyke_v16_qa.jpg",
+      "drive_file_id": "1MLXThAzuFQDeaSInTVzGhcd803KTRJnW",
+      "drive_url": "https://drive.google.com/file/d/1MLXThAzuFQDeaSInTVzGhcd803KTRJnW/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1080",
+      "quality": "JPEG Q95",
+      "size_bytes": 679108,
+      "panels": 6,
+      "visually_inspected": true,
+      "displayed_inline": true
+    },
+    "lock_file_id": "11bfHOTzzerAP7cbuS88nGA_traIfKkyA"
+  },
+  "metrics": {
+    "gltf_version": 2,
+    "strict_core_zero_extensions": true,
+    "index_type": "UINT16",
+    "total_triangles": 3370,
+    "triangle_budget": "400-3500",
+    "added_triangles_vs_v15": 1060,
+    "total_vertices": 5389,
+    "max_draw_calls_per_level": 3,
+    "draw_call_budget": "<= 4",
+    "materials": [
+      "Mat_CoLoa_Dyke_StoneEarth_Water",
+      "Mat_Ironwood_Sluice_Roof",
+      "Mat_DongSon_Bronze_Emissive"
+    ],
+    "single_sided_all_materials": true,
+    "pbr_atlas": "4/4 Pure Lossless 512x512 PNG (0 JPEG, Albedo 101.6KB, Normal 297.4KB, ORM 85.4KB, Emissive 23.1KB)",
+    "normal_map_max_dev": 0.002964,
+    "normal_map_mean_z": 0.9377,
+    "normal_map_neg_z_pct": 0.0,
+    "tangents": "Orthonormal MikkTSpace VEC4 TANGENT on 8/8 primitives (max_ortho_err: 1.60e-16 < 1e-5)",
+    "welded_dihedral_gt38_pct": 0.0,
+    "welded_dihedral_gt55_pct": 0.0,
+    "max_welded_dihedral_deg": 36.0,
+    "pivot_min_y": 0.0,
+    "g15_max_pivot_xz_m": 0.0,
+    "g16_4byte_aligned_zero_orphans": true,
+    "nan_inf_count": 0,
+    "degen_tris": 0,
+    "hard_gates_passed": "16/16",
+    "nodes": {
+      "Level_1": {"triangles": 724, "vertices": 1152, "draw_calls": 2, "min_y": 0.0, "pivot_xz_m": [0.0, 0.0], "dimensions_m": [6.2, 3.4, 4.6]},
+      "Level_2": {"triangles": 1164, "vertices": 1910, "draw_calls": 3, "min_y": 0.0, "pivot_xz_m": [0.0, 0.0], "dimensions_m": [7.0, 5.11, 5.2]},
+      "Level_3": {"triangles": 1482, "vertices": 2327, "draw_calls": 3, "min_y": 0.0, "pivot_xz_m": [0.0, 0.0], "dimensions_m": [8.0, 6.9673, 5.8]}
+    }
+  },
+  "v16_upgrades_over_v15": [
+    "Nâng cấp mật độ kiến trúc trị thủy Cổ Loa thêm +1,060 tam giác (3,370/3,500 tris, 0 chi tiết lơ lửng) trên cả 3 cấp độ L1–L3 với bề mặt dòng nước uốn lượn mềm, bậc gỗ giảm tốc, rọ tre đá kè chân đê, 4 mũi rẽ dòng đá Cổ Loa, cửa cống gỗ lim nẹp đồng + song chắn rác đồng, và Lầu điều tiết mái cong đầu đao chim Lạc đồng.",
+    "Đạt chuẩn tuyệt đối 0.00% góc nhị diện hàn > 38 độ (max 36.0 độ, 0.00% > 55 độ) kết hợp đường gãy kiến trúc sắc nét và tiếp tuyến trực giao MikkTSpace VEC4 TANGENT đạt sai số cực tiểu 1.60e-16 trên 8/8 primitive.",
+    "Tái thiết kế trọn bộ 4/4 Pure Lossless 512x512 PNG PBR Atlas (0 JPEG): Albedo vẽ tay 8 vùng vật liệu, Normal Map hiệu chuẩn lưới đơn vị 3x3 (max_dev 0.002964 < 0.003, 0.0% Z âm, mean_z 0.9377), ORM hiệu chỉnh độ nhám nước ướt/đồng cổ, và Emissive 0px-bleed cho 4 đèn lồng cầu cống + 2 đài lửa đồng gác đê Night-Siege."
+  ]
+}

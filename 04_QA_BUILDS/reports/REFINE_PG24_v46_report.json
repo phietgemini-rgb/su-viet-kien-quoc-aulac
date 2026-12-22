@@ -1,0 +1,182 @@
+{
+  "schema_version": "46.0.0",
+  "task_id": "REFINE_PG24_v46",
+  "asset_id": "PG24",
+  "asset_name": "Thuyền Gỗ Dân Sinh Âu Lạc (3 Biến Thể: Fishing_Boat_Nan, Supply_Raft_Bamboo, Cargo_Boat_Canopy)",
+  "category": "environment",
+  "wave": "v46",
+  "wave_pool": "Wave_v46_Priority_Pool",
+  "worker_id": "pg11_9a3f",
+  "schedule_id": "AULAC_PG11",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASSED_AND_PUBLISHED",
+  "started_at_utc": "2026-12-20T15:20:00Z",
+  "completed_at_utc": "2026-12-20T15:21:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "render_standard": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+  "create_only_verified": true,
+  "baseline": {
+    "task_id": "REFINE_PG24_v45",
+    "glb_filename": "env_wooden_boats_civil_v45.glb",
+    "glb_drive_id": "1nl81oGn7aoo7J6W0NRBvxrFYeKtNP65S",
+    "glb_url": "https://drive.google.com/file/d/1nl81oGn7aoo7J6W0NRBvxrFYeKtNP65S/view?usp=drivesdk",
+    "glb_size_bytes": 556800,
+    "report_drive_id": "12VTo7tTy_seMAmK36iF9y5YA6wUD1kvU",
+    "report_url": "https://drive.google.com/file/d/12VTo7tTy_seMAmK36iF9y5YA6wUD1kvU/view?usp=drivesdk"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_wooden_boats_civil_v46.glb",
+      "drive_id": "1C8YAo1s6-SH56NAtqNW6HtSsWyAC2jmg",
+      "view_url": "https://drive.google.com/file/d/1C8YAo1s6-SH56NAtqNW6HtSsWyAC2jmg/view?usp=drivesdk",
+      "size_bytes": 556796,
+      "size_kb": 543.75,
+      "delta_vs_v45_bytes": -4,
+      "all_time_compact_record": true,
+      "sha256": "ad53ff33916ad84b4fe47194cb3dea343a443dd1f20842497cae5856c531d3fb"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG24_env_wooden_boats_civil_v46_qa.jpg",
+      "drive_id": "12E3fRtLUtHAQVJ5Vrn5LPoTV3TvZR93B",
+      "view_url": "https://drive.google.com/file/d/12E3fRtLUtHAQVJ5Vrn5LPoTV3TvZR93B/view?usp=drivesdk",
+      "size_bytes": 552618,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "917ccd2fdaf5bd3baa2787a83e914f694515672c086da71eb53582fa30e35f97"
+    },
+    "lock_file_id": "1vrdr2fNEkZURBFtOlDl3KQ3aXUarGpP6"
+  },
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v46.0.0",
+    "filename": "qa_buildings_env_audit_pack_v46.py",
+    "drive_id": "1d0Lg7_Ynz8Q2wpp8oIwgR1aySaUfiyKw",
+    "triad_total_gates": 164,
+    "glb_gates": "86/86 PASS (G1..G86 incl. G85 Texture Source/Sampler Bounds & G86 Scene Root Nodes Valid/Unique)",
+    "json_gates": "39/39 PASS (J1..J39 incl. J39 Bounded Key Length <=128 & Zero Padded Whitespace)",
+    "jpg_gates": "39/39 PASS (I1..I39 incl. I39 SOF0/SOF2 8-bit Precision, 3 Unique Component IDs & Valid Tq)",
+    "overall": "164/164 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV45UBO",
+    "extends": "AuLacLightingV44UBO",
+    "std140_bytes": 2720,
+    "vec4_slots": 170,
+    "uniforms_count": 172,
+    "lfo_max_hz": 0.8,
+    "lfo_cap_hz": 1.28,
+    "aces_peak_luma": 0.88,
+    "aces_cap": 0.93,
+    "rts_rim_contrast_range": [
+      6.46,
+      8.2
+    ],
+    "rts_rim_floor": 5.1,
+    "primary_bound_slots": [
+      {
+        "slot": 167,
+        "offset_bytes": 2672,
+        "uniform": "uHoangGiangRiverReedDewGlow",
+        "lfo_hz": 0.64,
+        "rim_contrast": 7.3,
+        "aces_luma": 0.876
+      },
+      {
+        "slot": 169,
+        "offset_bytes": 2704,
+        "uniform": "uCoLoaCitadelWatchfireAmberRim",
+        "lfo_hz": 0.8,
+        "rim_contrast": 8.2,
+        "aces_luma": 0.88
+      }
+    ],
+    "secondary_synced_slots": [
+      {
+        "slot": 166,
+        "offset_bytes": 2656,
+        "uniform": "uCoLoaTerracottaRoofSunWarmth",
+        "lfo_hz": 0.5,
+        "rim_contrast": 6.46,
+        "aces_luma": 0.872
+      },
+      {
+        "slot": 168,
+        "offset_bytes": 2688,
+        "uniform": "uLacVietBronzeHalberdSpecular",
+        "lfo_hz": 0.74,
+        "rim_contrast": 7.72,
+        "aces_luma": 0.878
+      }
+    ]
+  },
+  "geometry_and_vbo": {
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views": 6,
+    "bin_bloat_bytes": 0,
+    "draw_calls": 1,
+    "extensions_used": [],
+    "total_triangles": 2847,
+    "total_vertices": 6153,
+    "vessel_count": 3,
+    "forsyth_lru32_atvr_all_1": true,
+    "forsyth_mean_acmr": 2.1638
+  },
+  "radiosity_ao_v46": {
+    "algorithm": "Per-Vessel 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO (Bit-Exact Preserved)",
+    "rays_per_vertex": 2048,
+    "bounces": 20,
+    "total_rays": 12601344,
+    "mean_ao": 0.5296,
+    "max_b20_delta_f32": 0.0,
+    "converged_vessels": "3/3"
+  },
+  "tbn_optimization_v46": {
+    "algorithm": "Bottleneck-Focused Strict Component-Wise Pareto-Monotonic Guarded Sign-Balanced 1,000,000-Pair (+-64 ULP)^3 + Exact Det Float32 TBN",
+    "baseline_v45": {
+      "norm_err": 2.314740954467709e-08,
+      "tan_err": 2.503257845454243e-08,
+      "ortho_err": 2.083838673838656e-08,
+      "det_err": 6.807951424825376e-08
+    },
+    "upgraded_v46": {
+      "norm_err": 2.314740954467709e-08,
+      "tan_err": 2.503257845454243e-08,
+      "ortho_err": 2.083838673838656e-08,
+      "det_err": 6.772481131456232e-08,
+      "bottleneck_scanned": 480,
+      "improved_verts": 207
+    },
+    "improvements_pct": {
+      "norm_err_pct": 0.0,
+      "tan_err_pct": 0.0,
+      "ortho_err_pct": 0.0,
+      "det_err_pct": -0.52
+    }
+  },
+  "textures_plte8": {
+    "count": 4,
+    "format": "PLTE8 PNG Bit-Exact Lossless (0px diff)",
+    "total_bytes": 215843,
+    "normal_map_max_dev": 1.5e-05
+  },
+  "vessel_stats": [
+    {
+      "name": "Fishing_Boat_Nan",
+      "tris": 749,
+      "verts": 1623,
+      "ao_mean": 0.5191113352775574
+    },
+    {
+      "name": "Supply_Raft_Bamboo",
+      "tris": 1154,
+      "verts": 2460,
+      "ao_mean": 0.5359636545181274
+    },
+    {
+      "name": "Cargo_Boat_Canopy",
+      "tris": 944,
+      "verts": 2070,
+      "ao_mean": 0.5301525592803955
+    }
+  ]
+}

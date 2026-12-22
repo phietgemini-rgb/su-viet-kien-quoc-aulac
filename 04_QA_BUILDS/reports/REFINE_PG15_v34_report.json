@@ -1,0 +1,69 @@
+{
+  "task_id": "REFINE_PG15_v34",
+  "base_task_id": "PG15",
+  "version": "34.0",
+  "worker_id": "pg15_fc99",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-18T21:41:45Z",
+  "artifacts": {
+    "glb_title": "bld_watchtower_bell_v34.glb",
+    "glb_file_id": "1HwDBdlbkGk6CiUJwMmvxkSei8yfOaJIl",
+    "glb_view_url": "https://drive.google.com/file/d/1HwDBdlbkGk6CiUJwMmvxkSei8yfOaJIl/view?usp=drivesdk",
+    "glb_bytes": 1155044,
+    "glb_mb": 1.102,
+    "sha256": "1c900532cab48ccbfb6bc371723b5860135489b662bad2596edb7235bd4b1027",
+    "v33_bytes": 1153692,
+    "size_delta_bytes": 1352,
+    "qa_title": "PG15_watchtower_qa_v34.jpg",
+    "qa_file_id": "1oaQAZBsreYEfE7Y0xQKzt7FuvDd24CDu",
+    "qa_view_url": "https://drive.google.com/file/d/1oaQAZBsreYEfE7Y0xQKzt7FuvDd24CDu/view?usp=drivesdk",
+    "qa_bytes": 268691,
+    "lock_file_id": "1GNd8j4B90ja3eOfRaL0f4nPYINQSgO6Z"
+  },
+  "metrics": {
+    "total_tris": 3500,
+    "budget_tris": 3500,
+    "free_tris": 0,
+    "total_verts": 7073,
+    "attributes": ["POSITION", "NORMAL", "TANGENT", "TEXCOORD_0", "COLOR_0"],
+    "buffer_views": 28,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "groups": {
+      "Foundation_RammedEarth": 288,
+      "Timber_Tower_Structure": 1086,
+      "Curved_Terracotta_Roof": 390,
+      "DongSon_Drum_And_Beacon": 1736
+    },
+    "atlas": "4x 512x512 PNG (4x2 full-frame TILE 128x256, 0% empty)",
+    "bbox_min": [-3.975, 0.0, -3.22],
+    "bbox_max": [3.975, 11.13, 3.67],
+    "pivot_min_y": 0.0,
+    "vertex_ao_min": 0.663,
+    "vertex_ao_max": 0.99,
+    "nan_inf": 0,
+    "max_nrm_dev": 5.960464477539063e-08,
+    "max_tan_dev": 5.960464477539063e-08,
+    "max_ortho_err": 3.922235497499926e-08,
+    "normal_map_max_dev_before": 0.002596,
+    "normal_map_max_dev_after": 0.001982,
+    "normal_map_pixels_refined": 54243
+  },
+  "upgrades_v34": [
+    "Refined 54,243 quantized RGB normal-map pixels to break the < 0.0020 threshold (0.002596 -> 0.001982)",
+    "Audited lossless PLTE8 eligibility across all 4 packed 512x512 PNG maps (retained full 24-bit RGB lossless PNGs to preserve smooth gradients & zero color banding)",
+    "Verified 3,500/3,500 tris, 7,073 verts, 4/4 draw calls, 28/28 aligned bufferViews, Baked Vertex AO [0.663..0.990], TANGENT VEC4 ortho_err=3.92e-08, 0 NaN/Inf, 1.102 MB (<= 1.5 MB)"
+  ],
+  "visual_qa_inspection": {
+    "front_3_4": "PASS - balanced silhouette, gilded corner chevrons and Vertex AO shadowing crisp",
+    "rear_3_4": "PASS - symmetric rear landing pennants and corner walkway crests",
+    "side_profile": "PASS - crisp upward-swept ridge finials, wind-bells, grounded plinth",
+    "top_down": "PASS - clean footprint and glowing corner beacons",
+    "closeup_belfry": "PASS - crisp terracotta tiles, Dong Son drum relief, warm emissive fire core",
+    "pbr_atlas": "PASS - 4x2 full-frame 512x512 maps populated (Albedo, Normal, ORM, Emissive)"
+  }
+}

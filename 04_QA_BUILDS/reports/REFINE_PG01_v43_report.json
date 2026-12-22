@@ -1,0 +1,83 @@
+{
+  "schema_version": "43.0.0",
+  "version": "43.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG01_v43",
+  "refine_id": "REFINE_PG01_v43",
+  "wave": "v43",
+  "worker_id": "pg30_65d2",
+  "schedule_id": "AULAC_PG30",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-20T10:18:05Z",
+  "completed_at_utc": "2026-12-20T10:20:05Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 — Stylized PBR Painterly Realism v43.0",
+  "status": "PASS",
+  "create_only_enforced": true,
+  "lock_file": {
+    "file_name": "REFINE_PG01_v43.lock.json",
+    "view_url": "https://drive.google.com/file/d/1ofsYIwXS3rqOv2tZUyHTk8vP3QvfMWwT/view?usp=drivesdk"
+  },
+  "baseline_v42": {
+    "file_name": "aulac_lore_balance_v42.json",
+    "view_url": "https://drive.google.com/file/d/1_WiimZK2rLHkNdLHuPrd8I_KTFmtTfKF/view?usp=drivesdk",
+    "size_bytes": 296867,
+    "top_level_keys": 253
+  },
+  "deliverables": {
+    "spec_json": {
+      "file_name": "aulac_lore_balance_v43.json",
+      "folder": "01_DATA_REFS/specs",
+      "view_url": "https://drive.google.com/file/d/1EBs2yhK8ox5MiVPGYWtx2H2w8Cdsl8iC/view?usp=drivesdk",
+      "size_bytes": 304590,
+      "sha256": "598589fb7f48fda350d76caec1da6b568b274729e4c5f20431c6aad3313953d1",
+      "top_level_keys": 260,
+      "preserved_v42_keys": 253,
+      "new_v43_keys": 7,
+      "max_depth": 8
+    },
+    "qa_contact_sheet_jpg": {
+      "file_name": "PG01_lore_balance_v43_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "view_url": "https://drive.google.com/file/d/1rbwHhbLPflrHuKBnHundtDreqprtniG2/view?usp=drivesdk",
+      "size_bytes": 876723,
+      "sha256": "a2223d2648aad6abe1743b9422dee244eed2dbdd89dbb64ab2ac96e5beaf5bc1",
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 8619.79,
+      "edge_density": 0.2289,
+      "visual_qa_verified": true
+    }
+  },
+  "ubo_sync": {
+    "ubo_name": "AuLacLightingV43UBO",
+    "ubo_bytes": 2592,
+    "vec4_slots": 162,
+    "total_uniforms": 164,
+    "slots": [
+      "Slot 158 (2528 B): uCoLoaIronwoodBeamDawnSheen (0.54 Hz, ACES 0.876, Rim 6.34x)",
+      "Slot 159 (2544 B): uHoangGiangMoatLotusMistGlow (0.68 Hz, ACES 0.880, Rim 7.18x)",
+      "Slot 160 (2560 B): uNgocLuBronzeDrumGoldPatina (0.78 Hz, ACES 0.882, Rim 7.56x)",
+      "Slot 161 (2576 B): uCoLoaInnerCitadelLanternRim (0.84 Hz, ACES 0.884, Rim 8.04x)"
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.84,
+      "lfo_cap_hz": 1.28,
+      "aces_peak_luma": 0.884,
+      "rts_rim_contrast_range": [
+        6.34,
+        8.04
+      ]
+    }
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v43.py",
+    "audit_pack_url": "https://drive.google.com/file/d/1AZZFzoaUdNie5S2Cq_KNvqGssYumwZ01/view?usp=drivesdk",
+    "json_gates": "36/36 PASS",
+    "jpg_gates": "36/36 PASS",
+    "pg01_self_gates": "20/20 PASS",
+    "combined_applicable_gates": "92/92 PASS",
+    "all_pass": true
+  }
+}

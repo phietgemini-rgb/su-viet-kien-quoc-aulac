@@ -1,0 +1,125 @@
+{
+  "job_id": "REFINE_PG18_v25",
+  "task_id": "PG18",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG18",
+  "worker_id": "pg18_c4a2",
+  "owner": "phiet.gemini@gmail.com",
+  "version": "25.0.0",
+  "schema_version": "25.0.0",
+  "wave": "v25",
+  "status": "PASS",
+  "score": 100.0,
+  "started_at_utc": "2026-12-19T00:54:00Z",
+  "completed_at_utc": "2026-12-19T00:57:30Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "supersedes": {
+    "job_id": "REFINE_PG18_v24",
+    "glb_file_id": "1VMSLBIZsYh98azQoiAxq1OS--D4u8BJ4",
+    "glb_size_bytes": 672836,
+    "report_file_id": "1iNk-rXtnDBxmOB7KfoiTg2a3MmVOiC_V"
+  },
+  "lock_lifecycle": {
+    "lock_file": "REFINE_PG18_v25.lock.json",
+    "lock_file_id": "1Ry2uyJGVAvjAZdP0i0xy8Xvelct9mFxa",
+    "lock_url": "https://drive.google.com/file/d/1Ry2uyJGVAvjAZdP0i0xy8Xvelct9mFxa/view?usp=drivesdk",
+    "locked_at_utc": "2026-12-19T00:54:27Z",
+    "released_file": "REFINE_PG18_v25.released.json"
+  },
+  "deliverables": {
+    "glb_asset": {
+      "title": "bld_bridge_wooden_stone_v25.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "file_id": "1RvCZ2sYgwEiqxdF3Is6e5VK2xhSlXmes",
+      "view_url": "https://drive.google.com/file/d/1RvCZ2sYgwEiqxdF3Is6e5VK2xhSlXmes/view?usp=drivesdk",
+      "size_bytes": 500728,
+      "size_kb": 488.99,
+      "sha256": "fe08cfc469856e484d932ad33f8677b2099c1a6cc3941188d0ae32afcc7b25e1",
+      "delta_vs_v24_bytes": -172108,
+      "delta_vs_v24_pct": -25.58
+    },
+    "qa_contact_sheet": {
+      "title": "PG18_bridge_qa_v25.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "file_id": "1FSZpAOBfJvQtafftFzMMRXo73S-ckuwd",
+      "view_url": "https://drive.google.com/file/d/1FSZpAOBfJvQtafftFzMMRXo73S-ckuwd/view?usp=drivesdk",
+      "size_bytes": 497519,
+      "size_kb": 485.86,
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "5a82fd671a7ac1cd8d86446ef6055c8234bd7bd0843cd93ff9de8b29af207d80",
+      "chroma_444": true
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV25UBO",
+    "source_report": "REFINE_PG28_v25_report.json",
+    "source_report_id": "1OUxxQs3bl6x3RdM-JzCzXWVmTdPKWzvr",
+    "ubo_bytes": 1440,
+    "vec4_slots": 90,
+    "synced_slots": [
+      "Slot 86 (1376 B): uDongSonBronzePatinaVerdigris",
+      "Slot 87 (1392 B): uCoLoaSpiralEarthworkDewAO",
+      "Slot 88 (1408 B): uRedRiverAlluvialMistParallax",
+      "Slot 89 (1424 B): uLacVietLacquerBannerRim"
+    ]
+  },
+  "geometry_and_pbr_metrics": {
+    "total_tris": 3372,
+    "poly_budget_tris": 3500,
+    "total_verts": 6714,
+    "draw_calls": 1,
+    "material_name": "Mat_PG18_CoLoaBridge_StylizedPBR_v25",
+    "primitives": [
+      {
+        "mesh": "Bridge_Timber_L1",
+        "vertex_ao_mean": 0.8327
+      },
+      {
+        "mesh": "Bridge_StoneArch_L2",
+        "vertex_ao_mean": 0.8569
+      },
+      {
+        "mesh": "Bridge_RoyalPavilion_L3",
+        "vertex_ao_mean": 0.8075
+      }
+    ],
+    "min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_axis_extent_m": 14.0,
+    "mean_winding_dot": 1.0,
+    "max_ortho_err": 3.53e-08,
+    "max_tangent_len_err": 3.01e-08,
+    "normal_map_max_dev": 7.7e-05,
+    "normal_neg_z_pct": 0.0,
+    "orm_roughness_mean": 0.6054,
+    "vertex_ao_mean": 0.8324,
+    "bin_bloat_bytes": 0,
+    "atlas_plte8_bytes": {
+      "albedo_v24": 91870,
+      "albedo_v25": 31392,
+      "normal_v24": 99146,
+      "normal_v25": 64475,
+      "orm_v24": 98967,
+      "orm_v25": 28826,
+      "emissive_v24": 8422,
+      "emissive_v25": 1400,
+      "total_v24": 298405,
+      "total_v25": 126093,
+      "delta_bytes": -172312
+    }
+  },
+  "qa_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v25.py",
+    "audit_pack_version": "25.0.0",
+    "audit_pack_file_id": "1CAtkuf_E-6YzUvXVssOqqWjBglxnXEZT",
+    "glb_gates": "44/44 PASS",
+    "json_gates": "18/18 PASS",
+    "jpg_gates": "18/18 PASS",
+    "triad_total": "80/80 PASS",
+    "jpg_laplacian_sharpness": 3788.47,
+    "jpg_contrast_span_90": 0.7427,
+    "jpg_luma_dynamic_range": 0.8171
+  }
+}

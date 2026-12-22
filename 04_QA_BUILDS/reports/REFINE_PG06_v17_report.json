@@ -1,0 +1,103 @@
+{
+  "schema_version": "17.0.0",
+  "version": "17.0.0",
+  "job_id": "REFINE_PG06_v17",
+  "task_id": "PG06",
+  "wave": "Phase2_v17",
+  "supersedes_version": "16.0.0",
+  "supersedes_asset_id": "1xd1cP_LMj5PuvB74A7qtRHZqhevftocK",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_name": "Nha O Lac Viet L1-L3 (House Stilt / LimWood / Noble Lac Hau)",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v17.py",
+    "drive_file_id": "1anuZVEb7d61Aklby7SxUwVLs0gHcmRd1",
+    "version": "17.0.0",
+    "triad_hard_gates": 48
+  },
+  "worker_id": "pg20_4c9e",
+  "schedule": "AULAC_PG20",
+  "account": "phiet.gemini@gmail.com",
+  "lock_file_id": "1u7YY5tF4qs4SzNhu2ElV-TuSBtIk6EXj",
+  "started_at_utc": "2026-12-18T11:18:10Z",
+  "completed_at_utc": "2026-12-18T11:20:45Z",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "glb": {
+      "filename": "bld_house_l1_l3_v17.glb",
+      "drive_file_id": "1ECTAmNA1TUUUVzeatffRPGvaNnILAL1_",
+      "view_url": "https://drive.google.com/file/d/1ECTAmNA1TUUUVzeatffRPGvaNnILAL1_/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 668196,
+      "size_kb": 652.54,
+      "sha256": "304e1819c10ef94f6aae54f8e54905113d9eb999e0ef465dc6d311d9b885405a"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG06_house_qa_v17.jpg",
+      "drive_file_id": "1Lb9kaP_JSNxJX8-RAvMwReSxI0GmcXUS",
+      "view_url": "https://drive.google.com/file/d/1Lb9kaP_JSNxJX8-RAvMwReSxI0GmcXUS/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1080",
+      "aspect_ratio": 1.481,
+      "format": "JPEG Q95 RGB",
+      "size_bytes": 629156,
+      "size_kb": 614.41,
+      "sha256": "4f9bdb7c29805c96e86098250afe44aa4078aa577c14319b64f6b67cb10bba18",
+      "luma_dynamic_range": 0.8592,
+      "laplacian_sharpness": 2943.62,
+      "chroma_spread": 0.1511,
+      "luma_entropy_bits": 6.416,
+      "midtone_spread": 0.4569,
+      "rgb_channel_ratio": 1.252,
+      "edge_density": 0.1696,
+      "visually_inspected": true
+    }
+  },
+  "v17_upgrades": [
+    "Hero 100.0% Polygon Budget Utilization: upgraded 3,390 -> exact 3,500/3,500 tris (+110 tris) with authentic grounded Au Lac residential micro-props",
+    "Level_1 (+24 tris -> 982 tris): twin courtyard terracotta/timber storage stands tucked symmetrically under stilt eaves",
+    "Level_2 (+36 tris -> 1,010 tris): twin ironwood veranda lantern pedestals with emissive tops + Dong Son bronze roof-ridge finial",
+    "Level_3 (+50 tris -> 1,508 tris): twin Dong Son bronze courtyard braziers with glowing ember caps + Lac Bird bronze roof crest finial",
+    "Certified 48/48 Official PG30 v17 Triad Hard Gates (28/28 GLB + 10/10 JSON + 10/10 JPG), preserving 1 draw call, UINT16 indices, COLOR_0 vertex AO (0.9227), VEC4 ortho tangents (3.95e-08), 4/4 lossless PNG 512x512, normal_map_max_dev=0.000138, pivot=(0,0,0), and 0B BIN bloat"
+  ],
+  "technical_qa": {
+    "v17_glb_audit": "28/28 PASS (100.0%)",
+    "v17_jpg_audit": "10/10 PASS (100.0%)",
+    "total_triangles": 3500,
+    "budget_triangles": 3500,
+    "budget_utilization_pct": 100.0,
+    "total_vertices": 6957,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 3.95e-08,
+    "max_tangent_len_err": 4.01e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 0.000138,
+    "normal_neg_z_pct": 0.0,
+    "mean_winding_dot": 0.9248,
+    "orm_roughness_mean": 0.6475,
+    "vertex_ao_mean": 0.9227,
+    "bin_bloat_bytes": 0,
+    "pbr_maps": [
+      "albedo_png_512",
+      "normal_png_512",
+      "orm_png_512",
+      "emissive_png_512"
+    ],
+    "nodes": {
+      "House_Stilt_Thatch_L1": {
+        "triangles": 982
+      },
+      "House_LimWood_Veranda_L2": {
+        "triangles": 1010
+      },
+      "House_Noble_LacHau_L3": {
+        "triangles": 1508
+      }
+    }
+  }
+}

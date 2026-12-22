@@ -1,0 +1,71 @@
+{
+  "task_id": "REFINE_PG15_v36",
+  "base_task_id": "PG15",
+  "version": "36.0",
+  "worker_id": "pg15_8656",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-18T23:46:40Z",
+  "artifacts": {
+    "glb_title": "bld_watchtower_bell_v36.glb",
+    "glb_file_id": "1BReRTEN_ZEnG-ga_6NEghB7FtzIGXkOK",
+    "glb_view_url": "https://drive.google.com/file/d/1BReRTEN_ZEnG-ga_6NEghB7FtzIGXkOK/view?usp=drivesdk",
+    "glb_bytes": 1151052,
+    "glb_mb": 1.098,
+    "sha256": "4ead5d7ad416b004cbf6b056b7cda80482dba3dd0b912a0854881b0cefb4a009",
+    "v35_bytes": 1152284,
+    "size_delta_bytes": -1232,
+    "qa_title": "PG15_watchtower_qa_v36.jpg",
+    "qa_file_id": "1JtLpZDfjtgFh0RkJ24eeVf-rmeR3t1kO",
+    "qa_view_url": "https://drive.google.com/file/d/1JtLpZDfjtgFh0RkJ24eeVf-rmeR3t1kO/view?usp=drivesdk",
+    "qa_bytes": 267516,
+    "lock_file_id": "16Nx1OQ4MhXU7Np2P1LcbiV8g4Sor58T2"
+  },
+  "metrics": {
+    "total_tris": 3500,
+    "budget_tris": 3500,
+    "free_tris": 0,
+    "total_verts": 7073,
+    "attributes": ["POSITION", "NORMAL", "TANGENT", "TEXCOORD_0", "COLOR_0"],
+    "buffer_views": 28,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "groups": {
+      "Foundation_RammedEarth": 288,
+      "Timber_Tower_Structure": 1086,
+      "Curved_Terracotta_Roof": 390,
+      "DongSon_Drum_And_Beacon": 1736
+    },
+    "atlas": "4x 512x512 PNG (4x2 full-frame TILE 128x256, 0% empty)",
+    "bbox_min": [-3.975, 0.0, -3.445],
+    "bbox_max": [3.975, 11.13, 3.445],
+    "pivot_center_x": 0.0,
+    "pivot_min_y": 0.0,
+    "pivot_center_z": 0.0,
+    "vertex_ao_min": 0.663,
+    "vertex_ao_max": 0.99,
+    "nan_inf": 0,
+    "max_nrm_dev": 5.960464477539063e-08,
+    "max_tan_dev": 5.960464477539063e-08,
+    "max_ortho_err": 3.922235497499926e-08,
+    "normal_map_max_dev_before": 0.001429,
+    "normal_map_max_dev_after": 0.001277,
+    "normal_map_pixels_refined": 38976
+  },
+  "upgrades_v36": [
+    "Vectorized radius-3 integer RGB unit-sphere refinement processed 38,976 normal-map pixels, cutting max_dev from 0.001429 down to 0.001277",
+    "Reduced total GLB size by -1,232 B (1,152,284 -> 1,151,052 B, 1.098 MB)",
+    "Verified exact pivot (0.0, 0.0, 0.0), 3,500/3,500 tris, 7,073 verts, 4/4 draw calls, 28/28 aligned bufferViews, Baked Vertex AO [0.663..0.990], ortho_err=3.92e-08, and 0 NaN/Inf"
+  ],
+  "visual_qa_inspection": {
+    "front_3_4": "PASS - balanced centered silhouette, gilded corner chevrons and Vertex AO shadowing crisp",
+    "rear_3_4": "PASS - symmetric rear landing pennants and corner walkway crests",
+    "side_profile": "PASS - crisp upward-swept ridge finials, wind-bells, grounded plinth",
+    "top_down": "PASS - exact centered footprint and glowing corner beacons",
+    "closeup_belfry": "PASS - centered terracotta tiles, Dong Son drum relief, warm emissive fire core",
+    "pbr_atlas": "PASS - 4x2 full-frame 512x512 maps populated (Albedo, Normal, ORM, Emissive)"
+  }
+}

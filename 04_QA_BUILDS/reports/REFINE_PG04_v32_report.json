@@ -1,0 +1,132 @@
+{
+  "task_id": "REFINE_PG04_v32",
+  "wave": "v32",
+  "asset_name": "Đặc tả Âm thanh & SFX 3D Âu Lạc v32.0.0",
+  "spec_version": "32.0.0",
+  "worker_id": "pg06_9f2a",
+  "schedule_id": "AULAC_PG06",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-19T14:50:15Z",
+  "create_only_enforced": true,
+  "baseline": {
+    "task_id": "REFINE_PG04_v31",
+    "file": "audio_sfx_spec_v31.json",
+    "drive_id": "1UmTOQ6ys17coXDzI8c113ZRblO0x1hBA",
+    "size_bytes": 233922,
+    "top_level_keys": 128
+  },
+  "lighting_ubo_sync": {
+    "source_task": "REFINE_PG28_v32",
+    "file": "env_sky_lighting_presets.json",
+    "drive_id": "16XBH9mMydbGGW3hmaxjtMNTAH531Xiug",
+    "sha256": "7b54a8786563ab49f7b4d54f20458e0244f45c54412060af268c9e19de6b745f",
+    "ubo_struct": "AuLacLightingV32UBO",
+    "std140_bytes": 1888,
+    "vec4_slots": 118,
+    "uniforms": 120,
+    "coupled_slots": [
+      {
+        "slot": 114,
+        "offset_bytes": 1824,
+        "uniform": "uCoLoaTerracottaRoofMossDampGlint",
+        "bus": "BUS_FOLEY_STRUCTURES_DEW",
+        "lfo_hz": 0.70,
+        "sfx_events": [
+          "SFX_FOLEY_TERRACOTTA_TILE_MONSOON_PATTER_V32",
+          "SFX_FOLEY_MOSS_EAVES_RUNOFF_TRICKLE_V32"
+        ]
+      },
+      {
+        "slot": 115,
+        "offset_bytes": 1840,
+        "uniform": "uDongSonPatinaVerdigrisFresnelShift",
+        "bus": "BUS_PERCUSSION_BRONZE_DRUM",
+        "lfo_hz": 0.94,
+        "sfx_events": [
+          "SFX_PERC_DONG_SON_TYMPANUM_OVERDRIVE_V32",
+          "SFX_PERC_FOUNDRY_BRONZE_CRUCIBLE_RING_V32"
+        ]
+      },
+      {
+        "slot": 116,
+        "offset_bytes": 1856,
+        "uniform": "uHoangGiangReedMarshHorizonHaze",
+        "bus": "BUS_AMBIENCE_MONSOON_RIVER",
+        "lfo_hz": 1.00,
+        "sfx_events": [
+          "SFX_AMB_HOANG_GIANG_REED_MARSH_RUSTLE_V32",
+          "SFX_AMB_FLOODPLAIN_BAMBOO_WEIR_FLOW_V32"
+        ]
+      },
+      {
+        "slot": 117,
+        "offset_bytes": 1872,
+        "uniform": "uAuLacCitadelBeaconEmberPlume",
+        "bus": "BUS_TORCH_FIRE_VOLUMETRIC",
+        "lfo_hz": 1.06,
+        "sfx_events": [
+          "SFX_FIRE_RAMPART_BEACON_EMBER_ROAR_V32",
+          "SFX_FIRE_WATCHTOWER_BRAZIER_PLUME_CRACKLE_V32"
+        ]
+      }
+    ]
+  },
+  "dsp_and_budget": {
+    "sample_rate_hz": 48000,
+    "bit_depth": 24,
+    "integrated_lufs": -16.0,
+    "lufs_window": [-17.0, -15.0],
+    "true_peak_dbtp": -1.2,
+    "true_peak_cap_dbtp": -1.0,
+    "max_voices": 48,
+    "bus_count": 7,
+    "bus_allocation": [14, 8, 8, 6, 5, 4, 3],
+    "max_lfo_hz": 1.06,
+    "photosensitive_lfo_cap_hz": 1.28,
+    "dc_offset": 0.0,
+    "new_spatial_sfx_events_v32": 8
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "audio_sfx_spec_v32.json",
+      "drive_id": "1b3vvrMNwt5Kl55e2tUFroKWsy2nkmGRX",
+      "view_url": "https://drive.google.com/file/d/1b3vvrMNwt5Kl55e2tUFroKWsy2nkmGRX/view?usp=drivesdk",
+      "size_bytes": 243624,
+      "top_level_keys": 133,
+      "new_v32_keys": 5,
+      "json_depth": 7,
+      "sha256": "a4ade98ac911b683f34ddda530c2fc3a0176062cb2ebb2f6932472c33e02675e"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG04_audio_sfx_v32_qa.jpg",
+      "drive_id": "1r1ivW8kdkI7vvipbOwF9Nmb96NhLCt32",
+      "view_url": "https://drive.google.com/file/d/1r1ivW8kdkI7vvipbOwF9Nmb96NhLCt32/view?usp=drivesdk",
+      "size_bytes": 400564,
+      "resolution": "1600x1200",
+      "quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 1878.54,
+      "edge_density": 0.0941,
+      "bytes_per_pixel": 1.669,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0,
+      "sha256": "af7ab13653fb4537da4287feccc8bdadbe0546a70c10345ee5ed9a41f8da5823",
+      "visual_inspection": "PASS_ZERO_CLIPPING_ZERO_OVERLAP"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG04_v32.lock.json",
+      "drive_id": "1ITd31ZgluUkOTk8uqkfxx8J8-dQKnwg5"
+    }
+  },
+  "audit_certification": {
+    "pack": "qa_buildings_env_audit_pack_v32.py",
+    "pack_version": "32.0.0",
+    "pack_drive_id": "1-VoN7GFa17zAk7BUztlVs2I9z4-litMg",
+    "pack_sha256": "1f2473ded79ad271fad46822ad25ecd5b0cdba5ffe473d942ef43de6975be39c",
+    "self_gates": "20/20 PASS",
+    "json_gates": "25/25 PASS (incl. J25_JSON_NO_DUPLICATE_KEYS_AND_VALID_UTF8_GUARD)",
+    "jpg_gates": "25/25 PASS (incl. I25_JPEG_SOS_VALID_COMPONENT_SELECTORS_AND_SPECTRAL_GUARD)",
+    "total_score": "70/70 PASS"
+  }
+}

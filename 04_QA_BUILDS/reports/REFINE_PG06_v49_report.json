@@ -1,0 +1,134 @@
+{
+  "schema_version": "49.0.0",
+  "task_id": "REFINE_PG06_v49",
+  "asset_id": "PG06",
+  "asset_name": "Nhà Dân Lạc Việt Cổ Loa L1–L3 (House_Stilt_Thatch_L1 / House_LimWood_Veranda_L2 / House_Noble_LacHau_L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "chapter": "Chương I: Âu Lạc",
+  "schedule_id": "AULAC_PG12",
+  "worker_id": "pg12_e3f5",
+  "milestone": "First Wave v49 3D Building synced to BOTH Official PG30 Audit Pack v51.0.0 (184/184 Triad Hard Gates: 96 GLB + 44 JSON + 44 JPG & 180/180 Self-Tests) AND AuLacLightingV49UBO (2,976 B std140 / 186 vec4 / 188 uniforms / Slots 182–185)",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-20T21:17:20Z",
+  "completed_at_utc": "2026-12-20T21:23:14Z",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "supersedes_asset": {
+    "file_name": "bld_house_l1_l3_v48.glb",
+    "drive_file_id": "1OHAOg-1NDDtdqTWqxVm75mRAUrPiJxMj",
+    "file_size_bytes": 482764
+  },
+  "deliverables": {
+    "glb": {
+      "file_name": "bld_house_l1_l3_v49.glb",
+      "file_size_bytes": 482764,
+      "file_size_kb": 471.45,
+      "size_delta_vs_v48_bytes": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "2dcd24f28c454955c913b21da30670ec3011fee4279eda817444f03a431c6d20"
+    },
+    "contact_sheet": {
+      "file_name": "PG06_house_l1_l3_v49_qa.jpg",
+      "file_size_bytes": 809540,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 4:4:4 EXIF Orientation=1",
+      "sha256": "03c70bd23b959e4323a9272b53716723f2252e10daa6886907f5424c3ac6e4f5"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "total_tris": 3500,
+    "total_verts": 6838,
+    "tiers": 3,
+    "meshes": [
+      {
+        "name": "House_Stilt_Thatch_L1",
+        "tris": 986,
+        "verts": 1833
+      },
+      {
+        "name": "House_LimWood_Veranda_L2",
+        "tris": 1006,
+        "verts": 1998
+      },
+      {
+        "name": "House_Noble_LacHau_L3",
+        "tris": 1508,
+        "verts": 3007
+      }
+    ],
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "textures": "4/4 PLTE8 PNG Lossless (101,881 B total, normal_map_max_dev=0.000015)",
+    "radiosity_ao": {
+      "method": "2,048-Ray 20-Bounce Sky-Horizon Radiosity COLOR_0 Vertex AO",
+      "total_rays": 14004224,
+      "mean_ao": 0.4292
+    }
+  },
+  "tbn_optimization_v49": {
+    "algorithm": "4-Pass Concentric ULP-Ring (<=4.5e-5 rad) + 2D-Zero-Axis Exact Circle + SO(3) Tangent-Plane Closure (N.T=0) + All-Axis +/-1 ULP Det-Cancellation Strict Pareto Float32 TBN",
+    "max_angular_deviation_rad": 4.494491095202874e-05,
+    "vertices_modified": "242/6838",
+    "zero_regression_verified": true,
+    "before_v48": {
+      "max_n": 1.3373041229947091e-08,
+      "max_t": 1.50610702798204e-08,
+      "max_nt": 1.3246340913042332e-08,
+      "max_det": 3.7585887291413655e-08
+    },
+    "after_v49": {
+      "max_n": 8.832487963239544e-09,
+      "max_t": 1.0359249014157967e-08,
+      "max_nt": 1.124574655619881e-08,
+      "max_det": 3.288504923926183e-08
+    },
+    "improvements_pct": {
+      "max_n_pct": -33.95,
+      "max_t_pct": -31.22,
+      "max_nt_pct": -15.1,
+      "max_det_pct": -12.51
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV49UBO",
+    "source_spec": "env_sky_lighting_presets.json (v49.0.0)",
+    "source_drive_file_id": "1yxnhqgWlkvdR5yOtIzWM62NPtln3gIHk",
+    "std140_bytes": 2976,
+    "vec4_slots": 186,
+    "total_uniforms": 188,
+    "active_slots": "182-185",
+    "primary_bindings": [
+      {
+        "slot": 182,
+        "uniform": "uCoLoaLimTimberVerandaDawnOchre",
+        "lfo_hz": 0.42,
+        "role": "Warm dawn ochre bounce on L2 Lim Wood veranda & L1-L3 thatch eaves"
+      },
+      {
+        "slot": 184,
+        "uniform": "uLacVietBronzeDrumStarHaloSheen",
+        "lfo_hz": 0.66,
+        "role": "Bronze-drum ornamental ridge & noble house trim sheen on L3"
+      },
+      {
+        "slot": 185,
+        "uniform": "uCoLoaRoyalBeaconTowerEmberRim",
+        "lfo_hz": 0.74,
+        "role": "Evening hearth & watchfire rim highlight across courtyard roofs"
+      }
+    ]
+  },
+  "official_pg30_audit_v51": {
+    "audit_pack_file": "qa_buildings_env_audit_pack_v51.py",
+    "audit_pack_version": "51.0.0",
+    "audit_pack_drive_id": "1DE3IDpy6xmzN-6EvkXfKRypu5jgcFbEC",
+    "triad_total_gates": 184,
+    "triad_passed_gates": 184,
+    "glb_gates": "96/96 PASS",
+    "json_gates": "44/44 PASS",
+    "jpg_gates": "44/44 PASS",
+    "self_tests": "180/180 PASS",
+    "status": "PASS"
+  }
+}

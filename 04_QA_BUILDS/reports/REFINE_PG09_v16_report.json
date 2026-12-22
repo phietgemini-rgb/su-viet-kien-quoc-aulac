@@ -1,0 +1,87 @@
+{
+  "task_id": "REFINE_PG09_v16",
+  "asset_code": "PG09",
+  "asset_name": "Bến Đò & Quân Cảng Sông Hồng (River Dock L1-L3)",
+  "version": "16.0",
+  "worker_id": "pg09_5a9d",
+  "schedule": "AULAC_PG09",
+  "completed_at_utc": "2026-12-18T10:18:00Z",
+  "status": "PASS",
+  "baseline_v15": {
+    "glb_title": "bld_river_dock_l1_l3_v15.glb",
+    "glb_id": "1RguobUaRfPppb_dQbGL3m4lshFQHTv98",
+    "report_id": "16pgAohOiEj0HicVknKmiLML0JSUAE1ez",
+    "size_bytes": 720044,
+    "tris": 3171,
+    "verts": 6377,
+    "normal_map_max_dev": 0.002227,
+    "normal_map_mean_dev": 0.000173
+  },
+  "deliverables": {
+    "glb": {
+      "title": "bld_river_dock_l1_l3_v16.glb",
+      "file_id": "1MCJGTTed7n311rqTMkZWlPquMgtRde9X",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "url": "https://drive.google.com/file/d/1MCJGTTed7n311rqTMkZWlPquMgtRde9X/view?usp=drivesdk",
+      "size_bytes": 740292,
+      "size_kb": 722.94,
+      "sha256": "405ccbae109fc1ff1dee9a87ebf338a08860c1bbbd8fd18894b2eb57ff06fa40"
+    },
+    "contact_sheet": {
+      "title": "PG09_dock_qa_v16.jpg",
+      "file_id": "17qq2Z7yNva7nsap-wM1ZLh7JsMC72Kdq",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "url": "https://drive.google.com/file/d/17qq2Z7yNva7nsap-wM1ZLh7JsMC72Kdq/view?usp=drivesdk",
+      "dimensions": [1600, 1080],
+      "quality": 95,
+      "size_bytes": 459865
+    },
+    "lock_file_id": "1EztQ6W6AmXKUJU1Q56cylzsX9VGO9Sb5"
+  },
+  "v16_upgrades": [
+    "Culled 12 hidden flat underside ground faces (4 per level at y=0, ny=-1) while preserving exact min_y=0.0000m and footprint BBOX.",
+    "Added +340 grounded Au Lac River Dock micro-architecture triangles across L1-L3 (3,171 -> 3,499/3,500 tris, 7,103 verts, 0 floating, 0 clipping): L1 twin timber mooring bollards with coiled hemp rope collars & river-trade crate/sack (+74 tris); L2 twin Dong Son bronze-capped mooring bollards & merchant cargo chest/bale (+96 tris); L3 twin heavy naval bronze-capped bollards, twin lacquered armory chests with bronze lids & central ceremonial Dong Son bronze command gong stand (+170 tris).",
+    "Applied 9x9x9 unit-vector lattice refinement on normal_512.png: max_dev reduced 2.16x (0.002227 -> 0.001031), mean_dev reduced 3.93x (0.000173 -> 0.000044), 0.00% neg-Z.",
+    "Applied Adaptive Per-Row PNG 0-4 + multi-strategy zlib-9 lossless optimization on all 4x 512x512 Pure PNG textures (0 JPEG): normal_512 -15,822 B (ADAPT_FILT), emissive_512 -712 B (F2_DEF), albedo_512 & orm_512 100% bit-exact.",
+    "Recomputed orthonormal MikkTSpace TANGENT VEC4 across all 3 levels (max_ortho_err=3.73e-08, max_tangent_len_err=3.64e-08)."
+  ],
+  "qa_metrics": {
+    "pg30_v16_score": "24/24 GLB + 16/16 Hard Gates PASS",
+    "total_tris": 3499,
+    "tri_budget": 3500,
+    "total_verts": 7103,
+    "draw_calls": 1,
+    "primitives": 3,
+    "material_name": "Aulac_RiverDock_StylizedPBR_v16",
+    "all_uint16": true,
+    "all_bv_4byte_aligned": true,
+    "orphan_images": 0,
+    "all_png_512": true,
+    "jpeg_count": 0,
+    "nan_inf": 0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "welded_dihedral_gt55_pct": 0.0,
+    "max_ortho_err": 3.731796938133414e-08,
+    "max_tangent_len_err": 3.640663348569717e-08,
+    "max_normal_len_err": 8.124466988057577e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 0.001031,
+    "normal_map_mean_dev": 0.000044,
+    "normal_neg_z_pct": 0.0,
+    "doubleSided": false,
+    "emissiveFactor": [1.0, 0.85, 0.45],
+    "levels": [
+      {"name": "Level_1", "tris": 902, "verts": 1833, "bbox_m": [6.2, 4.3879, 5.75], "min_y_m": 0.0, "pivot_xz_m": [0.0, 0.0]},
+      {"name": "Level_2", "tris": 1098, "verts": 2234, "bbox_m": [7.4, 5.1279, 6.775], "min_y_m": 0.0, "pivot_xz_m": [0.0, 0.0]},
+      {"name": "Level_3", "tris": 1499, "verts": 3036, "bbox_m": [8.6, 7.88, 7.5575], "min_y_m": 0.0, "pivot_xz_m": [0.0, 0.0]}
+    ],
+    "textures_512_png_bytes": {
+      "albedo_512": 161907,
+      "normal_512": 147812,
+      "orm_512": 50411,
+      "emissive_512": 14001
+    },
+    "visual_qa_verified": true
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "version": "84.0.0",
+  "task_id": "REFINE_PG30_v84",
+  "milestone": "WAVE v66 GUARD",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "lighting_ubo_contract": {
+    "ubo_name": "AuLacLightingV66UBO",
+    "size_bytes": 4064,
+    "layout": "std140",
+    "vec4_slots": 254,
+    "uniform_count": 256,
+    "new_slots": "S250-S253",
+    "rts_rim_range": "7.94x-9.46x",
+    "lfo_max_hz": 0.43,
+    "aces_exposure": 0.9
+  },
+  "worker_id": "pg30_f8d6",
+  "started_at_utc": "2026-12-22T12:16:43Z",
+  "completed_at_utc": "2026-12-22T12:20:24Z",
+  "status": "PASS",
+  "resolver_range": "v420 -> v1",
+  "triad_summary": {
+    "triad_gates_passed": 316,
+    "triad_gates_total": 316,
+    "glb_gates_passed": 162,
+    "glb_gates_total": 162,
+    "json_gates_passed": 77,
+    "json_gates_total": 77,
+    "jpg_gates_passed": 77,
+    "jpg_gates_total": 77,
+    "self_tests_passed": 312,
+    "self_tests_total": 312,
+    "all_pass": true
+  },
+  "new_gates_v84": [
+    "G161_GLB_ASSET_VERSION_2_0_AND_REQUIRED_EXTENSIONS_DECLARED_GUARD",
+    "G162_GLB_MATERIAL_ALPHA_MODE_ENUM_AND_ALPHA_CUTOFF_RANGE_GUARD",
+    "J77_JSON_NO_RAW_CONTROL_BYTES_AND_NONEMPTY_ROOT_OBJECT_GUARD",
+    "I77_JPEG_NO_FORBIDDEN_COM_COMMENT_AND_VALID_DRI_LENGTH_GUARD"
+  ],
+  "new_self_tests_v84": [
+    "T309_GLB_G161_UNDECLARED_REQUIRED_EXTENSION_REJECTED",
+    "T310_GLB_G162_INVALID_MATERIAL_ALPHA_MODE_REJECTED",
+    "T311_JSON_J77_RAW_CONTROL_BYTE_REJECTED",
+    "T312_JPG_I77_FORBIDDEN_COM_COMMENT_SEGMENT_REJECTED"
+  ],
+  "live_benchmarks": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v66.glb",
+      "drive_file_id": "1rkhFPMf8gogjp_bqYhYUsTtfSJ49u3Yw",
+      "gates_passed": 162,
+      "gates_total": 162,
+      "all_pass": true,
+      "metrics": {
+        "filename": "bld_crossbow_tower_l1_l3_v66.glb",
+        "size_bytes": 537836,
+        "size_kb": 525.23,
+        "sha256": "feeff622a663fda3d105dba489de196ae10a0441daf86a633b39a8d5b0c44ed6",
+        "total_tris": 3376,
+        "total_verts": 6932,
+        "draw_calls": 1,
+        "total_primitives": 4,
+        "min_y": 0.0,
+        "pivot_xz_offset_m": 0.0,
+        "max_ortho_err": 3.86e-11,
+        "max_tangent_len_err": 4.06e-11,
+        "bbox_meta_max_drift_m": 0.0,
+        "normal_map_max_dev": 1.5e-05,
+        "normal_neg_z_pct": 0.0,
+        "degen_3d_tris": 0,
+        "degen_uv_tris": 0,
+        "buffer_views_total": 6,
+        "buffer_views_used": 6,
+        "mean_winding_dot": 0.9998,
+        "bin_bloat_bytes": 0,
+        "orm_roughness_mean": 0.6415,
+        "vertex_ao_meshes": 4,
+        "vertex_ao_mean": 0.4094,
+        "max_axis_extent_m": 7.85
+      }
+    },
+    "json": {
+      "filename": "waves_campaign_aulac_v66.json",
+      "drive_file_id": "1Vv6Zmkobv_xzGy9KyeMdhyFHQevvkwnq",
+      "gates_passed": 77,
+      "gates_total": 77,
+      "all_pass": true,
+      "metrics": {
+        "filename": "waves_campaign_aulac_v66.json",
+        "size_bytes": 784518,
+        "sha256": "0497aa22ae02af2d5e9bd88e5653f143c9a93bb11a27525a7fd74a7afcb946f8",
+        "depth": 8,
+        "top_level_keys": 418
+      }
+    },
+    "self_jpg": {
+      "filename": "PG30_audit_v84_qa.jpg",
+      "gates_passed": 77,
+      "gates_total": 77,
+      "all_pass": true,
+      "metrics": {
+        "filename": "PG30_audit_v84_qa.jpg",
+        "size_bytes": 1085840,
+        "size_kb": 1060.39,
+        "sha256": "bb7507df37de148ddd1e18ea55736f943d6d378ee090d1f6783b0ae222f2d3d7",
+        "dimensions": "1600x1200",
+        "aspect_ratio": 1.333,
+        "mode": "RGB",
+        "luma_dynamic_range": 0.8519,
+        "rgb_std": 0.1958,
+        "laplacian_sharpness": 11832.17,
+        "chroma_spread": 0.1105,
+        "luma_entropy_bits": 4.683,
+        "midtone_spread": 0.5488,
+        "rgb_channel_ratio": 1.523,
+        "edge_density": 0.3102,
+        "bytes_per_pixel": 4.5243,
+        "min_quadrant_std": 0.1878,
+        "contrast_span_90": 0.6368,
+        "mean_rgb_val": 0.1892,
+        "white_clip_pct": 0.0,
+        "black_clip_pct": 0.0,
+        "saturation_mean": 0.4643,
+        "color_cast_ratio": 1.5229,
+        "top_border_luma": 0.1004,
+        "bot_border_luma": 0.0584,
+        "center_std": 0.2318,
+        "center_edge_density": 0.2369,
+        "neon_clip_pct": 0.0,
+        "border_white_pct": 0.0,
+        "chroma_444": true
+      }
+    }
+  },
+  "deliverables": {
+    "audit_pack_script": {
+      "filename": "qa_buildings_env_audit_pack_v84.py",
+      "size_bytes": 628549,
+      "lines": 13035,
+      "sha256": "2fd634839f0e140b75604fa2875fa45210e9f7336332eedf987150c3c9f65d3e"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v84_qa.jpg",
+      "size_bytes": 1085840,
+      "sha256": "bb7507df37de148ddd1e18ea55736f943d6d378ee090d1f6783b0ae222f2d3d7"
+    }
+  },
+  "next_milestone_ready": {
+    "task_id": "REFINE_PG30_v85",
+    "version": "85.0.0",
+    "target_triad": "320/320 (164 GLB + 78 JSON + 78 JPG)",
+    "target_self_tests": "316/316 (T01..T316)",
+    "target_resolver": "v425 -> v1"
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "version": "46.0.0",
+  "job_id": "REFINE_PG30_v46",
+  "task_id": "PG30",
+  "wave": "v46",
+  "milestone": "Official PG30 Audit Pack v46.0.0 — 164/164 Triad Hard Gates PASS (86 GLB + 39 JSON + 39 JPG) & MILESTONE 160/160 Deterministic Self-Tests PASS (T01..T160)",
+  "schedule": "AULAC_PG30",
+  "worker_id": "pg30_65c1",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-20T15:18:00Z",
+  "create_only_enforced": true,
+  "lock_file": {
+    "title": "REFINE_PG30_v46.lock.json",
+    "drive_file_id": "1fPaaaUa7x3XU6m8c4LQrpCa8chMPZjCC",
+    "view_url": "https://drive.google.com/file/d/1fPaaaUa7x3XU6m8c4LQrpCa8chMPZjCC/view?usp=drivesdk"
+  },
+  "baseline_v45": {
+    "title": "qa_buildings_env_audit_pack_v45.py",
+    "drive_file_id": "12JNnNOCLjG2_9raOuQwd_fsvdKUFwhnx",
+    "size_bytes": 317243,
+    "lines": 6687,
+    "triad_hard_gates": 160,
+    "self_tests": 156
+  },
+  "deliverables": {
+    "audit_pack_script": {
+      "title": "qa_buildings_env_audit_pack_v46.py",
+      "folder": "04_QA_BUILDS/reports",
+      "drive_file_id": "1d0Lg7_Ynz8Q2wpp8oIwgR1aySaUfiyKw",
+      "view_url": "https://drive.google.com/file/d/1d0Lg7_Ynz8Q2wpp8oIwgR1aySaUfiyKw/view?usp=drivesdk",
+      "size_bytes": 324647,
+      "size_delta_bytes": 7404,
+      "lines": 6849,
+      "sha256": "e36c1d46dd1e7cdad8ecf579f8e954767c20eb421071d84395a9d6d4718ff8fd",
+      "resolver_range": "v230->v1"
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG30_audit_v46_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1fen82BRPDWgCLvvOvM_9ialYMlPQF2cF",
+      "view_url": "https://drive.google.com/file/d/1fen82BRPDWgCLvvOvM_9ialYMlPQF2cF/view?usp=drivesdk",
+      "size_bytes": 1032397,
+      "sha256": "400e2430de2feb555fd408d2c4d08f37401d6d6680857d259d014f4a1b1b49dc",
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 12585.21,
+      "luma_entropy_bits": 4.765,
+      "visual_qa_verified": true
+    }
+  },
+  "new_v46_hard_gates": [
+    "G85_GLB_TEXTURE_SOURCE_AND_SAMPLER_INDEX_IN_BOUNDS_GUARD",
+    "G86_GLB_SCENE_ROOT_NODES_VALID_AND_NO_DUPLICATE_INDICES_GUARD",
+    "J39_JSON_NO_EXCESSIVE_KEY_LENGTH_AND_VALID_UTF8_KEYS_GUARD",
+    "I39_JPEG_VALID_SOF0_PRECISION_AND_COMPONENT_IDS_UNIQUE_GUARD"
+  ],
+  "new_v46_self_tests": [
+    "T157_GLB_G85_OOB_TEXTURE_SOURCE_OR_SAMPLER_INDEX_REJECTED",
+    "T158_GLB_G86_DUPLICATE_OR_OOB_SCENE_NODE_INDEX_REJECTED",
+    "T159_JSON_J39_EMPTY_OR_PADDED_WHITESPACE_KEY_REJECTED",
+    "T160_JPG_I39_INVALID_SOF0_PRECISION_OR_DUP_COMP_ID_REJECTED"
+  ],
+  "live_triad_benchmark": {
+    "glb_asset": "bld_gatehouse_l1_l3_v46.glb",
+    "glb_drive_id": "1NEjjWgZCOYGzJKtdxGnyocxiiMadEGqQ",
+    "glb_score": "86/86 PASS",
+    "json_asset": "buildings_catalog_v45.json",
+    "json_drive_id": "13M1CE8YqK_jHl01IOoFuwDKVlqqNUQFV",
+    "json_score": "39/39 PASS",
+    "jpg_asset": "PG30_audit_v46_qa.jpg",
+    "jpg_drive_id": "1fen82BRPDWgCLvvOvM_9ialYMlPQF2cF",
+    "jpg_score": "39/39 PASS",
+    "triad_total": "164/164 PASS",
+    "self_tests_total": "160/160 PASS"
+  }
+}

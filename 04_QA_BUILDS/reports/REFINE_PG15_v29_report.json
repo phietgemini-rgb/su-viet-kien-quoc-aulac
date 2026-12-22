@@ -1,0 +1,63 @@
+{
+  "task_id": "REFINE_PG15_v29",
+  "base_task_id": "PG15",
+  "version": "29.0",
+  "worker_id": "pg15_65ee",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-18T16:46:20Z",
+  "artifacts": {
+    "glb_title": "bld_watchtower_bell_v29.glb",
+    "glb_file_id": "1RrmrVfZ0flSaT7ov973useqcL3YSWvlc",
+    "glb_view_url": "https://drive.google.com/file/d/1RrmrVfZ0flSaT7ov973useqcL3YSWvlc/view?usp=drivesdk",
+    "glb_bytes": 947808,
+    "glb_mb": 0.904,
+    "v28_bytes": 950096,
+    "size_delta_bytes": -2288,
+    "qa_title": "PG15_watchtower_qa_v29.jpg",
+    "qa_file_id": "1KQTQQzcPquwSxl_0_TRA9U4pPaDS_-10",
+    "qa_view_url": "https://drive.google.com/file/d/1KQTQQzcPquwSxl_0_TRA9U4pPaDS_-10/view?usp=drivesdk",
+    "qa_bytes": 273575,
+    "lock_file_id": "1XlhSKn-da0X_ypmlOtBW4xe_aYkv31ld"
+  },
+  "metrics": {
+    "total_tris": 3498,
+    "budget_tris": 3500,
+    "free_tris": 2,
+    "total_verts": 7061,
+    "verts_delta_vs_v28": -174,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "groups": {
+      "Foundation_RammedEarth": 288,
+      "Timber_Tower_Structure": 1086,
+      "Curved_Terracotta_Roof": 392,
+      "DongSon_Drum_And_Beacon": 1732
+    },
+    "atlas": "4x 512x512 PNG (4x2 full-frame TILE 128x256, 0% empty)",
+    "bbox_min": [-3.975, 0.0, -3.22],
+    "bbox_max": [3.975, 11.13, 3.67],
+    "pivot_min_y": 0.0,
+    "nan_inf": 0,
+    "max_nrm_dev": 5.960464477539063e-08,
+    "normal_map_max_dev_before": 0.01155,
+    "normal_map_max_dev_after": 0.00523
+  },
+  "upgrades_v29": [
+    "Exact vertex-welding deduplication across all 4 meshes (-174 redundant verts: 7,235 -> 7,061) with zero silhouette change",
+    "Float64->Float32 vertex normal unitization (max_nrm_dev: 6.26e-06 -> 5.96e-08, >100x tighter)",
+    "Tangent-space normal map vector re-normalization (max_dev: 0.01155 -> 0.00523)",
+    "Enriched warm amber emissive falloff on T_FIRE beacon flame tile + max lossless PNG compression (-2,288 B total GLB size)"
+  ],
+  "visual_qa_inspection": {
+    "front_3_4": "PASS - balanced silhouette, ridge wing tips, banners and lotus guards crisp",
+    "rear_3_4": "PASS - symmetric rear landing pennants and corner walkway pennants",
+    "side_profile": "PASS - upward-swept ridge finials, wind-bells, arrow-slit fins, grounded plinth",
+    "top_down": "PASS - clean footprint and glowing corner beacons",
+    "closeup_belfry": "PASS - crisp terracotta tiles, Dong Son drum relief, enriched emissive fire core",
+    "pbr_atlas": "PASS - 4x2 full-frame 512x512 maps populated (Albedo, Normal, ORM, Emissive)"
+  }
+}

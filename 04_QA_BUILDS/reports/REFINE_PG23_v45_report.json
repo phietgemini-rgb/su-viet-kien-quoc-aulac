@@ -1,0 +1,154 @@
+{
+  "schema_version": "45.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "project_name": "Sử Việt Kiến Quốc — Chương I: Âu Lạc",
+  "task_id": "REFINE_PG23_v45",
+  "asset_code": "PG23",
+  "asset_name": "Đá Tảng & Vách Đá Ven Sông Hoàng Giang",
+  "wave": "Wave v45 Priority Pool",
+  "worker_id": "pg14_f423",
+  "schedule_id": "AULAC_PG14",
+  "completed_at_utc": "2026-12-20T13:42:40Z",
+  "status": "COMPLETED",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v45.0.0",
+    "file": "qa_buildings_env_audit_pack_v45.py",
+    "drive_id": "12JNnNOCLjG2_9raOuQwd_fsvdKUFwhnx",
+    "upgraded_from": "Official PG30 Audit Pack v44.0.0 (156/156)",
+    "triad_total_gates": 160,
+    "glb_gates_passed": 84,
+    "glb_gates_total": 84,
+    "jpg_gates_passed": 38,
+    "jpg_gates_total": 38,
+    "json_gates_passed": 38,
+    "json_gates_total": 38,
+    "triad_verdict": "160/160 PASS"
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs_v45.glb",
+      "drive_id": "1KkdJHpz0Z71nEvTmMJLFdj-oeaAZOrU_",
+      "drive_url": "https://drive.google.com/file/d/1KkdJHpz0Z71nEvTmMJLFdj-oeaAZOrU_/view?usp=drivesdk",
+      "size_bytes": 282048,
+      "size_kb": 275.44,
+      "delta_vs_v44_bytes": 0,
+      "json_chunk_bytes": 4008,
+      "bin_chunk_bytes": 278012,
+      "bin_delta_bytes": 0,
+      "sha256": "28788a2daeaafa5808a95ef184268c37acbe1ee9454325872c3535630e16b2d0"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG23_river_rocks_cliffs_v45_qa.jpg",
+      "drive_id": "1CIngzQz0ctNfI0QvxpT5WuxM2Hw-ygk4",
+      "drive_url": "https://drive.google.com/file/d/1CIngzQz0ctNfI0QvxpT5WuxM2Hw-ygk4/view?usp=drivesdk",
+      "size_bytes": 459541,
+      "resolution": "1600x1200",
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "exif_present": true,
+      "sha256": "1ab5dd1a66c3ce3ab0381e1e3a312ddfcc176d59508a94ca7caf2c3f94fcaf17"
+    },
+    "baseline_v44": {
+      "filename": "env_river_rocks_cliffs_v44.glb",
+      "drive_id": "1miHeMQQc21DxPapajmYAV0oO5QBC7h7h",
+      "size_bytes": 282048
+    },
+    "lock_file": {
+      "filename": "REFINE_PG23_v45.lock.json",
+      "drive_id": "1HJjvwgYl-cM08RMpOaX91EdCTOeAxEBb"
+    }
+  },
+  "geometry_and_layout": {
+    "layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views": 6,
+    "draw_calls": 1,
+    "meshes": [
+      "Rocks_Cliffs_And_Riprap_Mesh",
+      "Riverbank_Rammed_Earth_Mesh",
+      "Embankment_Ironwood_Bamboo_Mesh"
+    ],
+    "triangles": 1500,
+    "vertices": 3178,
+    "pbr_textures": {
+      "count": 4,
+      "format": "PLTE8 PNG lossless",
+      "total_bytes": 103747,
+      "bit_exact_lossless_vs_v44": true
+    },
+    "radiosity_ao": {
+      "method": "2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+      "total_rays": 6508544,
+      "b20_f32_delta": 0.0
+    }
+  },
+  "tbn_optimization": {
+    "method": "3-Pass Analytical Spherical-Shell Strict Component-Wise Pareto-Monotonic Angular-Bounded (<4.5e-5 rad) (±64/±128/±192 ULP)^3 Coupled Joint 3D + Exact Det Float32 TBN",
+    "improved_bottleneck_vertices": 31,
+    "regressions": 0,
+    "before": {
+      "max_norm_err": 2.7251722434229464e-08,
+      "max_tang_err": 3.0768157133209684e-08,
+      "max_ortho_err": 2.9434993553678623e-08,
+      "max_det_err": 4.4106477581351555e-08
+    },
+    "after": {
+      "max_norm_err": 2.7251722434229464e-08,
+      "max_tang_err": 3.0768157133209684e-08,
+      "max_ortho_err": 2.9434993553678623e-08,
+      "max_det_err": 4.202242220863184e-08
+    },
+    "delta_pct": {
+      "max_norm_err_pct": 0.0,
+      "max_tang_err_pct": 0.0,
+      "max_ortho_err_pct": 0.0,
+      "max_det_err_pct": -4.73
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV45UBO",
+    "source_preset_file": "env_sky_lighting_presets.json",
+    "source_drive_id": "1X71AKoYJNgRHfGxZxXIgvxEVSB_js-Jg",
+    "std140_bytes": 2720,
+    "vec4_slots": 170,
+    "uniform_count": 172,
+    "new_v45_slots": [
+      {
+        "slot": 166,
+        "offset_bytes": 2656,
+        "uniform": "uCoLoaTerracottaRoofSunWarmth",
+        "lfo_hz": 0.5,
+        "aces": 0.872,
+        "rim_mult": 6.46
+      },
+      {
+        "slot": 167,
+        "offset_bytes": 2672,
+        "uniform": "uHoangGiangRiverReedDewGlow",
+        "lfo_hz": 0.64,
+        "aces": 0.876,
+        "rim_mult": 7.3
+      },
+      {
+        "slot": 168,
+        "offset_bytes": 2688,
+        "uniform": "uLacVietBronzeHalberdSpecular",
+        "lfo_hz": 0.74,
+        "aces": 0.878,
+        "rim_mult": 7.72
+      },
+      {
+        "slot": 169,
+        "offset_bytes": 2704,
+        "uniform": "uCoLoaCitadelWatchfireAmberRim",
+        "lfo_hz": 0.8,
+        "aces": 0.88,
+        "rim_mult": 8.2
+      }
+    ],
+    "primary_bindings": [
+      "Slot 167 uHoangGiangRiverReedDewGlow",
+      "Slot 169 uCoLoaCitadelWatchfireAmberRim"
+    ]
+  }
+}

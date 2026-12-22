@@ -1,0 +1,72 @@
+{
+  "job_id": "REFINE_PG28_v51",
+  "task_id": "PG28",
+  "milestone": "MILESTONE_AULAC_LIGHTING_V51_UBO_3104B",
+  "worker_id": "pg06_9f2a",
+  "schedule_slot": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "schema_version": "51.0.0",
+  "status": "PASS",
+  "wave": "Wave v51 Priority Pool",
+  "wave_v51_priority_progress": "11/13 COMPLETE (only PG24, PG25 remaining)",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "official_audit_pack": {
+    "version": "54.0.0",
+    "filename": "qa_buildings_env_audit_pack_v54.py",
+    "drive_file_id": "1oqo_YnM4tQaUOKlsts3k_F6b-Yzr5Ykc",
+    "sha256": "59fc4f1504c0992ff12b8f62dfe95068858ce3e5b791d041fa8d1f1a0e44aad5",
+    "triad_hard_gates": 196,
+    "glb_gates": 102,
+    "json_gates_result": "47/47 PASS",
+    "jpg_gates_result": "47/47 PASS",
+    "pg28_self_gates_result": "20/20 PASS",
+    "combined_applicable_score": "114/114 PASS"
+  },
+  "ubo_contract": {
+    "ubo_name": "AuLacLightingV51UBO",
+    "extends": "AuLacLightingV50UBO",
+    "layout": "std140",
+    "total_bytes": 3104,
+    "vec4_slots": 194,
+    "total_uniforms": 196,
+    "new_slots": [
+      {"slot": 190, "offset_bytes": 3040, "uniform": "uCoLoaRamEarthBastionDawnOchre", "lfo_hz": 0.38, "aces_peak_luma": 0.872, "rts_rim_contrast": 6.82},
+      {"slot": 191, "offset_bytes": 3056, "uniform": "uHoangGiangRiverReedsMistShimmer", "lfo_hz": 0.52, "aces_peak_luma": 0.877, "rts_rim_contrast": 7.66},
+      {"slot": 192, "offset_bytes": 3072, "uniform": "uDongSonCrossbowBronzeTriggerGleam", "lfo_hz": 0.62, "aces_peak_luma": 0.880, "rts_rim_contrast": 8.08},
+      {"slot": 193, "offset_bytes": 3088, "uniform": "uCoLoaInnerCitadelTorchlightSiegeRim", "lfo_hz": 0.70, "aces_peak_luma": 0.882, "rts_rim_contrast": 8.56}
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.70,
+      "lfo_cap_hz": 1.28,
+      "max_aces_peak_luma": 0.882,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [6.82, 8.56],
+      "rts_rim_floor": 5.10
+    }
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "1tuPXxUjgnWBWJqIMwGU3xaAMrRteBWnS",
+      "size_bytes": 391238,
+      "sha256": "b462d08552a3acf971ef463525e76cf377dc1bf6f730b102b603b0a70d6ba012",
+      "top_level_keys": 297,
+      "preserved_v50_keys": 291,
+      "added_v51_keys": 6,
+      "nesting_depth": 6
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_env_lighting_v51_qa.jpg",
+      "drive_file_id": "1x-qkt3b3y4wjianELBVPr77LjduwAC7j",
+      "size_bytes": 401338,
+      "sha256": "f59bf7fe3140991b60d8dd40cce05679cb3676a6442993c1a9c4b1c689721e84",
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 2372.52
+    }
+  },
+  "create_only_enforced": true,
+  "finished_at_utc": "2026-12-21T00:56:40Z"
+}

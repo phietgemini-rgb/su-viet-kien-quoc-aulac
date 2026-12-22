@@ -1,0 +1,100 @@
+{
+  "task_id": "REFINE_PG23_v23",
+  "asset_id": "PG23",
+  "asset_name": "Đá ghềnh, vách đá & kè bờ sông Hoàng Giang",
+  "category": "environment",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG13",
+  "worker_id": "pg13_e4a9",
+  "owner": "phiet.gemini@gmail.com",
+  "wave": "v23",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-18T21:19:00Z",
+  "completed_at_utc": "2026-12-18T21:20:55Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v23.py",
+    "version": "23.0.0",
+    "url": "https://drive.google.com/file/d/11SpV2TbnwXxrl8Ga5uJzbJMQuvdDqVa8/view?usp=drivesdk",
+    "glb_gates": "40/40 PASS (G1..G40)",
+    "jpg_gates": "16/16 PASS (I1..I16)",
+    "total_live_score": "56/56 PASS (100.0%)"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV22UBO",
+    "reference_report_url": "https://drive.google.com/file/d/1pn1s0vTWxT6ULtbQcxZpoX8tdjq8e0dT/view?usp=drivesdk",
+    "layout": "std140",
+    "ubo_bytes": 1248,
+    "vec4_slots": 78,
+    "calibrated_slots": [
+      "Slot 76 (uHoangGiangRiverSiltCaustics)",
+      "Slot 77 (uCoLoaRampartOcclusionTint)"
+    ]
+  },
+  "supersedes": {
+    "task_id": "REFINE_PG23_v22",
+    "report_url": "https://drive.google.com/file/d/1FYf82Btwivx2LbtBfqD-cJCQWFky8KH4/view?usp=drivesdk",
+    "glb_size_bytes": 485164
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs_v23.glb",
+      "url": "https://drive.google.com/file/d/1zWSNiT2ORSCZ0gN_z6qLtksKT_sk9Qpn/view?usp=drivesdk",
+      "size_bytes": 447388,
+      "size_kb": 436.90,
+      "delta_vs_v22_bytes": -37776,
+      "delta_vs_v22_pct": -7.79,
+      "sha256": "90bc65495aa167b3e38b583eedd935b8f5bc08767d6eb6e4e466feb422557a4a"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG23_rocks_v23_qa.jpg",
+      "url": "https://drive.google.com/file/d/1XM1p9lEWfH8yuVPAQdXEDqcTVt4wiWy7/view?usp=drivesdk",
+      "size_bytes": 442905,
+      "size_kb": 432.52,
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 RGB 4:4:4",
+      "sha256": "6e68e68b92885c6e7615d8d918c1f59544242037b58078c88a10c05938b21012"
+    }
+  },
+  "geometry_metrics": {
+    "total_tris": 1500,
+    "tri_budget_max": 1500,
+    "total_verts": 3178,
+    "index_type": "UINT16",
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_axis_extent_m": 6.4208,
+    "max_ortho_err": 3.43e-08,
+    "max_tangent_len_err": 3.80e-08,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "bin_bloat_bytes": 0,
+    "vertex_ao_mean": 0.6569,
+    "meshes": {
+      "Rocks_Cliffs_And_Riprap_Mesh": { "tris": 550, "verts": 843, "ao_mean": 0.6589 },
+      "Riverbank_Rammed_Earth_Mesh": { "tris": 176, "verts": 181, "ao_mean": 0.6753 },
+      "Embankment_Ironwood_Bamboo_Mesh": { "tris": 774, "verts": 2154, "ao_mean": 0.6365 }
+    }
+  },
+  "pbr_textures_512_lossless_png": {
+    "albedo": { "size_bytes": 86772, "v22_bytes": 86772, "delta_bytes": 0, "encoding": "PLTE8(239)" },
+    "normal": { "size_bytes": 76373, "v22_bytes": 102187, "delta_bytes": -25814, "encoding": "PLTE8(256)", "max_dev": 0.000046, "neg_z_pct": 0.0 },
+    "orm": { "size_bytes": 97957, "v22_bytes": 97957, "delta_bytes": 0, "encoding": "PLTE8(256)", "roughness_mean": 0.6495, "occlusion_strength": 0.96 },
+    "emissive": { "size_bytes": 6699, "v22_bytes": 18771, "delta_bytes": -12072, "encoding": "PLTE8(60)" }
+  },
+  "jpg_qa_metrics": {
+    "laplacian_sharpness": 2117.67,
+    "edge_density": 0.0982,
+    "luma_dynamic_range": 0.832,
+    "contrast_span_90": 0.7404,
+    "mean_rgb_val": 0.3579,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0125,
+    "neon_clip_pct": 0.0039,
+    "border_white_pct": 0.0,
+    "color_cast_ratio": 1.2075
+  }
+}

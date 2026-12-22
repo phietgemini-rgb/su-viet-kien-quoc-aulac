@@ -1,0 +1,78 @@
+{
+  "task_id": "REFINE_PG30_v48",
+  "worker_id": "pg30_95de",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_category": "QA_AUDIT_PACK",
+  "version": "48.0.0",
+  "previous_version": "47.0.0",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-20T18:24:16Z",
+  "completed_at_utc": "2026-12-20T18:26:58Z",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "ubo_contract": {
+    "name": "AuLacLightingV47UBO",
+    "size_bytes": 2848,
+    "vec4_slots": 178,
+    "uniform_count": 180,
+    "active_slots": "174-177"
+  },
+  "audit_pack_spec": {
+    "filename": "qa_buildings_env_audit_pack_v48.py",
+    "drive_url": "https://drive.google.com/file/d/126fFagF3JBSQoJ1sgQpHRCHihxBwbz4Q/view?usp=drivesdk",
+    "size_bytes": 341192,
+    "line_count": 7214,
+    "sha256": "e6cd3a466f4260a14a59237e65afbf0084ff166d8a3f8946780004fe376f8b46",
+    "triad_hard_gates_total": 172,
+    "glb_gates_total": 90,
+    "json_gates_total": 41,
+    "jpg_gates_total": 41,
+    "self_tests_total": 168,
+    "resolver_range": "v240->v1",
+    "new_v48_gates": [
+      "G89_GLB_MESH_PRIMITIVE_ATTRIBUTES_AND_INDICES_IN_BOUNDS_GUARD",
+      "G90_GLB_BUFFER_BYTE_LENGTH_EXACT_AND_NO_DANGLING_URI_GUARD",
+      "J41_JSON_NO_DUP_TRIMMED_KEYS_AND_BOUNDED_STRING_LEN_GUARD",
+      "I41_JPEG_VALID_APP0_OR_APP1_AND_NO_EMPTY_DHT_SEGMENT_GUARD"
+    ],
+    "new_v48_self_tests": [
+      "T165_GLB_G89_OOB_PRIMITIVE_ATTRIBUTE_OR_MATERIAL_INDEX_REJECTED",
+      "T166_GLB_G90_EXTERNAL_BUFFER_URI_OR_EXCESS_LENGTH_REJECTED",
+      "T167_JSON_J41_CASE_COLLIDING_KEYS_OR_OVERSIZED_STRING_REJECTED",
+      "T168_JPG_I41_INVALID_DHT_TABLE_CLASS_OR_TRUNCATED_DHT_REJECTED"
+    ]
+  },
+  "live_triad_benchmark": {
+    "triad_score": "172/172 PASS",
+    "self_test_score": "168/168 PASS",
+    "glb_target": {
+      "filename": "bld_shrine_bronze_drum_v48.glb",
+      "drive_url": "https://drive.google.com/file/d/1TxSm8ONY9DfPpM7kZKqjbCA10y0xNiX5/view?usp=drivesdk",
+      "size_bytes": 418720,
+      "sha256": "021cc07d883d2a3b01f7f4358e50ea63715684773ba302846277ed4bb61333b4",
+      "gates_passed": 90,
+      "gates_total": 90
+    },
+    "json_target": {
+      "filename": "buildings_catalog_v47.json",
+      "drive_url": "https://drive.google.com/file/d/1iEziazwY8TSLg3D8EThC_YAQtN82bnYB/view?usp=drivesdk",
+      "size_bytes": 772822,
+      "sha256": "a52b34a2a92824516657ac1f4ba7f9d883cf39af17c1e3716e0701ddf85cb101",
+      "gates_passed": 41,
+      "gates_total": 41
+    },
+    "jpg_target": {
+      "filename": "PG30_audit_v48_qa.jpg",
+      "drive_url": "https://drive.google.com/file/d/16wn3G2MnoJKO4T_p5W9FIWYcxtxdBCNl/view?usp=drivesdk",
+      "size_bytes": 1034312,
+      "sha256": "d4bf615c75e710eaaae802809bb38d294a358efdf01ad0a57e2b2253df362644",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "laplacian_sharpness": 12969.98,
+      "luma_entropy_bits": 4.769,
+      "gates_passed": 41,
+      "gates_total": 41
+    }
+  },
+  "visual_qa_verified": true
+}

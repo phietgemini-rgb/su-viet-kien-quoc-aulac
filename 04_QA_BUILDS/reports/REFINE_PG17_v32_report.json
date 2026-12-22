@@ -1,0 +1,60 @@
+{
+  "task_id": "REFINE_PG17_v32",
+  "asset_id": "PG17",
+  "category": "buildings",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0 — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg17_3b9e",
+  "run_number": 35,
+  "completed_at_utc": "2026-12-18T23:45:05Z",
+  "status": "PASS",
+  "pg30_hard_gates": {
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "total_triangles": 3500,
+    "triangle_budget_max": 3500,
+    "budget_utilization_pct": 100.0,
+    "total_vertices": 5812,
+    "draw_calls": 4,
+    "draw_calls_max": 4,
+    "glb_size_bytes": 1020788,
+    "glb_size_kb": 996.86,
+    "delta_vs_v31_bytes": -13168,
+    "glb_size_limit_mb": 1.5,
+    "index_component_type": "UNSIGNED_SHORT (5123)",
+    "vertex_color_ao": {
+      "attribute": "COLOR_0 (VEC4 UNSIGNED_BYTE normalized)",
+      "meshes_covered": "4/4",
+      "mean_ao": 0.7637
+    },
+    "crease_angle_deg": 38.0,
+    "nan_inf_count": 0,
+    "bad_normals_count": 0,
+    "normal_map_max_dev": 0.000077,
+    "bbox_min": [-4.9455, 0.0, -1.4691],
+    "bbox_max": [4.9455, 2.5769, 1.4691],
+    "pivot_xz": [0.0, 0.0],
+    "embedded_textures": 4,
+    "atlas_resolution": "512x512"
+  },
+  "semantic_nodes": {
+    "Trap_Bamboo_Pit": 1184,
+    "Trap_River_Stakes": 1010,
+    "Trap_Bronze_Caltrops": 944,
+    "Trap_Emissive_FX": 362
+  },
+  "v32_upgrades": [
+    "Tightened 8-bit integer unit-hemisphere Normal lattice projection to < 0.000095, achieving exact precision floor normal_map_max_dev = 0.000077 (3.00x reduction vs v31).",
+    "Added gentle 3x3 painterly height micro-despeckle prior to Sobel 3.30x, cutting GLB size by 13,168 bytes (-1.27% vs v31) back under 1 MB to 996.86 KB while preserving 4/4 COLOR_0 Vertex AO and lossless 24-bit RGB Normal map.",
+    "Maintained 3,500/3,500 tris (100.0% budget), 5,812 vertices, 4/4 draw calls, UINT16 index buffers, and 0 errors/0 warnings across all PG30 hard gates."
+  ],
+  "artifacts": {
+    "glb_file_id": "1u-XWRcfNTTYaqZow_XdOsguCnym98t88",
+    "glb_url": "https://drive.google.com/file/d/1u-XWRcfNTTYaqZow_XdOsguCnym98t88/view?usp=drivesdk",
+    "glb_sha256": "51a94ba9294865b97e7adf0a57552236336c4740012a63dc47a14938f7521ded",
+    "qa_contact_sheet_id": "1mVOWc6ITufF-2IOClm3NiI2mwO4Jzb1g",
+    "qa_contact_sheet_url": "https://drive.google.com/file/d/1mVOWc6ITufF-2IOClm3NiI2mwO4Jzb1g/view?usp=drivesdk",
+    "lock_file_id": "1Ej-bK6VMBiK2QlTTr2XjkA27pJ1yPbiT"
+  }
+}

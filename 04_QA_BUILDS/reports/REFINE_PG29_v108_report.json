@@ -1,0 +1,116 @@
+{
+  "task_id": "REFINE_PG29_v108",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg29_d108",
+  "status": "COMPLETED_PASS",
+  "milestone": "ALL-TIME HISTORIC GLOBAL FULL QUAD-SUB6.0E12 (FULL 5e-12 REGIME) & 150/150 GLB + 71/71 JPG PASS ON PG30 v78.0.0",
+  "started_at_utc": "2026-12-22T06:19:30Z",
+  "completed_at_utc": "2026-12-22T06:30:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb": {
+      "filename": "vfx_projectiles_traps_v108.glb",
+      "drive_file_id": "1NzfHBu_oahDDQ0XRLeBxYOELQrcfiZSF",
+      "view_url": "https://drive.google.com/file/d/1NzfHBu_oahDDQ0XRLeBxYOELQrcfiZSF/view?usp=drivesdk",
+      "size_bytes": 538956,
+      "size_kb": 526.32,
+      "delta_bytes_vs_v107": 0,
+      "sha256": "146b08d032f129dd4ddef9dc3f14178cde1612d9434fba1643768ff0fa45a428"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG29_vfx_v108_qa.jpg",
+      "drive_file_id": "1UCp5zr7HmZPx2GBl5_ZQ4fPvipTX4VWT",
+      "view_url": "https://drive.google.com/file/d/1UCp5zr7HmZPx2GBl5_ZQ4fPvipTX4VWT/view?usp=drivesdk",
+      "size_bytes": 563356,
+      "resolution": "1600x1040",
+      "format": "JPEG Q95 4:4:4 EXIF=1"
+    }
+  },
+  "geometry_and_pbr": {
+    "triangles": 1500,
+    "vertices": 1771,
+    "draw_calls": 3,
+    "extensions": 0,
+    "buffer_layout": "Unified 52B Core VBO + UINT16 IBO (10 bufferViews)",
+    "atvr": 1.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "textures": {
+      "count": 8,
+      "resolution": "512x512",
+      "format": "PLTE8 PNG lossless",
+      "total_bytes": 433622,
+      "normal_png_unit_dev": 0.000015
+    },
+    "radiosity_ao": {
+      "attribute": "COLOR_0",
+      "rays_per_vertex": 4096,
+      "bounces": 10,
+      "total_rays": 7254016,
+      "b10_delta": 1.534e-7,
+      "mean": 0.7082,
+      "min": 0.6196
+    },
+    "meshes": [
+      {"name": "Bolt_Bronze_3Wing", "triangles": 288, "vertices": 378},
+      {"name": "Volley_Divine_Crossbow_5", "triangles": 732, "vertices": 1031},
+      {"name": "Wave_Water_Bronze_Drum", "triangles": 480, "vertices": 362}
+    ]
+  },
+  "tbn_optimization": {
+    "method": "2-Core Multiprocessing Adaptive-TargetDev 5-Stage Exact Consecutive-ULP Float32 Lattice Sniper (thr=6.00e-12, 444.77s) + Surgical Exact-ULP Finisher (v=766, v=953)",
+    "vertices_improved": 289,
+    "vertices_targeted": 289,
+    "improvement_rate_pct": 100.0,
+    "regressions": 0,
+    "global_before_v107": {
+      "max_n_dev": 6.4677e-12,
+      "max_t_dev": 6.4979e-12,
+      "max_nt_ortho": 6.4921e-12,
+      "max_det_dev": 6.4928e-12
+    },
+    "global_after_v108": {
+      "max_n_dev": 5.9868e-12,
+      "max_t_dev": 5.9863e-12,
+      "max_nt_ortho": 5.9988e-12,
+      "max_det_dev": 5.9899e-12
+    },
+    "global_reduction_pct": {
+      "max_n_dev": -7.44,
+      "max_t_dev": -7.87,
+      "max_nt_ortho": -7.60,
+      "max_det_dev": -7.75
+    },
+    "per_mesh_after_v108": {
+      "Bolt_Bronze_3Wing": {
+        "improved": "79/79 (44 unique)",
+        "max_n_dev": 5.9868e-12,
+        "max_t_dev": 5.9015e-12,
+        "max_nt_ortho": 5.9988e-12,
+        "max_det_dev": 5.9899e-12
+      },
+      "Volley_Divine_Crossbow_5": {
+        "improved": "159/159 (132 unique; surgical snipe v=766: 6.0958e-12->2.9565e-12, v=953: 6.0081e-12->2.3713e-12)",
+        "max_n_dev": 5.8500e-12,
+        "max_t_dev": 5.9863e-12,
+        "max_nt_ortho": 5.9529e-12,
+        "max_det_dev": 5.9743e-12
+      },
+      "Wave_Water_Bronze_Drum": {
+        "improved": "51/51 (46 unique; DUAL SUB-5.8E12)",
+        "max_n_dev": 5.7672e-12,
+        "max_t_dev": 5.8821e-12,
+        "max_nt_ortho": 5.9293e-12,
+        "max_det_dev": 5.7470e-12
+      }
+    }
+  },
+  "official_audit": {
+    "pack": "qa_buildings_env_audit_pack_v78.py (v78.0.0 — 150 GLB MILESTONE)",
+    "pack_drive_file_id": "1E1ryxw_cbipXMiR7QrkSVwu9BwRbMNVw",
+    "glb_gates": "150/150 PASS (G61-G150: 90/90, all_pass=True)",
+    "jpg_gates": "71/71 PASS (I1-I71: 71/71, all_pass=True)"
+  },
+  "next_target": "REFINE_PG29_v109 — GLOBAL FULL QUAD-SUB5.5E12 (<5.50e-12 across all 4/4 TBN axes & 3/3 meshes)"
+}

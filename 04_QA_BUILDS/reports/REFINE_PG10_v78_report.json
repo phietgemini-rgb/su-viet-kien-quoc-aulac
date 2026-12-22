@@ -1,0 +1,76 @@
+{
+  "job_id": "REFINE_PG10_v78",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG10",
+  "asset": "bld_market_l1_l3.glb",
+  "asset_name": "Chợ Phiên Âu Lạc L1–L3",
+  "worker_id": "pg10_c44b",
+  "version": "78.0.0",
+  "milestone": "HISTORIC MILESTONE v78 — FIRST GLOBAL QUAD-SUB-4e-11 (ALL 4/4 TBN RECORDS BROKEN -8.2% TO -28.2%, FIRST SUB-3.2e-11 |N·T|, +0 B BLOAT)",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-21T07:26:20Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "geometry": {
+    "total_tris": 3495,
+    "tri_budget": 3500,
+    "total_verts": 6601,
+    "levels": {
+      "Level_1": {"tris": 927, "verts": 1724, "emissive": 12},
+      "Level_2": {"tris": 946, "verts": 1829, "emissive": 18},
+      "Level_3": {"tris": 1622, "verts": 3048, "emissive": 26}
+    },
+    "total_emissive": 56,
+    "draw_calls": 1,
+    "material": "mat_aulac_market_pbr_v78",
+    "buffer_views": 6,
+    "layout": "Unified 52-Byte Interleaved VBO + Unified UINT16 IBO (mode=4)",
+    "pivot": [0.0, 0.0, 0.0],
+    "nan_inf_errors": 0
+  },
+  "radiosity_ao": {
+    "method": "512-Ray 20-Bounce Radiosity COLOR_0 AO",
+    "ao_total_rays": 3379712,
+    "color_0_ao_modules": "3/3",
+    "ao_mean": 0.6861,
+    "ao_b20_delta_max": 0.0
+  },
+  "tbn_precision": {
+    "algorithm": "3-Stage Dynamic ULP-Span Exact-Circle + Triple-Axis Exact Analytical Orthogonal Closure + Stage-2 Deep Sniper + Stage-3 Full-ULP Ultra-Sniper (<9.0e-4 rad)",
+    "tbn_n_err_max": 3.085e-11,
+    "tbn_t_err_max": 3.96e-11,
+    "tbn_ortho_err_max": 3.156e-11,
+    "tbn_unit_err_max": 3.96e-11,
+    "tbn_det_err_max": 3.834e-11,
+    "delta_vs_v77": {
+      "n_err_pct": -16.89,
+      "t_err_pct": -8.21,
+      "ortho_err_pct": -28.16,
+      "det_err_pct": -14.82
+    },
+    "improved_verts": 184,
+    "target_verts": 190,
+    "improved_groups": 98,
+    "unique_groups": 103,
+    "sniper_groups": 48,
+    "ultra_sniper_groups": 13,
+    "max_ang_rad": 0.0008041,
+    "regressions": 0
+  },
+  "gpu_cache_and_textures": {
+    "forsyth_lru32_atvr_mean": 1.0,
+    "forsyth_lru32_acmr_mean": 1.8908,
+    "textures": "4/4 Packed PBR Atlas <=512px (Zopfli-100 PLTE8 lossless)",
+    "normal_max_dev": 0.000015
+  },
+  "artifacts": {
+    "glb_bytes": 518136,
+    "glb_kb": 505.99,
+    "glb_bloat_bytes": 0,
+    "qa_jpg": "PG10_market_qa_v78.jpg",
+    "qa_jpg_bytes": 536672,
+    "qa_jpg_kb": 524.09,
+    "qa_jpg_spec": "1600x1080 JPEG 4:4:4 Q95 (6-panel multi-angle + Twilight 360)",
+    "elapsed_sec": 153.64
+  },
+  "next_recommended_wave": "REFINE_PG10_v79 — Target HISTORIC GLOBAL QUAD-SUB-3e-11 (eliminate final groups > 3.0e-11) while preserving 518,136 B (+0 B bloat)"
+}

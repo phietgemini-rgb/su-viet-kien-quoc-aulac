@@ -1,0 +1,85 @@
+{
+  "task_id": "REFINE_PG07_v21",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "version": "21.0",
+  "worker_id": "pg07_d21e",
+  "schedule_slot": "AULAC_PG07",
+  "completed_at": "2026-12-18T10:09:20Z",
+  "status": "PASSED",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "previous_baseline": {
+    "task_id": "REFINE_PG07_v20",
+    "glb_file": "bld_rice_farm_l1_l3_v20.glb",
+    "glb_file_id": "1bPR5myN4LXCRjKG3Aiv35a_P_lqkvj2m",
+    "report_file_id": "17JHJ__zD_VKqh8-h6etpoEfF2AzXnKXU",
+    "size_bytes": 1556972
+  },
+  "outputs": {
+    "glb_file": "bld_rice_farm_l1_l3_v21.glb",
+    "glb_file_id": "1Xq9WUaPUZiHolKbFw39wUeFzg2KRYvjy",
+    "glb_url": "https://drive.google.com/file/d/1Xq9WUaPUZiHolKbFw39wUeFzg2KRYvjy/view?usp=drivesdk",
+    "glb_size_bytes": 1566704,
+    "glb_sha256": "6547727aa8b004744f776111f7629ea40be65349d1eac327f46f1aab1ee6f353",
+    "qa_contact_sheet": "PG07_farm_v21_qa.jpg",
+    "qa_file_id": "1f2kc3AnDV8oRsVZJ30iHmE236GQQehKo",
+    "qa_url": "https://drive.google.com/file/d/1f2kc3AnDV8oRsVZJ30iHmE236GQQehKo/view?usp=drivesdk",
+    "qa_size_bytes": 407184,
+    "qa_sha256": "929ffcf3d2a0a0461fb2dc9cda87331010b9b8e7f20c36fa843baafa961e172b",
+    "lock_file_id": "1i0B2lzuSYuOw2HBKNSrkMgs-NR7J4j2F"
+  },
+  "v21_upgrades": [
+    "Chroma 4:4:4 (subsampling=0) ORM texture encoding across all 4 ORM maps (Q82) eliminating 2x2 YCbCr chroma cross-bleeding between Occlusion (R), Roughness (G), and Metallic (B)",
+    "Physically-based dielectric sRGB Albedo reflectance calibration into [38..235] luminance range reducing out-of-range pixels from 2,493 down to 10 (-99.6%) while keeping metallic Đông Sơn bronze unclipped",
+    "Full 3,500-triangle geometric & outward-winding audit: 0 degenerate triangles (min_tri_area = 0.000173 m^2), 0 flipped winding triangles across all 12 primitives",
+    "Preserved Forsyth GPU vertex cache optimum ATVR 1.0000 / ACMR 1.9743, explicit Lengyel VEC4 TANGENT on 12/12 primitives (max_tangent_ortho_err = 1e-7, max_vert_normal_dev = 0.0), and 4/4 Lossless Adaptive 5-Filter PNG Normal Maps (normal_max_dev = 0.00609) within 1.50 MB (1,566,704 B / 1.494 MB)"
+  ],
+  "metrics": {
+    "total_tris": 3500,
+    "total_verts": 6910,
+    "indexed_uint16_primitives": 12,
+    "explicit_vec4_tangents_primitives": 12,
+    "max_vert_normal_dev": 0.0,
+    "max_tangent_ortho_err": 1e-07,
+    "acmr_fifo32": 1.9743,
+    "atvr_fifo32": 1.0,
+    "degenerate_tris": 0,
+    "flipped_winding_tris": 0,
+    "min_tri_area_m2": 0.000173,
+    "albedo_out_of_range_before": 2493,
+    "albedo_out_of_range_after": 10,
+    "orm_chroma_subsampling": "4:4:4",
+    "albedo_jpeg_q": 86,
+    "orm_jpeg_q": 82,
+    "emissive_jpeg_q": 94,
+    "materials": 4,
+    "embedded_textures": 13,
+    "texture_resolution": "512x512",
+    "normal_maps_lossless_png": 4,
+    "normal_max_dev": 0.00609,
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "hierarchy": "bld_rice_farm_l1_l3_Root -> [Level_1, Level_2, Level_3]",
+    "levels": {
+      "Level_1": {
+        "tris": 644,
+        "verts": 1270,
+        "draw_calls": 4,
+        "bounds_m": [5.6, 3.176, 5.52]
+      },
+      "Level_2": {
+        "tris": 948,
+        "verts": 1866,
+        "draw_calls": 4,
+        "bounds_m": [5.6, 4.72, 5.75]
+      },
+      "Level_3": {
+        "tris": 1908,
+        "verts": 3774,
+        "draw_calls": 4,
+        "bounds_m": [5.66, 6.26, 5.9]
+      }
+    }
+  },
+  "visual_qa_verified": true
+}

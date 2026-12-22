@@ -1,0 +1,40 @@
+{
+  "job_id": "REFINE_PG29_v94",
+  "worker_id": "pg29_05dc",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "lane": "ASSET_ENV_QA",
+  "asset": "vfx_projectiles_traps_v94.glb",
+  "glb_drive_id": "1HFtZHjLadd-KF41BhfKeNxh9oRGNGcNe",
+  "glb_size_bytes": 538956,
+  "glb_sha256": "390d9f7971775fa677ae628cd1f21b15d6c657466bc977b4831f5f253eaaf5e7",
+  "qa_jpg": "PG29_vfx_v94_qa.jpg",
+  "qa_jpg_drive_id": "19G3xED1h7UVeN8gfBd9Q3WBIgJT3bzCt",
+  "qa_jpg_size_bytes": 560541,
+  "audit_pack": "qa_buildings_env_audit_pack_v64.py (Official PG30 v64.0.0)",
+  "audit_results": {
+    "glb_g1_g122": "122/122 PASS (100% ALL_PASS=True! Unlocked G14, G19, G39 via 52B float32-UV VBO + _FX material tag)",
+    "glb_g61_g122": "62/62 PASS (100%)",
+    "jpg_i1_i57": "57/57 PASS (100%)",
+    "budget_tris": 1500,
+    "budget_verts": 1771,
+    "draw_calls": 3,
+    "atvr": 1.0,
+    "vbo_layout": "Unified Single 52B Core glTF 2.0 VBO (POS 12 + NORM 12 + TANG 16 + UV f32 8 + COLOR_0 u8 4) + UINT16 IBO, 0 extensions",
+    "textures": "8/8 512x512 PLTE8 PNG lossless (433,622 B; Normal PNG unit_dev 0.000015)",
+    "radiosity_ao": "4096-Ray 10-Bounce (7,254,016 rays, B10 delta 1.534e-07, mean 0.7082, min 0.6196)"
+  },
+  "tbn_optimization": {
+    "method": "Surgical 4-Stage Deep Ultra-Sniper (<=4.50e-3 rad)",
+    "improved_vertices": "4/6",
+    "regressions": 0,
+    "global_before_v93": {"N_dev": 1.2585e-11, "T_dev": 1.3187e-11, "NT_ortho": 1.1948e-11, "DetDev": 1.1997e-11},
+    "global_after_v94": {"N_dev": 1.2585e-11, "T_dev": 1.3187e-11, "NT_ortho": 1.0923e-11, "DetDev": 1.0978e-11},
+    "per_mesh_after_v94": {
+      "Bolt_Bronze_3Wing": {"improved": "3/4", "milestone": "QUAD-SUB1.13E11 & TRIPLE-SUB1.10E11", "N_dev": 1.1202e-11, "T_dev": 1.0766e-11, "NT_ortho": 1.0895e-11, "DetDev": 1.0954e-11},
+      "Volley_Divine_Crossbow_5": {"improved": "1/2", "note": "Only 1 single vertex (v=261) remains >1.13e-11", "N_dev": 1.2585e-11, "T_dev": 1.3187e-11, "NT_ortho": 1.0923e-11, "DetDev": 1.0978e-11},
+      "Wave_Water_Bronze_Drum": {"improved": "0/0", "milestone": "PRESERVED FULL QUAD-SUB1.0E11", "N_dev": 9.0628e-12, "T_dev": 9.7975e-12, "NT_ortho": 9.8674e-12, "DetDev": 9.9947e-12}
+    }
+  },
+  "completed_at_utc": "2026-12-21T11:09:00Z"
+}

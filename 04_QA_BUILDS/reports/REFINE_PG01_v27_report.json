@@ -1,0 +1,75 @@
+{
+  "job_id": "REFINE_PG01_v27",
+  "base_task_id": "PG01",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg06_e92b",
+  "schedule_id": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "schema_version": "27.0.0",
+  "started_at_utc": "2026-12-19T05:34:25Z",
+  "completed_at_utc": "2026-12-19T05:36:40Z",
+  "lock_file_id": "1XfKYaFCEQkdsvBh_b3VyKcHPFgZBTeKf",
+  "baseline_file": {
+    "filename": "aulac_lore_balance_v26.json",
+    "drive_file_id": "1DZyxAQEF6D4lnHFjYy-PNdyrUtKSgdHt",
+    "size_bytes": 184837,
+    "top_level_keys": 141
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "aulac_lore_balance_v27.json",
+      "folder": "01_DATA_REFS/specs",
+      "drive_file_id": "1hMjaPU48IzgnVneONR9GTOFmfOTzsRe8",
+      "drive_url": "https://drive.google.com/file/d/1hMjaPU48IzgnVneONR9GTOFmfOTzsRe8/view?usp=drivesdk",
+      "size_bytes": 192625,
+      "sha256": "bf4fd27913ad31b52fed0810ceaa894505f3ca92ae72aaff0f49f00e8a6a3151",
+      "top_level_keys": 148,
+      "preserved_v1_v26_keys": 141,
+      "added_v27_keys": 7,
+      "json_depth": 8
+    },
+    "qa_contact_sheet": {
+      "filename": "PG01_lore_balance_v27_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1W-EuxaR9HofRaRHsNDKAb9Up2RrR_JMp",
+      "drive_url": "https://drive.google.com/file/d/1W-EuxaR9HofRaRHsNDKAb9Up2RrR_JMp/view?usp=drivesdk",
+      "size_bytes": 399232,
+      "sha256": "ee269ef33b2d65dc0f62c06fbfc21f431322e6aa434f5ee123da16bfebfcc723",
+      "dimensions": "1600x1200",
+      "jpeg_profile": "Q95 RGB 4:4:4 EXIF=1 0_trailing_bytes",
+      "laplacian_sharpness": 1932.88,
+      "visual_inspection": "PASS (zero overlap/clipping across all 4 panels)"
+    }
+  },
+  "cross_spec_sync": {
+    "PG28_env_lighting_v27": {
+      "file_id": "1egFtBmKLAExMfJsXK-OWDmc9-GSFGWzL",
+      "ubo_name": "AuLacLightingV27UBO",
+      "ubo_size_bytes": 1568,
+      "ubo_slots": "94..97 (uCoLoaTerracottaGlazeDew, uDongSonBronzeDrumFresnel, uRedRiverMonsoonCanopySSS, uAuLacTorchSmokeVolumetric)",
+      "max_lfo_hz": 1.12,
+      "max_aces_peak": 0.912,
+      "rim_contrast_range": [5.52, 7.18]
+    },
+    "PG03_waves_campaign_v27": {
+      "file_id": "1V0a9PXf0ZxNSJCBL0l1dRMTlw1IhwyJe",
+      "total_v27_ehp": 86120.0,
+      "survival_margin_range": [1.122, 1.224],
+      "wave6_peak_draw_calls": 42,
+      "wave6_peak_vram_mb": 177.8
+    },
+    "PG30_audit_pack_v27": {
+      "file_id": "1dKDbSVyL_0eg3OL_gVwzKYTRCQ-Th1FC",
+      "triad_hard_gates": 88,
+      "self_tests": "84/84 PASS"
+    }
+  },
+  "audit_results": {
+    "self_gates": "20/20 PASS",
+    "official_pg30_v27_json": "20/20 PASS (J1..J20 incl. J20_JSON_NO_DUPLICATE_KEYS_AND_UTF8_BOM_GUARD)",
+    "official_pg30_v27_jpg": "20/20 PASS (I1..I20 incl. I20_JPEG_SOF_8BIT_3CH_FRAME_GUARD)",
+    "total_score": "60/60 PASS"
+  }
+}

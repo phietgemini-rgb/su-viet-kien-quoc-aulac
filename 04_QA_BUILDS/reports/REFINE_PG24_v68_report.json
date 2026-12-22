@@ -1,0 +1,168 @@
+{
+  "schema_version": "68.0.0",
+  "task_id": "REFINE_PG24_v68",
+  "wave": "WAVE_v68_PRIORITY_POOL_3D_ENVIRONMENT",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG05",
+  "worker_id": "pg05_3a9f",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-22T14:30:00Z",
+  "asset": {
+    "name": "env_wooden_boats_civil_v68.glb",
+    "baseline_name": "env_wooden_boats_civil_v67.glb",
+    "file_size_bytes": 556792,
+    "baseline_size_bytes": 556792,
+    "bloat_bytes": 0,
+    "sha256": "342eed4138391f224f03327b6e8b1ad9a4f76812e5138906a3b2eb47cbed69a5",
+    "baseline_sha256": "a2d412bf85d36cf3bc74c6965eb265ad73755ef5dcbc12bb8b463a14ea92b4b2",
+    "tris": 2847,
+    "verts": 6153,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "ibo_format": "UINT16",
+    "textures": "4_PLTE8_PNG_LOSSLESS"
+  },
+  "tbn_optimization": {
+    "solver": "Cpp17_OpenMP_2Pass_SO3_TangentDisk_OrthogonalCircle_JointULP_Strict4x4Pareto",
+    "max_angle_observed_rad": 0.00522495,
+    "unique_groups_total": 1528,
+    "unique_groups_optimized": 168,
+    "verts_optimized": 473,
+    "regressions": 0,
+    "elapsed_seconds": 3.68,
+    "global_before": {
+      "n_err": 5.2091664315412345e-11,
+      "t_err": 4.958788935027769e-11,
+      "ortho_err": 5.011602244309188e-11,
+      "det_err": 4.6418868748787645e-11
+    },
+    "global_after": {
+      "n_err": 3.9265035667312986e-11,
+      "t_err": 4.604183700962494e-11,
+      "ortho_err": 4.3386148189730744e-11,
+      "det_err": 4.566524935967209e-11
+    },
+    "global_delta_pct": {
+      "n_err_pct": -24.62,
+      "t_err_pct": -7.15,
+      "ortho_err_pct": -13.43,
+      "det_err_pct": -1.62
+    },
+    "per_mesh": [
+      {
+        "mesh": "Fishing_Boat_Nan",
+        "verts": 1623,
+        "tris": 749,
+        "unique_groups": 536,
+        "optimized_groups": 58,
+        "optimized_verts": 134,
+        "before": {
+          "n_err": 3.9265035667312986e-11,
+          "t_err": 4.662970010116396e-11,
+          "ortho_err": 4.784132443501343e-11,
+          "det_err": 4.117350904664363e-11
+        },
+        "after": {
+          "n_err": 3.9265035667312986e-11,
+          "t_err": 4.511357953873585e-11,
+          "ortho_err": 4.3386148189730744e-11,
+          "det_err": 4.117350904664363e-11
+        },
+        "delta_pct": {
+          "n_err": 0.0,
+          "t_err": -3.25,
+          "ortho_err": -9.31,
+          "det_err": 0.0
+        }
+      },
+      {
+        "mesh": "Supply_Raft_Bamboo",
+        "verts": 2460,
+        "tris": 1154,
+        "unique_groups": 398,
+        "optimized_groups": 43,
+        "optimized_verts": 187,
+        "before": {
+          "n_err": 5.2091664315412345e-11,
+          "t_err": 4.867395375640626e-11,
+          "ortho_err": 5.011602244309188e-11,
+          "det_err": 4.442157752748699e-11
+        },
+        "after": {
+          "n_err": 3.7838177036064735e-11,
+          "t_err": 3.726419173233353e-11,
+          "ortho_err": 3.989097940859665e-11,
+          "det_err": 4.442157752748699e-11
+        },
+        "delta_pct": {
+          "n_err": -27.36,
+          "t_err": -23.44,
+          "ortho_err": -20.4,
+          "det_err": 0.0
+        }
+      },
+      {
+        "mesh": "Cargo_Boat_Canopy",
+        "verts": 2070,
+        "tris": 944,
+        "unique_groups": 594,
+        "optimized_groups": 67,
+        "optimized_verts": 152,
+        "before": {
+          "n_err": 4.745537296457769e-11,
+          "t_err": 4.958788935027769e-11,
+          "ortho_err": 4.530331665364429e-11,
+          "det_err": 4.6418868748787645e-11
+        },
+        "after": {
+          "n_err": 3.774436319048391e-11,
+          "t_err": 4.604183700962494e-11,
+          "ortho_err": 3.895261890818347e-11,
+          "det_err": 4.566524935967209e-11
+        },
+        "delta_pct": {
+          "n_err": -20.46,
+          "t_err": -7.15,
+          "ortho_err": -14.02,
+          "det_err": -1.62
+        }
+      }
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV68UBO",
+    "source_spec": "env_sky_lighting_presets.json",
+    "spec_version": "68.0.0",
+    "spec_sha256": "5d11d994d386ae6844f2cde3805b06533ebcb5905f2f671599a8753b877768ca",
+    "std140_aligned_size": 4192,
+    "vec4_count": 262,
+    "uniform_count": 264,
+    "slots": "S258-S261",
+    "rts_rim_range": [
+      8.1,
+      9.58
+    ],
+    "aces_peak": 0.902,
+    "lfo_max_hz": 0.41,
+    "lfo_margin_pct": 67.97
+  },
+  "qa_contact_sheet": {
+    "filename": "PG24_env_wooden_boats_civil_v68_qa.jpg",
+    "file_size_bytes": 380064,
+    "sha256": "e86eda961ad55c9f5448275895a5a4d1863f9205e482cfc9b3a34f9a333a96e1",
+    "resolution": "1600x1200",
+    "format": "JPEG_Q95_RGB_444_Baseline_SOF0_EXIF1"
+  },
+  "audit_pack": {
+    "script": "qa_buildings_env_audit_pack_v86.py",
+    "version": "86.0.0",
+    "milestone": "320_SELF_TESTS_MILESTONE_324_TRIAD",
+    "glb_gates": "166/166",
+    "json_gates": "79/79",
+    "jpg_gates": "79/79",
+    "triad_total": "324/324",
+    "self_tests": "320/320"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "task_id": "REFINE_PG15_v21",
+  "base_task_id": "PG15",
+  "version": "21.0",
+  "worker_id": "pg15_b50e",
+  "status": "COMPLETED",
+  "completed_at": "2026-12-18T08:43:25Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "asset": {
+    "filename": "bld_watchtower_bell_v21.glb",
+    "drive_id": "1OHulrbNV6s9HP1-b3ablGGJoeX8S7za_",
+    "view_url": "https://drive.google.com/file/d/1OHulrbNV6s9HP1-b3ablGGJoeX8S7za_/view?usp=drivesdk",
+    "file_size_bytes": 761056,
+    "file_size_mb": 0.726,
+    "max_mb_budget": 1.5,
+    "format": "glTF 2.0 binary (.glb)"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG15_watchtower_qa_v21.jpg",
+    "drive_id": "1V9NL84ogU2GxyVSv1l3bxNsL90WRklHT",
+    "view_url": "https://drive.google.com/file/d/1V9NL84ogU2GxyVSv1l3bxNsL90WRklHT/view?usp=drivesdk",
+    "file_size_bytes": 256967,
+    "resolution": "1440x960",
+    "format": "JPEG Q92",
+    "visual_qa_passed": true
+  },
+  "geometry_metrics": {
+    "triangles": 3498,
+    "triangle_budget": 3500,
+    "vertices": 7318,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "draw_call_breakdown": {
+      "Foundation_RammedEarth": 322,
+      "Timber_Tower_Structure": 1264,
+      "Curved_Terracotta_Roof": 348,
+      "DongSon_Drum_And_Beacon": 1564
+    },
+    "bbox_min": [-4.83, 0.0, -3.3888],
+    "bbox_max": [4.83, 11.12, 3.67],
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "max_normal_deviation": 1.1920928955078125e-07
+  },
+  "textures": {
+    "packed_maps": 4,
+    "resolution": "512x512 PNG",
+    "atlas_layout": "4x2 full-frame (TILE 128x256, 0% empty)",
+    "channels": ["Albedo (sRGB)", "Normal (TS)", "ORM (AO/R/M)", "Emissive"]
+  },
+  "upgrades_v21": [
+    "Lược bỏ nắp ẩn và nắp đỉnh siêu nhỏ không nhìn thấy (-51 tris: 4 nắp đỉnh trụ lan can, 3 nắp mũi giáo, 2 nắp trên đèn lồng cổng) giúp giảm 37 đỉnh và nhẹ hơn v20 (-1,180 byte).",
+    "Bổ sung vòng cổ treo trục chuông bằng đồng mạ vàng (segs=8 mở hai đầu, +16 tris).",
+    "Bổ sung 4 họa tiết ke góc hình thoi bằng đồng dưới viền sàn gác canh (+8 tris, double-sided).",
+    "Bổ sung 2 dải lụa đỏ-vàng nghi lễ rủ hai bên mái hiên cổng chính +Z (+4 tris, double-sided).",
+    "Bổ sung cặp ốp gờ đồng bảo vệ giữa viền sàn tầng trên hai mặt +Z/-Z (+24 tris)."
+  ],
+  "lock_file_id": "13Al0i089OpqbU2kWSCAPv8V1KH_ffMHU"
+}

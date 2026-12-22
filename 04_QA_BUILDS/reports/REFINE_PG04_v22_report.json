@@ -1,0 +1,109 @@
+{
+  "task_id": "REFINE_PG04_v22",
+  "base_task_id": "PG04",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg06_a83f",
+  "schedule": "AULAC_PG06",
+  "version": "22.0.0",
+  "schema_version": "22.0.0",
+  "wave": "v22",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "completed_at_utc": "2026-12-18T21:01:00Z",
+  "asset_style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "summary": "Upgraded PG04 Procedural Web Audio & Lac Viet Pentatonic DSP Specification from v21.0.0 to v22.0.0 with 1-to-1 PG28 v22 AuLacLightingV22UBO (1,248 B / 78 vec4 / 80 uniforms) acoustic coupling across slots 74..77, strict 1.14 Hz photosensitive LFO safety cap, 48 kHz real-time DSP benchmark (-16.46 LUFS, -4.59 dBTP, 11.18 dB crest, 2.38% CPU, 0 GC alloc/quantum), and full 54/54 PASS certification against Official PG30 Audit Pack v22.0.0.",
+  "baseline_reference": {
+    "previous_spec_filename": "audio_sfx_spec_v21.json",
+    "previous_spec_drive_id": "17_xKpirxwwbYZZVlf16wY0ZUmMDl6PjE",
+    "previous_spec_url": "https://drive.google.com/file/d/17_xKpirxwwbYZZVlf16wY0ZUmMDl6PjE/view?usp=drivesdk",
+    "previous_spec_bytes": 159667,
+    "previous_spec_sha256": "98713c3d1720eeaae89b77598f7469bbdd8333bc2919686eb84796f43d6c6ae8",
+    "previous_report_drive_id": "1zbRLM0dyVU0WU51lgf0V8OKTJMd61Fo0",
+    "previous_report_url": "https://drive.google.com/file/d/1zbRLM0dyVU0WU51lgf0V8OKTJMd61Fo0/view?usp=drivesdk"
+  },
+  "cross_spec_references": {
+    "pg28_lighting_v22": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_id": "1nu9tNUpSZ9N0LrUADBpMR-E7cMqEKtFt",
+      "url": "https://drive.google.com/file/d/1nu9tNUpSZ9N0LrUADBpMR-E7cMqEKtFt/view?usp=drivesdk",
+      "ubo_name": "AuLacLightingV22UBO",
+      "ubo_bytes": 1248,
+      "ubo_vec4_slots": 78,
+      "ubo_uniforms": 80,
+      "new_slots": [
+        "slot_74_uBronzeDrumCarvingReliefSpec",
+        "slot_75_uBambooPalisadeWindSheen",
+        "slot_76_uHoangGiangRiverSiltCaustics",
+        "slot_77_uCoLoaRampartOcclusionTint"
+      ],
+      "lfo_cap_hz": 1.28,
+      "max_audio_coupled_lfo_hz": 1.14
+    },
+    "pg30_audit_pack_v22": {
+      "filename": "qa_buildings_env_audit_pack_v22.py",
+      "drive_id": "18AeSgb0l3jI9qqyOv0QFxYPlp2Lr1Fs1",
+      "url": "https://drive.google.com/file/d/18AeSgb0l3jI9qqyOv0QFxYPlp2Lr1Fs1/view?usp=drivesdk",
+      "sha256": "49086e96166048b984f10ddec02144ca97552a108f5b8c09c3c9714f47c6b30b",
+      "triad_hard_gates_total": 68
+    }
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "audio_sfx_spec_v22.json",
+      "drive_id": "1dYD9BHGyBdWMo5fwoWy4yDImMg5F_CWy",
+      "url": "https://drive.google.com/file/d/1dYD9BHGyBdWMo5fwoWy4yDImMg5F_CWy/view?usp=drivesdk",
+      "bytes": 167127,
+      "delta_bytes_vs_v21": 7460,
+      "sha256": "4853bca4966e07099df2e07b79232b2f26a8771fffc0c834e26baa2ba45d3272",
+      "top_level_keys": 83,
+      "preserved_v1_to_v21_keys": 79,
+      "new_v22_modules": 4
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG04_audio_v22_qa.jpg",
+      "drive_id": "1YV9-gM8AIB3Uy65V_5MY4sDMJivN5RFY",
+      "url": "https://drive.google.com/file/d/1YV9-gM8AIB3Uy65V_5MY4sDMJivN5RFY/view?usp=drivesdk",
+      "bytes": 531689,
+      "sha256": "7b263e27865435e8b319c14c88c90aa348984d414ad2c3a36ff6e914bd67ae6c",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG04_v22.lock.json",
+      "drive_id": "1ggQ7SJApByPFhhKM8-IRP6r7f0U1mkB0",
+      "url": "https://drive.google.com/file/d/1ggQ7SJApByPFhhKM8-IRP6r7f0U1mkB0/view?usp=drivesdk"
+    }
+  },
+  "dsp_benchmark_48khz": {
+    "sample_rate_hz": 48000,
+    "measured_master_lufs": -16.46,
+    "measured_true_peak_dbtp": -4.59,
+    "measured_crest_factor_db": 11.18,
+    "dsp_cpu_budget_pct": 2.38,
+    "max_concurrent_voices": 24,
+    "gc_alloc_bytes_per_quantum": 0,
+    "zero_external_mp3_dependencies": true,
+    "photosensitive_lfo_max_hz": 1.14,
+    "pentatonic_scales_count": 21,
+    "dynamic_music_states_count": 20,
+    "sfx_presets_count": 74,
+    "pbr_material_profiles_count": 38,
+    "vo26_hooks_count": 72
+  },
+  "audit_results": {
+    "total_checks_passed": 54,
+    "total_checks": 54,
+    "internal_audio_gates": "24/24 PASS",
+    "pg30_v22_json_hard_gates": {
+      "passed": 15,
+      "total": 15,
+      "all_pass": true
+    },
+    "pg30_v22_jpg_hard_gates": {
+      "passed": 15,
+      "total": 15,
+      "all_pass": true
+    }
+  }
+}

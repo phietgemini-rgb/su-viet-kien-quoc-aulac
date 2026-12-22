@@ -1,0 +1,117 @@
+{
+  "version": "56.0.0",
+  "schema_version": "64.0.0",
+  "job_id": "REFINE_PG14_v56",
+  "task_id": "PG14",
+  "wave": "v56",
+  "pool": "MAINLINE_BUILDINGS",
+  "worker_id": "pg12_4d7b",
+  "schedule": "AULAC_PG12",
+  "started_at_utc": "2026-12-21T11:22:30Z",
+  "completed_at_utc": "2026-12-21T11:24:12Z",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "asset": {
+    "filename": "bld_crossbow_tower_l1_l3_v56.glb",
+    "baseline_filename": "bld_crossbow_tower_l1_l3_v55.glb",
+    "category": "buildings",
+    "title_vi": "Tháp Nỏ Thần Liên Châu Cổ Loa L1–L3 + Turret",
+    "file_size_bytes": 537836,
+    "byte_delta_vs_v55": 0,
+    "sha256": "4b7ded34bb8f4d6db5886895e5fe67270f016c6fb889b0c938dfa26762421d14",
+    "meshes": 4,
+    "triangles": 3376,
+    "vertices": 6932,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "turret_pivot_m": [
+      0.0,
+      5.74,
+      0.0
+    ],
+    "textures": "4/4 PLTE8 PNG lossless embedded"
+  },
+  "tbn_optimization": {
+    "method": "3-Stage Symmetric Dual-Direction (N->T & T->N) Sign-Balanced Dense Spherical-Shell + Exact Analytical Orthogonal Closure + ±2 ULP Det-Cancellation Ultra-Sniper Strict Pareto",
+    "baseline_v55": {
+      "max_n_err": 9.396277644846407e-09,
+      "max_t_err": 8.165562226380985e-09,
+      "max_dot": 3.502300671698322e-10,
+      "max_det_err": 4.071296411112257e-09
+    },
+    "upgraded_v56": {
+      "max_n_err": 3.291020789220056e-10,
+      "max_t_err": 3.354720945480949e-10,
+      "max_dot": 2.0745755113793507e-10,
+      "max_det_err": 3.4762259737419754e-10
+    },
+    "delta_pct": {
+      "max_n_err": -96.5,
+      "max_t_err": -95.89,
+      "max_dot": -40.77,
+      "max_det_err": -91.46
+    },
+    "stage1_improved_groups": 1108,
+    "stage2_improved_groups": 87,
+    "stage3_improved_groups": 40,
+    "unique_groups_improved": 1125,
+    "improved_vertices": 3103,
+    "max_angular_deviation_rad": 0.0004989652024053354,
+    "regression_count": 0
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV56UBO",
+    "ubo_bytes": 3424,
+    "vec4_slots": 214,
+    "total_uniforms": 216,
+    "active_slots": "210-213",
+    "primary_slot": {
+      "slot": 212,
+      "uniform": "uDongSonBronzeArrowSunFlare",
+      "lfo_hz": 0.52,
+      "aces_peak_luma": 0.886,
+      "rts_rim_contrast": 8.42
+    },
+    "secondary_slots": [
+      {
+        "slot": 213,
+        "uniform": "uCoLoaCitadelBeaconNightEmber",
+        "lfo_hz": 0.6,
+        "aces_peak_luma": 0.89,
+        "rts_rim_contrast": 8.86
+      },
+      {
+        "slot": 210,
+        "uniform": "uCoLoaEarthenRampartDawnDew",
+        "lfo_hz": 0.28,
+        "aces_peak_luma": 0.879,
+        "rts_rim_contrast": 7.2
+      },
+      {
+        "slot": 211,
+        "uniform": "uHoangGiangBambooPierMistReflection",
+        "lfo_hz": 0.42,
+        "aces_peak_luma": 0.883,
+        "rts_rim_contrast": 7.98
+      }
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG14_crossbow_tower_l1_l3_v56_qa.jpg",
+    "file_size_bytes": 541460,
+    "resolution": "1600x1200",
+    "subsampling": "4:4:4",
+    "jpeg_quality": 95,
+    "exif_orientation": 1,
+    "sha256": "65bd9dc74e8f17dae93450baba45b37321daff0028d9cfd3168a1f7ea8ef346f"
+  },
+  "audit_certification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v64.py",
+    "audit_pack_version": "64.0.0",
+    "milestone": "236/236 Triad Hard Gates (122 GLB + 57 JSON + 57 JPG)",
+    "self_tests": "232/232 PASS",
+    "status": "CERTIFIED_236_OF_236_PASS"
+  },
+  "runtime_sec": 27.06
+}

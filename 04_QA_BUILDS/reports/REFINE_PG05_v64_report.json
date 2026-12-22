@@ -1,0 +1,96 @@
+{
+  "schema_version": "79.0.0",
+  "version": "64.0.0",
+  "job_id": "REFINE_PG05_v64",
+  "task_id": "PG05",
+  "asset_name": "Dai Dien An Duong Vuong Co Loa L1-L3 + Emissive FX",
+  "milestone": "WAVE_v64_MAINLINE_3D_BUILDINGS_PG30_V79_296_OF_296",
+  "worker_id": "pg20_9e3b",
+  "schedule": "AULAC PG20",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at": "2026-12-22T07:12:30Z",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v79.py",
+    "version": "79.0.0",
+    "milestone": "PRE_300_TRIAD_WAVE_V64_GUARD",
+    "triad_score": "296/296 PASS (152/152 GLB + 72/72 JSON + 72/72 JPG)",
+    "self_tests": "292/292 PASS"
+  },
+  "lighting_ubo_sync": {
+    "source_file": "env_sky_lighting_presets.json",
+    "source_version": "64.0.0",
+    "struct_name": "AuLacLightingV64UBO",
+    "std140_bytes": 3936,
+    "vec4_count": 246,
+    "uniform_count": 248,
+    "slots": [
+      "S242",
+      "S243",
+      "S244",
+      "S245"
+    ],
+    "lfo_max_hz": 0.45,
+    "aces_peak": 0.898,
+    "rts_rim_range": "7.78x-9.34x"
+  },
+  "deliverables": {
+    "glb_asset": {
+      "filename": "bld_palace_l1_l3_v64.glb",
+      "drive_id": "1LlOOSrpKkBhXG0LQDIHhPZdSaDbf6O-N",
+      "drive_url": "https://drive.google.com/file/d/1LlOOSrpKkBhXG0LQDIHhPZdSaDbf6O-N/view?usp=drivesdk",
+      "bytes": 380960,
+      "delta_bytes_vs_v63": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "0d7db9019ae84385760275344e6e69cf656e6549f1b7fe907598179df4370868",
+      "triangles": 3500,
+      "vertices": 6411,
+      "meshes": 4,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "layout": "Unified 52B VBO + UINT16 IBO + 4x PLTE8 PNG Lossless",
+      "pg30_v79_glb_gates": "152/152 PASS"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_l1_l3_v64_qa.jpg",
+      "drive_id": "1RqRdqWcp7UJtfIiDiXA-g9-ZNZoYznF5",
+      "drive_url": "https://drive.google.com/file/d/1RqRdqWcp7UJtfIiDiXA-g9-ZNZoYznF5/view?usp=drivesdk",
+      "bytes": 556192,
+      "resolution": "1600x1200",
+      "encoding": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "visual_inspection": "PASS (4-panel Z-buffer shaded, 0 overlap, 0 clipping)",
+      "sha256": "ed3137bf96280a73d23a6b3b3b1cffe3cb991f55aa1439532af345ffdfa6f59b",
+      "pg30_v79_jpg_gates": "72/72 PASS"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG05_v64.lock.json",
+      "drive_id": "12FJK4ryNJonYQMlQAFgxo26BNnp6iPJq",
+      "drive_url": "https://drive.google.com/file/d/12FJK4ryNJonYQMlQAFgxo26BNnp6iPJq/view?usp=drivesdk"
+    }
+  },
+  "tbn_pareto_optimization": {
+    "method": "3-Pass Progressive Cap-Tightening C++ OpenMP SO(3) Tangent-Disk (65..95) + 2,401..6,001-pt Orthogonal Circle + 3x3x3 +-1 ULP Strict Pareto Global-Zero-Regression",
+    "groups_optimized": "442/2208",
+    "vertices_optimized": "661/6411",
+    "max_angular_deviation_rad": 0.0032865439497008274,
+    "regressions": 0,
+    "baseline_v63": {
+      "N": 1.8128376577664085e-10,
+      "T": 1.652938896867795e-10,
+      "NT": 2.0671897527080318e-10,
+      "det": 8.987388611103597e-11
+    },
+    "final_v64": {
+      "N": 1.4833634320865485e-10,
+      "T": 1.4678436244253135e-10,
+      "NT": 1.5162315847305763e-10,
+      "det": 7.739631158187876e-11
+    },
+    "pct_delta": {
+      "N": -18.17,
+      "T": -11.2,
+      "NT": -26.65,
+      "det": -13.88
+    }
+  }
+}

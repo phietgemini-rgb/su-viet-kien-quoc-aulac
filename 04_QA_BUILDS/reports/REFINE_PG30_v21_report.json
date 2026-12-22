@@ -1,0 +1,118 @@
+{
+  "job_id": "REFINE_PG30_v21",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_abf8",
+  "owner": "phiet.gemini@gmail.com",
+  "version": "21.0.0",
+  "wave": "v21",
+  "status": "PASS",
+  "score": 100.0,
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "started_at_utc": "2026-12-18T18:09:40Z",
+  "completed_at_utc": "2026-12-18T18:12:00Z",
+  "supersedes": {
+    "job_id": "REFINE_PG30_v20",
+    "version": "20.0.0",
+    "audit_pack_url": "https://drive.google.com/file/d/10CpTsjGia4y6IDssBV-SOT23h61QYw5c/view?usp=drivesdk",
+    "report_url": "https://drive.google.com/file/d/1nnPyy0y8VoY2zcQGAoLKNSIDwUmg4ijP/view?usp=drivesdk"
+  },
+  "deliverables": {
+    "audit_pack": {
+      "filename": "qa_buildings_env_audit_pack_v21.py",
+      "url": "https://drive.google.com/file/d/1p6wK5qJ89K_EkXSbe23O8KslXGzXWXCM/view?usp=drivesdk",
+      "size_bytes": 102965,
+      "line_count": 2152,
+      "sha256": "e3fa089072991acf164197b06e24cef79269021313fbe93be5378b43f6558f5a",
+      "resolver_range": "v80 -> v1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v21_qa.jpg",
+      "url": "https://drive.google.com/file/d/1Yukr0dKqlwKt3jVuYFj6Fyny_Nr1O5nm/view?usp=drivesdk",
+      "size_bytes": 741770,
+      "size_kb": 724.38,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4",
+      "sha256": "cdb3b49fa58896670bed1a0d598230d9fb3761853e095b967a2e2dfa17d33a91"
+    }
+  },
+  "v21_upgrade_summary": {
+    "triad_hard_gates_total": 64,
+    "triad_hard_gates_passed": 64,
+    "glb_gates": 36,
+    "json_gates": 14,
+    "jpg_gates": 14,
+    "self_tests_total": 60,
+    "self_tests_passed": 60,
+    "new_hard_gates_v21": [
+      {
+        "gate": "G35_GLTF_ASSET_HEADER_AND_SCENE_ROOT_GUARD",
+        "domain": "GLB",
+        "self_test": "T57_GLB_G35_INVALID_ASSET_VERSION",
+        "rule": "Strict glTF asset.version == 2.0, valid scenes/scene index bounds, and non-empty unique integer scene root node indices."
+      },
+      {
+        "gate": "G36_INDEX_RANGE_AND_PRIMITIVE_MODE_GUARD",
+        "domain": "GLB",
+        "self_test": "T58_GLB_G36_NON_TRIANGLE_PRIMITIVE_MODE",
+        "rule": "Primitive mode == 4 (TRIANGLES), index count divisible by 3, and all indices within [0, vertex_count - 1]."
+      },
+      {
+        "gate": "J14_NUMERIC_FINITENESS_AND_EMPTY_KEY_HYGIENE_GUARD",
+        "domain": "JSON",
+        "self_test": "T59_JSON_J14_EMPTY_KEY_HYGIENE",
+        "rule": "Rejects empty or whitespace-only object keys, non-finite numeric values, and root objects with fewer than 3 non-null fields."
+      },
+      {
+        "gate": "I14_CENTER_CANVAS_FOCUS_AND_DETAIL_DENSITY_GUARD",
+        "domain": "JPG",
+        "self_test": "T60_JPG_I14_BLANK_CENTER_CANVAS_RENDER",
+        "rule": "Center 20%..80% canvas region must maintain center_std >= 0.06 and center_edge_density >= 0.015."
+      }
+    ]
+  },
+  "live_triad_benchmark": {
+    "all_pass": true,
+    "glb": {
+      "filename": "bld_shrine_bronze_drum_v21.glb",
+      "source_url": "https://drive.google.com/file/d/1u83AHsJcu16GCwwpBStNd_S93iKxgpqL/view?usp=drivesdk",
+      "sha256": "7a224c2ff15c0ce030b4287abd4e7272943af3a6e061eecf8979c483c0ec0a46",
+      "gates_passed": 36,
+      "gates_total": 36,
+      "size_bytes": 807836,
+      "total_tris": 3500,
+      "draw_calls": 1,
+      "vertex_ao_meshes": 4,
+      "vertex_ao_mean": 0.7745,
+      "max_ortho_err": 3.38e-08,
+      "orm_roughness_mean": 0.5737,
+      "bin_bloat_bytes": 0,
+      "normal_neg_z_pct": 0.0
+    },
+    "json": {
+      "filename": "waves_campaign_aulac_v20.json",
+      "source_url": "https://drive.google.com/file/d/1W-fSn5WTHyKjaFkL2pbmylGOKqc1g1lD/view?usp=drivesdk",
+      "sha256": "438334efcc83fdb2706a683c15664ba1687432cab6ca5000dc02475fcd6b52a8",
+      "gates_passed": 14,
+      "gates_total": 14,
+      "size_bytes": 388231,
+      "top_level_keys": 96,
+      "depth": 8
+    },
+    "jpg": {
+      "filename": "PG30_audit_v21_qa.jpg",
+      "source_url": "https://drive.google.com/file/d/1Yukr0dKqlwKt3jVuYFj6Fyny_Nr1O5nm/view?usp=drivesdk",
+      "sha256": "cdb3b49fa58896670bed1a0d598230d9fb3761853e095b967a2e2dfa17d33a91",
+      "gates_passed": 14,
+      "gates_total": 14,
+      "size_bytes": 741770,
+      "laplacian_sharpness": 6885.29,
+      "edge_density": 0.2006,
+      "bytes_per_pixel": 3.0907,
+      "center_std": 0.209,
+      "center_edge_density": 0.1325,
+      "color_cast_ratio": 1.5609,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0
+    }
+  }
+}

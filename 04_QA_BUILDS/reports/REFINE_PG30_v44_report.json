@@ -1,0 +1,130 @@
+{
+  "task_id": "REFINE_PG30_v44",
+  "version": "44.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_8cb7",
+  "account": "phiet.gemini@gmail.com",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "status": "completed",
+  "completed_at_utc": "2026-12-20T11:20:49Z",
+  "audit_pack_milestone": {
+    "title": "Official PG30 Triad Hard-Gate Audit Pack v44.0.0",
+    "filename": "qa_buildings_env_audit_pack_v44.py",
+    "drive_url": "https://drive.google.com/file/d/1Kg1-5zWFXNgqdofcGyHpW34eycuQ3Qma/view?usp=drivesdk",
+    "size_bytes": 309019,
+    "line_count": 6514,
+    "sha256": "cc06730005f5f2310adc06b362838894a82618021bad4d7b6bde9d9c3b33a71d",
+    "resolver_range": "v220 -> v1",
+    "triad_hard_gates_total": 156,
+    "triad_hard_gates_passed": 156,
+    "triad_breakdown": {
+      "glb": 82,
+      "json": 37,
+      "jpg": 37
+    },
+    "self_tests_total": 152,
+    "self_tests_passed": 152,
+    "new_v44_hard_gates": [
+      "G81_GLB_MESH_PRIMITIVE_ATTRIBUTES_AND_MATERIAL_REF_VALID_GUARD",
+      "G82_GLB_NODE_CHILDREN_IN_BOUNDS_AND_NO_SELF_PARENT_GUARD",
+      "J37_JSON_NO_LEADING_TRAILING_BOM_OR_SURROGATE_ESCAPE_GUARD",
+      "I37_JPEG_NONZERO_HUFFMAN_TABLES_AND_VALID_SOF_SAMPLING_FACTORS_GUARD"
+    ],
+    "new_v44_self_tests": [
+      "T149_GLB_G81_OUT_OF_BOUNDS_PRIMITIVE_MATERIAL_OR_ATTR_REJECTED",
+      "T150_GLB_G82_SELF_PARENT_OR_OOB_NODE_CHILD_REJECTED",
+      "T151_JSON_J37_UTF8_BOM_OR_UNPAIRED_SURROGATE_REJECTED",
+      "T152_JPG_I37_INVALID_SOF_SAMPLING_FACTOR_OR_DHT_REJECTED"
+    ]
+  },
+  "live_triad_benchmark": {
+    "live_glb": {
+      "filename": "bld_armory_siege_workshop_v44.glb",
+      "drive_url": "https://drive.google.com/file/d/1DQgk5gdcIDLOmwoNIj4bJZ3uD7znEzs_/view?usp=drivesdk",
+      "gates_passed": 82,
+      "gates_total": 82,
+      "all_pass": true,
+      "metrics": {
+        "filename": "bld_armory_siege_workshop_v44.glb",
+        "size_bytes": 616428,
+        "size_kb": 601.98,
+        "sha256": "22246bd2949f25614962d5335f64f90ad7e47aaafdd4e4bee64c9cf673f3a875",
+        "total_tris": 3500,
+        "total_verts": 7022,
+        "draw_calls": 1,
+        "total_primitives": 3,
+        "min_y": 0.0,
+        "pivot_xz_offset_m": 0.0,
+        "max_ortho_err": 1.35e-08,
+        "max_tangent_len_err": 3.02e-08,
+        "bbox_meta_max_drift_m": 0.0,
+        "normal_map_max_dev": 1.5e-05,
+        "normal_neg_z_pct": 0.0,
+        "degen_3d_tris": 0,
+        "degen_uv_tris": 0,
+        "buffer_views_total": 6,
+        "buffer_views_used": 6,
+        "mean_winding_dot": 1.0,
+        "bin_bloat_bytes": 0,
+        "orm_roughness_mean": 0.64,
+        "vertex_ao_meshes": 3,
+        "vertex_ao_mean": 0.5706,
+        "max_axis_extent_m": 7.815
+      }
+    },
+    "live_json": {
+      "filename": "aulac_lore_balance_v43.json",
+      "drive_url": "https://drive.google.com/file/d/1EBs2yhK8ox5MiVPGYWtx2H2w8Cdsl8iC/view?usp=drivesdk",
+      "gates_passed": 37,
+      "gates_total": 37,
+      "all_pass": true,
+      "metrics": {
+        "filename": "aulac_lore_balance_v43.json",
+        "size_bytes": 304590,
+        "sha256": "598589fb7f48fda350d76caec1da6b568b274729e4c5f20431c6aad3313953d1",
+        "depth": 8,
+        "top_level_keys": 260
+      }
+    },
+    "self_jpg": {
+      "filename": "PG30_audit_v44_qa.jpg",
+      "drive_url": "https://drive.google.com/file/d/1wdrR00PQa9Hi7eRof_G1-NM1PRAh8yDX/view?usp=drivesdk",
+      "gates_passed": 37,
+      "gates_total": 37,
+      "all_pass": true,
+      "metrics": {
+        "filename": "PG30_audit_v44_qa.jpg",
+        "size_bytes": 994908,
+        "size_kb": 971.59,
+        "sha256": "0d03ddc782a08bbe07f1c78dd982a40dde1d991f59865521a720716c685addcb",
+        "dimensions": "1600x1200",
+        "aspect_ratio": 1.333,
+        "mode": "RGB",
+        "luma_dynamic_range": 0.8642,
+        "rgb_std": 0.2046,
+        "laplacian_sharpness": 12395.94,
+        "chroma_spread": 0.1083,
+        "luma_entropy_bits": 4.707,
+        "midtone_spread": 0.5897,
+        "rgb_channel_ratio": 1.489,
+        "edge_density": 0.333,
+        "bytes_per_pixel": 4.1455,
+        "min_quadrant_std": 0.1964,
+        "contrast_span_90": 0.6894,
+        "mean_rgb_val": 0.1961,
+        "white_clip_pct": 0.0,
+        "black_clip_pct": 0.0,
+        "saturation_mean": 0.458,
+        "color_cast_ratio": 1.4887,
+        "top_border_luma": 0.1004,
+        "bot_border_luma": 0.0584,
+        "center_std": 0.2404,
+        "center_edge_density": 0.2236,
+        "neon_clip_pct": 0.0,
+        "border_white_pct": 0.0,
+        "chroma_444": true
+      }
+    }
+  },
+  "all_pass": true
+}

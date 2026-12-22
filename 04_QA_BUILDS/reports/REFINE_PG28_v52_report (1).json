@@ -1,0 +1,105 @@
+{
+  "schema_version": "57.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "job_id": "REFINE_PG28_v52",
+  "task_id": "PG28",
+  "milestone": "MILESTONE_AULAC_LIGHTING_V52_UBO_3168B_200_UNIFORMS_AND_WAVE_V52_PRIORITY_POOL_FINALE",
+  "worker_id": "pg14_7ca0",
+  "schedule_slot": "AULAC_PG14",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "wave": "Wave v52 Priority Pool",
+  "wave_v52_priority_progress": "13/13 COMPLETE (PG16..PG26, PG28, PG30 100% DONE)",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "official_audit_pack": {
+    "version": "57.0.0",
+    "filename": "qa_buildings_env_audit_pack_v57.py",
+    "drive_file_id": "1j2R8ll9cqMRLHCarrgGI28k4VybcayX5",
+    "sha256": "74e53452df53c065e3b24e54c93c3dbe2f15073644e4bbd028658dc7f1eb7fbb",
+    "triad_hard_gates": 208,
+    "glb_gates": 108,
+    "json_gates_result": "50/50 PASS",
+    "jpg_gates_result": "50/50 PASS",
+    "pg28_self_gates_result": "20/20 PASS",
+    "combined_applicable_score": "120/120 PASS"
+  },
+  "ubo_contract": {
+    "ubo_name": "AuLacLightingV52UBO",
+    "extends": "AuLacLightingV51UBO",
+    "layout": "std140",
+    "total_bytes": 3168,
+    "vec4_slots": 198,
+    "total_uniforms": 200,
+    "new_slots": [
+      {
+        "slot": 194,
+        "offset_bytes": 3104,
+        "uniform": "uCoLoaOuterMoatLotusDawnMist",
+        "lfo_hz": 0.36,
+        "aces_peak_luma": 0.871,
+        "rts_rim_contrast": 6.88
+      },
+      {
+        "slot": 195,
+        "offset_bytes": 3120,
+        "uniform": "uLacVietIronwoodRafterNoonResin",
+        "lfo_hz": 0.5,
+        "aces_peak_luma": 0.876,
+        "rts_rim_contrast": 7.72
+      },
+      {
+        "slot": 196,
+        "offset_bytes": 3136,
+        "uniform": "uNgocLuBronzeDrumSunCorona",
+        "lfo_hz": 0.6,
+        "aces_peak_luma": 0.881,
+        "rts_rim_contrast": 8.16
+      },
+      {
+        "slot": 197,
+        "offset_bytes": 3152,
+        "uniform": "uCoLoaSpiralRampartNightSignalRim",
+        "lfo_hz": 0.68,
+        "aces_peak_luma": 0.884,
+        "rts_rim_contrast": 8.62
+      }
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.68,
+      "lfo_cap_hz": 1.28,
+      "max_aces_peak_luma": 0.884,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [
+        6.88,
+        8.62
+      ],
+      "rts_rim_floor": 5.1
+    }
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "1H9oLEDmix0j24Nu_5Gcy-wpD-gUMa6lN",
+      "size_bytes": 397387,
+      "sha256": "bb00d5d2698c1cec74c39f9e9b3a49db754171f9787e55f17886029edf31ae74",
+      "top_level_keys": 303,
+      "preserved_v51_keys": 297,
+      "added_v52_keys": 6,
+      "nesting_depth": 6
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_env_lighting_v52_qa.jpg",
+      "drive_file_id": "1gfkBrwcZg6gkOA3NhkNaSH8OhwTSJfZN",
+      "size_bytes": 610669,
+      "sha256": "25d4091c7ce2c99597d3d892ce93467db0915fca7c40bf220f9af213b4dcc462",
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "visual_qa_verified": true
+    }
+  },
+  "create_only_enforced": true,
+  "started_at_utc": "2026-12-21T03:33:11Z",
+  "finished_at_utc": "2026-12-21T03:35:47Z"
+}

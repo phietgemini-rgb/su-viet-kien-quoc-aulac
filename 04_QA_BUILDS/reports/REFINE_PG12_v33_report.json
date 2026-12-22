@@ -1,0 +1,267 @@
+{
+  "schema_version": "33.0.0",
+  "version": "33.0.0",
+  "task_id": "REFINE_PG12_v33",
+  "base_task_id": "PG12",
+  "asset_id": "bld_wall_straight_corner_v33",
+  "asset_name": "Tường Thành Cổ Loa Thẳng & Góc L1–L3 (Co Loa Citadel Wall Straight & Corner L1–L3)",
+  "wave": "Wave v33",
+  "schedule_name": "Chạy tự động AULAC PG19",
+  "run_number": 51,
+  "worker_id": "pg19_a73f",
+  "status": "COMPLETED",
+  "timestamp_utc": "2026-12-19T16:18:43Z",
+  "completed_at_utc": "2026-12-19T16:18:43Z",
+  "style_contract": {
+    "contract_name": "ASSET_STYLE_CONTRACT.json",
+    "contract_version": "2.0",
+    "project_config_version": "2.1",
+    "visual_target": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)"
+  },
+  "audit_pack": {
+    "script": "qa_buildings_env_audit_pack_v33.py",
+    "version": "33.0.0",
+    "drive_id": "17jQgEUZzNl4dMzzx45N_pZvCo1JigMEd",
+    "triad_score": "112/112 PASS",
+    "glb_score": "60/60 PASS",
+    "json_score": "26/26 PASS",
+    "jpg_score": "26/26 PASS"
+  },
+  "lighting_ubo_sync": {
+    "spec_file": "env_sky_lighting_presets.json",
+    "spec_version": "33.0.0",
+    "spec_drive_id": "1bYEKZB9j2LSlaid287ZuEjFJEGkF6Fgl",
+    "spec_sha256": "ca97d439ed406b6ecbc8c00f1a5c7ed7fe0b2fb23b42260f89175ee0ca43e786",
+    "struct_name": "AuLacLightingV33UBO",
+    "extends": "AuLacLightingV32UBO",
+    "layout": "std140",
+    "size_bytes": 1952,
+    "vec4_slots": 122,
+    "uniform_count": 124,
+    "max_lfo_hz": 1.04,
+    "aces_peak": 0.904,
+    "new_v33_slots": [
+      {
+        "slot": 118,
+        "offset": 1888,
+        "uniform": "uCoLoaSpiralMoatSiltTurbiditySheen",
+        "lfo_hz": 0.72
+      },
+      {
+        "slot": 119,
+        "offset": 1904,
+        "uniform": "uLacVietIronwoodLacquerRainAnisotropy",
+        "lfo_hz": 0.9
+      },
+      {
+        "slot": 120,
+        "offset": 1920,
+        "uniform": "uDongSonBronzeFurnaceSlagIridescence",
+        "lfo_hz": 0.98
+      },
+      {
+        "slot": 121,
+        "offset": 1936,
+        "uniform": "uAuLacMonsoonCanopyDappledShaft",
+        "lfo_hz": 1.04
+      }
+    ]
+  },
+  "baseline_v32": {
+    "filename": "bld_wall_straight_corner_v32.glb",
+    "drive_id": "13tFJ4sM6Ily1NPx2Owwff3KpkeCGpE20",
+    "size_bytes": 431428,
+    "sha256": "5d4738275aad6e362bb66f78dc36a886c1c93cd77da0d0004aa7bd6cf2610e5a",
+    "report_drive_id": "1Mfif2D--oG0PCIgklik_zDW2luiDqJp0"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_wall_straight_corner_v33.glb",
+      "drive_id": "1uFAmg-7h_tkZHO-CnpcFGEb9s8ytoQqr",
+      "drive_url": "https://drive.google.com/file/d/1uFAmg-7h_tkZHO-CnpcFGEb9s8ytoQqr/view?usp=drivesdk",
+      "size_bytes": 430852,
+      "size_kb": 420.75,
+      "delta_bytes_vs_v32": -576,
+      "delta_pct_vs_v32": -0.13,
+      "sha256": "4050320b760990b7322d61592eb76752562a9761bb88e05bb691db3f3b2fef49"
+    },
+    "contact_sheet": {
+      "filename": "PG12_wall_straight_corner_v33_qa.jpg",
+      "drive_id": "1yhJgj0WqjumP3pPgmwqlxF01roDMweLT",
+      "drive_url": "https://drive.google.com/file/d/1yhJgj0WqjumP3pPgmwqlxF01roDMweLT/view?usp=drivesdk",
+      "size_bytes": 637181,
+      "size_kb": 622.25,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "35db3a2c409fe23e5176bfac8a7f67f2e4e86886b4bcb6bfd21a23612ee701dc"
+    },
+    "lock": {
+      "filename": "REFINE_PG12_v33.lock.json",
+      "drive_id": "1vKFf4Bcw2WEmKlwHwW8hBQ2EQRu2cvym",
+      "drive_url": "https://drive.google.com/file/d/1vKFf4Bcw2WEmKlwHwW8hBQ2EQRu2cvym/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_upgrades": {
+    "vbo_layout": "52-Byte Interleaved Core glTF 2.0 (POSITION+NORMAL+TANGENT+TEXCOORD_0+COLOR_0)",
+    "buffer_views_before": 40,
+    "buffer_views_after": 16,
+    "bin_bloat_bytes": 0,
+    "triangles": 3056,
+    "vertices": 5744,
+    "modules": [
+      "Straight_L1",
+      "Corner_L1",
+      "Straight_L2",
+      "Corner_L2",
+      "Straight_L3",
+      "Corner_L3"
+    ],
+    "draw_calls": 1,
+    "forsyth_lru32": {
+      "acmr_before": 1.8875,
+      "acmr_after": 1.8875,
+      "atvr_before": 1.0,
+      "atvr_after": 1.0,
+      "per_module_acmr": [
+        1.7847,
+        1.8134,
+        2.0,
+        1.9035,
+        1.9521,
+        1.8715
+      ],
+      "per_module_atvr": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "tbn_joint_ulp": {
+      "method": "3-Pass Float64 Gram-Schmidt + Coupled Joint +-1 ULP Float32 TBN",
+      "max_n_err": 2.9287611003070424e-08,
+      "max_t_err": 2.5468347653045953e-08,
+      "max_ortho_err": 2.6958360044293528e-08
+    },
+    "vertex_ao_radiosity": {
+      "method": "1024-Ray Per-Module Fibonacci Moller-Trumbore 2-Bounce Indirect Radiosity COLOR_0",
+      "rays_per_vertex": 1024,
+      "total_rays": 5881856,
+      "b1_mean": 0.4142,
+      "b2_delta": 0.1389,
+      "final_mean": 0.6514,
+      "module_means": {
+        "Straight_L1": 0.6603,
+        "Corner_L1": 0.6382,
+        "Straight_L2": 0.6354,
+        "Corner_L2": 0.6737,
+        "Straight_L3": 0.6783,
+        "Corner_L3": 0.6297
+      }
+    },
+    "png_zopfli80_bit_exact": {
+      "pixel_diff": 0,
+      "psnr": "inf",
+      "total_saved_bytes": -8,
+      "normal_map_max_dev": 1.5e-05,
+      "maps": {
+        "albedo": {
+          "old_bytes": 53838,
+          "new_bytes": 53838,
+          "delta_bytes": 0,
+          "strategy": "orig_keep",
+          "psnr": "inf"
+        },
+        "normal": {
+          "old_bytes": 24216,
+          "new_bytes": 24208,
+          "delta_bytes": -8,
+          "strategy": "freq_f0_zopfli80",
+          "psnr": "inf"
+        },
+        "orm": {
+          "old_bytes": 21013,
+          "new_bytes": 21013,
+          "delta_bytes": 0,
+          "strategy": "orig_keep",
+          "psnr": "inf"
+        },
+        "emissive": {
+          "old_bytes": 6885,
+          "new_bytes": 6885,
+          "delta_bytes": 0,
+          "strategy": "orig_keep",
+          "psnr": "inf"
+        }
+      }
+    }
+  },
+  "glb_audit_metrics": {
+    "filename": "bld_wall_straight_corner_v33.glb",
+    "size_bytes": 430852,
+    "size_kb": 420.75,
+    "sha256": "4050320b760990b7322d61592eb76752562a9761bb88e05bb691db3f3b2fef49",
+    "total_tris": 3056,
+    "total_verts": 5744,
+    "draw_calls": 1,
+    "total_primitives": 6,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.09335,
+    "max_ortho_err": 2.7e-08,
+    "max_tangent_len_err": 2.55e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 16,
+    "buffer_views_used": 16,
+    "mean_winding_dot": 0.9993,
+    "bin_bloat_bytes": 0,
+    "orm_roughness_mean": 0.6387,
+    "vertex_ao_meshes": 6,
+    "vertex_ao_mean": 0.6526,
+    "max_axis_extent_m": 8.585
+  },
+  "jpg_audit_metrics": {
+    "filename": "PG12_wall_straight_corner_v33_qa.jpg",
+    "size_bytes": 637181,
+    "size_kb": 622.25,
+    "sha256": "35db3a2c409fe23e5176bfac8a7f67f2e4e86886b4bcb6bfd21a23612ee701dc",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.8397,
+    "rgb_std": 0.3095,
+    "laplacian_sharpness": 2545.21,
+    "chroma_spread": 0.1322,
+    "luma_entropy_bits": 5.208,
+    "midtone_spread": 0.6943,
+    "rgb_channel_ratio": 1.066,
+    "edge_density": 0.1345,
+    "bytes_per_pixel": 2.6549,
+    "min_quadrant_std": 0.1905,
+    "contrast_span_90": 0.7044,
+    "mean_rgb_val": 0.4402,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.025,
+    "saturation_mean": 0.3,
+    "color_cast_ratio": 1.0664,
+    "top_border_luma": 0.0974,
+    "bot_border_luma": 0.1047,
+    "center_std": 0.2824,
+    "center_edge_density": 0.0774,
+    "neon_clip_pct": 0.0145,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  },
+  "visual_qa_verification": {
+    "inspected_via": "view_file",
+    "panels_verified": 6,
+    "clipping_or_overlap": "none",
+    "grounding": "Y_min=0.000m across all 6 modules",
+    "night_siege_emissive": "2250K warm lantern/brazier glow verified"
+  }
+}

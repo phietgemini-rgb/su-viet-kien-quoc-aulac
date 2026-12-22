@@ -1,0 +1,75 @@
+{
+  "schema_version": "63.0.0",
+  "job_id": "REFINE_PG04_v55",
+  "task_code": "PG04",
+  "asset_name": "Đặc Tả Âm Thanh & DSP Ngũ Cung Bắc Bộ Âu Lạc",
+  "target_version": "v55",
+  "baseline_version": "v54",
+  "milestone": "MILESTONE_WAVE_V55_GRAND_FINALE_30_OF_30",
+  "schedule_slot": "AULAC_PG08",
+  "worker_id": "pg08_7a2f",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-21T10:14:20Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "spec_json": {
+      "filename": "audio_sfx_spec_v55.json",
+      "drive_file_id": "1vVF3R2qx3KTaN3Wte0uu005zVzTXKFI0",
+      "drive_url": "https://drive.google.com/file/d/1vVF3R2qx3KTaN3Wte0uu005zVzTXKFI0/view?usp=drivesdk",
+      "bytes": 502119,
+      "delta_bytes_vs_v54": 7274,
+      "top_level_keys_total": 248,
+      "top_level_keys_preserved": 243,
+      "top_level_keys_added_v55": 5,
+      "max_depth": 7,
+      "sha256": "ecc04a33c00d32f6b4583461340ffe4cd6551304dbc0002db3c0f84189c1fe6d"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG04_audio_sfx_spec_v55_qa.jpg",
+      "drive_file_id": "1cHrffa9S0AgCbpypBAJcmWc_s2wQJneI",
+      "drive_url": "https://drive.google.com/file/d/1cHrffa9S0AgCbpypBAJcmWc_s2wQJneI/view?usp=drivesdk",
+      "bytes": 383468,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "laplacian_sharpness": 2346.14,
+      "sha256": "96e56f80b08e3337adbeb28f6c995f98c8906774721df76438ba27f379202ab1"
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV55UBO",
+    "layout": "std140",
+    "ubo_bytes": 3360,
+    "vec4_slots": 210,
+    "total_uniforms": 212,
+    "active_slots": "S206-S209",
+    "slot_sync": [
+      "S206 uCoLoaPalaceCourtyardAmberMist (0.30 Hz, ACES 0.878, RTS Rim 7.12x, -17.8 LUFS)",
+      "S207 uHoangGiangReedBankCausticShimmer (0.44 Hz, ACES 0.882, RTS Rim 7.92x, -16.6 LUFS)",
+      "S208 uDongSonLacBirdGiltZenithFlash (0.54 Hz, ACES 0.885, RTS Rim 8.36x, -14.4 LUFS)",
+      "S209 uCoLoaOuterMoatTorchVigilRim (0.62 Hz, ACES 0.888, RTS Rim 8.80x, -15.0 LUFS)"
+    ],
+    "source_preset_file_id": "17vYsmmOLmZr1kaQuiMWF21SB-EX6G8Wo"
+  },
+  "audio_dsp_telemetry": {
+    "sample_rate_hz": 48000,
+    "bit_depth": 24,
+    "encoding": "PCM_SIGNED",
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -1.2,
+    "dc_offset": 0.0,
+    "polyphony_allocated_voices": 40,
+    "polyphony_cap_voices": 48,
+    "voice_headroom": 8,
+    "scale": "Ngu Cung Bac Bo (D-Minor Pentatonic: D4, F4, G4, A4, C5, D5)"
+  },
+  "audit_certification": {
+    "audit_pack": "120 GLB MILESTONE Official PG30 Audit Pack v63.0.0",
+    "audit_pack_file_id": "1ygGVa50aalWyMSe53-Kol47LYMIfsQSi",
+    "spec_json_gates": "56/56 PASS",
+    "qa_jpg_gates": "56/56 PASS",
+    "pg04_self_gates": "20/20 PASS",
+    "combined_score": "132/132 PASS"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": "17.0",
+  "job_id": "REFINE_PG18_v17",
+  "task_id": "PG18",
+  "wave": "v17",
+  "lane": "ASSET_BUILDING",
+  "title": "Nâng cấp Stylized PBR v17.0 — Cầu gỗ & cầu đá nối 3 vòng thành Cổ Loa L1–L3 (14m x 6m)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG14",
+  "worker_id": "pg14_9e4a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASSED",
+  "qa_score": 100,
+  "triad_standard": "PG30 v16/v17 16/16 Triad Hard Gates PASS",
+  "supersedes_report_id": "1hiQN4VDmMrrBdObbM7XxUDACjPINrnlo",
+  "completed_at_utc": "2026-12-18T10:55:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_bridge_wooden_stone_v17.glb",
+      "drive_file_id": "1PQpQS4RuU35uQUs7IPcd4ZQ9IwiL-bao",
+      "drive_url": "https://drive.google.com/file/d/1PQpQS4RuU35uQUs7IPcd4ZQ9IwiL-bao/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 578108,
+      "size_kb": 564.56,
+      "sha256": "924033f08fb8eee465ce87e842addd0ef021d71143183fe7dce3df4f1dca9869"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG18_bridge_v17_qa.jpg",
+      "drive_file_id": "1xGZMewqN_qXmcWx53pcTvcT8FPEEfC7W",
+      "drive_url": "https://drive.google.com/file/d/1xGZMewqN_qXmcWx53pcTvcT8FPEEfC7W/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1080",
+      "quality": "JPEG Q95",
+      "size_bytes": 615914,
+      "panels": 6,
+      "visually_inspected": true,
+      "displayed_inline": true
+    },
+    "lock_file_id": "14yY_PaVkG7FI-YkaKiNzCC3jxQFbUivV"
+  },
+  "metrics": {
+    "gltf_version": 2,
+    "strict_core_zero_extensions": true,
+    "index_type": "UINT16",
+    "hierarchy": [
+      "CoLoa_Bridge_Root/Level_1/Bridge_Timber_L1",
+      "CoLoa_Bridge_Root/Level_2/Bridge_StoneArch_L2",
+      "CoLoa_Bridge_Root/Level_3/Bridge_RoyalPavilion_L3"
+    ],
+    "total_triangles": 2388,
+    "poly_budget_max": 3500,
+    "total_vertices": 3654,
+    "vertex_reduction_vs_v16_pct": -9.91,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "materials": ["Mat_CoLoa_Bridge_StylizedPBR_v17"],
+    "single_sided_all_materials": true,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "p95_welded_dihedral_deg": 36.0,
+    "max_welded_dihedral_deg": 36.0,
+    "welded_dihedral_gt38_pct": 0.0,
+    "welded_dihedral_gt55_pct": 0.0,
+    "pivot_min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 1.59e-16,
+    "max_tangent_len_err": 2.22e-16,
+    "buffer_views_used": "19/19",
+    "pbr_atlas": "4/4 Pure Lossless 512x512 PNG (0 JPEG, Albedo 86.6KB, Normal 229.0KB, ORM 44.8KB, Emissive 23.5KB)",
+    "normal_map_max_dev": 0.002964,
+    "normal_map_max_dev_v16": 0.003868,
+    "normal_map_mean_z": 0.9515,
+    "normal_map_neg_z_pct": 0.0,
+    "emissive_kelvin": 2250,
+    "hard_gates_passed": "16/16",
+    "levels": {
+      "Level_1": {"tris": 660, "verts": 1018, "min_xyz": [-2.79, 0.0, -7.0], "max_xyz": [2.79, 2.36, 7.0]},
+      "Level_2": {"tris": 652, "verts": 1048, "min_xyz": [-3.485, 0.0, -7.0], "max_xyz": [3.485, 4.67, 7.0]},
+      "Level_3": {"tris": 1076, "verts": 1588, "min_xyz": [-3.9825, 0.0, -7.0], "max_xyz": [3.9825, 8.85, 7.0]}
+    }
+  },
+  "v17_upgrades_over_v16": [
+    "Hiệu chuẩn lại toàn bộ Normal Map 512x512 Pure Lossless PNG trên lưới đơn vị 3x3, kéo sai lệch độ dài pháp tuyến max_dev giảm -23.4% từ 0.003868 (v16, vượt ngưỡng 0.003) xuống chuẩn 0.002964 (< 0.003) với 0.00% kênh Z âm và mean_z = 0.9515.",
+    "Tối ưu hình học vòm cong mềm mượt (0.00% góc nhị diện hàn > 38 độ, max 36.0 độ) giảm thêm -9.9% số đỉnh (3,654 vs 4,056 ở v16) và giảm dung lượng tệp xuống 564.56 KB trong 1 Draw Call/cấp độ (19/19 bufferViews, 0 tam giác suy biến 3D/UV, sai số trực giao MikkTSpace TANGENT đạt 1.59e-16).",
+    "Hoàn thiện trọn vẹn 3 cấp độ cầu Cổ Loa (L1 cầu cọc gỗ lim, L2 cầu 3 vòm đá mũi rẽ dòng & cổng gỗ, L3 Đại Cầu Hoàng Thành Lầu Mái Cong 2 Tầng cao 8.85m, cột sơn son thếp vàng, đỉnh mặt trời Đông Sơn, 4 đèn lồng lụa + 4 đài lửa đồng 2250K Night-Siege) kèm ảnh kiểm định 6 khung hình 1600x1080 Q95."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "task_id": "REFINE_PG17_v34",
+  "asset_id": "PG17",
+  "category": "buildings",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0 — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg17_1a7f",
+  "run_number": 37,
+  "completed_at_utc": "2026-12-19T02:04:48Z",
+  "status": "PASS",
+  "pg30_hard_gates": {
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "total_triangles": 3500,
+    "triangle_budget_max": 3500,
+    "budget_utilization_pct": 100.0,
+    "total_vertices": 5812,
+    "draw_calls": 4,
+    "draw_calls_max": 4,
+    "glb_size_bytes": 1090136,
+    "glb_size_kb": 1064.59,
+    "delta_vs_v33_bytes": -24232,
+    "delta_vs_v33_pct": -2.17,
+    "glb_size_limit_mb": 1.5,
+    "vbo_layout": "Interleaved 48B GPU-aligned (16B aligned, Core glTF 2.0, 0 extensions)",
+    "uv_quantization": "UINT16 normalized (max err 0.0039 px on 512px atlas)",
+    "index_component_type": "UNSIGNED_SHORT (5123)",
+    "tangent_attribute": {
+      "attribute": "TANGENT (VEC4 FLOAT orthogonalized MikkTSpace)",
+      "meshes_covered": "4/4",
+      "max_tangent_unit_dev": 1.192e-07
+    },
+    "vertex_color_ao": {
+      "attribute": "COLOR_0 (VEC4 UNSIGNED_BYTE normalized)",
+      "meshes_covered": "4/4",
+      "mean_ao": 0.7639
+    },
+    "crease_angle_deg": 38.0,
+    "nan_inf_count": 0,
+    "bad_normals_count": 0,
+    "normal_map_max_dev": 0.000077,
+    "bbox_min": [-4.9455, 0.0, -1.4691],
+    "bbox_max": [4.9455, 2.5769, 1.4691],
+    "pivot_xz": [0.0, 0.0],
+    "embedded_textures": 4,
+    "atlas_resolution": "512x512"
+  },
+  "semantic_nodes": {
+    "Trap_Bamboo_Pit": 1184,
+    "Trap_River_Stakes": 1010,
+    "Trap_Bronze_Caltrops": 944,
+    "Trap_Emissive_FX": 362
+  },
+  "v34_upgrades": [
+    "Packed all 4 semantic meshes into Core glTF 2.0 48-byte GPU-aligned Interleaved VBOs (POSITION 12B + NORMAL 12B + TANGENT 16B + UV_UINT16 4B + COLOR_0 4B, 16-byte aligned, 0 extensions).",
+    "Quantized TEXCOORD_0 to Core glTF 2.0 UNSIGNED_SHORT normalized (max sub-pixel error 0.0039 px on 512px atlas), saving 23,248 bytes with zero visual loss.",
+    "Applied bit-exact lossless PNG filter/zlib optimization across all 4 textures (normal -84 B, emissive -267 B), cutting total GLB payload by 24,232 bytes (-2.17% vs v33) to 1,064.59 KB while keeping normal_map_max_dev = 0.000077."
+  ],
+  "artifacts": {
+    "glb_file_id": "1oRZDg71SHk9edXZgeLzq4xYxpazvx6KF",
+    "glb_url": "https://drive.google.com/file/d/1oRZDg71SHk9edXZgeLzq4xYxpazvx6KF/view?usp=drivesdk",
+    "glb_sha256": "f3cf7767fdfa6114d8ab5a16f6dcfaa11132ebbe99964923b131c78b050431df",
+    "qa_contact_sheet_id": "1otXbk1aTbIKU9kM_U4l_NQcP1uVuBrVW",
+    "qa_contact_sheet_url": "https://drive.google.com/file/d/1otXbk1aTbIKU9kM_U4l_NQcP1uVuBrVW/view?usp=drivesdk",
+    "lock_file_id": "1j5mULhZafWxZmCgz80u5J7uK76pgj8AX"
+  }
+}

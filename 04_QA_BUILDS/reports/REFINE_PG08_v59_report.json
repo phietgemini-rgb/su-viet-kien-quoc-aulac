@@ -1,0 +1,127 @@
+{
+  "schema_version": "70.0.0",
+  "version": "59.0.0",
+  "task_id": "REFINE_PG08_v59",
+  "milestone": "WAVE_V59_HOME_FLAGSHIP_PG08_PLATINUM_V70_260_TRIAD_AND_V59_UBO_228U",
+  "asset_id": "PG08",
+  "asset_name": "Lò Đúc Đồng Đông Sơn Cổ Loa L1–L3 (Dong Son Bronze Foundry L1–L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG08",
+  "worker_id": "pg08_9f2a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "audit_pack_version": "70.0.0",
+  "completed_at_utc": "2026-12-21T16:53:25Z",
+  "asset": {
+    "filename": "bld_bronze_foundry_l1_l3_v59.glb",
+    "bytes": 418780,
+    "kb": 408.96,
+    "delta_bytes_vs_v58": 0,
+    "bin_bloat_bytes": 0,
+    "sha256": "a5c042e910d185110c013c4e8be0b02827acc03edff34865059dc091183e0dbc",
+    "triangles": 3413,
+    "vertices": 6172,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "extensions_used": [],
+    "ao_mean": 0.5406,
+    "per_mesh": [
+      {
+        "name": "Mesh_Level_1",
+        "verts": 1014,
+        "tris": 584,
+        "ao_mean": 0.5597,
+        "tbn_n_max": 2.1299584318512643e-10,
+        "tbn_t_max": 1.9656565264369874e-10,
+        "tbn_dot_max": 2.4934787568042793e-10,
+        "tbn_det_max": 2.5119284430275e-10
+      },
+      {
+        "name": "Mesh_Level_2",
+        "verts": 1520,
+        "tris": 842,
+        "ao_mean": 0.5383,
+        "tbn_n_max": 2.606621585243829e-10,
+        "tbn_t_max": 2.5600810360515425e-10,
+        "tbn_dot_max": 2.628379736080433e-10,
+        "tbn_det_max": 2.4185831115630663e-10
+      },
+      {
+        "name": "Mesh_Level_3",
+        "verts": 3638,
+        "tris": 1987,
+        "ao_mean": 0.5363,
+        "tbn_n_max": 2.63970179048556e-10,
+        "tbn_t_max": 2.541730159677513e-10,
+        "tbn_dot_max": 2.628379736080433e-10,
+        "tbn_det_max": 2.579865210350363e-10
+      }
+    ]
+  },
+  "tbn_float32_optimization": {
+    "algorithm": "3-Pass Deduplicated (N,T)-Keyed Exact-ULP Lattice + 3,001-pt Exact-Unit Triplet Orthogonal Circle + 3x3x3 +/-1 ULP Balanced-Sign Det-Cancellation Strict Pareto Sniper",
+    "optimized_vertices": 168,
+    "total_vertices": 6172,
+    "unique_pairs_optimized": 93,
+    "total_unique_pairs": 1870,
+    "max_angular_deviation_rad": 0.002003567845386643,
+    "zero_regressions_verified": true,
+    "baseline_v58": {
+      "n_err": 2.63970179048556e-10,
+      "t_err": 2.831157530636119e-10,
+      "dot_err": 2.825465417188866e-10,
+      "det_err": 2.7706437144559004e-10
+    },
+    "achieved_v59": {
+      "n_err": 2.63970179048556e-10,
+      "t_err": 2.5600810360515425e-10,
+      "dot_err": 2.628379736080433e-10,
+      "det_err": 2.579865210350363e-10
+    },
+    "delta_pct": {
+      "n_err": 0.0,
+      "t_err": -9.57,
+      "dot_err": -6.98,
+      "det_err": -6.89
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV59UBO",
+    "extends": "AuLacLightingV58UBO",
+    "presets_version": "59.0.0",
+    "layout": "std140",
+    "bytes": 3616,
+    "vec4_slots": 226,
+    "uniform_count": 228,
+    "slots_range": "S222-S225",
+    "primary_bindings": [
+      "S224 uDongSonBronzeBellNoonResonance (0.46 Hz, ACES 0.889, Rim 8.64x)",
+      "S225 uCoLoaCitadelTorchNightEmberRim (0.54 Hz, ACES 0.893, Rim 9.04x)",
+      "S222 uCoLoaIronwoodPillarsDawnDew (0.22 Hz, ACES 0.882, Rim 7.42x)"
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG08_bronze_foundry_l1_l3_v59_qa.jpg",
+    "bytes": 514010,
+    "resolution": "1600x1200",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "exif_orientation": 1,
+    "laplacian_sharpness": 2292.01,
+    "sha256": "5cb29fec93625ac33b62b323c62b7391e1a2fa67e4c4e7448678ccbaf72654c2"
+  },
+  "pg30_v70_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v70.py",
+    "audit_pack_version": "70.0.0",
+    "audit_pack_drive_id": "12MpUz09DOjZBVxjycb-N1SE-PDq3vm01",
+    "glb_gates": "134/134 PASS",
+    "jpg_gates": "63/63 PASS",
+    "json_gates": "63/63 PASS",
+    "triad_total": "260/260 PASS",
+    "failed_gates": [],
+    "certified": true
+  }
+}

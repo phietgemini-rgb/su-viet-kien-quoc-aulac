@@ -1,0 +1,112 @@
+{
+  "schema_version": "64.0.0",
+  "version": "64.0.0",
+  "report_version": "64.0.0",
+  "task_id": "REFINE_PG16_v64",
+  "milestone": "WAVE_V64_3D_PRIORITY_POOL_PG30_V78_292_OF_292_TRIAD_PASS",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "chapter": "Chuong_01_Au_Lac_Co_Loa",
+  "worker_id": "pg13_7c3e",
+  "schedule_slot": "AULAC_PG13",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-22T06:38:30Z",
+  "completed_at_utc": "2026-12-22T06:42:52Z",
+  "elapsed_sec": 149.1,
+  "contracts": {
+    "project_config": "2.1.0",
+    "asset_style_contract": "2.0.0"
+  },
+  "asset": {
+    "asset_id": "bld_dyke_sluice",
+    "filename": "bld_dyke_sluice_v64.glb",
+    "version": "64.0.0",
+    "baseline_filename": "bld_dyke_sluice_v63.glb",
+    "baseline_drive_file_id": "1yq_aFbbmfGQ3bQbyprLr668TJB1LeMMr",
+    "parent_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+    "size_bytes": 561396,
+    "delta_bytes_vs_v63": 0,
+    "bin_delta_bytes_vs_v63": 0,
+    "sha256": "dac807bd697c15c257bf5de17b040dd424040d2aa2a5db2567ac9ebe311abeb8",
+    "triangles": 3500,
+    "vertices": 7170,
+    "meshes": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "textures": "4/4 PLTE8 PNG lossless"
+  },
+  "tbn_pareto_optimization": {
+    "method": "6-Round Progressive Symmetric Wide-Angle Strict Pareto Float32 TBN Sniper (libtbn_v47_sym.so)",
+    "strict_4_of_4_pareto": true,
+    "regressions": 0,
+    "optimized_vertices": 841,
+    "total_improvements": 1272,
+    "max_angular_shift_rad": 0.00057218,
+    "baseline_v63_max": {
+      "normal_err": 8.745382196195806e-11,
+      "tangent_err": 3.024986927613327e-10,
+      "ortho_dot_err": 9.447849673557742e-11,
+      "det_dev_err": 4.870219783015273e-10
+    },
+    "v64_final_max": {
+      "normal_err": 6.455569412366913e-11,
+      "tangent_err": 3.024986927613327e-10,
+      "ortho_dot_err": 9.244270897813128e-11,
+      "det_dev_err": 4.870219783015273e-10
+    },
+    "deltas_pct": {
+      "normal_err_pct": -26.18,
+      "tangent_err_pct": 0.0,
+      "ortho_dot_err_pct": -2.15,
+      "det_dev_err_pct": 0.0
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV64UBO",
+    "presets_report_drive_id": "1ze-0fxm3_iY8rkN8FOMjSMKXA8DbGBCG",
+    "layout": "std140",
+    "total_bytes": 3936,
+    "vec4_slots": 246,
+    "total_uniforms": 248,
+    "new_slots": [
+      "S242",
+      "S243",
+      "S244",
+      "S245"
+    ],
+    "rts_rim_contrast_range_x": [
+      7.78,
+      9.34
+    ],
+    "max_lfo_hz": 0.45,
+    "lfo_margin_pct": 64.84,
+    "max_aces_peak_luma": 0.898
+  },
+  "qa_contact_sheet": {
+    "filename": "PG16_dyke_sluice_v64_qa.jpg",
+    "size_bytes": 451837,
+    "sha256": "4602ee31aecc76cb47c29d573fba8eaf9502fdf7892363d036c77afb4f4fffc9",
+    "dimensions": "1600x1200",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "encoding": "Baseline DCT SOF0",
+    "exif_orientation": 1,
+    "laplacian_sharpness": 1608.67,
+    "visual_verification": "PASS (0 overlap, 0 clipping)"
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v78.py",
+    "audit_pack_version": "78.0.0",
+    "audit_pack_file_id": "1E1ryxw_cbipXMiR7QrkSVwu9BwRbMNVw",
+    "triad_hard_gates": "292/292 PASS",
+    "glb_gates": "150/150 PASS",
+    "jpg_gates": "71/71 PASS",
+    "json_gates": "71/71 PASS",
+    "self_tests": "288/288 PASS"
+  },
+  "lock_file_id": "1TgHrDAFEsMWlsb6FDzEBx-N0uO1wEknJ"
+}

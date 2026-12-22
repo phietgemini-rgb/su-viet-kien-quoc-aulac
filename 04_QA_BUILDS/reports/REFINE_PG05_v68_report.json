@@ -1,0 +1,122 @@
+{
+  "schema_version": "2.0.0",
+  "task_id": "REFINE_PG05_v68",
+  "wave": "v68",
+  "pool": "WAVE_v68_MAINLINE_3D_BUILDINGS",
+  "schedule_slot": "AULAC_PG18",
+  "worker_id": "pg18_4b7f",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-22T14:59:03Z",
+  "asset": {
+    "id": "PG05",
+    "name": "Dien An Duong Vuong L1-L3 (Palace of An Duong Vuong)",
+    "source_file": "bld_palace_l1_l3_v67.glb",
+    "output_file": "bld_palace_l1_l3_v68.glb",
+    "drive_file_id": "1e7sKbIX88MHzJ3jR3nLPs17W9KkOfDdL",
+    "size_bytes": 380960,
+    "size_delta_bytes": 0,
+    "bin_delta_bytes": 0,
+    "sha256": "f703339fe215130030a0350e563a63c9d5460c557eed293101577ad5e348a75e",
+    "triangles": 3500,
+    "vertices": 6411,
+    "tiers": 3,
+    "meshes": 4,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "index_type": "UINT16",
+    "textures": "4 PLTE8 PNG lossless",
+    "drive_url": "https://drive.google.com/file/d/1e7sKbIX88MHzJ3jR3nLPs17W9KkOfDdL/view?usp=drivesdk"
+  },
+  "tbn_strict_pareto_optimization": {
+    "solver": "C++17 OpenMP 3-Pass High-Density Bottleneck-Breaker SO(3) Tangent-Disk (91..171) + Orthogonal Circle (8,001..24,001-pt) + 3x3x3 +-1 ULP Strict 4/4 Pareto Sniper",
+    "milestone": "HISTORIC FULL GLOBAL QUAD-SUB-4.8e-11 (4/4 CLEAN SWEEP)",
+    "zero_regression": true,
+    "groups_improved": 1577,
+    "groups_total": 2204,
+    "verts_improved": 2676,
+    "verts_total": 6411,
+    "max_angular_deviation_rad": 0.003571668,
+    "elapsed_sec": 14.23,
+    "before_v67": {
+      "N": 8.448775012936949e-11,
+      "T": 8.100009551981202e-11,
+      "NT": 8.927497630040193e-11,
+      "det": 9.827005875706618e-11
+    },
+    "after_v68": {
+      "N": 4.0596859207653324e-11,
+      "T": 3.8288705539457624e-11,
+      "NT": 4.7318260421036484e-11,
+      "det": 4.304923084674783e-11
+    },
+    "delta_percent": {
+      "N": -51.95,
+      "T": -52.73,
+      "NT": -47.0,
+      "det": -56.19
+    },
+    "per_tier_v68": {
+      "Mesh_Level_1": {
+        "N": 3.143330040700221e-11,
+        "T": 2.8598123869016945e-11,
+        "NT": 3.599370801410373e-11,
+        "det": 2.921740627215286e-11
+      },
+      "Mesh_Level_2": {
+        "N": 2.430555756660624e-11,
+        "T": 3.8288705539457624e-11,
+        "NT": 4.7318260421036484e-11,
+        "det": 3.9903191861867526e-11
+      },
+      "Mesh_Level_3": {
+        "N": 3.233324719076336e-11,
+        "T": 3.4804048532066645e-11,
+        "NT": 3.734101916563759e-11,
+        "det": 4.304923084674783e-11
+      },
+      "Mesh_Palace_Emissive_FX": {
+        "N": 4.0596859207653324e-11,
+        "T": 3.372657708666793e-11,
+        "NT": 3.852729246744957e-11,
+        "det": 3.748534815883886e-11
+      }
+    }
+  },
+  "ubo_sync": {
+    "ubo_struct": "AuLacLightingV68UBO",
+    "std140_bytes": 4192,
+    "vec4_count": 262,
+    "uniforms_count": 264,
+    "slots": "S258-S261",
+    "rts_rim_contrast_range": [
+      8.1,
+      9.58
+    ],
+    "max_aces_peak_luma": 0.902,
+    "max_lfo_hz": 0.41,
+    "lfo_margin_pct": 67.97
+  },
+  "qa_contact_sheet": {
+    "file_name": "PG05_palace_l1_l3_v68_qa.jpg",
+    "drive_file_id": "1_woaKSj7nUDJFuwQt9PIP0yOH-eTUC_D",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+    "size_bytes": 396319,
+    "sha256": "7ffbb5902b10dc433c16c964f0f7d0fe33e9028a0c0e3ad0bcdaf7a486c97bca",
+    "laplacian_sharpness": 1376.56,
+    "visual_inspection": "PASS (0 text overlap, 0 clipping)",
+    "drive_url": "https://drive.google.com/file/d/1_woaKSj7nUDJFuwQt9PIP0yOH-eTUC_D/view?usp=drivesdk"
+  },
+  "certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v86.py",
+    "audit_pack_version": "86.0.0",
+    "milestone": "320 SELF-TESTS MILESTONE (324/324 Triad Hard Gates & 320/320 Self-Tests)",
+    "glb_gates": "166/166",
+    "jpg_gates": "79/79",
+    "json_gates": "79/79",
+    "triad_total": "324/324 PASS",
+    "self_tests": "320/320 PASS"
+  }
+}

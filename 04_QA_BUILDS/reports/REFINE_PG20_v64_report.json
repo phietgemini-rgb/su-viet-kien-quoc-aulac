@@ -1,0 +1,116 @@
+{
+  "schema_version": "64.0.0",
+  "task_id": "REFINE_PG20_v64",
+  "wave": "WAVE_v64_PRIORITY_POOL",
+  "asset_id": "PG20_ARMORY_SIEGE_WORKSHOP",
+  "asset_name": "Xuong Khi Gioi & May Cong Thanh Co Loa (L1-L3)",
+  "worker_id": "pg05_5d8e",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-22T06:53:00Z",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_armory_siege_workshop_v64.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "file_size_bytes": 616336,
+      "baseline_file_size_bytes": 616336,
+      "byte_delta": 0,
+      "bin_byte_delta": 0,
+      "sha256": "054a5ce4726529793b4998cc530b880011a16e4ad453b9b131d9b5b44d7f5801",
+      "triangles": 3500,
+      "vertices": 7022,
+      "meshes": 3,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "vbo_stride_bytes": 52,
+      "ibo_type": "UNSIGNED_SHORT",
+      "textures": "4 PLTE8 PNG lossless (226,426 B)"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG20_armory_siege_workshop_v64_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "file_size_bytes": 633896,
+      "sha256": "82c9d7a51e78b150f57bb4f25572fb97284fbb7623975c0a726f5c5727de0db9",
+      "resolution": "1600x1200",
+      "encoding": "Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "renderer": "True Per-Pixel Z-Buffer Stylized PBR (L1/L2/L3 + Side-by-Side Progression)"
+    }
+  },
+  "tbn_optimization": {
+    "algorithm": "2-Pass Dense SO(3) Tangent-Disk (65x65/81x81) + 6,001-9,001-pt Orthogonal Circle + 3x3x3 +-1 ULP Normalized-Minimax Strict Global Pareto Float32",
+    "global_regression": 0,
+    "groups_optimized": 293,
+    "total_groups": 1902,
+    "verts_optimized": 544,
+    "total_verts": 7022,
+    "max_angular_drift_rad": 0.0036191,
+    "elapsed_sec": 2.4,
+    "baseline": {
+      "normal_max": 9.21867027159351e-11,
+      "tangent_max": 1.271318605944316e-10,
+      "ortho_max": 4.646683038345145e-11,
+      "det_max": 2.4709589929727827e-10
+    },
+    "optimized": {
+      "normal_max": 7.771072674245261e-11,
+      "tangent_max": 1.270528127150783e-10,
+      "ortho_max": 4.503319071813561e-11,
+      "det_max": 2.4709567725267334e-10
+    },
+    "delta_pct": {
+      "normal_max": -15.7,
+      "tangent_max": -0.06,
+      "ortho_max": -3.09,
+      "det_max": 0.0
+    },
+    "per_mesh": {
+      "Level_1": {
+        "verts": 1551,
+        "normal_max": 7.340372754072177e-11,
+        "tangent_max": 9.807710199538633e-11,
+        "ortho_max": 3.4068303733647554e-11,
+        "det_max": 1.966105056538936e-10
+      },
+      "Level_2": {
+        "verts": 2303,
+        "normal_max": 7.35099758841784e-11,
+        "tangent_max": 1.270528127150783e-10,
+        "ortho_max": 4.503319071813561e-11,
+        "det_max": 2.4709567725267334e-10
+      },
+      "Level_3": {
+        "verts": 3168,
+        "normal_max": 7.771072674245261e-11,
+        "tangent_max": 1.1584111447859868e-10,
+        "ortho_max": 3.587352637168806e-11,
+        "det_max": 1.9881163382251543e-10
+      }
+    }
+  },
+  "lighting_sync": {
+    "ubo_struct": "AuLacLightingV64UBO",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_version": "64.0.0",
+    "ubo_bytes": 3936,
+    "vec4_slots": 246,
+    "uniforms": 248,
+    "new_slots": [
+      "S242",
+      "S243",
+      "S244",
+      "S245"
+    ],
+    "lfo_max_hz": 0.45,
+    "lfo_margin_pct": 64.84,
+    "aces_peak": 0.898,
+    "rts_rim_multiplier_range": "7.78x-9.34x"
+  },
+  "audit_summary": {
+    "audit_pack": "qa_buildings_env_audit_pack_v78.py",
+    "audit_pack_version": "78.0.0",
+    "glb_gates": "150/150",
+    "jpg_gates": "71/71",
+    "json_gates": "71/71",
+    "triad_total": "292/292",
+    "status": "PASS"
+  }
+}

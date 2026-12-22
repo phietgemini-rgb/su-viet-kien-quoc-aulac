@@ -1,0 +1,111 @@
+{
+  "schema_version": "37.0.0",
+  "task_id": "REFINE_PG18_v37",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG11",
+  "worker_id": "pg11_7d3b",
+  "wave": "v37",
+  "pool": "PRIORITY_POOL",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-19T22:20:10Z",
+  "completed_at_utc": "2026-12-19T22:22:25Z",
+  "target_asset": {
+    "asset_code": "PG18",
+    "asset_name": "Cầu Gỗ / Cầu Đá Vòm / Thượng Gia Hạ Kiều Cổ Loa L1-L3",
+    "baseline_file": "bld_bridge_wooden_stone_v36.glb",
+    "baseline_drive_id": "1H4lCDRzPC_s1PkwMPjJQYWYOxjq32h2_",
+    "baseline_size_bytes": 441116,
+    "output_file": "bld_bridge_wooden_stone_v37.glb",
+    "output_drive_id": "19k7GQIDpzlue23C32aFULC8sepUwVnXO",
+    "output_drive_url": "https://drive.google.com/file/d/19k7GQIDpzlue23C32aFULC8sepUwVnXO/view?usp=drivesdk",
+    "output_size_bytes": 441180,
+    "output_delta_bytes": 64,
+    "output_sha256": "bf7d4c54537f5deae6b1962a0648823fba5647e5f7fbed14e715806aac795a05",
+    "triangles": 3372,
+    "vertices": 6714,
+    "tiers": 3,
+    "draw_calls": 1,
+    "vbo_layout": "52-Byte Interleaved Core glTF 2.0 (10 BVs, 0 B BIN bloat)",
+    "textures_lossless_bytes": 67169,
+    "normal_map_max_dev": 1.5e-05,
+    "forsyth_lru32_atvr_all_tiers": 1.0,
+    "forsyth_lru32_mean_acmr": 1.9895
+  },
+  "radiosity_vertex_ao": {
+    "algorithm": "Per-Tier 2,048-Ray 12-Bounce Converged Sky-Horizon Indirect Radiosity",
+    "rays_per_vertex": 2048,
+    "bounces": 12,
+    "total_rays": 13750272,
+    "mean_ao": 0.5456,
+    "max_b12_delta": 4.468e-10
+  },
+  "tbn_optimization": {
+    "algorithm": "10,000-Pair Coupled Joint 3D (+-4 ULP)^3 x (+-4 ULP)^3 + Exact Det Float32 nextafter",
+    "max_n_len_err": 2.630997419927894e-08,
+    "max_t_len_err": 3.313516627745372e-08,
+    "max_nt_dot_err": 2.007257615677105e-08,
+    "max_det_err": 7.361865184130068e-08
+  },
+  "lighting_ubo_sync": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_drive_id": "1uDZoMVOFDrpBaz36oV3xHNzpceiJFmI5",
+    "preset_sha256": "1c0a79db3015dd08e8602ef6edd9e83babb40d1748adefddfbea5feeddf45334",
+    "ubo_name": "AuLacLightingV36UBO",
+    "ubo_layout": "std140",
+    "ubo_size_bytes": 2144,
+    "ubo_vec4_count": 134,
+    "ubo_uniform_count": 136,
+    "slots_synced": [
+      {
+        "slot": 130,
+        "offset_bytes": 2080,
+        "uniform": "uCoLoaLimWoodLacquerRainSheen",
+        "lfo_hz": 0.68
+      },
+      {
+        "slot": 131,
+        "offset_bytes": 2096,
+        "uniform": "uDongSonPatinaVerdigrisMossRim",
+        "lfo_hz": 0.82
+      },
+      {
+        "slot": 132,
+        "offset_bytes": 2112,
+        "uniform": "uHoangGiangLotusWaterCausticBounce",
+        "lfo_hz": 0.92
+      },
+      {
+        "slot": 133,
+        "offset_bytes": 2128,
+        "uniform": "uAuLacCitadelEmberAshUpdraft",
+        "lfo_hz": 0.98
+      }
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG18_bridge_wooden_stone_v37_qa.jpg",
+    "drive_id": "1jjVQ3KqcaVLCZ6xmvUhU5viBKfyAhH4w",
+    "drive_url": "https://drive.google.com/file/d/1jjVQ3KqcaVLCZ6xmvUhU5viBKfyAhH4w/view?usp=drivesdk",
+    "size_bytes": 595592,
+    "sha256": "516becbfe4e22c157c13fdc283dbfa5abe129deea84d84c569b2755986c4b582",
+    "dimensions": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+    "laplacian_sharpness": 2954.0,
+    "visual_inspection": "PASS_VERIFIED_VIA_VIEW_FILE"
+  },
+  "official_audit_pack": {
+    "audit_pack_file": "qa_buildings_env_audit_pack_v37.py",
+    "audit_pack_version": "37.0.0",
+    "audit_pack_drive_id": "1IlgrzE8CicyxvHFQzBSFKsL4SfYIW41Z",
+    "audit_pack_sha256": "40e06b1c9c6bc5d869687b3914a39fefcd34f677db578bf90be378d4d1ae9247",
+    "glb_gates": "68/68 PASS",
+    "report_json_gates": "30/30 PASS",
+    "qa_jpg_gates": "30/30 PASS",
+    "triad_total_gates": "128/128 PASS"
+  },
+  "lock_tracking": {
+    "lock_file": "REFINE_PG18_v37.lock.json",
+    "lock_drive_id": "1_ZfLBHigT3syl2vwAJBfM2rzGUNr6k3S",
+    "released_file": "REFINE_PG18_v37.released.json"
+  }
+}

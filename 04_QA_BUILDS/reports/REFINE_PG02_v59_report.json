@@ -1,0 +1,63 @@
+{
+  "schema_version": "59.0.0",
+  "task_id": "REFINE_PG02_v59",
+  "asset_id": "PG02_buildings_catalog",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_slot": "AULAC_PG12",
+  "worker_id": "pg12_4c7b",
+  "wave": "Wave v59 Mainline Specs (28/30)",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-21T17:15:27Z",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "official_standards": {
+    "pg30_audit_pack": {
+      "filename": "qa_buildings_env_audit_pack_v71.py",
+      "version": "71.0.0",
+      "milestone": "64 JSON & 64 JPG (2^6) MILESTONE: 264/264 Triad Hard Gates (136 GLB + 64 JSON + 64 JPG; 260/260 Self-Tests)",
+      "file_id": "1doNcuzcKNJoIjceZQQshNpKsJGIoBqN1",
+      "sha256": "74ad5f0c839075f7433b415b22edf8766d3cf4ccd5c682f920ae2f64a57c2e5a"
+    },
+    "lighting_ubo": {
+      "ubo_struct": "AuLacLightingV59UBO",
+      "ubo_bytes": 3616,
+      "vec4_slots": 226,
+      "total_uniforms": 228,
+      "active_slots": "S222-S225",
+      "peak_rts_rim_x": 9.04,
+      "source_preset_file_id": "1ZrRowYPdwcFExdf7O5IT1vAirlHdUabx"
+    }
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "buildings_catalog_v59.json",
+      "size_bytes": 890704,
+      "delta_bytes_vs_v58": 9715,
+      "top_level_keys": 391,
+      "preserved_v1_v58_keys": 384,
+      "added_v59_keys": 7,
+      "max_nesting_depth": 7,
+      "buildings_count": 10,
+      "tiers_count": 30,
+      "ehp_cost_monotonic": "10/10 PASS",
+      "sha256": "097fa11c31ee6f5cb9defeed21f2045422abad8ee41a7d0cd9e705f821be55fe"
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG02_buildings_catalog_v59_qa.jpg",
+      "size_bytes": 670336,
+      "dimensions": "1600x1200",
+      "encoding": "Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "laplacian_sharpness": 3374.74,
+      "visual_qa_status": "VERIFIED_SPOTLESS_ZERO_OVERLAP_ZERO_CLIPPING",
+      "sha256": "cc1f878dd8f717522f82718987b62c156d6da3a1e3b964ad1a937e7e0bf9044c"
+    },
+    "lock_file_id": "1xIaCUxcCaRvjVvMcSMMw4xrnfHlXTINS"
+  },
+  "audit_results": {
+    "combined_score": "154/154 PASS",
+    "pg30_v71_json_gates": "64/64 PASS",
+    "pg30_v71_jpg_gates": "64/64 PASS",
+    "pg02_self_gates": "26/26 PASS",
+    "pg30_v71_self_tests": "260/260 PASS",
+    "overall_pass": true
+  }
+}

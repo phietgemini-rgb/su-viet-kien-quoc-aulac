@@ -1,0 +1,80 @@
+{
+  "job_id": "REFINE_PG02_v19",
+  "pg_slot": "PG02",
+  "wave": "v19",
+  "schedule_id": "AULAC_PG14",
+  "worker_id": "pg14_5f38",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "qa_verdict": "PASS",
+  "completed_at": "2026-12-18T15:29:15Z",
+  "lock_file_id": "1NWJvy_xIdR_J6suQx68v8exn3yQ6lIgk",
+  "lock_acquired_at": "2026-12-18T15:26:41Z",
+  "supersedes_v18_file_id": "1Sl3Vx4Pf-J9h2cNcg4e4g7Ky5CsxnPrr",
+  "pg02_v18_baseline_report_id": "1_oTj6t9kl7oKTjtcoLqSJuo5D4pq1EsR",
+  "cross_spec_alignment": {
+    "pg01_v19_lore_report_id": "15iUJV-NyieaYgDKb0nxzdwjCLP9IJ0an",
+    "pg01_v19_lore_spec_id": "1asUaGfb4uGCJTg5Yfchyj2rAKyy2mC6A",
+    "pg28_v19_lighting_spec_id": "14gRlZymBHefNUotdiYFS2vCr9er1Jnf7",
+    "pg28_v19_lighting_report_id": "1wpk1R06O2JOs7haqv_HjvZHOs0WvHhLj",
+    "pg30_v19_auditor_script_id": "1VrQ462g_B5aDSbprD-M82tw5i-B5WhDM",
+    "pg30_v19_auditor_report_id": "1HbEJXc4RwEFdhmcDDRueDjkr2bzsuTy3"
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "buildings_catalog_v19.json",
+      "drive_file_id": "1tniUU3fxaPUAAylK3OA2zfhCgHuc99ms",
+      "view_url": "https://drive.google.com/file/d/1tniUU3fxaPUAAylK3OA2zfhCgHuc99ms/view?usp=drivesdk",
+      "parent_folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "size_bytes": 484841,
+      "delta_bytes_vs_v18": 19823,
+      "sha256": "4cb7f58e8c01a2b08a12b193d369db377f3d5801c1befbd7873bf035a6caf613",
+      "top_level_keys_total": 111,
+      "preserved_v1_v18_keys": 104,
+      "new_v19_keys": 7,
+      "nesting_depth": 7
+    },
+    "qa_contact_sheet": {
+      "filename": "PG02_buildings_catalog_v19_qa.jpg",
+      "drive_file_id": "1EHZeKhxOgs4b4JXwt0aZ8OWTknuHd5ER",
+      "view_url": "https://drive.google.com/file/d/1EHZeKhxOgs4b4JXwt0aZ8OWTknuHd5ER/view?usp=drivesdk",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "size_bytes": 446033,
+      "sha256": "076dd69eb768c56b12ec67c40f13574ff0e54c442c438bab1f3d052b7b812fc3"
+    }
+  },
+  "official_pg30_v19_audit": {
+    "auditor_script": "qa_buildings_env_audit_pack_v19.py",
+    "total_gates_passed": 24,
+    "total_gates_checked": 24,
+    "pass_rate_pct": 100.0,
+    "json_gates": "12/12 PASS (J1..J12)",
+    "jpg_gates": "12/12 PASS (I1..I12)",
+    "jpg_metrics": {
+      "luma_dynamic_range": 0.6946,
+      "midtone_spread": 0.3528,
+      "rgb_std": 0.1701,
+      "chroma_spread": 0.0907,
+      "luma_entropy_bits": 3.711,
+      "laplacian_sharpness": 2464.36,
+      "rgb_channel_ratio": 1.518,
+      "edge_density": 0.1076,
+      "bytes_per_pixel": 1.8585,
+      "min_quadrant_std": 0.1045,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0,
+      "saturation_mean": 0.3169
+    }
+  },
+  "key_v19_upgrades": [
+    "Preserved all 104 top-level keys from buildings_catalog_v18.json and added 7 v19 sections (111 keys total, nesting depth 7).",
+    "Aligned building combat/economy tiers with PG01 v19 (33/33 monotonic, 6/6 siege waves [1.090..1.181]) and verified 10/10 core buildings x 30/30 tiers strictly monotonic (EHP = HP * (1 + armor * 0.05)).",
+    "Integrated PG28 v19 AuLacLightingV19UBO std140 (1,056 B / 66 vec4 / 68 uniforms, slots 62-65: uDongSonBronzeReliefIridescence, uCoLoaSpiralMoatRefraction, uPainterlyCanopyBreezeDapple, uTacticalSiegeFogElevation; LFO <= 1.32 Hz, ACES <= 0.94, rim contrast >= 4.8:1).",
+    "Aligned telemetry & validation hooks with Official PG30 v19.0.0 Audit Pack (56/56 Triad Hard Gates: 32 GLB + 12 JSON + 12 JPG, resolver v70->v1).",
+    "Visually inspected 6-panel 1600x1200 Q95 4:4:4 QA contact sheet via view_file: zero label overlap, 0.0% white/black clip."
+  ]
+}

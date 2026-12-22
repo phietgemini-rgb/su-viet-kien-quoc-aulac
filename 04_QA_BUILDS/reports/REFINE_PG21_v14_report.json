@@ -1,0 +1,112 @@
+{
+  "job_id": "REFINE_PG21_v14",
+  "task_id": "PG21",
+  "version": "v14.0",
+  "worker_id": "pg21_c6d1",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "category": "environment",
+  "asset_name": "env_bamboo_groves.glb",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism)",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-18T02:24:40Z",
+  "deliverables": {
+    "glb_file_id": "1VT99Cz5uPkIys3ZHFv93SbYD-W8LpmnM",
+    "glb_view_url": "https://drive.google.com/file/d/1VT99Cz5uPkIys3ZHFv93SbYD-W8LpmnM/view?usp=drivesdk",
+    "glb_size_bytes": 1011952,
+    "glb_sha256": "fef411386898f67bb0493394151aa951bb3f2f206870063e57bcee9f9150ba6b",
+    "qa_sheet_file_id": "1BssazxuLQADVDwHHwLdwYsI9th5W12lt",
+    "qa_sheet_view_url": "https://drive.google.com/file/d/1BssazxuLQADVDwHHwLdwYsI9th5W12lt/view?usp=drivesdk",
+    "qa_sheet_size_bytes": 597738,
+    "qa_sheet_resolution": "1600x1060",
+    "qa_sheet_sha256": "e5725d1895f0fb58c43a252b201edd3edaf73032710976e2c30cb18dbbfb295e",
+    "lock_file_id": "1sT-5ZLpucO1cuh-Gg-Va0ZXlnvSqeG6E"
+  },
+  "geometry_and_pbr_metrics": {
+    "node_names": ["Bamboo_Small", "Bamboo_Dense", "Bamboo_Border", "Aulac_Bamboo_Groves_v14_Root"],
+    "triangles": 1448,
+    "vertices": 2079,
+    "draw_calls": 3,
+    "max_texture_px": 512,
+    "textures_pure_lossless_png_bytes": {
+      "albedo_512": 318680,
+      "normal_512": 353739,
+      "orm_512": 211681,
+      "emissive_512": 15191
+    },
+    "tangent_vec4_primitives": "3/3",
+    "smooth_normal_ratio_pct": 66.91,
+    "max_vtx_nrm_dev": 1.19e-7,
+    "min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "bbox_span_x_m": 13.197,
+    "bbox_height_y_m": 6.25,
+    "bbox_span_z_m": 4.646,
+    "nan_inf_count": 0,
+    "oob_index_count": 0,
+    "uv_oob_count": 0,
+    "unaligned_bv_count": 0,
+    "oob_bv_count": 0,
+    "orphan_image_count": 0,
+    "duplicate_node_count": 0
+  },
+  "audit_results": {
+    "qa_buildings_env_audit_pack_v12": {
+      "script_id": "18pHr0eDYYc-kv2lw23Zm3kzgPjVLKsz2",
+      "glb_hard_gates": "18/18 PASS",
+      "glb_score": 100.0,
+      "jpg_hard_gates": "5/5 PASS",
+      "jpg_score": 100.0,
+      "G11_LOSSLESS_NORMAL": {
+        "format": "PNG",
+        "max_dev": 0.00284,
+        "negZ_pct": 0.0
+      },
+      "G12_ORM_EMISSIVE": {
+        "AO": 0.837,
+        "R_std": 0.215,
+        "M_max": 0.0,
+        "Emis": true
+      },
+      "G13_CREASE_BEVEL_38DEG": {
+        "p95_welded_dihedral_deg": 16.64,
+        "gt_38_deg_pct": 0.0,
+        "gt_55_deg_pct": 0.0,
+        "degen_tri_pct": 0.0
+      },
+      "G14_ALBEDO_PAINTERLY": {
+        "L_mean": 0.3630,
+        "L_std": 0.1220,
+        "S_std": 0.1065
+      },
+      "G15_PIVOT_XZ_SCALE": {
+        "pivot_xz_offset_m": 0.0,
+        "height_y_m": 6.25
+      },
+      "G16_GLTF_PACKING": {
+        "unaligned_bv_count": 0,
+        "oob_bv_count": 0,
+        "orphan_image_count": 0
+      },
+      "G17_NORMAL_LATTICE_DEV": {
+        "max_dev": 0.00284,
+        "threshold": 0.015,
+        "png": true
+      },
+      "G18_ZERO_DEGEN_UNIQUE_NODES": {
+        "degen_tri_pct": 0.0,
+        "duplicate_node_count": 0
+      }
+    },
+    "qa_buildings_env_audit_pack_v11": {
+      "script_id": "1D5R-9hpP_7YIrXXHTmu_AKBDmpKXVsJC",
+      "hard_gates": "16/16 PASS",
+      "score": 100.0
+    }
+  },
+  "upgrades_from_v13": [
+    "Applied 3x3x3 integer unit-sphere lattice search on the 512x512 Pure Lossless PNG Normal map, reducing normal_map_max_dev from 0.00358 down to 0.00284 (5.28x tighter than the new Audit v12 G17 0.015 threshold, negZ = 0.00%).",
+    "Enriched painterly chromatic separation (albedo_sat_std boosted from 0.0458 to 0.1065, L_mean = 0.3630, L_std = 0.1220) with vibrant jade-emerald bamboo fronds contrasting against desaturated weathered sandstone-ochre internode rings and damp Co Loa loam.",
+    "Preserved exact (0.0000m, 0.0000m) XZ pivot symmetry, min_y = 0.00000m, 1,448 tris, 3/3 DC, 988.23 KB (<= 1.00 MiB), 0 degenerate triangles, and 0 duplicate nodes, passing 18/18 GLB + 5/5 JPG Hard Gates (100.0/100 PASS) on Audit Pack v12.0."
+  ]
+}

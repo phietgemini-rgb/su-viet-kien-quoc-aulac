@@ -1,0 +1,83 @@
+{
+  "job_id": "REFINE_PG08_v15",
+  "task_code": "PG08",
+  "wave": "v15",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG09",
+  "worker_id": "pg09_d61c",
+  "owner": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-18T08:00:35Z",
+  "status": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "audit_standard": "PG30_v15_HARD_GATES (16/16 PG30 + 20/20 G1..G20)",
+  "baseline_v14": {
+    "glb_file": "bld_bronze_foundry_l1_l3_v14.glb",
+    "glb_id": "1AWbGKc61Pz8bKiqO_SD5jEc6jLRP9C5y",
+    "size_bytes": 931008,
+    "total_tris": 2378,
+    "normal_max_dev": 0.002227,
+    "report_id": "1H6IqCQwpNTMwMjU6-chF-Z8H-RAoVP1U"
+  },
+  "upgrades_in_v15": [
+    "Level_1 (+216 tris -> 732): 8 diagonal timber knee braces (con son) on 4 columns, grounded stone-rimmed bronze quench trough, and stacked bronze ingot rack flush on plinth Y=0.38m",
+    "Level_2 (+332 tris -> 1,070): 8 diagonal timber knee braces, twin curved bronze ridge finials (dau dao chim Lac) seated on ridge beam, grounded Dong Son bronze drum on timber cooling cradle, and bronze ingot rack flush on plinth Y=0.53m",
+    "Level_3 (+452 tris -> 1,576): 8 diagonal timber knee braces, twin curved bronze ridge finials on lower roof ridge, 2 grounded ceremonial corner bronze braziers with glowing molten ember bowls, and grand cast Dong Son bronze drum on stone/timber display plinth Y=0.68m",
+    "Normal Map 7x7x7 Unit-Vector Lattice Refinement: reduced max_dev 1.56x from 0.002227 to 0.001429 (mean_dev=0.000102, 0.0000% neg-Z)",
+    "Painterly PBR Albedo & ORM enrichment (Dong Son bronze ridge highlights + subtle crevice verdigris patina, richer terracotta tile contrast) + Adaptive Per-Row PNG 0-4 + zlib-9 (4/4 Pure 512px PNG, 0 JPEG)",
+    "Recomputed MikkTSpace orthonormal VEC4 TANGENT (max ortho_err=5.96e-8), 0.00% welded dihedral >55deg (0/1,736 shared edges), exact G15 pivot_xz=[0.0000, 0.0000] & min_y=0.0000m on all 3 levels"
+  ],
+  "deliverables_v15": {
+    "glb_file": "bld_bronze_foundry_l1_l3_v15.glb",
+    "glb_id": "1PF3-AL4X7RIiYW0ToxyiWXoLb1jAYcZb",
+    "glb_url": "https://drive.google.com/file/d/1PF3-AL4X7RIiYW0ToxyiWXoLb1jAYcZb/view?usp=drivesdk",
+    "size_bytes": 997560,
+    "size_kb": 974.18,
+    "sha256_prefix": "6d4bf84b0f284c48",
+    "contact_sheet_file": "PG08_foundry_qa_v15.jpg",
+    "contact_sheet_id": "1JcwmbAs86FpxQFUvyV_dAH1BPjHjmouC",
+    "contact_sheet_url": "https://drive.google.com/file/d/1JcwmbAs86FpxQFUvyV_dAH1BPjHjmouC/view?usp=drivesdk",
+    "contact_sheet_bytes": 609906,
+    "contact_sheet_dimensions": [1600, 1080],
+    "lock_id": "1WEWtpz4DtTR_WXC4Va18cF05Te7uhbPE"
+  },
+  "geometry_and_pbr_metrics": {
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "total_tris": 3378,
+    "tri_budget": "400-3500",
+    "total_verts_welded": 6513,
+    "materials_count": 1,
+    "draw_calls_per_level": 1,
+    "indices_type": "100% UINT16",
+    "double_sided": false,
+    "level_stats": {
+      "Level_1": {"tris": 732, "verts": 1469, "bbox_m": [5.4, 4.06, 4.8], "min_y": 0.0, "pivot_xz": [0.0, 0.0], "degen_tris": 0, "welded_dihedral_gt55": 0},
+      "Level_2": {"tris": 1070, "verts": 2075, "bbox_m": [6.8, 5.3522, 6.545], "min_y": 0.0, "pivot_xz": [0.0, 0.0], "degen_tris": 0, "welded_dihedral_gt55": 0},
+      "Level_3": {"tris": 1576, "verts": 2969, "bbox_m": [8.2, 7.6, 8.095], "min_y": 0.0, "pivot_xz": [0.0, 0.0], "degen_tris": 0, "welded_dihedral_gt55": 0}
+    },
+    "textures": {
+      "format": "4/4 512x512 Pure Lossless PNG (0 JPEG, Adaptive PNG 0-4 + zlib-9)",
+      "albedo_512_bytes": 216768,
+      "normal_512_bytes": 269961,
+      "orm_512_bytes": 139454,
+      "emissive_512_bytes": 34134
+    },
+    "normal_map_lattice_v15": {
+      "method": "7x7x7 8-bit unit-vector lattice search",
+      "max_dev": 0.001429,
+      "mean_dev": 0.000102,
+      "neg_z_pct": 0.0
+    },
+    "tangent_and_integrity": {
+      "max_tangent_ortho_err": 5.96e-8,
+      "degen_tris": 0,
+      "nan_inf_cnt": 0,
+      "buffer_view_alignment_4b": true,
+      "orphan_images": 0
+    }
+  },
+  "qa_gates": {
+    "pg30_hard_gates": "16/16 PASS",
+    "glb_hard_gates": "20/20 PASS (G1..G20)",
+    "visual_qa": "PASS (verified via view_file: zero floating geometry, zero clipping, grounded props & clean 6-panel framing)"
+  }
+}

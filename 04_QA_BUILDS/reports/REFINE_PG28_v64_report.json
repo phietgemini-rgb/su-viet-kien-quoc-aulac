@@ -1,0 +1,66 @@
+{
+  "schema_version": "64.0.0",
+  "job_id": "REFINE_PG28_v64",
+  "task_id": "PG28",
+  "wave": "v64",
+  "milestone": "WAVE_V64_GRAND_OPENER_PG30_V78_162_OF_162_RECORD_9_34X_RIM",
+  "worker_id": "pg12_f2b6",
+  "schedule_slot": "AULAC_PG12",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "started_at_utc": "2026-12-22T06:32:00Z",
+  "completed_at_utc": "2026-12-22T06:33:20Z",
+  "asset_spec": {
+    "filename": "env_sky_lighting_presets.json",
+    "schema_version": "64.0.0",
+    "bytes": 472166,
+    "delta_bytes_vs_v63": 6192,
+    "sha256": "6dd06076d52c83908ee37436b3fdfae9166e4abf28f3b89e54d13d4cba184da7",
+    "total_top_level_keys": 375,
+    "preserved_v1_v63_keys": 369,
+    "added_v64_keys": 6,
+    "max_depth": 6
+  },
+  "ubo_specification": {
+    "ubo_name": "AuLacLightingV64UBO",
+    "extends": "AuLacLightingV63UBO",
+    "layout": "std140",
+    "ubo_bytes": 3936,
+    "vec4_slots": 246,
+    "total_uniforms": 248,
+    "new_slots": [
+      "S242",
+      "S243",
+      "S244",
+      "S245"
+    ],
+    "offset_range_bytes": [
+      3872,
+      3920
+    ],
+    "rts_rim_contrast_range": [
+      7.78,
+      9.34
+    ],
+    "max_aces_peak_luma": 0.898,
+    "max_lfo_hz": 0.45,
+    "lfo_margin_pct": 64.84
+  },
+  "qa_contact_sheet": {
+    "filename": "PG28_env_sky_lighting_v64_qa.jpg",
+    "bytes": 529174,
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "laplacian_sharpness": 2970.53,
+    "sha256": "348647fb43c5a632291ca45df619950b2765c48748231312be56312ed089cd5f"
+  },
+  "audit_verification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v78.py",
+    "official_audit_pack_sha256": "88e3a4cdf9363b0add56b86df2a9f1828900cab6bb673331bf8dca9a1916d485",
+    "self_tests": "288/288 PASS",
+    "json_gates": "71/71 PASS",
+    "jpg_gates": "71/71 PASS",
+    "pg28_self_gates": "20/20 PASS",
+    "combined_applicable_gates": "162/162 PASS"
+  }
+}

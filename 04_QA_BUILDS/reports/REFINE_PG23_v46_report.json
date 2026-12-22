@@ -1,0 +1,183 @@
+{
+  "schema_version": "46.0.0",
+  "version": "46.0.0",
+  "task_id": "REFINE_PG23_v46",
+  "wave": "v46",
+  "pool": "Wave v46 Priority Pool",
+  "asset_id": "PG23",
+  "asset_name": "Da Tang & Vach Da Ven Song Hoang Giang (Hoang Giang River Rocks & Cliffs)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG12",
+  "worker_id": "pg12_e71d",
+  "status": "COMPLETED_164_OF_164_PASS",
+  "locked_at_utc": "2026-12-20T15:17:05Z",
+  "lock_file_id": "1QKuZioGBIhjAzd3766fj6pZghKoDCxs7",
+  "completed_at_utc": "2026-12-20T15:18:36Z",
+  "style_contract": {
+    "contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "art_direction": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)"
+  },
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v46.0.0",
+    "file": "qa_buildings_env_audit_pack_v46.py",
+    "file_id": "1d0Lg7_Ynz8Q2wpp8oIwgR1aySaUfiyKw",
+    "triad_score": "164/164 PASS",
+    "glb_gates": "86/86 PASS",
+    "json_gates": "39/39 PASS",
+    "jpg_gates": "39/39 PASS",
+    "self_tests": "160/160 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV45UBO",
+    "extends": "AuLacLightingV44UBO",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_file_id": "1X71AKoYJNgRHfGxZxXIgvxEVSB_js-Jg",
+    "source_sha256": "9d8ac09b30775b148dbadb440674ce9388e295be7d7b7cb47a5fc2e746fd5d70",
+    "schema_version": "45.0.0",
+    "layout": "std140",
+    "ubo_bytes": 2720,
+    "vec4_slots": 170,
+    "total_uniforms": 172,
+    "primary_bound_slots": [
+      {
+        "slot": 167,
+        "offset_bytes": 2672,
+        "uniform": "uHoangGiangRiverReedDewGlow",
+        "lfo_hz": 0.64,
+        "aces_peak_luma": 0.876,
+        "rts_rim_contrast": 7.3,
+        "target_role": "wet_boulder_moss_collar_bands"
+      },
+      {
+        "slot": 169,
+        "offset_bytes": 2704,
+        "uniform": "uCoLoaCitadelWatchfireAmberRim",
+        "lfo_hz": 0.8,
+        "aces_peak_luma": 0.88,
+        "rts_rim_contrast": 8.2,
+        "target_role": "embankment_night_watch_rim"
+      }
+    ],
+    "secondary_slots_synced": [
+      "Slot 166 uCoLoaTerracottaRoofSunWarmth (0.50 Hz)",
+      "Slot 168 uLacVietBronzeHalberdSpecular (0.74 Hz)"
+    ]
+  },
+  "baseline_v45": {
+    "filename": "env_river_rocks_cliffs_v45.glb",
+    "file_id": "1KkdJHpz0Z71nEvTmMJLFdj-oeaAZOrU_",
+    "sha256": "28788a2daeaafa5808a95ef184268c37acbe1ee9454325872c3535630e16b2d0",
+    "size_bytes": 282048,
+    "buffer_views": 6,
+    "tbn_max_n_err": 2.7251722434229464e-08,
+    "tbn_max_t_err": 3.0768157133209684e-08,
+    "tbn_max_dot_err": 2.9434993553678623e-08,
+    "tbn_max_det_err": 4.202242220863184e-08
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs_v46.glb",
+      "folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "size_bytes": 282048,
+      "size_kb": 275.44,
+      "delta_vs_v45_bytes": 0,
+      "sha256": "9136174e0253efac87b474c5acb251996835984df0a2bc2cc7d64e5783b6e4a3"
+    },
+    "qa_jpg": {
+      "filename": "PG23_river_rocks_cliffs_v46_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 330250,
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "efae52ae39e87af0c97af9a7bd0cbdcc7c71d2072f6666c397b7c1a1829fe80f"
+    },
+    "report_json": {
+      "filename": "REFINE_PG23_v46_report.json",
+      "folder_id": "1v_AIDtexnY-Vej-ryKzjgV15-RIr5oZP"
+    }
+  },
+  "geometry_and_layout": {
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views_total": 6,
+    "bin_bloat_bytes": 0,
+    "extensions_used": [],
+    "total_tris": 1500,
+    "total_verts": 3178,
+    "meshes_count": 3,
+    "draw_calls": 1,
+    "forsyth_lru32_atvr": 1.0
+  },
+  "radiosity_vertex_ao": {
+    "method": "Full-Scene Coupled 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0",
+    "rays_per_vertex": 2048,
+    "bounces": 20,
+    "total_rays": 6508544,
+    "weighted_mean_ao": 0.3839,
+    "min_ao": 0.1922,
+    "max_ao": 0.9569,
+    "max_b20_delta": 0.0,
+    "bit_exact_preserved_vs_v45": true
+  },
+  "tbn_precision": {
+    "method": "Two-Stage Bottleneck-Focused Analytical Spherical-Shell Strict Pareto-Monotonic (±48/±72 ULP)^3 + Exact Det Float32 TBN",
+    "improved_verts_count": 109,
+    "total_optimization_ops": 149,
+    "max_angular_dev_rad": 3.529e-06,
+    "zero_regression": true,
+    "max_n_len_err": 2.7251722434229464e-08,
+    "max_n_len_err_delta_pct": 0.0,
+    "max_t_len_err": 3.0768157133209684e-08,
+    "max_t_len_err_delta_pct": 0.0,
+    "max_dot_err": 2.9434993553678623e-08,
+    "max_dot_err_delta_pct": 0.0,
+    "max_det_err": 4.1369467629337464e-08,
+    "max_det_err_delta_pct": -1.55
+  },
+  "textures_plte8": {
+    "count": 4,
+    "total_png_bytes": 103747,
+    "bit_exact_lossless_vs_v45": true,
+    "pixel_diff_count": 0
+  },
+  "meshes": [
+    {
+      "id": "mesh_1_rocks_cliffs_and_riprap_mesh",
+      "name": "Rocks_Cliffs_And_Riprap_Mesh",
+      "verts": 843,
+      "tris": 550,
+      "ao_mean": 0.5496,
+      "tbn_n_max": 1.4507458567791787e-08,
+      "tbn_t_max": 1.6918209944094542e-08,
+      "tbn_dot_max": 1.3440669188735654e-08,
+      "tbn_det_max": 3.1844983872098e-08
+    },
+    {
+      "id": "mesh_2_riverbank_rammed_earth_mesh",
+      "name": "Riverbank_Rammed_Earth_Mesh",
+      "verts": 181,
+      "tris": 176,
+      "ao_mean": 0.3238,
+      "tbn_n_max": 1.7431108334520218e-08,
+      "tbn_t_max": 1.5088688298803277e-08,
+      "tbn_dot_max": 1.4462590953827348e-08,
+      "tbn_det_max": 2.8278994257391332e-08
+    },
+    {
+      "id": "mesh_3_embankment_ironwood_bamboo_mesh",
+      "name": "Embankment_Ironwood_Bamboo_Mesh",
+      "verts": 2154,
+      "tris": 774,
+      "ao_mean": 0.3241,
+      "tbn_n_max": 2.7251722434229464e-08,
+      "tbn_t_max": 3.0768157133209684e-08,
+      "tbn_dot_max": 2.9434993553678623e-08,
+      "tbn_det_max": 4.1369467629337464e-08
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "job_id": "REFINE_PG21_v19",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_name": "Chạy tự động AULAC PG21",
+  "worker_id": "pg21_b3f7",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-18T07:10:05Z",
+  "status": "PASS",
+  "target_asset": "02_ASSETS_3D/environment/env_bamboo_groves.glb",
+  "category": "environment",
+  "version": "v19.0",
+  "baseline_version": "v18.0",
+  "drive_outputs": {
+    "glb_id": "1z4IIIRR88pkIJgI0Z5Dhwtv8r1wTO_MA",
+    "glb_url": "https://drive.google.com/file/d/1z4IIIRR88pkIJgI0Z5Dhwtv8r1wTO_MA/view?usp=drivesdk",
+    "qa_jpg_id": "1cmKTWVEvlJG4F97mkBe-KkBKmk-Er7V5",
+    "qa_jpg_url": "https://drive.google.com/file/d/1cmKTWVEvlJG4F97mkBe-KkBKmk-Er7V5/view?usp=drivesdk"
+  },
+  "checksums": {
+    "glb_sha256": "7c536ac757d02e654a3009bbf955910e41876ac5bf8cdc53bb9b26c65630f753",
+    "jpg_sha256": "994b1ea26cb66682d204a94ce42952c4a0d22978a54bcef8b1d69cd6bedc54a0"
+  },
+  "upgrades_v19": [
+    "Audit Pack v14.0 G21 repair: symmetrically unfolded all 56 collapsed Night Siege lantern/firefly UV triangles (16 Bamboo_Small, 24 Bamboo_Dense, 16 Bamboo_Border) inside the BR emissive hub -> degen_uv_tris = 0 (0.00%)",
+    "Audit Pack v14.0 G19 compliance: renamed double-sided foliage material to Mat_AulacBambooFoliagePBR_v19 while preserving thin double-sided bamboo canopy",
+    "G8/G20 Gram-Schmidt TANGENT VEC4 orthogonalization (max_ortho_err = 3.69e-08, max_tangent_len_err = 3.78e-08, bbox_meta_max_drift_m = 0.0)",
+    "Albedo v19 painterly polish: ochre-umber basal bamboo-shoot sheath banding, golden-hour sunlit leaf-tip rim highlights, moss-fringed Co Loa root-mound soil edge",
+    "Normal v19 crisp culm node-ring micro-bevel + 5x5x5 integer unit-sphere lattice search (max_dev = 0.001429, negZ = 0.00%)",
+    "ORM v19 node-ring crevice AO + young-culm wax roughness contrast (R_std = 0.2338, AO_mean = 0.8242, M = 0.00)",
+    "Multi-filter lossless PNG packing reducing GLB size to 972.20 KB (995,528 B <= 1,024 KB)"
+  ],
+  "audit_results": {
+    "audit_pack_v14_glb": { "passed": 22, "total": 22, "score": 100.0, "status": "PASS" },
+    "audit_pack_v14_jpg": { "passed": 7, "total": 7, "score": 100.0, "status": "PASS" },
+    "audit_pack_v13_glb": { "passed": 20, "total": 20, "score": 100.0, "status": "PASS" },
+    "audit_pack_v13_jpg": { "passed": 6, "total": 6, "score": 100.0, "status": "PASS" },
+    "audit_pack_v12_glb": { "passed": 18, "total": 18, "score": 100.0, "status": "PASS" },
+    "audit_pack_v11_glb": { "passed": 16, "total": 16, "score": 100.0, "status": "PASS" }
+  },
+  "metrics": {
+    "size_bytes": 995528,
+    "size_kb": 972.2,
+    "triangles": 1448,
+    "vertices": 2079,
+    "draw_calls": 3,
+    "effective_material_draw_calls": 1,
+    "max_texture_px": 512,
+    "tex_bytes": {
+      "albedo": 324118,
+      "normal": 327225,
+      "orm": 217610,
+      "emissive": 13906
+    },
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "bbox_m": [13.197, 6.25, 4.646],
+    "bbox_meta_max_drift_m": 0.0,
+    "max_ortho_err": 3.69e-08,
+    "max_tangent_len_err": 3.78e-08,
+    "normal_map_max_dev": 0.001429,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_used": 19,
+    "buffer_views_total": 19,
+    "smooth_ratio": 0.6691,
+    "p95_welded_dihedral_deg": 16.64,
+    "orm_ao_mean": 0.8242,
+    "orm_rough_std": 0.2338,
+    "orm_metal_max": 0.0,
+    "albedo_luma_mean": 0.3705,
+    "albedo_luma_std": 0.1202,
+    "albedo_sat_std": 0.1162,
+    "jpg_dimensions": "1600x1060",
+    "jpg_size_bytes": 603422,
+    "jpg_laplacian_sharpness": 2899.09,
+    "jpg_luma_dynamic_range": 0.7741
+  }
+}

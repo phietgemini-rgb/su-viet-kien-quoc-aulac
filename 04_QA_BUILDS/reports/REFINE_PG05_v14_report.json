@@ -1,0 +1,103 @@
+{
+  "job_id": "REFINE_PG05_v14",
+  "task_id": "PG05",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_name": "Chạy tự động AULAC PG06",
+  "worker_id": "pg06_7d4a",
+  "account": "phiet.gemini@gmail.com",
+  "target_version": "v14.0",
+  "supersedes_version": "v13.0",
+  "wave_milestone": "WAVE_v14_COMPLETE_30_OF_30",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v13.py (20 GLB + 6 JPG Hard Gates)",
+  "status": "PASS",
+  "qa_score": 100,
+  "completed_at_utc": "2026-12-18T06:59:45Z",
+  "lock_file_id": "1oPU6VM7hymXCzCqbBauSWk8GhEypnnJ8",
+  "baseline_v13_ref": {
+    "report_file_id": "175wrGbzVwFwMljJ4w66UZrtlYPVNxhSg"
+  },
+  "deliverables": {
+    "glb": {
+      "path": "02_ASSETS_3D/buildings/bld_palace_l1_l3_v14.glb",
+      "drive_file_id": "1ErdS57i3TkeR5KOYQ-IZe57bvXSY2d0I",
+      "view_url": "https://drive.google.com/file/d/1ErdS57i3TkeR5KOYQ-IZe57bvXSY2d0I/view?usp=drivesdk",
+      "size_bytes": 470296,
+      "size_kb": 459.27,
+      "sha256": "a4354b4bb9961ff68c35887cfeab5420b4efe8ecb66131ed48909f71a6b2b4dc"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG05_palace_qa_v14.jpg",
+      "drive_file_id": "18QHbl6kbUjwQTAQauDgtLDPdUCtU-Egj",
+      "view_url": "https://drive.google.com/file/d/18QHbl6kbUjwQTAQauDgtLDPdUCtU-Egj/view?usp=drivesdk",
+      "size_bytes": 518727,
+      "size_kb": 506.57,
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "visually_inspected": true
+    }
+  },
+  "geometry_metrics": {
+    "gltf_spec": "2.0 Core (0 extensions)",
+    "nodes": [
+      "Palace_L1_L3_Root",
+      "Level_1",
+      "Level_2",
+      "Level_3",
+      "Palace_Emissive_FX"
+    ],
+    "triangles_total": 2830,
+    "triangles_budget": "400..3500",
+    "triangles_breakdown": {
+      "Level_1": 384,
+      "Level_2": 502,
+      "Level_3": 864,
+      "Palace_Emissive_FX": 1080
+    },
+    "vertices_total": 3021,
+    "index_type": "100% UINT16 (5123)",
+    "draw_calls": 4,
+    "draw_calls_budget": 4,
+    "smooth_ratio": 0.804,
+    "max_vtx_nrm_dev": 1.19e-7,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "pivot_xz_offset_m": 0.0,
+    "min_y": 0.0,
+    "bbox_span_m": [22.3, 8.17, 5.96],
+    "p95_welded_dihedral_deg": 36.0,
+    "welded_over_55_pct": 0.68,
+    "degen_tri_pct": 0.0,
+    "tangents": "Explicit MikkTSpace VEC4 (max_tangent_dev 1.0e-7, bad_w=0, bbox_drift=0.00000m)",
+    "nan_inf_count": 0
+  },
+  "pbr_atlas_metrics": {
+    "material_name": "Mat_PalaceCoLoa_StylizedPBR_v14",
+    "normal_scale": 1.15,
+    "occlusion_strength": 0.92,
+    "emissive_factor": [1.0, 0.70, 0.25],
+    "double_sided": false,
+    "resolution": "512x512",
+    "format": "4/4 Pure Lossless 24-bit TrueColor PNG (0 JPEG)",
+    "normal_max_dev": 0.002964,
+    "normal_neg_z_pct": 0.0,
+    "orm_ao_mean": 0.8739,
+    "orm_rough_std": 0.2209,
+    "orm_metal_max": 0.9216,
+    "albedo_luma_mean": 0.4505,
+    "albedo_luma_std": 0.125,
+    "albedo_sat_std": 0.2222,
+    "maps_bytes": {
+      "albedo": 123379,
+      "normal": 84451,
+      "orm": 78290,
+      "emissive": 17014
+    }
+  },
+  "audit_pack_v13_verdict": "20/20 GLB PASS (100/100) + 6/6 JPG PASS (100/100)",
+  "v14_upgrades": [
+    "Khép kín 30/30 (100%) Wave v14 toàn dự án với Đại Điện Cổ Loa L1–L3 nâng cấp toàn diện: tăng gấp đôi độ chi tiết hình học lên 2.830 tris / 3.021 verts UINT16 (so với 1.414 tris ở v13) nhưng giảm 42,9% dung lượng GLB xuống 459,27 KB (v13: 804,15 KB), giữ 4/4 Draw Calls.",
+    "Tái dựng kiến trúc cong đặc trưng văn hóa Đông Sơn — Âu Lạc: mái tranh cong hình thuyền Nhà Rông (L1), mái ngói đất nung cong & cờ đỏ viền vàng Hành cung (L2), hai tầng mái ngói trùng diêm uốn cong hình thuyền + Trống Đồng Cổ Loa 12 cạnh trên bệ đá tiền sảnh (L3) và 12 nguồn phát quang 2250K (4 chậu than đồng + 8 đèn lồng cung điện), đạt smooth_ratio = 80,4%, p95_dihedral = 36,0 độ (<=38 độ), 0,00% tam giác suy biến.",
+    "Bộ 4 bản đồ PBR 512x512 Pure Lossless PNG chuẩn Stylized PBR Painterly Realism v2.0 (ngói đất nung phủ rêu nhẹ, mái tranh vàng đất, gỗ lim, sơn son thếp vàng, đá nền Cổ Loa, đồng Đông Sơn họa tiết mặt trời ánh kim 0,92 và kênh phát quang 2250K) kèm lưới pháp tuyến 8-bit max_dev = 0,002964 và đạt 20/20 GLB + 6/6 JPG (100/100)."
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "task_id": "REFINE_PG24_v35",
+  "asset_id": "PG24",
+  "asset_name": "Thuyen Go Dan Sinh Au Lac (Civil Wooden Boats - 3 Vessels)",
+  "wave": "Wave v35 Priority Pool (13/13 COMPLETE)",
+  "version": "35.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG06",
+  "worker_id": "pg06_5a1e",
+  "status": "COMPLETED",
+  "completed_utc": "2026-12-19T19:36:00Z",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb": {
+      "filename": "env_wooden_boats_civil_v35.glb",
+      "drive_id": "1YaRJOfopPisrvOUVWjS_3TIzbxwFOPGj",
+      "view_url": "https://drive.google.com/file/d/1YaRJOfopPisrvOUVWjS_3TIzbxwFOPGj/view?usp=drivesdk",
+      "size_bytes": 557344,
+      "size_kb": 544.28,
+      "delta_vs_v34_bytes": 0,
+      "sha256": "90cdee912250619ca980f6acd666b667069bd1a8bce4c856a8192eae32a975b1"
+    },
+    "contact_sheet_jpg": {
+      "filename": "PG24_wooden_boats_civil_v35_qa.jpg",
+      "drive_id": "1FAL7pvmhJZt2cchwmuEmCyt4TFVJ-3XD",
+      "view_url": "https://drive.google.com/file/d/1FAL7pvmhJZt2cchwmuEmCyt4TFVJ-3XD/view?usp=drivesdk",
+      "size_bytes": 558728,
+      "dimensions": "1600x1200",
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "9616fece6202a6df7595cfcff8559fc7226634538d0e194fea4b539fee8a558d",
+      "visual_qa_status": "PASS_3_VESSELS_SIDE_BY_SIDE_ZERO_OVERLAP"
+    },
+    "lock_file_id": "10xsj4cwE63tJf-UgPBS50OYFCBYP69AB"
+  },
+  "baseline_v34": {
+    "filename": "env_wooden_boats_civil_v34.glb",
+    "drive_id": "1vPf-3phjaTa8umQfyIorniklFTkZQVpa",
+    "size_bytes": 557344,
+    "sha256": "99c870c5cf03da4567bdf09eb7003af892ca8542f464040133d7306de8305d06"
+  },
+  "upgrades_v35": {
+    "vbo_layout": "52-Byte Interleaved Core glTF 2.0 VBO (10 BVs, 0 B BIN bloat, explicit mode=4, G61-G64 PASS)",
+    "tbn_3ulp_optimization": {
+      "algorithm": "3-Pass Float64 Gram-Schmidt + Ultra-Deep 3,600-Pair Coupled Joint 3D (±3 ULP)^3 Float32 TBN",
+      "max_normal_len_err": 2.6006e-08,
+      "max_tangent_len_err": 2.8328e-08,
+      "max_ortho_err": 2.3555e-08,
+      "max_det_err": 6.8456e-08,
+      "v34_baseline": {
+        "max_normal_len_err": 2.6487e-08,
+        "max_tangent_len_err": 2.8328e-08,
+        "max_ortho_err": 2.3991e-08
+      }
+    },
+    "vertex_ao_and_cache": {
+      "rays_total": 12601344,
+      "bounces": 4,
+      "mean_ao": 0.4947,
+      "vessels": {
+        "Fishing_Boat_Nan": {"tris": 749, "verts": 1623, "ao_mean": 0.4822, "acmr_lru32": 2.1669, "atvr_lru32": 1.0},
+        "Supply_Raft_Bamboo": {"tris": 1154, "verts": 2460, "ao_mean": 0.5332, "acmr_lru32": 2.1317, "atvr_lru32": 1.0},
+        "Cargo_Boat_Canopy": {"tris": 944, "verts": 2070, "ao_mean": 0.4587, "acmr_lru32": 2.1928, "atvr_lru32": 1.0}
+      }
+    },
+    "textures": "4/4 PLTE8 PNG 512x512 bit-exact lossless floor (normal_map_max_dev=0.000015, neg_z=0.0%)",
+    "ubo_sync": {
+      "name": "AuLacLightingV35UBO",
+      "source_file": "env_sky_lighting_presets.json",
+      "source_version": "35.0.0",
+      "drive_id": "1f5tMcadAeLZd7OQyBgmmoYVxzMaAp_9f",
+      "std140_bytes": 2080,
+      "vec4_slots": 130,
+      "uniform_count": 132,
+      "slots_126_129": [
+        "uCoLoaTerracottaTileDewIridescence",
+        "uLacVietBambooWovenScreenSubsurface",
+        "uDongSonBronzeDrumGildedSpecular",
+        "uAuLacRiverFogTorchVolumetricScatter"
+      ],
+      "max_lfo_hz": 1.00,
+      "aces_peak_luma": 0.900
+    }
+  },
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v35.0.0",
+    "filename": "qa_buildings_env_audit_pack_v35.py",
+    "drive_id": "1AMVnSK2KHvYGXpe1ypWKjxHL2eSLXLmq",
+    "triad_summary": {
+      "glb_passed": 64,
+      "glb_total": 64,
+      "json_passed": 28,
+      "json_total": 28,
+      "jpg_passed": 28,
+      "jpg_total": 28,
+      "total_passed": 120,
+      "total_gates": 120,
+      "all_pass": true
+    }
+  }
+}

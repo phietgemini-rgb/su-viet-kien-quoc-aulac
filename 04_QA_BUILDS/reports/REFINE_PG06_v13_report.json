@@ -1,0 +1,93 @@
+{
+  "task_id": "REFINE_PG06_v13",
+  "base_task_id": "PG06",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG09",
+  "worker_id": "pg09_c81d",
+  "account": "phiet.gemini@gmail.com",
+  "version": "v13.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "triad_standard": "PG30 v13 G01..G16 (16/16 PASS)",
+  "supersedes_report_id": "166FcciAKr8ke4371gIhqbN8nYwkd9nsr",
+  "completed_at_utc": "2026-12-18T05:05:30Z",
+  "status": "PASS",
+  "qa_score": 100,
+  "deliverables": {
+    "glb_model": {
+      "filename": "bld_house_l1_l3_v13.glb",
+      "drive_file_id": "1RKlFaoR3x9K4n13mr_JBjfAZ54Ca4jng",
+      "drive_url": "https://drive.google.com/file/d/1RKlFaoR3x9K4n13mr_JBjfAZ54Ca4jng/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "file_size_bytes": 667768,
+      "file_size_kb": 652.12,
+      "sha256": "84ad24cf231efa834cd9ed4e99fe00f0def9a8b014a41dfa86dfee04050bdb86"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG06_house_qa_v13.jpg",
+      "drive_file_id": "1qcsMX1CsQS0EMdOpIXH2VSgpZwaPA4gn",
+      "drive_url": "https://drive.google.com/file/d/1qcsMX1CsQS0EMdOpIXH2VSgpZwaPA4gn/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1080",
+      "quality": "JPEG Q95",
+      "file_size_bytes": 742686,
+      "panels": 6,
+      "inline_displayed": true
+    },
+    "lock_file": {
+      "filename": "REFINE_PG06_v13.lock.json",
+      "drive_file_id": "15p_JaEuxN1cAbhpPP1VseYCOSaRUNGLM",
+      "drive_url": "https://drive.google.com/file/d/15p_JaEuxN1cAbhpPP1VseYCOSaRUNGLM/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "canonical_hierarchy": [
+      "HouseAuLac_Root",
+      "HouseAuLac_Root/Level_1/House_Stilt_Thatch_L1",
+      "HouseAuLac_Root/Level_2/House_LimWood_Veranda_L2",
+      "HouseAuLac_Root/Level_3/House_Noble_LacHau_L3"
+    ],
+    "total_triangles": 3306,
+    "triangle_budget": "400-3500",
+    "total_vertices": 6626,
+    "index_type": "UINT16",
+    "draw_calls_per_level": 1,
+    "total_draw_calls": 3,
+    "materials_count": 1,
+    "material_name": "mat_aulac_house_l1_l3_pbr_v13",
+    "textures": {
+      "format": "Pure Lossless PNG (4x 512x512, 8-tile 4x2 unified atlas, Adaptive PNG 0-4 + zlib-9, 0 JPEG)",
+      "channels": ["baseColor", "normal", "occlusionRoughnessMetallic", "emissive"],
+      "bytes": {
+        "tex_house_albedo_v13": 123945,
+        "tex_house_normal_v13": 130257,
+        "tex_house_orm_v13": 57286,
+        "tex_house_emissive_v13": 13950
+      }
+    },
+    "normal_map_max_dev": 0.002964,
+    "normal_map_max_dev_v12": 0.005353,
+    "normal_map_mean_z": 0.9873,
+    "normal_map_neg_z_pct": 0.0,
+    "orm_ao_mean": 189.8,
+    "orm_rough_mean": 165.1,
+    "orm_metal_mean": 37.2,
+    "tangents": "Orthonormal MikkTSpace VEC4 TANGENT (max_ortho_err: 5.96e-8 < 1e-5)",
+    "welded_dihedral_gt55_pct": 0.0,
+    "max_welded_dihedral_deg": 44.8,
+    "g15_max_pivot_xz_m": 0.0,
+    "g16_4byte_aligned_zero_orphans": true,
+    "level_breakdown": {
+      "Level_1": {"node": "House_Stilt_Thatch_L1", "triangles": 934, "added_tris": 192, "vertices": 1764, "draw_calls": 1, "min_y": 0.0, "max_y": 5.2417, "pivot_xz_m": [0.0, 0.0]},
+      "Level_2": {"node": "House_LimWood_Veranda_L2", "triangles": 950, "added_tris": 192, "vertices": 1914, "draw_calls": 1, "min_y": 0.0, "max_y": 5.5676, "pivot_xz_m": [0.0, 0.0]},
+      "Level_3": {"node": "House_Noble_LacHau_L3", "triangles": 1422, "added_tris": 240, "vertices": 2948, "draw_calls": 1, "min_y": 0.0, "max_y": 7.3427, "pivot_xz_m": [0.0, 0.0]}
+    },
+    "hard_gates_passed": "16/16"
+  },
+  "v13_upgrades_over_v12": [
+    "Hiệu chuẩn Normal Map trên lưới đơn vị (unit-lattice selective snapping) giảm sai lệch độ dài vector pháp tuyến max_dev 1,81 lần từ 0.005353 xuống 0.002964 (< 0.003) với 0.0000% kênh Z âm.",
+    "Chuẩn hóa tuyệt đối tâm trục G15 XZ = (0.0000, 0.0000) m và chân đế min_y = 0.0000 m trên cả 3 cấp độ L1–L3 (khắc phục độ lệch Z 0.165–0.32 m ở v12), giữ 0.00% góc nhị diện hàn > 55 độ (max 44.80 độ) và tiếp tuyến MikkTSpace VEC4 trực giao (max_ortho_err: 5.96e-8).",
+    "Bổ sung +624 tam giác chi tiết kiến trúc Lạc Việt đặc trưng (3,306/3,500 tris, 3/4 DC): L1 thêm chóp tre đầu mái chéo & cặp chum gốm Đông Sơn; L2 thêm cặp đèn lồng hiên phát sáng Emissive, chóp nóc gỗ lim & 4 tảng đá ong góc nền; L3 thêm cặp đầu đao chim Lạc đồng Đông Sơn, cặp đèn lồng cung điện & giá cờ đuôi nheo sơn son thếp vàng.",
+    "Nén lại không suy hao 4x 512x512 Pure Lossless PNG (0 JPEG) bằng bộ lọc thích ứng PNG 0–4 + zlib-9 (tiết kiệm -2,402 B riêng kênh Albedo) với tổng dung lượng GLB gọn 652.12 KB (<= 1,500 KB)."
+  ]
+}

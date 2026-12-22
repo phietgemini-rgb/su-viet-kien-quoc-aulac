@@ -1,0 +1,106 @@
+{
+  "report_version": "19.0",
+  "task_id": "REFINE_PG16_v19",
+  "asset_code": "PG16",
+  "asset_name": "De Tri Thuy & Cong Hao Nuoc Au Lac (L1-L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG11",
+  "worker_id": "pg11_9b7e",
+  "status": "QA_PASS",
+  "created_at_utc": "2026-12-18T14:13:45Z",
+  "lock_acquired_at_utc": "2026-12-18T14:10:41Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v18.py",
+    "version": "18.0",
+    "drive_file_id": "1nb9Le-tNCE7GidKn0JJ0MFl0DctMhMFQ",
+    "sha256": "9f6ff7acd7823def4487629914c7ab7eee9480013eaa3c7c45cb247e29049447",
+    "triad_total_gates": 52,
+    "glb_gates_before_v18": "26/30 FAIL (G8, G9, G20, G27)",
+    "glb_gates_after_v19": "30/30 PASS (G1..G30)",
+    "jpg_gates_after_v19": "11/11 PASS (I1..I11)",
+    "visual_inspection": "PASS"
+  },
+  "baseline_v18": {
+    "glb_filename": "bld_dyke_sluice.glb",
+    "glb_drive_id": "15no1WxcqDaSmR2Ee195FiOSIbN1162v4",
+    "glb_size_bytes": 692936,
+    "glb_tris": 3490,
+    "glb_verts": 10470,
+    "report_drive_id": "1LjvV93yCwrPuOxrOwB1c4UAZPivQX_MV"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v19.glb",
+      "drive_file_id": "1q7YxNoMko_G50ReLCyoOIWfSQ-QopqKD",
+      "view_url": "https://drive.google.com/file/d/1q7YxNoMko_G50ReLCyoOIWfSQ-QopqKD/view?usp=drivesdk",
+      "size_bytes": 972728,
+      "size_kb": 949.93,
+      "delta_vs_v18_bytes": 279792,
+      "sha256": "c489ac39c28d5ca05f87cbc49a23e150e5acc5a428ef2b7655d89908a3bacac7"
+    },
+    "contact_sheet": {
+      "filename": "PG16_dyke_qa_v19.jpg",
+      "drive_file_id": "1id-6zm_x9v78SXWCULJNGYtpOXTkXCyn",
+      "view_url": "https://drive.google.com/file/d/1id-6zm_x9v78SXWCULJNGYtpOXTkXCyn/view?usp=drivesdk",
+      "size_bytes": 538307,
+      "size_kb": 525.69,
+      "dimensions": "1600x1200",
+      "sha256": "5ec28219310cc9335992a3b6b6afa3721dc819ecabfa085e78c832f20475e793"
+    },
+    "lock_file_id": "1qvkYKMAtYPAKxrEu2KL5QiZ1biukq_uu"
+  },
+  "upgrades_v19": [
+    "Resolved all 4 failing PG30 v18.0 hard gates on PG16 (26/30 FAIL -> 30/30 GLB PASS): G8_VEC4_TANGENTS_ORTHO, G9_PBR_TEXTURES_PNG_512, G20_TANGENT_BBOX_SYNC, and G27_VERTEX_COLOR_AO_AND_INDEX_TYPE_GUARD.",
+    "Welded duplicate vertices across L1-L3 (10,470 -> 7,140 verts, -31.8%) with compact UINT16 indices, 0 B binary bloat, and 1/4 Draw Calls while preserving exact 3,490/3,500 tris (99.71% Hero budget).",
+    "Computed exact MikkTSpace-compatible orthogonal VEC4 TANGENT (max_ortho_err 7.39e-08, max_tangent_len_err 3.84e-08) with synchronized min/max accessor metadata (0.0 m drift).",
+    "Upgraded tex_albedo from lossy JPEG to 512x512 lossless PNG (4/4 lossless PNG PBR atlas) and re-normalized tex_normal reducing normal_map_max_dev by 65.6% (0.011244 -> 0.003868).",
+    "Baked per-vertex Ambient Occlusion (COLOR_0 VEC4) across all 3 meshes (Level_1..Level_3, vertex_ao_mean 0.6171) combining ground-contact, sky hemisphere, and spatial crevice occlusion."
+  ],
+  "glb_metrics": {
+    "total_tris": 3490,
+    "tri_budget": 3500,
+    "total_verts": 7140,
+    "draw_calls": 1,
+    "draw_call_budget": 4,
+    "total_primitives": 3,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 7.39e-08,
+    "max_tangent_len_err": 3.84e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 0.003868,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 22,
+    "buffer_views_used": 22,
+    "mean_winding_dot": 0.9999,
+    "bin_bloat_bytes": 0,
+    "orm_roughness_mean": 0.6753,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.6171,
+    "png_sizes_bytes": {
+      "albedo": 206212,
+      "normal": 153688,
+      "orm": 106020,
+      "emissive": 23058
+    }
+  },
+  "jpg_metrics": {
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.8287,
+    "rgb_std": 0.2079,
+    "laplacian_sharpness": 1855.75,
+    "chroma_spread": 0.134,
+    "luma_entropy_bits": 5.549,
+    "midtone_spread": 0.4779,
+    "rgb_channel_ratio": 1.085,
+    "edge_density": 0.1117,
+    "bytes_per_pixel": 2.2429,
+    "min_quadrant_std": 0.1573
+  }
+}

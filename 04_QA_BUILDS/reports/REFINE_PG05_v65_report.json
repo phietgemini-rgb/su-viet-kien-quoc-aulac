@@ -1,0 +1,145 @@
+{
+  "schema_version": "65.0.0",
+  "task_id": "REFINE_PG05_v65",
+  "base_task_id": "PG05",
+  "asset_name": "Điện An Dương Vương (L1-L3)",
+  "wave": "v65",
+  "worker_id": "pg19_2bdb",
+  "owner": "phiet.gemini@gmail.com",
+  "generated_at_utc": "2026-12-22T09:05:30Z",
+  "art_style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "deliverables": {
+    "glb_filename": "bld_palace_l1_l3_v65.glb",
+    "glb_bytes": 380960,
+    "glb_size_delta_vs_v64_bytes": 0,
+    "bin_size_delta_vs_v64_bytes": 0,
+    "qa_jpg_filename": "PG05_palace_l1_l3_v65_qa.jpg",
+    "qa_jpg_bytes": 521682,
+    "qa_jpg_resolution": "1600x1200",
+    "qa_jpg_format": "JPEG Q95, RGB 4:4:4 (subsampling=0), Baseline SOF0, EXIF Orientation=1"
+  },
+  "geometry_and_pbr_metrics": {
+    "triangles": 3500,
+    "vertices": 6411,
+    "meshes": 4,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "materials": 1,
+    "textures_plte8_png": 4,
+    "coordinate_system": "+Y Up, +Z Forward, 1 unit = 1m, pivot bottom-center (0.0, 0.0, 0.0)",
+    "nan_inf_count": 0
+  },
+  "tbn_optimization": {
+    "method": "5-Pass Multi-Scale Dense SO(3) Tangent-Disk (51..91) + 3x3x3 +-1 ULP + Orthogonal Circle (3,201..10,001-pt) Strict Pareto",
+    "unique_groups_total": 2208,
+    "groups_optimized": 358,
+    "vertices_optimized": 585,
+    "max_angular_deviation_rad": 0.0034314,
+    "regressions": 0,
+    "baseline_v64": {
+      "normal_unit_max_err": 1.4833634320865485e-10,
+      "tangent_unit_max_err": 1.4678436244253135e-10,
+      "ortho_dot_max_err": 1.5162315847305763e-10,
+      "det_unit_max_err": 1.5479251214145506e-10
+    },
+    "upgraded_v65": {
+      "normal_unit_max_err": 1.1892486995179752e-10,
+      "tangent_unit_max_err": 1.1899281560090458e-10,
+      "ortho_dot_max_err": 1.4191625652415496e-10,
+      "det_unit_max_err": 1.1733458649132444e-10
+    },
+    "delta_pct_vs_v64": {
+      "normal_pct": -19.83,
+      "tangent_pct": -18.93,
+      "ortho_pct": -6.4,
+      "det_pct": -24.2
+    },
+    "per_mesh": {
+      "Mesh_Level_1": {
+        "tris": 572,
+        "verts": 984,
+        "v64": {
+          "n": 9.620215735139936e-11,
+          "t": 1.06271991207052e-10,
+          "nt": 1.3374773510932414e-10,
+          "det": 1.0526768345897608e-10
+        },
+        "v65": {
+          "n": 9.582867832591546e-11,
+          "t": 9.155232127966428e-11,
+          "nt": 1.2189987907973432e-10,
+          "det": 9.955614110879196e-11
+        }
+      },
+      "Mesh_Level_2": {
+        "tris": 716,
+        "verts": 1281,
+        "v64": {
+          "n": 1.0511724823913937e-10,
+          "t": 1.0629974678266763e-10,
+          "nt": 1.3381379337928934e-10,
+          "det": 1.0883138834572037e-10
+        },
+        "v65": {
+          "n": 1.0511724823913937e-10,
+          "t": 1.0467715583217796e-10,
+          "nt": 1.2718648356724316e-10,
+          "det": 1.0883138834572037e-10
+        }
+      },
+      "Mesh_Level_3": {
+        "tris": 1850,
+        "verts": 3396,
+        "v64": {
+          "n": 1.4833634320865485e-10,
+          "t": 1.4678436244253135e-10,
+          "nt": 1.5162315847305763e-10,
+          "det": 1.5479251214145506e-10
+        },
+        "v65": {
+          "n": 1.0873546507639276e-10,
+          "t": 1.1431455781973909e-10,
+          "nt": 1.2785028591366654e-10,
+          "det": 1.1733458649132444e-10
+        }
+      },
+      "Mesh_Palace_Emissive_FX": {
+        "tris": 362,
+        "verts": 750,
+        "v64": {
+          "n": 1.2680301253453763e-10,
+          "t": 1.1899281560090458e-10,
+          "nt": 1.4191625652415496e-10,
+          "det": 1.0041723008669123e-10
+        },
+        "v65": {
+          "n": 1.1892486995179752e-10,
+          "t": 1.1899281560090458e-10,
+          "nt": 1.4191625652415496e-10,
+          "det": 9.654332888686668e-11
+        }
+      }
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV65UBO",
+    "schema_version": "65.0.0",
+    "std140_bytes": 4000,
+    "vec4_slots": 250,
+    "new_slots": "S246-S249",
+    "rts_rim_contrast_range": "7.86x-9.40x",
+    "max_lfo_hz": 0.44,
+    "aces_peak_luma": 0.899
+  },
+  "audit_certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v80.py",
+    "audit_pack_version": "80.0.0",
+    "glb_gates": "154/154",
+    "jpg_gates": "73/73",
+    "json_gates": "73/73",
+    "triad_total": "300/300",
+    "all_pass": true
+  },
+  "status": "PASS",
+  "elapsed_seconds": 33.49
+}

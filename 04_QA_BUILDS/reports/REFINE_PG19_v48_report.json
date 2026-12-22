@@ -1,0 +1,123 @@
+{
+  "schema_version": "48.0.0",
+  "version": "48.0.0",
+  "task_id": "REFINE_PG19_v48",
+  "asset_id": "PG19",
+  "asset_name": "Kỳ Đài Trống Đồng Ngọc Lũ (Hero Shrine)",
+  "wave": "v48",
+  "worker_id": "pg19_7b3f",
+  "run_number": 76,
+  "completed_at_utc": "2026-12-20T18:21:10Z",
+  "status": "PASS",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v47.0.0",
+    "file": "qa_buildings_env_audit_pack_v47.py",
+    "drive_id": "11pc0t5vwLeLx4UudO5Wp5UyWKz21w1fY",
+    "glb_gates": "88/88",
+    "json_gates": "40/40",
+    "jpg_gates": "40/40",
+    "total_gates": "168/168",
+    "all_pass": true
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_shrine_bronze_drum_v48.glb",
+      "drive_id": "1TxSm8ONY9DfPpM7kZKqjbCA10y0xNiX5",
+      "view_url": "https://drive.google.com/file/d/1TxSm8ONY9DfPpM7kZKqjbCA10y0xNiX5/view?usp=drivesdk",
+      "size_bytes": 418720,
+      "delta_bytes_vs_v47": 0,
+      "json_chunk_bytes": 4704,
+      "bin_chunk_bytes": 413988,
+      "bin_bloat_bytes": 0,
+      "sha256": "021cc07d883d2a3b01f7f4358e50ea63715684773ba302846277ed4bb61333b4"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG19_shrine_bronze_drum_v48_qa.jpg",
+      "drive_id": "1JPztYRb0fcQhZHlSSTD36Jaq6DmyPk8e",
+      "view_url": "https://drive.google.com/file/d/1JPztYRb0fcQhZHlSSTD36Jaq6DmyPk8e/view?usp=drivesdk",
+      "size_bytes": 503590,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 1966.29,
+      "sha256": "fa7572f92882cd788752e9517082ac8e5cf7b55a7bc59c13520f224ba9b9549d"
+    },
+    "baseline_v47": {
+      "filename": "bld_shrine_bronze_drum_v47.glb",
+      "drive_id": "1r4RtHDG7U7MhipBJk8EiifgS4GadzX8I",
+      "size_bytes": 418720,
+      "sha256": "359fcf99d95301baf42dc2ccaf6cb27ff66b0ee0b3331a612cead791ce9d0380"
+    }
+  },
+  "geometry_and_pbr": {
+    "triangles": 3500,
+    "vertices": 4822,
+    "meshes": [
+      "Shrine_Sun_Plinth",
+      "Hero_NgocLu_Bronze_Drum",
+      "Ceremonial_Pavilion_Pillars",
+      "Sacred_Braziers_Emissive"
+    ],
+    "draw_calls": 1,
+    "buffer_layout": "Unified Single 52B Interleaved Core VBO + Unified UINT16 IBO (6 BufferViews, 0 extensions)",
+    "forsyth_lru32": {
+      "atvr": 1.0,
+      "mean_acmr": 1.3792
+    },
+    "textures": {
+      "count": 4,
+      "format": "PLTE8 PNG lossless",
+      "total_bytes": 142236
+    },
+    "radiosity_ao": {
+      "attribute": "COLOR_0",
+      "bounces": 20,
+      "total_rays": 9875456,
+      "b20_delta": 0.0
+    }
+  },
+  "tbn_optimization": {
+    "method": "2-Pass Analytical Spherical-Shell + Tangent-Plane Closure (N.T=0) + All-Axis +-1/+-2 ULP Strict Global-Safe Pareto-Monotonic Float32 TBN",
+    "improved_passes": 1533,
+    "bottleneck_verts": 924,
+    "max_ang_rad": 4.2e-05,
+    "records_broken": "4/4",
+    "regressions": 0,
+    "metrics_v47_to_v48": {
+      "max_norm_N_err": {
+        "v47": 1.7105389216176548e-08,
+        "v48": 1.6051290407936847e-08,
+        "delta_pct": -6.16
+      },
+      "max_norm_T_err": {
+        "v47": 2.5823694294047073e-08,
+        "v48": 2.4011026056314222e-08,
+        "delta_pct": -7.02
+      },
+      "max_abs_N_dot_T": {
+        "v47": 1.345857036927356e-08,
+        "v48": 5.112722599454056e-09,
+        "delta_pct": -62.01
+      },
+      "max_det_err": {
+        "v47": 6.888170811514271e-08,
+        "v48": 5.346675968631587e-08,
+        "delta_pct": -22.38
+      }
+    }
+  },
+  "lighting_contract": {
+    "ubo": "AuLacLightingV47UBO",
+    "std140_bytes": 2848,
+    "vec4_slots": 178,
+    "uniforms": 180,
+    "active_slots": "174-177",
+    "primary_bound_slots": [
+      "S176: uLacVietCrossbowBronzeBoltGlint (0.70 Hz, Rim 7.84x, ACES 0.876)",
+      "S177: uCoLoaInnerPalaceHearthAmberRim (0.76 Hz, Rim 8.32x, ACES 0.878)"
+    ],
+    "preset_file_id": "1UZCD6YlyUwYK0PJkEtyAAJa_x7e8Nfba",
+    "preset_sha256": "9833091d14a32a4077c5960485cd859450d83733e3a494a958e1f17938c35f94"
+  }
+}

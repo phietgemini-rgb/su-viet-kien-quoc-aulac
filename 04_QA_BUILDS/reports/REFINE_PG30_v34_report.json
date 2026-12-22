@@ -1,0 +1,63 @@
+{
+  "task_id": "REFINE_PG30_v34",
+  "asset_id": "PG30",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg30_9708",
+  "schedule_id": "AULAC_PG30",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-19T17:01:20Z",
+  "version": "34.0.0",
+  "schema_version": "34.0.0",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "supersedes_file_id": "17jQgEUZzNl4dMzzx45N_pZvCo1JigMEd",
+  "deliverables": {
+    "audit_pack_script": {
+      "title": "qa_buildings_env_audit_pack_v34.py",
+      "file_id": "1s_h2DbR0e-yhR6LSGqpIJb6JEtf-GPCB",
+      "view_url": "https://drive.google.com/file/d/1s_h2DbR0e-yhR6LSGqpIJb6JEtf-GPCB/view?usp=drivesdk",
+      "bytes": 209117,
+      "lines": 4398,
+      "sha256": "f6fe9e90ff518e87439a07f8f9cdf9a07a39850ff31c4babb57dad28fe7157bc"
+    },
+    "qa_contact_sheet": {
+      "title": "PG30_audit_v34_qa.jpg",
+      "file_id": "1H_DDNEqyx90Clt0ydwewm87da5m7wxnO",
+      "view_url": "https://drive.google.com/file/d/1H_DDNEqyx90Clt0ydwewm87da5m7wxnO/view?usp=drivesdk",
+      "bytes": 917526,
+      "dimensions": "1600x1200",
+      "sha256": "fa665769ecf63bed44a154cc61df2a64f730e3450c1e121e1e9e25add78e1a32"
+    }
+  },
+  "triad_hard_gates": {
+    "total": 116,
+    "glb_gates": 62,
+    "json_gates": 27,
+    "jpg_gates": 27,
+    "new_v34_gates": [
+      "G61_GLB_MESH_PRIMITIVE_MODE_AND_INDICES_TYPE_GUARD",
+      "G62_GLB_SCENE_NODE_HIERARCHY_ACYCLIC_AND_VALID_GUARD",
+      "J27_JSON_FINITE_NUMBERS_AND_NO_TRAILING_WS_GUARD",
+      "I27_JPEG_DHT_HUFFMAN_KRAFT_VALIDITY_GUARD"
+    ],
+    "multi_version_resolver": "v170 -> v1"
+  },
+  "self_tests": {
+    "passed": 112,
+    "total": 112,
+    "new_v34_tests": [
+      "T109_GLB_G61_NON_TRIANGLE_MODE_REJECTED",
+      "T110_GLB_G62_CYCLIC_NODE_HIERARCHY_REJECTED",
+      "T111_JSON_J27_TRAILING_WHITESPACE_REJECTED",
+      "T112_JPG_I27_DHT_KRAFT_OVERFLOW_REJECTED"
+    ]
+  },
+  "live_triad_benchmark": {
+    "live_glb": "bld_river_dock_l1_l3_v33.glb (62/62 PASS)",
+    "live_json": "buildings_catalog_v33.json (27/27 PASS)",
+    "self_jpg": "PG30_audit_v34_qa.jpg (27/27 PASS)",
+    "combined_triad_score": "116/116 PASS",
+    "visual_inspection": "PASS (zero overlap, zero clipping, crisp contrast)"
+  },
+  "lock_file_id": "13d1lL_Cq0XtSOK0xZPM5n8BV5ShWpODl"
+}

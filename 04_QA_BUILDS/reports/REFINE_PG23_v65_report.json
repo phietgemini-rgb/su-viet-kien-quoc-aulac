@@ -1,0 +1,187 @@
+{
+  "schema_version": "2.1.0",
+  "version": "65.0.0",
+  "task_id": "REFINE_PG23_v65",
+  "asset_slot": "PG23",
+  "wave": "v65",
+  "wave_milestone": "WAVE_v65_PRIORITY_POOL_FULL_QUAD_SUB_6E11",
+  "worker_id": "pg14_ed36",
+  "schedule_name": "AULAC_PG14",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v80.py",
+    "version": "80.0.0",
+    "drive_id": "1qrxqLNn2ormjk7Am-r9I5f_yrq2BSFTJ",
+    "triad_hard_gates": "300/300 PASS (154 GLB + 73 JSON + 73 JPG)",
+    "self_tests": "296/296 PASS"
+  },
+  "timestamps": {
+    "started_utc": "2026-12-22T08:41:00Z",
+    "completed_utc": "2026-12-22T08:45:33Z",
+    "elapsed_seconds": 3.15
+  },
+  "asset_metadata": {
+    "filename": "env_river_rocks_cliffs_v65.glb",
+    "baseline_filename": "env_river_rocks_cliffs_v64.glb",
+    "baseline_drive_id": "12upCNGrvZUUlBM8P9C6L0JqTziBA4wkd",
+    "file_size_bytes": 282044,
+    "byte_delta_vs_v64": 0,
+    "bin_chunk_bloat_bytes": 0,
+    "generator": "AULAC_PG23_v65(pg14_ed36)",
+    "extras": {
+      "id": "PG23_v65",
+      "w": "pg14_ed36",
+      "audit": "PG30_v80_300",
+      "ubo": "AuLacV64UBO_3936B_S242_245",
+      "ao": "2048R20B_6508544",
+      "tbn": "QSUB_v65"
+    }
+  },
+  "geometry_and_pbr_summary": {
+    "total_triangles": 1500,
+    "total_vertices": 3178,
+    "mesh_modules": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B VBO + UINT16 IBO",
+    "textures_plte8_lossless_count": 4,
+    "textures_total_bytes": 103747,
+    "per_mesh_breakdown": [
+      {
+        "name": "Rocks_Cliffs_And_Riprap_Mesh",
+        "triangles": 550,
+        "vertices": 843,
+        "ao_mean": 0.5496,
+        "max_n_err": 7.500933207893468e-11,
+        "max_t_err": 7.41535721715536e-11,
+        "max_nt_err": 7.954037428703487e-11,
+        "max_det_err": 1.1416889655890827e-10
+      },
+      {
+        "name": "Riverbank_Rammed_Earth_Mesh",
+        "triangles": 176,
+        "vertices": 181,
+        "ao_mean": 0.3238,
+        "max_n_err": 6.435785238068092e-11,
+        "max_t_err": 6.588196654888634e-11,
+        "max_nt_err": 7.538858426414663e-11,
+        "max_det_err": 1.0801814998018244e-10
+      },
+      {
+        "name": "Embankment_Ironwood_Bamboo_Mesh",
+        "triangles": 774,
+        "vertices": 2154,
+        "ao_mean": 0.3241,
+        "max_n_err": 7.02176095046525e-11,
+        "max_t_err": 7.879386032527691e-11,
+        "max_nt_err": 7.496936405004817e-11,
+        "max_det_err": 1.0176204323641969e-10
+      }
+    ]
+  },
+  "tbn_pareto_optimization": {
+    "method": "C++ OpenMP SO(3) Tangent-Disk + 241-pt Orthogonal Circle + 3x3x3 +-1 ULP Strict 4/4 TBN Pareto",
+    "optimized_groups": 482,
+    "total_unique_groups": 1456,
+    "optimized_vertices": 767,
+    "total_vertices": 3178,
+    "regressions": 0,
+    "max_angular_shift_rad": 0.00318839,
+    "v64_baseline": {
+      "max_normal_len_dev": 7.500933207893468e-11,
+      "max_tangent_len_dev": 7.879386032527691e-11,
+      "max_ortho_dot": 7.954037428703487e-11,
+      "max_det_dev": 1.1416889655890827e-10
+    },
+    "v65_optimized": {
+      "max_normal_len_dev": 6.45634656848415e-11,
+      "max_tangent_len_dev": 6.391820406292936e-11,
+      "max_ortho_dot": 7.172840099656241e-11,
+      "max_det_dev": 9.418599233868008e-11
+    },
+    "delta_pct": {
+      "normal_len_dev_pct": -13.93,
+      "tangent_len_dev_pct": -18.88,
+      "ortho_dot_pct": -9.82,
+      "det_dev_pct": -17.5
+    },
+    "per_mesh": {
+      "Rocks_Cliffs_And_Riprap_Mesh": {
+        "v64": {
+          "normal": 7.500933207893468e-11,
+          "tangent": 7.41535721715536e-11,
+          "ortho": 7.954037428703487e-11,
+          "det": 1.1416889655890827e-10
+        },
+        "v65": {
+          "normal": 6.45634656848415e-11,
+          "tangent": 6.391820406292936e-11,
+          "ortho": 7.172840099656241e-11,
+          "det": 9.418599233868008e-11
+        }
+      },
+      "Riverbank_Rammed_Earth_Mesh": {
+        "v64": {
+          "normal": 6.435785238068092e-11,
+          "tangent": 6.588196654888634e-11,
+          "ortho": 7.538858426414663e-11,
+          "det": 1.080182610024849e-10
+        },
+        "v65": {
+          "normal": 5.368017141904602e-11,
+          "tangent": 5.1653459287592796e-11,
+          "ortho": 5.953171289263537e-11,
+          "det": 5.4539706084710815e-11
+        }
+      },
+      "Embankment_Ironwood_Bamboo_Mesh": {
+        "v64": {
+          "normal": 7.02176095046525e-11,
+          "tangent": 7.879386032527691e-11,
+          "ortho": 7.496936405004817e-11,
+          "det": 1.0176193221411722e-10
+        },
+        "v65": {
+          "normal": 5.4777515856585524e-11,
+          "tangent": 5.390143886785381e-11,
+          "ortho": 5.2458426491597265e-11,
+          "det": 5.489431131877609e-11
+        }
+      }
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV64UBO",
+    "presets_filename": "env_sky_lighting_presets.json",
+    "presets_version": "64.0.0",
+    "presets_drive_id": "1QGan6yY1dTJY7GlBnB-WdQCVVC7tU_cX",
+    "presets_drive_url": "https://drive.google.com/file/d/1QGan6yY1dTJY7GlBnB-WdQCVVC7tU_cX/view?usp=drivesdk",
+    "std140_bytes": 3936,
+    "vec4_count": 246,
+    "uniform_count": 248,
+    "max_lfo_hz": 0.45,
+    "max_aces_peak_luma": 0.898,
+    "rts_rim_contrast_range": [
+      7.78,
+      9.34
+    ],
+    "bound_slots": [
+      "S243",
+      "S242",
+      "S245"
+    ]
+  },
+  "qa_contact_sheet_metrics": {
+    "filename": "PG23_env_river_rocks_cliffs_v65_qa.jpg",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "file_size_bytes": 595327,
+    "panels": 4,
+    "visual_qa_overlap_or_clipping": 0
+  },
+  "status": "PASS_300_OF_300_PG30_V80",
+  "summary_vi": "Hoàn tất nâng cấp REFINE_PG23_v65 (Đá & Vách Đá Ven Sông Hoàng Giang — env_river_rocks_cliffs_v65.glb) bảo toàn 282,044 B (+0 B bloat), tối ưu Strict 4/4 TBN Pareto trên 482/1456 nhóm (767/3178 đỉnh, 0 thoái lui), cắt sâu đồng loạt 4/4 trục TBN, đồng bộ AuLacLightingV64UBO (S242–S245) và đạt 300/300 cổng kiểm định PG30 Audit Pack v80.0.0."
+}

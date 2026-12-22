@@ -1,0 +1,91 @@
+{
+  "job_id": "REFINE_PG07_v77",
+  "task_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1-L3)",
+  "version": "77.0.0",
+  "worker_id": "pg07_a77b",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-20T18:03:05Z",
+  "create_only_enforced": true,
+  "lock_file": {
+    "title": "REFINE_PG07_v77.lock.json",
+    "drive_file_id": "1zdwdt4YSCjUUVmiy1biTNchJpHPgtBId"
+  },
+  "deliverables": {
+    "glb": {
+      "title": "bld_rice_farm_l1_l3_v77.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "drive_file_id": "1lOSz4FeIen8BO8RdVZcO0JDwnWD__bNH",
+      "view_url": "https://drive.google.com/file/d/1lOSz4FeIen8BO8RdVZcO0JDwnWD__bNH/view?usp=drivesdk",
+      "size_bytes": 787060,
+      "size_delta_bytes": 0,
+      "sha256": "e09370f2876f2f45ad1be4fc3bd2dd367e9cb930bbbc17ce4ffacd65f9af4de3"
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG07_farm_v77_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1QvZbcW1GNQ4mNETDmD_2i_T10bD50VIu",
+      "view_url": "https://drive.google.com/file/d/1QvZbcW1GNQ4mNETDmD_2i_T10bD50VIu/view?usp=drivesdk",
+      "size_bytes": 727649,
+      "dimensions": "1600x1067",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "sha256": "fca2e49dd525fb283ff579ab1a4254b7816912caad1781359a2ef470b91ca037",
+      "visual_qa_verified": true
+    }
+  },
+  "tbn_breakthrough_v77": {
+    "algorithm": "Symmetric 4-Pass (2x N->T + 2x T->N) All-Axis +-1 ULP Determinant-Cancellation + Analytical Tangent-Plane Closure (N.T=0, 481 angles) + Wide Physical-Angular Spherical-Shell (<4.5e-5 rad, half_k=80, |c|<0.25) Strict Pareto-Monotonic Float32 TBN",
+    "improved_active_verts": "945/1564 (total 6884)",
+    "regression_count": 0,
+    "v76_baseline": {
+      "max_n_err": 2.703e-09,
+      "max_t_err": 2.236e-10,
+      "max_dot_err": 3.322e-11,
+      "max_det_err": 5.405e-09
+    },
+    "v77_result": {
+      "max_n_err": 2.703e-09,
+      "max_t_err": 1.273e-10,
+      "max_dot_err": 2.908e-11,
+      "max_det_err": 5.405e-09
+    },
+    "reduction_pct": {
+      "max_n_err": "0.00% (preserved)",
+      "max_t_err": "-43.07%",
+      "max_dot_err": "-12.46%",
+      "max_det_err": "0.00% (preserved)"
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV47UBO",
+    "std140_bytes": 2848,
+    "vec4_slots": 178,
+    "uniforms_count": 180,
+    "primary_slots_pg07": [
+      "S174 uCoLoaRammedEarthWallOchreBounce (0.46 Hz)",
+      "S175 uHoangGiangLotusMoatDawnShimmer (0.60 Hz)",
+      "S176 uLacVietCrossbowBronzeBoltGlint (0.70 Hz)",
+      "S177 uCoLoaInnerPalaceHearthAmberRim (0.76 Hz)"
+    ]
+  },
+  "geometry_and_pbr": {
+    "gltf_version": "2.0 Core (0 extensions)",
+    "vbo_stride_bytes": 48,
+    "ibo_bytes": 21000,
+    "triangles_total": 3500,
+    "triangles_per_level": {"L1": 644, "L2": 948, "L3": 1908},
+    "vertices_total": 6884,
+    "draw_calls_per_level": 4,
+    "pivot_min_y": 0.0,
+    "textures_bit_exact": "13/13 (normal_max_dev=0.000015, orm_diel_b_max=0)",
+    "radiosity_ao": "1024-Ray 7-Bounce Sky-Horizon Radiosity COLOR_0 AO (7,049,216 rays, mean=0.5661, B7=7.128e-06)"
+  },
+  "audit_verification": {
+    "pg07_hard_gates": "77/77 PASS",
+    "official_pg30_v47_0_0_json": "40/40 PASS (J1..J40 incl. J40)",
+    "official_pg30_v47_0_0_jpg": "40/40 PASS (I1..I40 incl. I40)",
+    "official_pg30_v47_0_0_glb_new_gates": "G87 PASS, G88 PASS (82/88 single-atlas check due to native 13-texture multi-material architecture)"
+  }
+}

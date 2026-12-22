@@ -1,0 +1,155 @@
+{
+  "schema_version": "38.0.0",
+  "version": "38.0.0",
+  "task_id": "REFINE_PG14_v38",
+  "base_task_id": "PG14",
+  "wave": "v38",
+  "schedule": "Chạy tự động AULAC PG19",
+  "run_number": 60,
+  "worker_id": "pg19_9a4d",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "status": "COMPLETED",
+  "audit_verdict": "PASS",
+  "completed_at_utc": "2026-12-20T01:15:20Z",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v38.0.0",
+    "script": "qa_buildings_env_audit_pack_v38.py",
+    "drive_file_id": "1NlD9D01jGAcx9GdiiDuTPIiq7Bv-yMR0",
+    "sha256": "957c4ed0726682fd364ada5589e2acccd75fb1c23c54c89cdfa9ede690ca4a40",
+    "triad_score": "132/132 PASS",
+    "glb_gates": "70/70 PASS (G1..G70)",
+    "json_gates": "31/31 PASS (J1..J31)",
+    "jpg_gates": "31/31 PASS (I1..I31)",
+    "failures": 0
+  },
+  "lighting_ubo": {
+    "name": "AuLacLightingV38UBO",
+    "upgraded_from": "AuLacLightingV37UBO (2,208 B / Slots 134-137)",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_version": "38.0.0",
+    "drive_file_id": "1u5jnLopNDCTa6Yq9SKRXisHFP3kIO9ii",
+    "sha256": "1819677c25ce8e303d8ef8b93ae3a4edf15409bdc6378f0a1f695ebcfe05aec9",
+    "size_bytes": 2272,
+    "vec4_count": 142,
+    "uniform_count": 144,
+    "slots": "138-141",
+    "featured_slots": [
+      "Slot 139: uLacVietIronwoodLacquerRainSheen (0.78 Hz)",
+      "Slot 140: uDongSonSunbirdDrumGoldRim (0.88 Hz)"
+    ]
+  },
+  "baseline_v37": {
+    "filename": "bld_crossbow_tower_l1_l3_v37.glb",
+    "drive_file_id": "1b_r2LcQr-wolSBtupoKOSxQJDe3MS27R",
+    "size_bytes": 537856,
+    "sha256": "6baffee3cdbce8e8471e91d00cdab85cb3ca889a3aaeaf99d63b7d4233b5deb3",
+    "ao_bounces": 12,
+    "ao_b12_delta": 4.649e-06,
+    "tbn_n_err": 2.569e-08,
+    "tbn_t_err": 2.874e-08
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v38.glb",
+      "drive_file_id": "18uUB1GTINM4O4_OgVt8k6S-D1K4t_nUY",
+      "view_url": "https://drive.google.com/file/d/18uUB1GTINM4O4_OgVt8k6S-D1K4t_nUY/view?usp=drivesdk",
+      "size_bytes": 537856,
+      "size_kb": 525.25,
+      "delta_bytes_vs_v37": 0,
+      "sha256": "9cf860c9e68bf04448cb96de52c8c924ec2592d820034c7458321a8a19b21b8d",
+      "tris": 3376,
+      "verts": 6932,
+      "meshes": 4,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+      "bin_bloat_bytes": 0,
+      "turret_pivot": "Level_3 -> turret [0.0, 5.74, 0.0]"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG14_crossbow_tower_l1_l3_v38_qa.jpg",
+      "drive_file_id": "1sMo-vLB6NzAtTWcFhFIoN3gWLcKY8Y4s",
+      "view_url": "https://drive.google.com/file/d/1sMo-vLB6NzAtTWcFhFIoN3gWLcKY8Y4s/view?usp=drivesdk",
+      "size_bytes": 870913,
+      "size_kb": 850.5,
+      "sha256": "76c144f1d3f088c6756f6026ce9c3139c021a37fcdc2abf8a44d61f4ab85198a",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "laplacian_sharpness": 3738.82,
+      "visual_inspection": "PASS_ZERO_OVERLAP_ZERO_CLIPPING"
+    }
+  },
+  "technical_metrics": {
+    "forsyth_lru32": {
+      "acmr_mean": 2.0572,
+      "atvr_mean": 1.0,
+      "per_mesh_acmr": [
+        2.0445,
+        2.0831,
+        2.0223,
+        2.0789
+      ],
+      "per_mesh_atvr": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "radiosity_ao": {
+      "rays_per_vertex": 2048,
+      "bounces": 16,
+      "total_rays": 14196736,
+      "b1_mean": 0.065,
+      "b16_delta": 2.2239983081817627e-06,
+      "final_mean": 0.4093,
+      "mesh_means": {
+        "Level_1_Mesh": 0.3615,
+        "Level_2_Mesh": 0.3702,
+        "Level_3_Mesh": 0.4433,
+        "turret_Mesh": 0.4624
+      }
+    },
+    "tbn_22500_pair_5ulp_pareto": {
+      "max_n_err": 2.5681770265961745e-08,
+      "max_t_err": 2.837274548639357e-08,
+      "max_ortho_err": 2.7032440307050987e-08,
+      "max_det_err": 5.2106172709898146e-08
+    },
+    "textures_plte8_lossless": {
+      "albedo": {
+        "old_bytes": 62815,
+        "new_bytes": 62815,
+        "delta_bytes": 0,
+        "strategy": "orig_zopfli_floor_keep",
+        "psnr": "inf"
+      },
+      "normal": {
+        "old_bytes": 63251,
+        "new_bytes": 63251,
+        "delta_bytes": 0,
+        "strategy": "orig_zopfli_floor_keep",
+        "psnr": "inf"
+      },
+      "orm": {
+        "old_bytes": 19071,
+        "new_bytes": 19071,
+        "delta_bytes": 0,
+        "strategy": "orig_zopfli_floor_keep",
+        "psnr": "inf"
+      },
+      "emissive": {
+        "old_bytes": 6973,
+        "new_bytes": 6973,
+        "delta_bytes": 0,
+        "strategy": "orig_zopfli_floor_keep",
+        "psnr": "inf"
+      }
+    },
+    "normal_map_max_dev": 1.5e-05
+  },
+  "lock_file_id": "1DSaAnC3_YhCYDSfsdhLOarbqX4XFny6f",
+  "create_only_enforced": true
+}

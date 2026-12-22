@@ -1,0 +1,157 @@
+{
+  "schema_version": "42.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "project_name": "Sử Việt Kiến Quốc — Chương I: Âu Lạc",
+  "task_id": "REFINE_PG11_v42",
+  "asset_code": "PG11",
+  "asset_name": "Doanh Trại Luyện Binh Cổ Loa L1–L3 (Barracks)",
+  "wave": "Wave v42 Mainline Buildings",
+  "worker_id": "pg05_8c3e",
+  "schedule_id": "AULAC_PG05",
+  "completed_at_utc": "2026-12-20T08:46:43Z",
+  "status": "COMPLETED",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v42.0.0",
+    "file": "qa_buildings_env_audit_pack_v42.py",
+    "drive_id": "1kJH8neriBgz7WZWvZkmGrhuuc3acOY45",
+    "triad_total_gates": 148,
+    "glb_gates_passed": 78,
+    "glb_gates_total": 78,
+    "jpg_gates_passed": 35,
+    "jpg_gates_total": 35,
+    "json_gates_passed": 35,
+    "json_gates_total": 35,
+    "triad_verdict": "148/148 PASS"
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "bld_barracks_l1_l3_v42.glb",
+      "drive_id": "1dOyrEx4w1hxTPevG89P6lk9GHa5tbR6V",
+      "drive_url": "https://drive.google.com/file/d/1dOyrEx4w1hxTPevG89P6lk9GHa5tbR6V/view?usp=drivesdk",
+      "size_bytes": 514928,
+      "size_kb": 502.86,
+      "delta_vs_v41_bytes": 0,
+      "json_chunk_bytes": 3964,
+      "bin_chunk_bytes": 510936,
+      "bin_delta_bytes": 0,
+      "sha256": "b27424241c0cbe6082701dca530dd17035193dc0f1e2645bf96c7108191f81a1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG11_barracks_l1_l3_v42_qa.jpg",
+      "drive_id": "1N04c3SSE8-FpOnUNPUbE2dgmQ0Hody-Q",
+      "drive_url": "https://drive.google.com/file/d/1N04c3SSE8-FpOnUNPUbE2dgmQ0Hody-Q/view?usp=drivesdk",
+      "size_bytes": 710224,
+      "resolution": "1600x1200",
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "exif_present": true,
+      "sha256": "dbafcbc8d238fa97f1f954853a7e5d0a64aa9d739d759284c8a016ba39eef060"
+    },
+    "baseline_v41": {
+      "filename": "bld_barracks_l1_l3_v41.glb",
+      "drive_id": "1sVUceaQPfjwRRGM-g_wlaACbotLfPrJ2",
+      "size_bytes": 514928
+    },
+    "lock_file": {
+      "filename": "REFINE_PG11_v42.lock.json",
+      "drive_id": "1TKe9j5LM-ht1PM3k-nso-A4yOLboSmSR"
+    }
+  },
+  "geometry_and_layout": {
+    "layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views": 6,
+    "draw_calls": 1,
+    "tiers": [
+      "Barracks_RecruitCamp_L1",
+      "Barracks_GarrisonHall_L2",
+      "Barracks_RoyalGuardCitadel_L3"
+    ],
+    "triangles": 3500,
+    "vertices": 7402,
+    "forsyth_lru32_atvr": 1.0,
+    "pbr_textures": {
+      "count": 4,
+      "format": "PLTE8 PNG lossless",
+      "total_bytes": 105027,
+      "normal_map_max_dev": 1.5e-05
+    },
+    "radiosity_ao": {
+      "method": "Per-Tier 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+      "total_rays": 15159296,
+      "b20_f32_delta": 0.0,
+      "ao_mean": 0.450208,
+      "ao_min": 0.321569,
+      "ao_max": 1.0
+    }
+  },
+  "tbn_optimization": {
+    "method": "Bottleneck-Focused Strict Component-Wise Pareto-Monotonic Guarded Sign-Balanced 1,000,000-Pair (500+500)x(500+500) (±20 ULP)^3 + Exact Det Float32 TBN",
+    "improved_bottleneck_vertices": 28,
+    "regressions": 0,
+    "before": {
+      "max_norm_err": 1.9490678071498735e-08,
+      "max_tang_err": 3.0908677839391885e-08,
+      "max_ortho_err": 1.499343127431274e-08,
+      "max_det_err": 1.953855077729827e-08
+    },
+    "after": {
+      "max_norm_err": 1.9490678071498735e-08,
+      "max_tang_err": 3.003613446850295e-08,
+      "max_ortho_err": 1.499343127431274e-08,
+      "max_det_err": 1.953855077729827e-08
+    },
+    "delta_pct": {
+      "max_norm_err_pct": 0.0,
+      "max_tang_err_pct": -2.82,
+      "max_ortho_err_pct": 0.0,
+      "max_det_err_pct": 0.0
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV42UBO",
+    "source_preset_file": "env_sky_lighting_presets.json",
+    "source_drive_id": "1tmpdD-rjUglrHyUVTqA6Ud33TT1FYHfx",
+    "std140_bytes": 2528,
+    "vec4_slots": 158,
+    "uniform_count": 160,
+    "new_v42_slots": [
+      {
+        "slot": 154,
+        "offset_bytes": 2464,
+        "uniform": "uCoLoaTerracottaRoofSunSheen",
+        "lfo_hz": 0.56,
+        "aces": 0.878,
+        "rim_mult": 6.28
+      },
+      {
+        "slot": 155,
+        "offset_bytes": 2480,
+        "uniform": "uHoangGiangReedBankJadeBounce",
+        "lfo_hz": 0.7,
+        "aces": 0.882,
+        "rim_mult": 7.12
+      },
+      {
+        "slot": 156,
+        "offset_bytes": 2496,
+        "uniform": "uDongSonFoundryEmberRimGlow",
+        "lfo_hz": 0.8,
+        "aces": 0.884,
+        "rim_mult": 7.5
+      },
+      {
+        "slot": 157,
+        "offset_bytes": 2512,
+        "uniform": "uCoLoaCitadelMoonlitPalisadeRim",
+        "lfo_hz": 0.86,
+        "aces": 0.886,
+        "rim_mult": 7.96
+      }
+    ],
+    "primary_bindings": [
+      "Slot 154 uCoLoaTerracottaRoofSunSheen",
+      "Slot 157 uCoLoaCitadelMoonlitPalisadeRim"
+    ]
+  }
+}

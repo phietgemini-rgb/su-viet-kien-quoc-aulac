@@ -1,0 +1,54 @@
+{
+  "job_id": "REFINE_PG02_v21",
+  "task_id": "PG02",
+  "version": "21.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG14",
+  "worker_id": "pg14_31f7",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-18T18:56:00Z",
+  "policy": "CREATE_ONLY_NO_RENAME_NO_DELETE",
+  "deliverables": {
+    "spec_json": {
+      "title": "buildings_catalog_v21.json",
+      "file_id": "1x3nCCR5LCb5HdmhcNkRfUDoWSRcQuBva",
+      "view_url": "https://drive.google.com/file/d/1x3nCCR5LCb5HdmhcNkRfUDoWSRcQuBva/view?usp=drivesdk",
+      "size_bytes": 502861,
+      "sha256": "83921e5e476f319cfdf1c6d2b1c7953e2d7449bc71aa7cd0533460c9cc50da00",
+      "top_level_keys_total": 125,
+      "preserved_v1_v20_keys": 118,
+      "added_v21_keys": 7,
+      "max_nesting_depth": 7
+    },
+    "qa_contact_sheet": {
+      "title": "PG02_buildings_catalog_v21_qa.jpg",
+      "file_id": "1Vn1OeMYfX6ss9XYKEmoZcwyE8U-Oc9h5",
+      "view_url": "https://drive.google.com/file/d/1Vn1OeMYfX6ss9XYKEmoZcwyE8U-Oc9h5/view?usp=drivesdk",
+      "size_bytes": 448056,
+      "sha256": "edbaf051db7ebc980aa34d36ae8a450e82487bee7e888f9b152010f2a2048cfa",
+      "dimensions": "1600x1200",
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "center_std": 0.1281,
+      "center_edge_density": 0.0537,
+      "top_border_luma": 0.0913,
+      "bot_border_luma": 0.0913
+    }
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v21.py",
+    "audit_pack_version": "21.0.0",
+    "audit_pack_file_id": "1p6wK5qJ89K_EkXSbe23O8KslXGzXWXCM",
+    "json_gates": "14/14 PASS (J1..J14 including J14_NUMERIC_FINITENESS_AND_EMPTY_KEY_HYGIENE_GUARD)",
+    "jpg_gates": "14/14 PASS (I1..I14 including I14_CENTER_CANVAS_FOCUS_AND_DETAIL_DENSITY_GUARD)",
+    "total_score": "28/28 PASS (100.0%)",
+    "monotonic_ehp": "30/30 STRICTLY MONOTONIC PASS (10/10 buildings x 3 tiers; fixed v20 parser fallback bug)"
+  },
+  "cross_spec_sync": {
+    "pg02_v20_baseline_id": "1imto9TTj7hr92W2kgt1wHH_E1lRCSXVX",
+    "pg01_v21_lore_balance_id": "1nLpDWA6RWmmPi1RGd65t3_XlG3OKoAaQ",
+    "pg28_v21_lighting_ubo": "AuLacLightingV21UBO (1184 B / 74 vec4 / 76 uniforms, slots 70-73)",
+    "pg30_v21_triad_gates": "64/64 (36 GLB + 14 JSON + 14 JPG)"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "schema_version": "82.0.0",
+  "task_id": "REFINE_PG25_v66",
+  "milestone": "WAVE_V66_PRIORITY_POOL_GRAND_FINALE_PG30_V82_308_OF_308",
+  "worker_id": "pg20_9c4e",
+  "schedule_slot": "AULAC_PG20",
+  "account": "phiet.gemini@gmail.com",
+  "wave": "v66",
+  "asset_code": "PG25",
+  "asset_name": "Đạo Cụ Làng Âu Lạc (5 Props)",
+  "category": "environment",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-22T11:13:02Z",
+  "source_asset": {
+    "filename": "env_village_props_v65.glb",
+    "file_id": "1JKMnTIemkOmSrUuQaz8AWdPPqyi3243I",
+    "url": "https://drive.google.com/file/d/1JKMnTIemkOmSrUuQaz8AWdPPqyi3243I/view?usp=drivesdk",
+    "size_bytes": 392460
+  },
+  "output_asset": {
+    "filename": "env_village_props_v66.glb",
+    "file_id": "1KNnujRe_pLauvT8PuNnGKNAaUUvbeNjh",
+    "url": "https://drive.google.com/file/d/1KNnujRe_pLauvT8PuNnGKNAaUUvbeNjh/view?usp=drivesdk",
+    "size_bytes": 392460,
+    "size_delta_bytes": 0,
+    "bin_delta_bytes": 0,
+    "sha256": "b1d0ddab46ea3ebe56fd8295320cc9e9c364bdf08b6a3fe7c329b34256704f84",
+    "triangles": 2075,
+    "vertices": 3668,
+    "meshes": 5,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "textures_plte8_lossless": 4
+  },
+  "qa_contact_sheet": {
+    "filename": "PG25_village_props_v66_qa.jpg",
+    "file_id": "193ElvVVF2sKFZCvCJ5PjNoGLtOzr2eS9",
+    "url": "https://drive.google.com/file/d/193ElvVVF2sKFZCvCJ5PjNoGLtOzr2eS9/view?usp=drivesdk",
+    "size_bytes": 587044,
+    "sha256": "630976853ff7aa1992eca6717fa8bb551c92bfef662b9f15f3c9ce7aa35c4bc1",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "laplacian_sharpness": 2794.32
+  },
+  "tbn_optimization": {
+    "method": "C++17 OpenMP 4-Pass Dense SO(3) 75..151 + 4,001..18,001-pt Orthogonal Circle + 3x3x3 ±1 ULP Strict 4/4 Pareto",
+    "total_groups": 1628,
+    "optimized_groups": 975,
+    "optimized_verts": 1705,
+    "total_verts": 3668,
+    "max_ang_rad": 0.0034267088674961323,
+    "elapsed_sec": 15.1,
+    "regressions": 0,
+    "before": {
+      "N": 7.599210150033286e-11,
+      "T": 6.379885508778216e-11,
+      "NT": 9.054534899632927e-11,
+      "det": 4.3042347463995156e-11
+    },
+    "after": {
+      "N": 6.950306996600375e-11,
+      "T": 5.7128968222741605e-11,
+      "NT": 8.162492903807106e-11,
+      "det": 4.033973155515014e-11
+    },
+    "pct_delta": {
+      "N": -8.54,
+      "T": -10.45,
+      "NT": -9.85,
+      "det": -6.28
+    },
+    "per_mesh": {
+      "Prop_Torch_Stand": {
+        "verts": 648,
+        "N": 5.157740901040597e-11,
+        "T": 5.659872570618063e-11,
+        "NT": 6.260258977874855e-11,
+        "det": 2.821876066150253e-11
+      },
+      "Prop_Stone_Well": {
+        "verts": 847,
+        "N": 4.902966921349616e-11,
+        "T": 4.60321780693107e-11,
+        "NT": 6.96273039224593e-11,
+        "det": 2.968303380868065e-11
+      },
+      "Prop_Haystack": {
+        "verts": 521,
+        "N": 6.2014837709512e-11,
+        "T": 5.7128968222741605e-11,
+        "NT": 7.634071153006516e-11,
+        "det": 3.5742298010177365e-11
+      },
+      "Prop_Wooden_Cart": {
+        "verts": 813,
+        "N": 6.176115174838515e-11,
+        "T": 4.350586557677616e-11,
+        "NT": 8.162492903807106e-11,
+        "det": 3.186007013766812e-11
+      },
+      "Prop_Water_Jar": {
+        "verts": 839,
+        "N": 6.950306996600375e-11,
+        "T": 5.226352683962432e-11,
+        "NT": 7.863149020792548e-11,
+        "det": 4.033973155515014e-11
+      }
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV66UBO",
+    "layout": "std140",
+    "ubo_bytes": 4064,
+    "vec4_slots": 254,
+    "total_uniforms": 256,
+    "slots": [
+      "S250",
+      "S251",
+      "S252",
+      "S253"
+    ],
+    "rts_rim_contrast_range": [
+      7.94,
+      9.46
+    ],
+    "max_lfo_hz": 0.43,
+    "aces_peak_luma": 0.9
+  },
+  "official_audit": {
+    "pack": "qa_buildings_env_audit_pack_v82.py",
+    "pack_version": "82.0.0",
+    "glb_gates": "158/158 PASS",
+    "json_gates": "75/75 PASS",
+    "jpg_gates": "75/75 PASS",
+    "triad_total": "308/308 PASS",
+    "self_tests": "304/304 PASS"
+  }
+}

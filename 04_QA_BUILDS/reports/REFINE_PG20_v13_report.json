@@ -1,0 +1,93 @@
+{
+  "task_id": "REFINE_PG20_v13",
+  "asset_code": "PG20",
+  "asset_name": "Xưởng Vũ Khí & Công Thành Âu Lạc (L1-L3)",
+  "schedule": "AULAC_PG05",
+  "worker_id": "pg05_7c2f",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_14_14_PASS",
+  "completed_at_utc": "2026-12-18T03:58:00Z",
+  "source_baseline": {
+    "filename": "bld_armory_siege_workshop_v12.glb",
+    "file_id": "1PkDYv3rmskThWTkF_tgIYyK5Z15hsFwn",
+    "file_size_bytes": 949728,
+    "report_id": "17qyFmQ3AUlYyDNSFOnpzNF9zHAVORDNc"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_armory_siege_workshop_v13.glb",
+      "file_id": "1HavAsE2Fwbf9PG1QXWzHbUmYtAc2zNHR",
+      "view_url": "https://drive.google.com/file/d/1HavAsE2Fwbf9PG1QXWzHbUmYtAc2zNHR/view?usp=drivesdk",
+      "file_size_bytes": 943180,
+      "file_size_kb": 921.07,
+      "delta_vs_v12_bytes": -6548
+    },
+    "qa_contact_sheet": {
+      "filename": "PG20_armory_v13_qa.jpg",
+      "file_id": "1XpixWr_7DDeaMeecPiFfBw-zHJSd3pPR",
+      "view_url": "https://drive.google.com/file/d/1XpixWr_7DDeaMeecPiFfBw-zHJSd3pPR/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "file_size_bytes": 696087
+    }
+  },
+  "geometry_metrics": {
+    "gltf_spec": "2.0 Core (0 extensions)",
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "total_triangles": 3497,
+    "budget_triangles": 3500,
+    "total_vertices": 7013,
+    "index_type": "100% UINT16 (5123)",
+    "materials": 1,
+    "draw_calls_total": 3,
+    "draw_calls_per_level": 1,
+    "double_sided": false,
+    "min_y": 0.0,
+    "nan_inf_count": 0,
+    "welded_over_38_deg_pct": 0.0,
+    "max_normal_dev": 5.96e-8,
+    "max_tangent_ortho_err": 5.96e-8,
+    "levels": {
+      "Level_1": {"triangles": 774, "vertices": 1551},
+      "Level_2": {"triangles": 1148, "vertices": 2303},
+      "Level_3": {"triangles": 1575, "vertices": 3159}
+    }
+  },
+  "pbr_texture_metrics": {
+    "material_name": "mat_aulac_armory_pbr_v13",
+    "occlusion_strength": 0.96,
+    "emissive_factor": [1.0, 0.86, 0.56],
+    "format": "4/4 512x512 Pure Lossless PNG (0 JPEG)",
+    "albedo_bytes": 187956,
+    "normal_bytes": 165583,
+    "orm_bytes": 182717,
+    "emissive_bytes": 45163,
+    "normal_max_dev": 0.001736,
+    "normal_neg_z_pct": 0.0,
+    "albedo_luma_std": 40.3,
+    "albedo_luma_span_p95_p05": 115.9,
+    "emissive_lit_pixels": 32474
+  },
+  "audit_14_gates": {
+    "passed": 14,
+    "total": 14,
+    "G1_GLB_Size_Opt": "PASS (921.07 KB, -6,548 B vs v12)",
+    "G2_Tris_DrawCalls": "PASS (3497/3500 tris, 3 DC)",
+    "G3_Canonical_Nodes": "PASS (Level_1 / Level_2 / Level_3)",
+    "G4_Pivot_Grounding": "PASS (min_y=0.0000)",
+    "G5_Index_Integrity": "PASS (UINT16, 0 OOB/degen/NaN)",
+    "G6_Unit_Normals": "PASS (max_dev=5.96e-08)",
+    "G7_MikkTSpace_Tan": "PASS (ortho=5.96e-08)",
+    "G8_4x_512_PNG": "PASS (4/4 512x512 Pure PNG)",
+    "G9_NormalMap_Unit": "PASS (max_dev=0.001736, -24.2% vs v12, 0% neg-Z)",
+    "G10_ORM_Encoding": "PASS (AO/R/M calibrated)",
+    "G11_Emissive_Iso": "PASS (lit=32474px, 0% bleed)",
+    "G12_UV_Bounds": "PASS (oob=0)",
+    "G13_Crease_Smooth": "PASS (sharp>38deg=0.00%, 0/1696 welded edges)",
+    "G14_Albedo_Range": "PASS (std=40.3, span=115.9)"
+  },
+  "v13_upgrades": [
+    "Optimal 3x3x3 8-bit unit-vector lattice refinement on 512x512 Normal Map reducing max_dev by -24.2% (0.002289 -> 0.001736, 0.00% neg-Z) while cutting Normal PNG size by -6,541 B (172,124 B -> 165,583 B) with 100% lossless round-trip verification.",
+    "Per-scanline adaptive PNG filtering (0..4) + zlib level-9 strategy search reducing total GLB size by -6,548 B (949,728 B -> 943,180 B) while keeping 4/4 Pure Lossless 512x512 PNG.",
+    "Crease-safe <=35 deg vertex verification, recomputed unit normals (5.96e-08) & orthonormal MikkTSpace VEC4 tangents (5.96e-08), occlusionTexture.strength calibrated to 0.96, and 14/14 Hard Gates PASS."
+  ]
+}

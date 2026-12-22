@@ -1,0 +1,170 @@
+{
+  "schema_version": "71.0.0",
+  "version": "60.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "job_id": "REFINE_PG20_v60",
+  "task_id": "REFINE_PG20_v60",
+  "wave": "DIAMOND_WAVE_v60_PRIORITY_POOL",
+  "milestone": "CENTURY_RUN_100_DIAMOND_V60_PG30_V71_264_PASS",
+  "asset_slot": "PG20",
+  "asset_id": "PG20",
+  "asset_name": "Xưởng Khí Giới & Máy Công Thành Cổ Loa L1–L3 (Co Loa Armory & Siege Workshop)",
+  "worker_id": "pg19_a4c7",
+  "schedule_id": "AULAC_PG19",
+  "run_number": 100,
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "create_only_policy": true,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "source_baseline": {
+    "job_id": "REFINE_PG20_v59",
+    "file_name": "bld_armory_siege_workshop_v59.glb",
+    "drive_file_id": "1rPLe93R9L87E2iV704NBJsHf-Os4xb93",
+    "size_bytes": 616336
+  },
+  "deliverables": {
+    "glb": {
+      "file_name": "bld_armory_siege_workshop_v60.glb",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 616336,
+      "delta_bytes_vs_v59": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "ecf6055502cacce81829da6f159fe2034670dd67a11d1885427e7209cf6ca6e1"
+    },
+    "contact_sheet_jpg": {
+      "file_name": "PG20_armory_siege_workshop_v60_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 423833,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "encoding": "Baseline SOF0",
+      "exif_orientation": 1,
+      "sha256": "f027780b3c995b24a21626c3d5d639053fcefcf35116c26cda5a8908a873ecbf"
+    },
+    "lock_file": {
+      "file_name": "REFINE_PG20_v60.lock.json",
+      "drive_file_id": "1ENuU4mjhDO4dcOfEr-vjjm9E1peOlvdx"
+    }
+  },
+  "geometry_and_pbr": {
+    "total_triangles": 3500,
+    "total_vertices": 7022,
+    "tiers": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "extensions_used": 0,
+    "textures": {
+      "count": 4,
+      "format": "PLTE8 PNG lossless",
+      "total_bytes": 226426
+    },
+    "radiosity_ao": "2,048-Ray 20-Bounce COLOR_0 Baked",
+    "per_mesh": [
+      {
+        "name": "Level_1",
+        "triangles": 774,
+        "vertices": 1551,
+        "ao_mean": 0.5648,
+        "max_n_err": 1.1822165468799994e-10,
+        "max_t_err": 1.577444841416309e-10,
+        "max_nt_err": 5.632531000312503e-11,
+        "max_det_err": 3.215052668537055e-10
+      },
+      {
+        "name": "Level_2",
+        "triangles": 1148,
+        "vertices": 2303,
+        "ao_mean": 0.5734,
+        "max_n_err": 1.4276757553943753e-10,
+        "max_t_err": 1.8187606976027837e-10,
+        "max_nt_err": 6.109263095410711e-11,
+        "max_det_err": 3.19155146755179e-10
+      },
+      {
+        "name": "Level_3",
+        "triangles": 1578,
+        "vertices": 3168,
+        "ao_mean": 0.5734,
+        "max_n_err": 1.4322787400544712e-10,
+        "max_t_err": 1.6580470330040953e-10,
+        "max_nt_err": 6.123745954766946e-11,
+        "max_det_err": 3.2256641802064223e-10
+      }
+    ]
+  },
+  "tbn_float32_optimization": {
+    "method": "2-Pass Bidirectional Dual-Circle Exact-Unit + 3x3x3 +/-1 ULP Strict Pareto Sniper",
+    "before_v59": {
+      "max_n_err": 1.4323053854070622e-10,
+      "max_t_err": 1.8187606976027837e-10,
+      "max_nt_err": 6.184547318710543e-11,
+      "max_det_err": 3.225747446933269e-10
+    },
+    "after_v60": {
+      "max_n_err": 1.4322787400544712e-10,
+      "max_t_err": 1.8187606976027837e-10,
+      "max_nt_err": 6.123745954766946e-11,
+      "max_det_err": 3.2256641802064223e-10
+    },
+    "delta_pct": {
+      "max_n_err_pct": -0.0019,
+      "max_t_err_pct": 0.0,
+      "max_nt_err_pct": -0.9831,
+      "max_det_err_pct": -0.0026
+    },
+    "optimized_pairs": 623,
+    "unique_pairs": 1908,
+    "optimized_vertices": 1365,
+    "total_vertices": 7022,
+    "max_angular_deviation_rad": 0.002549985457964835,
+    "regressions": 0
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV60UBO",
+    "presets_version": "60.0.0",
+    "presets_file_id": "1Y2DQnV4tJGMofMhBx5x2pvRmgvJk4QTi",
+    "layout": "std140",
+    "std140_bytes": 3680,
+    "vec4_slots": 230,
+    "uniform_count": 232,
+    "slots_range": "S226-S229",
+    "primary_slots": [
+      "S226",
+      "S227",
+      "S229"
+    ],
+    "rts_rim_contrast_range_x": [
+      7.48,
+      9.1
+    ]
+  },
+  "official_pg30_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v71.py",
+    "audit_pack_version": "71.0.0",
+    "audit_pack_drive_id": "1doNcuzcKNJoIjceZQQshNpKsJGIoBqN1",
+    "milestone": "64_JSON_64_JPG_2_POW_6_MILESTONE",
+    "triad_total": "264/264",
+    "glb_gates": "136/136",
+    "jpg_gates": "64/64",
+    "json_gates": "64/64",
+    "all_pass": true
+  },
+  "drive_artifacts": {
+    "glb_file_id": "1DY5F6Q5Ex3crFtP5Qasj_9Genzh0Vdn3",
+    "glb_view_url": "https://drive.google.com/file/d/1DY5F6Q5Ex3crFtP5Qasj_9Genzh0Vdn3/view?usp=drivesdk",
+    "qa_jpg_file_id": "16d5t1WlcmYR4t07RHhvUHLebB033A5GE",
+    "qa_jpg_view_url": "https://drive.google.com/file/d/16d5t1WlcmYR4t07RHhvUHLebB033A5GE/view?usp=drivesdk",
+    "lock_file_id": "1ENuU4mjhDO4dcOfEr-vjjm9E1peOlvdx",
+    "lock_view_url": "https://drive.google.com/file/d/1ENuU4mjhDO4dcOfEr-vjjm9E1peOlvdx/view?usp=drivesdk",
+    "audit_pack_file_id": "1doNcuzcKNJoIjceZQQshNpKsJGIoBqN1"
+  },
+  "visual_qa_inspection": {
+    "inspected_via_view_file": true,
+    "status": "PASS",
+    "text_overlap": false,
+    "clipping": false,
+    "notes": "4-panel AoE IV / Manor Lords Stylized PBR Co Loa Armory & Siege Workshop L1-L3 + Top-Down RTS silhouette verified razor-clean."
+  }
+}

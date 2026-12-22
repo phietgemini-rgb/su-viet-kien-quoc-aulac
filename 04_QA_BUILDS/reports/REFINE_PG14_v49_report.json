@@ -1,0 +1,101 @@
+{
+  "schema_version": "52.0.0",
+  "version": "49.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "task_id": "REFINE_PG14_v49",
+  "milestone": "WAVE_V49_3D_FINALE",
+  "asset_id": "PG14",
+  "asset_name": "Tháp Nỏ Thần Liên Châu Cổ Loa L1–L3 (Co Loa Repeating Crossbow Tower L1–L3)",
+  "wave": "Wave v49 3D Finale (100% 3D Assets Complete)",
+  "worker_id": "pg18_9c4e",
+  "schedule": "AULAC_PG18",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASSED_AND_PUBLISHED",
+  "visual_inspection_passed": true,
+  "completed_at_utc": "2026-12-20T22:11:13Z",
+  "create_only_enforced": true,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v52.0.0",
+    "file_id": "1_ppLYkTqpxZgKQRfTc_gdApgOSj7Gu_L",
+    "triad_score": "188/188 PASS",
+    "glb_gates": "98/98 PASS",
+    "json_gates": "45/45 PASS",
+    "jpg_gates": "45/45 PASS",
+    "self_tests": "184/184 PASS"
+  },
+  "baseline_v48": {
+    "filename": "bld_crossbow_tower_l1_l3_v48.glb",
+    "drive_id": "1Rxwp3U4kYOTs3teqq0Beax6BPg7Ho_ei",
+    "size_bytes": 537836
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v49.glb",
+      "drive_id": "1i-U2N_BujrT8G-WLB51CgZAMwUikt9Qn",
+      "view_url": "https://drive.google.com/file/d/1i-U2N_BujrT8G-WLB51CgZAMwUikt9Qn/view?usp=drivesdk",
+      "size_bytes": 537836,
+      "delta_vs_v48_bytes": 0,
+      "sha256": "8b7e42dfa0a7495a72df8b17a2614dd867828ac04a867ffeb08992a55078d577",
+      "total_tris": 3376,
+      "total_verts": 6932,
+      "meshes_count": 4,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "textures_bytes": 152110,
+      "normal_map_max_dev": 1.5e-05
+    },
+    "qa_jpg": {
+      "filename": "PG14_crossbow_tower_l1_l3_v49_qa.jpg",
+      "drive_id": "1F0uM1wjhgx6e_q9bIbVrLb5BfOVn6zUs",
+      "view_url": "https://drive.google.com/file/d/1F0uM1wjhgx6e_q9bIbVrLb5BfOVn6zUs/view?usp=drivesdk",
+      "size_bytes": 448154,
+      "sha256": "0c957e420d80e148a8c83b4702a36cefa89cdaca916421f5605cb237a6652da4",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 4:4:4 EXIF=1"
+    },
+    "lock_file_id": "1kIYsIfGVfQAWaXAIWPH3WHhJLTDFijQz"
+  },
+  "tbn_optimization": {
+    "method": "Symmetric 3-Pass Analytical Spherical-Shell |N|=1 + Exact Analytical Orthogonal Closure N·T=0 + All-Axis ±1 ULP Determinant-Cancellation Strict Pareto-Monotonic Float32 TBN",
+    "vertices_improved": 1163,
+    "total_updates": 1332,
+    "max_angular_dev_rad": 4.289344481247439e-05,
+    "before": {
+      "max_n_err": 1.3705265256014343e-08,
+      "max_t_err": 1.4281163029927768e-08,
+      "max_nt_dot": 2.558797229657017e-09,
+      "max_det_dev": 2.856232583781093e-08
+    },
+    "after": {
+      "max_n_err": 9.848232118692124e-09,
+      "max_t_err": 1.0465637245715698e-08,
+      "max_nt_dot": 9.791080723964285e-10,
+      "max_det_dev": 2.078727445731232e-08
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV49UBO",
+    "extends": "AuLacLightingV48UBO",
+    "presets_file_id": "1yxnhqgWlkvdR5yOtIzWM62NPtln3gIHk",
+    "source_report_id": "1fS9_MOuZRE5DVcUoMJDPxfGRzWXad4DQ",
+    "std140_bytes": 2976,
+    "vec4_slots": 186,
+    "uniforms_count": 188,
+    "primary_slots": [
+      "S182: uCoLoaLimTimberVerandaDawnOchre (0.42 Hz, ACES 0.870, Rim 6.70x)",
+      "S184: uLacVietBronzeDrumStarHaloSheen (0.66 Hz, ACES 0.878, Rim 7.96x)",
+      "S185: uCoLoaRoyalBeaconTowerEmberRim (0.74 Hz, ACES 0.880, Rim 8.44x)"
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.74,
+      "lfo_cap_hz": 1.28,
+      "peak_aces_luma": 0.88,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [
+        6.7,
+        8.44
+      ],
+      "rts_tactical_floor": 5.1
+    }
+  }
+}

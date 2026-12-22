@@ -1,0 +1,114 @@
+{
+  "task_id": "REFINE_PG07_v35",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "milestone": "v35.0",
+  "worker_id": "pg07_d35f",
+  "slot": "AULAC_PG07",
+  "timestamp_utc": "2026-12-19T00:06:15Z",
+  "status": "PASSED",
+  "hard_gates_passed": "35/35",
+  "baseline": {
+    "version": "v34.0",
+    "glb_title": "bld_rice_farm_l1_l3_v34.glb",
+    "glb_file_id": "15R8EdP9eOryW5mwJPfTU-ImSfHJEpm_M",
+    "glb_size_bytes": 1560240,
+    "glb_sha256": "93950c431019bb65ca712f97527421bb01c81c69b3d619e16b8c325c7d7cf390"
+  },
+  "deliverables": {
+    "glb": {
+      "title": "bld_rice_farm_l1_l3_v35.glb",
+      "file_id": "1rxlqHlI8RCcs2b6v1lFmejngJKcFfIWh",
+      "view_url": "https://drive.google.com/file/d/1rxlqHlI8RCcs2b6v1lFmejngJKcFfIWh/view?usp=drivesdk",
+      "size_bytes": 1047360,
+      "size_kb": 1022.81,
+      "size_mb": 0.9988,
+      "delta_vs_v34_bytes": -512880,
+      "delta_vs_v34_pct": -32.87,
+      "sha256": "2a90317ce9606b458c5b4cd634b0a80aa78289b3a96856bbee88aa3dc9ec6c29"
+    },
+    "contact_sheet": {
+      "title": "PG07_farm_v35_qa.jpg",
+      "file_id": "12JWqpJO8ggsqsu5V550ZX_TbZMIGEobz",
+      "view_url": "https://drive.google.com/file/d/12JWqpJO8ggsqsu5V550ZX_TbZMIGEobz/view?usp=drivesdk",
+      "size_bytes": 633741,
+      "sha256": "b5be4de42dbb20eeca223be5b13ab4c434d3cb99597fefae03843b5709621bbd"
+    }
+  },
+  "milestone_v35_upgrades": {
+    "summary": "4/4 Lossless PLTE8 Indexed PNG Unit-Sphere Lattice Normal Maps + Historic Sub-1MB GLB Breakthrough (0.9988 MB, -512,880 B / -32.87% vs v34)",
+    "plte8_normal_maps_count": 4,
+    "normal_max_dev": 0.000415,
+    "normal_rms_dev": 0.000067,
+    "normal_map_min_z_byte": 196,
+    "per_map_breakdown": [
+      {
+        "name": "img_bund_nrm",
+        "v34_bytes": 175111,
+        "v35_bytes": 115702,
+        "saved_bytes": 59409,
+        "palette_colors": 160,
+        "png_mode": "plte8_0_def",
+        "max_dev": 0.000415,
+        "rms_dev": 0.000093,
+        "min_z": 210
+      },
+      {
+        "name": "img_rice_nrm",
+        "v34_bytes": 388225,
+        "v35_bytes": 139321,
+        "saved_bytes": 248904,
+        "palette_colors": 128,
+        "png_mode": "plte8_adaptive_flt",
+        "max_dev": 0.000384,
+        "rms_dev": 0.000057,
+        "min_z": 217
+      },
+      {
+        "name": "img_wood_nrm",
+        "v34_bytes": 277905,
+        "v35_bytes": 95562,
+        "saved_bytes": 182343,
+        "palette_colors": 128,
+        "png_mode": "plte8_0_def",
+        "max_dev": 0.000384,
+        "rms_dev": 0.000054,
+        "min_z": 196
+      },
+      {
+        "name": "img_bronze_nrm",
+        "v34_bytes": 84615,
+        "v35_bytes": 62347,
+        "saved_bytes": 22268,
+        "palette_colors": 192,
+        "png_mode": "plte8_0_def",
+        "max_dev": 0.000415,
+        "rms_dev": 0.000058,
+        "min_z": 245
+      }
+    ]
+  },
+  "preserved_geometry_and_pbr_metrics": {
+    "total_tris": 3500,
+    "tris_per_level": {"Level_1": 644, "Level_2": 948, "Level_3": 1908},
+    "total_verts": 6910,
+    "draw_calls_per_level": 4,
+    "interleaved_vbo_stride_bytes": 52,
+    "buffer_views": 15,
+    "bounded_accessors": 72,
+    "color0_vertex_ao": {"prims": 12, "min": 0.6431, "mean": 0.7731, "max": 1.0},
+    "auto_smooth_38deg_verts": 452,
+    "mikktspace_handedness_mismatches": 0,
+    "jpeg_pixel_diffs_vs_v34": 0,
+    "acmr_fifo32": 1.9743,
+    "atvr_fifo32": 1.0,
+    "pivot_min_y": 0.0,
+    "max_pivot_xz_err_m": 0.0,
+    "nan_inf_count": 0
+  },
+  "visual_qa": {
+    "inspected": true,
+    "verdict": "PASS",
+    "notes": "6/6 multi-angle views (L1, L2, L3 front/back/top/night-siege) + 6 texture strips + v35.0 telemetry panel verified crisp with zero shading/normal artifacts."
+  }
+}

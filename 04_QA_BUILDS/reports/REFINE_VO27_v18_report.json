@@ -1,0 +1,70 @@
+{
+  "report_id": "REFINE_VO27_v18_report",
+  "task_id": "VO27",
+  "title": "Module hiệu ứng hạt 3D VFX mưa tên, bụi, sóng (Ultimate Edition v18.0.0)",
+  "schema_version": "18.0.0",
+  "phase": "phase_18_ultimate_edition_v18",
+  "release_candidate": "rc-steam-1.8-v18",
+  "release_tier": "ultimate-edition-v18",
+  "ultimate_edition_api": "1.8.0",
+  "v18_ultimate_edition_ready": true,
+  "worker_id": "vo27_e8a1",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at": "2026-12-18T08:44:00Z",
+  "module": {
+    "file_name": "code_vfx_particles.js",
+    "file_id": "1etStRKVy4JK5swZwGHZ7wHsi6Xkj-pso",
+    "view_url": "https://drive.google.com/file/d/1etStRKVy4JK5swZwGHZ7wHsi6Xkj-pso/view?usp=drivesdk",
+    "bytes": 298221,
+    "lines": 7410,
+    "sha256": "f0978bd72d4410fc67a259fcfc1e7d097a810c6c0ae03f2033bc6f463543b984",
+    "global_export": "window.SVKQ_VFX_EXT",
+    "threejs_compat": "r128"
+  },
+  "qa_contact_sheet": {
+    "file_name": "VO27_vfx_particles_qa_v18.jpg",
+    "file_id": "1m9zgPEs62tTX9iRw3bjfabeMF0YLvWTu",
+    "view_url": "https://drive.google.com/file/d/1m9zgPEs62tTX9iRw3bjfabeMF0YLvWTu/view?usp=drivesdk",
+    "resolution": "1600x1080",
+    "format": "JPEG Q95",
+    "bytes": 376114,
+    "sha256": "52470e8ff5cdb38b2bc25e8d30c1c1c5a7ef2bf467dbba58e7f2bffe09859d62",
+    "visual_qa_verified": true
+  },
+  "audit_and_benchmark": {
+    "node_syntax_check": "PASS",
+    "vo30_audit_pack": "qa_units_ui_audit_pack.py v18.0.0 (--strict-pbr --strict-v3..--strict-v18 --require-all --no-write)",
+    "vo30_audit_exit_code": 0,
+    "vo30_audit_summary": "PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0",
+    "v18_self_check": "54/54 PASS",
+    "signatures": {
+      "v18": "ef3787f0",
+      "v17": "393a7588",
+      "v16": "9271816a"
+    },
+    "steam_cloud": {
+      "schema": "svkq.vfx.v18",
+      "bytes": 136,
+      "max_bytes": 2048,
+      "auto_migration": ["v17", "v16", "v15", "v14", "v13", "v12", "v11", "v10", "v9", "v8"]
+    },
+    "ultimate_aura_suites": 4,
+    "synced_sockets_min": 32,
+    "synced_scene_nodes_min": 36,
+    "new_v18_sockets": ["Socket_Ultimate_AuraVFX", "Socket_Edition_CrestAnchor"],
+    "new_v18_scene_nodes": ["Node_Ultimate_AuraConduit", "Node_Edition_CrestPedestal"],
+    "benchmark_1440f_12waves_3380u": {
+      "seed": 20270618,
+      "p95_deck_90hz_ms": 8.96,
+      "p95_deck_60hz_ms": 12.84,
+      "p95_deck_120hz_ms": 7.94,
+      "p95_console_120hz_rt_ms": 7.66,
+      "p95_desktop_4k_hdr_ms": 8.68,
+      "p95_ultrawide_21_9_hdr_ms": 9.54,
+      "fixed_gpu_draw_calls": 4,
+      "desync_count": 0,
+      "nan_inf_count": 0,
+      "dispose_zero_leak": true
+    }
+  }
+}

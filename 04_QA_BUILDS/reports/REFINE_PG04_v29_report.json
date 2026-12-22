@@ -1,0 +1,84 @@
+{
+  "job_id": "REFINE_PG04_v29",
+  "task_id": "PG04",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_e8ad",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-19T09:24:12Z",
+  "completed_at_utc": "2026-12-19T09:27:00Z",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "supersedes": {
+    "job_id": "REFINE_PG04_v28",
+    "filename": "audio_sfx_spec_v28.json",
+    "drive_file_id": "1BRAaxWW2XsoZt6pU0hBQn2cALDVfiHhm"
+  },
+  "deliverables": {
+    "audio_sfx_json": {
+      "filename": "audio_sfx_spec_v29.json",
+      "drive_file_id": "1xHP3g6bpcII1XZDa8aNrQMaalGd71PDV",
+      "view_url": "https://drive.google.com/file/d/1xHP3g6bpcII1XZDa8aNrQMaalGd71PDV/view?usp=drivesdk",
+      "folder": "01_DATA_REFS/specs",
+      "size_bytes": 215328,
+      "sha256": "85323c6d00248384fd7d4ed1120b116e299db2b2c6485e34dd0f8d9d36a2b622",
+      "schema_version": "29.0.0",
+      "top_level_keys": 118,
+      "v28_keys_preserved": "113/113",
+      "new_v29_keys": 5,
+      "json_depth": 7
+    },
+    "qa_contact_sheet": {
+      "filename": "PG04_audio_sfx_v29_qa.jpg",
+      "drive_file_id": "1hU97JKJq7uNPgB0XPDVhXJnVJWNRp3ip",
+      "view_url": "https://drive.google.com/file/d/1hU97JKJq7uNPgB0XPDVhXJnVJWNRp3ip/view?usp=drivesdk",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "size_bytes": 441830,
+      "size_kb": 431.47,
+      "sha256": "3c91632d7285161ebffb3f6ed97f1b97e9b4259e829e50ac3ceb90012d3e9396",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "chroma_444": true,
+      "laplacian_sharpness": 3123.85,
+      "edge_density": 0.0966,
+      "bytes_per_pixel": 1.841,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0,
+      "visual_inspection": "PASS (zero overlap/clipping across all 6 panels)"
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV29UBO",
+    "extends": "AuLacLightingV28UBO",
+    "layout": "std140",
+    "total_bytes": 1696,
+    "vec4_slots": 106,
+    "total_uniforms": 108,
+    "source_spec_drive_id": "1hOmZSkBw_FYsQBVzjh2iaa1Fiw3KAlR4",
+    "new_slots_102_105": [
+      "Slot 102 (1632 B): uCoLoaRammedEarthMonsoonSheen (LFO 0.72 Hz)",
+      "Slot 103 (1648 B): uDongSonBronzeArrowGlint (LFO 1.04 Hz)",
+      "Slot 104 (1664 B): uHoangGiangPaddyTerraceBounce (LFO 0.84 Hz)",
+      "Slot 105 (1680 B): uAuLacCitadelBeaconBloom (LFO 1.12 Hz)"
+    ]
+  },
+  "dsp_envelope_v29": {
+    "sample_rate_hz": 48000,
+    "bit_depth_pcm": 24,
+    "integrated_loudness_lufs": -16.0,
+    "true_peak_dbtp": -1.2,
+    "max_polyphony_voices": 48,
+    "mixer_buses": 7,
+    "max_lfo_hz": 1.12,
+    "lfo_cap_hz": 1.28,
+    "new_v29_sfx_events": 8
+  },
+  "audit_results": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v29.py (v29.0.0, 16un2I-J-vDQ3hONAIbTfqY7-lZsqAZvU)",
+    "official_json_gates": "22/22 PASS (J1..J22)",
+    "official_jpg_gates": "22/22 PASS (I1..I22)",
+    "pg04_self_gates": "20/20 PASS (SG01..SG20)",
+    "combined_applicable_gates": "64/64 PASS"
+  },
+  "lock_file_id": "1CYHKp9pG6m5OdUbv8ABydGOfoSrsQ2a8"
+}

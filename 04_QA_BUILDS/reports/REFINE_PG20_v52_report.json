@@ -1,0 +1,264 @@
+{
+  "schema_version": "2.1.0",
+  "task_id": "REFINE_PG20_v52",
+  "asset_id": "PG20",
+  "asset_name": "Xưởng Khí Giới & Máy Công Thành Cổ Loa L1-L3",
+  "version": "52.0.0",
+  "baseline_version": "51.0.0",
+  "status": "COMPLETED_PASS",
+  "worker_id": "pg20_7b3e",
+  "schedule_id": "AULAC_PG20",
+  "completed_at_utc": "2026-12-21T02:27:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v56.0.0",
+    "script": "qa_buildings_env_audit_pack_v56.py",
+    "drive_file_id": "1Wi7XKwRxreUg5cTtpprTZkT2wzchKKc6",
+    "glb_gates": "106/106",
+    "glb_all_pass": true,
+    "jpg_gates": "49/49",
+    "jpg_all_pass": true,
+    "json_gates": "49/49",
+    "json_all_pass": true,
+    "triad_total": "204/204"
+  },
+  "lighting_ubo": {
+    "name": "AuLacLightingV51UBO",
+    "layout": "std140",
+    "size_bytes": 3104,
+    "vec4_count": 194,
+    "uniform_count": 196,
+    "max_lfo_hz": 0.7,
+    "aces_peak_luma": 0.882,
+    "rts_rim_contrast_range": [
+      6.82,
+      8.56
+    ],
+    "presets_file": "env_sky_lighting_presets.json v51.0.0",
+    "presets_drive_id": "1tuPXxUjgnWBWJqIMwGU3xaAMrRteBWnS",
+    "presets_sha256": "b462d08552a3acf971ef463525e76cf377dc1bf6f730b102b603b0a70d6ba012",
+    "primary_slots": [
+      "Slot 190",
+      "Slot 192",
+      "Slot 193"
+    ],
+    "slots": [
+      "Slot 190 (3040 B): uCoLoaRamEarthBastionDawnOchre (0.38 Hz, ACES 0.872, Rim 6.82x)",
+      "Slot 191 (3056 B): uHoangGiangRiverReedsMistShimmer (0.52 Hz, ACES 0.877, Rim 7.66x)",
+      "Slot 192 (3072 B): uDongSonCrossbowBronzeTriggerGleam (0.62 Hz, ACES 0.880, Rim 8.08x)",
+      "Slot 193 (3088 B): uCoLoaInnerCitadelTorchlightSiegeRim (0.70 Hz, ACES 0.882, Rim 8.56x)"
+    ]
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_armory_siege_workshop_v52.glb",
+      "drive_file_id": "1eKkcFCqt5yFFdQc2VUu9efpte0dxW-sT",
+      "drive_url": "https://drive.google.com/file/d/1eKkcFCqt5yFFdQc2VUu9efpte0dxW-sT/view?usp=drivesdk",
+      "size_bytes": 616344,
+      "size_kb": 601.9,
+      "delta_vs_v51_bytes": -4,
+      "delta_vs_v51_pct": -0.0006,
+      "sha256": "6319706f0a660012858e40d94ff5318eb6b3beeba59ec849b20172b00ed58efc",
+      "baseline_v51_drive_id": "1lTZRktUODf64lS6-i1mGjB7uiVvs3OZ2",
+      "baseline_v51_size_bytes": 616348,
+      "baseline_v51_sha256": "c90796767bb984947d54eeb6940bf0492e1f4a1f59c5ec1aed22ed4a7d162a24"
+    },
+    "contact_sheet": {
+      "filename": "PG20_armory_siege_workshop_v52_qa.jpg",
+      "drive_file_id": "1ylINPvpiZ7t0m_CxNeW4XNYsnDsrHkmO",
+      "drive_url": "https://drive.google.com/file/d/1ylINPvpiZ7t0m_CxNeW4XNYsnDsrHkmO/view?usp=drivesdk",
+      "size_bytes": 392270,
+      "size_kb": 383.08,
+      "sha256": "255c89ba29540c39a4ad04c6a62d0f378bccee73cefa9d2428bdb7a886ae9317",
+      "dimensions": "1600x1200",
+      "quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1
+    },
+    "lock": {
+      "filename": "REFINE_PG20_v52.lock.json",
+      "drive_file_id": "1az85xC0EOs97oyOJgIPy5JomRXqG-lef"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "total_tris": 3500,
+    "total_verts": 7022,
+    "tiers_count": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "bin_bloat_bytes": 0,
+    "forsyth_cache_size": 32,
+    "forsyth_atvr": 1.0,
+    "radiosity_ao": {
+      "rays_per_vertex": 2048,
+      "bounces": 20,
+      "total_rays": 14381056,
+      "overall_mean": 0.5715,
+      "overall_min": 0.3373,
+      "max_b20_delta": 1.11e-16
+    },
+    "tbn_optimization": {
+      "method": "Ultra-Density Symmetric 3-Pass [N->T, T->N, N->T] Float32 Strict Pareto-Monotonic",
+      "vertices_improved_passes": 1557,
+      "max_ang_rad": 7.051e-05,
+      "max_n_err": 2.998e-08,
+      "max_t_err": 2.8893e-08,
+      "max_o_err": 9.7476e-10,
+      "max_det_err": 3.5752e-08,
+      "baseline_v51": {
+        "max_n_err": 2.998e-08,
+        "max_t_err": 2.9098e-08,
+        "max_o_err": 9.7476e-10,
+        "max_det_err": 3.5752e-08
+      }
+    },
+    "textures": {
+      "count": 4,
+      "format": "PLTE8 PNG lossless",
+      "png_sizes_bytes": [
+        64647,
+        59974,
+        81396,
+        20409
+      ],
+      "total_png_bytes": 226426
+    },
+    "tiers": {
+      "Level_1": {
+        "tris": 774,
+        "verts": 1551,
+        "bbox_min": [
+          -2.961,
+          0.0,
+          -2.3325
+        ],
+        "bbox_max": [
+          2.961,
+          4.25,
+          2.3325
+        ],
+        "ao_mean": 0.5648,
+        "ao_min": 0.3412,
+        "b20_delta": 1.11e-16,
+        "tbn_n_err": 6.0235e-10,
+        "tbn_t_err": 7.0466e-10,
+        "tbn_ortho_err": 5.015e-10,
+        "tbn_det_err": 1.0536e-09,
+        "tbn_improved_verts": 39,
+        "tbn_max_ang_rad": 5.434e-05,
+        "acmr": 2.0039,
+        "atvr": 1.0
+      },
+      "Level_2": {
+        "tris": 1148,
+        "verts": 2303,
+        "bbox_min": [
+          -3.393,
+          0.0,
+          -2.755
+        ],
+        "bbox_max": [
+          3.393,
+          5.25,
+          2.755
+        ],
+        "ao_mean": 0.5734,
+        "ao_min": 0.3451,
+        "b20_delta": 1.11e-16,
+        "tbn_n_err": 2.1226e-09,
+        "tbn_t_err": 1.7698e-08,
+        "tbn_ortho_err": 5.0952e-10,
+        "tbn_det_err": 3.5752e-08,
+        "tbn_improved_verts": 607,
+        "tbn_max_ang_rad": 7.05e-05,
+        "acmr": 2.0061,
+        "atvr": 1.0
+      },
+      "Level_3": {
+        "tris": 1578,
+        "verts": 3168,
+        "bbox_min": [
+          -3.9075,
+          0.0,
+          -3.065
+        ],
+        "bbox_max": [
+          3.9075,
+          6.2688,
+          3.065
+        ],
+        "ao_mean": 0.5734,
+        "ao_min": 0.3373,
+        "b20_delta": 1.11e-16,
+        "tbn_n_err": 2.998e-08,
+        "tbn_t_err": 2.8893e-08,
+        "tbn_ortho_err": 9.7476e-10,
+        "tbn_det_err": 1.5886e-08,
+        "tbn_improved_verts": 911,
+        "tbn_max_ang_rad": 7.051e-05,
+        "acmr": 2.0076,
+        "atvr": 1.0
+      }
+    },
+    "pg30_glb_metrics": {
+      "filename": "bld_armory_siege_workshop_v52.glb",
+      "size_bytes": 616344,
+      "size_kb": 601.9,
+      "sha256": "6319706f0a660012858e40d94ff5318eb6b3beeba59ec849b20172b00ed58efc",
+      "total_tris": 3500,
+      "total_verts": 7022,
+      "draw_calls": 1,
+      "total_primitives": 3,
+      "min_y": 0.0,
+      "pivot_xz_offset_m": 0.0,
+      "max_ortho_err": 9.75e-10,
+      "max_tangent_len_err": 2.89e-08,
+      "bbox_meta_max_drift_m": 0.0,
+      "normal_map_max_dev": 1.5e-05,
+      "normal_neg_z_pct": 0.0,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0,
+      "buffer_views_total": 6,
+      "buffer_views_used": 6,
+      "mean_winding_dot": 1.0,
+      "bin_bloat_bytes": 0,
+      "orm_roughness_mean": 0.64,
+      "vertex_ao_meshes": 3,
+      "vertex_ao_mean": 0.5706,
+      "max_axis_extent_m": 7.815
+    },
+    "pg30_jpg_metrics": {
+      "filename": "PG20_armory_siege_workshop_v52_qa.jpg",
+      "size_bytes": 392270,
+      "size_kb": 383.08,
+      "sha256": "255c89ba29540c39a4ad04c6a62d0f378bccee73cefa9d2428bdb7a886ae9317",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "mode": "RGB",
+      "luma_dynamic_range": 0.6693,
+      "rgb_std": 0.1316,
+      "laplacian_sharpness": 1304.9,
+      "chroma_spread": 0.0827,
+      "luma_entropy_bits": 6.302,
+      "midtone_spread": 0.2639,
+      "rgb_channel_ratio": 1.087,
+      "edge_density": 0.0775,
+      "bytes_per_pixel": 1.6345,
+      "min_quadrant_std": 0.1034,
+      "contrast_span_90": 0.2993,
+      "mean_rgb_val": 0.2089,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0,
+      "saturation_mean": 0.3256,
+      "color_cast_ratio": 1.0871,
+      "top_border_luma": 0.1017,
+      "bot_border_luma": 0.1017,
+      "center_std": 0.1172,
+      "center_edge_density": 0.0295,
+      "neon_clip_pct": 0.0,
+      "border_white_pct": 0.0,
+      "chroma_444": true
+    }
+  }
+}

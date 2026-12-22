@@ -1,0 +1,83 @@
+{
+  "task_id": "REFINE_PG27_v20",
+  "asset_id": "PG27",
+  "asset_name": "env_coloa_heightmap",
+  "worker_id": "pg27_4d9a",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "contract_version": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1",
+  "target_version": "20.0",
+  "milestone": "v20.0 Milestone (<300 KB GLB, 90 Night Siege Anchors, 5-Point Riverfront)",
+  "completed_at_utc": "2026-12-18T09:09:30Z",
+  "status": "PASS",
+  "deliverables": {
+    "glb": {
+      "filename": "env_coloa_heightmap.glb",
+      "drive_id": "1GFLzyjuzHOokanc2ll-DwAYUkYJPBWhR",
+      "url": "https://drive.google.com/file/d/1GFLzyjuzHOokanc2ll-DwAYUkYJPBWhR/view?usp=drivesdk",
+      "size_bytes": 305156,
+      "size_kb": 298.0,
+      "delta_vs_v19_bytes": -3772,
+      "delta_vs_v19_percent": -1.22,
+      "sha256": "77b2f9bdae686e5c44fd2aeafef3d87d408372984678f36a52af7429f005735a"
+    },
+    "layout_json": {
+      "filename": "env_coloa_terrain_layout.json",
+      "schema_version": "20.0.0",
+      "drive_id": "1PuJeFNAaLDNjhuG3n11flgA8QsDw3tNH",
+      "url": "https://drive.google.com/file/d/1PuJeFNAaLDNjhuG3n11flgA8QsDw3tNH/view?usp=drivesdk",
+      "size_bytes": 237331,
+      "sha256": "6e1a3cd09eab94c32c5212650d4f1e351514cfeb63f6e2c2c003369baa45da6f"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG27_terrain_qa_v20.jpg",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "drive_id": "1GngnggWr9CAm6759P_00ybuLqklrRlmu",
+      "url": "https://drive.google.com/file/d/1GngnggWr9CAm6759P_00ybuLqklrRlmu/view?usp=drivesdk",
+      "size_bytes": 434297,
+      "sha256": "9dfd23257f7088b4aa2f07e5b9146f1e5b92adb7b752e2b51c0eadb80418c67b"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG27_v20.lock.json",
+      "drive_id": "1dWfUdiE3m8RNJVrcFmy9-kfuTDb8PDuz",
+      "url": "https://drive.google.com/file/d/1dWfUdiE3m8RNJVrcFmy9-kfuTDb8PDuz/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_audit": {
+    "triangles_total": 1490,
+    "triangles_terrain": 1458,
+    "triangles_water": 32,
+    "triangle_budget_max": 1500,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "draw_call_budget_max": 3,
+    "bbox_min_m": [-120.0, 0.0, -120.0],
+    "bbox_max_m": [120.0, 7.121, 120.0],
+    "water_plane_y_glb_m": 0.6,
+    "water_plane_y_world_m": 0.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "nan_or_inf_count": 0,
+    "textures_count": 7,
+    "textures_format": "7/7 pure 24-bit Lossless PNG (<=512px)",
+    "texture_sizes_bytes": {
+      "terrain_basecolor": 66597,
+      "terrain_normal": 87009,
+      "terrain_orm": 31396,
+      "terrain_emissive": 7208,
+      "water_basecolor": 32398,
+      "water_normal": 16632,
+      "water_orm": 12321
+    },
+    "max_normal_dev": 0.003868,
+    "normal_dev_threshold": 0.004,
+    "normal_maps_quantized": false,
+    "night_siege_emissive_anchors": 90
+  },
+  "v20_upgrades": [
+    "Added Twin Inner-Ring Royal Watch-Pavilion Courtyards at (0, -22) and (0, 22) flanking the Central Palace & Bronze Drum Plaza",
+    "Added SE Riverine Grain & Timber Landing at (82, 102) and SW Naval Patrol Slipway at (-82, 102), completing the full 5-point Hoang Giang riverfront defense & logistics network",
+    "Reached 90 Night Siege Emissive anchors (+6 vs v19: +2 Inner Watch-Pavilion lanterns, +2 SE Grain Landing lanterns at (78,102)/(86,102), +2 SW Naval Slipway lanterns at (-86,102)/(-78,102))",
+    "Crossed the sub-300 KB GLB milestone (305,156 B / 298.00 KB, -3,772 B / -1.22% vs v19) via painterly palette tuning (terrain_basecolor=48, terrain_orm=24, water_basecolor=24, water_orm=24, terrain_emissive=20) with per-scanline adaptive lossless PNG encoding while keeping both normal maps 100% unquantized"
+  ]
+}

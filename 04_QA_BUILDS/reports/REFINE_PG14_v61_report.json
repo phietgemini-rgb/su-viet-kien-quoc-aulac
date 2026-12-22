@@ -1,0 +1,119 @@
+{
+  "schema_version": "61.0.0",
+  "version": "61.0.0",
+  "report_version": "61.0.0",
+  "task_id": "REFINE_PG14_v61",
+  "milestone": "WAVE_V61_HOME_FLAGSHIP_PG30_V74_276_OF_276_TRIAD_PASS",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "chapter": "Chuong_01_Au_Lac_Co_Loa",
+  "worker_id": "pg14_1021",
+  "schedule_slot": "AULAC_PG14",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-21T20:28:50Z",
+  "completed_at_utc": "2026-12-21T20:31:40Z",
+  "contracts": {
+    "project_config": "2.1.0",
+    "asset_style_contract": "2.0.0"
+  },
+  "asset": {
+    "asset_id": "bld_crossbow_tower_l1_l3",
+    "filename": "bld_crossbow_tower_l1_l3_v61.glb",
+    "version": "61.0.0",
+    "baseline_filename": "bld_crossbow_tower_l1_l3_v60.glb",
+    "baseline_drive_file_id": "1Vbfi3mQYjYg3nAS9XfGi2OrqEOg0UkD1",
+    "drive_file_id": "19qAAF-6svzkfxBMA_ia5cNGyFBsvP256",
+    "drive_url": "https://drive.google.com/file/d/19qAAF-6svzkfxBMA_ia5cNGyFBsvP256/view?usp=drivesdk",
+    "parent_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+    "size_bytes": 537836,
+    "delta_bytes_vs_v60": 0,
+    "bin_delta_bytes_vs_v60": 0,
+    "sha256": "0c273c5dad3b5a0df0b8cc8b56540ca90f8470e21063b847175fe9071142d057",
+    "triangles": 3376,
+    "vertices": 6932,
+    "meshes": [
+      "Level_1_Mesh",
+      "Level_2_Mesh",
+      "Level_3_Mesh",
+      "turret_Mesh"
+    ],
+    "turret_pivot": [
+      0.0,
+      5.74,
+      0.0
+    ],
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "textures": "4/4 PLTE8 PNG lossless (152,110 B)"
+  },
+  "tbn_pareto_optimization": {
+    "method": "71x71 SO(3) Tangent Disk + 10,001-pt Orthogonal Circle Strict 4/4 Pareto Sniper",
+    "strict_4_of_4_pareto": true,
+    "regressions": 0,
+    "optimized_groups": 193,
+    "optimized_vertices": 471,
+    "max_angular_shift_rad": 0.00243569,
+    "baseline_v60_max": {
+      "normal_err": 1.6295853555448048e-10,
+      "tangent_err": 1.590032550069509e-10,
+      "ortho_dot_err": 1.4757628452599647e-10,
+      "det_dev_err": 2.0844870274316918e-10
+    },
+    "v61_final_max": {
+      "normal_err": 1.362824297856946e-10,
+      "tangent_err": 1.343400946041129e-10,
+      "ortho_dot_err": 1.23244747740614e-10,
+      "det_dev_err": 1.732087806516347e-10
+    },
+    "deltas_pct": {
+      "normal_err_pct": -16.37,
+      "tangent_err_pct": -15.51,
+      "ortho_dot_err_pct": -16.49,
+      "det_dev_err_pct": -16.91
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV61UBO",
+    "source_report": "REFINE_PG28_v61_report.json",
+    "layout": "std140",
+    "total_bytes": 3744,
+    "vec4_slots": 234,
+    "total_uniforms": 236,
+    "new_slots": [
+      "S230",
+      "S231",
+      "S232",
+      "S233"
+    ],
+    "rts_rim_contrast_range_x": [
+      7.54,
+      9.16
+    ],
+    "max_lfo_hz": 0.5,
+    "max_aces_peak_luma": 0.895
+  },
+  "qa_contact_sheet": {
+    "filename": "PG14_crossbow_tower_l1_l3_v61_qa.jpg",
+    "drive_file_id": "1tREKeVMzUMqY9bnLVP1VNjrvM1D3sLJH",
+    "drive_url": "https://drive.google.com/file/d/1tREKeVMzUMqY9bnLVP1VNjrvM1D3sLJH/view?usp=drivesdk",
+    "size_bytes": 647239,
+    "sha256": "8bf86710cf4b46c0acc6a536360f5475efb3ee4630fb52e8a5030eadbcaf7071",
+    "dimensions": "1600x1200",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "encoding": "Baseline DCT SOF0",
+    "exif_orientation": 1,
+    "visual_verification": "PASS (0 overlap, 0 clipping)"
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v74.py",
+    "audit_pack_version": "74.0.0",
+    "audit_pack_file_id": "1ICZl8gPxl7c78SOJX51vrvgaMRj0XuM_",
+    "triad_hard_gates": "276/276 PASS",
+    "glb_gates": "142/142 PASS",
+    "jpg_gates": "67/67 PASS",
+    "json_gates": "67/67 PASS",
+    "self_tests": "272/272 PASS"
+  },
+  "lock_file_id": "1UrgWVhRLLq2eSf2tCYGquHCd0MJi27BF"
+}

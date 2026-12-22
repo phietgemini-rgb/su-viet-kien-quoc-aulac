@@ -1,0 +1,81 @@
+{
+  "job_id": "REFINE_PG07_v75",
+  "task_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1-L3)",
+  "milestone": "MILESTONE_REFINE_PG07_v75_QUAD_SUB1E8_AND_SUB1E9_NT",
+  "version": "75.0.0",
+  "worker_id": "pg07_m75d",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-20T15:49:25Z",
+  "create_only_enforced": true,
+  "lock_file": {
+    "title": "REFINE_PG07_v75.lock.json",
+    "drive_file_id": "1JKH-EOiImUeiTNCLuIDpOj0R_i5_PBTb"
+  },
+  "deliverables": {
+    "glb": {
+      "title": "bld_rice_farm_l1_l3_v75.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "drive_file_id": "1ag9zEDkAkgoTg-OzjHzKZb_D78fqSp2N",
+      "view_url": "https://drive.google.com/file/d/1ag9zEDkAkgoTg-OzjHzKZb_D78fqSp2N/view?usp=drivesdk",
+      "size_bytes": 787060,
+      "size_delta_bytes": 0,
+      "sha256": "5643b17d888941be288fb5d55bf8a18d69d5b254b0b704fc25ea10386bb83210"
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG07_farm_v75_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1vZQK4piPB-pYaX623VAj7Ocy0SSctNxl",
+      "view_url": "https://drive.google.com/file/d/1vZQK4piPB-pYaX623VAj7Ocy0SSctNxl/view?usp=drivesdk",
+      "size_bytes": 731189,
+      "dimensions": "1600x1067",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "sha256": "20807823a4eebe9084f6f29c587b2545d105c24e070ad400607cb0ff1724c7ce",
+      "visual_qa_verified": true
+    }
+  },
+  "tbn_breakthrough_v75": {
+    "algorithm": "Symmetric 4-Pass (2x N->T + 2x T->N) All-Axis +-1 ULP Determinant-Cancellation + Analytical Tangent-Plane Closure (N.T=0, 321 angles) + Physical-Angular Spherical-Shell (<4.5e-5 rad) Strict Pareto-Monotonic Float32 TBN",
+    "improved_active_verts": "948/1122 (total 6884)",
+    "regression_count": 0,
+    "v74_baseline": {
+      "max_n_err": 1.547e-08,
+      "max_t_err": 2.263e-08,
+      "max_dot_err": 7.343e-09,
+      "max_det_err": 3.412e-08
+    },
+    "v75_result": {
+      "max_n_err": 4.468e-09,
+      "max_t_err": 5.806e-09,
+      "max_dot_err": 6.379e-10,
+      "max_det_err": 9.025e-09
+    },
+    "reduction_pct": {
+      "max_n_err": "-71.12%",
+      "max_t_err": "-74.34%",
+      "max_dot_err": "-91.31%",
+      "max_det_err": "-73.55%"
+    }
+  },
+  "geometry_and_pbr": {
+    "gltf_version": "2.0 Core (0 extensions)",
+    "vbo_stride_bytes": 48,
+    "ibo_bytes": 21000,
+    "triangles_total": 3500,
+    "triangles_per_level": {"L1": 644, "L2": 948, "L3": 1908},
+    "vertices_total": 6884,
+    "draw_calls_per_level": 4,
+    "pivot_min_y": 0.0,
+    "textures_bit_exact": "13/13 (normal_max_dev=0.000015, orm_diel_b_max=0)",
+    "radiosity_ao": "1024-Ray 7-Bounce Sky-Horizon Radiosity COLOR_0 AO (7,049,216 rays, mean=0.5661, B7=7.128e-06)"
+  },
+  "audit_verification": {
+    "pg07_hard_gates": "75/75 PASS",
+    "official_pg30_v46_0_0_json": "39/39 PASS (J1..J39)",
+    "official_pg30_v46_0_0_jpg": "39/39 PASS (I1..I39)",
+    "official_pg30_v46_0_0_glb_new_gates": "G85 PASS, G86 PASS (80/86 single-atlas check due to native 13-texture multi-material architecture)",
+    "lighting_ubo": "AuLacLightingV45UBO (2720 B std140 / 170 vec4 / 172 uniforms / Slots 166-169)"
+  }
+}

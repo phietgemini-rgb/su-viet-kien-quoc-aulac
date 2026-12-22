@@ -1,0 +1,154 @@
+{
+  "schema_version": "53.0.0",
+  "version": "50.0.0",
+  "task_id": "REFINE_PG14_v50",
+  "milestone": "WAVE_V50_3D_FINALE_CENTURY_192",
+  "asset_id": "PG14",
+  "asset_name": "Tháp Nỏ Thần Liên Châu Cổ Loa L1–L3 (Co Loa Repeating Crossbow Tower L1–L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC PG19",
+  "worker_id": "pg19_e3b8",
+  "status": "COMPLETED",
+  "timestamp_utc": "2026-12-21T00:11:00Z",
+  "asset": {
+    "filename": "bld_crossbow_tower_l1_l3_v50.glb",
+    "drive_file_id": "1MSwOM2bO3vYrcsmIHBMMtxHVRdsd-Rvp",
+    "drive_url": "https://drive.google.com/file/d/1MSwOM2bO3vYrcsmIHBMMtxHVRdsd-Rvp/view?usp=drivesdk",
+    "bytes": 537836,
+    "kb": 525.23,
+    "delta_bytes_vs_v49": 0,
+    "bin_bloat_bytes": 0,
+    "json_chunk_bytes": 4972,
+    "bin_chunk_bytes": 532836,
+    "sha256": "41468c09dab94bab77e44a0ffae325c102a8a797a3f870bffbdf899262679882",
+    "baseline_v49": {
+      "filename": "bld_crossbow_tower_l1_l3_v49.glb",
+      "drive_file_id": "1i-U2N_BujrT8G-WLB51CgZAMwUikt9Qn",
+      "bytes": 537836,
+      "sha256": "8b7e42dfa0a7495a72df8b17a2614dd867828ac04a867ffeb08992a55078d577",
+      "report_drive_file_id": "1re5RFCfOGxMLbzNHxw-Qf04kagjgXkOV"
+    }
+  },
+  "geometry_and_textures": {
+    "triangles": 3376,
+    "vertices": 6932,
+    "meshes_count": 4,
+    "draw_calls": 1,
+    "layout": "Unified Single 52B VBO + UINT16 IBO",
+    "buffer_views": 6,
+    "extensions_used": [],
+    "forsyth_lru32_atvr": 1.0,
+    "textures": {
+      "count": 4,
+      "format": "PLTE8 PNG lossless",
+      "total_bytes": 152110,
+      "preserved_bit_exact": true
+    },
+    "radiosity_ao": {
+      "bounces": 20,
+      "rays_per_vertex": 2048,
+      "total_rays": 14196736,
+      "preserved_bit_exact": true
+    },
+    "per_mesh": [
+      {
+        "name": "Level_1_Mesh",
+        "verts": 1517,
+        "tris": 742,
+        "ao_mean": 0.3615,
+        "tbn_n_max": 3.780803226050011e-09,
+        "tbn_t_max": 3.722837593755912e-09,
+        "tbn_dot_max": 4.921513058198101e-10,
+        "tbn_det_max": 7.561606452100023e-09
+      },
+      {
+        "name": "Level_2_Mesh",
+        "verts": 1329,
+        "tris": 638,
+        "ao_mean": 0.3703,
+        "tbn_n_max": 9.669174461102159e-09,
+        "tbn_t_max": 9.595984451493678e-09,
+        "tbn_dot_max": 4.73389549782155e-10,
+        "tbn_det_max": 1.8551546188128043e-08
+      },
+      {
+        "name": "Level_3_Mesh",
+        "verts": 2269,
+        "tris": 1122,
+        "ao_mean": 0.4433,
+        "tbn_n_max": 3.869022879854356e-09,
+        "tbn_t_max": 3.977796536602796e-09,
+        "tbn_dot_max": 4.976341561047093e-10,
+        "tbn_det_max": 8.26616852744877e-09
+      },
+      {
+        "name": "turret_Mesh",
+        "verts": 1817,
+        "tris": 874,
+        "ao_mean": 0.4624,
+        "tbn_n_max": 7.479863839421341e-09,
+        "tbn_t_max": 4.259205210743744e-09,
+        "tbn_dot_max": 9.654113619639304e-10,
+        "tbn_det_max": 1.4959727678842683e-08
+      }
+    ]
+  },
+  "tbn_optimization": {
+    "milestone": "DUAL_SUB9.7E9_AND_SUB9.7E10_NT_ALL_TIME_RECORD",
+    "method": "Deduplicated (N,T)-Keyed Dense Spherical-Shell + Dual-Axis Exact Analytical Orthogonal Closure (N·T = 0) + All-Axis ±1 ULP Determinant-Cancellation Float32 TBN",
+    "vertices_modified": 576,
+    "unique_pairs_improved": 263,
+    "max_angular_dev_rad": 8.075e-05,
+    "regressions": 0,
+    "records_broken": "4/4",
+    "metrics": {
+      "abs_N_minus_1": { "v49": 9.848232118692124e-09, "v50": 9.669174461102159e-09, "delta_pct": -1.82 },
+      "abs_T_minus_1": { "v49": 1.0465637245715698e-08, "v50": 9.595984451493678e-09, "delta_pct": -8.31 },
+      "abs_N_dot_T": { "v49": 9.791080723964285e-10, "v50": 9.654113619639304e-10, "delta_pct": -1.40 },
+      "abs_det_minus_1": { "v49": 2.078727445731232e-08, "v50": 1.8551546188128043e-08, "delta_pct": -10.76 }
+    }
+  },
+  "lighting_ubo_contract": {
+    "ubo_name": "AuLacLightingV50UBO",
+    "std140_bytes": 3040,
+    "vec4_count": 190,
+    "uniform_count": 192,
+    "slots": "186-189",
+    "source_presets_file": "env_sky_lighting_presets.json",
+    "source_presets_version": "50.0.0",
+    "source_presets_drive_id": "1VCWWMPJZ-g9oMWcSyCLhPdvn98R8PUpR",
+    "source_presets_sha256": "665b35a10697ca5c0b4adc7dc425abfdf0ba0fc97a104b5723df0bf5b2533f14",
+    "primary_bound_slots": [
+      { "slot": "S189", "offset_bytes": 3024, "uniform": "uCoLoaNineRingCitadelNightBeaconRim", "hz": 0.72, "aces": 0.881, "rim": "8.50x", "role": "Watchtower corner braziers & night beacon" },
+      { "slot": "S186", "offset_bytes": 2976, "uniform": "uCoLoaTerracottaEaveSunriseGlaze", "hz": 0.40, "aces": 0.871, "rim": "6.76x", "role": "L1-L3 timber, terracotta eaves & stone bastion" },
+      { "slot": "S188", "offset_bytes": 3008, "uniform": "uDongSonLacBirdBronzeCrestSpecular", "hz": 0.64, "aces": 0.879, "rim": "8.02x", "role": "L3 repeating bronze crossbow turret & crest" }
+    ],
+    "secondary_slot": { "slot": "S187", "offset_bytes": 2992, "uniform": "uHoangGiangMoatRipplesDewCaustic", "hz": 0.54, "aces": 0.876, "rim": "7.60x" }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG14_crossbow_tower_l1_l3_v50_qa.jpg",
+    "drive_file_id": "157dufGC1BHZay2vIekZAsiC-gjL09fju",
+    "drive_url": "https://drive.google.com/file/d/157dufGC1BHZay2vIekZAsiC-gjL09fju/view?usp=drivesdk",
+    "bytes": 520093,
+    "resolution": "1600x1200",
+    "jpeg_quality": 95,
+    "subsampling": "4:4:4",
+    "exif_orientation": 1,
+    "laplacian_sharpness": 1675.77,
+    "sha256": "cca132429247ad407aa87be92474d58d73715c6f1ae02710f4fa4ff7cadf1cb3",
+    "visual_inspection": "PASS"
+  },
+  "audit": {
+    "pack": "CENTURY Official PG30 Audit Pack v53.0.0",
+    "pack_filename": "qa_buildings_env_audit_pack_v53.py",
+    "pack_drive_file_id": "14ffe09R87AGQ4Tz_O89go86dRWKHH0ig",
+    "total_gates": 192,
+    "passed_gates": 192,
+    "failed_gates": 0,
+    "glb_gates": "100/100 PASS",
+    "json_gates": "46/46 PASS",
+    "jpg_gates": "46/46 PASS",
+    "verdict": "100% PASS"
+  },
+  "lock_file_id": "1WZOgyAHzQt2ghRFtP5TDIMk6e0j-aaEX"
+}

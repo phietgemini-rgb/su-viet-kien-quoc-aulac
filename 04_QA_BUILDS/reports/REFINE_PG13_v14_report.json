@@ -1,0 +1,103 @@
+{
+  "task_id": "REFINE_PG13_v14",
+  "asset_code": "PG13",
+  "asset_name": "Cổng Thành & Cầu Rút Cổ Loa (L1–L3)",
+  "category": "buildings",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg13_a6d1",
+  "schedule": "AULAC_PG13",
+  "completed_at_utc": "2026-12-18T06:44:00Z",
+  "baseline": {
+    "version": "v13",
+    "glb_filename": "bld_gatehouse_l1_l3_v13.glb",
+    "glb_file_id": "1mIlc6nTm0lCkQBC8SybIXl4sSDIr---8",
+    "report_file_id": "1P7kYea4ao2KqZ0V5ueRUwqq_9UDwXlK8",
+    "tris": 2952,
+    "verts": 5337,
+    "size_kb": 679.68,
+    "normal_map_max_dev": 0.002964
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_gatehouse_l1_l3_v14.glb",
+      "file_id": "1qX5WGqpfEHnC-owVv_FrjmyWSQUrR-G1",
+      "view_url": "https://drive.google.com/file/d/1qX5WGqpfEHnC-owVv_FrjmyWSQUrR-G1/view?usp=drivesdk",
+      "size_bytes": 827424,
+      "size_kb": 808.03,
+      "sha256": "cca7bcf0ddd4703d185e4848e486cc567873a6f49e0f3e56851acc6c35b4844d"
+    },
+    "contact_sheet": {
+      "filename": "PG13_gatehouse_v14_qa.jpg",
+      "file_id": "18CPZweFSNx0eaWZmD3hJU5zwaeR_n3Pj",
+      "view_url": "https://drive.google.com/file/d/18CPZweFSNx0eaWZmD3hJU5zwaeR_n3Pj/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 606386,
+      "sha256": "5db6b2fb716223d73df462fd6ac194e252378b5bb2786ed0fa85f7bbf4af31b5"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "total_tris": 3196,
+    "tri_budget_min": 400,
+    "tri_budget_max": 3500,
+    "total_verts": 5793,
+    "index_format": "UINT16",
+    "per_node_tris": {
+      "Level_1": 652,
+      "Level_2": 1034,
+      "Level_3": 1510
+    },
+    "per_node_verts": {
+      "Level_1": 1182,
+      "Level_2": 1867,
+      "Level_3": 2744
+    },
+    "draw_calls": 3,
+    "materials": 1,
+    "bbox_min": [-11.6528, 0.0, -1.917],
+    "bbox_max": [11.61, 8.7786, 4.125],
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "bad_normals": 0,
+    "bad_tangents": 0,
+    "smooth_vertex_ratio": 0.5557,
+    "p95_welded_dihedral_deg": 5.32,
+    "welded_over_38_pct": 0.0,
+    "welded_over_55_pct": 0.0,
+    "tangent_ortho_err_max": 6e-08,
+    "has_color_0_vertex_ao": true,
+    "normal_map_max_dev": 0.00192,
+    "normal_map_neg_z_pct": 0.0,
+    "embedded_textures": [
+      {"name": "PG13_v14_Albedo", "size": [512, 512], "format": "JPEG", "bytes": 68052},
+      {"name": "PG13_v14_Normal_Lossless", "size": [512, 512], "format": "PNG", "bytes": 278171},
+      {"name": "PG13_v14_ORM", "size": [512, 512], "format": "PNG", "bytes": 68755},
+      {"name": "PG13_v14_Emissive", "size": [512, 512], "format": "PNG", "bytes": 17840}
+    ]
+  },
+  "upgrades_v13_to_v14": [
+    "Re-quantized 512x512 Lossless 24-bit PNG Normal map via 5x5x5 unit-sphere search, reducing normal_map_max_dev from 0.002964 to 0.001920 (< 0.0020 threshold) with 0.0% negative-Z texels.",
+    "Upgraded ORM and Emissive atlases to Lossless PNG while keeping total GLB size at 808.03 KB (< 1.5 MB).",
+    "Applied strict pairwise <= 35.5 deg crease welding across Level_1, Level_2, and Level_3, boosting smooth vertex ratio to 55.57% with p95 welded dihedral 5.32 deg and 0.0% welded edges > 38 deg.",
+    "Added +244 architectural tris (2,952 -> 3,196 tris) including timber buttresses, bronze drawbridge winch details, sentinel plinths, and roof finial refinements, plus orthonormal VEC4 TANGENT (max err 6e-08) and COLOR_0 Vertex AO."
+  ],
+  "qa_gates": {
+    "tri_budget_400_3500": "PASS",
+    "draw_calls_le_4": "PASS",
+    "glb_size_le_1536kb": "PASS",
+    "pivot_min_y_zero": "PASS",
+    "zero_nan_inf": "PASS",
+    "valid_unit_normals": "PASS",
+    "welded_over_38_eq_0": "PASS",
+    "p95_dihedral_le_38": "PASS",
+    "orthonormal_vec4_tangent": "PASS",
+    "color_0_vertex_ao": "PASS",
+    "uint16_indices": "PASS",
+    "lossless_png_normal_dev_lt_0002": "PASS",
+    "required_nodes_l1_l2_l3": "PASS",
+    "visual_qa_contact_sheet_1600x1080": "PASS"
+  },
+  "qa_score": "14/14 PASS (100/100)",
+  "status": "COMPLETED"
+}

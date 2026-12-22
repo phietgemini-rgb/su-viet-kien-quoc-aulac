@@ -1,0 +1,91 @@
+{
+  "task_id": "REFINE_PG07_v72",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "slot": "AULAC_PG07",
+  "worker_id": "pg07_d72a",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "version": "72.0.0",
+  "baseline_version": "71.0.0",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-20T12:50:40Z",
+  "completed_at_vn": "2026-12-20T19:50:40+07:00",
+  "standards": {
+    "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "audit_pack": "Official PG30 Audit Pack v44.0.0 (156/156 Triad Hard Gates: 82 GLB + 37 JSON + 37 JPG)",
+    "lighting_ubo": "AuLacLightingV44UBO (2,656 B std140 / 166 vec4 / 168 uniforms / Slots 162-165)"
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "bld_rice_farm_l1_l3_v72.glb",
+      "drive_url": "https://drive.google.com/file/d/1KSf54j-UxQjBmY_7JsbZR1ht7zFhx2YR/view?usp=drivesdk",
+      "size_bytes": 787060,
+      "size_kb": 768.61,
+      "delta_bytes_vs_v71": 0,
+      "sha256": "6faf3386f6c22006cbd12385fc9add7c8e358f39b89c48a5566e54c154718410"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG07_farm_v72_qa.jpg",
+      "drive_url": "https://drive.google.com/file/d/1dnOKefDrNGTXajDDKjkf0uBhF458kj3G/view?usp=drivesdk",
+      "size_bytes": 726954,
+      "dimensions": "1600x1067",
+      "quality": 95,
+      "chroma_444": true,
+      "sha256": "cbfcb47391c716e3781633e7e3f7a3dc048f62914949f11085de75af67f46697"
+    }
+  },
+  "geometry_and_pbr": {
+    "gltf_core_extensions": 0,
+    "vbo_stride_bytes": 48,
+    "ibo_bytes": 21000,
+    "triangles_total": 3500,
+    "triangles_by_level": {
+      "L1": 644,
+      "L2": 948,
+      "L3": 1908
+    },
+    "vertices_total": 6884,
+    "draw_calls_per_level": 4,
+    "primitive_mode": 4,
+    "pivot_min_y": 0.0,
+    "textures_bit_exact_preserved": "13/13",
+    "normal_map_max_dev": 0.000015,
+    "orm_diel_b_max": 0,
+    "radiosity_ao": {
+      "rays_per_vertex": 1024,
+      "bounces": 7,
+      "total_rays": 7049216,
+      "mean_ao": 0.5661,
+      "b7_delta": 7.128e-06
+    }
+  },
+  "tbn_optimization": {
+    "method": "Analytical Spherical-Shell Exact-3rd-Component Closure Angular-Bounded (<4.0e-5 rad) Sign-Balanced 4,000,000-Pair (1000+1000)x(1000+1000) Float32 TBN + Exact Analytical Determinant Minimization",
+    "active_bottleneck_verts": 372,
+    "improved_verts": 368,
+    "baseline_v71": {
+      "max_n_err": 1.738e-08,
+      "max_t_err": 2.263e-08,
+      "max_dot_err": 1.265e-08,
+      "max_det_err": 3.476e-08
+    },
+    "result_v72": {
+      "max_n_err": 1.717e-08,
+      "max_t_err": 2.263e-08,
+      "max_dot_err": 8.485e-09,
+      "max_det_err": 3.433e-08
+    },
+    "zero_regression": true
+  },
+  "audit_summary": {
+    "pg30_v44_triad_gates_passed": 156,
+    "pg30_v44_triad_gates_total": 156,
+    "glb_gates": "82/82 PASS (G1..G82)",
+    "json_gates": "37/37 PASS (J1..J37)",
+    "jpg_gates": "37/37 PASS (I1..I37)",
+    "pg07_hard_gates": "72/72 PASS",
+    "visual_qa_inspected": true,
+    "all_pass": true
+  }
+}

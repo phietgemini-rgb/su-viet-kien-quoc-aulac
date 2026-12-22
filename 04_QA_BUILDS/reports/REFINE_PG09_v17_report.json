@@ -1,0 +1,76 @@
+{
+  "task_id": "REFINE_PG09_v17",
+  "asset_code": "PG09",
+  "asset_name": "Bến Đò & Quân Cảng Sông Hồng (River Dock L1-L3)",
+  "version": "17.0",
+  "worker_id": "pg06_7a3d",
+  "schedule": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-18T11:53:50Z",
+  "status": "PASS",
+  "baseline_v16": {
+    "glb_title": "bld_river_dock_l1_l3_v16.glb",
+    "glb_id": "1MCJGTTed7n311rqTMkZWlPquMgtRde9X",
+    "report_id": "1cK1pL9dLWWYp5lAjnpRTPYeltYB3dP-S",
+    "size_bytes": 740292,
+    "tris": 3499,
+    "verts": 7103,
+    "vertex_ao_meshes": 0
+  },
+  "deliverables": {
+    "glb": {
+      "title": "bld_river_dock_l1_l3_v17.glb",
+      "file_id": "17oAj5TnNZ3_Le8fX5hs2Ur45HBI0E6Sm",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "url": "https://drive.google.com/file/d/17oAj5TnNZ3_Le8fX5hs2Ur45HBI0E6Sm/view?usp=drivesdk",
+      "size_bytes": 769864,
+      "size_kb": 751.82,
+      "sha256": "18aeeafa981f674c73f9c3b9d6b15cd0289e17eb2c60f41b5efb79c92cd54954"
+    },
+    "contact_sheet": {
+      "title": "PG09_dock_qa_v17.jpg",
+      "file_id": "1imaKdmknIAlCo0pCqWWp0wTrq2uzqu-G",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "url": "https://drive.google.com/file/d/1imaKdmknIAlCo0pCqWWp0wTrq2uzqu-G/view?usp=drivesdk",
+      "dimensions": [1600, 1080],
+      "quality": 95,
+      "size_bytes": 680403,
+      "sha256": "8c2a3f5ab9218a0e4de69a2e4faa4e2b0667a2396c26b1b6a485f9b90379be78"
+    },
+    "lock_file_id": "1Q3PpQO40iBE29bhuyUPbd7NTfdE7Nbpo"
+  },
+  "v17_upgrades": [
+    "Baked 3D Waterline-Moisture, Under-Deck & Crevice COLOR_0 Vertex AO (VEC4 UINT8 normalized) across all 3/3 levels (Level_1 mean=0.7996, Level_2 mean=0.8069, Level_3 mean=0.8070, global mean=0.8045), upgrading vertex_ao_meshes from 0/3 to 3/3 (100% G27 PASS).",
+    "Culled 8 hidden flat deck-seated underside prop triangles in Level_3 and added +9 tris of 3-piece Đông Sơn bronze watchtower ridge finials (2 symmetric upturned ridge-end finials + 1 central sun-beacon spire seated at Y=7.84m, 0.000m floating), reaching exact 3,500/3,500 tris (100.00% Hero budget: L1 902 + L2 1,098 + L3 1,500).",
+    "Preserved 4x 512px Pure Lossless PNG PBR textures (0 JPEG, normal_map_max_dev=0.001031, 0.00% neg-Z) under 1 unified PBR draw call (Aulac_RiverDock_StylizedPBR_v17).",
+    "Recomputed orthonormal MikkTSpace VEC4 TANGENT across all 3 levels (max_ortho_err=3.73e-08, max_tangent_len_err=3.64e-08), verified 0 degenerate tris, 0 BIN bloat, G25 mean_winding_dot=0.9998, G26 ORM roughness mean=0.6758, and exact pivot_xz=[0.0, 0.0] & min_y=0.00000m."
+  ],
+  "qa_metrics": {
+    "audit_pack": "qa_buildings_env_audit_pack_v17.py (48 Triad Hard Gates)",
+    "pg30_v17_score": "38/38 (28/28 GLB + 10/10 JPG = 100.0/100)",
+    "total_tris": 3500,
+    "tri_budget": 3500,
+    "budget_utilization_pct": 100.0,
+    "total_verts": 7114,
+    "draw_calls": 1,
+    "primitives": 3,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.8045,
+    "max_ortho_err": 3.73e-08,
+    "max_tangent_len_err": 3.64e-08,
+    "normal_map_max_dev": 0.001031,
+    "normal_neg_z_pct": 0.0,
+    "mean_winding_dot": 0.9998,
+    "orm_roughness_mean": 0.6758,
+    "bin_bloat_bytes": 0,
+    "jpg_luma_entropy_bits": 6.377,
+    "jpg_midtone_spread": 0.417,
+    "jpg_rgb_channel_ratio": 1.081,
+    "jpg_edge_density": 0.168,
+    "levels": [
+      {"name": "Level_1", "tris": 902, "verts": 1833, "bbox_m": [6.2, 4.3879, 5.75]},
+      {"name": "Level_2", "tris": 1098, "verts": 2234, "bbox_m": [7.4, 5.1279, 6.775]},
+      {"name": "Level_3", "tris": 1500, "verts": 3047, "bbox_m": [8.6, 8.38, 7.5575]}
+    ]
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "schema_version": "32.0.0",
+  "version": "32.0.0",
+  "job_id": "REFINE_PG19_v32",
+  "task_id": "REFINE_PG19_v32",
+  "asset_id": "PG19",
+  "asset_name": "Kỳ Đài Trống Đồng Ngọc Lũ Hero (Ngoc Lu Bronze Drum Hero Shrine)",
+  "wave": "v32",
+  "pool": "PRIORITY_POOL",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG19",
+  "worker_id": "pg19_c47a",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-19T13:16:00Z",
+  "completed_at_utc": "2026-12-19T13:22:15Z",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "baseline_v31": {
+    "filename": "bld_shrine_bronze_drum_v31.glb",
+    "drive_file_id": "1QntlrGKX4fXHldm-BM6wdwiScPTYyHE4",
+    "size_bytes": 420924,
+    "sha256": "83125637c54008fc357b82a32a4d211216c8d861bcdcfc19cfe9b181e15554c2"
+  },
+  "deliverables": {
+    "glb_asset": {
+      "filename": "bld_shrine_bronze_drum_v32.glb",
+      "drive_file_id": "1NkTyiADRD0NKriVRiby1GL8dx67D9xJu",
+      "view_url": "https://drive.google.com/file/d/1NkTyiADRD0NKriVRiby1GL8dx67D9xJu/view?usp=drivesdk",
+      "size_bytes": 419820,
+      "size_kb": 409.98,
+      "delta_vs_v31_bytes": -1104,
+      "delta_vs_v31_pct": -0.26,
+      "sha256": "9b298c27a3dec7fbe55e59897c3cd55bc65ab6735c4fe2fa453aa7ffd48a7723",
+      "triangles": 3500,
+      "vertices": 4822,
+      "draw_calls": 1,
+      "vbo_layout": "52-Byte Interleaved Core glTF 2.0 (0-Ext)",
+      "bin_bloat_bytes": 0,
+      "normal_map_max_dev": 1.5e-05,
+      "canonical_meshes": [
+        "Shrine_Sun_Plinth",
+        "Hero_NgocLu_Bronze_Drum",
+        "Ceremonial_Pavilion_Pillars",
+        "Sacred_Braziers_Emissive"
+      ]
+    },
+    "qa_contact_sheet": {
+      "filename": "PG19_shrine_bronze_drum_v32_qa.jpg",
+      "drive_file_id": "1-m_DRXgl90tz30YR-B8-xGQa7s259nXp",
+      "view_url": "https://drive.google.com/file/d/1-m_DRXgl90tz30YR-B8-xGQa7s259nXp/view?usp=drivesdk",
+      "size_bytes": 858311,
+      "size_kb": 838.19,
+      "sha256": "fb24125b2d944c17d05459d25c75d30860b50cda94222b9b975c1ccd4919c1b1",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "chroma_444": true,
+      "laplacian_sharpness": 0.0,
+      "white_clip_pct": 0.0,
+      "neon_clip_pct": 0.0085,
+      "visual_inspection": "PASS (verified via view_file across 4 3D PBR views, packed 4-map atlas, and telemetry scorecard — zero clipping or overlap)"
+    }
+  },
+  "upgrades_v32": {
+    "color0_vertex_ao": {
+      "method": "Full-Scene 256-Ray Fibonacci Hemisphere Moller-Trumbore 2-Bounce Indirect Radiosity Vertex AO",
+      "total_rays": 1234432,
+      "multiplier_vs_v31": "2x",
+      "b1_mean": 0.3534,
+      "b2_delta": 0.0522,
+      "overall_mean": 0.5126,
+      "mesh_means": [
+        0.5874,
+        0.4936,
+        0.5368,
+        0.3951
+      ]
+    },
+    "tbn_ulp_optimization": {
+      "method": "3-Pass Float64 Gram-Schmidt + Joint +/-1 ULP Float32 TBN Optimization",
+      "max_unit_dev": 3.128e-08,
+      "max_ortho_err": 3.895e-08
+    },
+    "gpu_vertex_cache": {
+      "method": "Forsyth LRU-32 + FIFO Vertex Re-Indexing",
+      "acmr_before": 1.404,
+      "acmr_after": 1.3789,
+      "atvr_before": 1.0183,
+      "atvr_after": 1.0,
+      "per_mesh_acmr": [
+        1.4485,
+        1.3723,
+        1.3214,
+        1.3735
+      ],
+      "per_mesh_atvr": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "bitexact_png_optimization": {
+      "albedo": {
+        "old_bytes": 34985,
+        "new_bytes": 34985,
+        "delta_bytes": 0,
+        "strategy": "orig_keep",
+        "psnr": "inf"
+      },
+      "orm": {
+        "old_bytes": 39122,
+        "new_bytes": 39122,
+        "delta_bytes": 0,
+        "strategy": "orig_keep",
+        "psnr": "inf"
+      },
+      "normal": {
+        "old_bytes": 63392,
+        "new_bytes": 63384,
+        "delta_bytes": -8,
+        "strategy": "tsp2opt+none+zopfli50",
+        "psnr": "inf"
+      },
+      "emissive": {
+        "old_bytes": 4775,
+        "new_bytes": 4775,
+        "delta_bytes": 0,
+        "strategy": "orig_keep",
+        "psnr": "inf"
+      },
+      "total_png_saved_bytes": -8
+    },
+    "lighting_ubo_sync": {
+      "preset_file": "env_sky_lighting_presets.json",
+      "preset_version": "31.0.0",
+      "preset_drive_id": "1X1NezRL5uQHbgUGqqP_qTlpZGCxYvQ0a",
+      "ubo_name": "AuLacLightingV31UBO",
+      "layout": "std140",
+      "total_bytes": 1824,
+      "vec4_slots": 114,
+      "v31_slots": [
+        "110:uCoLoaLateriteMoatCausticBounce",
+        "111:uDongSonLacquerGoldLeafSpec",
+        "112:uHoangGiangMorningMistScattering",
+        "113:uAuLacSiegeArrowFireTrailRim"
+      ]
+    }
+  },
+  "audit_verification": {
+    "audit_pack_filename": "qa_buildings_env_audit_pack_v31.py",
+    "audit_pack_drive_id": "1vjNcPRb9p2v-foN-kBQ_ppjIdnlKD9J4",
+    "audit_pack_sha256": "76bf0d5bf72c9fdfa057eb4bc2dd8f2c98825ebeb041d3fef11bf2143603f913",
+    "glb_hard_gates": "56/56 PASS",
+    "json_hard_gates": "24/24 PASS",
+    "jpg_hard_gates": "24/24 PASS",
+    "triad_total": "104/104 PASS (100.0%)"
+  },
+  "lock_file_id": "120vc4vNzpW49Jl2n-F83W5Rnx5MbRWwM"
+}

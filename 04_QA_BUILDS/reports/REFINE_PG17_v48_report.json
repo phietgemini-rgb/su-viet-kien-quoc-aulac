@@ -1,0 +1,60 @@
+{
+  "task_id": "REFINE_PG17_v48",
+  "base_task_id": "PG17",
+  "run_number": 51,
+  "worker_id": "pg17_c4e9",
+  "account": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-19T15:54:00Z",
+  "asset_path": "02_ASSETS_3D/buildings/bld_trap_stakes_caltrops.glb",
+  "qa_contact_sheet": "04_QA_BUILDS/contact_sheets/PG17_traps_qa.jpg",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+  "audit_status": "PASS",
+  "errors": [],
+  "warnings": [],
+  "upgrades_v48": [
+    "Joint 3D (+/-2 ULP)^3 x (+/-2 ULP)^3 Coupled Normal+Tangent Float32 TBN Optimization (Top-44x44 = 1,936 pairs/vertex): max_tangent_ortho_err 2.752e-08 (-12.7% vs v47), max_tangent_unit_dev 3.577e-08, max_normal_unit_dev 3.820e-08, max_tbn_det_dev 7.457e-08",
+    "Doubled 2,048-Ray 8-Bounce Sky-Horizon Weighted Indirect Radiosity COLOR_0 Vertex AO (11,902,976 rays across 5,812 verts, mean 0.7820, B8 convergence delta 2.265e-06 >1,730x finer than 8-bit 1/255)",
+    "Zero-bloat Interleaved 48B GPU-aligned Core glTF 2.0 VBO (0 extensions), exact 694,676 B (678.39 KB, 0 B delta vs v47), LRU-32 ACMR 1.6158 / ATVR 1.0031, normal_map_max_dev 0.000015"
+  ],
+  "metrics": {
+    "file_size_bytes": 694676,
+    "file_size_kb": 678.39,
+    "delta_vs_v47_bytes": 0,
+    "sha256": "94fec546a480f93d28e689ce300f7428b86780a4a1fa966a4197225ef99ad7aa",
+    "total_tris": 3500,
+    "budget_tris": 3500,
+    "total_verts": 5812,
+    "draw_calls": 4,
+    "per_node_tris": {
+      "Trap_Bamboo_Pit": 1184,
+      "Trap_River_Stakes": 1010,
+      "Trap_Bronze_Caltrops": 944,
+      "Trap_Emissive_FX": 362
+    },
+    "bbox_min": [-4.9455, 0.0, -1.4691],
+    "bbox_max": [4.9455, 2.5769, 1.4691],
+    "pivot_xz": [0.0, 0.0],
+    "nan_inf": 0,
+    "bad_normals": 0,
+    "crease_angle_deg": 38.0,
+    "normal_map_max_dev": 0.000015,
+    "max_normal_unit_dev": 3.82e-08,
+    "max_tangent_unit_dev": 3.577e-08,
+    "max_tangent_ortho_err": 2.752e-08,
+    "max_tbn_det_dev": 7.457e-08,
+    "vertex_ao_rays": 11902976,
+    "vertex_ao_mean": 0.782,
+    "vertex_ao_b8_delta": 2.265e-06,
+    "gpu_cache_lru32_acmr": 1.6158,
+    "gpu_cache_lru32_atvr": 1.0031,
+    "embedded_textures": 4,
+    "texture_resolution": "512x512",
+    "png_sizes_bytes": {
+      "albedo": 97360,
+      "normal": 155908,
+      "orm": 93563,
+      "emissive": 42760
+    },
+    "qa_jpg_size_bytes": 352309
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "task_id": "REFINE_PG23_v29",
+  "job_id": "REFINE_PG23_v29",
+  "version": "29.0.0",
+  "schema_version": "29.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG13",
+  "worker_id": "pg13_c8f4",
+  "account": "phiet.gemini@gmail.com",
+  "asset_name": "Đá Tảng & Vách Đá Ven Sông Hoàng Giang",
+  "category": "environment",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-19T08:31:45Z",
+  "completed_at_utc": "2026-12-19T08:34:10Z",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "wave_milestone": "Wave v29 Priority Pool (PG23_v29 — Unit-Lattice Normal 0.000015 + Zopfli-15 4/4 PLTE8 PNG -3.99% + AuLacLightingV29UBO)",
+  "lock_file_id": "1bEyjsqM6h_5qbZMfO_Lj0Cifm3WwfCht",
+  "supersedes": {
+    "previous_task_id": "REFINE_PG23_v28",
+    "previous_version": "28.0.0",
+    "previous_glb_file_id": "1mhZbY8nlGaOSa0DRjX2BMBrh15t6DIxS",
+    "previous_report_file_id": "1G52iHVSMb58j2bQ2YF2aBDMGKyqu3_Ob",
+    "previous_size_bytes": 299616,
+    "previous_sha256": "e0fbef2c5b766cdec4ec91392a624c2a976b32220bf8053a21effcc0533fc9d2"
+  },
+  "lighting_sync": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_version": "29.0.0",
+    "preset_file_id": "1hOmZSkBw_FYsQBVzjh2iaa1Fiw3KAlR4",
+    "ubo_name": "AuLacLightingV29UBO",
+    "ubo_layout": "std140",
+    "ubo_bytes": 1696,
+    "vec4_slots": 106,
+    "new_v29_slots": [
+      "Slot 102 (offset 1632): uCoLoaRammedEarthMonsoonSheen",
+      "Slot 103 (offset 1648): uDongSonBronzeArrowGlint",
+      "Slot 104 (offset 1664): uHoangGiangPaddyTerraceBounce",
+      "Slot 105 (offset 1680): uAuLacCitadelBeaconBloom"
+    ]
+  },
+  "upgrades_v28_to_v29": [
+    "Siết bảng màu Normal PLTE8 về lưới cầu đơn vị chuẩn xác (Unit-Lattice Snap): giảm normal_map_max_dev từ 0.001031 xuống 0.000015 (chính xác hơn 68.7x, 0.0% negative-Z).",
+    "Tái nén 4/4 bản đồ 512x512 PLTE8 PNG bằng Zopfli-15 kết hợp dò bộ lọc scanline tối ưu (0px-diff trên Albedo, ORM, Emissive), tiết kiệm -11,953 B texture (119,159 B -> 107,206 B).",
+    "Giảm tổng dung lượng GLB từ 299,616 B (292.59 KB) xuống 287,668 B (280.93 KB), giảm -11,948 B (-3.99% vs v28), giữ nguyên 0 B BIN bloat và 1 Draw Call / 3 meshes.",
+    "Đồng bộ siêu dữ liệu và chiếu sáng Wave v29 theo AuLacLightingV29UBO (std140, 1,696 B, 106 vec4, Slots 102-105)."
+  ],
+  "deliverables": {
+    "glb_asset": {
+      "filename": "env_river_rocks_cliffs_v29.glb",
+      "folder": "02_ASSETS_3D/environment",
+      "drive_file_id": "1I_CL-fvOBaIRRQmTZ7ObYBqoaQRIDoCo",
+      "view_url": "https://drive.google.com/file/d/1I_CL-fvOBaIRRQmTZ7ObYBqoaQRIDoCo/view?usp=drivesdk",
+      "size_bytes": 287668,
+      "size_kb": 280.93,
+      "size_delta_bytes": -11948,
+      "size_delta_pct": -3.99,
+      "sha256": "c1de1b066525e81cccde73aa1b3d7ce25f3f2b0e4ebfafd1fa58e537b19b7751",
+      "geometry": {
+        "total_tris": 1500,
+        "total_verts": 3178,
+        "draw_calls": 1,
+        "total_primitives": 3,
+        "min_y": 0.0,
+        "pivot_xz_offset_m": 0.0,
+        "max_axis_extent_m": 6.4208,
+        "max_ortho_err": 3.43e-08,
+        "max_tangent_len_err": 3.8e-08,
+        "normal_map_max_dev": 1.5e-05,
+        "normal_neg_z_pct": 0.0,
+        "degen_3d_tris": 0,
+        "degen_uv_tris": 0,
+        "mean_winding_dot": 0.9965,
+        "bin_bloat_bytes": 0,
+        "orm_roughness_mean": 0.651,
+        "vertex_ao_meshes": 3,
+        "vertex_ao_mean": 0.6326
+      },
+      "textures_plte8_zopfli15": {
+        "albedo_v28_bytes": 30146,
+        "albedo_v29_bytes": 26750,
+        "normal_v28_bytes": 54137,
+        "normal_v29_bytes": 49747,
+        "orm_v28_bytes": 30493,
+        "orm_v29_bytes": 26992,
+        "emissive_v28_bytes": 4383,
+        "emissive_v29_bytes": 3717,
+        "total_tex_v28_bytes": 119159,
+        "total_tex_v29_bytes": 107206,
+        "total_tex_delta_bytes": -11953
+      }
+    },
+    "qa_contact_sheet": {
+      "filename": "PG23_rocks_v29_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1ot0gOSOLTw2-pYSIndggHqYS2X7BJL-w",
+      "view_url": "https://drive.google.com/file/d/1ot0gOSOLTw2-pYSIndggHqYS2X7BJL-w/view?usp=drivesdk",
+      "size_bytes": 439672,
+      "size_kb": 429.37,
+      "sha256": "6e6ac6ed398c23d7f843472a4707cc5feb59cebcf78199d604dd348aa7df43d8",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "chroma_444": true,
+      "laplacian_sharpness": 1334.71,
+      "edge_density": 0.0786,
+      "bytes_per_pixel": 2.0355,
+      "visual_inspection": "PASS (4-panel layout verified: Hero 3/4, Close-Up, Night Siege 2250K Emissive, RTS Top-Down + 4/4 PLTE8 Atlas, zero overlap or clipping)"
+    }
+  },
+  "audit_results": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v28.py (v28.0.0, 1f29I80S1OZIjXcdkpGxWqJ-X0zGfKcf3)",
+    "glb_gates": "50/50 PASS (G1..G50)",
+    "json_gates": "21/21 PASS (J1..J21)",
+    "jpg_gates": "21/21 PASS (I1..I21)",
+    "triad_total": "92/92 PASS",
+    "all_pass": true
+  }
+}

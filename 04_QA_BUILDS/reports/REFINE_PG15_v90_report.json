@@ -1,0 +1,91 @@
+{
+  "task_id": "REFINE_PG15_v90",
+  "milestone": true,
+  "attempt": 2,
+  "worker_id": "pg15_bba1",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset": "bld_watchtower_bell",
+  "base_version": "v89",
+  "version": "v90",
+  "status": "PASS",
+  "completed_at": "2026-12-21T06:58:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - Age of Empires IV / Manor Lords)",
+  "files": {
+    "glb": {
+      "name": "bld_watchtower_bell_v90.glb",
+      "id": "18dvnvyr5rfv-9dn2QBwA50ys-ysSOrjg",
+      "url": "https://drive.google.com/file/d/18dvnvyr5rfv-9dn2QBwA50ys-ysSOrjg/view?usp=drivesdk",
+      "bytes": 679508,
+      "kb": 663.58,
+      "mb": 0.648,
+      "delta_bytes_vs_v89": 0,
+      "delta_pct_vs_v89": 0.0,
+      "sha256": "603bfd6fb0f153f205edd85d8dad788badc5cd2eb8a3674e4420295dd5ff67b8"
+    },
+    "qa_contact_sheet": {
+      "name": "PG15_watchtower_qa_v90.jpg",
+      "id": "1Mfeuw83MIiVYg0VQ_BMFsj9vYYUZiEvT",
+      "url": "https://drive.google.com/file/d/1Mfeuw83MIiVYg0VQ_BMFsj9vYYUZiEvT/view?usp=drivesdk",
+      "bytes": 251128,
+      "resolution": "1440x960",
+      "format": "JPEG Q95"
+    },
+    "lock": {
+      "name": "REFINE_PG15_v90_r2.lock.json",
+      "id": "1nuEjqrH4BB4ckNkmaoeMzLBD0kYm_6NP",
+      "url": "https://drive.google.com/file/d/1nuEjqrH4BB4ckNkmaoeMzLBD0kYm_6NP/view?usp=drivesdk"
+    }
+  },
+  "algorithm": "2-Stage Dynamic ULP-Span Bottleneck Sniper (max_ang/ulp(a), cap=220/280, max_ang=8.0e-4/1.5e-3 rad) + Dual-Axis Exact Analytical Orthogonal Closure (±16/±20 ULP) + Dominant-Axis ±2 ULP Rounding + 161/201-Angle Sweep + Strict Pareto-Monotonic Zero-Regression",
+  "stats": {
+    "total_tris": 3500,
+    "total_verts": 7073,
+    "draw_calls": 4,
+    "groups": {
+      "Foundation_RammedEarth": 288,
+      "Timber_Tower_Structure": 1086,
+      "Curved_Terracotta_Roof": 390,
+      "DongSon_Drum_And_Beacon": 1736
+    },
+    "buffer_views": 6,
+    "bin_bytes": 674616,
+    "json_bytes": 4863,
+    "json_padded_bytes": 4864,
+    "acyclic_graph": true,
+    "explicit_mode4": true,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "nan_inf": 0,
+    "bbox_min": [-3.975, 0.0, -3.445],
+    "bbox_max": [3.975, 11.13, 3.445],
+    "pivot": [0.0, 0.0, 0.0],
+    "vertex_ao_min": 0.502,
+    "vertex_ao_mean": 0.6864,
+    "vertex_ao_max": 0.9882,
+    "cache_misses_32": 7071,
+    "global_atvr": 0.9997,
+    "global_acmr": 2.0203,
+    "stage1_refined_verts": 266,
+    "stage2_sniper_verts": 84,
+    "total_refined_vert_updates": 350,
+    "target_bottleneck_verts": 266,
+    "dedup_groups": 110
+  },
+  "tbn_comparison_vs_v89": {
+    "max_nrm_dev": { "v89": 2.0366646036329428e-08, "v90": 2.034091528546611e-08, "delta_pct": -0.13, "record": "NEW_ALL_TIME_BEST" },
+    "max_tan_dev": { "v89": 9.966710790010325e-09, "v90": 9.949703949629907e-09, "delta_pct": -0.17, "record": "NEW_ALL_TIME_BEST_SUB_1E8" },
+    "max_ortho_err": { "v89": 3.245332724777228e-09, "v90": 2.266528187355732e-09, "delta_pct": -30.16, "record": "NEW_ALL_TIME_BEST_SUB_2.3E9" },
+    "max_det_dev": { "v89": 2.112747610194532e-08, "v90": 2.108296148772837e-08, "delta_pct": -0.21, "record": "NEW_ALL_TIME_BEST" },
+    "records_broken": "4/4",
+    "regressions": 0
+  },
+  "textures_plte8": {
+    "img_0_atlas_albedo": 106057,
+    "img_1_atlas_normal": 134826,
+    "img_2_atlas_orm": 37343,
+    "img_3_atlas_emissive": 7585
+  },
+  "visual_qa": "PASS — 5/5 angles + 4/4 PLTE8 atlas maps inspected, crisp silhouette, no clipping, no missing/dark faces.",
+  "next_task": "REFINE_PG15_v91"
+}

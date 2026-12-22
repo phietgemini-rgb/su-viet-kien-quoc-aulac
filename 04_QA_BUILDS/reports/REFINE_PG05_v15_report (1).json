@@ -1,0 +1,95 @@
+{
+  "task_id": "REFINE_PG05_v15",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG18",
+  "worker_id": "pg18_c4d9",
+  "account": "phiet.gemini@gmail.com",
+  "asset_name": "Đại Điện Cổ Loa L1-L3 (bld_palace_l1_l3_v15.glb)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "PASS",
+  "qa_score": 100,
+  "completed_at_utc": "2026-12-18T08:16:03Z",
+  "baseline_comparison": {
+    "previous_version": "REFINE_PG05_v14",
+    "previous_report_id": "1qzHIZ5St-kgD43k00BQBM5_Tu6GTzXA2",
+    "v14_glb_bytes": 470296,
+    "v15_glb_bytes": 330444,
+    "delta_bytes": -139852,
+    "delta_percent": -29.74,
+    "v14_tris": 2830,
+    "v15_tris": 2380
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v15.glb",
+      "drive_file_id": "1xX2779XfgIdpgVMc4hcvwj3qcl2zckVR",
+      "view_url": "https://drive.google.com/file/d/1xX2779XfgIdpgVMc4hcvwj3qcl2zckVR/view?usp=drivesdk",
+      "size_bytes": 330444,
+      "size_kb": 322.7,
+      "sha256": "d9fbfdc1636a2b74a19b95749d0cdf771c8af290b03949c2c4e91e3015600efb"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_qa_v15.jpg",
+      "drive_file_id": "1jAeJ-cyuALvYmmqCFKPtjN2vN8wpInsr",
+      "view_url": "https://drive.google.com/file/d/1jAeJ-cyuALvYmmqCFKPtjN2vN8wpInsr/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 494829,
+      "size_kb": 483.23,
+      "sha256": "cb8e45c6d1c1bf843ca7e9155633abd19af02490b6feedc42a01079acb9c6afb",
+      "luma_std": 0.2753,
+      "luma_dyn": 0.7996
+    },
+    "lock_file_id": "12bznkUkJyNUHppfRkv2V1aWvDimI28ft"
+  },
+  "geometry_audit": {
+    "root_node": "Palace_L1_L3_Root",
+    "draw_calls": 4,
+    "materials": 1,
+    "material_name": "Mat_PalaceCoLoa_StylizedPBR_v15",
+    "index_type": "UINT16",
+    "extensions_used": [],
+    "total_triangles": 2380,
+    "triangle_budget": "400..3500",
+    "triangles_per_node": {
+      "Level_1": 244,
+      "Level_2": 536,
+      "Level_3": 1240,
+      "Palace_Emissive_FX": 360
+    },
+    "total_vertices": 4681,
+    "smooth_ratio": 0.6548,
+    "crease_angle_deg": 38.0,
+    "tangent_space": "Explicit Orthonormal MikkTSpace VEC4",
+    "max_ortho_error": 2.9802322387695312e-08,
+    "coordinate_system": "+Y Up, +Z Forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y_m": 0.0,
+    "bounds_l3_m": {
+      "min": [-5.384, 0.0, -3.4],
+      "max": [5.384, 8.24, 3.953]
+    },
+    "nan_inf_oob_count": 0
+  },
+  "pbr_atlas_audit": {
+    "resolution": "512x512",
+    "format": "100% Pure Lossless PNG (0 JPEG)",
+    "tile_layout": "8-tile Stylized PBR Atlas",
+    "textures_bytes": {
+      "base_color": 20206,
+      "normal_24bit": 35064,
+      "orm_ao_rough_metal": 20735,
+      "emissive_2250k": 10415
+    },
+    "normal_max_dev": 0.0048,
+    "normal_mean_z": 0.9977,
+    "orm_ao_mean": 0.9258,
+    "orm_rough_mean": 0.5326,
+    "orm_metal_max": 0.9216
+  },
+  "visual_qa_notes": [
+    "Verified 6-panel contact sheet via view_file; caught and fixed initial floating gap under Level 3 Tier 2 boat roof by expanding upper vermilion clerestory lantern gallery (y=4.91..6.39m) and adding 4 upper gallery support pillars with bronze capitals.",
+    "Level 1 Nha Rong stilt hall, Level 2 Royal Lodge, and Level 3 Dai Dien Co Loa 2-tier boat roof + Trong Dong Co Loa bronze drum altar + 12x 2250K emissive lanterns/braziers render cleanly with zero clipping or z-fighting."
+  ]
+}

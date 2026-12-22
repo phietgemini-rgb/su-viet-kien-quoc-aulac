@@ -1,0 +1,151 @@
+{
+  "schema_version": "56.0.0",
+  "job_id": "REFINE_PG24_v56",
+  "task_id": "PG24",
+  "asset_name": "Đội Thuyền Gỗ Dân Sự Âu Lạc (Au Lac Civil Wooden Boats: Fishing_Boat_Nan, Supply_Raft_Bamboo, Cargo_Boat_Canopy)",
+  "wave": "v56",
+  "worker_id": "pg13_e7a9",
+  "schedule_slot": "AULAC_PG13",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "finished_at_utc": "2026-12-21T10:35:33Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "lighting_ubo_sync": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_version": "55.0.0",
+    "ubo_name": "AuLacLightingV55UBO",
+    "milestone": "FIRST_OVER_210_UNIFORMS_AND_8_80X_RTS_RIM_210_VEC4_UBO",
+    "ubo_bytes_std140": 3360,
+    "vec4_slots": 210,
+    "total_uniforms": 212,
+    "primary_slots": [
+      {
+        "slot": 207,
+        "offset_bytes": 3312,
+        "uniform": "uHoangGiangReedBankCausticShimmer",
+        "lfo_hz": 0.44,
+        "aces_peak_luma": 0.882,
+        "rts_rim_contrast": 7.92
+      },
+      {
+        "slot": 206,
+        "offset_bytes": 3296,
+        "uniform": "uCoLoaPalaceCourtyardAmberMist",
+        "lfo_hz": 0.3,
+        "aces_peak_luma": 0.878,
+        "rts_rim_contrast": 7.12
+      },
+      {
+        "slot": 209,
+        "offset_bytes": 3344,
+        "uniform": "uCoLoaOuterMoatTorchVigilRim",
+        "lfo_hz": 0.62,
+        "aces_peak_luma": 0.888,
+        "rts_rim_contrast": 8.8
+      }
+    ]
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_wooden_boats_civil_v56.glb",
+      "size_bytes": 556792,
+      "delta_vs_v55_bytes": 0,
+      "sha256": "488c6e8e7c67dbaf40d5e3dc2c37c3ff4525709d97427b85131458658dd84834",
+      "triangles": 2847,
+      "vertices": 6153,
+      "meshes": 3,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "variants": [
+        {
+          "name": "Fishing_Boat_Nan",
+          "triangles": 749,
+          "vertices": 1623
+        },
+        {
+          "name": "Supply_Raft_Bamboo",
+          "triangles": 1154,
+          "vertices": 2460
+        },
+        {
+          "name": "Cargo_Boat_Canopy",
+          "triangles": 944,
+          "vertices": 2070
+        }
+      ]
+    },
+    "qa_contact_sheet": {
+      "filename": "PG24_env_wooden_boats_civil_v56_qa.jpg",
+      "size_bytes": 527477,
+      "sha256": "ff2388f8cde0d02aaf90e529be6822e284b15b1e9cf7ca549a09cb71fe1f1cf0",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "metrics": {
+        "filename": "PG24_env_wooden_boats_civil_v56_qa.jpg",
+        "size_bytes": 527477,
+        "size_kb": 515.11,
+        "sha256": "ff2388f8cde0d02aaf90e529be6822e284b15b1e9cf7ca549a09cb71fe1f1cf0",
+        "dimensions": "1600x1200",
+        "aspect_ratio": 1.333,
+        "mode": "RGB",
+        "luma_dynamic_range": 0.8066,
+        "rgb_std": 0.3105,
+        "laplacian_sharpness": 1985.66,
+        "chroma_spread": 0.1252,
+        "luma_entropy_bits": 6.334,
+        "midtone_spread": 0.7171,
+        "rgb_channel_ratio": 1.123,
+        "edge_density": 0.1191,
+        "bytes_per_pixel": 2.1978,
+        "min_quadrant_std": 0.2178,
+        "contrast_span_90": 0.7429,
+        "mean_rgb_val": 0.5074,
+        "white_clip_pct": 0.0,
+        "black_clip_pct": 0.0,
+        "saturation_mean": 0.2759,
+        "color_cast_ratio": 1.1233,
+        "top_border_luma": 0.0959,
+        "bot_border_luma": 0.1254,
+        "center_std": 0.2837,
+        "center_edge_density": 0.0782,
+        "neon_clip_pct": 0.0,
+        "border_white_pct": 0.0,
+        "chroma_444": true
+      }
+    }
+  },
+  "tbn_optimization": {
+    "algorithm": "Symmetric 3-Pass Pareto Float32 TBN [N->T, T->N, N->T] (libtbn_v47_sym.so, 5 deep progressive rounds, 0 regression)",
+    "vertices_modified": 2805,
+    "total_vertices": 6153,
+    "total_improvements": 5850,
+    "max_angular_deviation_rad": 3.6026467291764654e-05,
+    "before_v55": {
+      "max_n_err": 1.545803485214492e-09,
+      "max_t_err": 1.6945864711459535e-09,
+      "max_nt_err": 8.842988563628751e-10,
+      "max_det_err": 6.183213940857968e-09
+    },
+    "after_v56": {
+      "max_n_err": 9.133643841252592e-10,
+      "max_t_err": 1.1452343517959207e-09,
+      "max_nt_err": 5.11933995195335e-10,
+      "max_det_err": 2.064757254061078e-09
+    },
+    "delta_pct": {
+      "max_n_err_pct": -40.91,
+      "max_t_err_pct": -32.42,
+      "max_nt_err_pct": -42.11,
+      "max_det_err_pct": -66.61
+    }
+  },
+  "official_audit": {
+    "pack": "qa_buildings_env_audit_pack_v64.py",
+    "pack_version": "64.0.0",
+    "milestone": "236/236 Triad Hard Gates (122 GLB + 57 JSON + 57 JPG)",
+    "glb_gates": "122/122",
+    "jpg_gates": "57/57",
+    "json_gates": "57/57",
+    "total_score": "236/236"
+  }
+}

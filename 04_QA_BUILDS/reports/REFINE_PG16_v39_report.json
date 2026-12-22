@@ -1,0 +1,189 @@
+{
+  "schema_version": "39.0.0",
+  "version": "39.0.0",
+  "task_id": "REFINE_PG16_v39",
+  "asset_id": "PG16",
+  "asset_name": "Cong De & Cong Thoat Nuoc Co Loa L1-L3 (Co Loa Dyke & Sluice Gate L1-L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG08",
+  "pool": "Wave v39 Priority Pool",
+  "worker_id": "pg08_c74f",
+  "status": "COMPLETED_132_OF_132_PASS",
+  "locked_at_utc": "2026-12-20T01:48:46Z",
+  "completed_at_utc": "2026-12-20T01:51:06Z",
+  "style_contract": {
+    "contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "art_direction": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)"
+  },
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v38.0.0",
+    "file": "qa_buildings_env_audit_pack_v38.py",
+    "file_id": "1NlD9D01jGAcx9GdiiDuTPIiq7Bv-yMR0",
+    "triad_score": "132/132 PASS",
+    "glb_gates": "70/70 PASS",
+    "json_gates": "31/31 PASS",
+    "jpg_gates": "31/31 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV39UBO",
+    "upgraded_from": "AuLacLightingV37UBO (double-generation leap)",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_file_id": "1ROPLWRQqsE88M_2e74izbFYSTICBg6QJ",
+    "schema_version": "39.0.0",
+    "layout": "std140",
+    "ubo_bytes": 2336,
+    "vec4_slots": 146,
+    "total_uniforms": 148,
+    "new_v39_slots": [
+      {
+        "slot": 142,
+        "offset_bytes": 2272,
+        "uniform": "uCoLoaTerracottaEaveDewGlint",
+        "max_lfo_hz": 0.62
+      },
+      {
+        "slot": 143,
+        "offset_bytes": 2288,
+        "uniform": "uHoangGiangReedBankAmberDrift",
+        "max_lfo_hz": 0.76
+      },
+      {
+        "slot": 144,
+        "offset_bytes": 2304,
+        "uniform": "uDongSonFoundryEmberSpecular",
+        "max_lfo_hz": 0.86
+      },
+      {
+        "slot": 145,
+        "offset_bytes": 2320,
+        "uniform": "uCoLoaSpiralCitadelMoonRim",
+        "max_lfo_hz": 0.92
+      }
+    ]
+  },
+  "baseline_v38": {
+    "filename": "bld_dyke_sluice_v38.glb",
+    "file_id": "1tsa_5AcP8iHhacBqxTSXXX-5PzU8VKTx",
+    "size_bytes": 561792,
+    "buffer_views": 6,
+    "bin_bloat_bytes": 3,
+    "tbn_max_det_err": 6.845247801923193e-08
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v39.glb",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 561544,
+      "size_kb": 548.38,
+      "delta_vs_v38_bytes": -248,
+      "sha256": "bb0f28dda97d8485bdba4dae2214ed3b3826374635447edb32af68e72d901c0f"
+    },
+    "contact_sheet": {
+      "filename": "PG16_dyke_sluice_v39_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 493321,
+      "dimensions": "1600x1200",
+      "quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "da0d6b2c0cdc6e54bb4b41f04241a2d3789337e07105da11507193d497b2d1f5"
+    }
+  },
+  "geometry_and_layout": {
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views_total": 6,
+    "bin_bloat_bytes": 0,
+    "extensions_used": [],
+    "total_tris": 3500,
+    "total_verts": 7170,
+    "tiers_count": 3,
+    "draw_calls": 1,
+    "forsyth_lru32_mean_acmr": 2.0537,
+    "forsyth_lru32_mean_atvr": 1.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0
+  },
+  "radiosity_vertex_ao": {
+    "method": "Per-Tier 2,048-Ray 16-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0",
+    "rays_per_vertex": 2048,
+    "bounces": 16,
+    "total_rays": 14684160,
+    "weighted_mean_ao": 0.4431,
+    "min_ao": 0.2601,
+    "max_ao": 1.0,
+    "max_b12_delta": 1.9371509552001953e-06,
+    "max_b16_delta": 2.9802322387695312e-08
+  },
+  "tbn_precision": {
+    "method": "Sign-Balanced Hyper-Deep 40,000-Pair (100+100)x(100+100) Coupled Joint 3D (±7 ULP)^3 + Exact Det Float32 TBN (Pareto-monotonic <= v38)",
+    "max_normal_len_err": 2.8690050779545118e-08,
+    "max_tangent_len_err": 2.9593747896683453e-08,
+    "max_ortho_dot_err": 2.14986435875808e-08,
+    "max_det_err": 6.844820055196266e-08,
+    "v38_max_det_err": 6.845247801923193e-08,
+    "det_err_reduction_pct": 0.01
+  },
+  "textures_pbr": {
+    "atlas_count": 4,
+    "format": "4/4 PLTE8 Bit-Exact Lossless PNG (0px-diff vs v38)",
+    "total_png_bytes": 163786,
+    "normal_map_max_dev": 1.5e-05
+  },
+  "tiers_breakdown": [
+    {
+      "name": "Level_1",
+      "verts": 1402,
+      "tris": 676,
+      "rays": 2871296,
+      "ao_mean": 0.5645076632499695,
+      "ao_min": 0.2958683371543884,
+      "ao_max": 1.0,
+      "ao_b12_delta": 1.9371509552001953e-06,
+      "ao_b16_delta": 2.9802322387695312e-08,
+      "tbn_n_max": 2.40943058837928e-08,
+      "tbn_t_max": 2.490493855589193e-08,
+      "tbn_dot_max": 1.241561525811008e-08,
+      "tbn_det_max": 6.844820055196266e-08,
+      "tbn_v38_det_max": 6.845247801923193e-08,
+      "acmr": 2.07396449704142,
+      "atvr": 1.0
+    },
+    {
+      "name": "Level_2",
+      "verts": 2142,
+      "tris": 1046,
+      "rays": 4386816,
+      "ao_mean": 0.42616668343544006,
+      "ao_min": 0.26457932591438293,
+      "ao_max": 1.0,
+      "ao_b12_delta": 1.5795230865478516e-06,
+      "ao_b16_delta": 2.9802322387695312e-08,
+      "tbn_n_max": 2.8690050779545118e-08,
+      "tbn_t_max": 2.9593747896683453e-08,
+      "tbn_dot_max": 2.14986435875808e-08,
+      "tbn_det_max": 6.844747579837218e-08,
+      "tbn_v38_det_max": 6.845195221760747e-08,
+      "acmr": 2.0478011472275335,
+      "atvr": 1.0
+    },
+    {
+      "name": "Level_3",
+      "verts": 3626,
+      "tris": 1778,
+      "rays": 7426048,
+      "ao_mean": 0.4061460494995117,
+      "ao_min": 0.2600831389427185,
+      "ao_max": 1.0,
+      "ao_b12_delta": 1.5497207641601562e-06,
+      "ao_b16_delta": 2.9802322387695312e-08,
+      "tbn_n_max": 2.7498346932830486e-08,
+      "tbn_t_max": 2.9397281497978156e-08,
+      "tbn_dot_max": 1.3086396966066616e-08,
+      "tbn_det_max": 6.842701216758229e-08,
+      "tbn_v38_det_max": 6.843546762613784e-08,
+      "acmr": 2.0393700787401574,
+      "atvr": 1.0
+    }
+  ]
+}

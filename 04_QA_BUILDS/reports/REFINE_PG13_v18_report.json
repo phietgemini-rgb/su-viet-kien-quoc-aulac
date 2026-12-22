@@ -1,0 +1,113 @@
+{
+  "task_id": "REFINE_PG13_v18",
+  "asset_id": "PG13",
+  "asset_name": "Cổng Thành & Cầu Rút Cổ Loa (L1-L3)",
+  "category": "buildings",
+  "version": "v18",
+  "status": "PASS",
+  "worker_id": "pg13_d73a",
+  "schedule_name": "AULAC_PG13",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 / PROJECT_CONFIG.json v2.1",
+  "started_at_utc": "2026-12-18T12:41:00Z",
+  "completed_at_utc": "2026-12-18T12:43:35Z",
+  "baseline_version": "REFINE_PG13_v17",
+  "baseline_glb_file_id": "1fnM14lmtM7XLIY5uhcH7jdPmsHXX7cEO",
+  "outputs": {
+    "glb": {
+      "filename": "bld_gatehouse_l1_l3_v18.glb",
+      "file_id": "1tgN2YvLRoAL7DExOpZi6N63xt7DIx4zq",
+      "view_url": "https://drive.google.com/file/d/1tgN2YvLRoAL7DExOpZi6N63xt7DIx4zq/view?usp=drivesdk",
+      "size_bytes": 973032,
+      "size_kb": 950.23,
+      "sha256": "66ea75cc0f23b0534182a5956474d91bd246c2da0b0500a791994df823980765"
+    },
+    "contact_sheet": {
+      "filename": "PG13_gatehouse_v18_qa.jpg",
+      "file_id": "14tQYHelnVpU6ggVnJDIm4oYk7nD1SNqg",
+      "view_url": "https://drive.google.com/file/d/14tQYHelnVpU6ggVnJDIm4oYk7nD1SNqg/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "size_bytes": 610016,
+      "sha256": "0df4154f0c55a708a234fe4b954140095de4b17cb5bd481d3db3f8d099d7048f"
+    },
+    "lock_file_id": "19c2o3AEWbcoaaejYMJTM3jTY9LD3GjJs"
+  },
+  "geometry_metrics": {
+    "total_triangles": 3500,
+    "triangle_budget_max": 3500,
+    "budget_utilization_pct": 100.0,
+    "per_node_triangles": {
+      "Level_1": 738,
+      "Level_2": 1120,
+      "Level_3": 1642
+    },
+    "total_vertices": 6381,
+    "per_node_vertices": {
+      "Level_1": 1346,
+      "Level_2": 2031,
+      "Level_3": 3004
+    },
+    "index_format": "UINT16",
+    "draw_calls": 3,
+    "materials": 1,
+    "required_nodes_present": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "bbox_min": [-11.6528, 0.0, -1.917],
+    "bbox_max": [11.61, 8.98, 4.125],
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "bad_normals": 0,
+    "bad_tangents": 0,
+    "smooth_vertex_ratio": 0.5509,
+    "p95_welded_dihedral_deg": 5.19,
+    "welded_over_38_pct": 0.0,
+    "welded_over_55_pct": 0.0,
+    "tangent_ortho_err_max": 6e-08,
+    "has_vertex_ao_color_0": true
+  },
+  "pbr_texture_metrics": {
+    "atlas_policy": "4/4 Pure Lossless 512x512 PNG (0 JPEG)",
+    "normal_map_max_dev": 0.000569,
+    "normal_map_max_dev_delta_vs_v17_pct": -60.18,
+    "normal_map_neg_z_pct": 0.0,
+    "textures": [
+      {
+        "name": "PG13_v18_Albedo_PNG",
+        "size": [512, 512],
+        "format": "PNG",
+        "bytes": 215367
+      },
+      {
+        "name": "PG13_v18_Normal_Lossless",
+        "size": [512, 512],
+        "format": "PNG",
+        "bytes": 236980
+      },
+      {
+        "name": "PG13_v18_ORM_PNG",
+        "size": [512, 512],
+        "format": "PNG",
+        "bytes": 68755
+      },
+      {
+        "name": "PG13_v18_Emissive_PNG",
+        "size": [512, 512],
+        "format": "PNG",
+        "bytes": 17840
+      }
+    ]
+  },
+  "upgrades_from_v17": [
+    "Chuyển đổi toàn bộ PBR Atlas sang chuẩn 4/4 Pure Lossless 512x512 PNG (triệt tiêu hoàn toàn hiện tượng nén JPEG trên Albedo) nhưng vẫn giữ dung lượng GLB gọn 950.23 KB (< 1.5 MB).",
+    "Áp dụng tái lượng tử hóa vector pháp tuyến 15x15x15 trên mặt cầu đơn vị, giảm normal_map_max_dev từ 0.001429 (v17) xuống 0.000569 (-60.2%) với 0.0% negZ.",
+    "Tối ưu zlib đa chiến lược (DEFAULT vs FILTERED) cho từng kênh ảnh PNG nhúng trong GLB.",
+    "Giữ vững 3,500/3,500 tam giác (100% ngân sách), 3 draw calls / 1 vật liệu, 0.0% welded dihedral > 38 độ, trực giao tangent 6e-08 và 0 NaN/Inf."
+  ],
+  "hard_gates": {
+    "passed": 14,
+    "total": 14,
+    "status": "14/14 PASS"
+  }
+}

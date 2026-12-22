@@ -1,0 +1,67 @@
+{
+  "job_id": "REFINE_PG30_v29",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg14_42cc",
+  "schedule": "AULAC_PG14",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-19T08:50:48Z",
+  "completed_at_utc": "2026-12-19T08:52:45Z",
+  "wave_milestone": "Priority Pool 13/13 COMPLETE in Wave v29",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "supersedes": {
+    "previous_job_id": "REFINE_PG30_v28",
+    "previous_script": "qa_buildings_env_audit_pack_v28.py",
+    "previous_script_drive_id": "1f29I80S1OZIjXcdkpGxWqJ-X0zGfKcf3",
+    "previous_report_drive_id": "1NDOYxd4yBQdBr536n5g5Qwr9Se5tN8ZV"
+  },
+  "deliverables": {
+    "audit_pack_script": {
+      "filename": "qa_buildings_env_audit_pack_v29.py",
+      "drive_file_id": "16un2I-J-vDQ3hONAIbTfqY7-lZsqAZvU",
+      "view_url": "https://drive.google.com/file/d/16un2I-J-vDQ3hONAIbTfqY7-lZsqAZvU/view?usp=drivesdk",
+      "size_bytes": 163341,
+      "lines": 3439,
+      "sha256": "a18c3b9c185a948fda9999f983a195e00514f7b07655fa35c2dcb4d87b5065c0",
+      "version": "29.0.0",
+      "resolver_range": "v135 -> v1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v29_qa.jpg",
+      "drive_file_id": "1yIxiIR2jj52pTM3Mig-RS0I2jLtCHxcI",
+      "view_url": "https://drive.google.com/file/d/1yIxiIR2jj52pTM3Mig-RS0I2jLtCHxcI/view?usp=drivesdk",
+      "size_bytes": 849821,
+      "sha256": "210093a4d83e1fc019856df444e30a55b4aa461d4f0a0ea72a76bbb8d0081fb0",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "chroma_444": true,
+      "laplacian_sharpness": 9120.47,
+      "edge_density": 0.2546,
+      "bytes_per_pixel": 3.5409,
+      "visual_inspection": "PASS (zero overlap/clipping across all 4 panels)"
+    }
+  },
+  "audit_results": {
+    "triad_hard_gates": "96/96 PASS (+4 vs v28: 52 GLB + 22 JSON + 22 JPG)",
+    "self_test_suite": "92/92 PASS (T01..T92 deterministic PASS/FAIL mutation fixtures)",
+    "new_v29_hard_gates": [
+      "G51_GLB_NODE_TRS_FINITE_AND_POSITIVE_SCALE_GUARD",
+      "G52_GLB_ASSET_VERSION_AND_BUFFER_OFFSET_BOUNDS_GUARD",
+      "J22_JSON_NO_EMPTY_KEYS_AND_UTF8_CLEAN_GUARD",
+      "I22_JPEG_SEGMENT_BOUNDS_AND_SOF_BEFORE_SOS_GUARD"
+    ],
+    "new_v29_self_tests": [
+      "T89_GLB_G51_ZERO_NODE_SCALE",
+      "T90_GLB_G52_OOB_BUFFERVIEW_RANGE",
+      "T91_JSON_J22_EMPTY_DICT_KEY",
+      "T92_JPG_I22_TRUNCATED_SEGMENT"
+    ],
+    "live_triad_benchmark": {
+      "glb": "bld_dyke_sluice_v28.glb (12f8HeaUt08Y2mMDJi_K7g5hwaS-AxXY-) — 52/52 PASS (3,500 tris, 1 DC, 566.06 KB, normal_map_max_dev=0.000015, BIN bloat=0 B)",
+      "json": "env_sky_lighting_presets.json v27 (1egFtBmKLAExMfJsXK-OWDmc9-GSFGWzL) — 22/22 PASS (242,690 B, 153 keys, depth=6)",
+      "jpg": "PG30_audit_v29_qa.jpg (1yIxiIR2jj52pTM3Mig-RS0I2jLtCHxcI) — 22/22 PASS (829.90 KB, 1600x1200 Q95 4:4:4)"
+    }
+  },
+  "lock_file_id": "1Xq1fi85XTDncVBWIV9DdrSM6Vh-LWooM"
+}

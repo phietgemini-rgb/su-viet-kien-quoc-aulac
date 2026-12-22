@@ -1,0 +1,72 @@
+{
+  "task_id": "REFINE_PG01_v30",
+  "wave": "v30",
+  "pool": "WAVE_V30_REMAINING",
+  "worker_id": "pg06_c4e9",
+  "schedule": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-19T10:38:00Z",
+  "completed_at_utc": "2026-12-19T10:39:40Z",
+  "status": "CERTIFIED_PASS",
+  "aesthetic_pillar": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "baseline_v29": {
+    "file_id": "1mntR2JBgLnClt5nnvnqPS-YeK8cwBGXw",
+    "size_bytes": 205963,
+    "top_level_keys": 162
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "aulac_lore_balance_v30.json",
+      "schema_version": "30.0.0",
+      "file_id": "1sLOQDVgx31w5cWgzpUMSjpRD8xUW6avH",
+      "view_url": "https://drive.google.com/file/d/1sLOQDVgx31w5cWgzpUMSjpRD8xUW6avH/view?usp=drivesdk",
+      "size_bytes": 211436,
+      "sha256": "5b773b580e7be89a478e91551c1d9384ceb57c888e4c98897db471521c24b6ff",
+      "top_level_keys": 169,
+      "v29_keys_preserved": 162,
+      "v30_keys_added": 7,
+      "json_depth": 8
+    },
+    "qa_contact_sheet": {
+      "filename": "PG01_lore_balance_v30_qa.jpg",
+      "file_id": "1mMf0c7jpWAaXuHnqQclnqzpjnbz-J8hr",
+      "view_url": "https://drive.google.com/file/d/1mMf0c7jpWAaXuHnqQclnqzpjnbz-J8hr/view?usp=drivesdk",
+      "size_bytes": 395018,
+      "sha256": "dc7b86d21c46db3dfe351669b272ec91fc3fdf253f47f5f9b821ec1ac3dbcb2b",
+      "dimensions": "1600x1200",
+      "chroma_444": true,
+      "exif_orientation": 1,
+      "laplacian_sharpness": 1993.95,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0
+    }
+  },
+  "cross_spec_sync": {
+    "pg28_v30_lighting": {
+      "file_id": "17szUNuE3FYrVMeLkqdFmN_UlkhpA9vo7",
+      "ubo_name": "AuLacLightingV30UBO",
+      "ubo_bytes_std140": 1760,
+      "vec4_slots": 110,
+      "new_slots": [106, 107, 108, 109],
+      "max_lfo_hz": 1.10,
+      "aces_peak_luma": 0.910
+    },
+    "pg30_v30_audit_pack": {
+      "filename": "qa_buildings_env_audit_pack_v30.py",
+      "file_id": "15hSfXMfhWqXIMKHYve_23hGPnIpmcahp",
+      "sha256": "2bce8a81258f6b377dee7d9ccf269fb4b19b9997913ead5773e5164bd690ac0d",
+      "triad_hard_gates": 100
+    }
+  },
+  "audit_verification": {
+    "self_gates": "20/20 PASS",
+    "pg30_v30_json_gates": "23/23 PASS",
+    "pg30_v30_jpg_gates": "23/23 PASS",
+    "combined_score": "66/66 PASS",
+    "new_v30_gates_verified": [
+      "J23_JSON_NO_SURROGATE_CODEPOINTS_AND_STRICT_NESTING_GUARD",
+      "I23_JPEG_SOF_DIMENSIONS_MATCH_DECODED_IMAGE_GUARD"
+    ],
+    "visual_inspection": "PASS (4 panels clean, zero clipping or overlap)"
+  }
+}

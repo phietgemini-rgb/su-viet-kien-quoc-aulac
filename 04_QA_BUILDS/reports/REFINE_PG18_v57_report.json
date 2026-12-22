@@ -1,0 +1,124 @@
+{
+  "schema_version": "65.0.0",
+  "task_id": "REFINE_PG18_v57",
+  "asset_code": "PG18",
+  "asset_name": "Cầu Gỗ & Cầu Đá Vòm / Thượng Gia Hạ Kiều Cổ Loa (L1–L3)",
+  "wave": "v57",
+  "worker_id": "pg18_9f4b",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASSED_AND_PUBLISHED",
+  "visual_inspection_passed": true,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v65.py",
+  "baseline": {
+    "version": "v56",
+    "glb_file": "bld_bridge_wooden_stone_v56.glb",
+    "drive_file_id": "110n29UHYQXtDHta4AIf96ToZKwAygmd7",
+    "glb_bytes": 440452
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "bld_bridge_wooden_stone_v57.glb",
+      "bytes": 440452,
+      "delta_bytes": 0,
+      "drive_file_id": "1wBwZI1vW8s60hePMTzjm9gOnj6h7tfXt",
+      "drive_url": "https://drive.google.com/file/d/1wBwZI1vW8s60hePMTzjm9gOnj6h7tfXt/view?usp=drivesdk"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG18_bridge_wooden_stone_v57_qa.jpg",
+      "bytes": 449830,
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "drive_file_id": "1MobYw78_YBo7MF1AEcn9YRpoGloMaoss",
+      "drive_url": "https://drive.google.com/file/d/1MobYw78_YBo7MF1AEcn9YRpoGloMaoss/view?usp=drivesdk"
+    }
+  },
+  "geometry": {
+    "triangles": 3372,
+    "vertices": 6714,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "ibo_format": "UINT16",
+    "extensions_used": [],
+    "forsyth_atvr": 1.0,
+    "radiosity_ao": {
+      "rays_per_vertex": 2048,
+      "bounces": 20,
+      "total_rays": 13750272,
+      "mean": 0.5308,
+      "b20_delta": 0.0
+    }
+  },
+  "textures": {
+    "count": 4,
+    "format": "PLTE8 PNG lossless",
+    "total_bytes": 67169,
+    "sizes_bytes": {
+      "albedo_512": 23328,
+      "normal_512": 19382,
+      "orm_512": 23411,
+      "emissive_256": 1048
+    }
+  },
+  "tbn_pareto_optimization": {
+    "method": "2-Stage Deduplicated (N,T)-Keyed Exact Orthogonal Closure + 24x40/40x64 Spherical-Shell + 121/201-Phi Sniper + ±2 ULP Det-Cancellation Strict Pareto Float32",
+    "bottleneck_verts": 407,
+    "total_updates": 243,
+    "max_angular_shift_rad": 0.0006482801234830625,
+    "regressions": 0,
+    "before": {
+      "n_err": 2.1429880092682652e-10,
+      "t_err": 3.8763270371333647e-10,
+      "dot_err": 2.641075691478534e-10,
+      "det_err": 3.914968349505443e-10
+    },
+    "after": {
+      "n_err": 1.8745005547771143e-10,
+      "t_err": 2.7863111817794106e-10,
+      "dot_err": 2.379535457563975e-10,
+      "det_err": 3.1518343490688494e-10
+    },
+    "delta_pct": {
+      "n_err": -12.53,
+      "t_err": -28.12,
+      "dot_err": -9.9,
+      "det_err": -19.49
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV56UBO",
+    "std140_bytes": 3424,
+    "vec4_slots": 214,
+    "uniform_count": 216,
+    "active_slots": [
+      "S210",
+      "S211",
+      "S212",
+      "S213"
+    ],
+    "primary_slots": [
+      "S211 uHoangGiangBambooPierMistReflection (0.42 Hz, ACES 0.883, rim 7.98)",
+      "S210 uCoLoaEarthenRampartDawnDew (0.28 Hz, ACES 0.879, rim 7.20)",
+      "S213 uCoLoaCitadelBeaconNightEmber (0.60 Hz, ACES 0.890, rim 8.86)"
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.6,
+      "lfo_cap_hz": 1.28,
+      "aces_peak_luma": 0.89,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [
+        7.2,
+        8.86
+      ],
+      "rim_floor": 5.1
+    }
+  },
+  "completed_at_utc": "2026-12-21T12:02:35Z",
+  "milestone": "WAVE_V57_HOME_FLAGSHIP_OPENER_AND_240_TRIAD_MILESTONE_PG30_V65",
+  "pg30_v65_verdict": "240/240 TRIAD PASS (124/124 GLB + 58/58 JSON + 58/58 JPG) & 236/236 Self-Tests PASS"
+}

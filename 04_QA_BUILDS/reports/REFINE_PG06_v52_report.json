@@ -1,0 +1,264 @@
+{
+  "schema_version": "2.1.0",
+  "task_id": "REFINE_PG06_v52",
+  "asset_id": "PG06",
+  "asset_name": "Nhà Dân Lạc Việt Cổ Loa L1-L3",
+  "version": "52.0.0",
+  "baseline_version": "51.0.0",
+  "status": "COMPLETED_PASS",
+  "worker_id": "pg20_a4c9",
+  "schedule_id": "AULAC_PG20",
+  "completed_at_utc": "2026-12-21T03:22:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v56.0.0",
+    "script": "qa_buildings_env_audit_pack_v56.py",
+    "drive_file_id": "1Wi7XKwRxreUg5cTtpprTZkT2wzchKKc6",
+    "glb_gates": "106/106",
+    "glb_all_pass": true,
+    "jpg_gates": "49/49",
+    "jpg_all_pass": true,
+    "json_gates": "49/49",
+    "json_all_pass": true,
+    "triad_total": "204/204"
+  },
+  "lighting_ubo": {
+    "name": "AuLacLightingV51UBO",
+    "layout": "std140",
+    "size_bytes": 3104,
+    "vec4_count": 194,
+    "uniform_count": 196,
+    "max_lfo_hz": 0.7,
+    "aces_peak_luma": 0.882,
+    "rts_rim_contrast_range": [
+      6.82,
+      8.56
+    ],
+    "presets_file": "env_sky_lighting_presets.json v51.0.0",
+    "presets_drive_id": "1tuPXxUjgnWBWJqIMwGU3xaAMrRteBWnS",
+    "presets_sha256": "b462d08552a3acf971ef463525e76cf377dc1bf6f730b102b603b0a70d6ba012",
+    "primary_slots": [
+      "Slot 190",
+      "Slot 191",
+      "Slot 193"
+    ],
+    "slots": [
+      "Slot 190 (3040 B): uCoLoaRamEarthBastionDawnOchre (0.38 Hz, ACES 0.872, Rim 6.82x)",
+      "Slot 191 (3056 B): uHoangGiangRiverReedsMistShimmer (0.52 Hz, ACES 0.877, Rim 7.66x)",
+      "Slot 192 (3072 B): uDongSonCrossbowBronzeTriggerGleam (0.62 Hz, ACES 0.880, Rim 8.08x)",
+      "Slot 193 (3088 B): uCoLoaInnerCitadelTorchlightSiegeRim (0.70 Hz, ACES 0.882, Rim 8.56x)"
+    ]
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_house_l1_l3_v52.glb",
+      "drive_file_id": "1ERURA6Ig6pxWPovwp2zHqoR2BiLSvFtM",
+      "drive_url": "https://drive.google.com/file/d/1ERURA6Ig6pxWPovwp2zHqoR2BiLSvFtM/view?usp=drivesdk",
+      "size_bytes": 482696,
+      "size_kb": 471.38,
+      "delta_vs_v51_bytes": 0,
+      "delta_vs_v51_pct": 0.0,
+      "sha256": "04d37822b27b222134a6c5ad3978024932976a1a9287306febaea40699a0d157",
+      "baseline_v51_drive_id": "1G6j9Ol1oQqeSmA3Fo1PFvYT3GS54TSta",
+      "baseline_v51_size_bytes": 482696,
+      "baseline_v51_sha256": "f3ea33f59c7049f8b100b3315bc55730502813ae90354cc0fae3f3a8e593d7a3"
+    },
+    "contact_sheet": {
+      "filename": "PG06_house_l1_l3_v52_qa.jpg",
+      "drive_file_id": "1MVIK5v6EH1GCIMKajAo0bnve8qhvPM8h",
+      "drive_url": "https://drive.google.com/file/d/1MVIK5v6EH1GCIMKajAo0bnve8qhvPM8h/view?usp=drivesdk",
+      "size_bytes": 419632,
+      "size_kb": 409.8,
+      "sha256": "36014f486bed6ac27dcd739e588b8320a1d5402ff25e2f2ce855c51916ab6566",
+      "dimensions": "1600x1200",
+      "quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1
+    },
+    "lock": {
+      "filename": "REFINE_PG06_v52.lock.json",
+      "drive_file_id": "15Xd4B72GycW1oDzZ8QdRxQoaB4HrngU0"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "total_tris": 3500,
+    "total_verts": 6838,
+    "tiers_count": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "bin_bloat_bytes": 0,
+    "forsyth_cache_size": 32,
+    "forsyth_atvr": 1.0,
+    "radiosity_ao": {
+      "rays_per_vertex": 2048,
+      "bounces": 20,
+      "total_rays": 14004224,
+      "overall_mean": 0.6114,
+      "overall_min": 0.349,
+      "max_b20_delta": 1.11e-16
+    },
+    "tbn_optimization": {
+      "method": "Ultra-Density Symmetric 3-Pass [N->T, T->N, N->T] Float32 Strict Pareto-Monotonic",
+      "vertices_improved_passes": 725,
+      "max_ang_rad": 8.139e-05,
+      "max_n_err": 2.7032e-09,
+      "max_t_err": 2.693e-09,
+      "max_o_err": 1.3478e-09,
+      "max_det_err": 4.5218e-09,
+      "baseline_v51": {
+        "max_n_err": 2.7032e-09,
+        "max_t_err": 2.693e-09,
+        "max_o_err": 2.8905e-09,
+        "max_det_err": 4.5218e-09
+      }
+    },
+    "textures": {
+      "count": 4,
+      "format": "PLTE8 PNG lossless",
+      "png_sizes_bytes": [
+        33347,
+        36858,
+        24720,
+        6956
+      ],
+      "total_png_bytes": 101881
+    },
+    "tiers": {
+      "House_Stilt_Thatch_L1": {
+        "tris": 986,
+        "verts": 1833,
+        "bbox_min": [
+          -3.133,
+          0.0,
+          -2.39
+        ],
+        "bbox_max": [
+          3.133,
+          5.2417,
+          2.39
+        ],
+        "ao_mean": 0.6094,
+        "ao_min": 0.3765,
+        "b20_delta": 1.11e-16,
+        "tbn_n_err": 2.7032e-09,
+        "tbn_t_err": 2.693e-09,
+        "tbn_ortho_err": 5.5647e-10,
+        "tbn_det_err": 4.5218e-09,
+        "tbn_improved_verts": 286,
+        "tbn_max_ang_rad": 7.636e-05,
+        "acmr": 1.859,
+        "atvr": 1.0
+      },
+      "House_LimWood_Veranda_L2": {
+        "tris": 1006,
+        "verts": 1998,
+        "bbox_min": [
+          -3.6892,
+          0.0,
+          -2.635
+        ],
+        "bbox_max": [
+          3.6892,
+          5.5676,
+          2.635
+        ],
+        "ao_mean": 0.6253,
+        "ao_min": 0.3725,
+        "b20_delta": 1.11e-16,
+        "tbn_n_err": 4.8067e-10,
+        "tbn_t_err": 9.7712e-10,
+        "tbn_ortho_err": 8.986e-10,
+        "tbn_det_err": 1.6023e-09,
+        "tbn_improved_verts": 198,
+        "tbn_max_ang_rad": 7.935e-05,
+        "acmr": 1.9861,
+        "atvr": 1.0
+      },
+      "House_Noble_LacHau_L3": {
+        "tris": 1508,
+        "verts": 3007,
+        "bbox_min": [
+          -3.8076,
+          0.0,
+          -3.11
+        ],
+        "bbox_max": [
+          3.8076,
+          7.3427,
+          3.11
+        ],
+        "ao_mean": 0.6035,
+        "ao_min": 0.349,
+        "b20_delta": 1.11e-16,
+        "tbn_n_err": 7.4631e-10,
+        "tbn_t_err": 1.3542e-09,
+        "tbn_ortho_err": 1.3478e-09,
+        "tbn_det_err": 2.7084e-09,
+        "tbn_improved_verts": 241,
+        "tbn_max_ang_rad": 8.139e-05,
+        "acmr": 1.994,
+        "atvr": 1.0
+      }
+    },
+    "pg30_glb_metrics": {
+      "filename": "bld_house_l1_l3_v52.glb",
+      "size_bytes": 482696,
+      "size_kb": 471.38,
+      "sha256": "04d37822b27b222134a6c5ad3978024932976a1a9287306febaea40699a0d157",
+      "total_tris": 3500,
+      "total_verts": 6838,
+      "draw_calls": 1,
+      "total_primitives": 3,
+      "min_y": 0.0,
+      "pivot_xz_offset_m": 0.0,
+      "max_ortho_err": 1.35e-09,
+      "max_tangent_len_err": 2.69e-09,
+      "bbox_meta_max_drift_m": 0.0,
+      "normal_map_max_dev": 1.5e-05,
+      "normal_neg_z_pct": 0.0,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0,
+      "buffer_views_total": 6,
+      "buffer_views_used": 6,
+      "mean_winding_dot": 0.9973,
+      "bin_bloat_bytes": 0,
+      "orm_roughness_mean": 0.6475,
+      "vertex_ao_meshes": 3,
+      "vertex_ao_mean": 0.6127,
+      "max_axis_extent_m": 7.6152
+    },
+    "pg30_jpg_metrics": {
+      "filename": "PG06_house_l1_l3_v52_qa.jpg",
+      "size_bytes": 419632,
+      "size_kb": 409.8,
+      "sha256": "36014f486bed6ac27dcd739e588b8320a1d5402ff25e2f2ce855c51916ab6566",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "mode": "RGB",
+      "luma_dynamic_range": 0.7025,
+      "rgb_std": 0.139,
+      "laplacian_sharpness": 1379.01,
+      "chroma_spread": 0.1,
+      "luma_entropy_bits": 6.273,
+      "midtone_spread": 0.2599,
+      "rgb_channel_ratio": 1.104,
+      "edge_density": 0.0794,
+      "bytes_per_pixel": 1.7485,
+      "min_quadrant_std": 0.1101,
+      "contrast_span_90": 0.2813,
+      "mean_rgb_val": 0.2127,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0,
+      "saturation_mean": 0.3532,
+      "color_cast_ratio": 1.104,
+      "top_border_luma": 0.1017,
+      "bot_border_luma": 0.1017,
+      "center_std": 0.1209,
+      "center_edge_density": 0.0312,
+      "neon_clip_pct": 0.0,
+      "border_white_pct": 0.0,
+      "chroma_444": true
+    }
+  }
+}

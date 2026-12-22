@@ -1,0 +1,81 @@
+{
+  "schema_version": "51.0.0",
+  "job_id": "REFINE_PG02_v51",
+  "task_id": "PG02",
+  "asset_name": "Danh Mục Công Trình Âu Lạc (Buildings Catalog v51.0)",
+  "wave": "v51",
+  "worker_id": "pg13_d41c",
+  "schedule_slot": "AULAC_PG13",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "finished_at_utc": "2026-12-21T02:32:56Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "deliverables": {
+    "spec_json": {
+      "filename": "buildings_catalog_v51.json",
+      "size_bytes": 811401,
+      "delta_vs_v50_bytes": 9216,
+      "sha256": "00f370a43db050aa67f2e71aa6296952eb0bbf506133fd642b2b5f81b7cfa2f7",
+      "total_top_level_keys": 335,
+      "preserved_v1_v50_keys": 328,
+      "added_v51_keys": 7,
+      "max_json_depth": 8
+    },
+    "qa_contact_sheet": {
+      "filename": "PG02_buildings_catalog_v51_qa.jpg",
+      "size_bytes": 571515,
+      "sha256": "558a06db3f19c3251c543e8e31995f9bfe950f02cd8adc6d0ef7fe399e75f777",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "metrics": {
+        "filename": "PG02_buildings_catalog_v51_qa.jpg",
+        "size_bytes": 571515,
+        "size_kb": 558.12,
+        "sha256": "558a06db3f19c3251c543e8e31995f9bfe950f02cd8adc6d0ef7fe399e75f777",
+        "dimensions": "1600x1200",
+        "aspect_ratio": 1.333,
+        "mode": "RGB",
+        "luma_dynamic_range": 0.7972,
+        "rgb_std": 0.2184,
+        "laplacian_sharpness": 3766.09,
+        "chroma_spread": 0.1415,
+        "luma_entropy_bits": 4.592,
+        "midtone_spread": 0.5096,
+        "rgb_channel_ratio": 1.219,
+        "edge_density": 0.1508,
+        "bytes_per_pixel": 2.3813,
+        "min_quadrant_std": 0.1966,
+        "contrast_span_90": 0.6013,
+        "mean_rgb_val": 0.2203,
+        "white_clip_pct": 0.0,
+        "black_clip_pct": 0.0,
+        "saturation_mean": 0.3965,
+        "color_cast_ratio": 1.2194,
+        "top_border_luma": 0.0848,
+        "bot_border_luma": 0.0677,
+        "center_std": 0.2244,
+        "center_edge_density": 0.0557,
+        "neon_clip_pct": 0.0,
+        "border_white_pct": 0.0,
+        "chroma_444": true
+      }
+    }
+  },
+  "lighting_ubo_sync": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_version": "51.0.0",
+    "ubo_name": "AuLacLightingV51UBO",
+    "std140_bytes": 3104,
+    "vec4_slots": 194,
+    "uniform_count": 196,
+    "slots": "190-193"
+  },
+  "official_audit": {
+    "pack": "qa_buildings_env_audit_pack_v56.py",
+    "pack_version": "56.0.0",
+    "json_gates": "49/49",
+    "jpg_gates": "49/49",
+    "pg02_self_gates": "24/24",
+    "combined_score": "122/122"
+  }
+}

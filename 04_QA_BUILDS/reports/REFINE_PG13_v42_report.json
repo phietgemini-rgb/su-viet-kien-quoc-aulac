@@ -1,0 +1,157 @@
+{
+  "schema_version": "42.0.0",
+  "task_id": "REFINE_PG13_v42",
+  "asset_id": "PG13",
+  "asset_name": "Cổng Thành & Cầu Rút Cổ Loa L1–L3 (Gatehouse L1–L3)",
+  "wave": "Wave v42 Mainline Buildings",
+  "worker_id": "pg13_9e3b",
+  "schedule_id": "AULAC_PG13",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-20T08:33:56Z",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v42.0.0",
+    "version": "42.0.0",
+    "file": "qa_buildings_env_audit_pack_v42.py",
+    "drive_id": "1kJH8neriBgz7WZWvZkmGrhuuc3acOY45",
+    "drive_url": "https://drive.google.com/file/d/1kJH8neriBgz7WZWvZkmGrhuuc3acOY45/view?usp=drivesdk",
+    "triad_hard_gates": {
+      "total": 148,
+      "passed": 148,
+      "glb_gates": "78/78",
+      "json_gates": "35/35",
+      "jpg_gates": "35/35",
+      "all_pass": true
+    }
+  },
+  "baseline": {
+    "task_id": "REFINE_PG13_v41",
+    "file_name": "bld_gatehouse_l1_l3_v41.glb",
+    "drive_id": "1nl_qGdjdDVWmPVC_xL9osR2cdVw5k3Jt",
+    "drive_url": "https://drive.google.com/file/d/1nl_qGdjdDVWmPVC_xL9osR2cdVw5k3Jt/view?usp=drivesdk",
+    "size_bytes": 476308
+  },
+  "outputs": {
+    "glb": {
+      "file_name": "bld_gatehouse_l1_l3_v42.glb",
+      "drive_id": "12pAd9pHM2XKNEN486x8zc_Ta7pj6FX9y",
+      "drive_url": "https://drive.google.com/file/d/12pAd9pHM2XKNEN486x8zc_Ta7pj6FX9y/view?usp=drivesdk",
+      "size_bytes": 476200,
+      "delta_vs_v41_bytes": -108,
+      "delta_vs_v40_bytes": -72,
+      "sha256": "315e2e859db573ceb79cd77d7aaaa5e1c823a7df82a6e92ab93f138a7063ca53",
+      "all_time_compact_record": true
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG13_gatehouse_l1_l3_v42_qa.jpg",
+      "drive_id": "1Ch69KP2L10jcI3nxtxVVDwuvN7Pp24l2",
+      "drive_url": "https://drive.google.com/file/d/1Ch69KP2L10jcI3nxtxVVDwuvN7Pp24l2/view?usp=drivesdk",
+      "size_bytes": 390154,
+      "sha256": "49892d4e04e4e0b4213180ee2bc773ec6ceca7ad8ebb5c2fdb34dfd9c71e41b7",
+      "resolution": "1600x1200",
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1
+    },
+    "lock_file": {
+      "file_name": "REFINE_PG13_v42.lock.json",
+      "drive_id": "1mKwWFmrEJPrRrSOhHIagpgXwy3UQnWyv",
+      "drive_url": "https://drive.google.com/file/d/1mKwWFmrEJPrRrSOhHIagpgXwy3UQnWyv/view?usp=drivesdk"
+    }
+  },
+  "geometry": {
+    "triangles": 3500,
+    "vertices": 6381,
+    "tiers": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "tier_count": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "bin_bloat_bytes": 0,
+    "forsyth_lru32": {
+      "atvr": 1.0,
+      "atvr_pass_tiers": "3/3",
+      "mean_acmr": 1.8222
+    }
+  },
+  "radiosity_ao_v42": {
+    "method": "Per-Tier 2,048-Ray 20-Bounce Float32 Fixed-Point Sky-Horizon Indirect Radiosity COLOR_0 AO",
+    "rays_per_vertex": 2048,
+    "bounces": 20,
+    "total_rays": 13068288,
+    "mean_ao": 0.3336,
+    "b20_max_delta_f32": 0.0,
+    "converged_tiers": "3/3"
+  },
+  "tbn_v42": {
+    "method": "Sign-Balanced Ultra-Deep 360,000-Pair (300+300)x(300+300) Coupled Joint 3D (±18 ULP)^3 Pareto-Monotonic Float32 TBN",
+    "pareto_monotonic": true,
+    "vertices_strictly_improved": 685,
+    "regressions": 0,
+    "max_normal_len_err": 2.7897e-08,
+    "max_tangent_len_err": 2.9271e-08,
+    "max_dot_nt": 1.8077e-08,
+    "max_det_dev": 6.8431e-08
+  },
+  "textures_pbr": {
+    "format": "4/4 PLTE8 PNG bit-exact lossless",
+    "total_bytes": 119296,
+    "pixel_diff": 0,
+    "normal_map_max_dev": 1.5e-05
+  },
+  "lighting_ubo": {
+    "ubo_name": "AuLacLightingV42UBO",
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_version": "42.0.0",
+    "preset_drive_id": "1tmpdD-rjUglrHyUVTqA6Ud33TT1FYHfx",
+    "preset_drive_url": "https://drive.google.com/file/d/1tmpdD-rjUglrHyUVTqA6Ud33TT1FYHfx/view?usp=drivesdk",
+    "std140_bytes": 2528,
+    "vec4_slots": 158,
+    "uniform_count": 160,
+    "v42_slots_range": "154-157",
+    "primary_bound_slots": [
+      {
+        "slot": 154,
+        "byte_offset": 2464,
+        "name": "uCoLoaTerracottaRoofSunSheen",
+        "lfo_hz": 0.56,
+        "aces": 0.878,
+        "rim": 6.28
+      },
+      {
+        "slot": 157,
+        "byte_offset": 2512,
+        "name": "uCoLoaCitadelMoonlitPalisadeRim",
+        "lfo_hz": 0.86,
+        "aces": 0.886,
+        "rim": 7.96
+      }
+    ]
+  },
+  "audit_results": {
+    "glb": {
+      "passed": 78,
+      "total": 78,
+      "all_pass": true
+    },
+    "json": {
+      "passed": 35,
+      "total": 35,
+      "all_pass": true
+    },
+    "jpg": {
+      "passed": 35,
+      "total": 35,
+      "all_pass": true
+    },
+    "triad_total_passed": 148,
+    "triad_total_gates": 148
+  }
+}

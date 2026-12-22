@@ -1,0 +1,82 @@
+{
+  "task_id": "REFINE_PG24_v19",
+  "asset_id": "PG24",
+  "asset_name": "Thuyền Nan & Bè Tre Dân Sự (Civil River Craft)",
+  "category": "environment",
+  "wave": "Phase2_v19",
+  "version": "19.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg14_b11c",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG14",
+  "status": "PASS",
+  "score": 100.0,
+  "started_at_utc": "2026-12-18T14:29:15Z",
+  "completed_at_utc": "2026-12-18T14:32:15Z",
+  "lock_file_id": "1q96-fsCIOgBotQhaKvMoXhR-xjWQsNpi",
+  "baseline": {
+    "version": "REFINE_PG24_v18",
+    "glb_file_id": "1wh1lakkwpo19oEMEeCkrMkzUyJp1_ctk",
+    "report_file_id": "1MDSfB8tMXUxl55fdc5NAp1oReHF7Q9GE",
+    "size_bytes": 685816,
+    "total_tris": 1781,
+    "vertex_ao_mean": 0.8796,
+    "normal_map_max_dev": 0.000108
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_wooden_boats_civil_v19.glb",
+      "drive_file_id": "1TnQPNORsbqgjkz9xiU_UftZvyY6ViBFv",
+      "view_url": "https://drive.google.com/file/d/1TnQPNORsbqgjkz9xiU_UftZvyY6ViBFv/view?usp=drivesdk",
+      "folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "size_bytes": 688560,
+      "size_kb": 672.42,
+      "delta_bytes_vs_v18": 2744,
+      "sha256": "d0e9d5091645326a398f181d42aacbba21c6faa696954f781723648aa413430b"
+    },
+    "contact_sheet": {
+      "filename": "PG24_boats_v19_qa.jpg",
+      "drive_file_id": "1Hfg7mXo8jxTmfoNFXYJUkg7nFofVHD0d",
+      "view_url": "https://drive.google.com/file/d/1Hfg7mXo8jxTmfoNFXYJUkg7nFofVHD0d/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 RGB (4:4:4)",
+      "size_bytes": 536639,
+      "sha256": "5fdc154aefcddf028ea529781b356a6a03c31f35ba31b5e1fa5f431397d251df",
+      "luma_dynamic_range": 0.7626,
+      "laplacian_sharpness": 1890.35,
+      "chroma_spread": 0.1266,
+      "luma_entropy_bits": 6.768,
+      "midtone_spread": 0.4994,
+      "rgb_channel_ratio": 1.08,
+      "edge_density": 0.13,
+      "bytes_per_pixel": 2.4844,
+      "min_quadrant_std": 0.1626,
+      "visually_inspected": true,
+      "displayed_inline": true
+    }
+  },
+  "v19_upgrades": [
+    "Added +108 flush-mounted Lac Viet nautical craftsmanship triangles (1,781 -> 1,889 / 3,500 tris, 1 draw call, 100% UINT16): Fishing_Boat_Nan port/starboard ironwood oarlock cleats & bow mooring cleat (471 tris), Supply_Raft_Bamboo transverse smoked-bamboo lashing runners & center cargo anchor bar (806 tris), and Cargo_Boat_Canopy mooring bollards & canopy ridge finial cap (612 tris), strictly inside non-emissive wood/bamboo UVs so only the 2250K lanterns glow at night.",
+    "Recalibrated COLOR_0 normalized VEC4 UNSIGNED_BYTE Vertex AO from 0.8796 (v18) down to 0.7484 (dead-center of the [0.60..0.85] Stylized PBR painterly contact-shading sweet spot) with height-and-crevice weighting across all 3 craft.",
+    "Applied bit-exact adaptive lossless PNG optimization (Emissive PNG -9,033 B: 31,085 B -> 22,052 B) while preserving 100% 512x512 Pure PNG parity, 15x15x15 unit-sphere Normal PNG (max_dev = 0.000108, 0.0% neg-Z), float64 Gram-Schmidt MikkTSpace VEC4 TANGENT (max_ortho_err = 3.75e-08), exact G15 pivot (min_y = 0.00000 m, XZ drift = 0.00000 m), and G29/G30 sampler & transform hygiene."
+  ],
+  "official_pg30_v18_audit": {
+    "auditor_script": "qa_buildings_env_audit_pack_v18.py",
+    "glb_gates": "30/30 PASS (G1..G30)",
+    "jpg_gates": "11/11 PASS (I1..I11)",
+    "total_gates": "41/41 PASS (100.0%)",
+    "total_tris": 1889,
+    "total_verts": 3731,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "buffer_views": "22/22",
+    "all_uint16": true,
+    "bin_bloat_bytes": 0,
+    "vertex_ao_mean": 0.7484,
+    "mean_winding_dot": 0.9998,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0
+  }
+}

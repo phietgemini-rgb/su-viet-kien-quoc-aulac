@@ -1,0 +1,64 @@
+{
+  "job_id": "REFINE_PG10_v20",
+  "asset_id": "PG10",
+  "asset_name": "Chợ làng Âu Lạc / Bến trao đổi (L1-L3)",
+  "version": "20.0.0",
+  "worker_id": "pg10_3774",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-18T16:16:30Z",
+  "status": "PASS",
+  "outputs": {
+    "glb": {
+      "file_name": "bld_market_l1_l3.glb",
+      "drive_file_id": "1SOXPjhaRMPyYDnfwTf56kFb7u_GvuRvY",
+      "drive_url": "https://drive.google.com/file/d/1SOXPjhaRMPyYDnfwTf56kFb7u_GvuRvY/view?usp=drivesdk",
+      "size_bytes": 413972,
+      "size_kb": 404.27,
+      "sha256": "fc6477630c3fb5460e81b3bf1839afd4a128c42fc89ea74d526a357bd3bcc304"
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG10_market_qa_v20.jpg",
+      "drive_file_id": "13VuK97MvfcwjTZuFMhTqt5qCZCIX8JC6",
+      "drive_url": "https://drive.google.com/file/d/13VuK97MvfcwjTZuFMhTqt5qCZCIX8JC6/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG_Q95",
+      "size_bytes": 297818,
+      "size_kb": 290.84,
+      "sha256": "d8bcd8f9e3d35390710132c9b8b51cdbe13cd02265014b574a3a72daac43919c"
+    }
+  },
+  "telemetry": {
+    "total_triangles": 1816,
+    "budget_triangles": [400, 3500],
+    "total_shared_vertices": 3704,
+    "draw_calls": 1,
+    "shared_material": "mat_aulac_market_pbr_v20",
+    "pbr_atlas_px": 512,
+    "pbr_maps": ["Albedo_JPEG_Q92", "Normal_Tangent_PNG", "ORM_PNG", "Emissive_JPEG_Q90"],
+    "crease_angle_deg": 36.0,
+    "nan_inf_count": 0,
+    "axis_convention": "+Y_UP_+Z_FORWARD_1M",
+    "pivot": [0.0, 0.0, 0.0],
+    "modules": {
+      "Level_1": { "triangles": 543, "vertices": 1113, "size_m": [5.1, 3.59, 4.3], "min_y": 0.0 },
+      "Level_2": { "triangles": 421, "vertices": 855, "size_m": [6.0, 4.59, 4.885], "min_y": 0.0 },
+      "Level_3": { "triangles": 852, "vertices": 1736, "size_m": [7.6, 8.7, 6.015], "min_y": 0.0 }
+    }
+  },
+  "v20_upgrades": [
+    "Level_1: bổ sung giá ba chân cân đòn tre (cân cá/thóc) trên bến gỗ và cột đèn lồng bến nước (3 nguồn sáng Emissive).",
+    "Level_2: bổ sung xe kéo hàng gỗ 2 bánh nan hoa chở bao gạo trên sân bên phải và cờ hiệu thương hội Lạc Việt đỏ-vàng góc trước trái.",
+    "Level_3: bổ sung trống đồng Đông Sơn nghi lễ đặt trên bệ gỗ sơn mài giữa sân tiền sảnh, đỉnh sen đồng mạ vàng trên nóc mái thượng và nâng cấp lên 18 nguồn sáng Emissive ban đêm (thêm 2 đèn lồng treo dưới xà cổng nghi môn)."
+  ],
+  "qa_gates": {
+    "triangle_budget": "PASS",
+    "file_size_under_1_5mb": "PASS",
+    "single_draw_call": "PASS",
+    "smooth_bevel_crease_le_38deg": "PASS",
+    "zero_nan_inf": "PASS",
+    "bottom_center_pivot": "PASS",
+    "visual_inspection_jpg": "PASS"
+  }
+}

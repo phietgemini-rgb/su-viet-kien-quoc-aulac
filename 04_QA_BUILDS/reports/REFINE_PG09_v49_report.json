@@ -1,0 +1,155 @@
+{
+  "schema_version": "51.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "job_id": "REFINE_PG09_v49",
+  "wave": "v49",
+  "pool": "Wave v49 Mainline Buildings (PG05..PG15)",
+  "worker_id": "pg14_615a",
+  "schedule": "AULAC_PG14",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-20T21:49:00Z",
+  "completed_at_utc": "2026-12-20T21:51:52Z",
+  "asset_info": {
+    "asset_code": "PG09",
+    "asset_name": "Ben Thuyen Song Hoang Giang / Thuong Cang / Quan Cang Thuy Quan Au Lac L1-L3",
+    "category": "buildings",
+    "output_glb_filename": "bld_river_dock_l1_l3_v49.glb",
+    "output_glb_drive_id": "1hPgG8l9vP1_UY7HnSHG4iDGTg_AoafZg",
+    "output_glb_url": "https://drive.google.com/file/d/1hPgG8l9vP1_UY7HnSHG4iDGTg_AoafZg/view?usp=drivesdk",
+    "baseline_glb_filename": "bld_river_dock_l1_l3_v48.glb",
+    "baseline_glb_drive_id": "1cc03D_SABBYOA3Y0vKz-Ubnfj47yvqX-",
+    "qa_contact_sheet_filename": "PG09_river_dock_l1_l3_v49_qa.jpg",
+    "qa_contact_sheet_drive_id": "1j8hQ_mgLyk6BSh4ZgDfP3zPF72Kxj8yz",
+    "qa_contact_sheet_url": "https://drive.google.com/file/d/1j8hQ_mgLyk6BSh4ZgDfP3zPF72Kxj8yz/view?usp=drivesdk",
+    "lock_file_drive_id": "1bUO1NIFD_cxhvSeVmAAYZRC5gfeCqA-9"
+  },
+  "geometry_and_packaging": {
+    "file_size_bytes": 322400,
+    "baseline_size_bytes": 322400,
+    "size_delta_bytes": 0,
+    "json_chunk_bytes": 4348,
+    "bin_chunk_bytes": 318024,
+    "bin_delta_bytes": 0,
+    "glb_sha256": "451e45b3517e70dcee5d5c5ad3a002a21fde40bac9e12cbf34bdedbbec4d73f7",
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views": 6,
+    "extensions_used": 0,
+    "draw_calls": 1,
+    "total_tris": 2272,
+    "total_verts": 4441,
+    "forsyth_atvr": 1.0,
+    "radiosity_ao": {
+      "bounces": 20,
+      "total_rays": 9095168,
+      "ao_mean": 0.4165,
+      "b20_delta": 0.0
+    },
+    "textures": {
+      "count": 4,
+      "format": "PLTE8 PNG lossless",
+      "total_bytes": 73459
+    },
+    "per_tier_breakdown": [
+      {
+        "name": "Dock_TimberPier_L1",
+        "verts": 766,
+        "tris": 394,
+        "ao_mean": 0.4237,
+        "tbn": {
+          "max_eN": 1.2553568740081289e-08,
+          "max_eT": 7.52571560624915e-10,
+          "max_eNT": 1.5038542633405427e-10,
+          "max_eDet": 2.360205619833522e-08
+        }
+      },
+      {
+        "name": "Dock_TradeWharf_L2",
+        "verts": 1462,
+        "tris": 746,
+        "ao_mean": 0.4219,
+        "tbn": {
+          "max_eN": 1.287514095338338e-08,
+          "max_eT": 1.1401251054365957e-09,
+          "max_eNT": 6.216638315237333e-11,
+          "max_eDet": 2.3470477450437954e-08
+        }
+      },
+      {
+        "name": "Dock_RoyalNavalPort_L3",
+        "verts": 2213,
+        "tris": 1132,
+        "ao_mean": 0.4104,
+        "tbn": {
+          "max_eN": 1.2553568740081289e-08,
+          "max_eT": 7.52571560624915e-10,
+          "max_eNT": 5.3395732280137054e-11,
+          "max_eDet": 2.360205619833522e-08
+        }
+      }
+    ]
+  },
+  "tbn_float32_optimization": {
+    "method": "Global-Safe 4-Round Deduplicated Symmetric [N->T, T->N] Spherical-Shell +-96 ULP + Analytical Tangent-Plane Closure (89 angles) + +-1 ULP Determinant-Cancellation Strict Pareto-Monotonic",
+    "regressions": 0,
+    "improved_vertices": 1586,
+    "bottlenecks_checked": 2204,
+    "max_angular_drift_rad": 4.341125652708393e-05,
+    "before_v48": {
+      "max_eN": 1.2875141175427984e-08,
+      "max_eT": 1.140921135345252e-09,
+      "max_eNT": 2.54667897880978e-10,
+      "max_eDet": 2.360205619833522e-08
+    },
+    "after_v49": {
+      "max_eN": 1.287514095338338e-08,
+      "max_eT": 1.1401251054365957e-09,
+      "max_eNT": 1.5038542633405427e-10,
+      "max_eDet": 2.360205619833522e-08
+    },
+    "delta_pct": {
+      "max_eN_pct": -0.0,
+      "max_eT_pct": -0.07,
+      "max_eNT_pct": -40.95,
+      "max_eDet_pct": 0.0
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_version": "AuLacLightingV49UBO",
+    "source_report": "REFINE_PG28_v49_report.json",
+    "std140_bytes": 2976,
+    "vec4_count": 186,
+    "uniform_count": 188,
+    "slots_range": "182-185",
+    "slots": {
+      "S182": "uCoLoaLimTimberVerandaDawnOchre (0.42 Hz, aces 0.870, rim 6.70x)",
+      "S183": "uHoangGiangBambooWeirMistShimmer (0.56 Hz, aces 0.875, rim 7.54x)",
+      "S184": "uLacVietBronzeDrumStarHaloSheen (0.66 Hz, aces 0.878, rim 7.96x)",
+      "S185": "uCoLoaRoyalBeaconTowerEmberRim (0.74 Hz, aces 0.880, rim 8.44x)"
+    },
+    "safety_envelope": {
+      "max_lfo_hz": 0.74,
+      "peak_aces_luma": 0.88,
+      "rts_rim_contrast_min": 6.7,
+      "rts_rim_contrast_max": 8.44
+    }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG09_river_dock_l1_l3_v49_qa.jpg",
+    "size_bytes": 763900,
+    "sha256": "c2c451a9bfd91829b78f82092a11d2ead796e5c918ca61d767de09466f62b71a",
+    "resolution": "1600x1200",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "exif_orientation": 1,
+    "visual_inspection": "PASS - 6/6 panels clean, centered, zero edge clipping, L1-L3 tiers + Night Siege S185 Emissive + 20-Bounce AO Wireframe + 4/4 PLTE8 Atlas verified"
+  },
+  "official_pg30_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v51.py",
+    "audit_pack_version": "51.0.0",
+    "glb_gates": "96/96",
+    "jpg_gates": "44/44",
+    "json_gates": "44/44",
+    "triad_total": "184/184",
+    "triad_verdict": "PASS"
+  }
+}

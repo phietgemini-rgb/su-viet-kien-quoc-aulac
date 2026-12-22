@@ -1,0 +1,64 @@
+{
+  "job_id": "REFINE_PG30_v27",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_8f4c",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "completed_at_utc": "2026-12-19T04:26:30Z",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "supersedes": {
+    "previous_job_id": "REFINE_PG30_v26",
+    "previous_script": "qa_buildings_env_audit_pack_v26.py",
+    "previous_script_drive_id": "1Ajz6j2c6zTtpZhocxyg1svQ2pQ8TdwBJ",
+    "previous_report_drive_id": "1pmhU2AAF_SYe069ebLRtY1pSmYH1ij-9"
+  },
+  "deliverables": {
+    "audit_pack_script": {
+      "filename": "qa_buildings_env_audit_pack_v27.py",
+      "drive_file_id": "1dKDbSVyL_0eg3OL_gVwzKYTRCQ-Th1FC",
+      "view_url": "https://drive.google.com/file/d/1dKDbSVyL_0eg3OL_gVwzKYTRCQ-Th1FC/view?usp=drivesdk",
+      "size_bytes": 148209,
+      "lines": 3106,
+      "sha256": "0ae8f868e1a48a470254fb77aff60d58b8ff57501b3b687d3790bdc0b1f96d3b",
+      "version": "27.0.0",
+      "resolver_range": "v125 -> v1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v27_qa.jpg",
+      "drive_file_id": "1yU327qXFgn1MUzHQTK4YqBf2NKs3zMCm",
+      "view_url": "https://drive.google.com/file/d/1yU327qXFgn1MUzHQTK4YqBf2NKs3zMCm/view?usp=drivesdk",
+      "size_bytes": 822488,
+      "sha256": "02d50871d6ee8ccf49866949cb5b43cc1b7b855c23c1b13ac56b753cbfc372e4",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "chroma_444": true,
+      "laplacian_sharpness": 8592.42,
+      "edge_density": 0.2413,
+      "bytes_per_pixel": 3.427,
+      "visual_inspection": "PASS (zero overlap/clipping across all 4 panels)"
+    }
+  },
+  "audit_results": {
+    "triad_hard_gates": "88/88 PASS (+4 vs v26: 48 GLB + 20 JSON + 20 JPG)",
+    "self_test_suite": "84/84 PASS (T01..T84 deterministic PASS/FAIL mutation fixtures)",
+    "new_v27_hard_gates": [
+      "G47_GLB_NODE_TRS_AND_MATRIX_FINITE_GUARD",
+      "G48_GLB_SAMPLER_WRAP_FILTER_AND_IMAGE_MIME_GUARD",
+      "J20_JSON_NO_DUPLICATE_KEYS_AND_UTF8_BOM_GUARD",
+      "I20_JPEG_SOF_8BIT_3CH_FRAME_GUARD"
+    ],
+    "new_v27_self_tests": [
+      "T81_GLB_G47_ZERO_SCALE_NODE",
+      "T82_GLB_G48_INVALID_IMAGE_MIME",
+      "T83_JSON_J20_DUPLICATE_KEY",
+      "T84_JPG_I20_GRAYSCALE_1CH_SOF"
+    ],
+    "live_triad_benchmark": {
+      "glb": "bld_bridge_wooden_stone_v26.glb (1YN6sgRbqvXmbcN96gDBbRczbltiwqY19) — 48/48 PASS (3,372 tris, 1 DC, 488.41 KB, normal_map_max_dev=0.000046, BIN bloat=0 B)",
+      "json": "waves_campaign_aulac_v26.json (1Jjvquz6gnA0dkkPT6wzdneK3R843eqp8) — 20/20 PASS (436,584 B, 138 keys, depth=8)",
+      "jpg": "PG30_audit_v27_qa.jpg (1yU327qXFgn1MUzHQTK4YqBf2NKs3zMCm) — 20/20 PASS (803.21 KB, 1600x1200 Q95 4:4:4)"
+    }
+  },
+  "lock_file_id": "1VPqLjF5pjYY1Su5TNtMAJG-kR8g2ZDaR"
+}

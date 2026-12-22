@@ -1,0 +1,95 @@
+{
+  "version": "56.0.0",
+  "job_id": "REFINE_PG30_v56",
+  "milestone": "DOUBLE_CENTURY_200_DETERMINISTIC_SELF_TESTS",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_7f4a",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "ubo_contract": {
+    "name": "AuLacLightingV51UBO",
+    "std140_bytes": 3104,
+    "vec4_slots": 194,
+    "uniform_count": 196,
+    "new_slots": "190-193"
+  },
+  "started_at_utc": "2026-12-21T02:16:35Z",
+  "completed_at_utc": "2026-12-21T02:18:54Z",
+  "status": "PASS",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v56.py",
+    "version": "56.0.0",
+    "bytes": 408731,
+    "lines": 8606,
+    "sha256": "4e1a149458213d64ec0991fc4909f500868a9c82397f771b09f1ee1e2086ba93",
+    "resolver_range": "v280 -> v1",
+    "drive_url": "https://drive.google.com/file/d/1Wi7XKwRxreUg5cTtpprTZkT2wzchKKc6/view?usp=drivesdk",
+    "triad_hard_gates": {
+      "total": 204,
+      "passed": 204,
+      "glb": {
+        "passed": 106,
+        "total": 106,
+        "range": "G1..G106"
+      },
+      "json": {
+        "passed": 49,
+        "total": 49,
+        "range": "J1..J49"
+      },
+      "jpg": {
+        "passed": 49,
+        "total": 49,
+        "range": "I1..I49"
+      }
+    },
+    "self_tests": {
+      "passed": 200,
+      "total": 200,
+      "range": "T01..T200",
+      "all_pass": true
+    },
+    "new_v56_gates": [
+      "G105_GLB_ACCESSOR_BUFFERVIEW_IN_BOUNDS_AND_BYTE_END_WITHIN_BUFFERVIEW_GUARD",
+      "G106_GLB_MESH_PRIMITIVE_ATTRIBUTES_AND_INDICES_ACCESSOR_IN_BOUNDS_GUARD",
+      "J49_JSON_NO_MIXED_CASE_COLLIDING_KEYS_AND_VALID_UTF8_ROUNDTRIP_GUARD",
+      "I49_JPEG_VALID_DHT_HUFFMAN_TABLES_AND_VALID_SOS_COMPONENT_COUNT_GUARD"
+    ],
+    "new_v56_self_tests": [
+      "T197_GLB_G105_ACCESSOR_BYTE_RANGE_EXCEEDS_BUFFERVIEW_REJECTED",
+      "T198_GLB_G106_PRIMITIVE_OUT_OF_BOUNDS_ATTRIBUTE_OR_MATERIAL_REJECTED",
+      "T199_JSON_J49_CASE_COLLIDING_OBJECT_KEYS_REJECTED",
+      "T200_JPG_I49_CORRUPTED_DHT_CLASS_OR_INVALID_SOS_SPECTRAL_REJECTED"
+    ]
+  },
+  "live_triad_benchmark": {
+    "glb_target": {
+      "filename": "bld_crossbow_tower_l1_l3_v51.glb",
+      "bytes": 537836,
+      "sha256": "fd4f62b4a4b27da7caafaeb983b41f1827b1da889d80cba37e3b1fc97eedc445",
+      "drive_url": "https://drive.google.com/file/d/1bfP17H2E7iThni2uLTMkBqgb1FmuH6rl/view?usp=drivesdk",
+      "gates_passed": 106,
+      "gates_total": 106
+    },
+    "json_target": {
+      "filename": "aulac_lore_balance_v51.json",
+      "bytes": 371346,
+      "sha256": "5923e1ea61573ee48107a148f64cbee251d43b7b90c77fae14363e813ab7b2ee",
+      "drive_url": "https://drive.google.com/file/d/1IJ7R2SiY1l0UKYN6ocMmQAw5f46ScWZZ/view?usp=drivesdk",
+      "gates_passed": 49,
+      "gates_total": 49
+    },
+    "jpg_contact_sheet": {
+      "filename": "PG30_audit_v56_qa.jpg",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "bytes": 1067127,
+      "sha256": "84c44c20e59b92209bfec478d13792c8781d42448337e55c051eb552b4c50881",
+      "laplacian_sharpness": 12988.6,
+      "luma_entropy_bits": 4.809,
+      "drive_url": "https://drive.google.com/file/d/11JslVKYm3kkcH5MGy2xodYM87EsJ9hSB/view?usp=drivesdk",
+      "gates_passed": 49,
+      "gates_total": 49,
+      "visual_qa_verified": true
+    }
+  }
+}

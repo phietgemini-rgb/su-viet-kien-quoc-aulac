@@ -1,0 +1,99 @@
+{
+  "schema_version": "49.0.0",
+  "version": "49.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "task_id": "REFINE_PG05_v49",
+  "asset_id": "PG05",
+  "asset_name": "Đại Điện An Dương Vương Cổ Loa L1–L3 + Emissive FX (Co Loa Royal Palace L1–L3)",
+  "wave": "Wave v49 Mainline Buildings",
+  "worker_id": "pg18_6a2f",
+  "schedule": "AULAC_PG18",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASSED_AND_PUBLISHED",
+  "visual_inspection_passed": true,
+  "completed_at_utc": "2026-12-20T21:06:31Z",
+  "create_only_enforced": true,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v50.0.0",
+    "file_id": "1WmP9cNBEHgJbnkgkrHmFahkCpBbGgVZA",
+    "triad_score": "180/180 PASS",
+    "glb_gates": "94/94 PASS",
+    "json_gates": "43/43 PASS",
+    "jpg_gates": "43/43 PASS",
+    "self_tests": "176/176 PASS"
+  },
+  "baseline_v48": {
+    "filename": "bld_palace_l1_l3_v48.glb",
+    "drive_id": "1DRo3QDwoRCWWBjAkSms_cU-bUvv-ym4x",
+    "size_bytes": 380960
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v49.glb",
+      "drive_id": "18Rw9KrfvOyk0lOAEuZpuMt2W_dfqNspi",
+      "view_url": "https://drive.google.com/file/d/18Rw9KrfvOyk0lOAEuZpuMt2W_dfqNspi/view?usp=drivesdk",
+      "size_bytes": 380960,
+      "delta_vs_v48_bytes": 0,
+      "sha256": "4fff52138341f77e4aa0a8ade425b8aec373d94a44d1bd826180c0e2e093ddb5",
+      "total_tris": 3500,
+      "total_verts": 6411,
+      "meshes_count": 4,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "textures_bytes": 21993,
+      "normal_map_max_dev": 1.5e-05
+    },
+    "qa_jpg": {
+      "filename": "PG05_palace_l1_l3_v49_qa.jpg",
+      "drive_id": "178g2cbT4MGft_R2TfdfIUygUtq9loUtM",
+      "view_url": "https://drive.google.com/file/d/178g2cbT4MGft_R2TfdfIUygUtq9loUtM/view?usp=drivesdk",
+      "size_bytes": 468852,
+      "sha256": "10fc6e0c5e2ea47c1420e42a22f7cb78844244ee39a391a8ec57045e901aff8a",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 4:4:4 EXIF=1"
+    },
+    "lock_file_id": "1RUFA589UjlvCSlANBHi7Z5GWevhXamJP"
+  },
+  "tbn_optimization": {
+    "method": "Symmetric 3-Pass Analytical Spherical-Shell |N|=1 + Exact Analytical Orthogonal Closure N·T=0 + All-Axis ±1 ULP Determinant-Cancellation Strict Pareto-Monotonic Float32 TBN",
+    "vertices_improved": 1277,
+    "total_updates": 1598,
+    "max_angular_dev_rad": 4.309949330641896e-05,
+    "before": {
+      "max_n_err": 1.3043197966133846e-08,
+      "max_t_err": 1.9826112529486295e-08,
+      "max_nt_dot": 1.4375458545767827e-08,
+      "max_det_dev": 3.704190643105676e-08
+    },
+    "after": {
+      "max_n_err": 1.0330931665691878e-08,
+      "max_t_err": 1.750432265801294e-08,
+      "max_nt_dot": 9.66762042642344e-09,
+      "max_det_dev": 3.399324666197856e-08
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV48UBO",
+    "extends": "AuLacLightingV47UBO",
+    "source_report_id": "1j17j1_pDexZaFR7shhnZmIRFQiGuTuKq",
+    "std140_bytes": 2912,
+    "vec4_slots": 182,
+    "uniforms_count": 184,
+    "primary_slots": [
+      "S178: uCoLoaTerracottaRampartDawnWarmth (0.44 Hz, ACES 0.869, Rim 6.64x)",
+      "S180: uDongSonSunbirdBronzeFoundrySheen (0.68 Hz, ACES 0.877, Rim 7.90x)",
+      "S181: uCoLoaSpiralCitadelWatchfireRim (0.75 Hz, ACES 0.879, Rim 8.38x)"
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.75,
+      "lfo_cap_hz": 1.28,
+      "peak_aces_luma": 0.879,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [
+        6.64,
+        8.38
+      ],
+      "rts_tactical_floor": 5.1
+    }
+  }
+}

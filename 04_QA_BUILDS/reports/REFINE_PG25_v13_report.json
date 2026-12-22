@@ -1,0 +1,98 @@
+{
+  "job_id": "REFINE_PG25_v13",
+  "base_task_id": "PG25",
+  "title": "Nâng cấp Stylized PBR v13.0 — Đạo Cụ Làng Việt Cổ Âu Lạc (Village Props)",
+  "phase": "PHASE_2_STYLIZED_PBR_UPGRADE",
+  "lane": "ASSET_ENVIRONMENT_PROPS",
+  "version": 13,
+  "worker_id": "pg11_eebc",
+  "schedule_id": "AULAC_PG11",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-18T04:15:46Z",
+  "completed_at_utc": "2026-12-18T04:18:45Z",
+  "status": "COMPLETED",
+  "qa_verdict": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "triad_standard": "PG30 v11 G1..G16 (16/16 PASS)",
+  "supersedes_report_id": "1HR3e_L6-vH6-qnm7-Qjta9K0AC54AjsS",
+  "lock_file_id": "11piKAfG3cKagQFGQEVQFCfEwSiza8y8y",
+  "deliverables": {
+    "glb_asset": {
+      "filename": "env_village_props_v13.glb",
+      "drive_file_id": "1cU3a8blML63G51szRAUHnaMyGW-Yzf7h",
+      "view_url": "https://drive.google.com/file/d/1cU3a8blML63G51szRAUHnaMyGW-Yzf7h/view?usp=drivesdk",
+      "size_bytes": 885512,
+      "size_kb": 864.76,
+      "sha256": "4dd2969191cf736ff20628273983f8a29e8ed86d763643c283725227122749c4"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG25_props_qa_v13.jpg",
+      "drive_file_id": "1SRFwv-5pO6ni3zU7aod5_SNxfHdfliPL",
+      "view_url": "https://drive.google.com/file/d/1SRFwv-5pO6ni3zU7aod5_SNxfHdfliPL/view?usp=drivesdk",
+      "size_bytes": 384541,
+      "size_kb": 375.53,
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95"
+    }
+  },
+  "qa_metrics": {
+    "gltf_version": 2,
+    "gltf_magic_valid": true,
+    "axes": "+Y up, +Z forward, 1 unit = 1m",
+    "canonical_hierarchy": [
+      "VillagePropsAuLac_Root",
+      "Prop_Torch_And_Well",
+      "Prop_Haystack_And_Cart",
+      "Prop_Water_Jars"
+    ],
+    "total_tris": 1482,
+    "budget_max_tris": 3500,
+    "total_verts": 4446,
+    "draw_calls": 3,
+    "budget_max_draw_calls": 4,
+    "materials": [
+      "Mat_VillageProps_Craft_PBR",
+      "Mat_VillageProps_Bronze_PBR",
+      "Mat_VillageProps_Torch_Emissive_PBR"
+    ],
+    "pbr_atlas_resolution": "512x512",
+    "pbr_textures": "4/4 Pure Lossless PNG (Albedo, Normal 3x3 Lattice Opt, ORM, Emissive)",
+    "normal_png_raw_max_dev": 0.005414,
+    "normal_png_opt_max_dev": 0.002964,
+    "normal_crease_deg": 38.0,
+    "tangent_format": "VEC4 (Gram-Schmidt)",
+    "max_tangent_ortho_err": 6e-08,
+    "nan_inf_count": 0,
+    "g15_root_pivot_xz_m": 0.0,
+    "g16_4byte_aligned_zero_orphans": true,
+    "triad_gates_passed": "16/16",
+    "bbox_min": [-3.3025, 0.0, -1.9005],
+    "bbox_max": [3.3025, 2.68, 1.9005],
+    "props": {
+      "Prop_Torch_And_Well": {
+        "tris": 390,
+        "verts": 1170,
+        "dims_m": [2.36, 2.68, 2.245],
+        "pivot_min_y": 0.0
+      },
+      "Prop_Haystack_And_Cart": {
+        "tris": 644,
+        "verts": 1932,
+        "dims_m": [1.935, 2.48, 3.801],
+        "pivot_min_y": 0.0
+      },
+      "Prop_Water_Jars": {
+        "tris": 448,
+        "verts": 1344,
+        "dims_m": [1.65, 1.04, 1.75],
+        "pivot_min_y": 0.0
+      }
+    }
+  },
+  "upgrade_notes": [
+    "Nâng cấp toàn diện PG25 lên chuẩn PG30 v11 16/16 cổng kiểm định (G1..G16): chỉ số UINT16, pháp tuyến mượt vát cạnh <=38 độ, tiếp tuyến VEC4 trực giao (max_ortho_err 6.00e-08 < 1e-5), tâm trục G15 đối xứng tuyệt đối 0.0m, căn chỉnh 4-byte bufferView và 0 ảnh mồ côi (G16).",
+    "Tối ưu lượng tử hóa Normal Map 8-bit bằng tìm kiếm mạng lưới 3x3 (giảm sai lệch đơn vị 45,25% từ 0,005414 xuống 0,002964 < 0,003) kết hợp micro-cavity slope AO trong kênh R của ORM.",
+    "Hoàn thiện 3 cụm đạo cụ Lạc Việt sắc nét với 1.482/3.500 tris (giảm 46,7% đa giác dư so với v12): Giếng đá ong mái tranh cong đóng kín trần gỗ + 2 đuốc Night-Siege, Cây rơm vàng + Xe bò 2 bánh nan hoa chở bao lúa, và Cụm 4 chum vại gốm Phùng Nguyên–Đông Sơn + máng nước tre."
+  ]
+}

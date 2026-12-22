@@ -1,0 +1,180 @@
+{
+  "schema_version": "45.0.0",
+  "task_id": "REFINE_PG06_v45",
+  "asset_id": "PG06",
+  "asset_name": "Nhà Dân Lạc Việt Cổ Loa L1–L3 (Lac Viet Stilt & Noble House L1–L3)",
+  "category": "buildings",
+  "wave": "v45",
+  "wave_pool": "Wave_v45_Mainline_Buildings",
+  "worker_id": "pg11_4e7b",
+  "schedule_id": "AULAC_PG11",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASSED_AND_PUBLISHED",
+  "started_at_utc": "2026-12-20T14:06:00Z",
+  "completed_at_utc": "2026-12-20T14:07:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "render_standard": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+  "create_only_verified": true,
+  "baseline": {
+    "task_id": "REFINE_PG06_v44",
+    "glb_filename": "bld_house_l1_l3_v44.glb",
+    "glb_drive_id": "12ApYEkTEGrLzsdSst3EM5rGnzquVLSHo",
+    "glb_url": "https://drive.google.com/file/d/12ApYEkTEGrLzsdSst3EM5rGnzquVLSHo/view?usp=drivesdk",
+    "glb_size_bytes": 482780,
+    "report_drive_id": "1pWLVkDvXWF2tsFJymSUzHUg5EWHOA73v",
+    "report_url": "https://drive.google.com/file/d/1pWLVkDvXWF2tsFJymSUzHUg5EWHOA73v/view?usp=drivesdk"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_house_l1_l3_v45.glb",
+      "drive_id": "1fLsCLf1jzNERfSQsazk18h_Jdyul7IjT",
+      "view_url": "https://drive.google.com/file/d/1fLsCLf1jzNERfSQsazk18h_Jdyul7IjT/view?usp=drivesdk",
+      "size_bytes": 482764,
+      "size_kb": 471.45,
+      "delta_vs_v44_bytes": -16,
+      "sha256": "eadb6cebb8233327cc68b4e3f82561f1f1f46fd56906b727461ee64a564b44f1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG06_house_l1_l3_v45_qa.jpg",
+      "drive_id": "1PSt9VYf09JWVmueLsVOnvp98Xy4-Xbgn",
+      "view_url": "https://drive.google.com/file/d/1PSt9VYf09JWVmueLsVOnvp98Xy4-Xbgn/view?usp=drivesdk",
+      "size_bytes": 611591,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "81f0cc7ea3d8c702170b55ab2d240d4246fcd089eb61fb90dda9a227a8da4629"
+    },
+    "lock_file_id": "1c8tCTKpUshrhXXZ2330OyBOOnsbO18Ib"
+  },
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v45.0.0",
+    "filename": "qa_buildings_env_audit_pack_v45.py",
+    "drive_id": "12JNnNOCLjG2_9raOuQwd_fsvdKUFwhnx",
+    "triad_total_gates": 160,
+    "glb_gates": "84/84 PASS (G1..G84 incl. G83 Accessor Alignment/Bounds & G84 Image MIME/BV Bounds)",
+    "json_gates": "38/38 PASS (J1..J38 incl. J38 Non-Empty Root & Zero C0/DEL Control Chars)",
+    "jpg_gates": "38/38 PASS (I1..I38 incl. I38 Valid DQT Precision/IDs & Exact SOI/EOI)",
+    "overall": "160/160 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV45UBO",
+    "extends": "AuLacLightingV44UBO",
+    "std140_bytes": 2720,
+    "vec4_slots": 170,
+    "uniforms_count": 172,
+    "lfo_max_hz": 0.8,
+    "lfo_cap_hz": 1.28,
+    "aces_peak_luma": 0.88,
+    "aces_cap": 0.93,
+    "rts_rim_contrast_range": [
+      6.46,
+      8.2
+    ],
+    "rts_rim_floor": 5.1,
+    "primary_bound_slots": [
+      {
+        "slot": 166,
+        "offset_bytes": 2656,
+        "uniform": "uCoLoaTerracottaRoofSunWarmth",
+        "lfo_hz": 0.5,
+        "rim_contrast": 6.46,
+        "aces_luma": 0.872
+      },
+      {
+        "slot": 169,
+        "offset_bytes": 2704,
+        "uniform": "uCoLoaCitadelWatchfireAmberRim",
+        "lfo_hz": 0.8,
+        "rim_contrast": 8.2,
+        "aces_luma": 0.88
+      }
+    ],
+    "secondary_synced_slots": [
+      {
+        "slot": 167,
+        "offset_bytes": 2672,
+        "uniform": "uHoangGiangRiverReedDewGlow",
+        "lfo_hz": 0.64,
+        "rim_contrast": 7.3,
+        "aces_luma": 0.876
+      },
+      {
+        "slot": 168,
+        "offset_bytes": 2688,
+        "uniform": "uLacVietBronzeHalberdSpecular",
+        "lfo_hz": 0.74,
+        "rim_contrast": 7.72,
+        "aces_luma": 0.878
+      }
+    ]
+  },
+  "geometry_and_vbo": {
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views": 6,
+    "bin_bloat_bytes": 0,
+    "draw_calls": 1,
+    "extensions_used": [],
+    "total_triangles": 3500,
+    "total_vertices": 6838,
+    "tier_count": 3,
+    "forsyth_lru32_atvr_all_1": true
+  },
+  "radiosity_ao_v45": {
+    "algorithm": "Per-Tier 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO (Bit-Exact Preserved)",
+    "rays_per_vertex": 2048,
+    "bounces": 20,
+    "total_rays": 14004224,
+    "mean_ao": 0.4293,
+    "max_b20_delta_f32": 0.0,
+    "converged_tiers": "3/3"
+  },
+  "tbn_optimization_v45": {
+    "algorithm": "Bottleneck-Focused Strict Component-Wise Pareto-Monotonic Guarded Sign-Balanced 1,000,000-Pair (+-64 ULP)^3 + Exact Det Float32 TBN",
+    "baseline_v44": {
+      "norm_err": 1.9248412086447786e-08,
+      "tan_err": 2.768328721813873e-08,
+      "ortho_err": 2.2785571818229045e-08,
+      "det_err": 6.47462394809395e-08
+    },
+    "upgraded_v45": {
+      "norm_err": 1.9248412086447786e-08,
+      "tan_err": 2.7456512174950376e-08,
+      "ortho_err": 2.277542476836203e-08,
+      "det_err": 6.47462394809395e-08,
+      "bottleneck_scanned": 480,
+      "improved_verts": 112
+    },
+    "improvements_pct": {
+      "norm_err_pct": 0.0,
+      "tan_err_pct": -0.82,
+      "ortho_err_pct": -0.04,
+      "det_err_pct": 0.0
+    }
+  },
+  "textures_plte8": {
+    "count": 4,
+    "format": "PLTE8 PNG Bit-Exact Lossless (0px diff)",
+    "total_bytes": 101881,
+    "normal_map_max_dev": 1.5e-05
+  },
+  "tier_stats": [
+    {
+      "name": "House_Stilt_Thatch_L1",
+      "tris": 986,
+      "verts": 1833,
+      "ao_mean": 0.47173503041267395
+    },
+    {
+      "name": "House_LimWood_Veranda_L2",
+      "tris": 1006,
+      "verts": 1998,
+      "ao_mean": 0.4279043972492218
+    },
+    {
+      "name": "House_Noble_LacHau_L3",
+      "tris": 1508,
+      "verts": 3007,
+      "ao_mean": 0.4042828381061554
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "task_id": "REFINE_PG05_v17",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG18",
+  "worker_id": "pg18_d3a8",
+  "asset_name": "Đại Điện Cổ Loa L1-L3 (bld_palace_l1_l3_v17.glb)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - Age of Empires IV / Manor Lords)",
+  "config_version": "PROJECT_CONFIG.json v2.1",
+  "status": "COMPLETED",
+  "qa_score": 100,
+  "qa_verdict": "PASS",
+  "timestamp_utc": "2026-12-18T11:05:30Z",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v17.glb",
+      "drive_file_id": "1GNpv4C18GBliANIgQ8lXvHkdIMXHWCCv",
+      "view_url": "https://drive.google.com/file/d/1GNpv4C18GBliANIgQ8lXvHkdIMXHWCCv/view?usp=drivesdk",
+      "size_bytes": 405040,
+      "size_kb": 395.55,
+      "sha256": "c49ea4e32675d9bd1f4d35022641df821595ed7984028f38ecf5b4c0d62c8e29"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_qa_v17.jpg",
+      "drive_file_id": "1hCDXAifG2sfFqvkccGQSELwOrBt1ItRZ",
+      "view_url": "https://drive.google.com/file/d/1hCDXAifG2sfFqvkccGQSELwOrBt1ItRZ/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 501205,
+      "size_kb": 489.46,
+      "sha256": "0f9519b27e448705d23c2dfaef349a4ce502e4b94034c816a80026076d637b2e",
+      "luma_std": 0.2752,
+      "luma_dyn": 0.7999
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "hierarchy": "Palace_L1_L3_Root -> [Level_1, Level_2, Level_3, Palace_Emissive_FX]",
+    "draw_calls": 4,
+    "materials": ["Mat_PalaceCoLoa_StylizedPBR_v17"],
+    "triangles_total": 3092,
+    "triangles_budget": 3500,
+    "triangles_breakdown": {
+      "Level_1": 374,
+      "Level_2": 658,
+      "Level_3": 1628,
+      "Palace_Emissive_FX": 432
+    },
+    "vertices_total": 6146,
+    "vertices_breakdown": {
+      "Level_1": 718,
+      "Level_2": 1298,
+      "Level_3": 3242,
+      "Palace_Emissive_FX": 888
+    },
+    "smooth_ratio_pct": 66.68,
+    "crease_angle_deg": 38,
+    "tangent_space": "MikkTSpace VEC4 orthonormal (max_ortho_err=2.98e-08)",
+    "index_format": "100% UINT16",
+    "extensions_used": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y_m": 0.0,
+    "l3_bounds_m": {
+      "min": [-5.384, 0.0, -3.4],
+      "max": [5.384, 8.24, 4.036]
+    },
+    "nan_inf_oob_count": 0,
+    "atlas_512_pure_png": {
+      "albedo_bytes": 20206,
+      "normal_24bit_bytes": 35064,
+      "normal_max_dev": 0.0048,
+      "normal_mean_z": 0.9977,
+      "orm_bytes": 20735,
+      "orm_ao_mean": 0.9258,
+      "orm_rough_mean": 0.5326,
+      "orm_metal_max": 0.9216,
+      "emissive_bytes": 10415,
+      "jpeg_textures_count": 0
+    }
+  },
+  "baseline_comparison_v16_to_v17": {
+    "baseline_report_id": "11ZJ-6Ag_qj3jvDX__b1nIKVlho7eHysr",
+    "tris_v16": 2672,
+    "tris_v17": 3092,
+    "tris_delta": "+420",
+    "size_kb_v16": 352.54,
+    "size_kb_v17": 395.55,
+    "smooth_pct_v16": 65.92,
+    "smooth_pct_v17": 66.68
+  },
+  "v17_upgrades": [
+    "Level 1: Added front timber porch guard rails (lan can nhà sàn) flanking wooden stairs (374 tris).",
+    "Level 2: Added central Đông Sơn bronze ridge sun-crest finial and 2 bronze courtyard braziers on stair landing plinths (658 tris).",
+    "Level 3: Added 4 bronze corner eave finials on Tier 2 upper boat roof and 4 carved bronze lotus bracket collars on outer veranda columns (1,628 tris).",
+    "Palace_Emissive_FX: Expanded from 12 to 16 warm 2250K light sources (+2 stair balustrade flame lanterns + 2 front portal lanterns, 432 tris)."
+  ],
+  "visual_qa_inspection": "PASS — Verified all 6 panels (L1, L2, L3, Front Elevation, Night Siege 16x 2250K, 512px Atlas). Clean grounding, crisp painterly materials, zero floating geometry or clipping."
+}

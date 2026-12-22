@@ -1,0 +1,91 @@
+{
+  "job_id": "REFINE_PG29_v14",
+  "task_id": "PG29",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg29_d47a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-18T03:15:50Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "deliverables": {
+    "glb": {
+      "filename": "vfx_projectiles_traps_v14.glb",
+      "drive_id": "1oBU_W8mL5XWz0CBOQJ_FSZZW3sPr8v2S",
+      "view_url": "https://drive.google.com/file/d/1oBU_W8mL5XWz0CBOQJ_FSZZW3sPr8v2S/view?usp=drivesdk",
+      "file_size_bytes": 264080,
+      "file_size_kb": 257.89,
+      "file_size_mb": 0.2518,
+      "sha256": "48c08b26b268036435fa7cae5d90c9b22168ae19dba779ff28856b9d6b0f5fbc"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG29_vfx_v14_qa.jpg",
+      "drive_id": "1ZohwmYzp2IiFr2BZJlum4FQqFElNTfqh",
+      "view_url": "https://drive.google.com/file/d/1ZohwmYzp2IiFr2BZJlum4FQqFElNTfqh/view?usp=drivesdk",
+      "resolution": "1600x1040",
+      "file_size_bytes": 502212
+    }
+  },
+  "baseline_comparison": {
+    "baseline_version": "v13",
+    "baseline_glb_id": "1heM1nqYHXtVZFXEUPHksl8Ai2zHycApN",
+    "v13_size_bytes": 264828,
+    "v14_size_bytes": 264080,
+    "size_delta_bytes": -748,
+    "size_delta_pct": -0.28,
+    "v13_bolt_normal_max_dev": 0.00063,
+    "v14_bolt_normal_max_dev": 0.000323,
+    "v13_water_normal_max_dev": 0.000384,
+    "v14_water_normal_max_dev": 0.000323
+  },
+  "geometry_metrics": {
+    "total_tris": 1500,
+    "budget_tris": "150-1500",
+    "total_verts": 1771,
+    "draw_calls": 3,
+    "budget_draw_calls": 3,
+    "nodes": [
+      {"name": "Bolt_Bronze_3Wing", "tris": 288, "verts": 378},
+      {"name": "Volley_Divine_Crossbow_5", "tris": 732, "verts": 1031},
+      {"name": "Wave_Water_Bronze_Drum", "tris": 480, "verts": 362}
+    ],
+    "attributes": ["POSITION", "NORMAL", "TANGENT", "TEXCOORD_0"],
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-1.55, 0.0, -1.55],
+    "bbox_max": [1.55, 1.312, 1.55],
+    "nan_inf_count": 0,
+    "max_normal_unit_dev": 1.1920928955078125e-07,
+    "max_tangent_unit_dev": 5.960464477539063e-08
+  },
+  "material_and_texture_metrics": {
+    "materials": [
+      {
+        "name": "Mat_CoLoa_Bronze_DivineVFX_v14",
+        "normal_scale": 1.32,
+        "emissive_factor": [1.0, 0.96, 0.54],
+        "normal_format": "PNG (Lossless)",
+        "normal_max_dev": 0.000323
+      },
+      {
+        "name": "Mat_HoangGiang_NgocLu_WaterDrum_v14",
+        "normal_scale": 1.32,
+        "emissive_factor": [0.98, 0.98, 0.91],
+        "normal_format": "PNG (Lossless)",
+        "normal_max_dev": 0.000323
+      }
+    ],
+    "embedded_textures": 8,
+    "max_texture_resolution": "512x512",
+    "texture_sizes_bytes": {
+      "bolt_albedo": 26085,
+      "bolt_normal": 26034,
+      "bolt_orm": 16878,
+      "bolt_emissive": 8207,
+      "water_albedo": 20197,
+      "water_normal": 40366,
+      "water_orm": 10252,
+      "water_emissive": 16720
+    }
+  },
+  "visual_qa_verified": true
+}

@@ -1,0 +1,115 @@
+{
+  "job_id": "REFINE_PG01_v56",
+  "task_id": "PG01",
+  "wave": "v56",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG06",
+  "worker_id": "pg06_a9d3",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-21T10:52:25Z",
+  "style_contract": {
+    "asset_style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "standard": "Stylized PBR Painterly Realism v2.0"
+  },
+  "baseline": {
+    "previous_job_id": "REFINE_PG01_v55",
+    "previous_file": "aulac_lore_balance_v55.json",
+    "previous_drive_id": "1qP5UG0b25I2VaXLbjHTzLFXwxlnwJ0sn",
+    "previous_bytes": 406435,
+    "previous_keys": 344,
+    "previous_sha256": "eb1a08b42f0fc10f02f71d07744de0441fd4cf48571c56de1fc004e1ed2820a1"
+  },
+  "deliverables": {
+    "asset_json": {
+      "filename": "aulac_lore_balance_v56.json",
+      "drive_id": "1Xj872VfgEsjH_ouuoZprsoz4R44fArxh",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "view_url": "https://drive.google.com/file/d/1Xj872VfgEsjH_ouuoZprsoz4R44fArxh/view?usp=drivesdk",
+      "bytes": 415149,
+      "delta_bytes_vs_v55": 8714,
+      "top_level_keys": 351,
+      "preserved_v1_to_v55_keys": 344,
+      "new_v56_keys": 7,
+      "max_nesting_depth": 8,
+      "sha256": "99de31318b456da136ea540dccd6c3ab8f042c7a47c5f9341848f6534285f2d1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG01_aulac_lore_balance_v56_qa.jpg",
+      "drive_id": "1FIXwDZeJ_OUFicrZ1PveZMebIK--9kbT",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/1FIXwDZeJ_OUFicrZ1PveZMebIK--9kbT/view?usp=drivesdk",
+      "bytes": 642969,
+      "resolution": "1600x1200",
+      "encoding": "JPEG Q95 4:4:4 Baseline SOF0 EXIF Orientation=1",
+      "sharpness_laplacian": 3394.17,
+      "sha256": "66d9d3bd62d606b0298d7f65b03b3a604e4f68c7790649658a31301b98ca9a29",
+      "visual_qa": "PASS (0 overlap, 0 clipping)"
+    }
+  },
+  "ubo_sync": {
+    "source_job": "REFINE_PG28_v56",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_drive_id": "1qSs95EoY2Oz3xXNjMuHL0WR2idcLWW_5",
+    "struct_name": "AuLacLightingV56UBO",
+    "std140_bytes": 3424,
+    "vec4_slots": 214,
+    "uniform_count": 216,
+    "new_slots": {
+      "S210": {
+        "offset_bytes": 3360,
+        "uniform": "uCoLoaEarthenRampartDawnDew",
+        "lfo_hz": 0.28,
+        "aces_luma": 0.879,
+        "rts_rim": 7.20
+      },
+      "S211": {
+        "offset_bytes": 3376,
+        "uniform": "uHoangGiangBambooPierMistReflection",
+        "lfo_hz": 0.42,
+        "aces_luma": 0.883,
+        "rts_rim": 7.98
+      },
+      "S212": {
+        "offset_bytes": 3392,
+        "uniform": "uDongSonBronzeArrowSunFlare",
+        "lfo_hz": 0.52,
+        "aces_luma": 0.886,
+        "rts_rim": 8.42
+      },
+      "S213": {
+        "offset_bytes": 3408,
+        "uniform": "uCoLoaCitadelBeaconNightEmber",
+        "lfo_hz": 0.60,
+        "aces_luma": 0.890,
+        "rts_rim": 8.86
+      }
+    },
+    "safety_envelope": {
+      "max_lfo_hz": 0.60,
+      "lfo_cap_hz": 1.28,
+      "lfo_margin_pct": 53.12,
+      "max_aces_peak_luma": 0.890,
+      "aces_cap": 0.930,
+      "rts_rim_min": 7.20,
+      "rts_rim_max": 8.86,
+      "rts_rim_floor": 5.10
+    }
+  },
+  "audit_verification": {
+    "official_pack": "qa_buildings_env_audit_pack_v64.py",
+    "official_pack_version": "64.0.0",
+    "official_pack_drive_id": "1zkOwrWmmajsGL8LIQjzN2JvascNBhVSf",
+    "official_pack_sha256": "abc847b7cf315944ae0bb7ef6ce8d8c8e8a17a29baee0d0e6923674dc32b50fb",
+    "json_gates": "57/57 PASS",
+    "jpg_gates": "57/57 PASS",
+    "pg01_self_gates": "20/20 PASS",
+    "total_score": "134/134 PASS",
+    "new_v64_gates_verified": [
+      "J57_JSON_NO_EXCESSIVE_ARRAY_LENGTH_AND_VALID_NESTING_DEPTH_GUARD",
+      "I57_JPEG_NO_APP13_BLOAT_AND_VALID_SOF0_DQT_SELECTORS_GUARD"
+    ]
+  },
+  "lock_file_id": "10EjNTG8bgrNA5zuNndxVuz6hQb8I1iZy",
+  "wave_v56_progress": "20/30 COMPLETE (Priority Pool 13/13 COMPLETE)"
+}

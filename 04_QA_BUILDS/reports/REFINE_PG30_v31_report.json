@@ -1,0 +1,102 @@
+{
+  "schema_version": "31.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG30_v31",
+  "asset_id": "PG30",
+  "asset_name": "Official PG30 Triad Hard-Gate Audit Pack v31.0.0 (104/104 Triad & 100/100 Self-Tests Milestone)",
+  "category": "qa_audit_pack",
+  "wave": "v31",
+  "version": "31.0.0",
+  "worker_id": "pg30_ecc5",
+  "schedule": "Chay tu dong AULAC PG30",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "created_at_utc": "2026-12-19T12:21:15Z",
+  "supersedes": {
+    "task_id": "REFINE_PG30_v30",
+    "script_filename": "qa_buildings_env_audit_pack_v30.py",
+    "script_drive_id": "1CdEW8kcDVodTYYLrG7xKVWiGkgVCmHMm",
+    "report_drive_id": "16GFr0aMn9DqrUo5r6N58q3k4TlSkHD_Y",
+    "triad_gates": 100,
+    "self_tests": 96
+  },
+  "style_contract": {
+    "contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "art_direction": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords)"
+  },
+  "deliverables": {
+    "audit_script": {
+      "filename": "qa_buildings_env_audit_pack_v31.py",
+      "drive_folder": "04_QA_BUILDS/reports",
+      "drive_file_id": "1vjNcPRb9p2v-foN-kBQ_ppjIdnlKD9J4",
+      "view_url": "https://drive.google.com/file/d/1vjNcPRb9p2v-foN-kBQ_ppjIdnlKD9J4/view?usp=drivesdk",
+      "size_bytes": 179698,
+      "size_kb": 175.49,
+      "lines": 3781,
+      "sha256": "76bf0d5bf72c9fdfa057eb4bc2dd8f2c98825ebeb041d3fef11bf2143603f913"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v31_qa.jpg",
+      "drive_folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1XFFKX2UvtAWnhF03uSxMPy2KHevp6kq9",
+      "view_url": "https://drive.google.com/file/d/1XFFKX2UvtAWnhF03uSxMPy2KHevp6kq9/view?usp=drivesdk",
+      "size_bytes": 889895,
+      "size_kb": 869.04,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "26671ab770ae16ef953d04987640591bec504adc2bfe5ad8893beaef7c0ef1b2"
+    },
+    "lock": {
+      "filename": "REFINE_PG30_v31.lock.json",
+      "drive_file_id": "1499ZT0KRv2iL5XmjMpHcangKz-vFii06",
+      "view_url": "https://drive.google.com/file/d/1499ZT0KRv2iL5XmjMpHcangKz-vFii06/view?usp=drivesdk"
+    }
+  },
+  "upgrades_v30_to_v31": [
+    "Reached 104/104 Triad Hard Gates (+4 vs v30: 56 GLB + 24 JSON + 24 JPG) and 100/100 Deterministic Self-Tests Milestone (T01..T100).",
+    "Added G55_GLB_MATERIAL_ALPHA_MODE_AND_CUTOFF_GUARD (valid OPAQUE/MASK/BLEND alphaMode, finite alphaCutoff in [0..1], valid emissiveFactor) + T97_GLB_G55_INVALID_ALPHA_MODE.",
+    "Added G56_GLB_MESH_PRIMITIVE_ATTRIBUTES_AND_MATERIAL_BOUNDS_GUARD (non-empty POSITION, valid accessor/material indices) + T98_GLB_G56_OOB_PRIMITIVE_MATERIAL_INDEX.",
+    "Added J24_JSON_NO_BOM_LF_CLEAN_AND_SEMVER_GUARD (zero UTF-8 BOM, clean LF 0 CR, valid SemVer schema_version/version) + T99_JSON_J24_UTF8_BOM_REJECTED.",
+    "Added I24_JPEG_SOF_8BIT_UNIQUE_COMP_IDS_GUARD (SOF 8-bit 3-component unique IDs & valid sampling factors) + T100_JPG_I24_CORRUPT_SOF_COMPONENTS.",
+    "Extended multi-version resolver range to v145 -> v1 with .tmp/.bak/.lock/.wip/.part guard."
+  ],
+  "live_triad_benchmark": {
+    "live_glb": {
+      "filename": "bld_palace_l1_l3_v31.glb",
+      "drive_file_id": "153xOIDnAa-kuwJ317GehCHdLvncxHaAS",
+      "size_bytes": 383432,
+      "sha256": "8cb44cfa90de3f9953c332cb13e4479cdcd021b8a6d2360e8060eb8810185d93",
+      "gates_passed": 56,
+      "gates_total": 56,
+      "all_pass": true
+    },
+    "live_json": {
+      "filename": "buildings_catalog_v30.json",
+      "drive_file_id": "1XIQbvmiXsIKUVpIoicarJhM4SnBqFena",
+      "size_bytes": 607563,
+      "sha256": "a68735b66b8c108b1effb8f60a6f7142c283aa66a80d34465674de0d1739d419",
+      "gates_passed": 24,
+      "gates_total": 24,
+      "all_pass": true
+    },
+    "self_jpg": {
+      "filename": "PG30_audit_v31_qa.jpg",
+      "drive_file_id": "1XFFKX2UvtAWnhF03uSxMPy2KHevp6kq9",
+      "size_bytes": 889895,
+      "laplacian_sharpness": 9741.19,
+      "edge_density": 0.2712,
+      "bytes_per_pixel": 3.7079,
+      "chroma_444": true,
+      "gates_passed": 24,
+      "gates_total": 24,
+      "all_pass": true
+    },
+    "triad_total_passed": 104,
+    "triad_total_gates": 104,
+    "self_tests_passed": 100,
+    "self_tests_total": 100,
+    "all_pass": true
+  },
+  "completed_at_utc": "2026-12-19T12:21:15Z"
+}

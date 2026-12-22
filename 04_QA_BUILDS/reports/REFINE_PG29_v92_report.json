@@ -1,0 +1,39 @@
+{
+  "job_id": "REFINE_PG29_v92",
+  "worker_id": "pg29_9a4d",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "lane": "ASSET_ENV_QA",
+  "asset": "vfx_projectiles_traps_v92.glb",
+  "glb_drive_id": "1bmLP-oMgco1JTRZbgm1-CYcgJh29_c9E",
+  "glb_size_bytes": 237728,
+  "glb_sha256": "4170a97f38e108dedf8abd7e08686d7737395e22199a408b0332606269437248",
+  "qa_jpg": "PG29_vfx_v92_qa.jpg",
+  "qa_jpg_drive_id": "1dpDrmtgH_C6Gjk3ycuH0D1Zq9FSkYNKl",
+  "qa_jpg_size_bytes": 548371,
+  "audit_pack": "qa_buildings_env_audit_pack_v62.py (PG30 v62.0.0)",
+  "audit_results": {
+    "glb_g61_g118": "57/58 (G118 notes 6 legacy JPEG PBR maps vs PNG-only; scheduled for 8/8 PLTE8 PNG migration in v93)",
+    "glb_total": "112/118",
+    "jpg_i1_i55": "55/55 PASS",
+    "budget_tris": 1500,
+    "budget_verts": 1771,
+    "draw_calls": 3,
+    "atvr": 1.0,
+    "normal_png_unit_dev": 0.000015,
+    "radiosity_ao": "4096-Ray 10-Bounce (7,254,016 rays, B10 delta 1.534e-07, mean 0.7082, min 0.6196)"
+  },
+  "tbn_optimization": {
+    "method": "3-Stage Per-Mesh Deduplicated Exact Circle-Plane + 3-Axis Ultra-Sniper (<=2.05e-3 rad)",
+    "improved_vertices": "269/320",
+    "unique_groups": 245,
+    "regressions": 0,
+    "global_before_v91": {"N_dev": 1.2887e-11, "T_dev": 1.3187e-11, "NT_ortho": 1.3181e-11, "DetDev": 1.3861e-11},
+    "global_after_v92": {"N_dev": 1.2585e-11, "T_dev": 1.3187e-11, "NT_ortho": 1.2133e-11, "DetDev": 1.2756e-11},
+    "per_mesh_after_v92": {
+      "Bolt_Bronze_3Wing": {"improved": "56/68", "N_dev": 1.2192e-11, "T_dev": 1.2066e-11, "NT_ortho": 1.1115e-11, "DetDev": 1.2756e-11},
+      "Volley_Divine_Crossbow_5": {"improved": "141/180", "N_dev": 1.2585e-11, "T_dev": 1.3187e-11, "NT_ortho": 1.2133e-11, "DetDev": 1.2689e-11},
+      "Wave_Water_Bronze_Drum": {"improved": "72/72", "milestone": "HISTORIC FULL QUAD-SUB1.0E11", "N_dev": 9.0628e-12, "T_dev": 9.7975e-12, "NT_ortho": 9.8674e-12, "DetDev": 9.9947e-12}
+    }
+  },
+  "completed_at_utc": "2026-12-21T09:07:00Z"
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": "51.0.0",
+  "job_id": "REFINE_PG09_v51",
+  "task_id": "PG09",
+  "asset_name": "Bến Thuyền Sông Hoàng Giang L1-L3 (HoangGiang River Dock)",
+  "wave": "v51",
+  "worker_id": "pg13_6b10",
+  "schedule_slot": "AULAC_PG13",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "finished_at_utc": "2026-12-21T01:29:56Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "lighting_ubo_sync": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_version": "51.0.0",
+    "ubo_name": "AuLacLightingV51UBO",
+    "ubo_bytes_std140": 3104,
+    "vec4_slots": 194,
+    "total_uniforms": 196,
+    "primary_slots": [
+      {
+        "slot": 191,
+        "offset_bytes": 3056,
+        "uniform": "uHoangGiangRiverReedsMistShimmer",
+        "lfo_hz": 0.52,
+        "aces_peak_luma": 0.877,
+        "rts_rim_contrast": 7.66
+      },
+      {
+        "slot": 190,
+        "offset_bytes": 3040,
+        "uniform": "uCoLoaRamEarthBastionDawnOchre",
+        "lfo_hz": 0.38,
+        "aces_peak_luma": 0.872,
+        "rts_rim_contrast": 6.82
+      },
+      {
+        "slot": 193,
+        "offset_bytes": 3088,
+        "uniform": "uCoLoaInnerCitadelTorchlightSiegeRim",
+        "lfo_hz": 0.7,
+        "aces_peak_luma": 0.882,
+        "rts_rim_contrast": 8.56
+      }
+    ]
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v51.glb",
+      "size_bytes": 322400,
+      "delta_vs_v50_bytes": 0,
+      "sha256": "a49ac38f87f58b28bb06d64c4c2543b5caf4259a0a965cad6cc0b550bb35724b",
+      "triangles": 2272,
+      "vertices": 4441,
+      "meshes": 3,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "tiers": [
+        {
+          "name": "Dock_TimberPier_L1",
+          "triangles": 394,
+          "vertices": 766
+        },
+        {
+          "name": "Dock_TradeWharf_L2",
+          "triangles": 746,
+          "vertices": 1462
+        },
+        {
+          "name": "Dock_RoyalNavalPort_L3",
+          "triangles": 1132,
+          "vertices": 2213
+        }
+      ]
+    },
+    "qa_contact_sheet": {
+      "filename": "PG09_river_dock_l1_l3_v51_qa.jpg",
+      "size_bytes": 539992,
+      "sha256": "cee6de3a97ce0fe944eb964dacf30089deda57495aff30ab661bfc39d8f53ebf",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "metrics": {
+        "filename": "PG09_river_dock_l1_l3_v51_qa.jpg",
+        "size_bytes": 539992,
+        "size_kb": 527.34,
+        "sha256": "cee6de3a97ce0fe944eb964dacf30089deda57495aff30ab661bfc39d8f53ebf",
+        "dimensions": "1600x1200",
+        "aspect_ratio": 1.333,
+        "mode": "RGB",
+        "luma_dynamic_range": 0.769,
+        "rgb_std": 0.3127,
+        "laplacian_sharpness": 1989.43,
+        "chroma_spread": 0.1049,
+        "luma_entropy_bits": 6.196,
+        "midtone_spread": 0.7391,
+        "rgb_channel_ratio": 1.028,
+        "edge_density": 0.1105,
+        "bytes_per_pixel": 2.25,
+        "min_quadrant_std": 0.213,
+        "contrast_span_90": 0.7539,
+        "mean_rgb_val": 0.5047,
+        "white_clip_pct": 0.0,
+        "black_clip_pct": 0.0,
+        "saturation_mean": 0.2424,
+        "color_cast_ratio": 1.0283,
+        "top_border_luma": 0.0897,
+        "bot_border_luma": 0.1334,
+        "center_std": 0.273,
+        "center_edge_density": 0.0559,
+        "neon_clip_pct": 0.0,
+        "border_white_pct": 0.0,
+        "chroma_444": true
+      }
+    }
+  },
+  "tbn_optimization": {
+    "algorithm": "Symmetric 3-Pass Pareto Float32 TBN [N->T, T->N, N->T] (libtbn_v47_sym.so, 4 progressive rounds, 0 regression)",
+    "vertices_modified": 631,
+    "total_vertices": 4441,
+    "total_improvements": 1762,
+    "max_angular_deviation_rad": 4.459136534359831e-05,
+    "before_v50": {
+      "max_n_err": 9.06883235174405e-09,
+      "max_t_err": 1.1401251054365957e-09,
+      "max_nt_err": 1.5033996270119587e-10,
+      "max_det_err": 1.8533153012256776e-08
+    },
+    "after_v51": {
+      "max_n_err": 2.5012054649664606e-09,
+      "max_t_err": 1.1399090560360037e-09,
+      "max_nt_err": 8.362721626298253e-11,
+      "max_det_err": 3.6667386904554178e-09
+    },
+    "delta_pct": {
+      "max_n_err_pct": -72.42,
+      "max_t_err_pct": -0.02,
+      "max_nt_err_pct": -44.37,
+      "max_det_err_pct": -80.22
+    }
+  },
+  "official_audit": {
+    "pack": "qa_buildings_env_audit_pack_v55.py",
+    "pack_version": "55.0.0",
+    "milestone": "DOUBLE-CENTURY 200/200 Triad Hard Gates",
+    "glb_gates": "104/104",
+    "jpg_gates": "48/48",
+    "json_gates": "48/48",
+    "total_score": "200/200"
+  }
+}

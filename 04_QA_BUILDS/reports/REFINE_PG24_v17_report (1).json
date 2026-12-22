@@ -1,0 +1,97 @@
+{
+  "task_id": "REFINE_PG24_v17",
+  "asset_id": "PG24",
+  "asset_name": "Thuyền Nan & Bè Tre Dân Sự (Civil River Craft)",
+  "category": "environment",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg13_c91e",
+  "account": "phiet.gemini@gmail.com",
+  "schedule": "AULAC_PG13",
+  "status": "PASS",
+  "score": 100,
+  "completed_at_utc": "2026-12-18T11:37:00Z",
+  "baseline": {
+    "version": "REFINE_PG24_v16",
+    "glb_file_id": "1BDPLWgdMlSBB3T8ShTS9gfTbSjgSoSoc",
+    "report_file_id": "1SyETN5Dqd2sUxIwCJE6wfRFNtRUQanaI",
+    "total_tris": 1655,
+    "total_verts": 4965,
+    "normal_map_max_dev": 0.012115
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_wooden_boats_civil_v17.glb",
+      "drive_file_id": "18W4-hOdGlHO8l_iQ8r2oUVxA_463cXAA",
+      "drive_url": "https://drive.google.com/file/d/18W4-hOdGlHO8l_iQ8r2oUVxA_463cXAA/view?usp=drivesdk",
+      "size_bytes": 903816,
+      "size_kb": 882.63,
+      "sha256": "f48b894dc9094a98776ff27139d751a9f7e542f02254025d4ec51f89cfff5f63"
+    },
+    "contact_sheet": {
+      "filename": "PG24_boats_v17_qa.jpg",
+      "drive_file_id": "1XGX3m2jXG0TuIMDknnhw9WbmxQ0vvvQ6",
+      "drive_url": "https://drive.google.com/file/d/1XGX3m2jXG0TuIMDknnhw9WbmxQ0vvvQ6/view?usp=drivesdk",
+      "resolution": [1600, 1080],
+      "format": "JPEG Q95 (4:4:4)",
+      "size_bytes": 411053,
+      "sha256": "4eef17c316c8ce9a8343cb86d4346c07921881f2087e9b3a13e9974bb68ac0ab"
+    }
+  },
+  "v17_upgrades": [
+    "Slashed Tangent-Space Normal Map unit-length deviation by 87.7% via 11x11x11 unit-sphere re-quantization (0.012115 in v16 -> 0.001491 in v17, < 0.002 Triad Hard Gate, 0.0% negative Z) while keeping 4/4 Pure Lossless 512x512 PNG PBR textures.",
+    "Replaced 100% unwelded v16 vertices (4,965 verts) with strict 35.5 deg crease-angle smooth welding (3,443 verts, -30.6% vertex count, smooth_vertex_ratio=49.64%, p95_welded_dihedral_deg=7.52 deg, welded_over_38_pct=0.0%).",
+    "Added full PBR vertex attributes missing in v16: orthonormal VEC4 TANGENT (ortho_err=6e-08) and waterline/bottom-contact COLOR_0 Vertex AO.",
+    "Added +90 precision nautical & ironwood detail triangles (1,655 -> 1,745 / 3,500 tris): oarlock cleats & bow mooring post on Fishing_Boat_Nan (423 tris), bow mooring bollards & stern cargo chock on Supply_Raft_Bamboo (758 tris), and bow/stern mooring bitts & flush canopy ridge cap on Cargo_Boat_Canopy (564 tris)."
+  ],
+  "geometry_and_pbr_metrics": {
+    "total_tris": 1745,
+    "budget_tris": [400, 3500],
+    "per_node_tris": {"Fishing_Boat_Nan": 423, "Supply_Raft_Bamboo": 758, "Cargo_Boat_Canopy": 564},
+    "total_verts": 3443,
+    "per_node_verts": {"Fishing_Boat_Nan": 833, "Supply_Raft_Bamboo": 1492, "Cargo_Boat_Canopy": 1118},
+    "index_type": "UINT16",
+    "draw_calls": 3,
+    "materials": 1,
+    "material_name": "Mat_Aulac_CivilBoats_StylizedPBR_v17",
+    "bbox_min": [-1.32, 0.0, -3.9987],
+    "bbox_max": [1.32, 2.42, 3.796],
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "bad_normals": 0,
+    "bad_tangents": 0,
+    "smooth_vertex_ratio": 0.4964,
+    "p95_welded_dihedral_deg": 7.52,
+    "welded_over_38_pct": 0.0,
+    "welded_over_55_pct": 0.0,
+    "tangent_ortho_err_max": 6e-08,
+    "normal_map_max_dev": 0.001491,
+    "normal_map_neg_z_pct": 0.0,
+    "embedded_textures": [
+      {"name": "PG24_v17_Albedo_PNG", "size": [512, 512], "format": "PNG", "bytes": 276059},
+      {"name": "PG24_v17_Normal_Lossless", "size": [512, 512], "format": "PNG", "bytes": 328452},
+      {"name": "PG24_v17_ORM_PNG", "size": [512, 512], "format": "PNG", "bytes": 30710},
+      {"name": "PG24_v17_Emissive_PNG", "size": [512, 512], "format": "PNG", "bytes": 32962}
+    ]
+  },
+  "qa_hard_gates": {
+    "passed": 14,
+    "total": 14,
+    "checks": [
+      {"gate": "gltf2_binary_valid", "status": "PASS"},
+      {"gate": "required_nodes_3_vessels", "status": "PASS"},
+      {"gate": "tri_budget_400_3500", "status": "PASS", "value": 1745},
+      {"gate": "draw_calls_le_4", "status": "PASS", "value": 3},
+      {"gate": "glb_size_le_1536kb", "status": "PASS", "value_kb": 882.63},
+      {"gate": "pivot_min_y_zero", "status": "PASS", "value": 0.0},
+      {"gate": "zero_nan_inf", "status": "PASS", "value": 0},
+      {"gate": "uint16_indices", "status": "PASS", "value": 3443},
+      {"gate": "welded_over_38_pct_zero", "status": "PASS", "value": 0.0},
+      {"gate": "tangent_orthonormal", "status": "PASS", "value": 6e-08},
+      {"gate": "vertex_ao_color_0", "status": "PASS"},
+      {"gate": "lossless_png_normal_max_dev_lt_0_002", "status": "PASS", "value": 0.001491},
+      {"gate": "normal_neg_z_zero", "status": "PASS", "value": 0.0},
+      {"gate": "visual_qa_contact_sheet_1600x1080_flush_no_float", "status": "PASS"}
+    ]
+  }
+}

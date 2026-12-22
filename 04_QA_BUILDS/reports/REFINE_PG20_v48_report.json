@@ -1,0 +1,82 @@
+{
+  "schema_version": "48.0.0",
+  "version": "48.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "task_id": "REFINE_PG20_v48",
+  "asset_id": "PG20",
+  "asset_name": "Xưởng Khí Giới & Máy Công Thành Cổ Loa L1–L3 (Armory & Siege Workshop L1–L3)",
+  "wave": "Wave v48 Priority Pool",
+  "worker_id": "pg08_4f1a",
+  "schedule": "AULAC_PG08",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-20T19:03:37Z",
+  "create_only_enforced": true,
+  "baseline_v47": {
+    "filename": "bld_armory_siege_workshop_v47.glb",
+    "drive_id": "1PYgmOViQ3at_Vxo7_z3sMaQ9JvkqfH5C",
+    "size_bytes": 616360,
+    "sha256": "91788c3b6f520234a52c6b8461e34adb7e127e35640daed74b65339d54ad6b85"
+  },
+  "glb_metrics": {
+    "filename": "bld_armory_siege_workshop_v48.glb",
+    "drive_id": "1xEmJo4nbN1AhcmOTrsf9KyPqgMSXMitC",
+    "view_url": "https://drive.google.com/file/d/1xEmJo4nbN1AhcmOTrsf9KyPqgMSXMitC/view?usp=drivesdk",
+    "size_bytes": 616360,
+    "delta_vs_v47_bytes": 0,
+    "sha256": "723865774d4118659e635bc8713a36f6e5ede326a993e33f80ac35029108909a",
+    "total_tris": 3500,
+    "total_verts": 7022,
+    "tiers_count": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "textures_bytes": 226426,
+    "tbn_optimization": {
+      "method": "Symmetric 3-Pass (N->T, T->N, N->T Polish) Analytical Spherical-Shell + Tangent-Plane Closure N.T=0 (49 angles) + All-Axis +/-1 ULP Strict Global-Safe Pareto-Monotonic Float32",
+      "bottlenecks_scanned": 668,
+      "vertices_improved": 1004,
+      "max_angular_dev_rad": 4.382665329373621e-05,
+      "before": {
+        "max_n_err": 3.0212453649980375e-08,
+        "max_t_err": 2.9637025389384064e-08,
+        "max_nt_dot": 7.658550071898418e-09,
+        "max_det_dev": 5.811013348289151e-08
+      },
+      "after": {
+        "max_n_err": 2.9980158133824375e-08,
+        "max_t_err": 2.9510090704398806e-08,
+        "max_nt_dot": 1.2340886720958923e-09,
+        "max_det_dev": 5.1875617357310944e-08
+      }
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV47UBO",
+    "presets_file_id": "1UZCD6YlyUwYK0PJkEtyAAJa_x7e8Nfba",
+    "std140_bytes": 2848,
+    "vec4_slots": 178,
+    "uniforms_count": 180,
+    "primary_slots": [
+      "S174: uCoLoaRammedEarthWallOchreBounce (0.46 Hz, ACES 0.868, Rim 6.58x)",
+      "S176: uLacVietCrossbowBronzeBoltGlint (0.70 Hz, ACES 0.876, Rim 7.84x)",
+      "S177: uCoLoaInnerPalaceHearthAmberRim (0.76 Hz, ACES 0.878, Rim 8.32x)"
+    ]
+  },
+  "qa_jpg_metrics": {
+    "filename": "PG20_armory_siege_workshop_v48_qa.jpg",
+    "drive_id": "1VlbADGK0gjg8eTVXMUt___MaU-LGXL89",
+    "view_url": "https://drive.google.com/file/d/1VlbADGK0gjg8eTVXMUt___MaU-LGXL89/view?usp=drivesdk",
+    "size_bytes": 460339,
+    "sha256": "0d156302ceb2f61f1685919ca32d20d1f8502c611685cd4d07da8f80383d7805",
+    "dimensions": "1600x1200",
+    "format": "JPEG Q95 4:4:4 EXIF=1"
+  },
+  "official_pg30_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v48.py",
+    "audit_pack_drive_id": "126fFagF3JBSQoJ1sgQpHRCHihxBwbz4Q",
+    "glb_gates": "90/90 PASS",
+    "json_gates": "41/41 PASS",
+    "jpg_gates": "41/41 PASS",
+    "triad_total": "172/172 PASS"
+  }
+}

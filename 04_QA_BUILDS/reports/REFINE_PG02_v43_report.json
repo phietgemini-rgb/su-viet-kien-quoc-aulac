@@ -1,0 +1,99 @@
+{
+  "version": "43.0.0",
+  "job_id": "REFINE_PG02_v43",
+  "task_id": "PG02",
+  "wave": "v43",
+  "milestone": "Wave v43 29/30 COMPLETE (Priority Pool 13/13, 3D Buildings/Env 100%, PG01-PG03 DONE; only PG04 remaining)",
+  "schedule": "AULAC_PG08",
+  "worker_id": "pg08_e64b",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-20T10:53:35Z",
+  "create_only_enforced": true,
+  "lock_file": {
+    "title": "REFINE_PG02_v43.lock.json",
+    "drive_file_id": "1dfXH0EeaCwHumDRcIv6TGXqgrb0lp2Eh",
+    "view_url": "https://drive.google.com/file/d/1dfXH0EeaCwHumDRcIv6TGXqgrb0lp2Eh/view?usp=drivesdk"
+  },
+  "baseline_v42": {
+    "title": "buildings_catalog_v42.json",
+    "drive_file_id": "1HiJXsjkQO1znflywSv6svrsVJI2lImHs",
+    "size_bytes": 720657,
+    "sha256": "769bbb99f19ed6f7884e6ba1c57f9e62ffe6c06875789b8d05abb47ec25d75e6",
+    "top_level_keys": 272,
+    "max_depth": 7
+  },
+  "deliverables": {
+    "catalog_json": {
+      "title": "buildings_catalog_v43.json",
+      "folder": "01_DATA_REFS/specs",
+      "drive_file_id": "1RbB8Zw5Con4gSAPnm7g4CtNF5gGCe6Vq",
+      "view_url": "https://drive.google.com/file/d/1RbB8Zw5Con4gSAPnm7g4CtNF5gGCe6Vq/view?usp=drivesdk",
+      "size_bytes": 729652,
+      "size_delta_bytes": 8995,
+      "sha256": "a1f9a7b207fa8f4c07294f12857c8dbb8ceed21ae79d390833d6ba92478c9431",
+      "schema_version": "43.0.0",
+      "top_level_keys": 279,
+      "preserved_v1_v42_keys": 272,
+      "v43_keys_added": 7,
+      "max_depth": 7,
+      "buildings_count": 10,
+      "tiers_count": 30,
+      "monotonic_ehp_and_cost": true
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG02_buildings_catalog_v43_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "12PzPQTTuQ37zNGGJ4qJcS4oVLptzHcyc",
+      "view_url": "https://drive.google.com/file/d/12PzPQTTuQ37zNGGJ4qJcS4oVLptzHcyc/view?usp=drivesdk",
+      "size_bytes": 423414,
+      "sha256": "7f2a341073fa7f4c40355bed880d0a3b39fd01ee73df82f0fd84ea9968f5d702",
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "visual_qa_verified": true
+    }
+  },
+  "wave_v43_sync": {
+    "official_audit_pack": {
+      "title": "qa_buildings_env_audit_pack_v43.py",
+      "drive_file_id": "1VaDCHTCj7JBsfIrBPDX_eQLsMBvU54qU",
+      "view_url": "https://drive.google.com/file/d/1VaDCHTCj7JBsfIrBPDX_eQLsMBvU54qU/view?usp=drivesdk",
+      "triad_hard_gates": 152,
+      "self_tests": 148,
+      "new_v43_gates": [
+        "G79",
+        "G80",
+        "J36",
+        "I36"
+      ]
+    },
+    "lighting_presets_v43": {
+      "title": "env_sky_lighting_presets.json",
+      "drive_file_id": "1xXZ8QJaPo0S9VRg4AhgA8_YvGaSMTgkH",
+      "view_url": "https://drive.google.com/file/d/1xXZ8QJaPo0S9VRg4AhgA8_YvGaSMTgkH/view?usp=drivesdk",
+      "ubo_name": "AuLacLightingV43UBO",
+      "ubo_bytes_std140": 2592,
+      "ubo_vec4_count": 162,
+      "uniforms_count": 164,
+      "slots_added": [
+        "158: uCoLoaIronwoodBeamDawnSheen (0.54 Hz)",
+        "159: uHoangGiangMoatLotusMistGlow (0.68 Hz)",
+        "160: uNgocLuBronzeDrumGoldPatina (0.78 Hz)",
+        "161: uCoLoaInnerCitadelLanternRim (0.84 Hz)"
+      ],
+      "safety_bounds": {
+        "lfo_hz": "0.84 <= 1.28",
+        "aces_peak": "0.884 <= 0.93",
+        "rts_rim_ratio": "6.34x - 8.04x >= 5.10x"
+      }
+    }
+  },
+  "audit_results": {
+    "official_json_gates": "36/36 PASS",
+    "official_jpg_gates": "36/36 PASS",
+    "pg02_self_gates": "24/24 PASS",
+    "combined_applicable_gates": "96/96 PASS"
+  }
+}

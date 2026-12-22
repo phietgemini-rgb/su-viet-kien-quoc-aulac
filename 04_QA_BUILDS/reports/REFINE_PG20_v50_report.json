@@ -1,0 +1,97 @@
+{
+  "schema_version": "2.1.0",
+  "version": "50.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "task_id": "REFINE_PG20_v50",
+  "milestone": "WAVE_V50_PRIORITY_POOL_PG20_MILESTONE",
+  "asset_id": "PG20",
+  "asset_name": "Xưởng Khí Giới & Máy Công Thành Cổ Loa L1–L3 (Armory & Siege Workshop L1–L3)",
+  "wave": "Wave v50 Priority Pool",
+  "worker_id": "pg20_a4d9",
+  "schedule": "AULAC_PG20",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "locked_at_utc": "2026-12-20T22:16:00Z",
+  "lock_file_id": "1WifZOkwQg5OkqEkR8fIEaD_ORdNNZqbb",
+  "completed_at_utc": "2026-12-20T22:21:45Z",
+  "create_only_enforced": true,
+  "baseline_v49": {
+    "filename": "bld_armory_siege_workshop_v49.glb",
+    "drive_id": "16_zvzn9ZbagEtq7HZsAJrmE-mimR51cT",
+    "size_bytes": 616348,
+    "sha256": "a9ceb2065fc768a3a71bfc6e3f2d7b2ce45adf5cddfd25c0b7e5b0ca18c4bd15"
+  },
+  "glb_metrics": {
+    "filename": "bld_armory_siege_workshop_v50.glb",
+    "drive_id": "1jh9nTXmoMGdF29EyXpU6q79S1fVp5B77",
+    "view_url": "https://drive.google.com/file/d/1jh9nTXmoMGdF29EyXpU6q79S1fVp5B77/view?usp=drivesdk",
+    "size_bytes": 616348,
+    "size_kb": 601.9,
+    "delta_vs_v49_bytes": 0,
+    "delta_vs_v49_pct": 0.0,
+    "sha256": "f95fa9ecf02407698e739510e559abab104fdd9aca5ea55c30a3ae1a4541c89b",
+    "total_tris": 3500,
+    "total_verts": 7022,
+    "tiers_count": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "bin_bloat_bytes": 0,
+    "textures_bytes": 226426,
+    "ao_rays_total": 14381056,
+    "ao_mean": 0.5715,
+    "ao_b20_delta": 1.11e-16,
+    "forsyth_atvr": 1.0,
+    "tbn_optimization": {
+      "method": "High-Density Symmetric 3-Pass (N->T, T->N, N->T Polish) Analytical Spherical-Shell + Tangent-Plane Closure N.T=0 + All-Axis +/-1 ULP Determinant-Cancellation Strict Global-Safe Pareto-Monotonic Float32",
+      "vertices_improved": 2103,
+      "max_angular_dev_rad": 5.496e-05,
+      "before": {
+        "max_n_err": 2.998e-08,
+        "max_t_err": 2.9415e-08,
+        "max_o_err": 9.7795e-10,
+        "max_det_err": 3.5752e-08
+      },
+      "after": {
+        "max_n_err": 2.998e-08,
+        "max_t_err": 2.9272e-08,
+        "max_o_err": 9.7517e-10,
+        "max_det_err": 3.5752e-08
+      }
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV49UBO",
+    "presets_filename": "env_sky_lighting_presets.json",
+    "presets_version": "49.0.0",
+    "presets_sha256": "4c385fb8f1e5aee7d7c5fd02631aa137a6d80b391b399e41e7dfcd44681ff0cb",
+    "std140_bytes": 2976,
+    "vec4_slots": 186,
+    "uniforms_count": 188,
+    "primary_slots": [
+      "S182: uCoLoaLimTimberVerandaDawnOchre (0.42 Hz, ACES 0.870, Rim 6.70x)",
+      "S184: uLacVietBronzeDrumStarHaloSheen (0.66 Hz, ACES 0.878, Rim 7.96x)",
+      "S185: uCoLoaRoyalBeaconTowerEmberRim (0.74 Hz, ACES 0.880, Rim 8.44x)"
+    ]
+  },
+  "qa_jpg_metrics": {
+    "filename": "PG20_armory_siege_workshop_v50_qa.jpg",
+    "drive_id": "1833vNG4ZzPXKiHW0dUydAlZja4kLCr8h",
+    "view_url": "https://drive.google.com/file/d/1833vNG4ZzPXKiHW0dUydAlZja4kLCr8h/view?usp=drivesdk",
+    "size_bytes": 394698,
+    "size_kb": 385.45,
+    "sha256": "793d81c05be608fef371233bc34ae43ebfc316897e618e74242bf47061cfd4d2",
+    "dimensions": "1600x1200",
+    "format": "JPEG Q95 4:4:4 EXIF=1",
+    "laplacian_sharpness": 1342.6,
+    "visual_qa": "PASS_ZERO_OVERLAP"
+  },
+  "official_pg30_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v52.py",
+    "audit_pack_version": "52.0.0",
+    "audit_pack_drive_id": "1_ppLYkTqpxZgKQRfTc_gdApgOSj7Gu_L",
+    "glb_gates": "98/98 PASS",
+    "json_gates": "45/45 PASS",
+    "jpg_gates": "45/45 PASS",
+    "triad_total": "188/188 PASS"
+  }
+}

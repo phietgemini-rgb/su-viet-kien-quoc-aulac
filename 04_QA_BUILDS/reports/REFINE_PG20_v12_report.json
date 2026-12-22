@@ -1,0 +1,71 @@
+{
+  "task_id": "REFINE_PG20_v12",
+  "asset_code": "PG20",
+  "asset_name": "Xưởng Vũ Khí & Công Thành Âu Lạc (L1-L3)",
+  "schedule": "AULAC_PG09",
+  "worker_id": "pg09_3c7f",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at": "2026-12-18T02:11:35Z",
+  "source_baseline": {
+    "filename": "bld_armory_siege_workshop_v11.glb",
+    "file_id": "1MzE51ZC6hQP34AxkjGkRm79rP6kQDziN",
+    "file_size_bytes": 954216,
+    "report_id": "124H8IXNJ2tWzcitNQnQlJEt5mCkQzoir"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_armory_siege_workshop_v12.glb",
+      "file_id": "1PkDYv3rmskThWTkF_tgIYyK5Z15hsFwn",
+      "view_url": "https://drive.google.com/file/d/1PkDYv3rmskThWTkF_tgIYyK5Z15hsFwn/view?usp=drivesdk",
+      "file_size_bytes": 949728,
+      "delta_vs_v11_bytes": -4488,
+      "sha256": "f575883530e6c451b2d0c5803ffca85304c587d44ea97fe01757ae322756a59a"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG20_armory_v12_qa.jpg",
+      "file_id": "1-ksq9xdyGeVRoY6ICwbvznIYv3BtTJqG",
+      "view_url": "https://drive.google.com/file/d/1-ksq9xdyGeVRoY6ICwbvznIYv3BtTJqG/view?usp=drivesdk",
+      "resolution": "1600x1060",
+      "file_size_bytes": 658117
+    }
+  },
+  "geometry_metrics": {
+    "gltf_spec": "2.0 Core (0 extensions)",
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "total_triangles": 3497,
+    "total_vertices": 7013,
+    "index_type": "100% UINT16 (5123)",
+    "materials": 1,
+    "draw_calls_per_level": 1,
+    "double_sided": false,
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y": 0.0,
+    "nan_inf_count": 0,
+    "levels": {
+      "Level_1": {"triangles": 774, "vertices": 1551, "welded_over_55_pct": 0.0, "p95_dihedral_deg": 0.79, "tan_ortho_err": 2.05e-08},
+      "Level_2": {"triangles": 1148, "vertices": 2303, "welded_over_55_pct": 0.0, "p95_dihedral_deg": 0.95, "tan_ortho_err": 3.73e-08},
+      "Level_3": {"triangles": 1575, "vertices": 3159, "welded_over_55_pct": 0.0, "p95_dihedral_deg": 0.89, "tan_ortho_err": 5.96e-08}
+    }
+  },
+  "pbr_texture_metrics": {
+    "material_name": "mat_aulac_armory_pbr_v12",
+    "occlusion_strength": 0.95,
+    "emissive_factor": [1.0, 0.86, 0.56],
+    "format": "4x 512x512 Pure Lossless PNG (0 JPEG)",
+    "albedo_bytes": 187956,
+    "normal_bytes": 172124,
+    "orm_bytes": 182717,
+    "emissive_bytes": 45163,
+    "normal_max_dev": 0.002289,
+    "normal_mean_dev": 0.000431,
+    "normal_min_z": 0.8039,
+    "normal_neg_z_pct": 0.0,
+    "emissive_outside_tile_nonzero_pct": 0.0
+  },
+  "v12_upgrades": [
+    "Optimal 8-bit unit-vector lattice re-normalization on 512x512 Normal Map (max_dev 0.002964 -> 0.002289, -22.8%; mean_dev 0.000622 -> 0.000431, -30.7%; 0.0000% neg-Z).",
+    "Per-scanline adaptive PNG filtering (0..4) + zlib level-9 strategy search (DEFAULT/FILTERED/RLE) across all 4x 512x512 Pure Lossless PNG maps, reducing GLB size by -4,488 B (954,216 B -> 949,728 B) with 100% lossless round-trip verification.",
+    "Recomputed orthonormal MikkTSpace TANGENT VEC4 across Level_1..Level_3 (max ortho_err 5.96e-08), verified 0.00% welded dihedral > 55 deg (p95 <= 0.95 deg), and refined occlusionTexture.strength to 0.95."
+  ]
+}

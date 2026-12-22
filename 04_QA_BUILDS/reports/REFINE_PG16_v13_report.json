@@ -1,0 +1,91 @@
+{
+  "task_id": "REFINE_PG16_v13",
+  "base_task_id": "PG16",
+  "asset_name": "Đê Trị Thủy & Cống Hào Nước Cổ Loa",
+  "version": "v13",
+  "schedule_id": "AULAC_PG14",
+  "worker_id": "pg14_7c2e",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_14_14_PASS",
+  "started_at_utc": "2026-12-18T03:32:00Z",
+  "completed_at_utc": "2026-12-18T03:39:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords) & PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb_file": {
+      "filename": "bld_dyke_sluice_v13.glb",
+      "drive_id": "1w5zE3aD0Y5szkyw8bKRK83eYT491ectj",
+      "view_url": "https://drive.google.com/file/d/1w5zE3aD0Y5szkyw8bKRK83eYT491ectj/view?usp=drivesdk",
+      "size_bytes": 440096,
+      "size_kb": 429.78,
+      "sha256": "bcfa2b9b11462fc733723d298dd34f35a61cc7c24cbbceffefe6f560e7e30b46"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG16_dyke_v13_qa.jpg",
+      "drive_id": "1K96nI7H-ZzNekV_az7giywLJlewNB5h4",
+      "view_url": "https://drive.google.com/file/d/1K96nI7H-ZzNekV_az7giywLJlewNB5h4/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "size_bytes": 415425,
+      "size_kb": 405.69,
+      "sha256": "4246f3ec3087f581eb10967ea94194b3c951b4a701a62bc5269f6ec7ec2d476a"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG16_v13.lock.json",
+      "drive_id": "1r5U6Aca8q7vrPuxjBoomIhwbdCoYrDSF",
+      "view_url": "https://drive.google.com/file/d/1r5U6Aca8q7vrPuxjBoomIhwbdCoYrDSF/view?usp=drivesdk"
+    }
+  },
+  "baseline_v12_comparison": {
+    "v12_report_id": "1IBLiedJdjw4dHF4TncEcszPRapF-mAte",
+    "v12_glb_id": "1wXQRdTFhPOfKhJW-MWGRvhNB7NMDo8S4",
+    "v12_size_kb": 886.31,
+    "v13_size_kb": 429.78,
+    "size_reduction_pct": -51.5,
+    "v12_verts": 7822,
+    "v13_verts": 1781,
+    "verts_reduction_pct": -77.2,
+    "v12_verts_per_tri": 2.44,
+    "v13_verts_per_tri": 0.56,
+    "v12_tris": 3208,
+    "v13_tris": 3208,
+    "v12_gates": "14/14 PASS",
+    "v13_gates": "14/14 PASS (0/4784 sharp welded edges, 0.00%)"
+  },
+  "geometry_metrics": {
+    "total_triangles": 3208,
+    "budget_triangles": 3500,
+    "total_vertices": 1781,
+    "verts_per_tri": 0.56,
+    "total_draw_calls": 3,
+    "draw_calls_per_active_level": 1,
+    "level_triangles": {
+      "Dyke_Earthen_Sluice_L1": 692,
+      "Dyke_Stone_Cutwater_L2": 968,
+      "Dyke_Citadel_Pavilion_L3": 1548
+    },
+    "canonical_hierarchy": [
+      "DykeSluice_Root/Level_1/Dyke_Earthen_Sluice_L1",
+      "DykeSluice_Root/Level_2/Dyke_Stone_Cutwater_L2",
+      "DykeSluice_Root/Level_3/Dyke_Citadel_Pavilion_L3"
+    ],
+    "bbox_min": [-5.174, 0.0, -2.925],
+    "bbox_max": [5.174, 7.6, 2.925]
+  },
+  "audit_14_gates": {
+    "passed": 14,
+    "total": 14,
+    "G1_GLB_Valid_Size": "PASS (429.78 KB <= 1536 KB)",
+    "G2_Tris_DrawCalls": "PASS (3208/3500 tris, 3 DC)",
+    "G3_Canonical_Nodes": "PASS (3/3 exact paths)",
+    "G4_Pivot_Grounding": "PASS (min_y=0.0000)",
+    "G5_Index_Integrity": "PASS (UINT16, oob=0/degen=0/NaN=0)",
+    "G6_Unit_Normals": "PASS (max_dev=0.000000)",
+    "G7_MikkTSpace_Tan": "PASS (ortho=8.94e-08)",
+    "G8_4x_512_PNG": "PASS (4/4 512x512 Pure Lossless PNG)",
+    "G9_NormalMap_Unit": "PASS (max_dev=0.00486, mean_B=254.8)",
+    "G10_ORM_Encoding": "PASS (Bronze Metallic=0.87, Stone=0.00)",
+    "G11_Emissive_Iso": "PASS (bleed=0px, lit=29760px)",
+    "G12_UV_Bounds": "PASS (oob=0)",
+    "G13_Crease_Smooth": "PASS (sharp=0.00% (0/4784 welded edges))",
+    "G14_Albedo_Range": "PASS (luma_std=32.2, p95-p05=93.5)"
+  }
+}

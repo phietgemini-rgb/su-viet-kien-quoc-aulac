@@ -1,0 +1,114 @@
+{
+  "schema_version": "16.0.0",
+  "version": "16.0.0",
+  "job_id": "REFINE_PG14_v16",
+  "task_id": "PG14",
+  "wave": "Phase2_v16",
+  "supersedes_version": "15.0.0",
+  "supersedes_asset_id": "1tK_6hk7NqIKLbGVzNbcXU7Nr-rGADth_",
+  "supersedes_report_id": "1HO3EZmThpgMYLOpS1qjDCIltqmhFWByv",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_name": "Thap No Than Co Loa (Crossbow Tower L1-L3 + Turret)",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v16.py",
+    "drive_file_id": "1ViDslgTRW2dNDHeFBN4jxRzKnYCFeexG",
+    "version": "16.0.0",
+    "triad_hard_gates": 44
+  },
+  "worker_id": "pg20_f8b1",
+  "schedule": "AULAC_PG20",
+  "account": "phiet.gemini@gmail.com",
+  "lock_file_id": "16bWDJhEkd3SZoJHVRuaJrfDvOFAENa94",
+  "started_at_utc": "2026-12-18T10:24:00Z",
+  "completed_at_utc": "2026-12-18T10:27:30Z",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v16.glb",
+      "drive_file_id": "1UrwGeZW3n9ImRB6AiddK-43gNOFYff6R",
+      "view_url": "https://drive.google.com/file/d/1UrwGeZW3n9ImRB6AiddK-43gNOFYff6R/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 721824,
+      "size_kb": 704.91,
+      "sha256": "6530d95fa5234493e0fb66fae29b30d9f6b7c8acaa1ce7146775034a7585dae5"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG14_tower_qa_v16.jpg",
+      "drive_file_id": "1JJaNosQvARWib5JY8YlOsGLdYPttRYCc",
+      "view_url": "https://drive.google.com/file/d/1JJaNosQvARWib5JY8YlOsGLdYPttRYCc/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1080",
+      "aspect_ratio": 1.481,
+      "format": "JPEG Q95 RGB",
+      "size_bytes": 570157,
+      "size_kb": 556.79,
+      "sha256": "16e47a2c9f238fdd47b69422716d50a8b6185f70c6e478cf545995113fe4b529",
+      "luma_dynamic_range": 0.8302,
+      "laplacian_sharpness": 2007.98,
+      "chroma_spread": 0.12,
+      "luma_entropy_bits": 6.268,
+      "midtone_spread": 0.3579,
+      "visually_inspected": true
+    }
+  },
+  "v16_upgrades": [
+    "Synthesized Gram-Schmidt orthogonal VEC4 TANGENT attributes on all 4 meshes (Level_1, Level_2, Level_3, turret) with max_ortho_err=3.66e-08 and max_tangent_len_err=4.08e-08 (fixed v15 G8 & G20 FAIL -> PASS)",
+    "Converted Albedo atlas from JPEG to lossless 512x512 PNG with subtle painterly micro-detail clarity polish, achieving 4/4 100% lossless PNG PBR maps (fixed v15 G9 FAIL -> PASS)",
+    "Refined Normal map via 5x5x5 unit-sphere vector lattice reducing normal_map_max_dev from 0.012613 to 0.003868 (3.26x tighter) with 0.0% negative-Z texels",
+    "Preserved exact bottom-center pivot (0.0, 0.0, 0.0), Level_3 -> turret ([0.0, 5.74, 0.0]) hierarchy, 1 draw call, mean_winding_dot=0.9997, orm_roughness_mean=0.6413, and 0B BIN bloat"
+  ],
+  "technical_qa": {
+    "baseline_v15_audit_v16": "23/26 (88.46% - failed G8, G9, G20)",
+    "v16_glb_audit": "26/26 PASS (100.0%)",
+    "v16_jpg_audit": "9/9 PASS (100.0%)",
+    "total_triangles": 1824,
+    "total_vertices": 3710,
+    "draw_calls": 1,
+    "total_primitives": 4,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 3.66e-08,
+    "max_tangent_len_err": 4.08e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 0.003868,
+    "normal_neg_z_pct": 0.0,
+    "mean_winding_dot": 0.9997,
+    "orm_roughness_mean": 0.6413,
+    "bin_bloat_bytes": 0,
+    "pbr_maps": [
+      "albedo_png_512",
+      "normal_png_512",
+      "orm_png_512",
+      "emissive_png_512"
+    ],
+    "turret_hierarchy": {
+      "parent": "Level_3",
+      "translation": [
+        0.0,
+        5.74,
+        0.0
+      ]
+    },
+    "nodes": {
+      "Level_1": {
+        "triangles": 446,
+        "vertices": 917
+      },
+      "Level_2": {
+        "triangles": 294,
+        "vertices": 585
+      },
+      "Level_3": {
+        "triangles": 530,
+        "vertices": 1061
+      },
+      "turret": {
+        "triangles": 554,
+        "vertices": 1147
+      }
+    }
+  }
+}

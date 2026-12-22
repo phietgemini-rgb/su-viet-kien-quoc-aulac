@@ -1,0 +1,181 @@
+{
+  "schema_version": "27.0.0",
+  "version": "27.0.0",
+  "task_id": "REFINE_PG08_v27",
+  "asset_id": "PG08",
+  "asset_name": "Dong Son Bronze Foundry (L1-L3)",
+  "worker_id": "pg09_d9c3",
+  "schedule": "AULAC_PG09",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "locked_at_utc": "2026-12-19T05:20:27Z",
+  "completed_at_utc": "2026-12-19T05:23:20Z",
+  "lock_file_id": "1mcIrj7HkKkudJ-o8Nx084TgB5CQ6Xm_x",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "baseline": {
+    "version": "26.0.0",
+    "filename": "bld_bronze_foundry_l1_l3_v26.glb",
+    "drive_file_id": "1C_ggXl6Q-xC2la49WNhK2SX-bBftLdQj",
+    "report_file_id": "1awvE8sQZSkj1tPk8ps6T9EhF3CA4cnNc",
+    "size_bytes": 430892,
+    "sha256": "e91000a48cfba489394016f92132085ed6b9b217c27c51c47a768786d09ae030"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_bronze_foundry_l1_l3_v27.glb",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_file_id": "1PD7IqJc2EUausl9lYbFCyWqByQLPltCD",
+      "drive_url": "https://drive.google.com/file/d/1PD7IqJc2EUausl9lYbFCyWqByQLPltCD/view?usp=drivesdk",
+      "size_bytes": 428812,
+      "size_kb": 418.76,
+      "delta_vs_v26_bytes": -2080,
+      "delta_vs_v26_pct": -0.48,
+      "sha256": "19342ca1aec4d916d9810e92ca41e95bd60597b72957e11326fe905a52299583"
+    },
+    "contact_sheet": {
+      "filename": "PG08_foundry_v27_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1tT2uSSt862SypgYHLaNePGG-ic9JurOG",
+      "drive_url": "https://drive.google.com/file/d/1tT2uSSt862SypgYHLaNePGG-ic9JurOG/view?usp=drivesdk",
+      "size_bytes": 661036,
+      "size_kb": 645.54,
+      "sha256": "7d2ea02053fab18f2d8f6ce5e3086431d3d085573a078b3107369e61c05360df",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "visual_inspection": "PASS (zero text overlap, zero clipping, crisp L1-L3 silhouettes and Night Smelting emissive contrast)"
+    }
+  },
+  "upgrades_v27": [
+    "Applied multi-strategy bit-exact PLTE8 lossless PNG recompression (luminance/frequency/lexicographic palette sweep + 5 PNG filters + row-adaptive + zlib Z_DEFAULT/Z_FILTERED/Z_RLE) across all 4 512px channels, shrinking GLB from 430,892 B to 428,812 B (-2,080 B / -0.48% bit-exact) with 0 JPEG and 0 B BIN bloat.",
+    "Maintained ultra-tight +Z unit-hemisphere 8-bit Normal lattice (844 pts, normal_map_max_dev=0.000015, 0.0% negZ) and tightened triple-pass Float64 Gram-Schmidt TANGENT orthonormalization (max_ortho_err improved 3.91e-08 -> 3.89e-08, max_tangent_len_err=3.78e-08).",
+    "Preserved clean 3-tier foundry hierarchy (Level_1: 584 tris, Level_2: 842 tris, Level_3: 1,987 tris; Total 3,413 tris / 6,172 verts / 1 DC) with 3/3 COLOR_0 VEC4 UINT8 Vertex AO (mean 0.7666) and verified G47 Node TRS/Matrix finite guard & G48 Sampler WebGL2/MIME guard.",
+    "Synchronized material & metadata with PG28 v27 AuLacLightingV27UBO (1,568 B / 98 vec4 / Slots 94-97: uCoLoaTerracottaGlazeDew, uDongSonBronzeDrumFresnel, uAuLacTorchSmokeVolumetric) and certified 88/88 PASS on Official PG30 Audit Pack v27.0.0."
+  ],
+  "texture_channels": [
+    {
+      "name": "Tex_PG08_v27_Albedo_Lossless",
+      "role": "albedo",
+      "v26_bytes": 44643,
+      "v27_bytes": 43492,
+      "delta_bytes": -1151,
+      "delta_pct": -2.58,
+      "mime": "image/png"
+    },
+    {
+      "name": "Tex_PG08_v27_Normal_UnitLattice15_Lossless",
+      "role": "normal",
+      "v26_bytes": 14037,
+      "v27_bytes": 14037,
+      "delta_bytes": 0,
+      "delta_pct": 0.0,
+      "mime": "image/png"
+    },
+    {
+      "name": "Tex_PG08_v27_ORM_Lossless",
+      "role": "orm",
+      "v26_bytes": 21275,
+      "v27_bytes": 20112,
+      "delta_bytes": -1163,
+      "delta_pct": -5.47,
+      "mime": "image/png"
+    },
+    {
+      "name": "Tex_PG08_v27_Emissive_Lossless",
+      "role": "emissive",
+      "v26_bytes": 4401,
+      "v27_bytes": 4126,
+      "delta_bytes": -275,
+      "delta_pct": -6.25,
+      "mime": "image/png"
+    }
+  ],
+  "hierarchy_tris": {
+    "Level_1": 584,
+    "Level_2": 842,
+    "Level_3": 1987
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV27UBO",
+    "layout": "std140",
+    "total_bytes": 1568,
+    "vec4_slots": 98,
+    "reference_report_id": "1jlBmT7NK-ZwqDniYFd3DCoHoqhmXeSkq",
+    "slots_used": [
+      "Slot 94 (1504 B): uCoLoaTerracottaGlazeDew",
+      "Slot 95 (1520 B): uDongSonBronzeDrumFresnel",
+      "Slot 97 (1552 B): uAuLacTorchSmokeVolumetric"
+    ]
+  },
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v27.py",
+    "version": "27.0.0",
+    "drive_file_id": "1dKDbSVyL_0eg3OL_gVwzKYTRCQ-Th1FC",
+    "triad_score": "88/88 PASS",
+    "glb_gates_passed": 48,
+    "glb_gates_total": 48,
+    "json_gates_passed": 20,
+    "json_gates_total": 20,
+    "jpg_gates_passed": 20,
+    "jpg_gates_total": 20,
+    "glb_metrics": {
+      "filename": "bld_bronze_foundry_l1_l3_v27.glb",
+      "size_bytes": 428812,
+      "size_kb": 418.76,
+      "sha256": "19342ca1aec4d916d9810e92ca41e95bd60597b72957e11326fe905a52299583",
+      "total_tris": 3413,
+      "total_verts": 6172,
+      "draw_calls": 1,
+      "total_primitives": 3,
+      "min_y": 0.0,
+      "pivot_xz_offset_m": 0.0,
+      "max_ortho_err": 3.89e-08,
+      "max_tangent_len_err": 3.78e-08,
+      "bbox_meta_max_drift_m": 0.0,
+      "normal_map_max_dev": 1.5e-05,
+      "normal_neg_z_pct": 0.0,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0,
+      "buffer_views_total": 22,
+      "buffer_views_used": 22,
+      "mean_winding_dot": 0.9995,
+      "bin_bloat_bytes": 0,
+      "orm_roughness_mean": 0.5718,
+      "vertex_ao_meshes": 3,
+      "vertex_ao_mean": 0.7666,
+      "max_axis_extent_m": 8.66
+    },
+    "jpg_metrics": {
+      "filename": "PG08_foundry_v27_qa.jpg",
+      "size_bytes": 661036,
+      "size_kb": 645.54,
+      "sha256": "7d2ea02053fab18f2d8f6ce5e3086431d3d085573a078b3107369e61c05360df",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "mode": "RGB",
+      "luma_dynamic_range": 0.787,
+      "rgb_std": 0.205,
+      "laplacian_sharpness": 3797.98,
+      "chroma_spread": 0.1179,
+      "luma_entropy_bits": 5.191,
+      "midtone_spread": 0.471,
+      "rgb_channel_ratio": 1.07,
+      "edge_density": 0.1295,
+      "bytes_per_pixel": 2.7543,
+      "min_quadrant_std": 0.1607,
+      "contrast_span_90": 0.64,
+      "mean_rgb_val": 0.2358,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0055,
+      "saturation_mean": 0.3479,
+      "color_cast_ratio": 1.0698,
+      "top_border_luma": 0.0947,
+      "bot_border_luma": 0.0947,
+      "center_std": 0.2111,
+      "center_edge_density": 0.0666,
+      "neon_clip_pct": 0.0033,
+      "border_white_pct": 0.0,
+      "chroma_444": true
+    }
+  }
+}

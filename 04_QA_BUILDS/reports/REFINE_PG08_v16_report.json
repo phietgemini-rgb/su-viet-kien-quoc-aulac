@@ -1,0 +1,81 @@
+{
+  "job_id": "REFINE_PG08_v16",
+  "task_code": "PG08",
+  "wave": "v16",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG18",
+  "worker_id": "pg18_b9f2",
+  "owner": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-18T10:15:40Z",
+  "status": "PASS",
+  "qa_score": 100,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "baseline_v15": {
+    "glb_file": "bld_bronze_foundry_l1_l3_v15.glb",
+    "glb_id": "1PF3-AL4X7RIiYW0ToxyiWXoLb1jAYcZb",
+    "report_id": "17O2znPEUQML43IK5VR0rV8gPkw8iCUgE",
+    "size_bytes": 997560,
+    "size_kb": 974.18,
+    "total_tris": 3378
+  },
+  "delta_vs_v15": {
+    "size_bytes": -194952,
+    "size_percent": -19.54,
+    "tris_delta": -910
+  },
+  "deliverables_v16": {
+    "glb_file": "bld_bronze_foundry_l1_l3_v16.glb",
+    "glb_id": "19m-nlH3gnTfv04cgQ1aRaqeu4EqVhYSk",
+    "glb_url": "https://drive.google.com/file/d/19m-nlH3gnTfv04cgQ1aRaqeu4EqVhYSk/view?usp=drivesdk",
+    "size_bytes": 802608,
+    "size_kb": 783.8,
+    "sha256": "10a85e936cf59ed1c17a78c22a85dd6e4bbbc036bb29bbcf0e3a6f8b62772493",
+    "contact_sheet_file": "PG08_foundry_qa_v16.jpg",
+    "contact_sheet_id": "19IkVsyP0ConLOeTS3wObHBOf397BJvlY",
+    "contact_sheet_url": "https://drive.google.com/file/d/19IkVsyP0ConLOeTS3wObHBOf397BJvlY/view?usp=drivesdk",
+    "contact_sheet_bytes": 665328,
+    "contact_sheet_sha256": "ea898330909bf4815c0ceae46f6c8bcd4552173552886a84d6f635196a3e714b",
+    "contact_sheet_dimensions": [1600, 1080],
+    "lock_id": "1aZqVpjwD0bZDqtCiHxYhmfZIywhX_L5P"
+  },
+  "geometry_and_pbr_metrics": {
+    "nodes": ["Level_1", "Level_2", "Level_3"],
+    "total_tris": 2468,
+    "tri_budget": "400-3500",
+    "total_verts": 4394,
+    "materials_count": 1,
+    "material_name": "Mat_BronzeFoundry_StylizedPBR_v16",
+    "draw_calls_per_level": 1,
+    "total_draw_calls": 3,
+    "indices_type": "100% UINT16",
+    "double_sided": false,
+    "smooth_ratio": 0.5359,
+    "crease_angle_deg": 38.0,
+    "max_tangent_ortho_err": 3.4978e-8,
+    "nan_inf_oob_count": 0,
+    "level_stats": {
+      "Level_1": {"tris": 366, "verts": 674, "min": [-2.895, 0.0, -2.4], "max": [2.895, 4.301, 2.4]},
+      "Level_2": {"tris": 638, "verts": 1130, "min": [-3.59, 0.0, -3.05], "max": [3.59, 5.4, 3.05]},
+      "Level_3": {"tris": 1464, "verts": 2590, "min": [-4.338, 0.0, -3.945], "max": [4.338, 7.41, 3.945]}
+    },
+    "textures": {
+      "format": "4/4 512x512 Pure Lossless PNG (0 JPEG)",
+      "albedo_bytes": 411201,
+      "normal_bytes": 78965,
+      "orm_bytes": 59115,
+      "emissive_bytes": 23451,
+      "normal_max_dev": 0.003868,
+      "normal_mean_dev": 0.000635,
+      "normal_mean_z": 0.982,
+      "orm_ao_mean": 0.8921,
+      "orm_rough_mean": 0.6342,
+      "orm_metal_max": 0.92
+    }
+  },
+  "upgrades_in_v16": [
+    "Rebuilt all 3 levels (Level_1 366 tris, Level_2 638 tris, Level_3 1,464 tris = 2,468/3,500 tris) with crisp AoE4/Manor Lords proportions, reducing GLB size by -19.5% (-190.4 KB) vs v15 while preserving 3/3 single-material draw calls and 4/4 512x512 Pure Lossless PNG textures.",
+    "Level 3 features 2-tier terracotta boat roof with flush clerestory monitor + gilded bronze foundry emblem plaque, 4 Tier 1 bronze corner eave finials, twin brick kiln chimneys with bronze collars & hot flue glow, central Dong Son Bronze Drum on octagonal plinth, crucible pouring vat, anvil/ingots, and 2 glowing 1900K corner braziers.",
+    "3x3x3 quantized unit-vector normal map refinement (max_dev=0.003868, 0% neg-Z) + orthonormal MikkTSpace VEC4 tangents (max_ortho_err=3.50e-8), exact bottom-center pivot (0,0,0) and min_y=0.000m on all 3 levels, visually verified via 6-panel QA contact sheet."
+  ]
+}

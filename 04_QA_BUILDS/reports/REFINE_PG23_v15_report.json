@@ -1,0 +1,79 @@
+{
+  "task_id": "REFINE_PG23_v15",
+  "asset_code": "PG23",
+  "asset_name": "Đá ghềnh, vách đá & kè bờ sông Hoàng Giang (env_river_rocks_cliffs_v15.glb)",
+  "category": "environment",
+  "version": "v15",
+  "previous_version": "v14",
+  "previous_report_file_id": "1B_D30U_f52kdmT_T8jWUHETpvMBEsP56",
+  "lock_file_id": "13RAbxE5A9lCsbOQbK7ghgqQC0qWLuvaH",
+  "worker_id": "pg14_4a7f",
+  "schedule": "AULAC_PG14",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-18T07:28:40Z",
+  "status": "PASS",
+  "qa_score": 100,
+  "hard_gates_passed": "16/16",
+  "deliverables": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs_v15.glb",
+      "drive_file_id": "1_EwxBuxnEnGfdvkHeZXCJ7zaR-SlFUQa",
+      "drive_url": "https://drive.google.com/file/d/1_EwxBuxnEnGfdvkHeZXCJ7zaR-SlFUQa/view?usp=drivesdk",
+      "size_bytes": 516040,
+      "size_kb": 503.95,
+      "sha256": "201ca19b0708f5f3f8223b4a73723d76993812870deb43561d5c7c3cab7332cf"
+    },
+    "contact_sheet": {
+      "filename": "PG23_rocks_v15_qa.jpg",
+      "drive_file_id": "1FR_QhPiagSGytUa0WrV9Ty22LPmZrDBu",
+      "drive_url": "https://drive.google.com/file/d/1FR_QhPiagSGytUa0WrV9Ty22LPmZrDBu/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 455526,
+      "visually_inspected": true
+    }
+  },
+  "metrics": {
+    "total_tris": 1330,
+    "tri_budget": [300, 1500],
+    "total_verts": 1848,
+    "verts_per_tri": 1.389,
+    "index_type": "UINT16",
+    "root_node": "HoangGiang_Riverbank_Root",
+    "per_node_tris": {
+      "Rocks_Cliffs_And_Riprap": 476,
+      "Riverbank_Rammed_Earth": 176,
+      "Embankment_Ironwood_Bamboo": 678
+    },
+    "per_node_verts": {
+      "Rocks_Cliffs_And_Riprap": 623,
+      "Riverbank_Rammed_Earth": 181,
+      "Embankment_Ironwood_Bamboo": 1044
+    },
+    "draw_calls": 3,
+    "max_draw_calls": 4,
+    "materials": 1,
+    "bbox_min": [-3.2104, 0.0, -1.8333],
+    "bbox_max": [3.2104, 3.4663, 1.8333],
+    "pivot_ground_y": 0.0,
+    "g15_root_pivot_xz_m": 0.0,
+    "nan_inf_count": 0,
+    "bad_normals": 0,
+    "bad_tangents": 0,
+    "p95_welded_dihedral_deg": 27.89,
+    "welded_over_38_pct": 0.0,
+    "welded_over_55_pct": 0.0,
+    "tangent_ortho_err_max": 5.68e-08,
+    "normal_map_raw_dev": 0.005784,
+    "normal_map_opt_dev": 0.002964,
+    "normal_map_neg_z_pct": 0.0,
+    "embedded_textures": "4/4 Pure Lossless 512x512 PNG (0 JPEG: Albedo PNG, Normal 3x3 Opt PNG, ORM PNG, Emissive 0px-bleed PNG)"
+  },
+  "v15_vs_v14_upgrades": [
+    "Loại bỏ hoàn toàn JPEG Albedo của v14, nâng cấp lên trọn bộ 4/4 Pure Lossless 512x512 PNG (Albedo, Normal 3x3 Opt, ORM, Emissive 0px bleed) nhưng vẫn nhẹ hơn v14 tới 15,83 KB (503,95 KB so với 519,78 KB).",
+    "Tối ưu lưới hàn đỉnh mượt UINT16: giảm mạnh 26,5% tổng số đỉnh từ 2.514 xuống 1.848 đỉnh (1,389 verts/tri so với 1,690 ở v14) trên 1.330/1.500 tris, hạ góc nhị diện p95 từ 29,44° xuống 27,89° với 0,00% cạnh vượt 38° và 0,00% vượt 55°.",
+    "Chuẩn hóa tuyệt đối tâm trục G15 XZ = 0,000000 m (khắc phục lệch tâm 0,041 m ở v14), min_y = 0,0 m, sai số trực giao tiếp tuyến VEC4 5,68e-08, 1 vật liệu hợp nhất / 3 Draw Calls, tích hợp 2 đài đuốc đồng báo hiệu bờ sông Night-Siege không lem sáng."
+  ]
+}

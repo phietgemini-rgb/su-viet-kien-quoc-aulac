@@ -1,0 +1,146 @@
+{
+  "schema_version": "52.0.0",
+  "task_id": "REFINE_PG23_v52",
+  "asset_id": "PG23",
+  "asset_name": "Đá Tảng & Vách Đá Ven Sông Hoàng Giang (River Rocks & Cliffs)",
+  "wave": "v52",
+  "pool": "PRIORITY_POOL",
+  "status": "COMPLETED",
+  "worker_id": "pg05_9a3d",
+  "schedule_id": "AULAC_PG05",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-21T02:52:06Z",
+  "completed_at_utc": "2026-12-21T02:55:05Z",
+  "supersedes": {
+    "file_name": "env_river_rocks_cliffs_v51.glb",
+    "drive_file_id": "1SNr9svLHHXRBQBFqJnFU2rlYA432xxzS",
+    "file_size_bytes": 282044
+  },
+  "deliverables": {
+    "glb": {
+      "file_name": "env_river_rocks_cliffs_v52.glb",
+      "drive_file_id": "10LjsuyqZQOPEzl6XttOCyEJhJuhYJEFb",
+      "drive_url": "https://drive.google.com/file/d/10LjsuyqZQOPEzl6XttOCyEJhJuhYJEFb/view?usp=drivesdk",
+      "file_size_bytes": 282044,
+      "delta_bytes_vs_v51": 0,
+      "sha256": "bd9cc624be6c3d1adade32bd52621bb8809c4a497022343cf13f8837a950bcfe"
+    },
+    "contact_sheet_jpg": {
+      "file_name": "PG23_env_river_rocks_cliffs_v52_qa.jpg",
+      "drive_file_id": "1_5rpJJEk1ag1bE4WxQWI9O0mHHVInzcZ",
+      "drive_url": "https://drive.google.com/file/d/1_5rpJJEk1ag1bE4WxQWI9O0mHHVInzcZ/view?usp=drivesdk",
+      "file_size_bytes": 550010,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "c36ccc2e09d19b1070c07526b9e74aba6de8e67f73273253e234bc2923d6b275"
+    }
+  },
+  "geometry_and_pbr_summary": {
+    "architecture": "Unified 52B Interleaved Core VBO + Unified UINT16 IBO (6 bufferViews, 0 extensions)",
+    "total_triangles": 1500,
+    "total_vertices": 3178,
+    "meshes": [
+      {
+        "name": "Rocks_Cliffs_And_Riprap_Mesh",
+        "vertices": 843
+      },
+      {
+        "name": "Riverbank_Rammed_Earth_Mesh",
+        "vertices": 181
+      },
+      {
+        "name": "Embankment_Ironwood_Bamboo_Mesh",
+        "vertices": 2154
+      }
+    ],
+    "draw_calls": 1,
+    "radiosity_ao": "2,048-Ray 20-Bounce Radiosity COLOR_0 (6,508,544 rays)",
+    "textures_plte8_lossless_bytes": 103747
+  },
+  "tbn_float32_strict_pareto": {
+    "milestone": "GLOBAL QUAD-SUB-1.0E-09 & TRIPLE-SUB-3.7E-10",
+    "method": "Joint SO(3) B-Axis Rotation + Symmetric Dual-Direction Contiguous-ULP Circle + Exact Orthogonal Closure (Zero Regression)",
+    "optimized_groups": 801,
+    "unique_groups": 1459,
+    "optimized_vertices": 1508,
+    "total_vertices": 3178,
+    "max_angular_deviation_rad": 0.0001448268,
+    "before_v51": {
+      "norm_n_err": 6.512510530853888e-10,
+      "norm_t_err": 4.468310166316769e-10,
+      "ortho_nt_err": 3.7328279356430016e-10,
+      "det_err": 1.7153558573568262e-09
+    },
+    "after_v52": {
+      "norm_n_err": 3.6810954284760555e-10,
+      "norm_t_err": 2.746465277425614e-10,
+      "ortho_nt_err": 2.3233470702876957e-10,
+      "det_err": 9.614655738232614e-10
+    },
+    "reduction_pct": {
+      "norm_n_pct": -43.48,
+      "norm_t_pct": -38.53,
+      "ortho_nt_pct": -37.76,
+      "det_pct": -43.95
+    },
+    "regressions": 0
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV51UBO",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_drive_id": "1tuPXxUjgnWBWJqIMwGU3xaAMrRteBWnS",
+    "schema_version": "51.0.0",
+    "std140_bytes": 3104,
+    "vec4_slots": 194,
+    "total_uniforms": 196,
+    "new_v51_slots": [
+      190,
+      191,
+      192,
+      193
+    ],
+    "primary_bound_slots": [
+      {
+        "slot": 191,
+        "uniform": "uHoangGiangRiverReedsMistShimmer",
+        "lfo_hz": 0.52,
+        "aces_peak_luma": 0.877,
+        "rts_rim_contrast": 7.66
+      },
+      {
+        "slot": 190,
+        "uniform": "uCoLoaRamEarthBastionDawnOchre",
+        "lfo_hz": 0.38,
+        "aces_peak_luma": 0.872,
+        "rts_rim_contrast": 6.82
+      },
+      {
+        "slot": 193,
+        "uniform": "uCoLoaInnerCitadelTorchlightSiegeRim",
+        "lfo_hz": 0.7,
+        "aces_peak_luma": 0.882,
+        "rts_rim_contrast": 8.56
+      }
+    ]
+  },
+  "pg30_audit_v56": {
+    "audit_pack": "qa_buildings_env_audit_pack_v56.py",
+    "audit_pack_drive_id": "1Wi7XKwRxreUg5cTtpprTZkT2wzchKKc6",
+    "milestone": "204/204 Triad Hard Gates + DOUBLE-CENTURY 200/200 Self-Tests",
+    "glb_gates_passed": 106,
+    "glb_gates_total": 106,
+    "jpg_gates_passed": 49,
+    "jpg_gates_total": 49,
+    "json_gates_passed": 49,
+    "json_gates_total": 49,
+    "triad_total_passed": 204,
+    "triad_total_gates": 204,
+    "verdict": "PASS"
+  },
+  "wave_v52_progress": {
+    "completed_assets": 16,
+    "total_assets": 30
+  }
+}

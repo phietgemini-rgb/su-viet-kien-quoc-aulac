@@ -1,0 +1,94 @@
+{
+  "task_id": "REFINE_PG26_v74",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC PG16",
+  "worker_id": "pg16_4c8b",
+  "account": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-20T17:04:30Z",
+  "timestamp_local": "2026-12-21T00:04:30+07:00",
+  "asset_name": "env_banner_flags_aulac",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "source_glb": {
+    "name": "env_banner_flags_aulac_v73.glb",
+    "drive_id": "12vnIiOqFTlYWjHmO2m70c0QszzfMwWKH",
+    "size_bytes": 176052,
+    "sha256": "25bdf0e9ade27666644d8cce333fa7d920c70523189c2b7bedcd651944a49c0b"
+  },
+  "output_glb": {
+    "name": "env_banner_flags_aulac_v74.glb",
+    "drive_id": "1k3W49jpAeCjuDbs6w27VK-hof7vVul4P",
+    "view_url": "https://drive.google.com/file/d/1k3W49jpAeCjuDbs6w27VK-hof7vVul4P/view?usp=drivesdk",
+    "size_bytes": 176052,
+    "delta_bytes": 0,
+    "delta_pct": 0.0,
+    "sha256": "e03d557dc1781644747de3a9909a9bda486e7251c0a243353a849f1d08be5f64",
+    "buffer_views": 6,
+    "vbo_stride_bytes": 48,
+    "json_bytes": 3364,
+    "bin_bytes": 172660
+  },
+  "qa_contact_sheet": {
+    "name": "PG26_flags_v74_qa.jpg",
+    "drive_id": "1gGozaBaketdnzKuZHnBFfATyVPwrAT99",
+    "view_url": "https://drive.google.com/file/d/1gGozaBaketdnzKuZHnBFfATyVPwrAT99/view?usp=drivesdk",
+    "size_bytes": 444339,
+    "resolution": "1600x1040",
+    "jpeg_quality": 95,
+    "visual_qa_status": "PASS"
+  },
+  "lock_file": {
+    "name": "REFINE_PG26_v74.lock.json",
+    "drive_id": "1gtlrJ1kIDIYR03ZSIoYoxC-H3tI29OA0"
+  },
+  "optimization": {
+    "method": "Symmetric 4-Pass (N->T + T->N + 2x All-Axis ±1 ULP Determinant-Cancellation) Analytical Tangent-Plane Angle-Sweep (<4.5e-5 rad, 601 angles) 4-Axis Strict-Pareto Float32 TBN",
+    "search_space": "±480 ULP spherical shell (220 N + 220 T candidates) x 601 tangent-plane angles + 2x 26-neighbor ±1 ULP determinant cancellation",
+    "guarded_axes": ["|N|-1", "|T|-1", "|N·T|", "|det|-1"],
+    "targeted_vertices": 73,
+    "improved_vertices": 68,
+    "regressions": 0,
+    "new_records": "3/4 massive new records + 1 held: |N|-1 -25.62%, |T|-1 -23.42%, |det|-1 -25.59% (<3.65e-08)",
+    "tbn_before": {
+      "max_n_err": 2.4402666998213363e-08,
+      "max_t_err": 1.7578736355439162e-08,
+      "max_ortho_err": 1.6383427670074724e-08,
+      "max_det_dev": 4.8793318385698115e-08
+    },
+    "tbn_after": {
+      "max_n_err": 1.815139538674515e-08,
+      "max_t_err": 1.34611736202217e-08,
+      "max_ortho_err": 1.6383427670074724e-08,
+      "max_det_dev": 3.630562150913619e-08
+    }
+  },
+  "geometry_checks": {
+    "nodes": 4,
+    "node_names": [
+      "Banner_WoodStone_Base",
+      "Banner_DongSon_Bronze",
+      "Banner_Lacquer_Cloth_Emissive",
+      "env_banner_flags_aulac"
+    ],
+    "meshes": 3,
+    "draw_calls": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "vec4_tangent_preserved": true,
+    "nan_inf_count": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44]
+  },
+  "pbr_maps_512px_lossless_preserved": {
+    "albedo_jpeg_q12_bytes": 32378,
+    "normal_png_lossless_bytes": 72796,
+    "normal_max_dev": 0.001613,
+    "normal_mean_dev": 0.00011,
+    "normal_scales": [1.55, 1.73, 1.4],
+    "orm_jpeg_q15_bytes": 24402,
+    "emissive_jpeg_q13_bytes": 5554,
+    "emissive_factor": [1.0, 0.71, 0.47],
+    "pixel_loss_vs_v73": 0
+  },
+  "status": "COMPLETED"
+}

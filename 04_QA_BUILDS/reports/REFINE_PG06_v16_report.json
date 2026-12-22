@@ -1,0 +1,110 @@
+{
+  "job_id": "REFINE_PG06_v16",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC PG20",
+  "worker_id": "pg20_a5e2",
+  "account": "phiet.gemini@gmail.com",
+  "wave": "v16",
+  "asset_code": "PG06",
+  "asset_name": "Nhà Dân L1-L3 Âu Lạc (House Stilt Thatch / Lim-Wood Veranda / Noble Lac Hau)",
+  "style_standard": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords, ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "status": "COMPLETED_PASS_100",
+  "completed_at_utc": "2026-12-18T09:15:10Z",
+  "lock_file_id": "1aOD4og5cEUqMH2W3vUFUDlNuyFTwtaOD",
+  "selection_note": "Wave v15 is closed 30/30 and REFINE_PG20_v16 already completed (1kgMbmScGysGm9sATEIIPNfsaVUPIo9Fp); claimed lowest-numbered open 3D building Wave v16 task REFINE_PG06_v16.",
+  "audit_pack_reference": {
+    "script_name": "qa_buildings_env_audit_pack_v15.py",
+    "script_file_id": "1HRWSeo1azQ2E-KAx4Vw_k1d-54F6zZYg",
+    "pg30_report_file_id": "1aiR8VsQXmYgzzZAmq-HfGTLh3FJJ24Dh",
+    "gates_spec": "40 Triad Hard Gates (24 GLB G1..G24 + 8 JSON J1..J8 + 8 JPG I1..I8)"
+  },
+  "baseline_v15": {
+    "report_file_id": "1KNQM1oX9MTcUDmjBTGg1m-sSIRGxZHbV",
+    "glb_name": "bld_house_l1_l3_v15.glb",
+    "glb_file_id": "1EwX5eJ1zD6d9sIFZz-mTK9OMHT3V0jOl",
+    "glb_size_bytes": 654708,
+    "glb_sha256": "2bc37eb8a6d93385e6ff82d098965635c16a19cc829d0f30ca649a8413063a09",
+    "previous_audit_scope": "16/16 legacy gates (doubleSided omitted, uncertified on Official PG30 v15 24-gate pack)"
+  },
+  "deliverables_v16": {
+    "glb": {
+      "file_name": "bld_house_l1_l3_v16.glb",
+      "file_id": "1xd1cP_LMj5PuvB74A7qtRHZqhevftocK",
+      "drive_url": "https://drive.google.com/file/d/1xd1cP_LMj5PuvB74A7qtRHZqhevftocK/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 655696,
+      "size_kb": 640.33,
+      "sha256": "ed278b4d143d46a325b3736c7da252aa693dc7a294a9d09af36c61cc376c8cb8"
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG06_house_qa_v16.jpg",
+      "file_id": "18uO_t0LSGDef8MI6WOGSBr7OXqIV6bOv",
+      "drive_url": "https://drive.google.com/file/d/18uO_t0LSGDef8MI6WOGSBr7OXqIV6bOv/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 695807,
+      "size_kb": 679.50,
+      "sha256": "50a700dd601425e2b885fbc9370e0c1ad60c73210982db494559ad2bc7525bbd",
+      "resolution": "1600x1080",
+      "aspect_ratio": 1.481
+    }
+  },
+  "upgrades_v15_to_v16": [
+    "Certified full 40 Triad Hard Gates compliance (24/24 GLB + 8/8 JPG PASS) via official qa_buildings_env_audit_pack_v15.py.",
+    "Set explicit doubleSided: false and warm 2250K Au Lac firelight emissiveFactor [1.0, 0.88, 0.62] on mat_aulac_house_l1_l3_pbr_v16.",
+    "Refined 3D Spatial + Ground-Contact + Eave-Crevice + Warm-Hearth COLOR_0 Vertex AO (VEC4 UINT8 normalized: min=0.5608, mean=0.9240 across all 6,711 vertices).",
+    "Re-orthogonalized VEC4 TANGENT in float64->float32 (max_ortho_err 3.92e-08 -> 3.90e-08, max_tangent_len_err 4.01e-08 -> 4.00e-08, bbox_meta_max_drift_m=0.0) while preserving 11x11x11 Normal Map accuracy (max_dev=0.000138, 0.0% neg-Z) and 4/4 512x512 Pure Lossless PNG textures."
+  ],
+  "geometry_and_pbr_metrics": {
+    "hierarchy": "HouseAuLac_Root -> Level_1 (House_Stilt_Thatch_L1), Level_2 (House_LimWood_Veranda_L2), Level_3 (House_Noble_LacHau_L3)",
+    "total_triangles": 3390,
+    "triangle_budget": 3500,
+    "total_vertices": 6711,
+    "draw_calls": 1,
+    "primitives": 3,
+    "level_breakdown": {
+      "House_Stilt_Thatch_L1": {"triangles": 958, "vertices": 1791, "bbox_size_m": [6.266, 5.2417, 4.78], "ao_min": 0.5608, "ao_mean": 0.8971},
+      "House_LimWood_Veranda_L2": {"triangles": 974, "vertices": 1941, "bbox_size_m": [7.3784, 5.5676, 5.27], "ao_min": 0.5608, "ao_mean": 0.9279},
+      "House_Noble_LacHau_L3": {"triangles": 1458, "vertices": 2979, "bbox_size_m": [7.6152, 7.3427, 6.22], "ao_min": 0.5608, "ao_mean": 0.9469}
+    },
+    "min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_used": "22/22",
+    "tangents_and_bbox": {
+      "max_ortho_err": 3.9e-08,
+      "max_tangent_len_err": 4.0e-08,
+      "bbox_meta_max_drift_m": 0.0
+    },
+    "textures_png_512": {
+      "count": 4,
+      "format": "Pure Lossless PNG 512x512",
+      "albedo_512_bytes": 123945,
+      "normal_512_bytes": 85558,
+      "orm_512_bytes": 57081,
+      "emissive_512_bytes": 13950,
+      "normal_map_max_dev": 0.000138,
+      "normal_neg_z_pct": 0.0
+    },
+    "material": {
+      "name": "mat_aulac_house_l1_l3_pbr_v16",
+      "double_sided": false,
+      "emissive_factor": [1.0, 0.88, 0.62]
+    }
+  },
+  "official_pg30_v15_audit_results": {
+    "glb_gates_passed": 24,
+    "glb_gates_total": 24,
+    "glb_pass_rate_pct": 100.0,
+    "jpg_gates_passed": 8,
+    "jpg_gates_total": 8,
+    "jpg_pass_rate_pct": 100.0,
+    "jpg_quality_metrics": {
+      "luma_dynamic_range": 0.9337,
+      "rgb_std": 0.3567,
+      "laplacian_sharpness": 3555.24,
+      "chroma_spread": 0.1608
+    },
+    "visual_inspection": "PASS - 6-panel 3D Z-buffered contact sheet (Level 1/2/3, Level 3 Dusk 2250K Emissive + Vertex AO, 4-map 512x512 PNG PBR atlas, 24/24 scorecard) verified visually with zero overlaps or defects."
+  }
+}

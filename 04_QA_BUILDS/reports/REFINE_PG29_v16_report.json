@@ -1,0 +1,76 @@
+{
+  "job_id": "REFINE_PG29_v16",
+  "asset_id": "PG29",
+  "asset_name": "Mô hình 3D Mũi tên đồng 3 cạnh, loạt Nỏ Thần & sóng nước",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg29_a92f",
+  "version": "16.0.0",
+  "baseline_version": "15.0.0",
+  "baseline_glb_id": "1v56Jifxu2iTSKGMTYCyGTKA7Px3NKiq4",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "completed_at_utc": "2026-12-18T05:18:00Z",
+  "status": "PASS",
+  "deliverables": {
+    "glb": {
+      "filename": "vfx_projectiles_traps_v16.glb",
+      "drive_file_id": "1ijcSugmdAca3qoPCb2j5NZ4mpdgccte5",
+      "view_url": "https://drive.google.com/file/d/1ijcSugmdAca3qoPCb2j5NZ4mpdgccte5/view?usp=drivesdk",
+      "file_size_bytes": 260132,
+      "file_size_kb": 254.04,
+      "file_size_mb": 0.2481,
+      "size_delta_vs_v15_bytes": -2900,
+      "size_delta_vs_v15_pct": -1.10,
+      "sha256": "ceae6bd1534b658e3bda92cb9b86989d3552143553b8ea619124d4e4bec51c4a"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG29_vfx_v16_qa.jpg",
+      "drive_file_id": "1aLydb_uMVHfUrIvJVclr7Qt_ZSxceci4",
+      "view_url": "https://drive.google.com/file/d/1aLydb_uMVHfUrIvJVclr7Qt_ZSxceci4/view?usp=drivesdk",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "file_size_bytes": 505190,
+      "visual_inspection": "PASS — 4-angle PBR renders & 8-map 512px texture strip verified crisp, clean silhouette, zero NaN/shading artifacts"
+    }
+  },
+  "geometry_verification": {
+    "total_triangles": 1500,
+    "triangle_budget": "150-1500",
+    "total_vertices": 1771,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "nodes": {
+      "Bolt_Bronze_3Wing": { "triangles": 288, "vertices": 378 },
+      "Volley_Divine_Crossbow_5": { "triangles": 732, "vertices": 1031 },
+      "Wave_Water_Bronze_Drum": { "triangles": 480, "vertices": 362 }
+    },
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-1.55, 0.0, -1.55],
+    "bbox_max": [1.55, 1.312, 1.55],
+    "nan_inf_count": 0,
+    "max_normal_unit_dev": 1.1920928955078125e-07,
+    "max_tangent_unit_dev": 5.960464477539063e-08
+  },
+  "pbr_upgrades_v16": {
+    "normal_map_refinement": "Radius-10 8-bit unit-length lattice refinement on both Lossless PNG normal maps",
+    "bolt_normal_png_max_dev": 0.000108,
+    "water_normal_png_max_dev": 0.000108,
+    "normal_dev_improvement_vs_v15": "1.85x reduction (from 0.000200 to 0.000108)",
+    "normal_scale": 1.36,
+    "materials": {
+      "Mat_CoLoa_Bronze_DivineVFX_v16": { "emissiveFactor": [1.0, 0.97, 0.58] },
+      "Mat_HoangGiang_NgocLu_WaterDrum_v16": { "emissiveFactor": [0.99, 0.99, 0.93] }
+    },
+    "texture_sizes_bytes": {
+      "bolt_albedo": 25686,
+      "bolt_normal": 24925,
+      "bolt_orm": 16566,
+      "bolt_emissive": 8056,
+      "water_albedo": 19895,
+      "water_normal": 39138,
+      "water_orm": 10105,
+      "water_emissive": 16420
+    }
+  },
+  "lock_file_id": "1J2CaWuDG6wKDGY7sQn5gvOn6CYrmrOtw"
+}

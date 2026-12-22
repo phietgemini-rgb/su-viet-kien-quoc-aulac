@@ -1,0 +1,62 @@
+{
+  "job_id": "REFINE_PG10_v33",
+  "worker_id": "pg10_2ecc",
+  "schedule": "AULAC_PG10",
+  "asset_name": "Cho Phien Au Lac L1-L3 (bld_market_l1_l3.glb)",
+  "version": "33.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-19T10:02:10Z",
+  "status": "PASS",
+  "qa_visual_inspection": "PASS",
+  "metrics": {
+    "total_triangles": 3495,
+    "triangle_budget_max": 3500,
+    "total_vertices": 6601,
+    "draw_calls": 1,
+    "material_name": "mat_aulac_market_pbr_v33",
+    "glb_size_bytes": 427840,
+    "glb_size_kb": 417.81,
+    "contact_sheet_bytes": 386711,
+    "contact_sheet_kb": 377.65,
+    "contact_sheet_resolution": "1600x1080",
+    "contact_sheet_format": "JPEG Q95",
+    "color_0_ao_modules": "3/3",
+    "color_0_ao_method": "32-Ray Fibonacci Hemisphere Moller-Trumbore Ray-Traced Vertex AO",
+    "color_0_ao_total_rays": 211232,
+    "color_0_ao_format": "Core glTF 2.0 UNSIGNED_BYTE normalized VEC3",
+    "color_0_ao_mean": 0.6523,
+    "normal_map_encoding": "Pythagorean-Floor Unit-Sphere PLTE-256 PNG (compress_level=9)",
+    "normal_max_dev": 0.000015,
+    "total_night_emissive": 56,
+    "nan_inf_errors": 0,
+    "coordinate_system": "+Y up, +Z forward, 1m scale, pivot (0.0, min_y=0.0, 0.0)",
+    "modules": {
+      "Level_1": {"triangles": 927, "vertices": 1724, "emissive_sources": 12},
+      "Level_2": {"triangles": 946, "vertices": 1829, "emissive_sources": 18},
+      "Level_3": {"triangles": 1622, "vertices": 3048, "emissive_sources": 26}
+    }
+  },
+  "wave_v33_upgrades": [
+    "Upgraded COLOR_0 Vertex AO from heuristic box-proximity to true 32-Ray Fibonacci Hemisphere Moller-Trumbore Ray-Traced Vertex AO (211,232 rays across 6,601 vertices, ao_mean=0.6523) with ground-plane occlusion",
+    "Added bit-exact palette coherence comparison for PLTE-256 Normal & PLTE-128 ORM PNGs while preserving Pythagorean-Floor normal_max_dev = 0.000015",
+    "Preserved full 3,495/3,500 tris geometry, 1 draw call (mat_aulac_market_pbr_v33), 56 Night Emissive sources, and 0 NaN/Inf across all 3 market tiers"
+  ],
+  "deliverables": {
+    "glb": {
+      "file_name": "bld_market_l1_l3.glb",
+      "file_id": "1izLUYDlFern06a3utK8oyOzCg3ZYSPmq",
+      "view_url": "https://drive.google.com/file/d/1izLUYDlFern06a3utK8oyOzCg3ZYSPmq/view?usp=drivesdk"
+    },
+    "contact_sheet": {
+      "file_name": "PG10_market_qa_v33.jpg",
+      "file_id": "1qufwT0m0ObNlTaN6hVpWoAorlFePjrGO",
+      "view_url": "https://drive.google.com/file/d/1qufwT0m0ObNlTaN6hVpWoAorlFePjrGO/view?usp=drivesdk"
+    },
+    "lock_file": {
+      "file_name": "REFINE_PG10_v33.lock.json",
+      "file_id": "1zDR4Yo2CxDGOes48PxIxzzZecpRug1Am",
+      "view_url": "https://drive.google.com/file/d/1zDR4Yo2CxDGOes48PxIxzzZecpRug1Am/view?usp=drivesdk"
+    }
+  }
+}

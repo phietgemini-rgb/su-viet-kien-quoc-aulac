@@ -1,0 +1,195 @@
+{
+  "schema_version": "45.0.0",
+  "version": "45.0.0",
+  "task_id": "REFINE_PG19_v45",
+  "wave": "v45",
+  "pool": "Wave v45 Priority Pool",
+  "asset_id": "PG19",
+  "asset_name": "Ky Dai Trong Dong Ngoc Lu Hero (Ngoc Lu Bronze Drum Shrine Hero)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG12",
+  "worker_id": "pg12_8f3c",
+  "status": "COMPLETED_160_OF_160_PASS",
+  "locked_at_utc": "2026-12-20T13:24:55Z",
+  "lock_file_id": "1B_TfuURRN8pBaEgiIrSos6JWM8SPhs23",
+  "completed_at_utc": "2026-12-20T13:27:53Z",
+  "style_contract": {
+    "contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "art_direction": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)"
+  },
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v45.0.0",
+    "file": "qa_buildings_env_audit_pack_v45.py",
+    "file_id": "12JNnNOCLjG2_9raOuQwd_fsvdKUFwhnx",
+    "triad_score": "160/160 PASS",
+    "glb_gates": "84/84 PASS",
+    "json_gates": "38/38 PASS",
+    "jpg_gates": "38/38 PASS",
+    "self_tests": "156/156 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV45UBO",
+    "extends": "AuLacLightingV44UBO",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_file_id": "1X71AKoYJNgRHfGxZxXIgvxEVSB_js-Jg",
+    "source_sha256": "9d8ac09b30775b148dbadb440674ce9388e295be7d7b7cb47a5fc2e746fd5d70",
+    "schema_version": "45.0.0",
+    "layout": "std140",
+    "ubo_bytes": 2720,
+    "vec4_slots": 170,
+    "total_uniforms": 172,
+    "primary_bound_slots": [
+      {
+        "slot": 168,
+        "offset_bytes": 2688,
+        "uniform": "uLacVietBronzeHalberdSpecular",
+        "lfo_hz": 0.74,
+        "aces_peak_luma": 0.878,
+        "rts_rim_contrast": 7.72,
+        "target_role": "shrine_ngoc_lu_bronze_finials"
+      },
+      {
+        "slot": 169,
+        "offset_bytes": 2704,
+        "uniform": "uCoLoaCitadelWatchfireAmberRim",
+        "lfo_hz": 0.8,
+        "aces_peak_luma": 0.88,
+        "rts_rim_contrast": 8.2,
+        "target_role": "citadel_beacon_brazier_crowns"
+      }
+    ],
+    "secondary_slots_synced": [
+      "Slot 166 uCoLoaTerracottaRoofSunWarmth (0.50 Hz)",
+      "Slot 167 uHoangGiangRiverReedDewGlow (0.64 Hz)"
+    ]
+  },
+  "baseline_v44": {
+    "filename": "bld_shrine_bronze_drum_v44.glb",
+    "file_id": "12FSFZ7uRylz7UozDug-xa2SxdUmG8ki9",
+    "sha256": "d4d29180a74781d47b73880a8783f90c591bc3e31e818ae4fe093d84281aaca4",
+    "size_bytes": 418720,
+    "buffer_views": 6,
+    "tbn_max_n_err": 2.170290347436321e-08,
+    "tbn_max_t_err": 2.7741831054584054e-08,
+    "tbn_max_dot_err": 2.0877482003389333e-08,
+    "tbn_max_det_err": 6.997918533535596e-08
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_shrine_bronze_drum_v45.glb",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 418720,
+      "size_kb": 408.91,
+      "delta_vs_v44_bytes": 0,
+      "sha256": "df90778c11a0587cbf3415672f087598e45ad8907b6b1b1082cf3d120312be23"
+    },
+    "qa_jpg": {
+      "filename": "PG19_shrine_bronze_drum_v45_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 489273,
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "17aa77b15fbed413871688d9600a251573d6e426ccd5aa05af08ed052ecd67e7"
+    },
+    "report_json": {
+      "filename": "REFINE_PG19_v45_report.json",
+      "folder_id": "1v_AIDtexnY-Vej-ryKzjgV15-RIr5oZP"
+    }
+  },
+  "geometry_and_layout": {
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views_total": 6,
+    "bin_bloat_bytes": 0,
+    "extensions_used": [],
+    "total_tris": 3500,
+    "total_verts": 4822,
+    "hero_meshes_count": 4,
+    "draw_calls": 1,
+    "forsyth_lru32_mean_acmr": 1.3792,
+    "forsyth_lru32_atvr": 1.0
+  },
+  "radiosity_vertex_ao": {
+    "method": "Full-Scene Coupled 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0",
+    "rays_per_vertex": 2048,
+    "bounces": 20,
+    "total_rays": 9875456,
+    "weighted_mean_ao": 0.4948,
+    "min_ao": 0.3333,
+    "max_ao": 1.0,
+    "max_b20_delta": 0.0,
+    "bit_exact_preserved_vs_v44": true
+  },
+  "tbn_precision": {
+    "method": "Two-Stage Bottleneck-Focused Analytical Spherical-Shell Strict Pareto-Monotonic (±48/±72 ULP)^3 + Exact Det Float32 TBN",
+    "improved_verts_count": 489,
+    "total_optimization_ops": 798,
+    "max_angular_dev_rad": 1.2416e-05,
+    "zero_regression": true,
+    "max_n_len_err": 1.9595184364007423e-08,
+    "max_n_len_err_delta_pct": -9.71,
+    "max_t_len_err": 2.6893847593356668e-08,
+    "max_t_len_err_delta_pct": -3.06,
+    "max_dot_err": 1.6700142935199835e-08,
+    "max_dot_err_delta_pct": -20.01,
+    "max_det_err": 6.997918533535596e-08,
+    "max_det_err_delta_pct": 0.0
+  },
+  "textures_plte8": {
+    "count": 4,
+    "total_png_bytes": 142236,
+    "bit_exact_lossless_vs_v44": true,
+    "pixel_diff_count": 0
+  },
+  "meshes": [
+    {
+      "id": "mesh_1_shrine_sun_plinth",
+      "name": "Shrine_Sun_Plinth",
+      "verts": 1321,
+      "tris": 912,
+      "ao_mean": 0.5768,
+      "tbn_n_max": 1.5622609428334044e-08,
+      "tbn_t_max": 2.6893847593356668e-08,
+      "tbn_dot_max": 1.1977728380287031e-08,
+      "tbn_det_max": 6.410029396164418e-08
+    },
+    {
+      "id": "mesh_2_hero_ngoclu_bronze_drum",
+      "name": "Hero_NgocLu_Bronze_Drum",
+      "verts": 1257,
+      "tris": 916,
+      "ao_mean": 0.4569,
+      "tbn_n_max": 1.9595184364007423e-08,
+      "tbn_t_max": 2.4798647135781948e-08,
+      "tbn_dot_max": 1.348456470096071e-08,
+      "tbn_det_max": 6.783633810236722e-08
+    },
+    {
+      "id": "mesh_3_ceremonial_pavilion_pillars",
+      "name": "Ceremonial_Pavilion_Pillars",
+      "verts": 1332,
+      "tris": 1008,
+      "ao_mean": 0.4997,
+      "tbn_n_max": 1.6959084914169864e-08,
+      "tbn_t_max": 2.503257845454243e-08,
+      "tbn_dot_max": 1.6700142935199835e-08,
+      "tbn_det_max": 6.997918533535596e-08
+    },
+    {
+      "id": "mesh_4_sacred_braziers_emissive",
+      "name": "Sacred_Braziers_Emissive",
+      "verts": 912,
+      "tris": 664,
+      "ao_mean": 0.4213,
+      "tbn_n_max": 1.711222463729456e-08,
+      "tbn_t_max": 1.7112551375930707e-08,
+      "tbn_dot_max": 1.4069549303385998e-08,
+      "tbn_det_max": 3.303201612236961e-08
+    }
+  ]
+}

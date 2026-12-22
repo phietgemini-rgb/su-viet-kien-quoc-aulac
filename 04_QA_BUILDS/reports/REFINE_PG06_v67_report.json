@@ -1,0 +1,131 @@
+{
+  "schema_version": "2.1.0",
+  "version": "67.0.0",
+  "task_id": "REFINE_PG06_v67",
+  "asset_slot": "PG06",
+  "wave": "v67",
+  "wave_milestone": "WAVE_V67_MAINLINE_3D_BUILDINGS_OPENER_HOME_FLAGSHIP_PG30_V84_316_TRIAD_PASS",
+  "worker_id": "pg06_1c28",
+  "schedule_name": "AULAC PG06",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-22T13:01:00Z",
+  "completed_at_utc": "2026-12-22T13:03:00Z",
+  "elapsed_seconds": 3.81,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v84.0.0",
+    "milestone": "WAVE v66 GUARD (316 TRIAD / 312 SELF-TESTS)",
+    "script_filename": "qa_buildings_env_audit_pack_v84.py",
+    "drive_id": "1TiAVkSiIB9pDo0yZEFxPtqW74ksjW5ik",
+    "sha256": "2fd634839f0e140b75604fa2875fa45210e9f7336332eedf987150c3c9f65d3e",
+    "glb_gates_passed": 162,
+    "glb_gates_total": 162,
+    "json_gates_passed": 77,
+    "json_gates_total": 77,
+    "jpg_gates_passed": 77,
+    "jpg_gates_total": 77,
+    "triad_passed": 316,
+    "triad_total": 316,
+    "self_tests_passed": 312,
+    "self_tests_total": 312
+  },
+  "asset_metadata": {
+    "category": "buildings",
+    "asset_name": "Nha San Dan Au Lac L1-L3",
+    "baseline_version": "66.0.0",
+    "baseline_filename": "bld_house_l1_l3_v66.glb",
+    "baseline_drive_id": "1oGD6AgPSRSJlfgDY5SC2hK8Lm0CnjMT1",
+    "baseline_size_bytes": 482668,
+    "output_filename": "bld_house_l1_l3_v67.glb",
+    "output_size_bytes": 482668,
+    "delta_bytes": 0,
+    "json_chunk_bytes": 4180,
+    "bin_chunk_bytes": 478460,
+    "output_sha256": "6518e16d98fa93185396a518f645e3c529915a44cb03ecfe023349d4bae5b3bc",
+    "triangles": 3500,
+    "vertices": 6838,
+    "tiers": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "qa_image_filename": "PG06_house_l1_l3_v67_qa.jpg",
+    "qa_image_size_bytes": 468320,
+    "qa_image_sha256": "3fcdb9aeb4199aaca6a884ee3237334256370bbbea5755fb93a70a101601a1b5",
+    "lock_drive_id": "1ShxN7Be1LKAhuUFAqzprBheFUA2Z0J9M"
+  },
+  "tbn_optimization": {
+    "solver": "C++17 OpenMP 3-Stage SO(3) Tangent-Disk 131x131 + 10,001-pt Orthogonal Circle + Joint 3x3x3 ULP Strict 4/4 Pareto",
+    "solver_seconds": 1.97,
+    "optimized_groups": 604,
+    "total_groups": 2141,
+    "optimized_vertices": 810,
+    "total_vertices": 6838,
+    "max_angular_deviation_rad": 0.0034965,
+    "zero_regression": true,
+    "before": {
+      "n_dev": 8.348954860792901e-11,
+      "t_dev": 9.129363931492662e-11,
+      "nt_ortho": 8.158607123220918e-11,
+      "det_dev": 9.361433850330059e-11
+    },
+    "after": {
+      "n_dev": 6.853895229141926e-11,
+      "t_dev": 7.755440734058539e-11,
+      "nt_ortho": 7.695644121952228e-11,
+      "det_dev": 7.987588368507659e-11
+    },
+    "delta_pct": {
+      "n_dev": -17.91,
+      "t_dev": -15.05,
+      "nt_ortho": -5.67,
+      "det_dev": -14.68
+    },
+    "per_mesh": [
+      {
+        "name": "House_Stilt_Thatch_L1",
+        "verts": 1833,
+        "tris": 986,
+        "dn": 6.853895229141926e-11,
+        "dt": 6.263167762199373e-11,
+        "nt": 7.39051042586425e-11,
+        "dd": 7.987588368507659e-11
+      },
+      {
+        "name": "House_LimWood_Veranda_L2",
+        "verts": 1998,
+        "tris": 1006,
+        "dn": 6.207034886074325e-11,
+        "dt": 7.209055574719514e-11,
+        "nt": 7.036388138814686e-11,
+        "dd": 7.424016956747437e-11
+      },
+      {
+        "name": "House_Noble_LacHau_L3",
+        "verts": 3007,
+        "tris": 1508,
+        "dn": 6.341860370184804e-11,
+        "dt": 7.755440734058539e-11,
+        "nt": 7.695644121952228e-11,
+        "dd": 7.666778323311974e-11
+      }
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV67UBO",
+    "presets_drive_id": "1WXZmP7Yi8KUbfOCBWWaJioclXbEYmnA3",
+    "std140_bytes": 4128,
+    "vec4_slots": 258,
+    "uniform_count": 260,
+    "new_slots": [
+      "S254",
+      "S255",
+      "S256",
+      "S257"
+    ],
+    "rts_rim_contrast_range_x": [
+      8.02,
+      9.52
+    ],
+    "max_lfo_hz": 0.42,
+    "max_aces_peak_luma": 0.901
+  },
+  "status": "PASS"
+}

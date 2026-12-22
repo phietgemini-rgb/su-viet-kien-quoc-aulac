@@ -1,0 +1,79 @@
+{
+  "version": "62.0.0",
+  "job_id": "REFINE_PG30_v62",
+  "task_id": "PG30",
+  "worker_id": "pg30_441c",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "audit_pack_version": "62.0.0",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "ubo_contract": {
+    "name": "AuLacLightingV54UBO",
+    "std140_bytes": 3296,
+    "vec4_slots": 206,
+    "uniform_count": 208,
+    "new_slots": "202-205"
+  },
+  "resolver_range": "v310 -> v1",
+  "triad_hard_gates": {
+    "total": 228,
+    "passed": 228,
+    "glb_gates": "118/118",
+    "json_gates": "55/55",
+    "jpg_gates": "55/55",
+    "new_v62_gates": [
+      "G117_GLB_TEXTURE_SOURCE_AND_SAMPLER_VALID_INDICES_GUARD",
+      "G118_GLB_IMAGE_MIME_PNG_AND_EMBEDDED_BUFFERVIEW_ONLY_GUARD",
+      "J55_JSON_VALID_ROOT_OBJECT_AND_NO_TRAILING_GARBAGE_GUARD",
+      "I55_JPEG_VALID_EOI_EXACT_END_AND_NO_EMPTY_SCAN_DATA_GUARD"
+    ]
+  },
+  "self_tests": {
+    "total": 224,
+    "passed": 224,
+    "all_pass": true,
+    "new_v62_tests": [
+      "T221_GLB_G117_OUT_OF_RANGE_TEXTURE_SOURCE_REJECTED",
+      "T222_GLB_G118_EXTERNAL_IMAGE_URI_REJECTED",
+      "T223_JSON_J55_NON_OBJECT_ROOT_REJECTED",
+      "T224_JPG_I55_TRAILING_GARBAGE_AFTER_EOI_REJECTED"
+    ]
+  },
+  "live_wave_v54_benchmarks": {
+    "glb_target": "bld_barracks_l1_l3_v54.glb",
+    "glb_bytes": 514776,
+    "glb_triangles": 3500,
+    "glb_draw_calls": 1,
+    "glb_gates_passed": 118,
+    "glb_gates_total": 118,
+    "json_target": "buildings_catalog_v54.json",
+    "json_bytes": 841560,
+    "json_top_level_keys": 356,
+    "json_depth": 7,
+    "json_gates_passed": 55,
+    "json_gates_total": 55,
+    "jpg_target": "PG30_audit_v62_qa.jpg",
+    "jpg_bytes": 1063791,
+    "jpg_resolution": "1600x1200",
+    "jpg_laplacian_sharpness": 12947.91,
+    "jpg_luma_entropy_bits": 4.724,
+    "jpg_gates_passed": 55,
+    "jpg_gates_total": 55
+  },
+  "deliverables": {
+    "script": {
+      "filename": "qa_buildings_env_audit_pack_v62.py",
+      "bytes": 456659,
+      "lines": 9588,
+      "sha256": "69bdc3e202d35481b3d7c6455783fa18afc84cdd238a595833b58ff946c10f33"
+    },
+    "contact_sheet": {
+      "filename": "PG30_audit_v62_qa.jpg",
+      "bytes": 1063791,
+      "sha256": "04e4470a2941e93cabd1deb627756c347b0d2ab01c9613b02acaec2e358a8ace"
+    }
+  },
+  "started_at_utc": "2026-12-21T08:09:30Z",
+  "completed_at_utc": "2026-12-21T08:11:07Z"
+}

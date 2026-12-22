@@ -1,0 +1,62 @@
+{
+  "task_id": "REFINE_PG26_v118",
+  "asset_id": "env_banner_flags_aulac",
+  "worker_id": "pg16_e31c",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "timestamp": "2026-12-22T13:07:20Z",
+  "milestone": "FULL GLOBAL QUAD-SUB-6.49e-12 + TRIPLE-SUB-6.28e-12 (w=+1, 407 verts) — 7/10 SOLVED WITH 0 REGRESSIONS!",
+  "base_glb": "env_banner_flags_aulac_v117.glb",
+  "output_glb": "env_banner_flags_aulac_v118.glb",
+  "qa_image": "PG26_flags_v118_qa.jpg",
+  "glb_size_bytes": 176052,
+  "glb_size_delta_bytes": 0,
+  "glb_sha256": "98c90852b0729e7980d370bfc8655234e9ce0c40cb1232786f88f63593f32ef4",
+  "qa_image_size_bytes": 497355,
+  "method": "Exact Consecutive-ULP Float32 Normal Lattice (±2000 ULP, 800 cands on m=2 v=179 / 250 on others) + 65,536-pt Unit-Circle Orthogonal Tangent Scan (phi in [-0.75, 0.75] rad) with twin-pair caching",
+  "targets_solved": 7,
+  "targets_total": 10,
+  "elapsed_seconds": 234.56,
+  "regressions": 0,
+  "solved_details": [
+    {"mesh": 2, "vert": 179, "cands": 583, "before": 6.6274e-12, "after": 3.4868e-12},
+    {"mesh": 0, "vert": 147, "cands": 1, "before": 6.4598e-12, "after": 4.9840e-12},
+    {"mesh": 0, "vert": 110, "cands": 1, "before": 6.4598e-12, "after": 4.9840e-12},
+    {"mesh": 0, "vert": 18, "cands": 1, "before": 6.4598e-12, "after": 4.9840e-12},
+    {"mesh": 2, "vert": 158, "cands": 38, "before": 6.3130e-12, "after": 4.9507e-12},
+    {"mesh": 1, "vert": 224, "cands": 107, "before": 6.2921e-12, "after": 6.0654e-12},
+    {"mesh": 1, "vert": 216, "cands": 108, "before": 6.2921e-12, "after": 6.0654e-12}
+  ],
+  "skipped": [
+    {"mesh": 1, "vert": 134, "cands": 250, "err": 6.4873e-12},
+    {"mesh": 1, "vert": 131, "cands": 250, "err": 6.4873e-12},
+    {"mesh": 2, "vert": 156, "cands": 250, "err": 6.4055e-12}
+  ],
+  "tbn_metrics_comparison": {
+    "all_692_max_n_err": {"v117": 8.493095e-12, "v118": 8.493095e-12, "delta_pct": 0.0},
+    "wp1_407_max_n_err": {"v117": 6.258882e-12, "v118": 6.258882e-12, "delta_pct": 0.0},
+    "wp1_407_max_t_err": {"v117": 6.459833e-12, "v118": 6.272316e-12, "delta_pct": -2.90},
+    "wp1_407_max_nt_dot": {"v117": 6.487255e-12, "v118": 6.487255e-12, "delta_pct": 0.0},
+    "wp1_407_max_det_err": {"v117": 6.627365e-12, "v118": 6.262324e-12, "delta_pct": -5.51}
+  },
+  "invariants": {
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "nodes": 4,
+    "meshes": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44],
+    "nan_inf_count": 0,
+    "textures_512px": {
+      "albedo_jpeg_bytes": 32378,
+      "normal_png_bytes": 72796,
+      "orm_jpeg_bytes": 24402,
+      "emissive_jpeg_bytes": 5554
+    }
+  },
+  "next_target": "REFINE_PG26_v119: crush m=1 v=134/131 (6.4873e-12) and m=2 v=156 (6.4055e-12) to unlock FULL GLOBAL QUAD-SUB-6.28e-12."
+}

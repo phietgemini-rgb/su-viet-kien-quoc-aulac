@@ -1,0 +1,87 @@
+{
+  "task_id": "REFINE_PG15_v59",
+  "worker_id": "pg15_f82a",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_id": "PG15_WATCHTOWER_BELL",
+  "timestamp_utc": "2026-12-19T22:33:05Z",
+  "status": "COMPLETED_QA_PASS",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "base_asset": {
+    "filename": "bld_watchtower_bell_v58.glb",
+    "drive_file_id": "1lXLSMiv1Vo915QXL-7tRtUEe40sg1Vlu",
+    "bytes": 679928
+  },
+  "output_asset": {
+    "filename": "bld_watchtower_bell_v59.glb",
+    "drive_file_id": "1XUNM82Xyh5IZoiMgPU_Cln50j3bvz3m3",
+    "bytes": 679548,
+    "kb": 663.62,
+    "mb": 0.6481,
+    "delta_bytes_vs_v58": -380,
+    "delta_pct_vs_v58": -0.0559,
+    "sha256": "f95485adc78a1f32c81dd8ded51266b661cec9e3cac4300259c5f63c0a84c56d"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG15_watchtower_qa_v59.jpg",
+    "drive_file_id": "1SCuZ1KuNT1bI5kCtdbB6pbnlDejXvS8W",
+    "bytes": 220233,
+    "resolution": "1440x960",
+    "format": "JPEG Q95",
+    "visual_qa_status": "PASS"
+  },
+  "lock_file": {
+    "filename": "REFINE_PG15_v59.lock.json",
+    "drive_file_id": "1p1Fhjpo1JjPqOQ8h1Ok5b34Mpw6IoCUC"
+  },
+  "upgrade_highlights": [
+    "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO cutting bufferViews from 12 down to 6 (-50% vs v58 / -78.6% vs v52's 28 BVs) and setting a new all-time GLB size record: 679,548 B (-380 B / -0.0559% vs v58, -860 B vs v52)",
+    "Shattered <5,000 B JSON barrier: 4,901 B raw / 4,904 B padded (down -380 B from 5,284 B padded), 0 B BIN bloat, G61 explicit mode=4, G62 acyclic scene graph, 0 extensions",
+    "Coupled Joint 3D +/-8 ULP Float32 Normal+Tangent TBN (top-112x112 = 12,544 pairs/vert across 602 refined verts): new records on max_nrm_dev=2.395106e-08, max_tan_dev=2.891612e-08 (<2.90e-08), max_det_dev=6.844065e-08, with max_ortho_err=2.683556e-08"
+  ],
+  "geometry_and_metrics": {
+    "total_tris": 3500,
+    "total_verts": 7073,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "draw_calls": 4,
+    "groups": {
+      "Foundation_RammedEarth": 288,
+      "Timber_Tower_Structure": 1086,
+      "Curved_Terracotta_Roof": 390,
+      "DongSon_Drum_And_Beacon": 1736
+    },
+    "vertex_layout": "Unified single 52-byte interleaved VBO (BV0) + Unified UINT16 IBO (BV1)",
+    "buffer_views": 6,
+    "bin_bytes": 674616,
+    "json_bytes": 4901,
+    "json_padded_bytes": 4904,
+    "acyclic_graph": true,
+    "explicit_mode4": true,
+    "bbox_min": [-3.975, 0.0, -3.445],
+    "bbox_max": [3.975, 11.13, 3.445],
+    "pivot_center_x": 0.0,
+    "pivot_min_y": 0.0,
+    "pivot_center_z": 0.0,
+    "vertex_ao_min": 0.502,
+    "vertex_ao_mean": 0.6821,
+    "vertex_ao_max": 0.9882,
+    "nan_inf": 0,
+    "coupled_pm8_refined_verts": 602,
+    "max_nrm_dev": 2.3951055139193045e-08,
+    "max_tan_dev": 2.8916119831912113e-08,
+    "max_ortho_err": 2.6835556690002482e-08,
+    "max_det_dev": 6.844065458810888e-08,
+    "cache_misses_32": 7071,
+    "global_atvr": 0.9997,
+    "global_acmr": 2.0203
+  },
+  "textures_plte8_bit_exact": {
+    "img_0_atlas_albedo_bytes": 106057,
+    "img_1_atlas_normal_bytes": 134826,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_map_mean_dev": 1.5e-05,
+    "img_2_atlas_orm_bytes": 37343,
+    "img_3_atlas_emissive_bytes": 7585
+  }
+}

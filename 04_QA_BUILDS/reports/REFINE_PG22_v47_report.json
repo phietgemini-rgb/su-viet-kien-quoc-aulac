@@ -1,0 +1,115 @@
+{
+  "job_id": "REFINE_PG22_v47",
+  "asset_id": "PG22",
+  "asset_name": "env_banyan_ancient_trees.glb",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg22_7346",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "version": "v47.0",
+  "status": "QA_PASS",
+  "completed_at_utc": "2026-12-19T11:33:55Z",
+  "deliverables": {
+    "glb": {
+      "file_name": "env_banyan_ancient_trees.glb",
+      "drive_file_id": "1U8Xi-js5XAlCjtJCrZ5f0JDoGAC7Z3XV",
+      "view_url": "https://drive.google.com/file/d/1U8Xi-js5XAlCjtJCrZ5f0JDoGAC7Z3XV/view?usp=drivesdk",
+      "size_bytes": 373172,
+      "size_kb": 364.4,
+      "delta_vs_v46_bytes": -6252,
+      "delta_vs_v46_pct": -1.65,
+      "budget_max_bytes": 1048576,
+      "sha256": "fdc40439cd47deb1cb978bbbf609fb292bd7b11d502bbe0b6188a641ef1c8eab"
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG22_trees_v47_qa.jpg",
+      "drive_file_id": "1QLwmNYOcpmb1-kOzLErpH9wZplGih-vt",
+      "view_url": "https://drive.google.com/file/d/1QLwmNYOcpmb1-kOzLErpH9wZplGih-vt/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 733270,
+      "size_kb": 716.1,
+      "sha256": "baa68901fc29fe1c9d37abaddb9dd4311e633bea4b057ee05db9b48bd3225bb7"
+    },
+    "lock_file": {
+      "file_name": "REFINE_PG22_v47.lock.json",
+      "drive_file_id": "1FhxzN61HTrfYpVXleV2j_EaxKeUCOyAy",
+      "view_url": "https://drive.google.com/file/d/1FhxzN61HTrfYpVXleV2j_EaxKeUCOyAy/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "format": "binary glTF 2.0",
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m, bottom-center pivot (0.0, 0.0, 0.0)",
+    "total_triangles": 1492,
+    "triangle_budget_max": 1500,
+    "total_vertices": 2417,
+    "draw_calls": 3,
+    "materials": 1,
+    "textures": 4,
+    "creased_normals_max_deg": 35,
+    "nan_inf_count": 0,
+    "validation_passed": true,
+    "tbn_orthonormalization": {
+      "method": "Float64 3-Pass Gram-Schmidt Orthonormalization",
+      "max_unit_len_err": 4.049e-08,
+      "max_ortho_err": 4.059e-08
+    },
+    "vertex_ao_color_0": {
+      "enabled": true,
+      "encoding": "VEC4 UNSIGNED_BYTE normalized (core glTF 2.0, 0 extensions)",
+      "method": "128-Ray Fibonacci Hemisphere Moller-Trumbore 3-Bounce Sky-Horizon Weighted Indirect Radiosity AO",
+      "total_rays": 309376,
+      "overall_mean": 0.8150,
+      "per_node_mean": {
+        "Tree_Banyan_Ancient": 0.7801,
+        "Tree_Kapok_Red": 0.8321,
+        "Reeds_Riverbank": 0.8241
+      }
+    },
+    "nodes": [
+      {
+        "name": "Tree_Banyan_Ancient",
+        "triangles": 445,
+        "vertices": 696,
+        "bounds_m": [7.076, 7.494, 6.423],
+        "pivot_min_y": 0.0,
+        "scene_translation": [0.0, 0.0, 0.0],
+        "color_0_ao_mean": 0.7801
+      },
+      {
+        "name": "Tree_Kapok_Red",
+        "triangles": 679,
+        "vertices": 1078,
+        "bounds_m": [6.042, 9.497, 5.912],
+        "pivot_min_y": 0.0,
+        "scene_translation": [8.4, 0.0, -1.2],
+        "color_0_ao_mean": 0.8321
+      },
+      {
+        "name": "Reeds_Riverbank",
+        "triangles": 368,
+        "vertices": 643,
+        "bounds_m": [1.869, 2.423, 1.636],
+        "pivot_min_y": 0.0,
+        "scene_translation": [3.9, 0.0, 4.4],
+        "color_0_ao_mean": 0.8241
+      }
+    ],
+    "embedded_textures": {
+      "compression": "4/4 PLTE8 (mode=P) 4-Ordering (Luminance, Frequency, Morton-3D RGB, 2-Opt TSP) Adaptive-Filter Zopfli-50 Pure Lossless PNG",
+      "albedo_512_bytes": 67747,
+      "normal_512_bytes": 127538,
+      "normal_map_max_dev": 0.000015,
+      "normal_map_rms_dev": 0.000015,
+      "orm_512_bytes": 37279,
+      "emissive_256_bytes": 971
+    }
+  },
+  "v47_upgrades": [
+    "128-Ray Fibonacci Hemisphere 3-Bounce Sky-Horizon Weighted Indirect Radiosity COLOR_0 AO (309,376 tia — gấp 2× v46, mean tổng 0.8150: Banyan 0.7801, Kapok 0.8321, Reeds 0.8241) mang lại chiều sâu tán lá & bóng tiếp đất tự nhiên.",
+    "4-Ordering (Luminance, Frequency, Morton-3D RGB, 2-Opt TSP) + Zopfli-50 Adaptive-Filter PLTE8 Pure Lossless PNG: phá mốc <365 KB xuống 373,172 B (364.4 KB, giảm -6,252 B / -1.65% so với v46) với Albedo 67,747 B, Normal 127,538 B, Emissive 971 B (<1 KB).",
+    "Float64 3-Pass Gram-Schmidt TBN Orthonormalization: giữ max_unit_len_err = 4.049e-08 và kéo max_ortho_err xuống 4.059e-08 (giảm từ 5.714e-08 ở v46), cùng sàn pháp tuyến 8-bit normal_map_max_dev = 0.000015.",
+    "Nâng cấp sắc độ hội họa Painterly v47: vỏ đa power 0.47, 860 nét lá + 316 đốm nắng đỉnh tán, 584 chùm hoa gạo đỏ điểm nhị vàng & ánh đèn miếu hổ phách ấm."
+  ]
+}

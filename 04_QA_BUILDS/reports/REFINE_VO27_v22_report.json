@@ -1,0 +1,93 @@
+{
+  "schema_version": "22.0.0",
+  "task_id": "VO27_v22",
+  "base_task_id": "VO27",
+  "phase": "phase_22_celestial_mythic_v22",
+  "release_candidate": "rc-steam-2.2-v22",
+  "release_tier": "celestial-mythic-v22",
+  "celestial_mythic_api": "2.2.0",
+  "worker_id": "vo27_d8f2",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at_utc": "2026-12-18T13:05:25Z",
+  "style_contract_version": "2.0.0",
+  "v4_masterwork_socket_and_bounds_registry": {
+    "synced_sockets_min": 40,
+    "synced_scene_nodes_min": 44,
+    "new_v22_sockets": [
+      "Socket_Celestial_AstralHalo",
+      "Socket_Mythic_DragonSpire"
+    ],
+    "new_v22_scene_nodes": [
+      "Node_Celestial_AstralHaloRig",
+      "Node_Mythic_DragonSpireStage"
+    ]
+  },
+  "v22_celestial_mythic": {
+    "global_export": "window.SVKQ_VFX_EXT",
+    "threejs_compat": "r128",
+    "signatures": {
+      "v22": "731a3243",
+      "v21": "338d5263",
+      "v20": "691facf5"
+    },
+    "self_check": {
+      "function": "runCelestialMythicSelfCheck",
+      "passed": true,
+      "passed_count": 70,
+      "total_count": 70
+    },
+    "celestial_mythic_suites": [
+      "celestial_1_lac_long_quan_astral_halo",
+      "celestial_2_au_co_mythic_dragon_spire",
+      "celestial_3_co_loa_starlight_barrage",
+      "celestial_4_au_lac_celestial_finale"
+    ],
+    "steam_cloud": {
+      "schema": "svkq.vfx.v22",
+      "bytes": 140,
+      "max_bytes": 2048,
+      "auto_migration_from": ["v21", "v20", "v19", "v18", "v17", "v16", "v15", "v14", "v13", "v12", "v11", "v10", "v9", "v8"]
+    },
+    "benchmark": {
+      "frames": 1920,
+      "waves": 16,
+      "total_units": 5560,
+      "seed": 20271022,
+      "fixed_gpu_draw_calls": 4,
+      "desync_count": 0,
+      "nan_inf_count": 0,
+      "dispose_zero_leak": true,
+      "p95_ms": {
+        "SteamDeck_OLED_90Hz": 8.48,
+        "SteamDeck_OLED_60FPS": 12.34,
+        "SteamDeck_OLED_120Hz": 7.52,
+        "NextGen_Console_120Hz_RT": 7.24,
+        "Desktop_4K_HDR": 8.26,
+        "Ultrawide_21_9_HDR": 9.08
+      }
+    },
+    "auditor": {
+      "script": "qa_units_ui_audit_pack.py",
+      "version": "22.0.0",
+      "flags": "--tasks VO27 --strict-pbr --strict-v3..v22 --require-all --no-write",
+      "exit_code": 0,
+      "summary": "PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0"
+    }
+  },
+  "deliverables": {
+    "code_vfx_particles.js": {
+      "file_id": "1E36JDvyJE7sSlodV8Q5iDbaQMcDtOdf1",
+      "path": "03_SOURCE_CODE/vfx/code_vfx_particles.js",
+      "bytes": 365854,
+      "lines": 8763,
+      "sha256": "e7eff02d1cf4892e52d8f112d0c814b03578b574de709991e495f6ec3b9b88e1"
+    },
+    "VO27_vfx_particles_qa_v22.jpg": {
+      "file_id": "1JDW7_esNEJeuoM1q90ucMKLvILsq2pnA",
+      "path": "04_QA_BUILDS/contact_sheets/VO27_vfx_particles_qa_v22.jpg",
+      "bytes": 378136,
+      "dimensions": "1600x1080",
+      "sha256": "4167d283ad7cb33e6925084771767fbef3956f847398926069ece0f4e5c8675b"
+    }
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "task_id": "REFINE_PG05_v21",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC PG18",
+  "worker_id": "pg18_5a8d",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at": "2026-12-18T18:08:20Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "asset": {
+    "name": "Đại Điện Cổ Loa L1–L3 (bld_palace_l1_l3_v21.glb)",
+    "file_id": "1hOU11LNLJ7bdwbD80S00mZ3iZCyvPxfK",
+    "view_url": "https://drive.google.com/file/d/1hOU11LNLJ7bdwbD80S00mZ3iZCyvPxfK/view?usp=drivesdk",
+    "size_bytes": 435968,
+    "size_kb": 425.75,
+    "sha256": "b58a78f16465d072c3812ad61ea79894fe5af29cda3939e2e5e183e757b282b0",
+    "baseline_v20_file_id": "1cviSDrstemA1EKujBx21PjNLSgUE1QCv",
+    "baseline_v20_size_bytes": 457088,
+    "size_delta_bytes": -21120,
+    "size_delta_pct": -4.62
+  },
+  "contact_sheet": {
+    "name": "PG05_palace_qa_v21.jpg",
+    "file_id": "1MqLblZsSaC4JuUJtUW061akBWL-X4MD7",
+    "view_url": "https://drive.google.com/file/d/1MqLblZsSaC4JuUJtUW061akBWL-X4MD7/view?usp=drivesdk",
+    "resolution": "1600x1080",
+    "quality": "JPEG Q95",
+    "size_bytes": 512499,
+    "sha256": "10a1be9fec0f84f283ee41e1c22c9d2780b686eb4dcc632671625b1d50e5ef33",
+    "luma_std": 0.2455,
+    "luma_dyn": 0.8157
+  },
+  "geometry": {
+    "total_tris": 3460,
+    "poly_budget_max": 3500,
+    "culled_hidden_bottom_tris": 104,
+    "added_v21_detail_tris": 70,
+    "total_verts": 6331,
+    "draw_calls": 4,
+    "materials": 1,
+    "material_name": "Mat_PalaceCoLoa_StylizedPBR_v21",
+    "index_format": "100% UINT16",
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y_m": 0.0,
+    "nan_inf_oob": 0,
+    "tangent_space": "MikkTSpace VEC4 orthonormal (max_ortho_err=8.94e-8)",
+    "corner_smooth_ratio": 0.1035,
+    "non_cardinal_smooth_verts": 3250,
+    "levels": {
+      "Level_1": {"tris": 564, "verts": 968, "min_y": 0.0, "max_y": 5.68},
+      "Level_2": {"tris": 708, "verts": 1265, "min_y": 0.0, "max_y": 5.82},
+      "Level_3": {"tris": 1826, "verts": 3348, "min_y": 0.0, "max_y": 8.34},
+      "Palace_Emissive_FX": {"tris": 362, "verts": 750, "emissive_2250K_fixtures": 20}
+    }
+  },
+  "textures": {
+    "format": "512x512 Pure Lossless PNG (0 JPEG)",
+    "albedo_bytes": 36074,
+    "normal_24bit_rgb_bytes": 51498,
+    "orm_bytes": 17956,
+    "emissive_2250k_bytes": 716,
+    "normal_max_unit_dev": 0.004924,
+    "normal_mean_z": 0.9955
+  },
+  "v21_upgrades": [
+    "Lược bỏ 104 mặt đáy ẩn (ny < -0.995) trên nền đá/sàn tiếp đất và hàn đỉnh trùng chính xác, giảm 83 đỉnh và 34 tam giác so với v20.",
+    "Level 1: Bổ sung cặp trụ khung cửa gỗ chạm nổi (carved timber doorway jamb pilasters).",
+    "Level 2: Bổ sung cặp phù điêu mặt hổ phù đồng mạ vàng hai cánh cổng chính.",
+    "Level 3: Bổ sung xà ngang cửa rồng mạ vàng (royal portal gilded lintel beam) và cặp mặt hổ phù đồng mạ vàng trên chính điện.",
+    "Tối ưu nén Pure Lossless PNG (palette không suy hao trên Albedo/ORM/Emissive, giữ nguyên 24-bit RGB Normal map max_dev 0.004924), giảm dung lượng GLB xuống 435,968 B (-21,120 B / -4.62% so với v20)."
+  ],
+  "qa_verdict": "100/100 PASS"
+}

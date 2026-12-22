@@ -1,0 +1,76 @@
+{
+  "schema_version": "45.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "report_schema": "AULAC_PG14_QA_REPORT_v45.0.0",
+  "task_id": "REFINE_PG04_v45",
+  "asset_code": "PG04",
+  "asset_name": "Đặc tả Âm thanh & Nhạc nền Âu Lạc (Audio & SFX Spec v45.0.0)",
+  "wave": "v45",
+  "wave_closure_milestone": "WAVE_v45_30_OF_30_COMPLETE",
+  "worker_id": "pg14_e639",
+  "schedule": "AULAC_PG14",
+  "completed_utc": "2026-12-20T14:53:05Z",
+  "create_only_enforced": true,
+  "lock_file_id": "1AsytANjbq6komFGall6KEo_2G0Udg2pI",
+  "baseline_v44": {
+    "filename": "audio_sfx_spec_v44.json",
+    "file_id": "1gI8aM9e-gJgZLY4bG_VX_aOjavQjwyvo",
+    "bytes": 389655,
+    "top_level_keys": 193,
+    "sha256": "061bc6cac8e788da3bfb18d8a3b9564d881b03f16a2c485f5419789c867798a6"
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "audio_sfx_spec_v45.json",
+      "file_id": "1rclNEjNiO3kR3ihcDINSDiZoHJ7POsA6",
+      "view_url": "https://drive.google.com/file/d/1rclNEjNiO3kR3ihcDINSDiZoHJ7POsA6/view?usp=drivesdk",
+      "bytes": 392980,
+      "top_level_keys": 198,
+      "new_v45_keys": [
+        "co_loa_terracotta_roof_and_hoang_giang_reed_dew_acoustics_v45",
+        "lac_viet_bronze_halberd_and_watchfire_amber_audio_v45",
+        "v45_pentatonic_north_vietnam_modal_matrix",
+        "v45_cross_spec_sync_manifest",
+        "v45_dsp_stability_and_qa_gates"
+      ],
+      "max_depth": 7,
+      "sha256": "d947fa4c3c7f9baec542d0e964ae1729a61dd7acc875d9cbeb69559287b25875"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG04_audio_sfx_v45_qa.jpg",
+      "file_id": "1gH-3hlJBEaL8xKY_K0lWee4qGJVf2dbt",
+      "view_url": "https://drive.google.com/file/d/1gH-3hlJBEaL8xKY_K0lWee4qGJVf2dbt/view?usp=drivesdk",
+      "bytes": 458194,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "visual_qa_verified": true,
+      "sha256": "9ab243d95cee0938ee34369c32774cd5535e7efb6f0aa69377c7a3239407d835"
+    }
+  },
+  "audio_dsp_and_ubo_sync": {
+    "master_bus": "48 kHz / 24-bit PCM / -16.0 LUFS / -1.2 dBTP / DC 0.0 / 48 concurrent voices / 7 mixer buses",
+    "new_v45_procedural_sfx_events": 8,
+    "pentatonic_scale": "Ngu Cung Bac Bo D4-D5 (6 notes + 4 traditional instruments)",
+    "lighting_ubo": {
+      "name": "AuLacLightingV45UBO",
+      "source_file": "env_sky_lighting_presets.json",
+      "file_id": "1X71AKoYJNgRHfGxZxXIgvxEVSB_js-Jg",
+      "layout": "2,720 B std140 / 170 vec4 / 172 uniforms / Slots 166-169",
+      "max_coupled_lfo_hz": 0.8,
+      "aces_peak": 0.88,
+      "rts_rim_range": "6.46x-8.20x"
+    }
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v45.py",
+    "audit_pack_file_id": "12JNnNOCLjG2_9raOuQwd_fsvdKUFwhnx",
+    "audit_pack_version": "45.0.0",
+    "json_hard_gates": "38/38 PASS (J1..J38)",
+    "jpg_hard_gates": "38/38 PASS (I1..I38)",
+    "pg04_self_gates": "20/20 PASS (SG01..SG20)",
+    "combined_applicable_gates": "96/96 PASS",
+    "status": "CERTIFIED_PASS"
+  }
+}

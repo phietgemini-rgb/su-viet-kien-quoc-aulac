@@ -1,0 +1,112 @@
+{
+  "schema_version": "2.1.0",
+  "task_id": "REFINE_PG07_v86",
+  "asset_id": "PG07",
+  "asset_name": "Ruong Lua & Kho Thoc Co Loa (L1-L3)",
+  "milestone": "HISTORIC_MILESTONE_SUB9E12_NT_QUAD_SUB6_6E10_PG30_V56",
+  "version": "86.0.0",
+  "worker_id": "pg07_86c4",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-21T02:56:22Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism: Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "lighting_ubo": {
+    "ubo_name": "AuLacLightingV51UBO",
+    "extends": "AuLacLightingV50UBO",
+    "std140_bytes": 3104,
+    "vec4_slots": 194,
+    "uniform_count": 196,
+    "primary_bound_slots": [
+      "S190",
+      "S191",
+      "S193"
+    ]
+  },
+  "deliverables": {
+    "glb_model": {
+      "filename": "bld_rice_farm_l1_l3_v86.glb",
+      "size_bytes": 787060,
+      "size_kb": 768.61,
+      "delta_bytes_vs_v85": 0,
+      "sha256": "30a57ca947698ff353beeff33fbe52236b8f329f4c8f715a5bd37b5daefe3bd1"
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG07_farm_v86_qa.jpg",
+      "dimensions": "1600x1067",
+      "format": "JPEG Q95 RGB 4:4:4",
+      "size_bytes": 724929,
+      "sha256": "e8ed4fb3a2f00c8d669aa3f97bbe54aaf9c03277be5367f0338c75cc0d63cc19"
+    }
+  },
+  "geometry_and_pbr": {
+    "gltf_version": "2.0 Core (0 extensions)",
+    "vbo_stride_bytes": 48,
+    "vbo_buffer_view": 13,
+    "ibo_bytes": 21000,
+    "ibo_buffer_view": 14,
+    "triangles_total": 3500,
+    "triangles_by_tier": {
+      "Level_1": 644,
+      "Level_2": 948,
+      "Level_3": 1908
+    },
+    "vertices_total": 6884,
+    "draw_calls_per_tier": 4,
+    "textures_embedded": 13,
+    "textures_bit_exact_preserved": true,
+    "radiosity_ao": {
+      "rays_per_vertex": 1024,
+      "bounces": 7,
+      "total_rays": 7049216,
+      "mean_ao": 0.5661
+    }
+  },
+  "tbn_optimization": {
+    "algorithm": "3-Pass 260K/480K/300K-Angle Orthogonal Circle-N (+-1 ULP Dominant-Axis) + Small-Component Exact-Ortho T_s (+-1 ULP) Strict-Pareto Sniper",
+    "milestone_badge": "HISTORIC SUB-9E12 |N.T| & QUAD-SUB6.6E10",
+    "improved_vertices": 113,
+    "improved_groups": 84,
+    "regressions": 0,
+    "max_angular_deviation_rad": 0.0003544918387035827,
+    "baseline_v85": {
+      "max_n_err": 3.150333327539556e-10,
+      "max_t_err": 2.5545565662810077e-11,
+      "max_nt_err": 1.0781708859042283e-11,
+      "max_det_err": 6.510068040199712e-10
+    },
+    "achieved_v86": {
+      "max_n_err": 3.150333327539556e-10,
+      "max_t_err": 2.5545565662810077e-11,
+      "max_nt_err": 8.558487252230407e-12,
+      "max_det_err": 6.510068040199712e-10
+    },
+    "improvement_pct": {
+      "n_err_pct": 0.0,
+      "t_err_pct": 0.0,
+      "nt_err_pct": -20.62,
+      "det_err_pct": 0.0
+    }
+  },
+  "audit_verification": {
+    "official_audit_pack": "Official PG30 Audit Pack v56.0.0 (204 Triad Hard Gates / DOUBLE-CENTURY 200 Self-Tests)",
+    "audit_script_sha256": "4e1a149458213d64ec0991fc4909f500868a9c82397f771b09f1ee1e2086ba93",
+    "glb_gates_passed": 100,
+    "glb_gates_total": 106,
+    "glb_g105_pass": true,
+    "glb_g106_pass": true,
+    "glb_single_atlas_note": "PG07 natively uses 13 embedded textures; 6 single-atlas 4-PNG checks are architectural N/A",
+    "jpg_gates_passed": 49,
+    "jpg_gates_total": 49,
+    "jpg_i49_pass": true,
+    "json_gates_passed": 49,
+    "json_gates_total": 49,
+    "json_j49_pass": true,
+    "pg07_hard_gates": "86/86 PASS"
+  },
+  "qa_visual_check": {
+    "panels": 6,
+    "jpg_size_bytes": 724929,
+    "jpg_sha256": "e8ed4fb3a2f00c8d669aa3f97bbe54aaf9c03277be5367f0338c75cc0d63cc19",
+    "banner_verified_accurate": true
+  }
+}

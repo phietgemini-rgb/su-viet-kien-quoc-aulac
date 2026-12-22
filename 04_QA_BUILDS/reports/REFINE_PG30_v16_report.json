@@ -1,0 +1,83 @@
+{
+  "job_id": "REFINE_PG30_v16",
+  "task_id": "PG30",
+  "wave": "Phase2_v16",
+  "version": "16.0.0",
+  "supersedes_version": "15.0.0",
+  "supersedes_asset_id": "1HRWSeo1azQ2E-KAx4Vw_k1d-54F6zZYg",
+  "supersedes_report_id": "1aiR8VsQXmYgzzZAmq-HfGTLh3FJJ24Dh",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "worker_id": "pg30_7b4d",
+  "schedule": "AULAC_PG30",
+  "account": "phiet.gemini@gmail.com",
+  "lock_file_id": "1a1KwDLGdNv6D17OapnB_3x1KtSFz5H88",
+  "started_at_utc": "2026-12-18T09:16:15Z",
+  "completed_at_utc": "2026-12-18T09:19:00Z",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "audit_pack_script": {
+      "filename": "qa_buildings_env_audit_pack_v16.py",
+      "drive_file_id": "1ViDslgTRW2dNDHeFBN4jxRzKnYCFeexG",
+      "view_url": "https://drive.google.com/file/d/1ViDslgTRW2dNDHeFBN4jxRzKnYCFeexG/view?usp=drivesdk",
+      "folder_id": "1v_AIDtexnY-Vej-ryKzjgV15-RIr5oZP",
+      "version": "16.0.0",
+      "bytes": 63037,
+      "lines": 1370,
+      "sha256": "554e2d1cdbd88a73003b275f349aa6a8db59b211488133110e71550080e83a85",
+      "max_version_resolve": 40
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v16_qa.jpg",
+      "drive_file_id": "1DkHI822dgnANRhWDNzhUCdMwilkimp2v",
+      "view_url": "https://drive.google.com/file/d/1DkHI822dgnANRhWDNzhUCdMwilkimp2v/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "format": "JPEG Q95 RGB",
+      "bytes": 664960,
+      "sha256": "4b3c584b43c6160f4fae6638025b5784011f866be7336a8e1352545bcad54b93",
+      "luma_dynamic_range": 0.7622,
+      "laplacian_sharpness": 5438.16,
+      "chroma_spread": 0.1047,
+      "luma_entropy_bits": 3.925,
+      "midtone_spread": 0.194,
+      "visually_inspected": true
+    }
+  },
+  "v16_upgrades": [
+    "G25_CREASED_BEVEL_DIHEDRAL_38DEG_GUARD: verifies outward smooth-normal triangle winding consistency (mean dot >= 0.50, flipped faces <= 15%) for Stylized PBR v2.0 creased bevels",
+    "G26_PBR_ORM_CHANNEL_SANITY_AND_BUFFER_PACK_GUARD: verifies embedded ORM roughness channel mean within [0.15..0.99] painterly band and BIN chunk packing hygiene (<= 4B alignment pad, zero bloat)",
+    "J9_SEMVER_MONOTONIC_AND_NUMERIC_SANITY_GUARD: enforces SemVer schema_version/version format, strict parse_constant NaN/Infinity rejection, and non-negative numeric/monotonic bounds",
+    "I9_SHANNON_ENTROPY_AND_BORDER_CONTRAST_GUARD: verifies 8-bit luma Shannon entropy >= 2.8 bits and midtone spread (p90 - p10 >= 0.08) to reject flat synthetic sheets",
+    "Multi-version resolver extended to v40 -> v1; deterministic self-test suite expanded from 36/36 to 40/40 (T01..T40); redesigned zero-overlap 1600x1200 Triad QA Dashboard"
+  ],
+  "verification_gates": {
+    "triad_hard_gates_total": 44,
+    "self_tests": "40/40 PASS (100.0%)",
+    "live_glb_benchmark": {
+      "filename": "bld_house_l1_l3_v14.glb",
+      "gates": "26/26 PASS (100.0%)",
+      "tris": 3390,
+      "draw_calls": 1,
+      "mean_winding_dot": 0.9224,
+      "orm_roughness_mean": 0.6475,
+      "bin_bloat_bytes": 0
+    },
+    "live_json_benchmark": {
+      "filename": "aulac_lore_balance_v15.json",
+      "gates": "9/9 PASS (100.0%)",
+      "bytes": 91926,
+      "top_level_keys": 64,
+      "depth": 8
+    },
+    "self_jpg_benchmark": {
+      "filename": "PG30_audit_v16_qa.jpg",
+      "gates": "9/9 PASS (100.0%)",
+      "luma_entropy_bits": 3.925,
+      "laplacian_sharpness": 5438.16
+    }
+  }
+}

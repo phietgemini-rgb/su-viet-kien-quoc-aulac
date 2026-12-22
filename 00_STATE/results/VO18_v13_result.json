@@ -1,0 +1,92 @@
+{
+  "schema_version": "13.0.0",
+  "phase": "phase_13_expansion_dlc_v13",
+  "release_candidate": "rc-steam-1.3-v13",
+  "release_tier": "expansion-dlc-v13",
+  "target_profile": "SteamDeck_OLED_120Hz_Desktop_4K_Ultrawide_HDR",
+  "target_platforms": [
+    "SteamDeck_OLED_120Hz",
+    "SteamDeck_OLED_90Hz",
+    "Desktop_4K_Ready",
+    "Ultrawide_21_9_HDR"
+  ],
+  "task_id": "VO18",
+  "refine_task_id": "REFINE_VO18_v13",
+  "title": "Mô hình 3D Tháp công thành gỗ 3 tầng Quân Tần (enemy_qin_siege_tower.glb) — Pha 13 Expansion & DLC v13.0.0",
+  "lane": "3D_UNITS_ENEMY",
+  "owner": "phiet.veo01@gmail.com",
+  "worker_id": "vo18_v13_8c2d",
+  "schedule_name": "AULAC_VO18",
+  "lock_file_id": "1HAl3XVU2WLQR5AMrdIEPb2Tr2bKv0vNQ",
+  "previous_version_glb_id": "12vVQXHRiqO7uxMllTxHY1XF8gGxJvHYC",
+  "previous_result_id": "1l6l2tI6GqhKMXnRap5BUzCPZvKu4B01u",
+  "completed_at_utc": "2026-12-18T02:49:50Z",
+  "completed_at_vn": "2026-12-18T09:49:50+07:00",
+  "proposed_status": "ready_for_qa",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_siege_tower.glb",
+      "file_id": "1uiGMegRRlyzpO1BsIgcm1vpPgQ4ZiyiT",
+      "view_url": "https://drive.google.com/file/d/1uiGMegRRlyzpO1BsIgcm1vpPgQ4ZiyiT/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 550364,
+      "size_kb": 537.46,
+      "sha256": "b7d84142d0e5586164a37e1bf54be031ecad5ea92da10e9d2baa6709b72c35d6",
+      "metrics": {
+        "triangles": 1026,
+        "triangle_budget": 1200,
+        "vertices_indexed": 1972,
+        "draw_calls": 3,
+        "tangent_vec4_orthonormal": true,
+        "embedded_pbr_maps": 10,
+        "texture_tier": "v13_expansion_dlc_hd_4x512_6x256",
+        "emissive_factor_iron": [0.9, 0.43, 0.125],
+        "socket_count": 22,
+        "scene_nodes_total": 26,
+        "added_v13_sockets": [
+          "Socket_DLC_Siege_ShieldWall",
+          "Socket_DLC_Banner_SkinSlot"
+        ],
+        "dlc_expansion_api": "1.3.0",
+        "dlc_packs_supported": [
+          "dlc_nam_hai_naval",
+          "dlc_co_loa_chronicles"
+        ],
+        "streamer_safe_zero_dmca_audio": true,
+        "workshop_mod_api_version": "1.2.0",
+        "coop_2p_team_tint_ready": true,
+        "photo_mode_ready": true,
+        "replay_scrub_compatible": true,
+        "bounds_min_m": [-1.61, 0.0, -2.69],
+        "bounds_max_m": [1.61, 7.82, 2.69],
+        "pivot": [0.0, 0.0, 0.0],
+        "nan_inf_count": 0
+      }
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO18_qin_tower_qa.jpg",
+      "file_id": "1999W3FCRM9jx8t8F8VOvRnDNG22HSgMV",
+      "view_url": "https://drive.google.com/file/d/1999W3FCRM9jx8t8F8VOvRnDNG22HSgMV/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1040",
+      "jpeg_quality": 95,
+      "size_bytes": 284061,
+      "size_kb": 277.4,
+      "sha256": "9fdea6260d16e8a920ca77daafb344c61243548eacac54cd0132c4e505e82938"
+    }
+  ],
+  "v13_upgrades": [
+    "Mở rộng hệ điểm neo từ 20 lên đủ 22 Socket_* (26 scene nodes): bổ sung Socket_DLC_Siege_ShieldWall [0.0, 4.30, 1.38] (dlc_co_loa_chronicles) và Socket_DLC_Banner_SkinSlot [0.0, 7.65, -0.82] (DLC API 1.3.0)",
+    "Hiệu chuẩn vật liệu Mat_Qin_SiegeWood_v13, Mat_Qin_IronArmor_v13 (emissiveFactor [0.90, 0.43, 0.125]), Mat_Qin_CrimsonBanner_v13 và 3 bản đồ Albedo 512px JPEG Q90 (4:4:4) đạt 537.46 KB <= 600 KB",
+    "Cập nhật metadata 3 tầng (gltf.asset.extras + gltf.extras + Root_Qin_Siege_Tower.extras) chuẩn schema_version 13.0.0 / phase_13_expansion_dlc_v13 / rc-steam-1.3-v13 / expansion-dlc-v13 tương thích ngược toàn phần v2..v12",
+    "Xuất ảnh kiểm định đa góc VO18_qin_tower_qa.jpg (1600x1040 JPEG Q95) với đủ 22 điểm neo và kiểm duyệt thị giác sạch lỗi"
+  ],
+  "verification": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v12.0.0",
+    "auditor_file_id": "1-2OTN5yzwG013VvQhkTSASHASjmF6HEe",
+    "flags": "--tasks VO18 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --strict-v12 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "[VO30 QA] Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2: 1/1 | v3: 1/1 | v4: 1/1 | v5: 1/1 | v6: 1/1 | v7: 1/1 | v8: 1/1 | v9: 1/1 | v10: 1/1 | v11: 1/1 | v12: 1/1",
+    "visual_qa_verified": true
+  }
+}

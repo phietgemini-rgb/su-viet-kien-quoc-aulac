@@ -1,0 +1,102 @@
+{
+  "schema_version": "31.0.0",
+  "version": "31.0.0",
+  "job_id": "REFINE_PG12_v31",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "wave": "v31",
+  "worker_id": "pg12_7b4a",
+  "schedule": "AULAC_PG12",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-19T12:22:10Z",
+  "completed_at_utc": "2026-12-19T12:27:31Z",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "wave_milestone": "Wave v31 — PG12 Co Loa Straight & Corner Walls L1-L3 v31.0.0 (431,512 B / 421.40 KB, -1,456 B / -0.34% bit-exact 8-Ordering Zopfli-50 PLTE8 vs v30, 256-Ray 3-Bounce Indirect Radiosity COLOR_0 AO 1,470,464 rays, Forsyth ACMR-16, AuLacLightingV31UBO 1,824 B, 104/104 PASS Official PG30 v31.0.0)",
+  "supersedes": {
+    "previous_job_id": "REFINE_PG12_v30",
+    "previous_file_id": "1Lou3XnGerSRnQFEszAPyDiPh1yz-qwdY",
+    "previous_size_bytes": 432968,
+    "previous_size_kb": 422.82
+  },
+  "deliverables": {
+    "glb_asset": {
+      "filename": "bld_wall_straight_corner_v31.glb",
+      "drive_file_id": "1fqwxOhEYgzoEcOuYZUvGPla3lDmsL60c",
+      "view_url": "https://drive.google.com/file/d/1fqwxOhEYgzoEcOuYZUvGPla3lDmsL60c/view?usp=drivesdk",
+      "folder": "02_ASSETS_3D/buildings",
+      "size_bytes": 431512,
+      "size_kb": 421.4,
+      "delta_bytes_vs_v30": -1456,
+      "delta_pct_vs_v30": -0.34,
+      "sha256": "a1e4ad510a15c827ac7427b00a17490ec5a25ce2f435a84bcdc8133184610e2a",
+      "tris": 3056,
+      "verts": 5744,
+      "meshes": 6,
+      "draw_calls": 1,
+      "bin_bloat_bytes": 0,
+      "normal_map_max_dev": 1.5e-05,
+      "normal_neg_z_pct": 0.0,
+      "tbn_ortho_err": 3.89e-08,
+      "tbn_len_err": 4.5e-08,
+      "gpu_vertex_cache": {
+        "method": "Forsyth ACMR-16",
+        "acmr16_before": 1.9729,
+        "acmr16_after": 1.8875
+      },
+      "vertex_ao": {
+        "method": "256-Ray 3-Bounce Converged Indirect Radiosity Fibonacci Moller-Trumbore (Per-Module)",
+        "encoding": "COLOR_0 VEC4 UNSIGNED_BYTE normalized",
+        "total_rays": 1470464,
+        "mean_ao": 0.6029,
+        "min_ao": 0.28,
+        "max_ao": 1.0,
+        "b2_mean_delta": 0.07674,
+        "b3_mean_delta": 0.0281
+      },
+      "png_compression": {
+        "method": "8-Ordering (Morton3D + Spectral Fiedler + 2-Opt TSP) + 6-Filter + Zopfli-50 Pure Lossless PLTE8/4 (bit-exact 0px-diff)",
+        "orig_total_bytes": 107192,
+        "new_total_bytes": 105957,
+        "saved_bytes": -1235,
+        "albedo_bytes": 53838,
+        "normal_bytes": 24216,
+        "orm_bytes": 21013,
+        "emissive_bytes": 6890
+      },
+      "lighting_ubo_sync": {
+        "ubo_name": "AuLacLightingV31UBO",
+        "ubo_bytes": 1824,
+        "vec4_slots": 114,
+        "total_uniforms": 116,
+        "pg28_v31_file_id": "1X1NezRL5uQHbgUGqqP_qTlpZGCxYvQ0a",
+        "slots_110_113": [
+          "uCoLoaLateriteMoatCausticBounce",
+          "uDongSonLacquerGoldLeafSpec",
+          "uHoangGiangMorningMistScattering",
+          "uAuLacSiegeArrowFireTrailRim"
+        ]
+      }
+    },
+    "qa_contact_sheet": {
+      "filename": "PG12_wall_v31_qa.jpg",
+      "drive_file_id": "15LBfXRwfKTdW2BCP0dwM2DsxB8OSlc7q",
+      "view_url": "https://drive.google.com/file/d/15LBfXRwfKTdW2BCP0dwM2DsxB8OSlc7q/view?usp=drivesdk",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "size_bytes": 720080,
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF Orientation=1",
+      "sha256": "416bfeac5c5ef6140f6942133ca479c7f5f2054d8019ff719b98e23de94beec8"
+    }
+  },
+  "official_pg30_v31_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v31.py",
+    "audit_pack_version": "31.0.0",
+    "audit_pack_file_id": "1vjNcPRb9p2v-foN-kBQ_ppjIdnlKD9J4",
+    "glb_gates": "56/56 PASS",
+    "jpg_gates": "24/24 PASS",
+    "json_gates": "24/24 PASS",
+    "triad_total": "104/104 PASS",
+    "triad_score": 100.0
+  }
+}

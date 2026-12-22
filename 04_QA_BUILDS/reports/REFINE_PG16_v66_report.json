@@ -1,0 +1,94 @@
+{
+  "schema_version": "2.0.0",
+  "task_id": "REFINE_PG16_v66",
+  "wave": "v66",
+  "pool": "WAVE_v66_PRIORITY_POOL",
+  "schedule_slot": "AULAC_PG11",
+  "worker_id": "pg11_4e7b",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-22T10:31:00Z",
+  "asset": {
+    "id": "PG16",
+    "name": "De Bao & Cong Thoat Nuoc Co Loa L1-L3",
+    "source_file": "bld_dyke_sluice_v65.glb",
+    "output_file": "bld_dyke_sluice_v66.glb",
+    "drive_file_id": "1ou_ZRZL3jzud4PbxaQlv9Hghp2QUwv_z",
+    "size_bytes": 561396,
+    "size_delta_bytes": 0,
+    "bin_delta_bytes": 0,
+    "sha256": "80ffe66deeb16e333192ef9f8547f98389c25c092cde3113f6e64d33e0e3fee7",
+    "triangles": 3500,
+    "vertices": 7170,
+    "tiers": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "index_type": "UINT16",
+    "textures": "4 PLTE8 PNG lossless",
+    "extras": {
+      "w": "pg11_4e7b",
+      "qa": "PG30v82",
+      "ubo": "V66_S250"
+    }
+  },
+  "tbn_strict_pareto_optimization": {
+    "solver": "C++17 OpenMP 3-Pass Progressive Cap-Tightening Strict Pareto Float32 TBN Sniper",
+    "zero_regression": true,
+    "groups_improved": 451,
+    "groups_total": 1731,
+    "verts_improved": 921,
+    "verts_total": 7170,
+    "max_angular_deviation_rad": 0.003580552287418525,
+    "elapsed_sec": 1.91,
+    "before_v65": {
+      "N": 5.978795236671886e-11,
+      "T": 2.638096407991952e-10,
+      "NT": 6.7757077726327e-11,
+      "det": 4.0964365233264743e-10
+    },
+    "after_v66": {
+      "N": 4.404121511925041e-11,
+      "T": 1.8061285800285987e-10,
+      "NT": 5.539835257195591e-11,
+      "det": 3.377242929758495e-10
+    },
+    "delta_pct": {
+      "N": -26.34,
+      "T": -31.54,
+      "NT": -18.24,
+      "det": -17.56
+    }
+  },
+  "ubo_sync": {
+    "ubo_struct": "AuLacLightingV66UBO",
+    "std140_bytes": 4064,
+    "vec4_count": 254,
+    "uniforms_count": 256,
+    "slots": "S250-S253",
+    "rts_rim_contrast_range": [
+      7.94,
+      9.46
+    ],
+    "max_aces_peak_luma": 0.9,
+    "max_lfo_hz": 0.43
+  },
+  "qa_contact_sheet": {
+    "file_name": "PG16_dyke_sluice_v66_qa.jpg",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+    "size_bytes": 438250,
+    "sha256": "4591fa9179dc7a483d3cf4e2e4222b6b0eb5b724670c836827d7b3f21f4b6e50",
+    "laplacian_sharpness": 1690.05,
+    "visual_inspection": "PASS (0 text overlap, 0 clipping)"
+  },
+  "certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v82.py",
+    "audit_pack_version": "82.0.0",
+    "milestone": "75 JSON & 75 JPG MILESTONE (308/308 Triad Hard Gates)",
+    "glb_gates": "158/158",
+    "jpg_gates": "75/75",
+    "json_gates": "75/75",
+    "triad_total": "308/308 PASS"
+  }
+}

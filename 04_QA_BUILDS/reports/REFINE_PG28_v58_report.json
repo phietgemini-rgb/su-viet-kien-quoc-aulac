@@ -1,0 +1,107 @@
+{
+  "schema_version": "58.0.0",
+  "task_id": "REFINE_PG28_v58",
+  "asset_id": "env_sky_lighting_presets",
+  "worker_id": "pg06_9e2b",
+  "schedule_slot": "AULAC_PG06",
+  "status": "PASS",
+  "started_at_utc": "2026-12-21T13:45:55Z",
+  "completed_at_utc": "2026-12-21T13:47:50Z",
+  "art_style": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "baseline": {
+    "version": "57.0.0",
+    "file_id": "1p5tijzmYUTKD0oUlLF-MhBPhO7It1B43",
+    "bytes": 428834,
+    "top_level_keys": 333,
+    "ubo": "AuLacLightingV57UBO (3,488 B / 218 vec4 / 220 uniforms / Slots 214-217)"
+  },
+  "deliverables": {
+    "env_sky_lighting_presets_json": {
+      "file_name": "env_sky_lighting_presets.json",
+      "file_id": "1zgeTusw7R5sWzClYEJIbfpAZyOElu7KU",
+      "view_url": "https://drive.google.com/file/d/1zgeTusw7R5sWzClYEJIbfpAZyOElu7KU/view?usp=drivesdk",
+      "bytes": 435003,
+      "delta_bytes": 6169,
+      "top_level_keys": 339,
+      "preserved_v1_v57_keys": 333,
+      "added_v58_keys": 6,
+      "depth": 6,
+      "sha256": "e7fd1a1cc809d5d1f1752d689f6042451548f5fe40a6ad337954f41bd32fa0fa"
+    },
+    "qa_contact_sheet_jpg": {
+      "file_name": "PG28_env_sky_lighting_presets_v58_qa.jpg",
+      "file_id": "1s71U8IahquYzPAmFoZEN4h5iiZbIRxzb",
+      "view_url": "https://drive.google.com/file/d/1s71U8IahquYzPAmFoZEN4h5iiZbIRxzb/view?usp=drivesdk",
+      "bytes": 428388,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "laplacian_sharpness": 2554.32,
+      "color_cast_ratio": 1.4141,
+      "sha256": "b968fa0195e9038b0156db3b28b81eeda910664440766681cc2ccd6da051cffd",
+      "visual_qa": "PASS (0 overlap, 0 clipping)"
+    }
+  },
+  "ubo_specification": {
+    "ubo_name": "AuLacLightingV58UBO",
+    "extends": "AuLacLightingV57UBO",
+    "milestone": "60_JSON_60_JPG_MILESTONE_PG30_V67_140_OF_140_8_98X_RIM",
+    "layout": "std140",
+    "ubo_bytes": 3552,
+    "vec4_slots": 222,
+    "total_uniforms": 224,
+    "new_slots": [
+      {
+        "slot": 218,
+        "offset_bytes": 3488,
+        "name": "uCoLoaClayRoofMorningHaze",
+        "lfo_hz": 0.24,
+        "aces_peak_luma": 0.881,
+        "rts_rim_contrast": 7.36
+      },
+      {
+        "slot": 219,
+        "offset_bytes": 3504,
+        "name": "uHoangGiangTimberBridgeWaterGlint",
+        "lfo_hz": 0.38,
+        "aces_peak_luma": 0.885,
+        "rts_rim_contrast": 8.12
+      },
+      {
+        "slot": 220,
+        "offset_bytes": 3520,
+        "name": "uDongSonBronzeDrumSolarCorona",
+        "lfo_hz": 0.48,
+        "aces_peak_luma": 0.888,
+        "rts_rim_contrast": 8.56
+      },
+      {
+        "slot": 221,
+        "offset_bytes": 3536,
+        "name": "uCoLoaOuterRampartNightLanternRim",
+        "lfo_hz": 0.56,
+        "aces_peak_luma": 0.892,
+        "rts_rim_contrast": 8.98
+      }
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.56,
+      "lfo_cap_hz": 1.28,
+      "lfo_margin_pct": 56.25,
+      "max_aces_peak_luma": 0.892,
+      "aces_cap": 0.930,
+      "rts_rim_contrast_range": [7.36, 8.98],
+      "rts_rim_floor_x": 5.10
+    }
+  },
+  "audit_certification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v67.py",
+    "official_audit_pack_file_id": "1fESZu2gQoG8NIiMWRGEh_k6xMupqn1x5",
+    "official_audit_pack_sha256": "e6e2249cdf1564853b40ba0a7de09773cb9f10527fcb628f3bb5cf86d35e9537",
+    "official_json_gates": "60/60 PASS",
+    "official_jpg_gates": "60/60 PASS",
+    "pg28_self_gates": "20/20 PASS",
+    "combined_applicable_gates": "140/140 PASS",
+    "create_only_enforced": true
+  },
+  "lock_file_id": "1pHb9nrtqVHZCBoZ6hqmGtMhv7KZFo2ZH"
+}

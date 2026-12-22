@@ -1,0 +1,82 @@
+{
+  "schema_version": "20.0.0",
+  "version": "20.0.0",
+  "job_id": "REFINE_PG02_v20",
+  "task_id": "PG02",
+  "pg_slot": "PG02",
+  "wave": "v20",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG20",
+  "worker_id": "pg20_4f8b",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "qa_verdict": "PASS",
+  "started_at_utc": "2026-12-18T17:20:53Z",
+  "completed_at_utc": "2026-12-18T17:23:39Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism - AoE4 / Manor Lords)",
+  "lock_lifecycle": {
+    "lock_file": "REFINE_PG02_v20.lock.json",
+    "lock_file_id": "1v34Xhh5_CPtOTjQ5yz4Rivlm3C0OADXG",
+    "locked_at_utc": "2026-12-18T17:20:53Z",
+    "released_at_utc": "2026-12-18T17:23:39Z"
+  },
+  "supersedes": {
+    "catalog_file": "buildings_catalog_v19.json",
+    "catalog_file_id": "1tniUU3fxaPUAAylK3OA2zfhCgHuc99ms",
+    "report_file": "REFINE_PG02_v19_report.json",
+    "report_file_id": "1JPhWpQoZLWUG2ZFeTMfaBlb6MBcLSZks"
+  },
+  "cross_spec_alignment": {
+    "pg01_v20_lore_spec_id": "12oMAkAJ3ToVd8wovVQ0v41llWAgMuGs0",
+    "pg01_v20_lore_report_id": "1JXdjS7pX3wWVprfYkC4HhSPYbtuF32Fb",
+    "pg28_v20_lighting_spec_id": "1saqUAgI_CJ3fIb1H4rUt6YMoB8aTtk-r",
+    "pg28_v20_lighting_report_id": "1EUO--hO6e6aA16qGAyv0OMbBY3dY7m9L",
+    "pg30_v20_auditor_script_id": "10CpTsjGia4y6IDssBV-SOT23h61QYw5c",
+    "pg30_v20_auditor_report_id": "1nnPyy0y8VoY2zcQGAoLKNSIDwUmg4ijP"
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "buildings_catalog_v20.json",
+      "drive_file_id": "1imto9TTj7hr92W2kgt1wHH_E1lRCSXVX",
+      "view_url": "https://drive.google.com/file/d/1imto9TTj7hr92W2kgt1wHH_E1lRCSXVX/view?usp=drivesdk",
+      "parent_folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "size_bytes": 491873,
+      "delta_bytes_vs_v19": 7032,
+      "sha256": "7133c4e7187ca7469d0f3d081b6d932fa1a1a99a2fdce4f0c139de980dc9b1fb",
+      "top_level_keys_total": 118,
+      "preserved_v1_v19_keys": 111,
+      "new_v20_keys": 7,
+      "nesting_depth": 7
+    },
+    "qa_contact_sheet": {
+      "filename": "PG02_buildings_catalog_v20_qa.jpg",
+      "drive_file_id": "1zCvGjBf6V1DMwba9DELdd0sXlDTAyBU_",
+      "view_url": "https://drive.google.com/file/d/1zCvGjBf6V1DMwba9DELdd0sXlDTAyBU_/view?usp=drivesdk",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "size_bytes": 398800,
+      "sha256": "0a9ef214965749b944fcb108f2b5bd9b10c3cbf21edfedb76730f2a80c2bc86d",
+      "visually_inspected": true,
+      "displayed_inline": true
+    }
+  },
+  "official_pg30_v20_audit": {
+    "auditor_script": "qa_buildings_env_audit_pack_v20.py",
+    "audit_pack_version": "20.0.0",
+    "catalog_json_gates": "13/13 PASS (J1..J13)",
+    "report_json_gates": "13/13 PASS (J1..J13)",
+    "jpg_gates": "13/13 PASS (I1..I13)",
+    "total_gates_passed": 26,
+    "total_gates_checked": 26,
+    "pass_rate_pct": 100.0
+  },
+  "key_v20_upgrades": [
+    "Preserved all 111 top-level keys from buildings_catalog_v19.json and added 7 v20 sections (118 keys total, nesting depth 7).",
+    "Verified 10/10 core Au Lac buildings x 3 tiers (30/30 strictly monotonic EHP = HP * (1 + 0.05 * armor)), led by bld_palace (2,860 -> 5,700 -> 10,500) and bld_gatehouse (1,687.5 -> 3,642.5 -> 7,380).",
+    "Integrated PG28 v20 AuLacLightingV20UBO std140 (1,120 B / 70 vec4 / 72 uniforms, slots 66-69: uRammedEarthCitadelMoisture, uTerracottaBoatRoofSpecular, uLacVietTorchFurnaceRadiance, uRtsCameraAerialPerspective; LFO <= 1.24 Hz, ACES <= 0.935, rim contrast >= 4.9:1).",
+    "Synced defense, craft, and morale matrices 1-to-1 with PG01 v20 and PG30 v20.0.0 (60/60 Triad Hard Gates: G33, G34, J13, I13; 6 Trieu Da siege waves in [1.088..1.192])."
+  ]
+}

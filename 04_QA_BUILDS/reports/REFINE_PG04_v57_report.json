@@ -1,0 +1,77 @@
+{
+  "schema_version": "67.0.0",
+  "job_id": "REFINE_PG04_v57",
+  "task_code": "PG04",
+  "asset_name": "Đặc Tả Âm Thanh & DSP Ngũ Cung Bắc Bộ Âu Lạc",
+  "target_version": "v57",
+  "baseline_version": "v56",
+  "milestone": "MILESTONE_WAVE_V57_GRAND_FINALE_30_OF_30",
+  "schedule_slot": "AULAC_PG12",
+  "worker_id": "pg12_5c9e",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-21T13:35:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "spec_json": {
+      "filename": "audio_sfx_spec_v57.json",
+      "bytes": 518628,
+      "delta_bytes_vs_v56": 8647,
+      "top_level_keys_total": 258,
+      "top_level_keys_preserved": 253,
+      "top_level_keys_added_v57": 5,
+      "max_depth": 7,
+      "sha256": "636a29c66f9191f8d22ddf488a6b4c2d27122c2f107b55a39a5d6a2be47513d7"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG04_audio_sfx_spec_v57_qa.jpg",
+      "bytes": 739573,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "laplacian_sharpness": 3930.07,
+      "sha256": "86b1665c9a132208cdf09dbd7cb36166986165903a5673f312b6441368547ae6",
+      "visual_qa": "PASS (0 overlap, 0 clipping)"
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV57UBO",
+    "milestone": "FIRST_220_UNIFORM_UBO",
+    "layout": "std140",
+    "ubo_bytes": 3488,
+    "vec4_slots": 218,
+    "total_uniforms": 220,
+    "active_slots": "S214-S217",
+    "slot_sync": [
+      "S214 uCoLoaInnerMoatLotusDawnMist (0.26 Hz, ACES 0.880, RTS Rim 7.28x, -17.8 LUFS)",
+      "S215 uHoangGiangSluiceRippleSunSheen (0.40 Hz, ACES 0.884, RTS Rim 8.04x, -16.2 LUFS)",
+      "S216 uDongSonBronzeHalberdNoonGlint (0.50 Hz, ACES 0.887, RTS Rim 8.48x, -14.0 LUFS)",
+      "S217 uCoLoaPalaceGateNightBrazierRim (0.58 Hz, ACES 0.891, RTS Rim 8.92x, -14.6 LUFS)"
+    ],
+    "source_preset_file_id": "1p5tijzmYUTKD0oUlLF-MhBPhO7It1B43"
+  },
+  "audio_dsp_telemetry": {
+    "sample_rate_hz": 48000,
+    "bit_depth": 24,
+    "encoding": "PCM_SIGNED",
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -1.2,
+    "dc_offset": 0.0,
+    "polyphony_allocated_voices": 40,
+    "polyphony_cap_voices": 48,
+    "voice_headroom": 8,
+    "cpu_dsp_budget_pct": 6.1,
+    "scale": "Ngu Cung Bac Bo (D-Minor Pentatonic: D4, F4, G4, A4, C5, D5)"
+  },
+  "audit_certification": {
+    "audit_pack": "60 JSON & 60 JPG MILESTONE Official PG30 Audit Pack v67.0.0",
+    "audit_pack_file_id": "1fESZu2gQoG8NIiMWRGEh_k6xMupqn1x5",
+    "audit_pack_sha256": "e6e2249cdf1564853b40ba0a7de09773cb9f10527fcb628f3bb5cf86d35e9537",
+    "spec_json_gates": "60/60 PASS",
+    "qa_jpg_gates": "60/60 PASS",
+    "pg04_self_gates": "20/20 PASS",
+    "combined_score": "140/140 PASS",
+    "pg30_self_tests": "244/244 PASS"
+  },
+  "lock_file_id": "1wBOz_MJ2HeYRoA4HAT2uSujpqQp9V2gx"
+}

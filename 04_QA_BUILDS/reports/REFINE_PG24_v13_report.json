@@ -1,0 +1,97 @@
+{
+  "job_id": "REFINE_PG24_v13",
+  "task_id": "PG24",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_name": "Chạy tự động AULAC PG09",
+  "worker_id": "pg09_5e2b",
+  "account": "phiet.gemini@gmail.com",
+  "target_version": "v13.0",
+  "supersedes_version": "v12.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "PASS",
+  "qa_score": 100,
+  "completed_at_utc": "2026-12-18T04:00:45Z",
+  "lock_file_id": "13eE8AskC4p5tFxAOgZaA_vj0kcSI6j5x",
+  "baseline_v12_ref": {
+    "glb_file_id": "1S69HKS4rxFz5UTvz9nw2VaOh9vQcUvCt",
+    "report_file_id": "1JyB694PPDSjusNefM739EtbBfkm1yj27"
+  },
+  "deliverables": {
+    "glb": {
+      "path": "02_ASSETS_3D/environment/env_wooden_boats_civil_v13.glb",
+      "drive_file_id": "1AOcbg5zC7tSjQcNYuHF_g0seUSLG8DM3",
+      "view_url": "https://drive.google.com/file/d/1AOcbg5zC7tSjQcNYuHF_g0seUSLG8DM3/view?usp=drivesdk",
+      "size_bytes": 633092,
+      "size_kb": 618.25,
+      "sha256": "d1954fa9a690e0bfb0d91d07f570f92fd6454cff77c26deba61d83379b9a686e"
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/PG24_boats_qa_v13.jpg",
+      "drive_file_id": "1dhRbnxXB0lM8lC3JAvTjLP81tP3XzDhA",
+      "view_url": "https://drive.google.com/file/d/1dhRbnxXB0lM8lC3JAvTjLP81tP3XzDhA/view?usp=drivesdk",
+      "size_bytes": 483504,
+      "size_kb": 472.17,
+      "resolution": "1600x1080",
+      "jpeg_quality": 95,
+      "visually_inspected": true
+    }
+  },
+  "geometry_metrics": {
+    "gltf_spec": "2.0 Core (0 extensions)",
+    "nodes": [
+      "Env_Wooden_Boats_Civil_Root",
+      "Boat_Sampan_Fishing",
+      "Raft_Bamboo_Grain",
+      "Boat_Cargo_Skiff"
+    ],
+    "triangles_total": 1154,
+    "triangles_budget": "400..1500",
+    "triangles_breakdown": {
+      "Boat_Sampan_Fishing": 314,
+      "Raft_Bamboo_Grain": 436,
+      "Boat_Cargo_Skiff": 404
+    },
+    "vertices_total": 2035,
+    "index_type": "100% UINT16 (5123)",
+    "draw_calls": 3,
+    "draw_calls_budget": 3,
+    "pivot_bottom_center": [0.0, 0.0, 0.0],
+    "min_y_per_node": {
+      "Boat_Sampan_Fishing": 0.0,
+      "Raft_Bamboo_Grain": 0.0,
+      "Boat_Cargo_Skiff": 0.0
+    },
+    "welded_over_55_pct": 0.0,
+    "max_welded_dihedral_deg": 31.78,
+    "tangents": "Explicit MikkTSpace VEC4 (max ortho_err 5.98e-08 < 1e-5)",
+    "nan_inf_count": 0
+  },
+  "pbr_atlas_metrics": {
+    "material_name": "Mat_WoodenBoatsCivil_StylizedPBR_v13",
+    "normal_scale": 1.12,
+    "occlusion_strength": 0.92,
+    "emissive_factor": [1.0, 0.72, 0.28],
+    "double_sided": false,
+    "resolution": "512x512",
+    "format": "4/4 Pure Lossless 24-bit TrueColor PNG (0 JPEG)",
+    "normal_max_dev": 0.002964,
+    "normal_max_dev_v12": 0.011181,
+    "normal_mean_dev": 0.001112,
+    "normal_mean_dev_v12": 0.004244,
+    "normal_min_z": 0.5922,
+    "normal_neg_z_pct": 0.0,
+    "maps_bytes": {
+      "albedo": 190883,
+      "normal": 219104,
+      "orm": 97097,
+      "emissive": 17110
+    }
+  },
+  "pg30_16_gate_verdict": "16/16 PASS (G1..G16)",
+  "v13_upgrades": [
+    "Tái chuẩn hóa lưới vector đơn vị 8-bit cho bản đồ pháp tuyến 512x512 (PG24_Boats_Normal_v13): giảm 3,77 lần sai số độ dài cực đại max_dev từ 0,011181 xuống 0,002964 (< 0,003) và giảm 3,82 lần sai số trung bình mean_dev từ 0,004244 xuống 0,001112, giữ 0,0000% điểm ảnh âm trục Z (min_z = 0,5922).",
+    "Tối ưu nén PNG thích ứng từng dòng (filter 0..4) + chiến lược zlib mức 9 bit-exact 100% cho các kênh Albedo (-24 B), ORM (-2.205 B) và Emissive 2250K (-767 B), giữ trọn 4/4 Pure Lossless PNG 512x512 trong 618,25 KB (chỉ chiếm 40% trần 1,5 MB).",
+    "Tính toán lại tiếp tuyến MikkTSpace VEC4 trực giao cho cả 3 thuyền (ortho_err <= 5,98e-08), tinh chỉnh occlusionTexture.strength = 0,92 và normalTexture.scale = 1,12, bảo toàn 100% 1.154 tris / 2.035 verts UINT16, 3/3 DC, min_y = 0,000 m, max dihedral 31,78 độ (0,00% > 55 độ) và vượt 16/16 cổng kiểm định PG30."
+  ]
+}

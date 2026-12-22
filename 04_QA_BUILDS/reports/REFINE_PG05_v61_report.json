@@ -1,0 +1,107 @@
+{
+  "version": "61.0.0",
+  "task_id": "REFINE_PG05_v61",
+  "base_task_id": "PG05",
+  "wave": "v61",
+  "milestone": "WAVE v61 HOME FLAGSHIP (20/30) + WAVE v61 GUARD PG30 v74.0.0 276/276 PASS",
+  "worker_id": "pg05_9f4b",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_name": "Dai Dien An Duong Vuong Co Loa L1-L3 + Emissive FX",
+  "completed_at_utc": "2026-12-21T20:35:30Z",
+  "create_only_compliant": true,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v74.py",
+    "version": "74.0.0",
+    "drive_file_id": "1ICZl8gPxl7c78SOJX51vrvgaMRj0XuM_",
+    "triad_score": "276/276 PASS",
+    "glb_gates": "142/142 PASS",
+    "jpg_gates": "67/67 PASS",
+    "json_gates": "67/67 PASS"
+  },
+  "lighting_sync": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "version": "61.0.0",
+    "drive_file_id": "1e_GHCa_ci4fI6uzJxBq7KsRpaJ2CIajE",
+    "ubo_struct": "AuLacLightingV61UBO",
+    "ubo_bytes_std140": 3744,
+    "vec4_slots": 234,
+    "uniform_count": 236,
+    "new_slots": [
+      "S230",
+      "S231",
+      "S232",
+      "S233"
+    ],
+    "primary_bound_slots": [
+      "S233",
+      "S232",
+      "S230"
+    ],
+    "max_lfo_hz": 0.5,
+    "lfo_margin_pct": 60.94,
+    "max_aces_peak": 0.895,
+    "rts_rim_peak": "9.16x"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v61.glb",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 380960,
+      "delta_bytes_vs_v60": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "3bd9ad5bede9e784bd6059cc8d3df6e1490adba484fdc80b9a55676f2c988926",
+      "triangles": 3500,
+      "vertices": 6411,
+      "meshes": 4,
+      "nodes": [
+        "Palace_L1_L3_Root",
+        "Level_1",
+        "Level_2",
+        "Level_3",
+        "Palace_Emissive_FX"
+      ],
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "vbo_stride_bytes": 52,
+      "textures": "4 PLTE8 PNG lossless"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_l1_l3_v61_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 439008,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "sha256": "ec63861a50641cfc97436aef461ae08231f061f4fbc0d64e4430eec2128ed4d7"
+    }
+  },
+  "tbn_optimization": {
+    "method": "2-Stage Dense 55x55 SO(3) Tangent-Disk + 2,401-pt Orthogonal Circle Strict Pareto Float32 TBN Sniper",
+    "groups_improved": 595,
+    "total_groups": 2213,
+    "vertices_improved": 941,
+    "total_vertices": 6411,
+    "max_angular_shift_rad": 0.0021416,
+    "regressions": 0,
+    "before": {
+      "n_err": 3.730598052698042e-10,
+      "t_err": 3.6450675811039446e-10,
+      "ortho_err": 3.4072050736355664e-10,
+      "det_err": 3.9269898444160845e-10
+    },
+    "after": {
+      "n_err": 2.498565798703112e-10,
+      "t_err": 3.1632785280066855e-10,
+      "ortho_err": 2.419789923990834e-10,
+      "det_err": 2.75319989029299e-10
+    },
+    "delta_pct": {
+      "n_err_pct": -33.03,
+      "t_err_pct": -13.22,
+      "ortho_err_pct": -28.98,
+      "det_err_pct": -29.89
+    }
+  }
+}

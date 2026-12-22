@@ -1,0 +1,72 @@
+{
+  "run_id": "REFINE_PG26_v102",
+  "schedule": "AULAC PG16",
+  "asset_id": "env_banner_flags_aulac",
+  "worker": "pg16_6e3f",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "PASS_NO_REGRESSION_BOTTLENECK_ISOLATED",
+  "triggered_at_utc": "2026-12-21T21:00:11Z",
+  "completed_at_utc": "2026-12-21T21:12:16Z",
+  "baseline": {
+    "run_id": "REFINE_PG26_v101",
+    "glb_file": "env_banner_flags_aulac_v101.glb",
+    "glb_id": "17Bol3zx_g7HNeAt2G70njGHkO-QQ0dWO",
+    "sha256": "5920b1e007df2559bb151406a5a6fabef9d7d7f40b3e36bad920f85b44bd96d2",
+    "size_bytes": 176052
+  },
+  "output": {
+    "glb_file": "env_banner_flags_aulac_v102.glb",
+    "glb_id": "1jxBXz10XlI2j2XVAVt9V8luaNQWvy_-_",
+    "glb_url": "https://drive.google.com/file/d/1jxBXz10XlI2j2XVAVt9V8luaNQWvy_-_/view?usp=drivesdk",
+    "size_bytes": 176052,
+    "delta_bytes": 0,
+    "delta_pct": 0.0,
+    "sha256": "5920b1e007df2559bb151406a5a6fabef9d7d7f40b3e36bad920f85b44bd96d2",
+    "qa_contact_sheet": "PG26_flags_v102_qa.jpg",
+    "qa_contact_sheet_id": "1DvoUp26ThdmahpP-Nu1EKBT7zV161ZjB",
+    "qa_contact_sheet_url": "https://drive.google.com/file/d/1DvoUp26ThdmahpP-Nu1EKBT7zV161ZjB/view?usp=drivesdk",
+    "qa_size_bytes": 452093,
+    "lock_id": "1wpmnJGgXu_hXYds8lkrtqt83et1picil"
+  },
+  "tbn_metrics": {
+    "max_n_err": 9.958256441677804e-12,
+    "max_t_err": 8.8626883609777e-12,
+    "max_ortho_err": 8.499867476530198e-12,
+    "max_det_dev": 8.410827589955261e-12,
+    "regressions": 0,
+    "nan_inf_count": 0,
+    "sole_bottleneck_vertex": {
+      "mesh": 2,
+      "mesh_name": "Banner_Lacquer_Cloth_Emissive",
+      "vertex": 152,
+      "handedness_w": 1.0,
+      "n_err": 9.9583e-12,
+      "t_err": 8.8627e-12,
+      "ortho_err": 2.7622e-12,
+      "det_dev": 2.1911e-12
+    },
+    "solver_notes": "Surgical sphere-circle finisher (r <= 0.020 rad) targeted sole bottleneck vertex mesh=2, vert=152; 0/1 improved, 0 regressions. Preserved v101 state byte-identically. Next run (v103) should use an exact consecutive-ULP normal lattice directly on mesh=2, vert=152 to unlock FULL GLOBAL QUAD-SUB-8.87e-12."
+  },
+  "invariants": {
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 48,
+    "nodes": 4,
+    "meshes": 3,
+    "draw_calls": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44],
+    "textures_512px_lossless_byte_identical": {
+      "albedo_bytes": 32378,
+      "normal_bytes": 72796,
+      "orm_bytes": 24402,
+      "emissive_bytes": 5554
+    }
+  }
+}

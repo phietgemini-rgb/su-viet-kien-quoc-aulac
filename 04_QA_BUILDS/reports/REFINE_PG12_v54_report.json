@@ -1,0 +1,112 @@
+{
+  "version": "54.0.0",
+  "schema_version": "61.0.0",
+  "job_id": "REFINE_PG12_v54",
+  "task_id": "PG12",
+  "wave": "v54",
+  "pool": "MAINLINE_HOME_FLAGSHIP",
+  "worker_id": "pg12_3b9f",
+  "schedule": "AULAC_PG12",
+  "started_at_utc": "2026-12-21T07:17:10Z",
+  "completed_at_utc": "2026-12-21T07:18:44Z",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "asset": {
+    "filename": "bld_wall_straight_corner_v54.glb",
+    "baseline_filename": "bld_wall_straight_corner_v53.glb",
+    "category": "buildings",
+    "title_vi": "Tường Thành Đất Nện Cổ Loa — Đoạn Thẳng & Góc L1–L3",
+    "file_size_bytes": 429096,
+    "byte_delta_vs_v53": 0,
+    "sha256": "f3fe68ef315e1c7809618eb887dae611825783bc9df94543006258bb6251a84f",
+    "meshes": 6,
+    "triangles": 3056,
+    "vertices": 5744,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "textures": "4/4 PLTE8 PNG lossless embedded"
+  },
+  "tbn_optimization": {
+    "method": "3-Stage Symmetric Dual-Direction (N->T & T->N) Sign-Balanced Dense Spherical-Shell + Exact Analytical Orthogonal Closure + ±2 ULP Det-Cancellation Ultra-Sniper Strict Pareto",
+    "baseline_v53": {
+      "max_n_err": 4.510845030836208e-10,
+      "max_t_err": 4.324489655260777e-10,
+      "max_dot": 2.1399254590548367e-10,
+      "max_det_err": 4.933156105835224e-10
+    },
+    "upgraded_v54": {
+      "max_n_err": 3.118061364659752e-10,
+      "max_t_err": 3.445448371053317e-10,
+      "max_dot": 1.5662082741840777e-10,
+      "max_det_err": 3.135960380262759e-10
+    },
+    "delta_pct": {
+      "max_n_err": -30.88,
+      "max_t_err": -20.33,
+      "max_dot": -26.81,
+      "max_det_err": -36.43
+    },
+    "stage1_improved_groups": 278,
+    "stage2_improved_groups": 55,
+    "stage3_improved_groups": 30,
+    "unique_groups_improved": 338,
+    "improved_vertices": 584,
+    "max_angular_deviation_rad": 0.00032072778335896025,
+    "regression_count": 0
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV54UBO",
+    "ubo_bytes": 3296,
+    "vec4_slots": 206,
+    "total_uniforms": 208,
+    "active_slots": "202-205",
+    "primary_slot": {
+      "slot": 205,
+      "uniform": "uCoLoaSpiralWatchtowerBeaconEmber",
+      "lfo_hz": 0.64,
+      "aces_peak_luma": 0.885,
+      "rts_rim_contrast": 8.74
+    },
+    "secondary_slots": [
+      {
+        "slot": 202,
+        "uniform": "uCoLoaInnerCitadelTileMorningHaze",
+        "lfo_hz": 0.32,
+        "aces_peak_luma": 0.875,
+        "rts_rim_contrast": 7.0
+      },
+      {
+        "slot": 203,
+        "uniform": "uHoangGiangLotusCanalSunGlint",
+        "lfo_hz": 0.46,
+        "aces_peak_luma": 0.88,
+        "rts_rim_contrast": 7.84
+      },
+      {
+        "slot": 204,
+        "uniform": "uDongSonBronzeDrumNoonPatinaGleam",
+        "lfo_hz": 0.56,
+        "aces_peak_luma": 0.883,
+        "rts_rim_contrast": 8.26
+      }
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG12_wall_straight_corner_v54_qa.jpg",
+    "file_size_bytes": 460648,
+    "resolution": "1600x1200",
+    "subsampling": "4:4:4",
+    "jpeg_quality": 95,
+    "exif_orientation": 1,
+    "sha256": "ea9eb36c61de8b1d8a1b1468ca12371825974abca1426384a0dfc749966407f0"
+  },
+  "audit_certification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v61.py",
+    "audit_pack_version": "61.0.0",
+    "triad_gates": "224/224 (116 GLB + 54 JSON + 54 JPG)",
+    "self_tests": "220/220 PASS",
+    "status": "CERTIFIED_224_OF_224_PASS"
+  },
+  "runtime_sec": 6.11
+}

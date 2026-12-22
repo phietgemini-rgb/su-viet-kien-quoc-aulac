@@ -1,0 +1,103 @@
+{
+  "task_id": "REFINE_PG13_v15",
+  "asset_code": "PG13",
+  "asset_name": "Cổng Thành & Cầu Rút Cổ Loa (L1–L3)",
+  "category": "buildings",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg13_e84b",
+  "schedule": "AULAC_PG13",
+  "completed_at_utc": "2026-12-18T07:31:00Z",
+  "baseline": {
+    "version": "v14",
+    "glb_filename": "bld_gatehouse_l1_l3_v14.glb",
+    "glb_file_id": "1qX5WGqpfEHnC-owVv_FrjmyWSQUrR-G1",
+    "report_file_id": "1wOAgWec6WZP3lypOpbRFJWyA_sCLL-9I",
+    "tris": 3196,
+    "verts": 5793,
+    "size_kb": 808.03,
+    "normal_map_max_dev": 0.00192
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_gatehouse_l1_l3_v15.glb",
+      "file_id": "11l9e3udjURTDqF7fPy9sesLbBt4mowyK",
+      "view_url": "https://drive.google.com/file/d/11l9e3udjURTDqF7fPy9sesLbBt4mowyK/view?usp=drivesdk",
+      "size_bytes": 860456,
+      "size_kb": 840.29,
+      "sha256": "35099146d632b301b8305f414bc89eba1167e7252a44324dd25e198321086245"
+    },
+    "contact_sheet": {
+      "filename": "PG13_gatehouse_v15_qa.jpg",
+      "file_id": "17P9zFEShDyETkP-LJZ3fIjOoA9vMFrXB",
+      "view_url": "https://drive.google.com/file/d/17P9zFEShDyETkP-LJZ3fIjOoA9vMFrXB/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 609568,
+      "sha256": "c33ae065287df424cf2f32a0e309d82cc614a33edb4f37aa576aa9e026b95360"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "total_tris": 3462,
+    "tri_budget_min": 400,
+    "tri_budget_max": 3500,
+    "budget_utilization_pct": 98.91,
+    "total_verts": 6297,
+    "index_format": "UINT16",
+    "per_node_tris": {
+      "Level_1": 728,
+      "Level_2": 1110,
+      "Level_3": 1624
+    },
+    "per_node_verts": {
+      "Level_1": 1326,
+      "Level_2": 2011,
+      "Level_3": 2960
+    },
+    "draw_calls": 3,
+    "materials": 1,
+    "bbox_min": [-11.6528, 0.0, -1.917],
+    "bbox_max": [11.61, 8.98, 4.125],
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "bad_normals": 0,
+    "bad_tangents": 0,
+    "smooth_vertex_ratio": 0.5534,
+    "p95_welded_dihedral_deg": 5.21,
+    "welded_over_38_pct": 0.0,
+    "welded_over_55_pct": 0.0,
+    "tangent_ortho_err_max": 6e-08,
+    "has_color_0_vertex_ao": true,
+    "normal_map_max_dev": 0.001675,
+    "normal_map_neg_z_pct": 0.0,
+    "embedded_textures": [
+      {"name": "PG13_v15_Albedo", "size": [512, 512], "format": "JPEG", "bytes": 68052},
+      {"name": "PG13_v15_Normal_Lossless", "size": [512, 512], "format": "PNG", "bytes": 277346},
+      {"name": "PG13_v15_ORM", "size": [512, 512], "format": "PNG", "bytes": 68755},
+      {"name": "PG13_v15_Emissive", "size": [512, 512], "format": "PNG", "bytes": 17840}
+    ]
+  },
+  "upgrades_v14_to_v15": [
+    "Expanded unit-sphere normal map re-quantization from 5x5x5 to 7x7x7 optimal search, reducing normal_map_max_dev from 0.001920 to 0.001675 (< 0.0020 threshold) and trimming PNG Normal size to 277,346 bytes with 0.0% negative-Z texels.",
+    "Added +266 ceremonial and defensive tris (3,196 -> 3,462 / 3,500 tris, 98.91% budget): stepped apron stones, ironwood lintel corbels, and bronze palisade finials on Level_1; hoist corbels, parapet merlons, and watchtower bronze drums on Level_2; recessed bronze crown plinth above the sunburst, golden roof-ridge spire, inner stone merlons, ironwood bastion corbels, and twin balcony bronze braziers on Level_3.",
+    "Maintained strict <= 35.5 deg crease welding (smooth_vertex_ratio 55.34%, p95 welded dihedral reduced from 5.32 deg to 5.21 deg, 0.0% welded edges > 38 deg), orthonormal VEC4 TANGENT (max err 6e-08), COLOR_0 Vertex AO, and 3 draw calls / 1 unified PBR material at 840.29 KB."
+  ],
+  "qa_gates": {
+    "tri_budget_400_3500": "PASS",
+    "draw_calls_le_4": "PASS",
+    "glb_size_le_1536kb": "PASS",
+    "pivot_min_y_zero": "PASS",
+    "zero_nan_inf": "PASS",
+    "valid_unit_normals": "PASS",
+    "welded_over_38_eq_0": "PASS",
+    "p95_dihedral_le_38": "PASS",
+    "orthonormal_vec4_tangent": "PASS",
+    "color_0_vertex_ao": "PASS",
+    "uint16_indices": "PASS",
+    "lossless_png_normal_dev_lt_0002": "PASS",
+    "required_nodes_l1_l2_l3": "PASS",
+    "visual_qa_contact_sheet_1600x1080": "PASS"
+  },
+  "qa_score": "14/14 PASS (100/100)",
+  "status": "COMPLETED"
+}

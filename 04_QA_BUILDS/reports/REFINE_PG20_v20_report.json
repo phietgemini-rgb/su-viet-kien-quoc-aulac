@@ -1,0 +1,115 @@
+{
+  "schema_version": "20.0.0",
+  "version": "20.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG20",
+  "task_id": "PG20",
+  "job_id": "REFINE_PG20_v20",
+  "worker_id": "pg20_9c4e",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "asset_name": "Xưởng Khí Giới & Máy Công Thành Cổ Loa (L1-L3)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE4 / Manor Lords)",
+  "created_at_utc": "2026-12-18T16:10:40Z",
+  "completed_at_utc": "2026-12-18T16:10:40Z",
+  "supersedes": {
+    "glb_file": "bld_armory_siege_workshop_v19.glb",
+    "glb_drive_id": "1WA-O0B8KSQ1eA4x-sv2ADpLL-13HsVWi",
+    "report_file": "REFINE_PG20_v19_report.json",
+    "report_drive_id": "1tIb4fJga-9OavEYSJP6viWIT5OWLekDl"
+  },
+  "lock_lifecycle": {
+    "lock_file": "REFINE_PG20_v20.lock.json",
+    "lock_drive_id": "168U47H81JmhiR26GQG6dCdO4wtIuXJa9",
+    "locked_at_utc": "2026-12-18T16:08:02Z",
+    "released_at_utc": "2026-12-18T16:10:40Z"
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "bld_armory_siege_workshop_v20.glb",
+      "drive_id": "1omUXeL_OLQFU84NAXnzEp4bfv02Up4YO",
+      "drive_url": "https://drive.google.com/file/d/1omUXeL_OLQFU84NAXnzEp4bfv02Up4YO/view?usp=drivesdk",
+      "bytes": 908632,
+      "sha256": "efe9cfaa74c8685569ca9ad620eb5dcb4c252e145dd1be334a8256c241729847",
+      "triangles_total": 3500,
+      "vertices_total": 7022,
+      "draw_calls": 1,
+      "levels": {
+        "Level_1": {
+          "vertices": 1551,
+          "triangles": 774,
+          "bbox_min": [
+            -2.961,
+            0.0,
+            -2.3325
+          ],
+          "bbox_max": [
+            2.961,
+            4.25,
+            2.3325
+          ],
+          "ao_mean": 0.9032
+        },
+        "Level_2": {
+          "vertices": 2303,
+          "triangles": 1148,
+          "bbox_min": [
+            -3.393,
+            0.0,
+            -2.755
+          ],
+          "bbox_max": [
+            3.393,
+            5.25,
+            2.755
+          ],
+          "ao_mean": 0.9197
+        },
+        "Level_3": {
+          "vertices": 3168,
+          "triangles": 1578,
+          "bbox_min": [
+            -3.9075,
+            0.0,
+            -3.065
+          ],
+          "bbox_max": [
+            3.9075,
+            6.2688,
+            3.065
+          ],
+          "ao_mean": 0.9229
+        }
+      }
+    },
+    "contact_sheet": {
+      "filename": "PG20_armory_qa_v20.jpg",
+      "drive_id": "1vfB2pnYmsSuWxjjQXw2FreUuzAq3qx35",
+      "drive_url": "https://drive.google.com/file/d/1vfB2pnYmsSuWxjjQXw2FreUuzAq3qx35/view?usp=drivesdk",
+      "bytes": 745298,
+      "sha256": "95171baf297f075ff8612e492c52e0b0dd4f5fee7c44f234d80a7a6353900aba",
+      "resolution": "1600x1080",
+      "chroma_subsampling": "4:4:4",
+      "jpeg_quality": 95
+    }
+  },
+  "upgrades_v20": [
+    "Re-orthonormalized NORMAL and Gram-Schmidt TANGENT frames across Level_1 (774 tris), Level_2 (1,148 tris), and Level_3 (1,578 tris) with strict 4-byte aligned bufferViews and refreshed accessor bounds.",
+    "Refined Stylized PBR Vertex AO (COLOR_0 VEC4 UNSIGNED_BYTE normalized) with ground-contact darkening, under-eave cavity occlusion, inner forge-bay depth, and subtle roof-ridge sky bounce while maintaining compact 4 B/vert footprint.",
+    "Rendered 6-panel 1600x1080 JPEG Q95 4:4:4 studio QA contact sheet (L1/L2/L3 Front-3/4, L3 Rear-3/4, L3 Top-Down RTS, 4-Channel 512x512 PBR Atlas) with ACES highlight roll-off and zero clipping."
+  ],
+  "qa_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v19.py",
+    "audit_pack_version": "19.0.0",
+    "audit_pack_drive_id": "1VrQ462g_B5aDSbprD-M82tw5i-B5WhDM",
+    "glb_gates_passed": 32,
+    "glb_gates_total": 32,
+    "jpg_gates_passed": 12,
+    "jpg_gates_total": 12,
+    "json_gates_passed": 12,
+    "json_gates_total": 12,
+    "triad_hard_gates_passed": 56,
+    "triad_hard_gates_total": 56,
+    "overall_status": "PASS"
+  }
+}

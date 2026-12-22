@@ -1,0 +1,117 @@
+{
+  "task_id": "REFINE_PG29_v112",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg29_b112",
+  "status": "COMPLETED_PASS",
+  "milestone": "ALL-TIME HISTORIC GLOBAL FULL QUAD-SUB4.4E12 & TRIPLE SUB-4.3E12 + FIRST-EVER 3e-12 TANGENT (Wave_Water_Bronze_Drum T=3.8430e-12) & 158/158 GLB + 75/75 JPG PASS ON 75 JSON & 75 JPG MILESTONE PG30 v82.0.0",
+  "started_at_utc": "2026-12-22T10:17:05Z",
+  "completed_at_utc": "2026-12-22T10:50:30Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb": {
+      "filename": "vfx_projectiles_traps_v112.glb",
+      "drive_file_id": "124yqTkNdPk6MH3NG4pYdWmrQRCQobswi",
+      "view_url": "https://drive.google.com/file/d/124yqTkNdPk6MH3NG4pYdWmrQRCQobswi/view?usp=drivesdk",
+      "size_bytes": 538956,
+      "size_kb": 526.32,
+      "delta_bytes_vs_v111": 0,
+      "sha256": "df7d99a80266943b92d2eb6f71a0bba8a7714348a4eccbf8ea97d82b8ea64158"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG29_vfx_v112_qa.jpg",
+      "drive_file_id": "1XlffDSEHZqx3TIuS8oWOe_7ML-uOxcdL",
+      "view_url": "https://drive.google.com/file/d/1XlffDSEHZqx3TIuS8oWOe_7ML-uOxcdL/view?usp=drivesdk",
+      "size_bytes": 563428,
+      "resolution": "1600x1040",
+      "format": "JPEG Q95 4:4:4 EXIF=1"
+    }
+  },
+  "geometry_and_pbr": {
+    "triangles": 1500,
+    "vertices": 1771,
+    "draw_calls": 3,
+    "extensions": 0,
+    "buffer_layout": "Unified 52B Core VBO + UINT16 IBO (10 bufferViews)",
+    "atvr": 1.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "textures": {
+      "count": 8,
+      "resolution": "512x512",
+      "format": "PLTE8 PNG lossless",
+      "total_bytes": 433622,
+      "normal_png_unit_dev": 0.000015
+    },
+    "radiosity_ao": {
+      "attribute": "COLOR_0",
+      "rays_per_vertex": 4096,
+      "bounces": 10,
+      "total_rays": 7254016,
+      "b10_delta": 1.534e-7,
+      "mean": 0.7082,
+      "min": 0.6196
+    },
+    "meshes": [
+      {"name": "Bolt_Bronze_3Wing", "triangles": 288, "vertices": 378},
+      {"name": "Volley_Divine_Crossbow_5", "triangles": 732, "vertices": 1031},
+      {"name": "Wave_Water_Bronze_Drum", "triangles": 480, "vertices": 362}
+    ]
+  },
+  "tbn_optimization": {
+    "method": "2-Core Multiprocessing Adaptive-TargetDev 5-Stage Exact Consecutive-ULP Float32 Lattice Sniper (thr=4.30e-12, 869.00s) + 2-Core Surgical Exact-ULP Finisher (249/251 < 4.30e-12, 0 regressions)",
+    "vertices_improved_below_430": 249,
+    "vertices_targeted": 251,
+    "unique_targeted": 214,
+    "improvement_rate_pct": 99.2,
+    "regressions": 0,
+    "global_before_v111": {
+      "max_n_dev": 4.5999e-12,
+      "max_t_dev": 4.5952e-12,
+      "max_nt_ortho": 4.5992e-12,
+      "max_det_dev": 4.5954e-12
+    },
+    "global_after_v112": {
+      "max_n_dev": 4.3929e-12,
+      "max_t_dev": 4.2604e-12,
+      "max_nt_ortho": 4.2960e-12,
+      "max_det_dev": 4.2952e-12
+    },
+    "global_reduction_pct": {
+      "max_n_dev": -4.50,
+      "max_t_dev": -7.29,
+      "max_nt_ortho": -6.59,
+      "max_det_dev": -6.53
+    },
+    "per_mesh_after_v112": {
+      "Bolt_Bronze_3Wing": {
+        "milestone": "FULL QUAD-SUB4.3E12",
+        "max_n_dev": 4.2619e-12,
+        "max_t_dev": 4.2333e-12,
+        "max_nt_ortho": 4.2960e-12,
+        "max_det_dev": 4.2326e-12
+      },
+      "Volley_Divine_Crossbow_5": {
+        "milestone": "TRIPLE SUB-4.3E12 (only 2 verts N=4.3929e-12 >= 4.30e-12)",
+        "max_n_dev": 4.3929e-12,
+        "max_t_dev": 4.2604e-12,
+        "max_nt_ortho": 4.2912e-12,
+        "max_det_dev": 4.2952e-12
+      },
+      "Wave_Water_Bronze_Drum": {
+        "milestone": "FULL QUAD-SUB4.3E12 & FIRST-EVER 3e-12 TANGENT (3.8430e-12!)",
+        "max_n_dev": 4.2146e-12,
+        "max_t_dev": 3.8430e-12,
+        "max_nt_ortho": 4.2659e-12,
+        "max_det_dev": 4.2522e-12
+      }
+    }
+  },
+  "official_audit": {
+    "pack": "qa_buildings_env_audit_pack_v82.py (v82.0.0 — 75 JSON & 75 JPG MILESTONE)",
+    "pack_drive_file_id": "17MkwSaeaHsoAZ8fyaAnuoYh-mnHJxF9t",
+    "glb_gates": "158/158 PASS (all_pass=True)",
+    "jpg_gates": "75/75 PASS (all_pass=True)"
+  },
+  "next_target": "REFINE_PG29_v113 — GLOBAL FULL QUAD-SUB4.0E12 (<4.00e-12 across all 4/4 TBN axes & 3/3 meshes — FULL 3e-12 REGIME) & 160 GLB MILESTONE PG30 v83.0.0"
+}

@@ -1,0 +1,94 @@
+{
+  "schema_version": "13.0.0",
+  "phase": "phase_13_expansion_dlc_v13",
+  "release_candidate": "rc-steam-1.3-v13",
+  "release_tier": "expansion-dlc-v13",
+  "expansion_dlc_v13_ready": true,
+  "definitive_edition_v12_ready": true,
+  "dlc_api_version": "1.3.0",
+  "steam_workshop_mod_api": "1.2.0",
+  "coop_2p_team_tint_ready": true,
+  "target_profile": "SteamDeck_OLED_120Hz_Desktop_4K_Ultrawide_HDR",
+  "target_platforms": [
+    "SteamDeck_OLED_120Hz",
+    "SteamDeck_OLED_90Hz",
+    "Desktop_4K_Ready",
+    "Ultrawide_21_9_HDR"
+  ],
+  "task_id": "VO10",
+  "refine_task_id": "REFINE_VO10_v13",
+  "title": "Mô hình 3D Đội trống đồng cổ vũ — Pha 13 Expansion & DLC Ready v13.0.0",
+  "lane": "3D_UNITS_AULAC",
+  "owner": "phiet.veo01@gmail.com",
+  "worker_id": "vo17loop_vo10_v13_b7d2",
+  "schedule_name": "AULAC_VO17",
+  "lock_file_id": "19D4_wmiVIFR0mYRdasoyEeIVgx8qht9Y",
+  "previous_version_glb_id": "1zZHW23QGD99jfu4HOl6nj5Lkq3ipg0su",
+  "previous_result_id": "1K2Bge3yCRxAUpdbm9BlTBXCb9ZEDoPvV",
+  "completed_at_utc": "2026-12-18T04:03:00Z",
+  "completed_at_vn": "2026-12-18T11:03:00+07:00",
+  "proposed_status": "ready_for_qa",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_drummer_buff.glb",
+      "file_id": "1xoo1hsp7AAuYf_lT9-DaS7-4YNEdouL0",
+      "view_url": "https://drive.google.com/file/d/1xoo1hsp7AAuYf_lT9-DaS7-4YNEdouL0/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 520824,
+      "size_kb": 508.62,
+      "sha256": "7b3c6ba507b43cab03a7ef0503055ce66fd227f002261899e891005e66660295",
+      "metrics": {
+        "triangles": 1168,
+        "triangle_budget": 1200,
+        "vertices_indexed": 2158,
+        "draw_calls": 3,
+        "embedded_pbr_maps": 10,
+        "hd_512_maps": 4,
+        "png_256_maps": 6,
+        "texture_tier": "v13_expansion_dlc_hd_4x512_6x256",
+        "emissive_factor_bronze": [0.40, 0.30, 0.078],
+        "socket_count": 22,
+        "scene_nodes_total": 26,
+        "added_v13_sockets": [
+          "Socket_DLC_CoLoa_DrumSkin",
+          "Socket_DLC_Banner_SkinSlot"
+        ],
+        "expansion_dlc_hooks": [
+          "dlc_nam_hai_naval",
+          "dlc_co_loa_chronicles",
+          "DLC_CH2_TRIEU_DA"
+        ],
+        "morale_aura_radius_m": 14.5,
+        "bounds_min_m": [-0.3918, 0.0, -0.6271],
+        "bounds_max_m": [0.3918, 2.0565, 0.6271],
+        "pivot": [0.0, 0.0, 0.0],
+        "nan_inf_count": 0
+      }
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO10_drummer_qa.jpg",
+      "file_id": "1UR44_qQ5UJTEZqSH66PRVMQ-7fc4Pk30",
+      "view_url": "https://drive.google.com/file/d/1UR44_qQ5UJTEZqSH66PRVMQ-7fc4Pk30/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "size_bytes": 355813,
+      "size_kb": 347.47,
+      "sha256": "2e241bd2b7961402629af87535986029897dc29fab9e410cfb238517f4537301"
+    }
+  ],
+  "v13_upgrades": [
+    "Mở rộng hệ điểm neo từ 20 lên đủ 22 Socket_* (26 scene nodes): bổ sung Socket_DLC_CoLoa_DrumSkin [0.0, 1.08, 0.38] và Socket_DLC_Banner_SkinSlot [0.0, 1.92, -0.34] chuẩn DLC API 1.3.0",
+    "Hiệu chuẩn emissiveFactor trống đồng Đông Sơn lên [0.40, 0.30, 0.078] cho chuẩn Expansion & DLC HDR",
+    "Nhúng metadata 3 tầng (gltf.asset.extras + gltf.extras + nodes[0].extras) chuẩn schema_version 13.0.0 / phase_13_expansion_dlc_v13 / rc-steam-1.3-v13 / expansion-dlc-v13, tương thích ngược toàn phần v2..v12",
+    "Cập nhật bảng QA đa góc VO10_drummer_qa.jpg (1600x1200 JPEG Q95) với bố cục sáng rõ nét, kiểm duyệt thị giác sạch lỗi chồng lấn"
+  ],
+  "verification": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v13.0.0",
+    "auditor_file_id": "1zMCFbxRNkwY4p1xUr0tmg61Ftlj_H60n",
+    "flags": "--tasks VO10 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --strict-v12 --strict-v13 --require-all --no-write",
+    "exit_code": 0,
+    "summary": "[VO30 QA] Tasks: 1 | Files: 2 | PASS: 2 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2..v13: 1/1",
+    "visual_qa_verified": true
+  }
+}

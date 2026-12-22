@@ -1,0 +1,60 @@
+{
+  "job_id": "REFINE_PG28_v13",
+  "task_id": "PG28",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG14",
+  "worker_id": "pg14_a5d1",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASS",
+  "schema_version": "13.0.0",
+  "supersedes_version": "12.0.0",
+  "milestone": "Closes 13/13 (100%) Priority Queue (PG16..PG26, PG28, PG30) at Wave v13",
+  "started_at_utc": "2026-12-18T04:35:00Z",
+  "completed_at_utc": "2026-12-18T04:37:00Z",
+  "deliverables": {
+    "asset_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "12q7y997fVBqX6N87av41J0kfcwAi3uhg",
+      "view_url": "https://drive.google.com/file/d/12q7y997fVBqX6N87av41J0kfcwAi3uhg/view?usp=drivesdk",
+      "folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "bytes": 127717,
+      "kb": 124.72,
+      "sha256": "d605a383d306239172eaa7b9ab15ea571d55f91383679f53d51b5bca619b6690"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_lighting_v13_qa.jpg",
+      "drive_file_id": "1AgRxaUsdEuVkepeaBCN0leWx5vEWzHqn",
+      "view_url": "https://drive.google.com/file/d/1AgRxaUsdEuVkepeaBCN0leWx5vEWzHqn/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95",
+      "bytes": 387179,
+      "sha256": "1004c7de6facf6d3d97372f17d122c3803dff16b26d66158e6e466020d6d07df",
+      "visually_inspected": true
+    },
+    "lock_file_id": "1RO-T5K4xK10XK8Dk0Vt8WoTGoxh-KbTr"
+  },
+  "v13_upgrades": [
+    "citadel_spiral_fog_and_godrays_v13: Volumetric Red River delta mist & directional crepuscular god-rays across Co Loa's 3 concentric spiral ramparts (maxOpacity=0.38 <= 0.42, near-camera silhouette protection)",
+    "bronze_drum_anisotropic_iridescence_v13: Micro-facet GGX anisotropic highlight (0.48) & oxidized verdigris fresnel sheen for Dong Son bronze drums, PG14 crossbow rails & PG16 v13 cutwater shields (E <= 0.95)",
+    "rice_paddy_specular_glint_and_wetness_v13: Flooded paddy & PG16 v13 sluice water-film specular glints with Schlick Fresnel F0=0.02 & ACES peak clamping <= 0.958",
+    "tactical_readability_outline_and_ao_v13: AoE IV / Manor Lords contact AO & faction-preserving rim separation maintaining >= 5.0:1 tactical contrast across all 4 time-of-day presets",
+    "threejs_uniform_bindings_v13: AuLacLightingV13UBO extending v12 (40 uniforms / 608 B) to 44 uniforms / 672 B (42 vec4 std140, 16-byte aligned, Three.js r165+ WebGL2/WebGPU TSL)"
+  ],
+  "qa_audit": {
+    "gates_passed": "14/14",
+    "backward_compatibility_v1_to_v12": "100% preserved (61/61 inherited keys)",
+    "nan_inf_count": 0,
+    "todo_placeholder_count": 0,
+    "ubo_uniforms": 44,
+    "ubo_bytes": 672,
+    "vec4_slots": 42,
+    "presets_passed": "4/4",
+    "presets_detail": {
+      "dawn_build": {"acesPeakMax": 0.9445, "energyConservationSum": 0.93, "tacticalContrastRatio": 5.7, "photosensitiveSafe": true, "uboAligned672": true, "passes_v13_gate": true},
+      "noon_sun": {"acesPeakMax": 0.9538, "energyConservationSum": 0.94, "tacticalContrastRatio": 6.5, "photosensitiveSafe": true, "uboAligned672": true, "passes_v13_gate": true},
+      "dusk_alert": {"acesPeakMax": 0.9472, "energyConservationSum": 0.94, "tacticalContrastRatio": 5.4, "photosensitiveSafe": true, "uboAligned672": true, "passes_v13_gate": true},
+      "night_siege": {"acesPeakMax": 0.934, "energyConservationSum": 0.95, "tacticalContrastRatio": 5.2, "photosensitiveSafe": true, "uboAligned672": true, "passes_v13_gate": true}
+    }
+  }
+}

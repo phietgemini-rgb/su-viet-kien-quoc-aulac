@@ -1,0 +1,68 @@
+{
+  "refinement_id": "REFINE_PG17_v24",
+  "task_id": "PG17",
+  "wave": "v24",
+  "worker_id": "pg17_4c7b",
+  "owner": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-18T16:11:28Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb_file": {
+      "name": "bld_trap_stakes_caltrops.glb",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "file_id": "1IUFoJmvfmw5-sFbV8PaK_UOmVQl8fq4M",
+      "view_url": "https://drive.google.com/file/d/1IUFoJmvfmw5-sFbV8PaK_UOmVQl8fq4M/view?usp=drivesdk",
+      "size_bytes": 969072,
+      "size_kb": 946.36,
+      "sha256": "362aad0e2fefec9ef8b11a873dbbda5a1732bff68fdecdfbf0902369832eaa12"
+    },
+    "qa_contact_sheet": {
+      "name": "PG17_traps_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "file_id": "1rFzIfN_AwA1DqFu3N5myRz87TknczeJ8",
+      "view_url": "https://drive.google.com/file/d/1rFzIfN_AwA1DqFu3N5myRz87TknczeJ8/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 384160
+    },
+    "lock_file_id": "1VRFjTHOV7D06xV4yEkUIsdP5jcVV5hq3"
+  },
+  "pg30_audit": {
+    "status": "PASS",
+    "errors": [],
+    "warnings": [],
+    "total_tris": 3500,
+    "triangle_budget": "400-3500",
+    "budget_utilization_pct": 100.0,
+    "total_verts": 5812,
+    "draw_calls": 4,
+    "draw_call_limit": 4,
+    "index_component_type": "UNSIGNED_SHORT (5123)",
+    "per_node_tris": {
+      "Trap_Bamboo_Pit": 1184,
+      "Trap_River_Stakes": 1010,
+      "Trap_Bronze_Caltrops": 944,
+      "Trap_Emissive_FX": 362
+    },
+    "bbox_min_m": [-4.9455, 0.0, -1.4691],
+    "bbox_max_m": [4.9455, 2.5769, 1.4691],
+    "pivot_xz": [0.0, 0.0],
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "scale_unit": "1 unit = 1m",
+    "crease_angle_deg": 38.0,
+    "nan_inf_count": 0,
+    "bad_normals_count": 0,
+    "embedded_pbr_atlas": {
+      "count": 4,
+      "resolution": "512x512",
+      "maps": ["Albedo (Indexed 256-color PNG)", "Normal (Lossless 24-bit RGB Sobel 3.0x)", "ORM (Indexed 256-color PNG)", "Emissive (Indexed 256-color PNG)"]
+    }
+  },
+  "v24_upgrades": [
+    "Tích hợp bước khử trùng lặp đỉnh sau tách góc gãy (post-split vertex deduplication ngưỡng 1e-4) xác nhận 5.812 vertices sạch 100% không dư đỉnh đường ghép trên cả 4 node.",
+    "Nâng cường độ nổi bản đồ Normal không gian tiếp tuyến lên Sobel 3.0x (24-bit RGB không mất dữ liệu) và tăng dải chuyển màu cháy sém đầu cọc tre hơ lửa trên Trap_Bamboo_Pit.",
+    "Duy trì chính xác 3.500/3.500 tam giác (100% ngân sách), 4/4 draw calls, bộ đệm chỉ mục UINT16, dung lượng 946,36 KB (<= 1,5 MB) và PASS 100% ngưỡng cứng PG30."
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "task_id": "REFINE_PG26_v84",
+  "schedule": "AULAC PG16",
+  "asset_id": "PG26",
+  "asset_name": "env_banner_flags_aulac",
+  "version": "v84",
+  "milestone": "QUAD-SUB-1.8e-10",
+  "worker_id": "pg16_7d5e",
+  "completed_at": "2026-12-21T02:48:38Z",
+  "status": "COMPLETED",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "algorithm": "2-Stage Deduplicated (N,T)-Keyed 3-Cycle All-Axis Exact-Ortho (f·s=0 ±2/±3 ULP) Sniper Equal-Weight w_det=1.0 Minimax",
+  "source_baseline": {
+    "task_id": "REFINE_PG26_v83",
+    "glb_id": "1iFf4TO5Mr2-AoE_kbGwIAgfI6Z7syaFy",
+    "glb_url": "https://drive.google.com/file/d/1iFf4TO5Mr2-AoE_kbGwIAgfI6Z7syaFy/view?usp=drivesdk",
+    "size_bytes": 176052,
+    "sha256": "d40f6bf7684e643fcb70c5dc736d75d04880f11ec6b4d137758e6602dd623bd4"
+  },
+  "output": {
+    "glb_filename": "env_banner_flags_aulac_v84.glb",
+    "glb_id": "1RpBDzoDXJJmgc-6f0lYuO3INgda_fNUf",
+    "glb_url": "https://drive.google.com/file/d/1RpBDzoDXJJmgc-6f0lYuO3INgda_fNUf/view?usp=drivesdk",
+    "size_bytes": 176052,
+    "delta_bytes": 0,
+    "delta_pct": 0.0,
+    "sha256": "13938d1d8db454aefee88e09993bea4ba4f7fcc784918f041c6eb2ee1f54b613",
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 48,
+    "qa_filename": "PG26_flags_v84_qa.jpg",
+    "qa_id": "1N7joXZflS_WV4fBxnNwT6R2CKeS8wzKV",
+    "qa_url": "https://drive.google.com/file/d/1N7joXZflS_WV4fBxnNwT6R2CKeS8wzKV/view?usp=drivesdk",
+    "qa_size_bytes": 442660,
+    "qa_dimensions": "1600x1040",
+    "lock_id": "1uZ0JphIT6A2NCSjxMF29pKiYFVo4rtpi",
+    "lock_url": "https://drive.google.com/file/d/1uZ0JphIT6A2NCSjxMF29pKiYFVo4rtpi/view?usp=drivesdk"
+  },
+  "optimization": {
+    "s1_targeted": 54,
+    "s1_improved": 54,
+    "s2_targeted": 0,
+    "s2_improved": 0,
+    "improve_rate_pct": 100.0,
+    "regressions": 0
+  },
+  "tbn_metrics": {
+    "before_v83": {
+      "max_n_err": 2.858531189531277e-10,
+      "max_t_err": 2.938070897684497e-10,
+      "max_ortho_err": 2.932158682522612e-10,
+      "max_det_dev": 2.957165623485025e-10
+    },
+    "after_v84": {
+      "max_n_err": 1.7665291451862686e-10,
+      "max_t_err": 1.6632906163494e-10,
+      "max_ortho_err": 1.7359508275305302e-10,
+      "max_det_dev": 1.791184978117144e-10
+    },
+    "delta_pct": {
+      "max_n_err": -38.20,
+      "max_t_err": -43.39,
+      "max_ortho_err": -40.80,
+      "max_det_dev": -39.43
+    }
+  },
+  "geometry_and_pbr_checks": {
+    "nodes": 4,
+    "node_names": [
+      "Banner_WoodStone_Base",
+      "Banner_DongSon_Bronze",
+      "Banner_Lacquer_Cloth_Emissive",
+      "env_banner_flags_aulac"
+    ],
+    "meshes": 3,
+    "draw_calls": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "vec4_tangent_preserved": true,
+    "nan_inf_count": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44],
+    "packed_textures_512px_byte_identical": {
+      "albedo_bytes": 32378,
+      "normal_bytes": 72796,
+      "orm_bytes": 24402,
+      "emissive_bytes": 5554
+    },
+    "normal_max_dev": 0.001613,
+    "normal_mean_dev": 0.00011,
+    "normal_scales": [1.55, 1.73, 1.4],
+    "emissive_factor": [1.0, 0.71, 0.47],
+    "pixel_loss": 0
+  },
+  "next_task": "REFINE_PG26_v85"
+}

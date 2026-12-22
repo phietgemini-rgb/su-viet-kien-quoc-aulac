@@ -1,0 +1,94 @@
+{
+  "task_id": "REFINE_PG13_v13",
+  "asset_code": "PG13",
+  "asset_name": "Cổng Thành & Cầu Rút Cổ Loa (L1-L3)",
+  "category": "buildings",
+  "version": "v13",
+  "previous_version": "v12",
+  "previous_report_file_id": "1qSqw4zKMS-r-aSr2UGgNhLlYYYFltKvZ",
+  "worker_id": "pg13_b9c2",
+  "schedule": "AULAC_PG13",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-18T03:30:30Z",
+  "status": "PASS",
+  "qa_score": 100,
+  "hard_gates_passed": "12/12",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_gatehouse_l1_l3_v13.glb",
+      "drive_file_id": "1mIlc6nTm0lCkQBC8SybIXl4sSDIr---8",
+      "drive_url": "https://drive.google.com/file/d/1mIlc6nTm0lCkQBC8SybIXl4sSDIr---8/view?usp=drivesdk",
+      "size_bytes": 695992,
+      "size_kb": 679.68,
+      "sha256": "d14d7d2a4d041eefc67c6471d07efebb3bf4deb6bad19b73362c5f7bfaa63065"
+    },
+    "contact_sheet": {
+      "filename": "PG13_gatehouse_v13_qa.jpg",
+      "drive_file_id": "1CppAADz8zpYvZ5cejy1krJtBuULmjAsv",
+      "drive_url": "https://drive.google.com/file/d/1CppAADz8zpYvZ5cejy1krJtBuULmjAsv/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 711620,
+      "sha256": "dbe78cd9875539afa664052292db5f66452ea1ea468b4b3f8796f930d1b77a5e"
+    }
+  },
+  "metrics": {
+    "total_tris": 2952,
+    "tri_budget": [400, 3500],
+    "total_verts": 5337,
+    "index_type": "UINT16",
+    "per_node_tris": {
+      "Level_1": 596,
+      "Level_2": 958,
+      "Level_3": 1398
+    },
+    "per_node_verts": {
+      "Level_1": 1078,
+      "Level_2": 1723,
+      "Level_3": 2536
+    },
+    "required_nodes_preserved": ["Level_1", "Level_2", "Level_3"],
+    "draw_calls": 3,
+    "max_draw_calls": 4,
+    "materials": 1,
+    "bbox_min": [-11.6528, 0.0, -1.917],
+    "bbox_max": [11.61, 8.7786, 4.125],
+    "pivot_ground_y": 0.0,
+    "nan_inf_count": 0,
+    "bad_normals": 0,
+    "bad_tangents": 0,
+    "smooth_vertex_ratio": 0.5574,
+    "tangent_ortho_err_max": 4e-08,
+    "normal_map_max_dev": 0.002964,
+    "embedded_textures": [
+      {"name": "PG13_v13_Albedo", "size": [512, 512], "format": "JPEG", "bytes": 68052},
+      {"name": "PG13_v13_Normal_Lossless", "size": [512, 512], "format": "PNG", "bytes": 262991},
+      {"name": "PG13_v13_ORM", "size": [512, 512], "format": "PNG", "bytes": 68755},
+      {"name": "PG13_v13_Emissive", "size": [512, 512], "format": "PNG", "bytes": 17840}
+    ]
+  },
+  "v13_vs_v12_upgrades": [
+    "Giảm số Draw Calls từ 4 xuống 3 (1 vật liệu PBR hợp nhất cho toàn bộ L1-L3, gộp kênh phát sáng Emissive trực tiếp vào atlas chung).",
+    "Giảm dung lượng tệp GLB từ 844.38 KB xuống 679.68 KB (-19.5%) nhờ nén PNG đa bộ lọc tối ưu cho bản đồ Normal không mất dữ liệu (max_dev = 0.002964 < 0.003).",
+    "Nâng mật độ hình học kiến trúc có chủ đích từ 1,722 lên 2,952 tam giác (vẫn dưới trần 3,500) với pháp tuyến mịn vát cạnh (smooth 55.74%) và VEC4 TANGENT trực giao chuẩn (ortho_err = 4e-08).",
+    "Level_1: Bổ sung hàng cọc rào phòng thủ chéo trước hào và chóp đồng Đông Sơn trên nóc mái tranh.",
+    "Level_2: Bổ sung dãy công-xôn đá đỡ lỗ châu mai (machicolation corbels) và cặp cờ hiệu sơn son Âu Lạc.",
+    "Level_3: Bổ sung bệ đá bậc thang đỡ đôi đỉnh lửa đồng hai bên cầu rút, cặp đại kỳ sơn son, đôi đầu chim Lạc bằng đồng ở đầu đao mái thượng và thanh răng cổng sập bọc đồng gia cường."
+  ],
+  "hard_gates": {
+    "tri_budget_pass": true,
+    "draw_calls_pass": true,
+    "file_size_pass": true,
+    "pivot_ground_zero_pass": true,
+    "zero_nan_inf_pass": true,
+    "unit_normals_pass": true,
+    "orthonormal_tangents_pass": true,
+    "uint16_indices_pass": true,
+    "lossless_png_normal_pass": true,
+    "required_nodes_pass": true,
+    "night_siege_emissive_pass": true,
+    "visual_qa_contact_sheet_pass": true
+  }
+}

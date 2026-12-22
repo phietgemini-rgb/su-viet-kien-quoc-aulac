@@ -1,0 +1,129 @@
+{
+  "job_id": "REFINE_PG08_v28",
+  "asset_id": "PG08",
+  "asset_name": "Lò Đúc Đồng Đông Sơn L1–L3 (Dong Son Bronze Foundry L1–L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG20",
+  "worker_id": "pg20_d803",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-19T07:23:00Z",
+  "completed_at_utc": "2026-12-19T07:27:21Z",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "baseline": {
+    "filename": "bld_bronze_foundry_l1_l3_v27.glb",
+    "drive_file_id": "1PD7IqJc2EUausl9lYbFCyWqByQLPltCD",
+    "size_bytes": 428812
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_bronze_foundry_l1_l3_v28.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "drive_file_id": "120SUxTEtFfv_xdPD06OaYpfHRx7PvkI4",
+      "drive_url": "https://drive.google.com/file/d/120SUxTEtFfv_xdPD06OaYpfHRx7PvkI4/view?usp=drivesdk",
+      "size_bytes": 421196,
+      "size_kb": 411.32,
+      "delta_vs_v27_bytes": -7616,
+      "delta_vs_v27_pct": -1.78,
+      "sha256": "09e03d2e841bad715ff863a5a43e204709b3eef7cdbe21d34e4de701b694426e"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG08_bronze_foundry_v28_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1qnGCK05_VejDXkQAH1OAFhirbn14U-pc",
+      "drive_url": "https://drive.google.com/file/d/1qnGCK05_VejDXkQAH1OAFhirbn14U-pc/view?usp=drivesdk",
+      "size_bytes": 651018,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1 Upright",
+      "sha256": "9b2db1e4d901c05a60218dde60183ec5675b9603e40cca34f68b680aac12da2e"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "tiers": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "total_triangles": 3413,
+    "total_vertices": 6172,
+    "draw_calls": 1,
+    "bin_bloat_bytes": 0,
+    "tbn_max_ortho_err": 3.871e-08,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_map_negz_pct": 0.0,
+    "color0_vertex_ao": {
+      "method": "32-Ray Moller-Trumbore Hemisphere Ray-Traced AO",
+      "total_rays": 197504,
+      "tier_means": [
+        0.5876,
+        0.5582,
+        0.53
+      ],
+      "overall_mean": 0.5586
+    },
+    "texture_optimization_bitexact": [
+      {
+        "index": 0,
+        "name": "Tex_PG08_v28_Albedo_Lossless",
+        "old_bytes": 43492,
+        "new_bytes": 40328,
+        "delta_bytes": -3164,
+        "strategy": "spatial_adj",
+        "psnr": "inf"
+      },
+      {
+        "index": 1,
+        "name": "Tex_PG08_v28_Normal_UnitLattice15_Lossless",
+        "old_bytes": 14037,
+        "new_bytes": 12229,
+        "delta_bytes": -1808,
+        "strategy": "orig_order",
+        "psnr": "inf"
+      },
+      {
+        "index": 2,
+        "name": "Tex_PG08_v28_ORM_Lossless",
+        "old_bytes": 20112,
+        "new_bytes": 17634,
+        "delta_bytes": -2478,
+        "strategy": "luma_asc",
+        "psnr": "inf"
+      },
+      {
+        "index": 3,
+        "name": "Tex_PG08_v28_Emissive_Lossless",
+        "old_bytes": 4126,
+        "new_bytes": 3732,
+        "delta_bytes": -394,
+        "strategy": "freq_desc",
+        "psnr": "inf"
+      }
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV28UBO",
+    "source_file_id": "1-ntPVuixzcGkv_PX_ivDuFXkYO2TFOTB",
+    "layout": "std140",
+    "size_bytes": 1632,
+    "vec4_slots": 102,
+    "total_uniforms": 104,
+    "v28_slots": [
+      "Slot 98: uCoLoaMoatLotusCaustics",
+      "Slot 99: uDongSonLacquerGoldSheen",
+      "Slot 100: uRedRiverDawnMistScattering",
+      "Slot 101: uAuLacBrazierEmberFlicker"
+    ]
+  },
+  "audit_results": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v28.py (v28.0.0, 1f29I80S1OZIjXcdkpGxWqJ-X0zGfKcf3)",
+    "glb_gates": "50/50 PASS",
+    "jpg_gates": "21/21 PASS",
+    "json_gates": "21/21 PASS",
+    "triad_total": "92/92 PASS"
+  },
+  "schema_version": "28.0.0",
+  "version": "28.0.0",
+  "lock_file_id": "1_R4U_0UFiucKRImhGCy4YOJs6TtLanU4",
+  "lock_url": "https://drive.google.com/file/d/1_R4U_0UFiucKRImhGCy4YOJs6TtLanU4/view?usp=drivesdk"
+}

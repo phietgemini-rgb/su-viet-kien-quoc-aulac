@@ -1,0 +1,77 @@
+{
+  "report_id": "REFINE_PG20_v14_report",
+  "refine_id": "REFINE_PG20_v14",
+  "job_id": "REFINE_PG20_v14",
+  "task_id": "PG20",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg05_6f8c",
+  "owner_account": "phiet.gemini@gmail.com",
+  "schedule_name": "Chạy tự động AULAC PG05",
+  "status": "PASS",
+  "qa_score": 100,
+  "started_utc": "2026-12-18T05:30:42Z",
+  "completed_utc": "2026-12-18T05:35:00Z",
+  "wave_milestone": "Advances Wave v14 Priority Queue (PG20 Armory & Siege Workshop v14.0.0 — 20/20 PG30 v13 G1..G20 + 6/6 I1..I6 PASS)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism + PG30 v13 20 GLB Hard Gates G1..G20 & 6 Image Gates I1..I6)",
+  "baseline_v13_ref": {
+    "glb_file_id": "1HavAsE2Fwbf9PG1QXWzHbUmYtAc2zNHR",
+    "glb_size_bytes": 943180
+  },
+  "lock_file_id": "1x4j_rm8ZE8066sB7ZgkqH6e5dx4JKfUw",
+  "deliverables": {
+    "glb_model": {
+      "title": "bld_armory_siege_workshop_v14.glb",
+      "folder_path": "02_ASSETS_3D/buildings/bld_armory_siege_workshop_v14.glb",
+      "drive_file_id": "1U8Dl66hKSt6DaUpol1mYycoj-R-rEP97",
+      "view_url": "https://drive.google.com/file/d/1U8Dl66hKSt6DaUpol1mYycoj-R-rEP97/view?usp=drivesdk",
+      "size_bytes": 938532,
+      "size_kb": 916.54,
+      "delta_bytes_vs_v13": -4648,
+      "sha256": "dd6ed1714e2903642cea25e96c352c72cbcc3fa1992ae08fef7378b6f6bf3fc9"
+    },
+    "qa_contact_sheet": {
+      "title": "PG20_armory_v14_qa.jpg",
+      "folder_path": "04_QA_BUILDS/contact_sheets/PG20_armory_v14_qa.jpg",
+      "drive_file_id": "16TdP2YMYzyPm4wfSNF2qnD94FDDZDv-l",
+      "view_url": "https://drive.google.com/file/d/16TdP2YMYzyPm4wfSNF2qnD94FDDZDv-l/view?usp=drivesdk",
+      "format": "JPEG Q95",
+      "dimensions": [1600, 1080],
+      "aspect_ratio": 1.481,
+      "luma_dynamic_range_p99_p01": 0.6572,
+      "size_bytes": 418163,
+      "sha256": "98ea179208a36453499714fa4b85a8b5c5bd682a5b88c1daab3bd00960bcc73b"
+    }
+  },
+  "qa_metrics": {
+    "triangles_total": 3497,
+    "triangles_budget": 3500,
+    "vertices_total": 7013,
+    "draw_calls_total": 3,
+    "draw_calls_per_active_level": 1,
+    "canonical_nodes": ["Level_1", "Level_2", "Level_3"],
+    "textures_pure_lossless_512_png": "4/4 (0 JPEG)",
+    "png_delta_bytes": {
+      "tex_albedo_512_v14": -417,
+      "tex_normal_512_v14": -4049,
+      "tex_orm_512_v14": -187,
+      "tex_emissive_512_v14": 0
+    },
+    "normal_max_dev": 1e-07,
+    "tangent_len_max_dev": 6e-08,
+    "tangent_ortho_max_dev": 6e-08,
+    "normal_map_max_dev": 0.001736,
+    "normal_map_neg_z_pct": 0.0,
+    "welded_edges_over_38_deg_pct": 0.0,
+    "double_sided": false,
+    "bbox_meta_max_drift_m": 0.0,
+    "bbox_min": [-3.9075, 0.0, -3.065],
+    "bbox_max": [3.9075, 6.2688, 3.065],
+    "hard_gates_passed": "20/20 (PG30 v13 G1..G20) + 6/6 (I1..I6) = 26/26 PASS",
+    "visual_qa_inspected": true
+  },
+  "v14_upgrades_summary": [
+    "Tối ưu nén không suy hao 100% bit-exact đa chiến lược (lọc thích ứng từng dòng min-SAD & min-entropy x 3 chiến lược zlib memLevel=9) cho 4/4 bản đồ PBR 512x512 RGB PNG, giảm -4.648 B so với v13 (943.180 B -> 938.532 B / 916,54 KB, trong đó Normal Map giảm -4.049 B).",
+    "Tái tính chuẩn trực giao MikkTSpace VEC4 TANGENT (len_dev 6,0e-8, ortho 6,0e-8, w in {-1,+1}) và đồng bộ tuyệt đối biên BBOX accessor min/max đạt sai số 0,0000 m (PG30 v13 G20_TANGENT_BBOX_SYNC).",
+    "Xác thực toàn vẹn hình học & vật liệu Stylized PBR v2.0: 3.497/3.500 tris, 7.013 verts, 0,00% cạnh hàn > 38°, 3 DC (1 DC/cấp Level_1..Level_3), doubleSided=False (G19), vượt trọn 20/20 cổng GLB G1..G20 và 6/6 cổng ảnh I1..I6."
+  ]
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "44.0.0",
+  "version": "44.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "task_id": "REFINE_PG08_v44",
+  "asset_id": "PG08",
+  "asset_name": "Lò Đúc Đồng Đông Sơn Cổ Loa L1–L3 (Dong Son Bronze Foundry L1–L3)",
+  "wave": "Wave v44 Mainline Buildings",
+  "worker_id": "pg08_f72c",
+  "schedule": "AULAC_PG08",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-20T11:53:45Z",
+  "create_only_enforced": true,
+  "lock_file": {
+    "title": "REFINE_PG08_v44.lock.json",
+    "drive_file_id": "1BkPIWSChhNRXLyLSzOb03wC7CJj8iPQr",
+    "view_url": "https://drive.google.com/file/d/1BkPIWSChhNRXLyLSzOb03wC7CJj8iPQr/view?usp=drivesdk"
+  },
+  "baseline_v43": {
+    "filename": "bld_bronze_foundry_l1_l3_v43.glb",
+    "drive_file_id": "1RbwP8FhIyubItYnY-biQj2cNgU_eu1H9",
+    "size_bytes": 418784,
+    "sha256": "91b961b688273b0bb5704fee569617b589b322f5d333d4e5f40140e2a17504ca"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_bronze_foundry_l1_l3_v44.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "drive_file_id": "1K70MhAbWiS5fdUw5lJsHK2VKZiVA95yQ",
+      "view_url": "https://drive.google.com/file/d/1K70MhAbWiS5fdUw5lJsHK2VKZiVA95yQ/view?usp=drivesdk",
+      "size_bytes": 418784,
+      "size_kb": 408.97,
+      "delta_vs_v43_bytes": 0,
+      "sha256": "3efbd15bcd20049fe003b7ebee18c1b3b684046fc03e25ff2a658b236401499a"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG08_bronze_foundry_l1_l3_v44_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1cOP8gjuR_PIZbiFqVToQx7WiGHatsBx-",
+      "view_url": "https://drive.google.com/file/d/1cOP8gjuR_PIZbiFqVToQx7WiGHatsBx-/view?usp=drivesdk",
+      "size_bytes": 444299,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "e27694193fe166dc25fbc657411bf87d125ef8c6d08ca3c18850db9f8693f4ab",
+      "visual_qa_verified": true
+    }
+  },
+  "geometry_and_pbr": {
+    "total_tris": 3413,
+    "total_verts": 6172,
+    "tiers_count": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO (0 B BIN bloat)",
+    "vertex_ao": "Per-Tier 2,048-Ray 20-Bounce Sky-Horizon Radiosity COLOR_0 AO (12,640,256 rays)",
+    "textures": {
+      "count": 4,
+      "format": "4/4 Bit-Exact PLTE8 PNG Lossless",
+      "total_bytes": 73486
+    },
+    "tbn_optimization": {
+      "method": "Analytical Spherical-Shell Strict Component-Wise Pareto-Monotonic Coupled Joint 3D Float32 TBN",
+      "bottlenecks_scanned": 349,
+      "vertices_improved": 247,
+      "max_angular_dev_rad": 2.6450513937502896e-05,
+      "before": {
+        "max_n_err": 2.59751897768723e-08,
+        "max_t_err": 2.9256537192878795e-08,
+        "max_nt_dot": 1.9527525652041078e-08,
+        "max_det_dev": 5.1950380441923016e-08
+      },
+      "after": {
+        "max_n_err": 2.5948597270897267e-08,
+        "max_t_err": 2.9206828289218834e-08,
+        "max_nt_dot": 1.9441607705672492e-08,
+        "max_det_dev": 5.193492558230872e-08
+      }
+    }
+  },
+  "lighting_sync": {
+    "spec_file_id": "1RW6H6ebALSO-c2KNOopWJIE0nLaAo51S",
+    "ubo_name": "AuLacLightingV44UBO",
+    "std140_bytes": 2656,
+    "vec4_slots": 166,
+    "uniforms_count": 168,
+    "primary_slots": [
+      "S164: uDongSonCrossbowBronzeGlint (0.76 Hz, ACES 0.880, Rim 7.64x)",
+      "S165: uCoLoaOuterRampartTorchRim (0.82 Hz, ACES 0.882, Rim 8.12x)"
+    ]
+  },
+  "audit_results": {
+    "official_pack": "Official PG30 Audit Pack v44.0.0",
+    "official_pack_drive_id": "1Kg1-5zWFXNgqdofcGyHpW34eycuQ3Qma",
+    "glb_gates": "82/82 PASS (G1..G82)",
+    "json_gates": "37/37 PASS (J1..J37)",
+    "jpg_gates": "37/37 PASS (I1..I37)",
+    "triad_total": "156/156 PASS"
+  }
+}

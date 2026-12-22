@@ -1,0 +1,101 @@
+{
+  "task_id": "REFINE_PG27_v91",
+  "asset_id": "PG27",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg27_750e",
+  "completed_at_utc": "2026-12-21T09:02:24Z",
+  "status": "PASS",
+  "milestone_tag": "GLOBAL QUAD-SUB3.8E11 + SUB-4.0E13 ORTHO",
+  "glb": {
+    "filename": "env_coloa_heightmap.glb",
+    "bytes": 179764,
+    "delta_vs_v90_bytes": 0,
+    "sha256": "8340ab1103f952fba300c72173e26f766d28275c2ac810e98bb980e66ff16d32",
+    "json_chunk_bytes": 3192,
+    "buffer_views": 9,
+    "triangles_total": 1490,
+    "triangles_terrain": 1458,
+    "triangles_water": 32,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "nan_inf_count": 0
+  },
+  "tbn_verification": {
+    "method": "3-Pass Minimum-ULP-Product Exact-Ortho Sniper (dynamic-span Circle-Sphere N + all-active-axis |N[k]|>1e-5 analytical ortho closure T + opposite-sign Det-Cancellation)",
+    "pass1_q_updates": 43,
+    "pass2_nt_updates": 21,
+    "pass3_ultra_updates": 17,
+    "unique_vertices_updated": 71,
+    "max_angular_deviation_rad": 0.0010456872437317288,
+    "regressions": 0,
+    "CoLoa_Terrain_v90": {
+      "n_unit_max": 3.221689581778264e-11,
+      "t_unit_max": 3.109790203126295e-11,
+      "nt_ortho_max": 5.258016244624741e-13,
+      "det_dev_max": 3.821876148890624e-11
+    },
+    "CoLoa_Terrain_v91": {
+      "n_unit_max": 3.221689581778264e-11,
+      "t_unit_max": 3.109790203126295e-11,
+      "nt_ortho_max": 3.990275991572201e-13,
+      "det_dev_max": 3.790445735063486e-11
+    },
+    "improvement_pct": {
+      "n_unit_max": 0.0,
+      "t_unit_max": 0.0,
+      "nt_ortho_max": -24.11,
+      "det_dev_max": -0.82
+    },
+    "HoangGiang_Water_v91": {
+      "n_unit_max": 0.0,
+      "t_unit_max": 0.0,
+      "nt_ortho_max": 0.0,
+      "det_dev_max": 0.0
+    },
+    "top10_remaining_bottlenecks": [
+      370,
+      686,
+      382,
+      567,
+      594,
+      305,
+      644,
+      691,
+      226,
+      231
+    ]
+  },
+  "forsyth_lru32": {
+    "CoLoa_Terrain": {
+      "misses": 976,
+      "acmr": 0.6694,
+      "atvr": 1.2449
+    },
+    "HoangGiang_Water": {
+      "misses": 25,
+      "acmr": 0.7812,
+      "atvr": 1.0
+    }
+  },
+  "textures": {
+    "count": 7,
+    "all_pure_24bit_lossless_rgb_png": true,
+    "max_normal_dev": 0.003868,
+    "night_siege_emissive_anchors": 342,
+    "bit_exact_vs_v90": true
+  },
+  "layout_json": {
+    "filename": "env_coloa_terrain_layout.json",
+    "schema_version": "91.0.0",
+    "bytes": 1651329,
+    "sha256": "f87640cdfa0a968449d787d2e98919ea9065427a4b679944cb877d26befee9a4"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG27_terrain_qa_v91.jpg",
+    "resolution": "1600x1040",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "bytes": 547764,
+    "sha256": "b492d55eb69226381549c79b71084e0f073d74c271d82a0e45f7d0934d570dbc"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "task_id": "REFINE_PG09_v13",
+  "asset_code": "PG09",
+  "asset_name": "Bến Thuyền Sông Hoàng Giang (L1-L3)",
+  "category": "buildings",
+  "version": "v13",
+  "previous_version": "v12",
+  "previous_report_file_id": "1IXcOXfoK0aG12YYIW5hduJ2O6-FOENgl",
+  "worker_id": "pg13_f3a8",
+  "schedule": "AULAC_PG13",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-18T04:47:00Z",
+  "status": "PASS",
+  "qa_score": 100,
+  "hard_gates_passed": "12/12",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v13.glb",
+      "drive_file_id": "1JnR_e14Fc7JBqenKOu8NuE08byKBVqQA",
+      "drive_url": "https://drive.google.com/file/d/1JnR_e14Fc7JBqenKOu8NuE08byKBVqQA/view?usp=drivesdk",
+      "size_bytes": 649652,
+      "size_kb": 634.43,
+      "sha256": "f1a662d62fc3878d12b8524334539483851f8d321b1ab6b19db1d31266a9e428"
+    },
+    "contact_sheet": {
+      "filename": "PG09_river_dock_v13_qa.jpg",
+      "drive_file_id": "1oW_I7disjGN64Jm2MLk5kZGu6dNPU6_M",
+      "drive_url": "https://drive.google.com/file/d/1oW_I7disjGN64Jm2MLk5kZGu6dNPU6_M/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 542651,
+      "sha256": "4e27b47f73a1eff3aceed83480b2da71a0eddc62f2292e3791be2de042e7111f"
+    }
+  },
+  "metrics": {
+    "total_tris": 2603,
+    "tri_budget": [400, 3500],
+    "total_verts": 5127,
+    "index_type": "UINT16",
+    "per_node_tris": {
+      "Level_1": 601,
+      "Level_2": 868,
+      "Level_3": 1134
+    },
+    "per_node_verts": {
+      "Level_1": 1184,
+      "Level_2": 1724,
+      "Level_3": 2219
+    },
+    "required_nodes_preserved": ["Level_1", "Level_2", "Level_3"],
+    "draw_calls": 3,
+    "max_draw_calls": 4,
+    "materials": 1,
+    "bbox_min": [-11.35, 0.0, -3.965],
+    "bbox_max": [13.05, 8.57, 4.7688],
+    "pivot_ground_y": 0.0,
+    "nan_inf_count": 0,
+    "bad_normals": 0,
+    "bad_tangents": 0,
+    "smooth_vertex_ratio": 0.4392,
+    "tangent_ortho_err_max": 3.9e-08,
+    "normal_map_max_dev": 0.003127,
+    "embedded_textures": [
+      {"name": "PG09_v13_Albedo", "size": [512, 512], "format": "JPEG", "bytes": 60689},
+      {"name": "PG09_v13_Normal_Lossless", "size": [512, 512], "format": "PNG", "bytes": 123488},
+      {"name": "PG09_v13_ORM", "size": [512, 512], "format": "PNG", "bytes": 106423},
+      {"name": "PG09_v13_Emissive", "size": [512, 512], "format": "PNG", "bytes": 10579}
+    ]
+  },
+  "v13_vs_v12_upgrades": [
+    "Hàn đỉnh chia sẻ pháp tuyến mịn góc <= 36° (giảm từ 7,140 đỉnh tách rời 100% ở v12 xuống 5,127 đỉnh UINT16, tỷ lệ smooth 43.92%) kèm VEC4 TANGENT trực giao chuẩn (ortho_err = 3.9e-08) và COLOR_0 Vertex AO.",
+    "Giảm dung lượng tệp GLB từ 836.56 KB xuống 634.43 KB (-24.2%) với 1 vật liệu PBR hợp nhất / 3 Draw Calls và bản đồ Normal PNG không mất dữ liệu (max_dev = 0.003127).",
+    "Level_1 (Bến Đò Gỗ Tre & Cọc Trầm — 601 tris): Cầu ván gỗ lim trên cọc neo quấn dây thừng, cầu dẫn lên thuyền, chòi mái tranh cong có chóp đồng Đông Sơn, chum vại gốm và đôi đài lửa bến sông.",
+    "Level_2 (Bến Thương Cảng Đá Ong & Cần Cẩu Gỗ — 868 tris): Kè đá ong giật bậc xuống sông, nhà kho mái ngói đất nung cong hình thuyền có cột sơn son & công-xôn đá, cần trục gỗ lim treo kiện hàng với ròng rọc đồng và cặp cờ hiệu Âu Lạc.",
+    "Level_3 (Thủy Trại Đại Bến Chiến Thuyền Cổ Loa — 1,134 tris): Kè thành đá bậc thang, Thủy Trại 2 tầng mái đao cong gắn mặt trời trống đồng Đông Sơn & đôi đầu chim Lạc bằng đồng, giàn cần cẩu đôi xưởng chiến thuyền, cặp đại kỳ sơn son, đèn lồng đồng treo và đôi đài lửa hải đăng."
+  ],
+  "hard_gates": {
+    "tri_budget_pass": true,
+    "draw_calls_pass": true,
+    "file_size_pass": true,
+    "pivot_ground_zero_pass": true,
+    "zero_nan_inf_pass": true,
+    "unit_normals_pass": true,
+    "orthonormal_tangents_pass": true,
+    "uint16_indices_pass": true,
+    "lossless_png_normal_pass": true,
+    "required_nodes_pass": true,
+    "night_siege_emissive_pass": true,
+    "visual_qa_contact_sheet_pass": true
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "job_id": "REFINE_PG01_v19",
+  "task_id": "PG01",
+  "wave": "Phase2_v19",
+  "version": "19.0.0",
+  "supersedes_version": "18.0.0",
+  "supersedes_asset_id": "1zvMaq5jVaYkm5FkoLDbXrZiT-5GpeDyP",
+  "supersedes_report_id": "1G2HVflMzKWoLsh4WA4bm9YOZelI-ayku",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "worker_id": "pg30_9c2f",
+  "schedule": "AULAC_PG30",
+  "account": "phiet.gemini@gmail.com",
+  "lock_file_id": "1f_kGAyW40IKH5hzdxfr4TArM5F519PDu",
+  "started_at_utc": "2026-12-18T15:00:00Z",
+  "completed_at_utc": "2026-12-18T15:01:25Z",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "lore_balance_json": {
+      "filename": "aulac_lore_balance_v19.json",
+      "drive_file_id": "1asUaGfb4uGCJTg5Yfchyj2rAKyy2mC6A",
+      "view_url": "https://drive.google.com/file/d/1asUaGfb4uGCJTg5Yfchyj2rAKyy2mC6A/view?usp=drivesdk",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "schema_version": "19.0.0",
+      "bytes": 123730,
+      "delta_bytes_vs_v18": 8165,
+      "top_level_keys": 92,
+      "inherited_v1_v18_keys_preserved": "85/85 (100%)",
+      "nesting_depth": 8,
+      "sha256": "319d61666dedcdde638e561d751eae58811ccb6b4a190e760bb215f26f8127dc"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG01_lore_balance_v19_qa.jpg",
+      "drive_file_id": "11soFUC6Mt5SZAcPQlefRBsI2iAlu7wCO",
+      "view_url": "https://drive.google.com/file/d/11soFUC6Mt5SZAcPQlefRBsI2iAlu7wCO/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "format": "JPEG Q95 RGB (4:4:4)",
+      "bytes": 448403,
+      "sha256": "93e875196137ab791e84b96bffa9b0c653592ba634bd0c52b4ae1230fe67130d",
+      "luma_dynamic_range": 0.7373,
+      "laplacian_sharpness": 2643.5,
+      "chroma_spread": 0.1064,
+      "luma_entropy_bits": 3.918,
+      "midtone_spread": 0.3771,
+      "rgb_channel_ratio": 1.275,
+      "edge_density": 0.1044,
+      "bytes_per_pixel": 1.8683,
+      "min_quadrant_std": 0.1171,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0,
+      "saturation_mean": 0.4041,
+      "visually_inspected": true
+    }
+  },
+  "v19_upgrades": [
+    "v19_stylized_pbr_cross_spec_sync: synced 1-to-1 with PG30 v19 (56/56 Triad Hard Gates: 32 GLB + 12 JSON + 12 JPG, 52/52 self-tests, resolver v70->v1) and PG28 v19 (AuLacLightingV19UBO 1,056 B / 66 vec4 / 68 uniforms, slots 62-65)",
+    "v19_dong_son_bronze_relief_iridescence_prestige_matrix: bound uDongSonBronzeReliefIridescence (slot 62, 992B) & G31 pow2 atlas to 3-tier bronze forge output (+8/+16/+26%) & shrine morale aura (+6/+13/+22%)",
+    "v19_co_loa_spiral_moat_refraction_hydrology_matrix: bound uCoLoaSpiralMoatRefraction (slot 63, 1008B) & G32 4-byte alignment to 3-ring moat barge speed (0.95x-1.17x) & enemy crossing slow (32%-40%)",
+    "v19_painterly_canopy_breeze_dapple_ambush_matrix: bound uPainterlyCanopyBreezeDapple (slot 64, 1024B) under LFO <= 1.32 Hz to Lac Viet ambush bonus (+10/+18/+28%) & archer concealment (16m-28m)",
+    "v19_tactical_siege_fog_elevation_and_survival_envelope: bound uTacticalSiegeFogElevation (slot 65, 1040B) under ACES <= 0.94, LFO <= 1.32 Hz & rim contrast >= 4.8:1 across 6 Trieu Da siege waves (1.090x-1.181x inside [1.05..1.25])"
+  ],
+  "verification_gates": {
+    "pg30_v19_json_gates": "12/12 PASS (J1..J12, 100.0%)",
+    "pg30_v19_jpg_gates": "12/12 PASS (I1..I12, 100.0%)",
+    "entities_monotonic_3tier": "33/33 (100.0%)",
+    "siege_waves_survival_margin": "6/6 in [1.090..1.181] within [1.05..1.25]"
+  }
+}

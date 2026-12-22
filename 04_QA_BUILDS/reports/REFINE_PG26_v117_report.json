@@ -1,0 +1,63 @@
+{
+  "task_id": "REFINE_PG26_v117",
+  "asset_id": "env_banner_flags_aulac",
+  "worker_id": "pg16_4f8a",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "timestamp": "2026-12-22T12:06:50Z",
+  "milestone": "TRIPLE-SUB-6.49e-12 (|N|-1=6.259e-12, |T|-1=6.460e-12, |N·T|=6.487e-12 on w=+1, 407 verts) — 10/11 SOLVED WITH 0 REGRESSIONS!",
+  "base_glb": "env_banner_flags_aulac_v116.glb",
+  "output_glb": "env_banner_flags_aulac_v117.glb",
+  "qa_image": "PG26_flags_v117_qa.jpg",
+  "glb_size_bytes": 176052,
+  "glb_size_delta_bytes": 0,
+  "glb_sha256": "ad37ce5eee56c81dd3994165e1ed42129b88a8d86a0465ca890b6d14e13f347a",
+  "qa_image_size_bytes": 497199,
+  "method": "Exact Consecutive-ULP Float32 Normal Lattice (±2400 ULP, top 400 cands) + 98,304-pt Unit-Circle Orthogonal Tangent Scan (phi in [-0.45, 0.45] rad) with twin-pair caching",
+  "targets_solved": 10,
+  "targets_total": 11,
+  "elapsed_seconds": 323.14,
+  "regressions": 0,
+  "solved_details": [
+    {"mesh": 1, "vert": 114, "cands": 31, "before": 6.7648e-12, "after": 5.9677e-12},
+    {"mesh": 2, "vert": 162, "cands": 43, "before": 6.7542e-12, "after": 4.5399e-12},
+    {"mesh": 1, "vert": 203, "cands": 50, "before": 6.6963e-12, "after": 4.0785e-12},
+    {"mesh": 1, "vert": 202, "cands": 50, "before": 6.6963e-12, "after": 4.0785e-12},
+    {"mesh": 1, "vert": 89, "cands": 39, "before": 6.6591e-12, "after": 8.3822e-13},
+    {"mesh": 2, "vert": 181, "cands": 255, "before": 6.6563e-12, "after": 5.8531e-12},
+    {"mesh": 1, "vert": 173, "cands": 113, "before": 6.5299e-12, "after": 6.1711e-12},
+    {"mesh": 2, "vert": 163, "cands": 6, "before": 6.5259e-12, "after": 5.9162e-12},
+    {"mesh": 2, "vert": 157, "cands": 6, "before": 6.5259e-12, "after": 5.9162e-12},
+    {"mesh": 1, "vert": 171, "cands": 14, "before": 6.5072e-12, "after": 3.8192e-12}
+  ],
+  "skipped": [
+    {"mesh": 2, "vert": 179, "cands": 400, "err": 6.627365e-12}
+  ],
+  "tbn_metrics_comparison": {
+    "all_692_max_n_err": {"v116": 8.493095e-12, "v117": 8.493095e-12, "delta_pct": 0.0},
+    "wp1_407_max_n_err": {"v116": 6.764811e-12, "v117": 6.258882e-12, "delta_pct": -7.48},
+    "wp1_407_max_t_err": {"v116": 6.696310e-12, "v117": 6.459833e-12, "delta_pct": -3.53},
+    "wp1_407_max_nt_dot": {"v116": 6.754153e-12, "v117": 6.487255e-12, "delta_pct": -3.95},
+    "wp1_407_max_det_err": {"v116": 6.659118e-12, "v117": 6.627365e-12, "delta_pct": -0.48}
+  },
+  "invariants": {
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "nodes": 4,
+    "meshes": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44],
+    "nan_inf_count": 0,
+    "textures_512px": {
+      "albedo_jpeg_bytes": 32378,
+      "normal_png_bytes": 72796,
+      "orm_jpeg_bytes": 24402,
+      "emissive_jpeg_bytes": 5554
+    }
+  },
+  "next_target": "REFINE_PG26_v118: crush sole remaining vertex m=2 v=179 (6.627365e-12) using ±3200 ULP + phi in [-0.75, 0.75] rad to unlock FULL GLOBAL QUAD-SUB-6.49e-12."
+}

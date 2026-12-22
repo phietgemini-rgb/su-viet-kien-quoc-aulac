@@ -1,0 +1,95 @@
+{
+  "schema_version": "2.1",
+  "task_id": "REFINE_PG03_v16",
+  "asset_group": "PG03",
+  "wave": "v16",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "worker_id": "pg30_d51a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "score": 100,
+  "completed_at_utc": "2026-12-18T10:07:30Z",
+  "lock_file_id": "1YI_Jd6MCCLA1K8zsFmFdEMhUAUasa358",
+  "supersedes": {
+    "spec_file": "waves_campaign_aulac_v15.json",
+    "spec_file_id": "1aJPOKrDcQ63x0Z-RjtJPHWyTsHbkGy5x",
+    "report_file": "REFINE_PG03_v15_report.json",
+    "report_file_id": "1hWwx2lsIE3rJW66OnPJmjuO6Ysrvj_P5"
+  },
+  "outputs": {
+    "spec_json": {
+      "filename": "waves_campaign_aulac_v16.json",
+      "drive_file_id": "1Qjmw1hHjo5Gzcf57IAG0dSP5oMz4U_D6",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "size_bytes": 360667,
+      "delta_bytes_vs_v15": 5578,
+      "sha256": "4b11741083a7a4d3170653df56a63c2df141bd780e7f1ae8a4a4add9107a03b5",
+      "top_level_keys": 71,
+      "inherited_keys": 66,
+      "new_v16_keys": 5,
+      "nesting_depth": 8,
+      "max_nesting_depth_budget": 24
+    },
+    "qa_contact_sheet": {
+      "filename": "PG03_waves_campaign_v16_qa.jpg",
+      "drive_file_id": "1oX_setSOQiQh8jHOG5hjP1bpkH2lKp-_",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1200",
+      "aspect_ratio": 1.333,
+      "format": "JPEG Q95 RGB",
+      "size_bytes": 472619,
+      "sha256": "0f1fb7ebbb77dd0161a32cebe3610526212cc16eff15a97e8201ffd80e0e859a",
+      "luma_dynamic_range": 0.757,
+      "laplacian_sharpness": 2757.22,
+      "chroma_spread": 0.134,
+      "luma_entropy_bits": 3.596,
+      "midtone_spread": 0.5311,
+      "visual_inspection": "PASS_CLEAN_ZERO_CLIPPING_ZERO_OVERLAP"
+    }
+  },
+  "audit_verification": {
+    "auditor": "qa_buildings_env_audit_pack_v16.py",
+    "auditor_file_id": "1ViDslgTRW2dNDHeFBN4jxRzKnYCFeexG",
+    "triad_contract": "PG30 v16.0 (44 Triad Hard Gates: 26 GLB + 9 JSON + 9 JPG, resolver v40 -> v1)",
+    "applicable_gates_passed": 18,
+    "applicable_gates_total": 18,
+    "pass_rate_pct": 100.0,
+    "json_gates": "J1..J9 9/9 PASS",
+    "image_gates": "I1..I9 9/9 PASS"
+  },
+  "v16_sync_anchors": {
+    "pg28_v16_lighting_presets_id": "1f4myNbVPBBox4KEhLGiWGUbMJPiQOMDG",
+    "pg28_v16_report_id": "1WvGHc8fKm66wA03FdXcxELgX0EI--veq",
+    "ubo_contract": "AuLacLightingV16UBO (864 B / 54 vec4 / 56 uniforms)",
+    "ubo_v16_slots_50_53": [
+      "uCreasedBevelSpecWrap",
+      "uDongSonPatinaGilding",
+      "uDeltaCanopyMistV16",
+      "uSiegeBeaconCascade"
+    ],
+    "aces_peak_cap": 0.946,
+    "flicker_hz_cap": 1.5,
+    "tactical_contrast_range": "5.5:1-6.8:1"
+  },
+  "campaign_telemetry": {
+    "march_routes_3d": 8,
+    "verified_waypoints": 73,
+    "night_siege_emissive_anchors": 51,
+    "emissive_breakdown": {
+      "pg25_torch_braziers": 39,
+      "pg13_balcony_braziers": 6,
+      "pg28_v16_watchtower_beacon_cascade": 6
+    },
+    "effective_campaign_ehp_raw": 163500.0,
+    "effective_campaign_ehp_v16": 98420.0,
+    "ehp_delta_vs_v15_pct": -5.65,
+    "ehp_reduction_vs_raw_pct": -39.8,
+    "webgl2_wave6_peak_draw_calls": 58,
+    "webgl2_draw_call_budget": 140,
+    "webgl2_dc_delta_vs_v15_pct": -4.92,
+    "webgl2_wave6_peak_vram_mb": 27.15,
+    "webgl2_vram_budget_mb": 48.0,
+    "webgl2_vram_delta_vs_v15_pct": -4.47
+  }
+}

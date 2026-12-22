@@ -1,0 +1,140 @@
+{
+  "job_id": "REFINE_PG29_v39",
+  "worker_id": "pg29_e2a6",
+  "lane": "ASSET_ENV_QA",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_name": "Mô hình 3D Mũi tên đồng 3 cạnh, loạt Nỏ Thần & sóng nước",
+  "version": "v39.0",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-19T03:59:50Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0 & PROJECT_CONFIG.json v2.1.0 & Official PG30 Audit Pack v26.0.0",
+  "deliverables": {
+    "glb_file": {
+      "name": "vfx_projectiles_traps_v39.glb",
+      "file_id": "1vj8HrTFNGF5UehT73ffJP_4jmKCL5pRw",
+      "view_url": "https://drive.google.com/file/d/1vj8HrTFNGF5UehT73ffJP_4jmKCL5pRw/view?usp=drivesdk",
+      "file_size_bytes": 250416,
+      "file_size_kb": 244.55,
+      "delta_vs_v38_bytes": 49444,
+      "sha256": "c0aa22bd9d1f2ed5ff19ed1df9326f73003cddfd576f311f9ac8e8c2698156a5"
+    },
+    "qa_contact_sheet": {
+      "name": "PG29_vfx_v39_qa.jpg",
+      "file_id": "1r2I22LoTjETmd91EVi01HiPrkrWnvk24",
+      "view_url": "https://drive.google.com/file/d/1r2I22LoTjETmd91EVi01HiPrkrWnvk24/view?usp=drivesdk",
+      "file_size_bytes": 384006,
+      "resolution": "1600x1040",
+      "format": "JPEG Q95"
+    }
+  },
+  "v39_upgrades": [
+    "Core glTF 2.0 Zero-Extension Migration (0 extensionsUsed, 0 extensionsRequired) with Identity Node Transforms (baked world-space FLOAT32 POSITION, eliminating runtime normal-matrix scaling in Three.js/WebGL)",
+    "52B 4-byte-aligned Interleaved Unified VBO (POS 12B + NRM 12B + TAN 16B + UV 8B + COLOR_0 4B = 92,092 B, 10 bufferViews preserved, total GLB 244.55 KB < 250 KB, < 25% of 1.0 MB budget)",
+    "Double-Precision Gram-Schmidt TBN Orthonormalization -> FLOAT32, tightening TBN precision >34,000x–69,000x (max_normal_unit_dev = 3.54e-08, max_tangent_unit_dev = 3.54e-08, max |N.T| = 5.393e-08, max_tbn_det_dev = 1.18e-07)",
+    "Bit-exact preservation of 3/3 128-Ray Scene-Wide Bent-Normal COLOR_0 Vertex AO (mean 0.8273, min 0.6196), all 8 embedded 512x512 PBR maps (Normal PNG max_dev = 0.000015), 1,500 tris, 1,771 verts, 3/3 draw calls, 1.0000 ATVR, and 1.000x VFLR"
+  ],
+  "geometry_and_budget": {
+    "core_gltf2_zero_extensions": true,
+    "identity_node_transforms": true,
+    "total_tris": 1500,
+    "tri_budget": "150-1500",
+    "total_verts": 1771,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-1.55, 0.0, -1.55],
+    "bbox_max": [1.55, 1.312, 1.55],
+    "nan_inf_count": 0,
+    "degenerate_tris": 0,
+    "buffer_views": 10,
+    "unified_vbo_bytes": 92092,
+    "unified_ibo_bytes": 9000,
+    "interleaved_vertex_stride_bytes": 52,
+    "extensions_used": []
+  },
+  "color0_vertex_ao": {
+    "encoding": "UNORM8_VEC4_NORMALIZED_128RAY_SCENE_BENT_AO",
+    "nodes_covered": 3,
+    "global_mean_ao": 0.8273,
+    "global_min_ao": 0.6196
+  },
+  "tbn_and_precision": {
+    "pos_encoding": "CORE_GLTF2_FLOAT32_WORLD_IDENTITY",
+    "tbn_encoding": "DOUBLE_GRAM_SCHMIDT_ORTHONORMAL_FLOAT32",
+    "uv_encoding": "CORE_GLTF2_FLOAT32",
+    "max_normal_unit_dev": 3.54e-08,
+    "max_tangent_unit_dev": 3.54e-08,
+    "max_nt_orthogonality_dev": 5.393e-08,
+    "max_tbn_det_dev": 1.18e-07
+  },
+  "textures_and_materials": {
+    "embedded_512_maps": 8,
+    "bolt_normal_png_max_dev": 0.000015,
+    "water_normal_png_max_dev": 0.000015,
+    "normal_texture_scale": 1.66,
+    "materials": [
+      {
+        "name": "Mat_CoLoa_Bronze_DivineVFX_v39",
+        "emissive_factor": [1.0, 1.0, 0.94]
+      },
+      {
+        "name": "Mat_HoangGiang_NgocLu_WaterDrum_v39",
+        "emissive_factor": [1.0, 1.0, 1.0]
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "name": "Bolt_Bronze_3Wing",
+      "tris": 288,
+      "verts": 378,
+      "baked_scale_identity": true,
+      "pos_drift_mm": 0.0,
+      "n_dev": 3.511e-08,
+      "t_dev": 3.298e-08,
+      "nt_ortho": 5.393e-08,
+      "tbn_det_dev": 1.124e-07,
+      "vertex_ao_mean": 0.7197,
+      "vertex_ao_min": 0.6196,
+      "fifo16_acmr": 1.3125,
+      "lru32_acmr": 1.3125,
+      "atvr_lru32": 1.0,
+      "vflr": 1.0
+    },
+    {
+      "name": "Volley_Divine_Crossbow_5",
+      "tris": 732,
+      "verts": 1031,
+      "baked_scale_identity": true,
+      "pos_drift_mm": 0.0,
+      "n_dev": 3.54e-08,
+      "t_dev": 3.54e-08,
+      "nt_ortho": 5.3e-08,
+      "tbn_det_dev": 1.18e-07,
+      "vertex_ao_mean": 0.7989,
+      "vertex_ao_min": 0.6196,
+      "fifo16_acmr": 1.4085,
+      "lru32_acmr": 1.4085,
+      "atvr_lru32": 1.0,
+      "vflr": 1.0
+    },
+    {
+      "name": "Wave_Water_Bronze_Drum",
+      "tris": 480,
+      "verts": 362,
+      "baked_scale_identity": true,
+      "pos_drift_mm": 0.0,
+      "n_dev": 2.816e-08,
+      "t_dev": 3.061e-08,
+      "nt_ortho": 2.315e-08,
+      "tbn_det_dev": 1.114e-07,
+      "vertex_ao_mean": 0.9634,
+      "vertex_ao_min": 0.8353,
+      "fifo16_acmr": 0.7542,
+      "lru32_acmr": 0.7542,
+      "atvr_lru32": 1.0,
+      "vflr": 1.0
+    }
+  ],
+  "visual_qa_inspection": "PASS — 4-angle PBR render + 8-map 512x512 atlas verified via view_file; Core glTF 2.0 0-extension decode with identity nodes, 3.54e-08 TBN accuracy, 128-ray Bent-Normal AO, crisp 14-ray Ngoc Lu hub and Night Siege emissive."
+}

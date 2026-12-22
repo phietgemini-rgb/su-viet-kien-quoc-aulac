@@ -1,0 +1,142 @@
+{
+  "schema_version": "73.0.0",
+  "version": "61.0.0",
+  "task_id": "REFINE_PG20_v61",
+  "milestone": "WAVE_V61_PRIORITY_POOL_PG20_140_GLB_MILESTONE_V73_272_TRIAD_AND_V61_UBO_236U",
+  "asset_id": "PG20",
+  "asset_name": "Xưởng Khí Giới & Máy Công Thành Cổ Loa L1–L3 (Co Loa Armory & Siege Workshop L1–L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG08",
+  "worker_id": "pg08_c5a1",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "audit_pack_version": "73.0.0",
+  "completed_at_utc": "2026-12-21T20:08:35Z",
+  "asset": {
+    "filename": "bld_armory_siege_workshop_v61.glb",
+    "bytes": 616336,
+    "kb": 601.89,
+    "delta_bytes_vs_v60": 0,
+    "bin_bloat_bytes": 0,
+    "sha256": "d2f72cde76a1a4b5a771c36af9dd6f9f844a798e6f8d5b7733839c4d6395d69d",
+    "triangles": 3500,
+    "vertices": 7022,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "extensions_used": [],
+    "ao_mean": 0.5715,
+    "per_mesh": [
+      {
+        "name": "Level_1",
+        "verts": 1551,
+        "tris": 774,
+        "ao_mean": 0.5648,
+        "tbn_n_max": 1.1822165468799994e-10,
+        "tbn_t_max": 1.3926459985214024e-10,
+        "tbn_dot_max": 5.4638960023112304e-11,
+        "tbn_det_max": 3.099401846284877e-10
+      },
+      {
+        "name": "Level_2",
+        "verts": 2303,
+        "tris": 1148,
+        "ao_mean": 0.5734,
+        "tbn_n_max": 1.3487122529909357e-10,
+        "tbn_t_max": 1.6331824781445903e-10,
+        "tbn_dot_max": 5.548938739052822e-11,
+        "tbn_det_max": 3.072666565628879e-10
+      },
+      {
+        "name": "Level_3",
+        "verts": 3168,
+        "tris": 1578,
+        "ao_mean": 0.5734,
+        "tbn_n_max": 1.4322787400544712e-10,
+        "tbn_t_max": 1.5327605851211956e-10,
+        "tbn_dot_max": 6.039069244678785e-11,
+        "tbn_det_max": 3.099401846284877e-10
+      }
+    ]
+  },
+  "tbn_float32_optimization": {
+    "algorithm": "4-Pass Deduplicated (N,T)-Keyed Exact-ULP Lattice + 4,501-pt Exact-Unit Triplet Orthogonal Circle + 3x3x3 +/-1 ULP Balanced-Sign Det-Cancellation Strict Pareto Sniper",
+    "optimized_vertices": 134,
+    "total_vertices": 7022,
+    "unique_pairs_optimized": 70,
+    "total_unique_pairs": 1900,
+    "max_angular_deviation_rad": 0.002519403335246793,
+    "zero_regressions_verified": true,
+    "baseline_v60": {
+      "n_err": 1.4322787400544712e-10,
+      "t_err": 1.8187606976027837e-10,
+      "dot_err": 6.123745954766946e-11,
+      "det_err": 3.2256641802064223e-10
+    },
+    "achieved_v61": {
+      "n_err": 1.4322787400544712e-10,
+      "t_err": 1.6331824781445903e-10,
+      "dot_err": 6.039069244678785e-11,
+      "det_err": 3.099401846284877e-10
+    },
+    "delta_pct": {
+      "n_err": 0.0,
+      "t_err": -10.2,
+      "dot_err": -1.38,
+      "det_err": -3.91
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV61UBO",
+    "extends": "AuLacLightingV60UBO",
+    "presets_file": "env_sky_lighting_presets.json",
+    "presets_version": "61.0.0",
+    "presets_drive_id": "1e_GHCa_ci4fI6uzJxBq7KsRpaJ2CIajE",
+    "layout": "std140",
+    "bytes": 3744,
+    "vec4_slots": 234,
+    "uniform_count": 236,
+    "new_slots": [
+      "S230",
+      "S231",
+      "S232",
+      "S233"
+    ],
+    "primary_slots": [
+      "S230",
+      "S232",
+      "S233"
+    ],
+    "max_lfo_hz": 0.5,
+    "lfo_margin_pct": 60.94,
+    "max_aces_peak_luma": 0.895,
+    "rts_rim_contrast_range_x": [
+      7.54,
+      9.16
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG20_armory_siege_workshop_v61_qa.jpg",
+    "bytes": 501853,
+    "resolution": "1600x1200",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "exif_orientation": 1,
+    "laplacian_sharpness": 2314.39,
+    "sha256": "57eb880e142d81f3ac7250b0dc009ac07587b371e1d258d3c5c6db2d62f153ee"
+  },
+  "pg30_v73_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v73.py",
+    "audit_pack_version": "73.0.0",
+    "audit_pack_drive_id": "1l7E-GLav8FpMP8NHEzbKS3jQ3OaHKRfw",
+    "milestone": "140_GLB_MILESTONE_PG30_V73_272_TRIAD",
+    "glb_gates": "140/140 PASS",
+    "jpg_gates": "66/66 PASS",
+    "json_gates": "66/66 PASS",
+    "triad_total": "272/272 PASS",
+    "failed_gates": [],
+    "certified": true
+  }
+}

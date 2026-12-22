@@ -1,0 +1,141 @@
+{
+  "schema_version": "76.0.0",
+  "task_id": "REFINE_PG09_v62",
+  "worker_id": "pg18_e7f1",
+  "scheduler": "AULAC_PG18",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "wave": "v62",
+  "lane": "WAVE_v62_MAINLINE_BUILDINGS",
+  "asset_name": "Ben Thuyen Song Hoang Giang L1-L3",
+  "target_file": "bld_river_dock_l1_l3_v62.glb",
+  "baseline_file": "bld_river_dock_l1_l3_v61.glb",
+  "baseline_drive_id": "13XPtzyd5PGF-cmufwWKe1EbSk3VjiPX1",
+  "target_drive_id": "1Q1QgOEMGbYH-2WhGyYgGOpMwh9GUpnJ9",
+  "target_drive_url": "https://drive.google.com/file/d/1Q1QgOEMGbYH-2WhGyYgGOpMwh9GUpnJ9/view?usp=drivesdk",
+  "qa_jpg_file": "PG09_river_dock_l1_l3_v62_qa.jpg",
+  "qa_jpg_drive_id": "1fenHcpU0M6oM5r8UCRWH3-ETkzxAl18d",
+  "qa_jpg_drive_url": "https://drive.google.com/file/d/1fenHcpU0M6oM5r8UCRWH3-ETkzxAl18d/view?usp=drivesdk",
+  "qa_jpg_bytes": 535301,
+  "qa_jpg_resolution": "1600x1200",
+  "qa_jpg_encoding": "JPEG_Q95_RGB_444_BASELINE_SOF0_EXIF1",
+  "generated_at_utc": "2026-12-21T23:03:00Z",
+  "geometry_metrics": {
+    "file_size_bytes": 322400,
+    "baseline_size_bytes": 322400,
+    "bloat_bytes": 0,
+    "json_chunk_bytes": 4348,
+    "bin_chunk_bytes": 318024,
+    "triangles": 2272,
+    "vertices": 4441,
+    "tiers": 3,
+    "meshes": [
+      {
+        "name": "Dock_TimberPier_L1",
+        "triangles": 394,
+        "vertices": 766
+      },
+      {
+        "name": "Dock_TradeWharf_L2",
+        "triangles": 746,
+        "vertices": 1462
+      },
+      {
+        "name": "Dock_RoyalNavalPort_L3",
+        "triangles": 1132,
+        "vertices": 2213
+      }
+    ],
+    "draw_calls_per_tier": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "index_type": "UINT16",
+    "plte8_png_lossless_count": 4,
+    "vertex_ao_mean": 0.4165,
+    "radiosity_ao": "2048_ray_20_bounce"
+  },
+  "tbn_strict_pareto_v62": {
+    "solver": "Dense_96x96_SO3_TangentDisk_12001pt_OrthoCircle_NormalizedMinimax_StrictPareto_Float32",
+    "groups_optimized": 33,
+    "groups_total": 293,
+    "vertices_optimized": 64,
+    "vertices_total": 4441,
+    "regressions": 0,
+    "max_angular_drift_rad": 0.00290607,
+    "baseline_v61": {
+      "max_normal_err": 3.1199931527226e-11,
+      "max_tangent_err": 9.609468776261565e-11,
+      "max_ortho_err": 1.3795187214782345e-11,
+      "max_det_err": 1.7908108329578454e-10
+    },
+    "upgraded_v62": {
+      "max_normal_err": 3.1199931527226e-11,
+      "max_tangent_err": 8.626099834430079e-11,
+      "max_ortho_err": 1.3397283282756689e-11,
+      "max_det_err": 1.7257040241247523e-10
+    },
+    "delta_percent": {
+      "max_normal_err_pct": 0.0,
+      "max_tangent_err_pct": -10.23,
+      "max_ortho_err_pct": -2.88,
+      "max_det_err_pct": -3.64
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV62UBO",
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_version": "62.0.0",
+    "preset_drive_id": "1Ak9rmUqY_-__cO40_QaeZreQHBHlF77D",
+    "ubo_bytes": 3808,
+    "vec4_slots": 238,
+    "total_uniforms": 240,
+    "active_slots": [
+      234,
+      235,
+      236,
+      237
+    ],
+    "primary_slots": {
+      "S234": {
+        "offset_bytes": 3744,
+        "uniform": "uCoLoaClayEaveDawnOchre",
+        "lfo_hz": 0.18,
+        "aces": 0.885,
+        "rim_mult": 7.62
+      },
+      "S235": {
+        "offset_bytes": 3760,
+        "uniform": "uHoangGiangTimberWeirNoonJade",
+        "lfo_hz": 0.3,
+        "aces": 0.889,
+        "rim_mult": 8.38
+      },
+      "S236": {
+        "offset_bytes": 3776,
+        "uniform": "uDongSonLacBirdDuskGilt",
+        "lfo_hz": 0.4,
+        "aces": 0.892,
+        "rim_mult": 8.84
+      },
+      "S237": {
+        "offset_bytes": 3792,
+        "uniform": "uCoLoaCitadelWatchfireNightRim",
+        "lfo_hz": 0.48,
+        "aces": 0.896,
+        "rim_mult": 9.22
+      }
+    },
+    "lfo_cap_hz": 1.28,
+    "aces_cap": 0.93
+  },
+  "pg30_audit_verification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v76.py",
+    "audit_pack_version": "76.0.0",
+    "audit_pack_drive_id": "13RJXVTbw9JkCcOxCLj9YUZO9OKBtl2vI",
+    "glb_gates": "146/146 PASS",
+    "json_gates": "69/69 PASS",
+    "jpg_gates": "69/69 PASS",
+    "triad_total": "284/284 PASS",
+    "self_tests": "280/280 PASS"
+  },
+  "status": "PASSED"
+}

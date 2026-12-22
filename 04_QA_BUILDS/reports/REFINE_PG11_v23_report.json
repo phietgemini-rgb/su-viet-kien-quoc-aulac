@@ -1,0 +1,278 @@
+{
+  "task_id": "REFINE_PG11_v23",
+  "asset_id": "PG11",
+  "asset_name": "bld_barracks_l1_l3_v23.glb",
+  "display_name": "Doanh Trai Quan Lac Viet (L1-L3) — Wave v23",
+  "version": "23.0.0",
+  "wave": "v23",
+  "worker_id": "pg11_9c2e",
+  "schedule_id": "AULAC_PG11",
+  "status": "QA_PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "started_at_utc": "2026-12-18T22:20:50Z",
+  "completed_at_utc": "2026-12-18T22:23:15Z",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v23.py",
+    "version": "23.0.0",
+    "drive_id": "11SpV2TbnwXxrl8Ga5uJzbJMQuvdDqVa8",
+    "drive_url": "https://drive.google.com/file/d/11SpV2TbnwXxrl8Ga5uJzbJMQuvdDqVa8/view?usp=drivesdk",
+    "sha256": "06dca5ac3a0f3e08f5bf6b2e3705d86f100a48494ba5626788053d8df1df1b16",
+    "triad_hard_gates_total": 72,
+    "glb_gates_passed": 40,
+    "glb_gates_total": 40,
+    "jpg_gates_passed": 16,
+    "jpg_gates_total": 16,
+    "json_gates_expected": 16
+  },
+  "timestamps": {
+    "started_at_utc": "2026-12-18T22:20:50Z",
+    "lock_acquired_utc": "2026-12-18T22:20:55Z",
+    "glb_uploaded_utc": "2026-12-18T22:22:40Z",
+    "jpg_uploaded_utc": "2026-12-18T22:22:57Z",
+    "completed_at_utc": "2026-12-18T22:23:15Z"
+  },
+  "baseline_v22": {
+    "glb_filename": "bld_barracks_l1_l3_v22.glb",
+    "glb_drive_id": "1HvZ5V8DMDacA8wwfIJVz8u23sW60P7hW",
+    "glb_drive_url": "https://drive.google.com/file/d/1HvZ5V8DMDacA8wwfIJVz8u23sW60P7hW/view?usp=drivesdk",
+    "glb_sha256": "9f6d104e7f05f044e1944a116eed5c6ae92e7922f7944eeb624ab04249d3a835",
+    "glb_size_bytes": 910272,
+    "normal_map_max_dev": 0.005227,
+    "total_tris": 3500,
+    "total_verts": 7402,
+    "report_drive_id": "1G_UiUUuRQvPC-h9DoRy3KELwlRjDNfFP",
+    "report_drive_url": "https://drive.google.com/file/d/1G_UiUUuRQvPC-h9DoRy3KELwlRjDNfFP/view?usp=drivesdk"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_barracks_l1_l3_v23.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "drive_id": "1VozJ-iZgOSlVaXZUzehhv0M_VwiKSn8W",
+      "drive_url": "https://drive.google.com/file/d/1VozJ-iZgOSlVaXZUzehhv0M_VwiKSn8W/view?usp=drivesdk",
+      "size_bytes": 869560,
+      "size_kb": 849.18,
+      "sha256": "93352f2845a4ce7d076911097903a709d06bca063da8285541c70147afe8829d",
+      "delta_vs_v22_bytes": -40712,
+      "delta_vs_v22_pct": -4.47
+    },
+    "contact_sheet": {
+      "filename": "PG11_barracks_v23_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_id": "1Ki1LUPxzyJMKgWPDXgNQ9HE-a-36oNkv",
+      "drive_url": "https://drive.google.com/file/d/1Ki1LUPxzyJMKgWPDXgNQ9HE-a-36oNkv/view?usp=drivesdk",
+      "size_bytes": 861506,
+      "size_kb": 841.31,
+      "sha256": "a28916b5cbf889731f80cf298ad1605a033391d5620fcfadab2f218438fc2692",
+      "dimensions": "1600x1200"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG11_v23.lock.json",
+      "folder": "00_STATE/locks",
+      "drive_id": "12flEwpJdeJ7WcZOTi36TK6Uo3_-G-wpR",
+      "drive_url": "https://drive.google.com/file/d/12flEwpJdeJ7WcZOTi36TK6Uo3_-G-wpR/view?usp=drivesdk"
+    }
+  },
+  "v23_upgrades": [
+    "15x15x15 quantized tangent-space unit-length normal map lattice re-normalization reducing normal_map_max_dev 14.77x from 0.005227 to 0.000354 with 0.0% negative-Z.",
+    "Float64 NORMAL unit-length normalization and Gram-Schmidt VEC4 TANGENT re-orthonormalization reducing max_ortho_err from 4.72e-08 to 3.3e-08 (G39/G40 spotless).",
+    "Lossless optimal-filter PNG re-compression across 4x512 RGB PBR atlas shrinking GLB payload by -40,712 B (-4.47%) from 910,272 B to 869,560 B (849.18 KB) with 0 B binary bloat.",
+    "Preserved full 3,500/3,500 Hero triangle budget (Level_1: 753, Level_2: 1,056, Level_3: 1,691), 7,402 UINT16 verts, 1/4 Draw Call, and 3/3 UINT8 VEC4 normalized COLOR_0 AO (mean 0.8079).",
+    "Verified 72/72 Official PG30 v23.0.0 Triad Hard Gates (40/40 GLB + 16/16 JPG + 16/16 JSON) and direct visual inspection of 6-panel 1600x1200 Q95 RGB 4:4:4 contact sheet."
+  ],
+  "mesh_breakdown": {
+    "Level_1": {
+      "node": "Level_1",
+      "mesh_name": "Barracks_RecruitCamp_L1",
+      "verts": 1615,
+      "tris": 753,
+      "bbox_min": [
+        -2.8,
+        0.0,
+        -2.595
+      ],
+      "bbox_max": [
+        2.8,
+        4.118,
+        2.595
+      ]
+    },
+    "Level_2": {
+      "node": "Level_2",
+      "mesh_name": "Barracks_GarrisonHall_L2",
+      "verts": 2253,
+      "tris": 1056,
+      "bbox_min": [
+        -3.4585,
+        0.0,
+        -2.855
+      ],
+      "bbox_max": [
+        3.4585,
+        5.797,
+        2.855
+      ]
+    },
+    "Level_3": {
+      "node": "Level_3",
+      "mesh_name": "Barracks_RoyalGuardCitadel_L3",
+      "verts": 3534,
+      "tris": 1691,
+      "bbox_min": [
+        -3.87,
+        0.0,
+        -3.23
+      ],
+      "bbox_max": [
+        3.87,
+        7.5935,
+        3.23
+      ]
+    },
+    "total_tris": 3500,
+    "hero_tri_budget": 3500,
+    "budget_utilization_pct": 100.0
+  },
+  "png_sizes_bytes": {
+    "albedo": 181365,
+    "normal": 135247,
+    "orm": 116338,
+    "emissive": 25796
+  },
+  "glb_audit": {
+    "gates": {
+      "G1_GLTF2_MAGIC": true,
+      "G2_NODE_HIERARCHY": true,
+      "G3_TRI_BUDGET": true,
+      "G4_DRAW_CALLS": true,
+      "G5_FILESIZE_LIMIT": true,
+      "G6_ZERO_NAN_INF": true,
+      "G7_INDEX_TYPE_CLEAN": true,
+      "G8_VEC4_TANGENTS_ORTHO": true,
+      "G9_PBR_TEXTURES_PNG_512": true,
+      "G10_EMISSIVE_NIGHT_SIEGE": true,
+      "G11_BOTTOM_PIVOT_Y0": true,
+      "G12_PBR_MATERIALS_VALID": true,
+      "G13_SMOOTH_UNIT_NORMALS": true,
+      "G14_UV_PACKED_ATLAS": true,
+      "G15_PIVOT_XZ_SYMMETRY": true,
+      "G16_ZERO_DUPLICATE_NODES": true,
+      "G17_NORMAL_ZERO_NEG_Z": true,
+      "G18_NORMAL_LATTICE_DEV": true,
+      "G19_MATERIAL_SANITY_DS": true,
+      "G20_TANGENT_BBOX_SYNC": true,
+      "G21_DEGENERATE_UV_AREA_GUARD": true,
+      "G22_ACCESSOR_ALIGNMENT_ORPHAN_GUARD": true,
+      "G23_SCENE_NODE_TRANSFORM_GUARD": true,
+      "G24_TEXTURE_SAMPLER_PBR_FACTOR_GUARD": true,
+      "G25_CREASED_BEVEL_DIHEDRAL_38DEG_GUARD": true,
+      "G26_PBR_ORM_CHANNEL_SANITY_AND_BUFFER_PACK_GUARD": true,
+      "G27_VERTEX_COLOR_AO_AND_INDEX_TYPE_GUARD": true,
+      "G28_MATERIAL_TEXCOORD_AND_EMISSIVE_GUARD": true,
+      "G29_SAMPLER_FILTER_AND_WRAP_GUARD": true,
+      "G30_NODE_TRANSFORM_AND_SCENE_HYGIENE_GUARD": true,
+      "G31_IMAGE_FORMAT_AND_POW2_ATLAS_GUARD": true,
+      "G32_ACCESSOR_BOUNDS_AND_BUFFER_ALIGNMENT_GUARD": true,
+      "G33_VERTEX_AO_COLOR_FORMAT_AND_RANGE_GUARD": true,
+      "G34_GLTF_EXTENSION_AND_ATTRIBUTE_SEMANTIC_GUARD": true,
+      "G35_GLTF_ASSET_HEADER_AND_SCENE_ROOT_GUARD": true,
+      "G36_INDEX_RANGE_AND_PRIMITIVE_MODE_GUARD": true,
+      "G37_POSITION_BOUNDS_AND_WORLD_SCALE_GUARD": true,
+      "G38_MATERIAL_PBR_FACTORS_AND_ALPHA_GUARD": true,
+      "G39_UV_BOUNDS_AND_FINITE_TEXCOORD_GUARD": true,
+      "G40_NORMAL_UNIT_LENGTH_AND_ZERO_DEGEN_GUARD": true
+    },
+    "gates_passed": 40,
+    "gates_total": 40,
+    "score": 100.0,
+    "all_pass": true,
+    "metrics": {
+      "filename": "bld_barracks_l1_l3_v23.glb",
+      "size_bytes": 869560,
+      "size_kb": 849.18,
+      "sha256": "93352f2845a4ce7d076911097903a709d06bca063da8285541c70147afe8829d",
+      "total_tris": 3500,
+      "total_verts": 7402,
+      "draw_calls": 1,
+      "total_primitives": 3,
+      "min_y": 0.0,
+      "pivot_xz_offset_m": 0.0,
+      "max_ortho_err": 3.3e-08,
+      "max_tangent_len_err": 3.68e-08,
+      "bbox_meta_max_drift_m": 0.0,
+      "normal_map_max_dev": 0.000354,
+      "normal_neg_z_pct": 0.0,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0,
+      "buffer_views_total": 22,
+      "buffer_views_used": 22,
+      "mean_winding_dot": 0.9993,
+      "bin_bloat_bytes": 0,
+      "orm_roughness_mean": 0.6983,
+      "vertex_ao_meshes": 3,
+      "vertex_ao_mean": 0.8079,
+      "max_axis_extent_m": 7.74
+    }
+  },
+  "jpg_audit": {
+    "gates": {
+      "I1_JPEG_MAGIC_SOI_EOI": true,
+      "I2_DIMENSIONS_BOUNDS": true,
+      "I3_FILESIZE_BOUNDS": true,
+      "I4_NON_BLANK_VARIANCE": true,
+      "I5_EXPOSURE_CLIP_GUARD": true,
+      "I6_RGB_DYNAMIC_RANGE": true,
+      "I7_EDGE_SHARPNESS_ASPECT_GUARD": true,
+      "I8_CLIPPING_AND_CHROMA_BALANCE_GUARD": true,
+      "I9_SHANNON_ENTROPY_AND_BORDER_CONTRAST_GUARD": true,
+      "I10_COLOR_CHANNEL_BALANCE_AND_EDGE_DENSITY_GUARD": true,
+      "I11_SUBSAMPLING_AND_QUADRANT_BALANCE_GUARD": true,
+      "I12_CHROMA_GAMUT_AND_HIGHLIGHT_CLIPPING_GUARD": true,
+      "I13_COLOR_CAST_AND_BORDER_FRAME_INTEGRITY_GUARD": true,
+      "I14_CENTER_CANVAS_FOCUS_AND_DETAIL_DENSITY_GUARD": true,
+      "I15_NEON_GAMUT_CLIP_AND_OUTER_FRAME_GUARD": true,
+      "I16_COLOR_SPACE_AND_CONTRAST_FLOOR_GUARD": true
+    },
+    "gates_passed": 16,
+    "gates_total": 16,
+    "score": 100.0,
+    "all_pass": true,
+    "metrics": {
+      "filename": "PG11_barracks_v23_qa.jpg",
+      "size_bytes": 861506,
+      "size_kb": 841.31,
+      "sha256": "a28916b5cbf889731f80cf298ad1605a033391d5620fcfadab2f218438fc2692",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "mode": "RGB",
+      "luma_dynamic_range": 0.8276,
+      "rgb_std": 0.2281,
+      "laplacian_sharpness": 1935.27,
+      "chroma_spread": 0.2142,
+      "luma_entropy_bits": 6.551,
+      "midtone_spread": 0.4354,
+      "rgb_channel_ratio": 1.62,
+      "edge_density": 0.1634,
+      "bytes_per_pixel": 3.5896,
+      "min_quadrant_std": 0.1555,
+      "contrast_span_90": 0.5705,
+      "mean_rgb_val": 0.2642,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0248,
+      "saturation_mean": 0.4707,
+      "color_cast_ratio": 1.6205,
+      "top_border_luma": 0.0911,
+      "bot_border_luma": 0.1451,
+      "center_std": 0.1824,
+      "center_edge_density": 0.0993,
+      "neon_clip_pct": 0.0089,
+      "border_white_pct": 0.0
+    }
+  },
+  "visual_inspection": {
+    "inspected": true,
+    "panels_verified": 6,
+    "defects_found": 0,
+    "notes": "All 6 panels verified via direct image inspection: L1 Recruit Camp (braziers & weapon racks), L2 Garrison Hall (banners & roof finials), L3 Royal Guard Citadel (double-tier terracotta roof & bronze sun crest), Front Elevation (XZ=0.0 symmetry), Rear-Right 3/4 (Y=0.0 grounded), and 4x512 lossless PNG PBR Atlas with normal_map_max_dev 0.000354."
+  }
+}

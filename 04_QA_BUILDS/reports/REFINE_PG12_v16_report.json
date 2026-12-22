@@ -1,0 +1,88 @@
+{
+  "job_id": "REFINE_PG12_v16",
+  "task_id": "PG12",
+  "asset_name": "Thanh Co Loa - Tuong dat & Goc tuong (L1-L3)",
+  "asset_file": "bld_wall_straight_corner.glb",
+  "asset_version": "16.0.0",
+  "worker_id": "pg12_8a4f",
+  "schedule_id": "AULAC_PG12",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "QA_PASS",
+  "completed_at_utc": "2026-12-18T09:27:45Z",
+  "drive_outputs": {
+    "glb_file_id": "1ObstkPrOEa5GUBZJLwJi_Giicy0hM7Pt",
+    "glb_view_url": "https://drive.google.com/file/d/1ObstkPrOEa5GUBZJLwJi_Giicy0hM7Pt/view?usp=drivesdk",
+    "qa_image_file_id": "1uPMwsxqO2p5CsmHXrlGXOdZUu8A1dvNP",
+    "qa_image_view_url": "https://drive.google.com/file/d/1uPMwsxqO2p5CsmHXrlGXOdZUu8A1dvNP/view?usp=drivesdk",
+    "lock_file_id": "1gcVNxS-V4EgZCnQwf9qZea1TzxtAaeb2"
+  },
+  "checksums": {
+    "glb_sha256": "a6fa02b06bc093caeb16428cd88a1747233bfb4681a2cc52095e760f5c97508f",
+    "qa_jpg_sha256": "1d906655e81190564ad20d5aafb3187c5c5fe9f06ff24989cd462bbfe4d0554d"
+  },
+  "geometry_metrics": {
+    "modules": {
+      "Straight_L1": {
+        "triangles": 413,
+        "vertices": 835,
+        "min_y": 0.0,
+        "dimensions_m": [4.0, 2.429, 2.81]
+      },
+      "Straight_L2": {
+        "triangles": 276,
+        "vertices": 552,
+        "min_y": 0.0,
+        "dimensions_m": [4.0, 3.428, 2.994]
+      },
+      "Straight_L3": {
+        "triangles": 416,
+        "vertices": 826,
+        "min_y": 0.0,
+        "dimensions_m": [4.14, 5.57, 3.1]
+      },
+      "Corner_L1": {
+        "triangles": 314,
+        "vertices": 643,
+        "min_y": 0.0,
+        "dimensions_m": [3.48, 3.52, 3.48]
+      },
+      "Corner_L2": {
+        "triangles": 352,
+        "vertices": 684,
+        "min_y": 0.0,
+        "dimensions_m": [3.74, 5.26, 3.74]
+      },
+      "Corner_L3": {
+        "triangles": 442,
+        "vertices": 878,
+        "min_y": 0.0,
+        "dimensions_m": [4.38, 7.36, 4.38]
+      }
+    },
+    "total_triangles": 2213,
+    "triangle_budget_building": "400-3500",
+    "total_shared_vertices": 4418,
+    "glb_size_bytes": 530572,
+    "glb_size_kb": 518.14,
+    "qa_jpg_size_bytes": 446029,
+    "qa_jpg_size_kb": 435.58,
+    "qa_jpg_resolution": "1600x1080",
+    "draw_calls": 1,
+    "material_name": "mat_coloa_wall_pbr_v16",
+    "pbr_atlas_resolution": "512x512",
+    "pbr_maps": ["Albedo JPEG Q92", "Tangent Normal PNG", "ORM PNG", "Emissive PNG"],
+    "crease_angle_deg": 36.0,
+    "nan_inf_count": 0,
+    "coordinate_system": "+Y up, +Z forward, 1m scale",
+    "pivot": [0.0, 0.0, 0.0]
+  },
+  "v16_upgrades": [
+    "Re-engineered all 6 modular wall & corner nodes (Straight_L1..L3, Corner_L1..L3) into a unified 1-material Stylized PBR Painterly Realism v2.0 kit (2,213 tris, 518.14 KB) with crease-angle smooth normals (<= 36 deg) and exact 4.0m modular wall snap",
+    "Level 1: battered stratified rammed-earth embankment with stone toe footing, sharpened bamboo cheval-de-frise defense stakes, lashed timber palisade, reed shields, rear ladder, and Corner_L1 woven reed watch-canopy with bronze gong",
+    "Level 2: 2-tier dressed Co Loa stone curtain wall with terracotta-capped crenellations, rear patrol ladder, spear/bolt rack, crimson-gold Au Lac banner, and Corner_L2 pavilion with Dong Son bronze signal drum & 2 glowing corner braziers",
+    "Level 3: Imperial Co Loa stone citadel wall & corner watchtower with Dong Son bronze relief frieze, sweeping boat-curved terracotta roofs (mai ngoi cong hinh thuyen), crimson war banners, crossbowman arrow crate, and 10 total warm Emissive light sources across L2/L3 (eaves lanterns, corner braziers, and watchtower interior beacon)"
+  ],
+  "visual_qa_inspection": "Passed visual inspection via view_file across all 6 panels (1600x1080): clean silhouettes, verified modular L3 Citadel corner snap, zero clipping or text overlap, crisp 4x2 512x512 4-map PBR atlas, and warm night Emissive illumination."
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": "78.0.0",
+  "version": "63.0.0",
+  "task_id": "REFINE_PG03_v63",
+  "worker_id": "pg20_d41c",
+  "schedule": "AULAC PG20",
+  "status": "released_for_retry",
+  "reason": "Local build and PG30 v78.0.0 audit passed (162/162: 71/71 JSON + 71/71 JPG + 20/20 PG03 Self-Gates), but the sandbox shell socket became unreachable before uploading waves_campaign_aulac_v63.json and PG03_waves_campaign_v63_qa.jpg. Lock released cleanly so the next run can complete upload without stale lock blocking.",
+  "lock_file_id": "1gtFGYq99_TyLhaZ6kVcCCg4dcfEEjTvr",
+  "released_at": "2026-12-22T01:11:00Z",
+  "audit_pack": "qa_buildings_env_audit_pack_v78.py",
+  "local_verification": {
+    "json_file": "waves_campaign_aulac_v63.json",
+    "json_bytes": 756738,
+    "json_sha256": "3b6b6cb99b58544ceca4d5d5fb3905f1984c03319cc5613f68a5c4253ccbf7ad",
+    "jpg_file": "PG03_waves_campaign_v63_qa.jpg",
+    "jpg_bytes": 399290,
+    "jpg_sha256": "0cf5468072f17d56dc86a2aef1e0546fc6880b62d9081fa24408150b572d5e8e",
+    "pg30_v78_json_gates": "71/71 PASS",
+    "pg30_v78_jpg_gates": "71/71 PASS",
+    "pg03_self_gates": "20/20 PASS"
+  }
+}

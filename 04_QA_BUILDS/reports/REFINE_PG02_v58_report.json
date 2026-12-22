@@ -1,0 +1,62 @@
+{
+  "schema_version": "58.0.0",
+  "task_id": "REFINE_PG02_v58",
+  "asset_id": "PG02_buildings_catalog",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_slot": "AULAC_PG12",
+  "worker_id": "pg12_3f6a",
+  "wave": "Wave v58 Mainline Specs (28/30)",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-21T15:28:00Z",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "official_standards": {
+    "pg30_audit_pack": {
+      "filename": "qa_buildings_env_audit_pack_v69.py",
+      "version": "69.0.0",
+      "milestone": "256 TRIAD MILESTONE (2^8): 256/256 Triad Hard Gates (132 GLB + 62 JSON + 62 JPG; 252/252 Self-Tests)",
+      "file_id": "17tVokJTRn6j8K-2T6CMi4ctwrDscpXv8",
+      "sha256": "90cd62db8683695cff70732627f3e77e158eaff1b585baaaa45e79b0fd0e44e3"
+    },
+    "lighting_ubo": {
+      "ubo_struct": "AuLacLightingV58UBO",
+      "ubo_bytes": 3552,
+      "vec4_slots": 222,
+      "total_uniforms": 224,
+      "active_slots": "S218-S221",
+      "source_preset_file_id": "1zgeTusw7R5sWzClYEJIbfpAZyOElu7KU"
+    }
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "buildings_catalog_v58.json",
+      "size_bytes": 880989,
+      "delta_bytes_vs_v57": 9677,
+      "top_level_keys": 384,
+      "preserved_v1_v57_keys": 377,
+      "added_v58_keys": 7,
+      "max_nesting_depth": 7,
+      "buildings_count": 10,
+      "tiers_count": 30,
+      "ehp_cost_monotonic": "10/10 PASS",
+      "sha256": "330c75f84f1e5fded71f88c44ecf87c6b9a6dd5280a460a29a3240a30382075a"
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG02_buildings_catalog_v58_qa.jpg",
+      "size_bytes": 664530,
+      "dimensions": "1600x1200",
+      "encoding": "Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "laplacian_sharpness": 3232.33,
+      "visual_qa_status": "VERIFIED_SPOTLESS_ZERO_OVERLAP_ZERO_CLIPPING",
+      "sha256": "2db2eddad26a0c7ed672d7c4f7f70832a9b92322c254712655607c9d7e44b64e"
+    },
+    "lock_file_id": "1apWst6VaWnSsR4HyljcPWke6_Qcs-JIC"
+  },
+  "audit_results": {
+    "combined_score": "150/150 PASS",
+    "pg30_v69_json_gates": "62/62 PASS",
+    "pg30_v69_jpg_gates": "62/62 PASS",
+    "pg02_self_gates": "26/26 PASS",
+    "pg30_v69_self_tests": "252/252 PASS",
+    "overall_pass": true
+  }
+}

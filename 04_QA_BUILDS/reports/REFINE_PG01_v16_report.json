@@ -1,0 +1,65 @@
+{
+  "job_id": "REFINE_PG01_v16",
+  "task_id": "PG01",
+  "wave": "Phase2_v16",
+  "version": "16.0.0",
+  "supersedes_version": "15.0.0",
+  "supersedes_asset_id": "1y6eAJn3_8z5ZXVymsy-YzZA-J7ZEfukh",
+  "supersedes_report_id": "1c43dS7GdPdQwQxT4jFSXKSvmlm7YVaQZ",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "worker_id": "pg06_d4b7",
+  "schedule": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "lock_file_id": "1OXOQZ-AjOeZofEd861KT-PoSsLlkfOhG",
+  "started_at_utc": "2026-12-18T09:57:30Z",
+  "completed_at_utc": "2026-12-18T09:59:30Z",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "lore_balance_json": {
+      "filename": "aulac_lore_balance_v16.json",
+      "drive_file_id": "1QHVPf_e3p-vqxxN6shuF4f0m85HgwrfW",
+      "view_url": "https://drive.google.com/file/d/1QHVPf_e3p-vqxxN6shuF4f0m85HgwrfW/view?usp=drivesdk",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "schema_version": "16.0.0",
+      "bytes": 98774,
+      "delta_bytes_vs_v15": 6848,
+      "top_level_keys": 71,
+      "inherited_v1_v15_keys_preserved": "64/64 (100%)",
+      "nesting_depth": 8,
+      "sha256": "ea314f160238fa55eb426487238dd7555d932babab3a3b4789502f5185130623"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG01_lore_balance_v16_qa.jpg",
+      "drive_file_id": "1-S-T9ell0jDAM2wPYRpHWHoo_uEHuqgu",
+      "view_url": "https://drive.google.com/file/d/1-S-T9ell0jDAM2wPYRpHWHoo_uEHuqgu/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "format": "JPEG Q95 RGB",
+      "bytes": 504883,
+      "sha256": "9d55ea0c94454f1ed005ccf7a2d89378e432225f49452d0681f47d4b356d080b",
+      "luma_dynamic_range": 0.7593,
+      "laplacian_sharpness": 2479.42,
+      "chroma_spread": 0.1645,
+      "luma_entropy_bits": 4.752,
+      "midtone_spread": 0.4658,
+      "visually_inspected": true
+    }
+  },
+  "v16_upgrades": [
+    "v16_stylized_pbr_cross_spec_sync: synced 1-to-1 with PG30 v16 (44 Triad Hard Gates: 26 GLB + 9 JSON + 9 JPG, 40/40 self-tests) and PG28 v16 (AuLacLightingV16UBO 864 B / 54 vec4 / 56 uniforms, slots 50–53)",
+    "v16_creased_bevel_and_orm_material_combat_readability: bound uCreasedBevelSpecWrap (slot 50) & G25/G26 (<=38 deg bevels, ORM roughness [0.15, 0.99]) to 3-ring Co Loa fortification sightline & archer accuracy scaling",
+    "v16_dong_son_bronze_patina_gilding_prestige_matrix: bound uDongSonPatinaGilding (slot 51) dual-lobe BRDF (verdigris 0.78 vs gold-bronze #DFB963 0.24) to 3-tier Drum Aura (18m/26m/36m) & Nolo armor-pierce progression",
+    "v16_red_river_delta_canopy_mist_and_ambush_economy: bound uDeltaCanopyMistV16 (slot 52) to 4-ToD rice-terrace harvest multipliers (0.88x–1.18x) and bamboo-grove ambush concealment (12%–32%)",
+    "v16_siege_beacon_cascade_and_night_defense_matrix: bound uSiegeBeaconCascade (slot 53) under ACES <= 0.946 & flicker <= 1.50 Hz across 6 Trieu Da siege waves (survival margins 1.090x–1.181x strictly inside [1.05..1.25])"
+  ],
+  "verification_gates": {
+    "pg30_v16_json_gates": "9/9 PASS (J1..J9, 100.0%)",
+    "pg30_v16_jpg_gates": "9/9 PASS (I1..I9, 100.0%)",
+    "entities_monotonic_3tier": "33/33 (100.0%)",
+    "siege_waves_survival_margin": "6/6 in [1.090..1.181] within [1.05..1.25]"
+  }
+}

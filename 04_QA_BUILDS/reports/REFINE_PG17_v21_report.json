@@ -1,0 +1,68 @@
+{
+  "refinement_id": "REFINE_PG17_v21",
+  "task_id": "PG17",
+  "wave": "v21",
+  "worker_id": "pg17_9b4e",
+  "owner": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-18T13:03:20Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb_file": {
+      "name": "bld_trap_stakes_caltrops.glb",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "file_id": "1-9XAGVKneu_7hlw_hCftpN9lr9rliAqz",
+      "view_url": "https://drive.google.com/file/d/1-9XAGVKneu_7hlw_hCftpN9lr9rliAqz/view?usp=drivesdk",
+      "size_bytes": 1175512,
+      "size_kb": 1147.96,
+      "size_delta_vs_v20_bytes": -12208,
+      "sha256": "d290a477e6f51af0197f38335b440f088dce801b749e4236e690b2860e82eff8"
+    },
+    "qa_contact_sheet": {
+      "name": "PG17_traps_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "file_id": "1vqgQRRrTWPFLhnJ-9O47vrt68bq0__Tk",
+      "view_url": "https://drive.google.com/file/d/1vqgQRRrTWPFLhnJ-9O47vrt68bq0__Tk/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 385922
+    },
+    "lock_file_id": "1MD9oACUZnQ61KPhudlYnrIoHjsh3Q2lK"
+  },
+  "pg30_audit": {
+    "status": "PASS",
+    "errors": [],
+    "warnings": [],
+    "total_tris": 3500,
+    "triangle_budget": "400-3500",
+    "budget_utilization_pct": 100.0,
+    "total_verts": 5812,
+    "draw_calls": 4,
+    "draw_call_limit": 4,
+    "per_node_tris": {
+      "Trap_Bamboo_Pit": 1184,
+      "Trap_River_Stakes": 1010,
+      "Trap_Bronze_Caltrops": 944,
+      "Trap_Emissive_FX": 362
+    },
+    "bbox_min_m": [-4.9455, 0.0, -1.4691],
+    "bbox_max_m": [4.9455, 2.5769, 1.4691],
+    "pivot_xz": [0.0, 0.0],
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "scale_unit": "1 unit = 1m",
+    "crease_angle_deg": 38.0,
+    "nan_inf_count": 0,
+    "bad_normals_count": 0,
+    "embedded_pbr_atlas": {
+      "count": 4,
+      "resolution": "512x512",
+      "maps": ["Albedo (Painterly Median Brush Pass)", "Normal (Tangent-Space Sobel)", "ORM (AO/Roughness/Metallic)", "Emissive"]
+    }
+  },
+  "v21_upgrades": [
+    "Áp dụng bộ lọc nét cọ Painterly Brush Pass (Median 3x3) cho Albedo/ORM/Emissive kết hợp nén PNG cấp 9 tối đa, giữ nguyên Normal sắc nét và giảm -12.208 bytes (-11,92 KB) dung lượng tệp .glb so với v20.",
+    "Tăng cường độ tương phản ánh kim đồng Đông Sơn (metallic 0.92 trên bề mặt nổi, verdigris xanh rêu trong rãnh) và làm ấm sắc phát sáng than hồng (emissiveFactor [1.0, 0.76, 0.30]) cho Trap_Emissive_FX.",
+    "Bổ sung đổ bóng tiếp xúc mặt đất (Ground-Contact AO) trong bản kết xuất kiểm định đa góc 6 khung hình giúp đọc hình khối chiến thuật rõ ràng hơn ở góc camera RTS."
+  ]
+}

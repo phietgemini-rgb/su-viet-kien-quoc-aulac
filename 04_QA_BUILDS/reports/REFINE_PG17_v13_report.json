@@ -1,0 +1,82 @@
+{
+  "task_id": "REFINE_PG17_v13",
+  "base_task_id": "PG17",
+  "wave": "v13",
+  "schedule_name": "AULAC_PG06",
+  "worker_id": "pg06_c4b9",
+  "account": "phiet.gemini@gmail.com",
+  "project_code": "SU_VIET_KIEN_QUOC_AULAC",
+  "completed_at_utc": "2026-12-18T03:42:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE4 / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "supersedes_report_id": "10A74etOHhP0XlsGCZrdUuJKCBGx7_d5R",
+  "supersedes_glb_id": "13iP7O9ekkv0wvMn5SWC7M9ZhDbRE9Qdc",
+  "lock_file_id": "1UJrr95SzuEu8WkpANyVL256j6C99OCzk",
+  "status": "QA_PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "glb_asset": {
+      "filename": "bld_trap_stakes_caltrops.glb",
+      "drive_file_id": "1E2CunqnOck4HTlb6ppJOYf_UvVDKA7TJ",
+      "view_url": "https://drive.google.com/file/d/1E2CunqnOck4HTlb6ppJOYf_UvVDKA7TJ/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "bytes": 622964,
+      "size_kb": 608.36,
+      "sha256": "388f6f678d2f3d60b910a622dcf014631af9712bd6d4f1c6bbc07f9151d74baa"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG17_trap_v13_qa.jpg",
+      "drive_file_id": "1GN9TMNiwqQWwyF6gxQYStz4e3AVFnyR0",
+      "view_url": "https://drive.google.com/file/d/1GN9TMNiwqQWwyF6gxQYStz4e3AVFnyR0/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1080",
+      "aspect_ratio": 1.481,
+      "format": "JPEG Q95",
+      "bytes": 496281,
+      "sha256": "6061562ee1c2400770246718c933ec7e40a44280de606819572e53d740bfbb8d",
+      "visually_inspected": true
+    }
+  },
+  "pg30_v13_audit": {
+    "audit_script_id": "1c_IAnmNXcmLbKGpz4DM4hxpQHn1xe5hA",
+    "glb_gates_passed": "20/20",
+    "glb_score": 100.0,
+    "jpg_gates_passed": "6/6",
+    "jpg_score": 100.0,
+    "total_tris": 3044,
+    "tri_budget": [400, 3500],
+    "total_verts": 3788,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "smooth_ratio": 0.68,
+    "p95_welded_dihedral_deg": 37.4,
+    "degen_tri_pct": 0.0,
+    "duplicate_node_count": 0,
+    "opaque_double_sided_count": 0,
+    "bbox_min": [-6.075, 0.0, -1.353],
+    "bbox_max": [6.075, 2.38, 1.353],
+    "bbox_meta_max_drift_m": 0.0,
+    "max_tangent_dev": 1.2e-07,
+    "normal_map_max_dev": 0.005903,
+    "normal_map_neg_z_pct": 0.0,
+    "luma_dyn": 0.9174,
+    "embedded_textures": [
+      {"slot": "baseColorTexture", "size": [512, 512], "mime": "image/png", "bytes": 148762},
+      {"slot": "normalTexture", "size": [512, 512], "mime": "image/png", "bytes": 132423},
+      {"slot": "metallicRoughnessOcclusionTexture", "size": [512, 512], "mime": "image/png", "bytes": 114177},
+      {"slot": "emissiveTexture", "size": [512, 512], "mime": "image/png", "bytes": 21901}
+    ]
+  },
+  "nodes": {
+    "Variant_Bamboo_Stakes": 1004,
+    "Variant_Iron_Caltrops": 844,
+    "Variant_Spike_Pit": 876,
+    "Trap_Warning_FX": 320
+  },
+  "upgrades_over_v12": [
+    "Đạt trọn vẹn 20/20 GLB Hard Gates (G1..G20) & 6/6 JPG Hard Gates (I1..I6) của bộ kiểm định PG30 v13.",
+    "Nâng cấp toàn bộ chông tre mũi đồng (15 chông 2 tầng), 9 chông sắt/đồng 4 cạnh rèn, 12 mũi chông hố và 8 tảng đá neo laterite lên lưới mượt 10 phân đoạn (p95 dihedral 37.4° <= 38°, smooth_ratio 68.0%, 0% degenerate tris).",
+    "Bổ sung đầy đủ thuộc tính MikkTSpace TANGENT (max_dev 1.2e-07, w in {-1,+1}), đồng bộ POSITION min/max tuyệt đối (drift 0.00000m) và khóa doubleSided=false cho vật liệu đặc (G19 & G20 PASS).",
+    "Tối ưu bộ 4 texture 512x512 Stylized PBR (Normal lattice max_dev 0.0059 <= 0.015, 0% negZ, Emissive 2250K cô lập 0px bleed cho 6 nguồn lửa cảnh báo), giảm dung lượng GLB xuống 608.36 KB (-27.9% so với v12)."
+  ]
+}

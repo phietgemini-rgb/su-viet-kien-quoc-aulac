@@ -1,0 +1,75 @@
+{
+  "task_id": "VO18",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo19_2d9f",
+  "phase": "phase_20_sovereign_platinum_v20",
+  "schema_version": "20.0.0",
+  "release_candidate": "rc-steam-2.0-v20",
+  "release_tier": "sovereign-platinum-v20",
+  "sovereign_platinum_api": "2.0.0",
+  "sovereign_platinum_v20_ready": true,
+  "collectors_gold_v19_compat": true,
+  "save_schema_version": "svkq.save.v20",
+  "proposed_status": "ready_for_qa",
+  "completed_at_utc": "2026-12-18T11:03:20Z",
+  "asset_name": "Tháp công thành gỗ 3 tầng quân Tần (enemy_qin_siege_tower.glb)",
+  "source_baseline": {
+    "previous_result_id": "1qRUoGmvNLAoJvpgbIC-SlJTK4AZX6sBq",
+    "previous_glb_id": "1QONjcd0iaBWEpoSgx5eYMqyzxTjxD4Sr",
+    "previous_qa_id": "1tnSc9moyIn2l_0Ws6OdADQeuTqki9nyx"
+  },
+  "lock_file_id": "1vsEPhvr6x0qQOiMhBD7dASWVZAWoODnW",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_siege_tower.glb",
+      "file_id": "1wqGcxecWpchSYIvH6L4TumrHlqojbPfs",
+      "view_url": "https://drive.google.com/file/d/1wqGcxecWpchSYIvH6L4TumrHlqojbPfs/view?usp=drivesdk",
+      "size_bytes": 561148,
+      "size_kb": 548.0,
+      "mime_type": "model/gltf-binary"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO18_qin_tower_qa.jpg",
+      "file_id": "1NWBLMbDsKiK1izfvuQa5SANILVSv_pSs",
+      "view_url": "https://drive.google.com/file/d/1NWBLMbDsKiK1izfvuQa5SANILVSv_pSs/view?usp=drivesdk",
+      "size_bytes": 326876,
+      "resolution": "1600x1040",
+      "jpeg_quality": 95,
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "metrics": {
+    "triangles": 1026,
+    "triangle_budget": 1200,
+    "vertices": 1972,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "materials": [
+      "Mat_Qin_SiegeWood_v20",
+      "Mat_Qin_IronArmor_v20",
+      "Mat_Qin_CrimsonBanner_v20"
+    ],
+    "embedded_pbr_maps": 10,
+    "pbr_map_profile": "4x512 + 6x256 (zero-recompress BIN preserved)",
+    "total_sockets": 36,
+    "total_nodes": 40,
+    "new_v20_sockets": [
+      "Socket_Sovereign_CrownVFX",
+      "Socket_Platinum_ShowcaseBase"
+    ],
+    "bounds_min": [-1.61, 0.0, -2.69],
+    "bounds_max": [1.61, 7.82, 2.69],
+    "pivot": [0.0, 0.0, 0.0],
+    "axis_convention": "+Y up, +Z forward",
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "VO30 qa_units_ui_audit_pack.py v20.0.0",
+    "auditor_file_id": "1Q1DOdwV4H3c1qfaLS2DRUWl40q5SEqBn",
+    "self_test": "88/88 PASS",
+    "flags": "--tasks VO18 --strict-pbr --strict-v3 .. --strict-v20 --require-all --no-write",
+    "result": "PASS 2/2 | WARN 0 | FAIL 0 | MISSING 0 | GLB PBR v2..v20: 1/1",
+    "visual_inspection": "PASS (1600x1040 JPEG Q95 verified via view_file)"
+  }
+}

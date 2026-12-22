@@ -1,0 +1,77 @@
+{
+  "task_id": "REFINE_PG07_v39",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "version": "v39.0",
+  "worker_id": "pg07_c39d",
+  "slot": "AULAC_PG07",
+  "timestamp_utc": "2026-12-19T03:51:20Z",
+  "status": "PASSED",
+  "hard_gates_passed": "39/39",
+  "baseline": {
+    "version": "v38.0",
+    "glb_title": "bld_rice_farm_l1_l3_v38.glb",
+    "glb_file_id": "1yzUaKxxnLDZuoq-tPu9ppxsKQlrxkj9o",
+    "glb_size_bytes": 992488,
+    "glb_sha256": "8210ea1a3da4f92325528f6a80e2be6006ac7c70f65df931ad84856aec8db870"
+  },
+  "deliverables": {
+    "glb": {
+      "title": "bld_rice_farm_l1_l3_v39.glb",
+      "file_id": "1PSQH5reQ6pTYf1w5yzG0VLB4BkhGJT1V",
+      "view_url": "https://drive.google.com/file/d/1PSQH5reQ6pTYf1w5yzG0VLB4BkhGJT1V/view?usp=drivesdk",
+      "size_bytes": 992488,
+      "size_kb": 969.23,
+      "size_mb": 0.9465,
+      "delta_vs_v38_bytes": 0,
+      "sha256": "c58f652a35482d2ed957a6f56fcaac48120e83526c2fdac19c3a3cb631329ce3"
+    },
+    "contact_sheet": {
+      "title": "PG07_farm_v39_qa.jpg",
+      "file_id": "11xN2g72MbSFYiELA4tioxgi7N0JSMhLH",
+      "view_url": "https://drive.google.com/file/d/11xN2g72MbSFYiELA4tioxgi7N0JSMhLH/view?usp=drivesdk",
+      "size_bytes": 389140,
+      "sha256": "6ddd626e72e12eb68ab744df4151bcd59365f2f94fd109082c734ea8e89a036b"
+    }
+  },
+  "v39_upgrades": {
+    "summary": "128-Ray Sky-Weighted Bent-Normal Ray-Traced COLOR_0 Vertex AO (884,480 rays) + Ultra-Precision +/-8 LSB Unit-Sphere PLTE8 Normal Lattice (max_dev 0.000046, rms 0.000017, bronze 0.000015) with +0 B delta (992,488 B)",
+    "rays_per_vertex": 128,
+    "total_rays_traced": 884480,
+    "compute_seconds": 55.04,
+    "global_ao": {"min": 0.5804, "mean": 0.7276, "max": 1.0},
+    "per_level_ao": {
+      "Level_1": {"verts": 1270, "rays": 162560, "ao_min": 0.5804, "ao_mean": 0.7402, "ao_max": 1.0, "ao_std": 0.1207, "bent_sky_mean": 0.6365},
+      "Level_2": {"verts": 1866, "rays": 238848, "ao_min": 0.5804, "ao_mean": 0.7283, "ao_max": 1.0, "ao_std": 0.1129, "bent_sky_mean": 0.6101},
+      "Level_3": {"verts": 3774, "rays": 483072, "ao_min": 0.5804, "ao_mean": 0.7231, "ao_max": 1.0, "ao_std": 0.1077, "bent_sky_mean": 0.608}
+    },
+    "ultra_normal_maps": [
+      {"name": "img_bund_nrm", "bytes": 115555, "max_dev": 0.000046, "rms_dev": 0.000016, "min_z": 210},
+      {"name": "img_rice_nrm", "bytes": 139321, "max_dev": 0.000046, "rms_dev": 0.000018, "min_z": 217},
+      {"name": "img_wood_nrm", "bytes": 95560, "max_dev": 0.000046, "rms_dev": 0.000017, "min_z": 196},
+      {"name": "img_bronze_nrm", "bytes": 62038, "max_dev": 0.000015, "rms_dev": 0.000015, "min_z": 245}
+    ],
+    "non_normal_9_textures_pixel_diffs_vs_v38": 0
+  },
+  "preserved_geometry_and_pbr_metrics": {
+    "total_tris": 3500,
+    "total_verts": 6910,
+    "draw_calls_per_level": 4,
+    "vbo_stride_bytes": 48,
+    "zero_extensions_core_gltf2": true,
+    "uv_uint16_norm_max_texel_err_512px": 0.00391,
+    "plte8_normal_maps": 4,
+    "plte8_orm_maps": 4,
+    "dielectric_orm_max_metallic_byte": 0,
+    "acmr_fifo32": 1.9737,
+    "atvr_fifo32": 1.0,
+    "pivot_min_y": 0.0,
+    "max_pivot_xz_err_m": 0.0,
+    "nan_inf_count": 0
+  },
+  "visual_qa": {
+    "inspected": true,
+    "verdict": "PASS",
+    "notes": "6/6 multi-angle views + 6 texture strips + v39.0 128-Ray Bent-Normal AO & Ultra Normal max_dev 0.000046 telemetry panel verified crisp."
+  }
+}

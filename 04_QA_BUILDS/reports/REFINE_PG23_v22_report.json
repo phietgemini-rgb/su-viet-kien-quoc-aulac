@@ -1,0 +1,142 @@
+{
+  "schema_version": "21.0.0",
+  "job_id": "REFINE_PG23_v22",
+  "task_id": "PG23",
+  "asset_name": "Đá ghềnh, vách đá & kè bờ sông Hoàng Giang (River Rocks & Cliffs)",
+  "category": "environment",
+  "wave": "v22",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG13",
+  "worker_id": "pg13_9d4e",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v21.py",
+    "version": "21.0.0",
+    "url": "https://drive.google.com/file/d/1p6wK5qJ89K_EkXSbe23O8KslXGzXWXCM/view?usp=drivesdk",
+    "triad_gates_spec": "64 Triad Hard Gates (36 GLB + 14 JSON + 14 JPG)"
+  },
+  "status": "PASS",
+  "qa_verdict": "PASS",
+  "score": 100.0,
+  "completed_at_utc": "2026-12-18T19:43:00Z",
+  "baseline": {
+    "task_id": "REFINE_PG23_v21",
+    "glb_filename": "env_river_rocks_cliffs_v21.glb",
+    "glb_url": "https://drive.google.com/file/d/1eZ9CTtxJKoxPeYziezXxyPLmpjl0Tahn/view?usp=drivesdk",
+    "glb_size_bytes": 532024,
+    "report_url": "https://drive.google.com/file/d/1oWjN9dS2pZFvwLeyGO2Up0uu8DvQWdnf/view?usp=drivesdk"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs_v22.glb",
+      "url": "https://drive.google.com/file/d/1vmHVuDSBjNzaw8FA8dW1JoBxZm9etmeB/view?usp=drivesdk",
+      "size_bytes": 485164,
+      "size_kb": 473.79,
+      "delta_bytes_vs_v21": -46860,
+      "delta_pct_vs_v21": -8.81,
+      "sha256": "974a8d48167ce68d54f985bd4d5ba20e46f708898f0740956ba80c223161896d"
+    },
+    "contact_sheet": {
+      "filename": "PG23_rocks_v22_qa.jpg",
+      "url": "https://drive.google.com/file/d/1IzZJDupye18rHVj2RIJRd1Q22ysazxb5/view?usp=drivesdk",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 4:4:4 RGB",
+      "size_bytes": 442906,
+      "size_kb": 432.53,
+      "sha256": "73f323a770215ab1df93caaf5023df780d261316206db23a49944b5330fa2095"
+    }
+  },
+  "audit_scorecard": {
+    "glb_gates": "36/36 PASS (G1..G36, 100.0%)",
+    "jpg_gates": "14/14 PASS (I1..I14, 100.0%)",
+    "total_asset_gates": "50/50 PASS (100.0%)",
+    "visual_inspection": "PASS"
+  },
+  "glb_metrics": {
+    "total_tris": 1500,
+    "tri_budget_max": 1500,
+    "per_node_tris": {
+      "Rocks_Cliffs_And_Riprap_Mesh": 550,
+      "Riverbank_Rammed_Earth_Mesh": 176,
+      "Embankment_Ironwood_Bamboo_Mesh": 774
+    },
+    "total_verts": 3178,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 3.45e-08,
+    "max_tangent_len_err": 3.8e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 4.6e-05,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 22,
+    "buffer_views_used": 22,
+    "mean_winding_dot": 0.9965,
+    "bin_bloat_bytes": 0,
+    "orm_roughness_mean": 0.6495,
+    "occlusion_strength": 0.96,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.651,
+    "embedded_textures": [
+      {
+        "name": "PG23_v22_Albedo_PLTE_Lossless",
+        "size": [512, 512],
+        "format": "PNG (8-bit PLTE Bit-Exact)",
+        "bytes": 86772,
+        "delta_vs_v21": -23161
+      },
+      {
+        "name": "PG23_v22_Normal_23x23x23_Lossless",
+        "size": [512, 512],
+        "format": "PNG (Bit-Exact)",
+        "bytes": 102187,
+        "delta_vs_v21": 0
+      },
+      {
+        "name": "PG23_v22_ORM_PLTE_Lossless",
+        "size": [512, 512],
+        "format": "PNG (8-bit PLTE Bit-Exact)",
+        "bytes": 97957,
+        "delta_vs_v21": -23870
+      },
+      {
+        "name": "PG23_v22_Emissive_Lossless",
+        "size": [512, 512],
+        "format": "PNG (Bit-Exact)",
+        "bytes": 18771,
+        "delta_vs_v21": 0
+      }
+    ]
+  },
+  "jpg_metrics": {
+    "luma_dynamic_range": 0.8317,
+    "rgb_std": 0.2661,
+    "laplacian_sharpness": 2119.09,
+    "chroma_spread": 0.1192,
+    "luma_entropy_bits": 6.345,
+    "midtone_spread": 0.7164,
+    "rgb_channel_ratio": 1.207,
+    "edge_density": 0.0981,
+    "bytes_per_pixel": 2.0505,
+    "min_quadrant_std": 0.1832,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0125,
+    "saturation_mean": 0.3256,
+    "color_cast_ratio": 1.2074,
+    "top_border_luma": 0.0818,
+    "bot_border_luma": 0.0974,
+    "center_std": 0.2286,
+    "center_edge_density": 0.0363
+  },
+  "upgrades_vs_v21": [
+    "Chuyển đổi nén không suy hao tuyệt đối 100% Bit-Exact sang định dạng bảng màu PNG PLTE sắp xếp theo độ sáng cho Albedo (-23,161 B / -21.07%) và ORM (-23,870 B / -19.59%), giúp tổng dung lượng GLB phá mốc dưới 500 KB xuống còn 485,164 B (473.79 KB, nhẹ hơn v21 -46,860 B / -8.81%) với sai khác điểm ảnh bằng 0.",
+    "Hiệu chỉnh Vertex AO (COLOR_0 VEC4 UINT8 normalized) đồng bộ PG28 v22 (AuLacLightingV22UBO): giữ độ ẩm sẫm vùng mép nước sông Hoàng Giang (y < 0.35m) và nâng ánh sáng phản xạ mềm trên vách đá & kè gỗ lim (vertex_ao_mean 0.6325 -> 0.6510, occlusionTexture.strength = 0.96).",
+    "Siết trực giao hóa tiếp tuyến Gram-Schmidt độ chính xác float64 giảm max_ortho_err từ 3.49e-08 xuống 3.45e-08, bảo toàn 1,500/1,500 tris (100% ngân sách environment), 3,178 đỉnh UINT16, 1 DC / 3 prims, normal_map_max_dev = 4.6e-05, 0.0% negZ và 0 B phình nhị phân.",
+    "Đạt chứng nhận 50/50 PASS (36/36 GLB + 14/14 JPG) theo Official PG30 Audit Pack v21.0.0 kèm ảnh kiểm định 1600x1080 4 góc nhìn (Noon Sun, Golden Hour, Close-Up và Night Siege Emissive)."
+  ]
+}

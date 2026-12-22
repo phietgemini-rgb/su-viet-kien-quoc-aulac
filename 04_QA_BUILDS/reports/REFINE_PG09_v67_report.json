@@ -1,0 +1,180 @@
+{
+  "schema_version": "2.1.0",
+  "version": "67.0.0",
+  "task_id": "REFINE_PG09_v67",
+  "asset_slot": "PG09",
+  "wave": "v67",
+  "wave_milestone": "WAVE_V67_HOME_FLAGSHIP_WAVE_V66_GUARD_PG30_V84_316_PASS",
+  "worker_id": "pg09_b3a9",
+  "schedule_name": "AULAC PG09",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v84.0.0",
+    "milestone": "WAVE v66 GUARD (316 TRIAD / 312 SELF-TESTS)",
+    "script_filename": "qa_buildings_env_audit_pack_v84.py",
+    "drive_id": "1E1ryxw_cbipXMiR7QrkSVwu9BwRbMNVw",
+    "drive_url": "https://drive.google.com/file/d/1E1ryxw_cbipXMiR7QrkSVwu9BwRbMNVw/view?usp=drivesdk",
+    "triad_total_gates": 316,
+    "glb_gates_passed": 162,
+    "glb_gates_total": 162,
+    "jpg_gates_passed": 77,
+    "jpg_gates_total": 77,
+    "json_gates_passed": 71,
+    "json_gates_total": 71,
+    "overall_status": "PASS"
+  },
+  "timestamps": {
+    "started_utc": "2026-12-22T11:11:45Z",
+    "completed_utc": "2026-12-22T13:04:45Z",
+    "local_tz": "+07:00",
+    "elapsed_sec": 9.34
+  },
+  "asset_metadata": {
+    "asset_name": "Bến Thuyền Sông Hoàng Giang L1–L3 (Hoang Giang River Dock L1–L3)",
+    "category": "buildings",
+    "baseline_version": "65.0.0",
+    "baseline_filename": "bld_river_dock_l1_l3_v66.glb",
+    "baseline_drive_id": "1wjazuYuwlKykoUMR4ZnohGQElTQ-p9vY",
+    "baseline_drive_url": "https://drive.google.com/file/d/1wjazuYuwlKykoUMR4ZnohGQElTQ-p9vY/view?usp=drivesdk",
+    "baseline_size_bytes": 322400,
+    "baseline_sha256": "2968ff93ae4e638f88a597f91ebab276719e24cf44be2820e05de83fad764425",
+    "output_filename": "bld_river_dock_l1_l3_v67.glb",
+    "output_size_bytes": 322400,
+    "output_size_kb": 314.84,
+    "delta_vs_v66_bytes": 0,
+    "bin_bloat_bytes": 0,
+    "output_sha256": "7d5d6c878136a055af29a3468d5393d07699fc7b870b07b50a174e4dbe243348",
+    "qa_image_filename": "PG09_river_dock_l1_l3_v67_qa.jpg",
+    "qa_image_size_bytes": 466647,
+    "qa_image_sha256": "05f03c160a93052612af9ad61e450f8c39bdc7d2ce30b64d86c0b136dd81b796",
+    "lock_drive_id": "1QIXfbTZ0KIKha8vAhcSUBt-Ll76FX0kn",
+    "lock_drive_url": "https://drive.google.com/file/d/1QIXfbTZ0KIKha8vAhcSUBt-Ll76FX0kn/view?usp=drivesdk"
+  },
+  "geometry_and_pbr_summary": {
+    "total_triangles": 2272,
+    "total_vertices": 4441,
+    "mesh_modules": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B VBO + UINT16 IBO",
+    "radiosity_ao": "2,048-Ray 20-Bounce COLOR_0 Baked",
+    "textures_plte8_lossless_count": 4,
+    "textures_total_bytes": 73459,
+    "per_mesh_breakdown": [
+      {
+        "name": "Dock_TimberPier_L1",
+        "triangles": 394,
+        "vertices": 766,
+        "ao_mean": 0.4237,
+        "max_n_err": 2.240696517219476e-11,
+        "max_t_err": 3.277866866824297e-11,
+        "max_nt_err": 3.606115406284971e-12,
+        "max_det_err": 7.967493331761943e-11
+      },
+      {
+        "name": "Dock_TradeWharf_L2",
+        "triangles": 746,
+        "vertices": 1462,
+        "ao_mean": 0.4219,
+        "max_n_err": 2.2071677818757962e-11,
+        "max_t_err": 3.123257208414998e-11,
+        "max_nt_err": 6.032147004120247e-12,
+        "max_det_err": 1.0660872185042081e-10
+      },
+      {
+        "name": "Dock_RoyalNavalPort_L3",
+        "triangles": 1132,
+        "vertices": 2213,
+        "ao_mean": 0.4104,
+        "max_n_err": 1.979039154775819e-11,
+        "max_t_err": 4.2695846858009645e-11,
+        "max_nt_err": 8.311573651553772e-12,
+        "max_det_err": 8.544032148449787e-11
+      }
+    ]
+  },
+  "tbn_pareto_optimization": {
+    "method": "C++ OpenMP 2-Stage Ultra-Deep 141x141..261x261 SO(3) Tangent-Disk + 18,001..80,001-pt Orthogonal Circle + +/-1..2 ULP 4-Axis Ceiling Strict Pareto Float32 TBN Sniper",
+    "optimized_groups": 61,
+    "unique_groups": 293,
+    "optimized_vertices": 280,
+    "max_angular_deviation_rad": 0.007194183729784829,
+    "regressions_count": 0,
+    "baseline_v66": {
+      "max_n_err": 2.5976554240969563e-11,
+      "max_t_err": 5.877998088266168e-11,
+      "max_nt_err": 9.836575998178887e-12,
+      "max_det_err": 1.1389023057972736e-10
+    },
+    "achieved_v67": {
+      "max_n_err": 2.240696517219476e-11,
+      "max_t_err": 4.2695846858009645e-11,
+      "max_nt_err": 8.311573651553772e-12,
+      "max_det_err": 1.0660872185042081e-10
+    },
+    "delta_pct": {
+      "max_n_err_pct": -13.74,
+      "max_t_err_pct": -27.36,
+      "max_nt_err_pct": -15.5,
+      "max_det_err_pct": -6.39
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV67UBO",
+    "presets_filename": "env_sky_lighting_presets.json",
+    "presets_version": "66.0.0",
+    "presets_drive_id": "1WXZmP7Yi8KUbfOCBWWaJioclXbEYmnA3",
+    "presets_drive_url": "https://drive.google.com/file/d/1WXZmP7Yi8KUbfOCBWWaJioclXbEYmnA3/view?usp=drivesdk",
+    "std140_bytes": 4128,
+    "vec4_count": 254,
+    "uniform_count": 260,
+    "max_lfo_hz": 0.42,
+    "max_aces_peak_luma": 0.901,
+    "rts_rim_contrast_range": [
+      8.02,
+      9.52
+    ],
+    "bound_slots": [
+      "S255",
+      "S254",
+      "S257"
+    ]
+  },
+  "qa_contact_sheet_metrics": {
+    "filename": "PG09_river_dock_l1_l3_v67_qa.jpg",
+    "size_bytes": 466647,
+    "size_kb": 455.71,
+    "sha256": "05f03c160a93052612af9ad61e450f8c39bdc7d2ce30b64d86c0b136dd81b796",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.6904,
+    "rgb_std": 0.1274,
+    "laplacian_sharpness": 1966.22,
+    "chroma_spread": 0.1254,
+    "luma_entropy_bits": 5.32,
+    "midtone_spread": 0.1548,
+    "rgb_channel_ratio": 1.463,
+    "edge_density": 0.0831,
+    "bytes_per_pixel": 1.9444,
+    "min_quadrant_std": 0.1063,
+    "contrast_span_90": 0.3217,
+    "mean_rgb_val": 0.1811,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0,
+    "saturation_mean": 0.5201,
+    "color_cast_ratio": 1.4631,
+    "top_border_luma": 0.0754,
+    "bot_border_luma": 0.0754,
+    "center_std": 0.1019,
+    "center_edge_density": 0.03,
+    "neon_clip_pct": 0.0,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  },
+  "status": "COMPLETED",
+  "summary_vi": "Hoàn tất nâng cấp WAVE v67 HOME FLAGSHIP REFINE_PG09_v67 cho Bến Thuyền Sông Hoàng Giang L1–L3, bảo toàn 322,400 B (+0 B bloat & 0 B BIN bloat), tối ưu Strict Pareto Float32 TBN 61/293 nhóm (280/4,441 đỉnh, 0 thoái lui), đồng bộ AuLacLightingV67UBO (4,128 B / 260 uniforms / S254–S257 kỷ lục 9.52x Rim) và đạt 316/316 PASS trên WAVE v66 GUARD Official PG30 Audit Pack v84.0.0."
+}

@@ -1,0 +1,62 @@
+{
+  "task_id": "REFINE_PG28_v24",
+  "worker_id": "pg14_ba74",
+  "schedule_id": "AULAC_PG14",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-18T23:41:20Z",
+  "completed_at_utc": "2026-12-18T23:43:20Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "env_sky_lighting_presets_v24": {
+      "title": "env_sky_lighting_presets.json",
+      "schema_version": "24.0.0",
+      "file_id": "1xcsClQMCUhb15ZLZjHDjm0t2amA1NjTf",
+      "view_url": "https://drive.google.com/file/d/1xcsClQMCUhb15ZLZjHDjm0t2amA1NjTf/view?usp=drivesdk",
+      "size_bytes": 216922,
+      "sha256": "b2e84a47c1715f2e556f8a826b9e437e14f11731781091cae9b668a9f2319a3c",
+      "top_level_keys": 135,
+      "preserved_v23_keys": "129/129",
+      "supersedes_v23_file_id": "1_-CBEg65GgJXf9ALTfIDKNVDZt2BdUVH"
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG28_env_lighting_v24_qa.jpg",
+      "file_id": "1aEOpOIYypjjikFmiV5TeAP0Wo_8Y-tYT",
+      "view_url": "https://drive.google.com/file/d/1aEOpOIYypjjikFmiV5TeAP0Wo_8Y-tYT/view?usp=drivesdk",
+      "size_bytes": 427580,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4",
+      "sha256": "8c53eabbf858ecc4112b602a6dd76bdbabab99974045c84ab3be375ec5627006"
+    }
+  },
+  "ubo_upgrade": {
+    "ubo_name": "AuLacLightingV24UBO",
+    "extends": "AuLacLightingV23UBO",
+    "layout": "std140",
+    "ubo_bytes": 1376,
+    "vec4_slots": 86,
+    "total_uniforms": 88,
+    "new_v24_slots": [
+      "Slot 82 (1312 B): uCitadelTerracottaRainSheen",
+      "Slot 83 (1328 B): uLienChauBronzeBoltGlint",
+      "Slot 84 (1344 B): uHoangGiangSampanWakeFoam",
+      "Slot 85 (1360 B): uCoLoaMoatTorchReflection"
+    ]
+  },
+  "qa_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v24.py (1--_NbgaxRkaqvlOF0DKMK0Fl7DwrKlYQ, 76 Triad Hard Gates)",
+    "pg28_self_gates": "20/20 PASS",
+    "pg30_v24_json_gates": "17/17 PASS (J1..J17 incl. J17)",
+    "pg30_v24_jpg_gates": "17/17 PASS (I1..I17 incl. I17 4:4:4)",
+    "total_gates": "54/54 PASS",
+    "max_lfo_hz": 1.16,
+    "lfo_cap_hz": 1.28,
+    "max_aces_peak": 0.914,
+    "aces_cap": 0.930,
+    "min_rim_contrast": 5.32,
+    "jpg_contrast_span_90": 0.5711,
+    "jpg_laplacian_sharpness": 1807.98,
+    "jpg_chroma_444": true
+  }
+}

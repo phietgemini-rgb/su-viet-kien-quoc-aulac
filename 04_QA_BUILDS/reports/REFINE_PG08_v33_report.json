@@ -1,0 +1,97 @@
+{
+  "schema_version": "33.0.0",
+  "version": "33.0.0",
+  "job_id": "REFINE_PG08_v33",
+  "task_id": "REFINE_PG08_v33",
+  "asset_id": "PG08",
+  "asset_name": "Lò Đúc Đồng Đông Sơn L1–L3 (Dong Son Bronze Foundry L1–L3)",
+  "wave": "v33",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG08",
+  "worker_id": "pg08_b2e5",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-19T15:52:00Z",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "baseline_v32": {
+    "filename": "bld_bronze_foundry_l1_l3_v32.glb",
+    "drive_file_id": "13ynlqbDQTTZoD4hYR6RLpbOmsqFA1GxK",
+    "size_bytes": 420188,
+    "sha256": "e09de6c1a0f1af21447bc66f8266f5b4a04ff7a8b254e1a44bae4f9ce0fb701c"
+  },
+  "deliverables": {
+    "glb_asset": {
+      "filename": "bld_bronze_foundry_l1_l3_v33.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "size_bytes": 419900,
+      "size_kb": 410.06,
+      "delta_vs_v32_bytes": -288,
+      "delta_vs_v32_pct": -0.07,
+      "sha256": "5b4c6c45a59ebe8dafd70ba79219b0ec027bc46c1d5ca93f0bfdd56a34520b18",
+      "triangles": 3413,
+      "vertices": 6172,
+      "draw_calls": 1,
+      "bin_bloat_bytes": 0,
+      "normal_map_max_dev": 1.5e-05
+    },
+    "qa_contact_sheet": {
+      "filename": "PG08_bronze_foundry_v33_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "size_bytes": 367457,
+      "size_kb": 358.84,
+      "sha256": "9c1f025f47df437cc98394481a228336782de6ee3be6188d8518013a5d8612af",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1"
+    }
+  },
+  "upgrades_v33": {
+    "color0_vertex_ao": {
+      "method": "512-Ray 2-Bounce Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+      "total_rays": 3160064,
+      "bounces": 2,
+      "tier_means": [
+        0.4901,
+        0.4132,
+        0.3842
+      ],
+      "overall_mean": 0.4292,
+      "b2_mean_delta": 0.0507
+    },
+    "tbn_orthonormalization": {
+      "method": "3-Pass Float64 Gram-Schmidt + Coupled Joint 3D +/-1 ULP Float32 TBN",
+      "max_n_len_error": 3.647e-08,
+      "max_t_len_error": 2.969e-08,
+      "max_ortho_error": 3.554e-08
+    },
+    "json_and_bin_optimization": {
+      "method": "Shortest Exact Float32 Roundtrip Accessor Bounds + 0 B BIN Bloat",
+      "delta_vs_v32_bytes": -288
+    },
+    "lighting_ubo_sync": {
+      "preset_file": "env_sky_lighting_presets.json",
+      "preset_version": "33.0.0",
+      "preset_drive_id": "1bYEKZB9j2LSlaid287ZuEjFJEGkF6Fgl",
+      "ubo_name": "AuLacLightingV33UBO",
+      "layout": "std140",
+      "total_bytes": 1952,
+      "vec4_slots": 122,
+      "total_uniforms": 124,
+      "v33_slots": [
+        "118:uCoLoaSpiralMoatSiltTurbiditySheen",
+        "119:uLacVietIronwoodLacquerRainAnisotropy",
+        "120:uDongSonBronzeFurnaceSlagIridescence",
+        "121:uAuLacMonsoonCanopyDappledShaft"
+      ]
+    }
+  },
+  "audit_verification": {
+    "audit_pack_filename": "qa_buildings_env_audit_pack_v33.py",
+    "audit_pack_drive_id": "17jQgEUZzNl4dMzzx45N_pZvCo1JigMEd",
+    "glb_hard_gates": "60/60 PASS",
+    "json_hard_gates": "26/26 PASS",
+    "jpg_hard_gates": "26/26 PASS",
+    "triad_total": "112/112 PASS (100.0%)"
+  },
+  "lock_file_id": "1sEpW8QcC4WjNhrkBJr43SB9gNFCp0xxW"
+}

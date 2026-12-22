@@ -1,0 +1,130 @@
+{
+  "schema_version": "35.0.0",
+  "task_id": "REFINE_PG04_v35",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG11",
+  "worker_id": "pg11_4f9c",
+  "wave": "v35",
+  "wave_milestone": "WAVE_v35_30_OF_30_COMPLETE",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-19T20:14:40Z",
+  "completed_at_utc": "2026-12-19T20:17:23Z",
+  "target_asset": {
+    "asset_code": "PG04",
+    "asset_name": "Đặc tả Âm thanh & SFX 3D Âu Lạc v35.0.0",
+    "baseline_file": "audio_sfx_spec_v34.json",
+    "baseline_drive_id": "1lRIwgQjibr7ejEYqIWOGiprJQtsT4k2U",
+    "baseline_size_bytes": 265164,
+    "output_file": "audio_sfx_spec_v35.json",
+    "output_drive_id": "1sSUydX7Dk0aLoWTldbF2VdFgmSG5zY4w",
+    "output_drive_url": "https://drive.google.com/file/d/1sSUydX7Dk0aLoWTldbF2VdFgmSG5zY4w/view?usp=drivesdk",
+    "output_size_bytes": 275618,
+    "output_sha256": "a0ff1319ebeb37e6105d5d74de9ef7b0100395b0462f65da8042db7f0af1a3eb",
+    "json_top_level_keys": 148,
+    "json_max_depth": 7
+  },
+  "lighting_ubo_sync": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_drive_id": "1f5tMcadAeLZd7OQyBgmmoYVxzMaAp_9f",
+    "preset_sha256": "79f16f016e6135c2dc901b50029f84735ba926908e9c219a11ece75279ef7471",
+    "ubo_name": "AuLacLightingV35UBO",
+    "ubo_extends": "AuLacLightingV34UBO",
+    "ubo_layout": "std140",
+    "ubo_size_bytes": 2080,
+    "ubo_vec4_count": 130,
+    "ubo_uniform_count": 132,
+    "slots_synced": [
+      {
+        "slot": 126,
+        "offset_bytes": 2016,
+        "uniform": "uCoLoaTerracottaTileDewIridescence",
+        "lfo_hz": 0.7,
+        "bus": "BUS_FOLEY_STRUCTURES_DEW",
+        "sfx_events": [
+          "SFX_FOLEY_TERRACOTTA_TILE_DEW_DRIP_V35",
+          "SFX_FOLEY_BOAT_ROOF_EAVE_MIST_TRICKLE_V35"
+        ]
+      },
+      {
+        "slot": 127,
+        "offset_bytes": 2032,
+        "uniform": "uLacVietBambooWovenScreenSubsurface",
+        "lfo_hz": 0.86,
+        "bus": "BUS_FOLEY_STRUCTURES_DEW",
+        "sfx_events": [
+          "SFX_FOLEY_BAMBOO_WOVEN_SCREEN_WIND_CREAK_V35",
+          "SFX_FOLEY_RIVER_EMBANKMENT_BAMBOO_RUSTLE_V35"
+        ]
+      },
+      {
+        "slot": 128,
+        "offset_bytes": 2048,
+        "uniform": "uDongSonBronzeDrumGildedSpecular",
+        "lfo_hz": 0.94,
+        "bus": "BUS_PERCUSSION_BRONZE_DRUM",
+        "secondary_bus": "BUS_UI_RTS_FEEDBACK",
+        "sfx_events": [
+          "SFX_PERC_NGOC_LU_GILDED_DRUM_HARMONIC_STRIKE_V35",
+          "SFX_UI_BRONZE_DRUM_ROYAL_DECREE_CHIME_V35"
+        ]
+      },
+      {
+        "slot": 129,
+        "offset_bytes": 2064,
+        "uniform": "uAuLacRiverFogTorchVolumetricScatter",
+        "lfo_hz": 1.0,
+        "bus": "BUS_TORCH_FIRE_VOLUMETRIC",
+        "secondary_bus": "BUS_AMBIENCE_MONSOON_RIVER",
+        "sfx_events": [
+          "SFX_TORCH_HOANG_GIANG_FOG_FLAME_CRACKLE_V35",
+          "SFX_AMB_RIVER_MIST_NIGHT_WATCH_DRIFT_V35"
+        ]
+      }
+    ],
+    "max_v35_lfo_hz": 1.0,
+    "lfo_cap_hz": 1.28,
+    "aces_peak_luma": 0.9,
+    "rts_rim_contrast_range": [
+      5.86,
+      7.48
+    ]
+  },
+  "audio_master_budget": {
+    "sample_rate_hz": 48000,
+    "bit_depth": 24,
+    "integrated_loudness_lufs": -16.0,
+    "true_peak_dbtp": -1.2,
+    "max_polyphony_voices": 48,
+    "mix_bus_count": 7,
+    "new_v35_sfx_events": 8
+  },
+  "qa_contact_sheet": {
+    "filename": "PG04_audio_sfx_v35_qa.jpg",
+    "drive_id": "1vNoZ-N0W9glMzTYai_aOpZz39v_Rze6-",
+    "drive_url": "https://drive.google.com/file/d/1vNoZ-N0W9glMzTYai_aOpZz39v_Rze6-/view?usp=drivesdk",
+    "size_bytes": 444985,
+    "sha256": "a7e6c673486a4b33987976474238141ecbe6b4f49143b67c863ad0cfe9949a1c",
+    "dimensions": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+    "laplacian_sharpness": 2507.7,
+    "luma_dynamic_range": 0.7421,
+    "visual_inspection": "PASS_VERIFIED_VIA_VIEW_FILE"
+  },
+  "official_audit_pack": {
+    "audit_pack_file": "qa_buildings_env_audit_pack_v35.py",
+    "audit_pack_version": "35.0.0",
+    "audit_pack_drive_id": "1AMVnSK2KHvYGXpe1ypWKjxHL2eSLXLmq",
+    "audit_pack_sha256": "05095430ac9aef0c9cab9bcd465008e89439c7d183589df532c523df873456ec",
+    "spec_json_gates": "28/28 PASS",
+    "report_json_gates": "28/28 PASS",
+    "qa_jpg_gates": "28/28 PASS",
+    "triad_applicable_gates": "84/84 PASS",
+    "pg04_self_gates": "20/20 PASS",
+    "combined_total_gates": "104/104 PASS"
+  },
+  "lock_tracking": {
+    "lock_file": "REFINE_PG04_v35.lock.json",
+    "lock_drive_id": "1fsnK4ukMsa33VJ7G6Dk23BJqFsre99Zp",
+    "released_file": "REFINE_PG04_v35.released.json"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "schema_version": "62.0.0",
+  "task_id": "REFINE_PG28_v55",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG05",
+  "worker_id": "pg05_c39b",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-21T08:51:04Z",
+  "milestone": "WAVE_V55_PRIORITY_POOL_FINALE_13_OF_13_AND_AULAC_V55_UBO_210_VEC4",
+  "asset_name": "Đặc Tả Ánh Sáng & Bầu Trời Âu Lạc v55.0 (AuLacLightingV55UBO)",
+  "asset_slot": "PG28",
+  "wave": "v55",
+  "wave_priority_pool_progress": "13/13 COMPLETE",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "upstream_standards": {
+    "pg30_audit_pack": {
+      "version": "62.0.0",
+      "filename": "qa_buildings_env_audit_pack_v62.py",
+      "drive_id": "1QT82GgWd5F-FM9RfUi4ePnsqOTAal8lW",
+      "drive_url": "https://drive.google.com/file/d/1QT82GgWd5F-FM9RfUi4ePnsqOTAal8lW/view?usp=drivesdk",
+      "sha256": "69bdc3e202d35481b3d7c6455783fa18afc84cdd238a595833b58ff946c10f33",
+      "triad_hard_gates": "228/228 (118 GLB G1..G118 + 55 JSON J1..J55 + 55 JPG I1..I55)"
+    }
+  },
+  "baseline": {
+    "filename": "env_sky_lighting_presets.json (v54.0.0)",
+    "drive_id": "1CFxtz_MoR_9tEKcrzO65OnzN4jWXJ_eb",
+    "drive_url": "https://drive.google.com/file/d/1CFxtz_MoR_9tEKcrzO65OnzN4jWXJ_eb/view?usp=drivesdk",
+    "bytes": 410344,
+    "top_level_keys": 315,
+    "ubo_bytes": 3296,
+    "vec4_slots": 206,
+    "uniforms": 208
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "schema_version": "55.0.0",
+      "drive_id": "17vYsmmOLmZr1kaQuiMWF21SB-EX6G8Wo",
+      "drive_url": "https://drive.google.com/file/d/17vYsmmOLmZr1kaQuiMWF21SB-EX6G8Wo/view?usp=drivesdk",
+      "bytes": 416514,
+      "delta_bytes_vs_v54": 6170,
+      "sha256": "dfb52667482ae05add5d16c0227552c4d2eeb0c3828f1dec88411e590297be81",
+      "top_level_keys": 321,
+      "preserved_v1_v54_keys": 315,
+      "added_v55_keys": 6,
+      "max_depth": 6,
+      "pg30_v62_json_gates": "55/55 PASS"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_env_sky_lighting_presets_v55_qa.jpg",
+      "drive_id": "1kTKBpEPyz4kOmQLBg5EP0-eYHqkPKSrz",
+      "drive_url": "https://drive.google.com/file/d/1kTKBpEPyz4kOmQLBg5EP0-eYHqkPKSrz/view?usp=drivesdk",
+      "bytes": 528280,
+      "sha256": "0d064e528bcf0b840ed4a984a06bd7bf5a7426e37b8b6c62fbc0f3324a12278c",
+      "resolution": "1600x1200",
+      "encoding": "JPEG Q95 4:4:4 Baseline SOF0 EXIF Orientation=1",
+      "pg30_v62_jpg_gates": "55/55 PASS"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG28_v55.lock.json",
+      "drive_id": "1LFOzyNPwFrGZYB7dAC18mggC12BCM8LC",
+      "drive_url": "https://drive.google.com/file/d/1LFOzyNPwFrGZYB7dAC18mggC12BCM8LC/view?usp=drivesdk"
+    }
+  },
+  "aulac_lighting_v55_ubo": {
+    "ubo_name": "AuLacLightingV55UBO",
+    "layout": "std140",
+    "ubo_bytes": 3360,
+    "vec4_slots": 210,
+    "total_uniforms": 212,
+    "max_lfo_hz": 0.62,
+    "lfo_cap_hz": 1.28,
+    "max_aces_peak_luma": 0.888,
+    "aces_cap": 0.93,
+    "rts_rim_contrast_range": [
+      7.12,
+      8.8
+    ],
+    "rts_rim_floor_x": 5.1,
+    "slots": [
+      {
+        "slot": "S206",
+        "offset": 3296,
+        "uniform": "uCoLoaPalaceCourtyardAmberMist",
+        "lfo_hz": 0.3,
+        "aces": 0.878,
+        "rim": "7.12x"
+      },
+      {
+        "slot": "S207",
+        "offset": 3312,
+        "uniform": "uHoangGiangReedBankCausticShimmer",
+        "lfo_hz": 0.44,
+        "aces": 0.882,
+        "rim": "7.92x"
+      },
+      {
+        "slot": "S208",
+        "offset": 3328,
+        "uniform": "uDongSonLacBirdGiltZenithFlash",
+        "lfo_hz": 0.54,
+        "aces": 0.885,
+        "rim": "8.36x"
+      },
+      {
+        "slot": "S209",
+        "offset": 3344,
+        "uniform": "uCoLoaOuterMoatTorchVigilRim",
+        "lfo_hz": 0.62,
+        "aces": 0.888,
+        "rim": "8.80x"
+      }
+    ]
+  },
+  "qa_verdict": {
+    "combined_applicable_gates": "130/130 PASS",
+    "json_gates": "55/55 PASS",
+    "jpg_gates": "55/55 PASS",
+    "pg28_self_gates": "20/20 PASS",
+    "visual_inspection": "PASS (4-slot atmospheric sky + Co Loa silhouette rim previews + std140 safety envelope + PG30 v62 telemetry verified via view_file, 0 overlap)"
+  }
+}

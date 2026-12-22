@@ -1,0 +1,86 @@
+{
+  "task_id": "REFINE_PG15_v53",
+  "worker_id": "pg15_a7e4",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_id": "PG15_WATCHTOWER_BELL",
+  "timestamp_utc": "2026-12-19T16:55:00Z",
+  "status": "COMPLETED_QA_PASS",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "base_asset": {
+    "filename": "bld_watchtower_bell_v52.glb",
+    "drive_file_id": "1iJkj-a9YBLJYjWHU-cXuVbRtCGepjVwT",
+    "bytes": 680408
+  },
+  "output_asset": {
+    "filename": "bld_watchtower_bell_v53.glb",
+    "drive_file_id": "1cyM9ZqCOwGJh99bZ2BEzrfatf2J0WJqs",
+    "bytes": 679904,
+    "kb": 663.97,
+    "mb": 0.6484,
+    "delta_bytes_vs_v52": -504,
+    "delta_pct_vs_v52": -0.0741,
+    "sha256": "a7dc4b050728c391e6291bfaddbbe5b8571f38aa3e8963bcf1c04c0a0e101398"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG15_watchtower_qa_v53.jpg",
+    "drive_file_id": "1iCtXuKi5S4p9W51aNTMLSkKh39XuUnsm",
+    "bytes": 217461,
+    "resolution": "1440x960",
+    "format": "JPEG Q95",
+    "visual_qa_status": "PASS"
+  },
+  "lock_file": {
+    "filename": "REFINE_PG15_v53.lock.json",
+    "drive_file_id": "14FrD4A6C5QlRPSWHp7L6_HSyEstnfHFL"
+  },
+  "upgrade_highlights": [
+    "52-Byte Interleaved Core glTF 2.0 VBO (POSITION+NORMAL+TANGENT+TEXCOORD_0+COLOR_0) cutting bufferViews from 28 down to 12 (-57.1%) and shattering <680,000 B (679,904 B, -504 B / -0.0741% vs v52) with 0 B BIN bloat",
+    "Coupled Joint 3D +/-2 ULP Float32 Normal+Tangent TBN (top-24x24 = 576 pairs/vert on 975 refined verts): max_nrm_dev=2.568850e-08, max_tan_dev=2.936817e-08, max_ortho_err=2.314916e-08 (-22.57% vs v52!), max_det_dev=8.040022e-08",
+    "Bit-exact 4/4 PLTE8 atlas preservation (0 px diff): Albedo 106,057 B, Normal 134,826 B, ORM 37,343 B, Emissive 7,585 B",
+    "Zero-bloat JSON compaction: 5,259 B raw (5,260 B padded, down -504 B from 5,764 B padded in v52)"
+  ],
+  "geometry_and_metrics": {
+    "total_tris": 3500,
+    "total_verts": 7073,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "draw_calls": 4,
+    "groups": {
+      "Foundation_RammedEarth": 288,
+      "Timber_Tower_Structure": 1086,
+      "Curved_Terracotta_Roof": 390,
+      "DongSon_Drum_And_Beacon": 1736
+    },
+    "vertex_layout": "52-byte interleaved (POSITION f32x3@0, NORMAL f32x3@12, TANGENT f32x4@24, TEXCOORD_0 f32x2@40, COLOR_0 u8x4_norm@48)",
+    "buffer_views": 12,
+    "bin_bytes": 674616,
+    "json_bytes": 5259,
+    "json_padded_bytes": 5260,
+    "bbox_min": [-3.975, 0.0, -3.445],
+    "bbox_max": [3.975, 11.13, 3.445],
+    "pivot_center_x": 0.0,
+    "pivot_min_y": 0.0,
+    "pivot_center_z": 0.0,
+    "vertex_ao_min": 0.502,
+    "vertex_ao_mean": 0.6821,
+    "vertex_ao_max": 0.9882,
+    "nan_inf": 0,
+    "coupled_pm2_refined_verts": 975,
+    "max_nrm_dev": 2.5688500659981628e-08,
+    "max_tan_dev": 2.9368174114807744e-08,
+    "max_ortho_err": 2.31491610741541e-08,
+    "max_det_dev": 8.040021937105735e-08,
+    "cache_misses_32": 7071,
+    "global_atvr": 0.9997,
+    "global_acmr": 2.0203
+  },
+  "textures_plte8_bit_exact": {
+    "img_0_atlas_albedo_bytes": 106057,
+    "img_1_atlas_normal_bytes": 134826,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_map_mean_dev": 1.5e-05,
+    "img_2_atlas_orm_bytes": 37343,
+    "img_3_atlas_emissive_bytes": 7585
+  }
+}

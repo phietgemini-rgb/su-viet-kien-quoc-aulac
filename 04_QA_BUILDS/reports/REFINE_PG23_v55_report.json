@@ -1,0 +1,138 @@
+{
+  "version": "55.0.0",
+  "schema_version": "62.0.0",
+  "job_id": "REFINE_PG23_v55",
+  "task_id": "PG23",
+  "wave": "v55",
+  "pool": "PRIORITY_POOL",
+  "worker_id": "pg12_5c7d",
+  "schedule": "AULAC_PG12",
+  "started_at_utc": "2026-12-21T08:41:20Z",
+  "completed_at_utc": "2026-12-21T08:42:42Z",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "asset": {
+    "filename": "env_river_rocks_cliffs_v55.glb",
+    "baseline_filename": "env_river_rocks_cliffs_v54.glb",
+    "category": "environment",
+    "title_vi": "Đá Tảng & Vách Đá Ven Sông Hoàng Giang",
+    "file_size_bytes": 282044,
+    "byte_delta_vs_v54": 0,
+    "sha256": "baca43121585f555aae6230e193616010311dee94b26dbc157994671c3c5793f",
+    "meshes": 3,
+    "triangles": 1500,
+    "vertices": 3178,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "textures": "4/4 PLTE8 PNG lossless embedded",
+    "per_mesh_tbn": {
+      "Rocks_Cliffs_And_Riprap_Mesh": {
+        "triangles": 550,
+        "vertices": 843,
+        "max_n_err": 1.748312605798219e-10,
+        "max_t_err": 1.5033552180909737e-10,
+        "max_dot": 1.4193890507385731e-10,
+        "max_det_err": 3.759614841669645e-10
+      },
+      "Riverbank_Rammed_Earth_Mesh": {
+        "triangles": 176,
+        "vertices": 181,
+        "max_n_err": 1.2250422898318902e-10,
+        "max_t_err": 1.23375087923705e-10,
+        "max_dot": 1.0543832473786097e-10,
+        "max_det_err": 2.2818968936633155e-10
+      },
+      "Embankment_Ironwood_Bamboo_Mesh": {
+        "triangles": 774,
+        "vertices": 2154,
+        "max_n_err": 1.7069878843756214e-10,
+        "max_t_err": 1.4933831948837906e-10,
+        "max_dot": 1.5023460253615895e-10,
+        "max_det_err": 3.157258898767168e-10
+      }
+    }
+  },
+  "tbn_optimization": {
+    "method": "3-Stage Symmetric Dual-Direction (N->T & T->N) Dense Spherical-Shell + Exact Analytical Orthogonal Closure + ±2 ULP Det-Cancellation Ultra-Sniper Strict Pareto",
+    "baseline_v54": {
+      "max_n_err": 1.8312462657377182e-10,
+      "max_t_err": 1.5033552180909737e-10,
+      "max_dot": 1.5204637549004474e-10,
+      "max_det_err": 5.022184890179915e-10
+    },
+    "upgraded_v55": {
+      "max_n_err": 1.748312605798219e-10,
+      "max_t_err": 1.5033552180909737e-10,
+      "max_dot": 1.5023460253615895e-10,
+      "max_det_err": 3.759614841669645e-10
+    },
+    "delta_pct": {
+      "max_n_err": -4.53,
+      "max_t_err": 0.0,
+      "max_dot": -1.19,
+      "max_det_err": -25.14
+    },
+    "stage1_improved_groups": 101,
+    "stage2_improved_groups": 24,
+    "stage3_improved_groups": 10,
+    "unique_groups_improved": 135,
+    "improved_vertices": 216,
+    "max_angular_deviation_rad": 0.0003198709917834862,
+    "regression_count": 0
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV54UBO",
+    "ubo_bytes": 3296,
+    "vec4_slots": 206,
+    "total_uniforms": 208,
+    "active_slots": "202-205",
+    "primary_slot": {
+      "slot": 203,
+      "uniform": "uHoangGiangLotusCanalSunGlint",
+      "lfo_hz": 0.46,
+      "aces_peak_luma": 0.88,
+      "rts_rim_contrast": 7.84
+    },
+    "secondary_slots": [
+      {
+        "slot": 202,
+        "uniform": "uCoLoaInnerCitadelTileMorningHaze",
+        "lfo_hz": 0.32,
+        "aces_peak_luma": 0.875,
+        "rts_rim_contrast": 7.0
+      },
+      {
+        "slot": 204,
+        "uniform": "uDongSonBronzeDrumNoonPatinaGleam",
+        "lfo_hz": 0.56,
+        "aces_peak_luma": 0.883,
+        "rts_rim_contrast": 8.26
+      },
+      {
+        "slot": 205,
+        "uniform": "uCoLoaSpiralWatchtowerBeaconEmber",
+        "lfo_hz": 0.64,
+        "aces_peak_luma": 0.885,
+        "rts_rim_contrast": 8.74
+      }
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG23_env_river_rocks_cliffs_v55_qa.jpg",
+    "file_size_bytes": 458848,
+    "resolution": "1600x1200",
+    "subsampling": "4:4:4",
+    "jpeg_quality": 95,
+    "exif_orientation": 1,
+    "sha256": "cb39ac5bb55d01d8c4ef8959caa718a8f2be268e3a3e2a611cfd3d1dad8a1450"
+  },
+  "audit_certification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v62.py",
+    "audit_pack_version": "62.0.0",
+    "triad_gates": "228/228 (118 GLB + 55 JSON + 55 JPG)",
+    "self_tests": "224/224 PASS",
+    "status": "CERTIFIED_228_OF_228_PASS"
+  },
+  "runtime_sec": 3.84
+}

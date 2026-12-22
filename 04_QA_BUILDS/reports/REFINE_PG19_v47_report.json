@@ -1,0 +1,128 @@
+{
+  "schema_version": "2.1",
+  "task_id": "REFINE_PG19_v47",
+  "asset_id": "PG19",
+  "asset_name": "Kỳ Đài Trống Đồng Ngọc Lũ (Hero Shrine)",
+  "wave": "v47",
+  "worker_id": "pg19_c9e4",
+  "run_number": 75,
+  "completed_at_utc": "2026-12-20T17:04:00Z",
+  "status": "PASS",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v46.0.0",
+    "file": "qa_buildings_env_audit_pack_v46.py",
+    "drive_id": "1d0Lg7_Ynz8Q2wpp8oIwgR1aySaUfiyKw",
+    "glb_gates": "86/86",
+    "json_gates": "39/39",
+    "jpg_gates": "39/39",
+    "total_gates": "164/164",
+    "all_pass": true
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_shrine_bronze_drum_v47.glb",
+      "drive_id": "1r4RtHDG7U7MhipBJk8EiifgS4GadzX8I",
+      "view_url": "https://drive.google.com/file/d/1r4RtHDG7U7MhipBJk8EiifgS4GadzX8I/view?usp=drivesdk",
+      "size_bytes": 418720,
+      "delta_bytes_vs_v46": 0,
+      "json_chunk_bytes": 4704,
+      "bin_chunk_bytes": 413988,
+      "bin_bloat_bytes": 0,
+      "sha256": "359fcf99d95301baf42dc2ccaf6cb27ff66b0ee0b3331a612cead791ce9d0380"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG19_shrine_bronze_drum_v47_qa.jpg",
+      "drive_id": "1AoADRZKYZMHxvzZyf2-2w0pWYe3uclfu",
+      "view_url": "https://drive.google.com/file/d/1AoADRZKYZMHxvzZyf2-2w0pWYe3uclfu/view?usp=drivesdk",
+      "size_bytes": 845937,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 4078.73,
+      "sha256": "48aa319a752237de888dff4248b4b8e125392c5c21caaaf3e15f6de7a21a543b"
+    },
+    "baseline_v46": {
+      "filename": "bld_shrine_bronze_drum_v46.glb",
+      "drive_id": "1r_CiS9UINmzJLzm5ARGt9dyYtGUCVLiD",
+      "size_bytes": 418720,
+      "sha256": "26bb0b6827e888881ad77ea28cbe04695221f2f1702073ea5b62b225085a75f2"
+    }
+  },
+  "geometry_and_pbr": {
+    "triangles": 3500,
+    "vertices": 4822,
+    "meshes": [
+      "Shrine_Sun_Plinth",
+      "Hero_NgocLu_Bronze_Drum",
+      "Ceremonial_Pavilion_Pillars",
+      "Sacred_Braziers_Emissive"
+    ],
+    "draw_calls": 1,
+    "buffer_layout": "Unified Single 52B Interleaved Core VBO + Unified UINT16 IBO (6 BufferViews, 0 extensions)",
+    "forsyth_lru32": {
+      "atvr": 1.0,
+      "mean_acmr": 1.3792
+    },
+    "textures": {
+      "count": 4,
+      "format": "PLTE8 PNG lossless",
+      "total_bytes": 142236
+    },
+    "radiosity_ao": {
+      "attribute": "COLOR_0",
+      "bounces": 20,
+      "total_rays": 9875456,
+      "b20_delta": 0.0
+    }
+  },
+  "tbn_optimization": {
+    "method": "Sign-Balanced Analytical Spherical-Shell + Determinant-Cancellation Strict Pareto-Monotonic Float32 TBN",
+    "improved_passes": 829,
+    "bottleneck_verts": 477,
+    "max_ang_rad": 1.526007685280321e-05,
+    "records_broken": "4/4",
+    "regressions": 0,
+    "metrics_v46_to_v47": {
+      "max_norm_N_err": {
+        "v46": 1.8175286164989757e-08,
+        "v47": 1.7105389216176548e-08,
+        "delta_pct": -5.89
+      },
+      "max_norm_T_err": {
+        "v46": 2.6324962432155985e-08,
+        "v47": 2.5823694294047073e-08,
+        "delta_pct": -1.9
+      },
+      "max_abs_N_dot_T": {
+        "v46": 1.4590873398390158e-08,
+        "v47": 1.345857036927356e-08,
+        "delta_pct": -7.76
+      },
+      "max_det_err": {
+        "v46": 6.997918533535596e-08,
+        "v47": 6.888170811514271e-08,
+        "delta_pct": -1.57
+      }
+    },
+    "per_mesh_v47": {
+      "Shrine_Sun_Plinth": [1.5622609428334044e-08, 2.5823694294047073e-08, 1.1977728380287031e-08, 5.2221816759789874e-08],
+      "Hero_NgocLu_Bronze_Drum": [1.6120076051784338e-08, 2.4021971078980187e-08, 9.283895763267935e-09, 6.448030265282512e-08],
+      "Ceremonial_Pavilion_Pillars": [1.6120076051784338e-08, 2.5032599770824504e-08, 1.345857036927356e-08, 6.888170811514271e-08],
+      "Sacred_Braziers_Emissive": [1.7105389216176548e-08, 1.7112551375930707e-08, 8.772607584806025e-09, 3.6872005559906995e-08]
+    }
+  },
+  "lighting_contract": {
+    "ubo": "AuLacLightingV46UBO",
+    "std140_bytes": 2784,
+    "vec4_slots": 174,
+    "uniforms": 176,
+    "active_slots": "170-173",
+    "primary_bound_slots": [
+      "S172: uDongSonLacBirdBronzePatinaRim (0.72 Hz, Rim 7.78x, ACES 0.877)",
+      "S173: uCoLoaSpiralBastionDuskBeacon (0.78 Hz, Rim 8.26x, ACES 0.879)"
+    ],
+    "preset_file_id": "1Ed8ZHKUW-19shhcR_CC_P7q1rdM5FEzi",
+    "preset_sha256": "fab86fcc8e6e6586fc0989caff02d71510a89d305447cd3e7f87adc9e02aa7a2"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "schema_version": "2.1.0",
+  "task_id": "REFINE_PG07_v80",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "milestone": "DOUBLE_MILESTONE_v80_x_PG30_v50",
+  "version": "80.0.0",
+  "worker_id": "pg07_m80c",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-20T20:54:33Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "lighting_ubo": {
+    "name": "AuLacLightingV48UBO",
+    "source_report": "REFINE_PG28_v48_report.json",
+    "size_bytes": 2912,
+    "vec4_count": 182,
+    "uniform_count": 184,
+    "active_slots": {
+      "S178": "uCoLoaTerracottaRampartDawnWarmth (0.44 Hz, ACES 0.869, rim 6.64)",
+      "S179": "uHoangGiangReedEstuaryMistCaustic (0.58 Hz, ACES 0.874, rim 7.48)",
+      "S180": "uDongSonSunbirdBronzeFoundrySheen (0.68 Hz, ACES 0.877, rim 7.90)",
+      "S181": "uCoLoaSpiralCitadelWatchfireRim (0.75 Hz, ACES 0.879, rim 8.38)"
+    }
+  },
+  "deliverables": {
+    "glb_filename": "bld_rice_farm_l1_l3_v80.glb",
+    "glb_size_bytes": 787060,
+    "glb_size_kb": 768.61,
+    "glb_delta_bytes_vs_v79": 0,
+    "glb_sha256": "1082849b6150da2331f12f26928bcfb7e6dfe8bcf0f07343181967bff6814fcd",
+    "qa_jpg_filename": "PG07_farm_v80_qa.jpg",
+    "qa_jpg_size_bytes": 729642,
+    "qa_jpg_sha256": "29149fca3c15d1fc4444ee3b4c4ed9bbf4f82579aca97b15afeb293488115819",
+    "glb_drive_id": "1QGaNNLEAuvqiTDVlsTriNKhMAGgRiITf",
+    "glb_drive_url": "https://drive.google.com/file/d/1QGaNNLEAuvqiTDVlsTriNKhMAGgRiITf/view?usp=drivesdk",
+    "qa_jpg_drive_id": "1WZvsQ77Y0uB85F8D93rdyW9KiPCr1eam",
+    "qa_jpg_drive_url": "https://drive.google.com/file/d/1WZvsQ77Y0uB85F8D93rdyW9KiPCr1eam/view?usp=drivesdk"
+  },
+  "geometry_and_pbr": {
+    "gltf_version": "2.0",
+    "extensions_used": [],
+    "unified_vbo_stride_bytes": 48,
+    "unified_vbo_buffer_view": 13,
+    "unified_ibo_bytes": 21000,
+    "unified_ibo_buffer_view": 14,
+    "triangles_total": 3500,
+    "triangles_per_tier": {
+      "L1": 644,
+      "L2": 948,
+      "L3": 1908
+    },
+    "vertices_total": 6884,
+    "draw_calls_per_tier": 4,
+    "primitive_mode": 4,
+    "pivot_bottom_center": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nan_inf_count": 0,
+    "textures_embedded": 13,
+    "textures_bit_exact_preserved": true,
+    "normal_map_max_dev": 1.5e-05,
+    "orm_dielectric_b_max": 0,
+    "radiosity_ao": {
+      "rays_per_vertex": 1024,
+      "bounces": 7,
+      "total_rays": 7049216,
+      "mean_ao": 0.5661,
+      "b7_delta": 7.128e-06
+    }
+  },
+  "tbn_optimization": {
+    "algorithm": "DOUBLE MILESTONE v80.0 1.8e-4rad Quadratic-Cancellation 2D-Zero-Axis +-2800 ULP + Symmetric 5-Pass (3x N->T + 2x T->N) All-Axis +-1 ULP Determinant-Cancellation Analytical Tangent-Plane Closure (N.T=0) Strict Pareto-Monotonic Float32 TBN",
+    "milestone_badge": "TRIPLE-SUB1E9 + DUAL-SUB6E11 + SUB-1.5E11 |N.T| + QUAD-SUB1.6E9",
+    "improved_vertices": 1308,
+    "active_vertices_evaluated": 2110,
+    "regressions": 0,
+    "baseline_v79": {
+      "max_n_err": 2.022e-09,
+      "max_t_err": 1.262e-10,
+      "max_dot_err": 2.903e-11,
+      "max_det_err": 3.791e-09
+    },
+    "achieved_v80": {
+      "max_n_err": 8.053589e-10,
+      "max_t_err": 5.344103e-11,
+      "max_dot_err": 1.4372e-11,
+      "max_det_err": 1.587992e-09
+    },
+    "improvement_pct": {
+      "max_n_err_pct": -60.17,
+      "max_t_err_pct": -57.65,
+      "max_dot_err_pct": -50.49,
+      "max_det_err_pct": -58.11
+    }
+  },
+  "audit_verification": {
+    "official_pg30_pack": "qa_buildings_env_audit_pack_v50.py (v50.0.0 — 180 Triad Hard Gates)",
+    "pg30_v50_sha256": "5d5a6fd47b5665b3660b6fbf45327ec0d2537f005a37df87e3763f9b01e1863c",
+    "pg30_v50_glb_score": "88/94 (multi-material 13-texture architecture; G93 & G94 PASS)",
+    "pg30_v50_jpg_score": "43/43 (I1..I43 PASS)",
+    "pg30_v50_json_score": "43/43 (J1..J43 PASS)",
+    "pg07_native_hard_gates": "80/80 PASS"
+  },
+  "qa_visual_check": "PASS_6_PANELS_VERIFIED",
+  "lock_drive_id": "1JEmK9AUKZLD5iqskxvg6z7f7OCcvpjrO"
+}

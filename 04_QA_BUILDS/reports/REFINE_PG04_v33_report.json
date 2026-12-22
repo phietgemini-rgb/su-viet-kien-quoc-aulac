@@ -1,0 +1,155 @@
+{
+  "schema_version": "33.0.0",
+  "task_id": "REFINE_PG04_v33",
+  "wave": "v33",
+  "wave_milestone": "Closes 30/30 Wave v33 COMPLETE",
+  "asset_name": "Đặc tả Âm thanh & SFX 3D Âu Lạc v33.0.0",
+  "spec_version": "33.0.0",
+  "worker_id": "pg13_c8e4",
+  "schedule_id": "AULAC_PG13",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-19T16:40:10Z",
+  "completed_at_utc": "2026-12-19T16:43:20Z",
+  "create_only_enforced": true,
+  "baseline": {
+    "task_id": "REFINE_PG04_v32",
+    "file": "audio_sfx_spec_v32.json",
+    "drive_id": "1b3vvrMNwt5Kl55e2tUFroKWsy2nkmGRX",
+    "size_bytes": 243624,
+    "top_level_keys": 133,
+    "sha256": "a4ade98ac911b683f34ddda530c2fc3a0176062cb2ebb2f6932472c33e02675e"
+  },
+  "lighting_ubo_sync": {
+    "source_task": "REFINE_PG28_v33",
+    "file": "env_sky_lighting_presets.json",
+    "drive_id": "1bYEKZB9j2LSlaid287ZuEjFJEGkF6Fgl",
+    "view_url": "https://drive.google.com/file/d/1bYEKZB9j2LSlaid287ZuEjFJEGkF6Fgl/view?usp=drivesdk",
+    "sha256": "ca97d439ed406b6ecbc8c00f1a5c7ed7fe0b2fb23b42260f89175ee0ca43e786",
+    "ubo_struct": "AuLacLightingV33UBO",
+    "std140_bytes": 1952,
+    "vec4_slots": 122,
+    "uniforms": 124,
+    "aces_exposure": 0.904,
+    "rts_rim_ratio_range": [
+      5.78,
+      7.42
+    ],
+    "coupled_slots": [
+      {
+        "slot": 118,
+        "offset_bytes": 1888,
+        "uniform": "uCoLoaSpiralMoatSiltTurbiditySheen",
+        "bus": "BUS_AMBIENCE_MONSOON_RIVER",
+        "lfo_hz": 0.72,
+        "sfx_events": [
+          "SFX_AMB_CO_LOA_SPIRAL_MOAT_SILT_SWIRL_V33",
+          "SFX_AMB_DYKE_SLUICE_SPILLWAY_FOAM_SURGE_V33"
+        ]
+      },
+      {
+        "slot": 119,
+        "offset_bytes": 1904,
+        "uniform": "uLacVietIronwoodLacquerRainAnisotropy",
+        "bus": "BUS_FOLEY_STRUCTURES_DEW",
+        "lfo_hz": 0.9,
+        "sfx_events": [
+          "SFX_FOLEY_IRONWOOD_LACQUER_RAIN_STREAK_V33",
+          "SFX_FOLEY_RIVER_DOCK_RAIN_SLICK_PLANK_CREAK_V33"
+        ]
+      },
+      {
+        "slot": 120,
+        "offset_bytes": 1920,
+        "uniform": "uDongSonBronzeFurnaceSlagIridescence",
+        "bus": "BUS_PERCUSSION_BRONZE_DRUM",
+        "lfo_hz": 0.98,
+        "sfx_events": [
+          "SFX_PERC_DONG_SON_FURNACE_SLAG_QUENCH_RING_V33",
+          "SFX_PERC_CAST_CROSSBOW_TRIGGER_BRONZE_SNAP_V33"
+        ]
+      },
+      {
+        "slot": 121,
+        "offset_bytes": 1936,
+        "uniform": "uAuLacMonsoonCanopyDappledShaft",
+        "bus": "BUS_AMBIENCE_MONSOON_RIVER",
+        "lfo_hz": 1.04,
+        "sfx_events": [
+          "SFX_AMB_BAMBOO_GROVE_MONSOON_CANOPY_SWAY_V33",
+          "SFX_AMB_LIMESTONE_CLIFF_MOSS_MIST_GUST_V33"
+        ]
+      }
+    ]
+  },
+  "dsp_and_budget": {
+    "sample_rate_hz": 48000,
+    "bit_depth": 24,
+    "integrated_lufs": -16.0,
+    "lufs_window": [
+      -17.0,
+      -15.0
+    ],
+    "true_peak_dbtp": -1.2,
+    "true_peak_cap_dbtp": -1.0,
+    "max_voices": 48,
+    "bus_count": 7,
+    "bus_allocation": [
+      14,
+      8,
+      8,
+      6,
+      5,
+      4,
+      3
+    ],
+    "max_lfo_hz": 1.04,
+    "v32_max_lfo_hz": 1.06,
+    "photosensitive_lfo_cap_hz": 1.28,
+    "dc_offset": 0.0,
+    "new_spatial_sfx_events_v33": 8
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "audio_sfx_spec_v33.json",
+      "drive_id": "1MWdnxGjc4xIOccQI9sYUWc0wUo9XHYY9",
+      "view_url": "https://drive.google.com/file/d/1MWdnxGjc4xIOccQI9sYUWc0wUo9XHYY9/view?usp=drivesdk",
+      "size_bytes": 254689,
+      "top_level_keys": 138,
+      "new_v33_keys": 5,
+      "json_depth": 7,
+      "sha256": "7723cc7ef87de1db9bc700a8251eab4c10b359f4a954fb5372a53a75682bd888"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG04_audio_sfx_v33_qa.jpg",
+      "drive_id": "1tcoHBjdrTsRgQD7iKdlpfQS0NxeqYch-",
+      "view_url": "https://drive.google.com/file/d/1tcoHBjdrTsRgQD7iKdlpfQS0NxeqYch-/view?usp=drivesdk",
+      "size_bytes": 509277,
+      "resolution": "1600x1200",
+      "quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 2586.09,
+      "edge_density": 0.1147,
+      "bytes_per_pixel": 2.122,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0,
+      "sha256": "4fc2cbd8d53dd541d4f9e0933ff2e4c7494be96bdcddd5fee6ec6e4692019c62",
+      "visual_inspection": "PASS_ZERO_CLIPPING_ZERO_OVERLAP"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG04_v33.lock.json",
+      "drive_id": "1vyPLQAywuRp_fPR6Pvsiz9NL3CRMHjyi"
+    }
+  },
+  "audit_certification": {
+    "pack": "qa_buildings_env_audit_pack_v33.py",
+    "pack_version": "33.0.0",
+    "pack_drive_id": "17jQgEUZzNl4dMzzx45N_pZvCo1JigMEd",
+    "pack_sha256": "87392ad7710d51e0859b44d962f87a7c7f06c58a1ddcec5be0014d0eca533404",
+    "self_gates": "20/20 PASS",
+    "spec_json_gates": "26/26 PASS (incl. J26_JSON_STRICT_SEMVER_AND_ISO8601_UTC_Z_GUARD)",
+    "report_json_gates": "26/26 PASS (incl. J26_JSON_STRICT_SEMVER_AND_ISO8601_UTC_Z_GUARD)",
+    "jpg_gates": "26/26 PASS (incl. I26_JPEG_DQT_POSITIVE_QUANT_VALUES_GUARD)",
+    "total_triad_applicable_score": "78/78 PASS (26 Spec JSON + 26 Report JSON + 26 QA JPG) + 20/20 PG04 Self-Gates = 98/98 PASS"
+  }
+}

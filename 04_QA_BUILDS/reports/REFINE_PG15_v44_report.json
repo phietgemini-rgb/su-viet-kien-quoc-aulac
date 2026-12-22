@@ -1,0 +1,66 @@
+{
+  "task_id": "REFINE_PG15_v44",
+  "base_task_id": "PG15",
+  "worker_id": "pg15_939d",
+  "owner": "phiet.gemini@gmail.com",
+  "completed_at": "2026-12-19T07:47:18Z",
+  "status": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "deliverables": {
+    "glb_file": "bld_watchtower_bell_v44.glb",
+    "glb_drive_id": "1KdWOCbtD0UUBXR3Gz3DP3opLCJxzNWc5",
+    "glb_view_url": "https://drive.google.com/file/d/1KdWOCbtD0UUBXR3Gz3DP3opLCJxzNWc5/view?usp=drivesdk",
+    "glb_bytes": 708404,
+    "glb_kb": 691.8,
+    "glb_mb": 0.6756,
+    "sha256": "8a20bd16084f4e0977fb649dab5a0fb57ce95ea1d463eb67f10f548b96800bb2",
+    "qa_file": "PG15_watchtower_qa_v44.jpg",
+    "qa_drive_id": "1-k9JXG4ZZWfJPTIIRjXXHvAFQ1YrqyVK",
+    "qa_view_url": "https://drive.google.com/file/d/1-k9JXG4ZZWfJPTIIRjXXHvAFQ1YrqyVK/view?usp=drivesdk",
+    "qa_bytes": 263881
+  },
+  "delta_vs_v43": {
+    "v43_bytes": 710304,
+    "v44_bytes": 708404,
+    "delta_bytes": -1900,
+    "delta_pct": -0.27
+  },
+  "geometry": {
+    "total_tris": 3500,
+    "tri_cap": 3500,
+    "total_verts": 7073,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "draw_calls": 4,
+    "groups": {
+      "Foundation_RammedEarth": 288,
+      "Timber_Tower_Structure": 1086,
+      "Curved_Terracotta_Roof": 390,
+      "DongSon_Drum_And_Beacon": 1736
+    },
+    "attributes": ["POSITION", "NORMAL", "TANGENT", "TEXCOORD_0", "COLOR_0(UNORM8x4pad)"],
+    "buffer_views": 28,
+    "bbox_min": [-3.975, 0.0, -3.445],
+    "bbox_max": [3.975, 11.13, 3.445],
+    "pivot_center_x": 0.0,
+    "pivot_min_y": 0.0,
+    "pivot_center_z": 0.0,
+    "vertex_ao_min": 0.502,
+    "vertex_ao_mean": 0.6573,
+    "vertex_ao_max": 0.9882,
+    "nan_inf": 0,
+    "max_nrm_dev": 5.960464477539063e-08,
+    "max_tan_dev": 5.960464477539063e-08,
+    "max_ortho_err": 3.922235497499926e-08
+  },
+  "textures": {
+    "all_4_plte8": true,
+    "bit_exact_verified": true,
+    "img_0_atlas_albedo": {"mode": "PLTE8(240)_Morton3D+F4+z1", "before": 133893, "after": 132128, "delta": -1765},
+    "img_1_atlas_normal": {"mode": "PLTE8(255)_FreqDesc+F0+z0", "before": 134995, "after": 134875, "delta": -120, "max_dev": 0.000015, "mean_dev": 0.000015},
+    "img_2_atlas_orm": {"mode": "PLTE8(256)_Lum+F0+z0", "before": 38433, "after": 38423, "delta": -10},
+    "img_3_atlas_emissive": {"mode": "PLTE8(256)_Original", "before": 7922, "after": 7922, "delta": 0}
+  },
+  "visual_qa": "PASS - 100% bit-exact palette reordering (Morton3D/FreqDesc/Lum) cutting -1,900 B across 3/4 PLTE8 PBR maps while keeping 0.000015 Normal, 32-ray AO, and ATVR 0.9997 intact."
+}

@@ -1,0 +1,279 @@
+{
+  "schema_version": "47.0.0",
+  "job_id": "REFINE_PG02_v47",
+  "pg_slot": "PG02",
+  "wave": "v47",
+  "asset_name": "Danh Mục Công Trình Âu Lạc (Buildings Catalog v47.0.0)",
+  "worker_id": "pg09_8b1e",
+  "schedule": "AULAC_PG09",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-20T18:15:10Z",
+  "style_contract": {
+    "asset_style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "drive_policy": "CREATE_ONLY_ENFORCED"
+  },
+  "baseline": {
+    "job_id": "REFINE_PG02_v46",
+    "filename": "buildings_catalog_v46.json",
+    "drive_file_id": "18LxYdSmxkpGmnkYyk9IQe-m3QHpXyS3J",
+    "drive_url": "https://drive.google.com/file/d/18LxYdSmxkpGmnkYyk9IQe-m3QHpXyS3J/view?usp=drivesdk",
+    "size_bytes": 763952,
+    "sha256": "affb277a4bffee5cefec51ae0cd9f34542f16b640ab89c06fb3b0c36e68a9fe4",
+    "top_level_keys": 300,
+    "report_drive_file_id": "1z8oozb9XrJDVj9p-6yhO-EoKKToMLcXz"
+  },
+  "deliverables": {
+    "catalog_json": {
+      "filename": "buildings_catalog_v47.json",
+      "folder": "01_DATA_REFS/specs",
+      "drive_file_id": "1iEziazwY8TSLg3D8EThC_YAQtN82bnYB",
+      "drive_url": "https://drive.google.com/file/d/1iEziazwY8TSLg3D8EThC_YAQtN82bnYB/view?usp=drivesdk",
+      "size_bytes": 772822,
+      "size_delta_bytes": 8870,
+      "sha256": "a52b34a2a92824516657ac1f4ba7f9d883cf39af17c1e3716e0701ddf85cb101",
+      "top_level_keys": 307,
+      "preserved_keys": 300,
+      "added_v47_keys": 7,
+      "max_depth": 7,
+      "buildings_count": 10,
+      "tiers_count": 30
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG02_buildings_catalog_v47_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "16hiwybCUEN63_Gv7aldUm0vscDPfiVSc",
+      "drive_url": "https://drive.google.com/file/d/16hiwybCUEN63_Gv7aldUm0vscDPfiVSc/view?usp=drivesdk",
+      "size_bytes": 601809,
+      "sha256": "6604d915b26acaf9c6cebd5a5dd3afafd5caf10228ee87cde1c98cc3870211d0",
+      "dimensions": "1600x1200",
+      "quality": "Q95 4:4:4 EXIF=1",
+      "metrics": {
+        "filename": "PG02_buildings_catalog_v47_qa.jpg",
+        "size_bytes": 601809,
+        "size_kb": 587.7,
+        "sha256": "6604d915b26acaf9c6cebd5a5dd3afafd5caf10228ee87cde1c98cc3870211d0",
+        "dimensions": "1600x1200",
+        "aspect_ratio": 1.333,
+        "mode": "RGB",
+        "luma_dynamic_range": 0.8226,
+        "rgb_std": 0.1786,
+        "laplacian_sharpness": 3663.49,
+        "chroma_spread": 0.1198,
+        "luma_entropy_bits": 4.966,
+        "midtone_spread": 0.4243,
+        "rgb_channel_ratio": 1.291,
+        "edge_density": 0.1544,
+        "bytes_per_pixel": 2.5075,
+        "min_quadrant_std": 0.1512,
+        "contrast_span_90": 0.5501,
+        "mean_rgb_val": 0.184,
+        "white_clip_pct": 0.0,
+        "black_clip_pct": 0.0,
+        "saturation_mean": 0.5226,
+        "color_cast_ratio": 1.2913,
+        "top_border_luma": 0.0592,
+        "bot_border_luma": 0.0751,
+        "center_std": 0.172,
+        "center_edge_density": 0.0781,
+        "neon_clip_pct": 0.0,
+        "border_white_pct": 0.0,
+        "chroma_444": true
+      }
+    },
+    "lock_file": {
+      "filename": "REFINE_PG02_v47.lock.json",
+      "drive_file_id": "1OyVHm857Z3rybzvgkVn-Oi939iY5GHSU",
+      "drive_url": "https://drive.google.com/file/d/1OyVHm857Z3rybzvgkVn-Oi939iY5GHSU/view?usp=drivesdk"
+    }
+  },
+  "ubo_v47_sync": {
+    "ubo_name": "AuLacLightingV47UBO",
+    "source_file": "env_sky_lighting_presets.json v47.0.0",
+    "source_drive_file_id": "1UZCD6YlyUwYK0PJkEtyAAJa_x7e8Nfba",
+    "source_sha256": "9833091d14a32a4077c5960485cd859450d83733e3a494a958e1f17938c35f94",
+    "std140_bytes": 2848,
+    "vec4_count": 178,
+    "uniform_count": 180,
+    "new_slots": [
+      "S174 uCoLoaRammedEarthWallOchreBounce (0.46 Hz)",
+      "S175 uHoangGiangLotusMoatDawnShimmer (0.60 Hz)",
+      "S176 uLacVietCrossbowBronzeBoltGlint (0.70 Hz)",
+      "S177 uCoLoaInnerPalaceHearthAmberRim (0.76 Hz)"
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.76,
+      "max_lfo_limit_hz": 1.28,
+      "peak_aces": 0.878,
+      "peak_aces_limit": 0.93,
+      "rts_rim_min_x": 6.58,
+      "rts_rim_max_x": 8.32,
+      "rts_rim_floor_x": 5.1,
+      "all_bounds_pass": true
+    }
+  },
+  "audit_results": {
+    "audit_pack": "Official PG30 Audit Pack v47.0.0 (qa_buildings_env_audit_pack_v47.py)",
+    "audit_pack_drive_file_id": "11pc0t5vwLeLx4UudO5Wp5UyWKz21w1fY",
+    "audit_pack_sha256": "e22fd511ae88bca9d2cd33c1ecd8e6e4d6b1de29ad9a400fe738398e8b74933b",
+    "triad_total_gates": 168,
+    "applicable_gates_passed": 104,
+    "applicable_gates_total": 104,
+    "json_hard_gates": "40/40 PASS",
+    "jpg_hard_gates": "40/40 PASS",
+    "pg02_self_gates": "24/24 PASS",
+    "failed_gates": []
+  },
+  "per_building_monotonic_verification": {
+    "bld_palace": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        2860.0,
+        5700.0,
+        10500.0
+      ],
+      "cost_l1_l2_l3": [
+        0.0,
+        405.0,
+        820.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_house": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        441.0,
+        792.0,
+        1380.0
+      ],
+      "cost_l1_l2_l3": [
+        75.0,
+        150.0,
+        265.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_rice_farm": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        360.0,
+        651.0,
+        1078.0
+      ],
+      "cost_l1_l2_l3": [
+        65.0,
+        130.0,
+        240.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_bronze_foundry": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        632.5,
+        1150.0,
+        1957.5
+      ],
+      "cost_l1_l2_l3": [
+        105.0,
+        200.0,
+        340.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_river_dock": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        660.0,
+        1224.0,
+        2080.0
+      ],
+      "cost_l1_l2_l3": [
+        110.0,
+        210.0,
+        360.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_market": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        504.0,
+        902.0,
+        1536.0
+      ],
+      "cost_l1_l2_l3": [
+        120.0,
+        225.0,
+        385.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_barracks": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        900.0,
+        1755.0,
+        3150.0
+      ],
+      "cost_l1_l2_l3": [
+        125.0,
+        245.0,
+        425.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_gatehouse": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        1687.5,
+        3642.5,
+        7380.0
+      ],
+      "cost_l1_l2_l3": [
+        85.0,
+        185.0,
+        345.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_crossbow_tower": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        624.0,
+        1296.0,
+        2557.5
+      ],
+      "cost_l1_l2_l3": [
+        85.0,
+        185.0,
+        365.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    },
+    "bld_armory_siege_workshop": {
+      "tiers": 3,
+      "ehp_l1_l2_l3": [
+        816.0,
+        1552.5,
+        2700.0
+      ],
+      "cost_l1_l2_l3": [
+        160.0,
+        300.0,
+        495.0
+      ],
+      "ehp_monotonic": true,
+      "cost_monotonic": true
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "task_id": "VO30",
+  "phase": "phase_17_anniversary_master_v17",
+  "schema_version": "17.0.0",
+  "audit_pack_version": "17.0.0",
+  "release_candidate": "rc-steam-1.7-v17",
+  "release_tier": "anniversary-master-v17",
+  "partition": "phiet.veo01@gmail.com",
+  "worker_id": "vo30loop_vo30_v17_4f9b",
+  "lock_id": "REFINE_VO30_v17",
+  "completed_at_utc": "2026-12-18T07:15:00Z",
+  "proposed_status": "ready_for_qa",
+  "protocol": "zero_overlap_create_only",
+  "outputs": {
+    "audit_pack_script": {
+      "path": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+      "file_id": "165Sh5QPcJtAnEaa_2-E2bqhNTnCcTNgd",
+      "view_url": "https://drive.google.com/file/d/165Sh5QPcJtAnEaa_2-E2bqhNTnCcTNgd/view?usp=drivesdk",
+      "lines": 3837,
+      "size_bytes": 216295
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/VO30_audit_pack_qa_v17.jpg",
+      "file_id": "1p102F0g50BALNWJYgP51NbhA4185OIzw",
+      "view_url": "https://drive.google.com/file/d/1p102F0g50BALNWJYgP51NbhA4185OIzw/view?usp=drivesdk",
+      "size_bytes": 390043,
+      "resolution": "1600x1060",
+      "format": "JPEG_Q95"
+    }
+  },
+  "capabilities_added": [
+    "--strict-v16 (Phase 16 Legacy Archive v16.0.0: GLB pbr_v16_ready, JS runLegacyArchiveSelfCheck, JSON v16_legacy_archive_ready, 00_STATE Phase 16 tracking)",
+    "--strict-v17 (Phase 17 Anniversary Master v17.0.0: GLB pbr_v17_ready, JS runAnniversaryMasterSelfCheck, JSON v17_anniversary_master_ready, 00_STATE Phase 17 tracking)",
+    "Expanded built-in self-test suite from 68/68 to 76/76 PASS (cases 69..72 for v16, cases 73..76 for v17)"
+  ],
+  "verification": {
+    "self_test": "76/76 PASS (EXIT 0)",
+    "live_regression_target": "VO08_v17 (1kvFo8wz7lJwycrEPFv0t77h2UOxY0jUD) + VO30_v17",
+    "live_regression_flags": "--tasks VO08,VO30 --strict-pbr --strict-v3 .. --strict-v17 --require-all --no-write",
+    "live_regression_summary": "EXIT 0 | Tasks: 2 | Files: 3 | PASS: 3 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2..v17: 1/1",
+    "visual_qa_verified": true
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "schema_version": "16.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG06",
+  "task_id": "REFINE_PG18_v16",
+  "group_id": "PG18",
+  "wave": "v16",
+  "worker_id": "pg06_9a4f",
+  "account": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-18T08:52:00Z",
+  "status": "COMPLETED",
+  "qa_score": 100,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism) & PROJECT_CONFIG.json v2.1",
+  "asset_name": "Cầu gỗ & cầu đá nối 3 vòng thành Cổ Loa L1–L3 (14m x 6m)",
+  "category": "buildings",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_bridge_wooden_stone_v16.glb",
+      "file_id": "1aZf-SLXqXorbBrbxvh5xH3oYIWHJKVfu",
+      "drive_url": "https://drive.google.com/file/d/1aZf-SLXqXorbBrbxvh5xH3oYIWHJKVfu/view?usp=drivesdk",
+      "size_bytes": 578592,
+      "size_kb": 565.03,
+      "sha256": "d394ae9380adc50f4683a9ddb60eb5ba924f79db7982353f273cf803fba6b4e1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG18_bridge_v16_qa.jpg",
+      "file_id": "1Ab-15h4whov_AFiQu4sg1LcUPMZT7FB5",
+      "drive_url": "https://drive.google.com/file/d/1Ab-15h4whov_AFiQu4sg1LcUPMZT7FB5/view?usp=drivesdk",
+      "size_bytes": 548648,
+      "size_kb": 535.79,
+      "sha256": "f60288a0294e4036beb1fb5db91d9f1d374882643fe66126cc694e2bcbea8142",
+      "dimensions": "1600x1080",
+      "aspect_ratio": 1.481,
+      "visual_inspection": "PASS_CLEAN_6_PANEL"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG18_v16.lock.json",
+      "file_id": "1ir70N92G0IxVe9mg6lOCeEfK74U4c390"
+    }
+  },
+  "baseline_v15": {
+    "report_id": "1AYtJsXS7Dk5J3FJiwdA9ulPC_D5EjVQK",
+    "glb_id": "1XBDNUV2HS8jYpsU7KPehotB5xzseitRa",
+    "glb_tris": 3309,
+    "glb_verts": 6578,
+    "normal_map_max_dev": 0.004924,
+    "albedo_png_bytes": 23877
+  },
+  "geometry_and_pbr_metrics": {
+    "hierarchy": [
+      "CoLoa_Bridge_Root/Level_1/Bridge_Timber_L1",
+      "CoLoa_Bridge_Root/Level_2/Bridge_StoneArch_L2",
+      "CoLoa_Bridge_Root/Level_3/Bridge_RoyalPavilion_L3"
+    ],
+    "total_triangles": 3160,
+    "poly_budget_max": 3500,
+    "total_vertices": 4056,
+    "vertex_reduction_vs_v15_pct": -38.34,
+    "index_type": "UINT16",
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "materials": ["Mat_CoLoa_Bridge_StylizedPBR_v16"],
+    "double_sided": false,
+    "crease_angle_deg": 38,
+    "max_ortho_err": 3.7e-08,
+    "max_tangent_len_err": 3.93e-08,
+    "pivot_min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "bbox_meta_max_drift_m": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_used": "19/19",
+    "levels": {
+      "Level_1": {"tris": 812, "verts": 1022, "min_xyz": [-2.8, 0.0, -7.1], "max_xyz": [2.8, 2.5757, 7.1]},
+      "Level_2": {"tris": 862, "verts": 1086, "min_xyz": [-3.73, 0.0, -7.01], "max_xyz": [3.73, 4.7208, 7.01]},
+      "Level_3": {"tris": 1486, "verts": 1948, "min_xyz": [-3.99, 0.0, -7.11], "max_xyz": [3.99, 8.68, 7.11]}
+    },
+    "textures_512_png": {
+      "albedo_bytes": 145949,
+      "normal_bytes": 120992,
+      "normal_max_dev": 0.003868,
+      "normal_neg_z_pct": 0.0,
+      "orm_bytes": 80254,
+      "emissive_bytes": 13289,
+      "emissive_factor": [1.0, 0.72, 0.25],
+      "emissive_kelvin": 2250
+    }
+  },
+  "audit_results": {
+    "audit_pack_v15": {
+      "glb_passed": 24,
+      "glb_total": 24,
+      "glb_score": 100.0,
+      "jpg_passed": 8,
+      "jpg_total": 8,
+      "jpg_score": 100.0,
+      "json_passed": 8,
+      "json_total": 8,
+      "json_score": 100.0,
+      "triad_passed": 40,
+      "triad_total": 40,
+      "overall_score": 100.0
+    },
+    "jpg_metrics": {
+      "luma_dynamic_range": 0.8578,
+      "rgb_std": 0.2951,
+      "laplacian_sharpness": 1631.09,
+      "chroma_spread": 0.1851
+    }
+  },
+  "improvements_v15_to_v16": [
+    "Rebuilt all 3 bridge tiers with shared-vertex smooth/arched geometry and <=38 deg crease normal welding, cutting vertex count by -38.3% (from 6,578 down to 4,056 verts) within 3,160/3,500 tris and 0 degenerate 3D/UV triangles.",
+    "Upgraded 8-tile 512x512 Pure Lossless PNG PBR Atlas from flat 23.9 KB Albedo to rich painterly 145.9 KB Albedo (ironwood grain, mossy Cổ Loa stone masonry, curved terracotta tiles, Đông Sơn sun-star bronze relief, crimson lacquer & gold trim) with calibrated unit-lattice Normal map (max_dev=0.003868 vs 0.004924 in v15, 0% negZ).",
+    "Enhanced Night-Siege 2250K lighting with 4 approach bronze braziers on L1/L2/L3 plus 4 hanging silk lanterns under the L3 double-tiered boat-shaped roof eaves and golden Lạc bird apex finial (8.68m height)."
+  ]
+}

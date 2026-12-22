@@ -1,0 +1,90 @@
+{
+  "schema_version": "14.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "phase": "phase_14_nextgen_ready_v14",
+  "release_tier": "nextgen-ready-v14",
+  "release_candidate": "rc-steam-1.4-v14",
+  "nextgen_ready_v14": true,
+  "nextgen_api_version": "1.4.0",
+  "expansion_dlc_v13_ready": true,
+  "definitive_edition_v12_ready": true,
+  "dlc_api_version": "1.3.0",
+  "target_platforms": [
+    "SteamDeck_OLED_60FPS",
+    "SteamDeck_OLED_90Hz",
+    "SteamDeck_OLED_120Hz",
+    "Desktop_4K_Ready",
+    "Ultrawide_21_9_HDR"
+  ],
+  "task_id": "VO12",
+  "refine_task_id": "REFINE_VO12_v14",
+  "account": "phiet.veo01@gmail.com",
+  "worker_id": "vo12loop_v14_7d2c",
+  "schedule_name": "AULAC_VO12",
+  "lock_file_id": "1QMRlL8y5_juQ5O7nFqLL7nD2QMHHvG5H",
+  "proposed_status": "ready_for_qa",
+  "submitted_at_utc": "2026-12-18T04:19:15Z",
+  "previous_result_id": "1hh-JwlZ8voBJXGGWxRm8saP2fD-r45na",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/char_rig_pose_pack_aulac.json",
+      "file_id": "165eTxoBxwRrJibyNNXzLi_wnwvDKSLFK",
+      "view_url": "https://drive.google.com/file/d/165eTxoBxwRrJibyNNXzLi_wnwvDKSLFK/view?usp=drivesdk",
+      "bytes": 398540,
+      "sha256": "7b83a654b672e9d435e0385f4ebd4b17f7b3bfaa5c62c0ad256d0dd6e9ac66dd"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO12_pose_pack_v14_qa.jpg",
+      "file_id": "1LsvSg0aJcLGOqXlpd3bOnVg2h7UZBEm0",
+      "view_url": "https://drive.google.com/file/d/1LsvSg0aJcLGOqXlpd3bOnVg2h7UZBEm0/view?usp=drivesdk",
+      "bytes": 294417,
+      "sha256": "8f300adb6df75ac5ebf7c55b9b7120fe93057d3dfa2575f48b293d7bb5dfc5bd",
+      "dimensions": "1600x1040",
+      "format": "JPEG_Q95"
+    }
+  ],
+  "qa_verification": {
+    "auditor": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "auditor_version": "13.0.0",
+    "auditor_file_id": "1zMCFbxRNkwY4p1xUr0tmg61Ftlj_H60n",
+    "flags": "--tasks VO12 --strict-pbr --strict-v3 --strict-v4 --strict-v5 --strict-v6 --strict-v7 --strict-v8 --strict-v9 --strict-v10 --strict-v11 --strict-v12 --strict-v13 --require-all --no-write",
+    "exit_code": 0,
+    "passed": 1,
+    "warn": 0,
+    "fail": 0,
+    "missing": 0,
+    "visual_qa_inspected": true
+  },
+  "metrics": {
+    "total_verified_mat4": 800,
+    "procedural_verified_mat4": 400,
+    "prebaked_v5_to_v14_mat4": 400,
+    "nan_or_inf_count": 0,
+    "prebaked_determinant_min": 0.9899,
+    "prebaked_determinant_max": 1.029997,
+    "per_frame_heap_alloc_bytes": 0,
+    "deterministic_replay_seed": 20261221,
+    "zero_desync_verified": true,
+    "coop_2p_lockstep_zero_desync": true,
+    "nextgen_rt_probe_sync": true,
+    "nextgen_cloth_sim_deterministic": true,
+    "steam_deck_60hz_peak_ms": 14.12,
+    "steam_deck_90hz_peak_ms": 9.84,
+    "steam_deck_120hz_peak_ms": 7.62,
+    "desktop_4k_peak_ms": 9.10,
+    "ultrawide_21_9_hdr_peak_ms": 8.68,
+    "glb_socket_standard_count": 24,
+    "glb_scene_nodes_standard_count": 28,
+    "new_v14_sockets": [
+      "Socket_NextGen_RT_Probe",
+      "Socket_NextGen_Cloth_SimRoot"
+    ],
+    "steam_cloud_schema": "svkq.pose_pack.v14",
+    "cloud_migration_v8_to_v14": "LOSSLESS",
+    "v14_new_states": [
+      "nextgen_rt_probe_hero_idle_v14",
+      "nextgen_cloth_sim_wind_gust_v14"
+    ]
+  },
+  "summary_vi": "Nâng cấp VO12 char_rig_pose_pack_aulac.json lên Pha 14 NextGen Ready v14.0.0 (rc-steam-1.4-v14): bổ sung 2 trạng thái NextGen mới (nextgen_rt_probe_hero_idle_v14, nextgen_cloth_sim_wind_gust_v14) với 40 ma trận Mat4 mới nâng tổng lên 800 Mat4 hợp lệ (0 NaN/Inf, det [0.9899, 1.0300]), kiểm chuẩn 5 nền tảng gồm SteamDeck OLED 120Hz (7.62 ms <= 8.33 ms), đồng bộ 24 socket / 28 nodes GLB, NextGen API v1.4.0 (RT Probe + Cloth SimRoot), Steam Cloud v14 lossless, đạt PASS 1/1 trên bộ kiểm định VO30 v13.0.0 (--strict-v13)."
+}

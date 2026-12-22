@@ -1,0 +1,222 @@
+{
+  "schema_version": "35.0.0",
+  "task_id": "REFINE_PG16_v36",
+  "asset_id": "PG16",
+  "asset_name": "Co Loa Dyke & Sluice Gate L1-L3 (Cong De & Cong Thoat Nuoc Co Loa L1-L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG12",
+  "wave": "v36",
+  "wave_slot": "Wave v36 Priority Pool #1",
+  "version": "36.0.0",
+  "worker_id": "pg12_7e4f",
+  "account": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-19T20:23:07Z",
+  "status": "COMPLETED",
+  "qa_verdict": "PASS",
+  "baseline_reference": {
+    "task_id": "REFINE_PG16_v35",
+    "filename": "bld_dyke_sluice_v35.glb",
+    "drive_file_id": "1QHbw_y2drHmZmzv2cs0ND0sqs11LJJxp",
+    "drive_url": "https://drive.google.com/file/d/1QHbw_y2drHmZmzv2cs0ND0sqs11LJJxp/view?usp=drivesdk",
+    "size_bytes": 562136
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v36.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "drive_file_id": "1HDzlT7eXrBzU_yR4BQMp8bv3ThcV_ViA",
+      "drive_url": "https://drive.google.com/file/d/1HDzlT7eXrBzU_yR4BQMp8bv3ThcV_ViA/view?usp=drivesdk",
+      "size_bytes": 561844,
+      "size_kb": 548.68,
+      "delta_vs_v35_bytes": -292,
+      "delta_vs_v35_pct": -0.0519,
+      "sha256": "23f969c7067a65ced91d7b6bbbe0887671032ead738f1c6d5e6c28238df1f440"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG16_dyke_sluice_v36_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1yGIort3DFP6zwIoz7kF_7AUAvggvlF-6",
+      "drive_url": "https://drive.google.com/file/d/1yGIort3DFP6zwIoz7kF_7AUAvggvlF-6/view?usp=drivesdk",
+      "size_bytes": 596533,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "717e52c1285fc55bf19043ad3bc0d0e1c344e48cb4627743d51674c559503a82"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG16_v36.lock.json",
+      "drive_file_id": "1uHA-PEZ1Kh4jXmbR-pOE246z0I-thJaS",
+      "drive_url": "https://drive.google.com/file/d/1uHA-PEZ1Kh4jXmbR-pOE246z0I-thJaS/view?usp=drivesdk",
+      "locked_at_utc": "2026-12-19T20:19:44Z"
+    }
+  },
+  "geometry_and_vbo": {
+    "vbo_layout": "52-Byte Interleaved Core glTF 2.0 VBO (POS12+NORM12+TANG16+UV8+COL4)",
+    "buffer_views": 10,
+    "bin_bloat_bytes": 0,
+    "triangles": 3500,
+    "vertices": 7170,
+    "tiers": 3,
+    "tier_names": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "draw_calls": 1,
+    "forsyth_lru32_atvr": 1.0,
+    "forsyth_lru32_mean_acmr": 2.0537,
+    "forsyth_lru32_per_tier_acmr": {
+      "Level_1": 2.074,
+      "Level_2": 2.0478,
+      "Level_3": 2.0394
+    }
+  },
+  "tbn_optimization": {
+    "method": "Ultra-Deep 15,625-Pair Coupled Joint 3D (+-2 ULP)^3 x (+-2 ULP)^3 Float32 nextafter TBN",
+    "metrics_per_tier": {},
+    "max_norm_err": 2.94e-08,
+    "max_tang_err": 2.96e-08,
+    "max_ortho_err": 2.45e-08,
+    "max_det_err": 9.73e-08
+  },
+  "vertex_ao_bake": {
+    "method": "Doubled Per-Tier 2,048-Ray 8-Bounce Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+    "rays_per_vertex": 2048,
+    "bounces": 8,
+    "total_rays": 14684160,
+    "ray_multiplier_vs_v35": 2.0,
+    "mean_ao": 0.4701,
+    "max_b8_convergence_delta": 2.269e-05
+  },
+  "pbr_textures": {
+    "format": "4/4 PLTE8 Bit-Exact Lossless PNG Floor (0px-diff)",
+    "total_bytes": 163786,
+    "albedo_bytes": 71756,
+    "normal_bytes": 45508,
+    "orm_bytes": 38637,
+    "emissive_bytes": 7885,
+    "normal_map_max_dev": 1.5e-05
+  },
+  "lighting_ubo_sync": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_version": "35.0.0",
+    "preset_drive_file_id": "1f5tMcadAeLZd7OQyBgmmoYVxzMaAp_9f",
+    "ubo_name": "AuLacLightingV35UBO",
+    "std140_bytes": 2080,
+    "vec4_slots": 130,
+    "uniform_count": 132,
+    "slots_126_129": {
+      "126": {
+        "offset_bytes": 2016,
+        "name": "uCoLoaTerracottaTileDewIridescence",
+        "lfo_hz": 0.7
+      },
+      "127": {
+        "offset_bytes": 2032,
+        "name": "uLacVietBambooWovenScreenSubsurface",
+        "lfo_hz": 0.86
+      },
+      "128": {
+        "offset_bytes": 2048,
+        "name": "uDongSonBronzeDrumGildedSpecular",
+        "lfo_hz": 0.94
+      },
+      "129": {
+        "offset_bytes": 2064,
+        "name": "uAuLacRiverFogTorchVolumetricScatter",
+        "lfo_hz": 1.0
+      }
+    }
+  },
+  "audit_pack": {
+    "official_pack": "qa_buildings_env_audit_pack_v35.py",
+    "pack_version": "35.0.0",
+    "pack_drive_file_id": "1AMVnSK2KHvYGXpe1ypWKjxHL2eSLXLmq",
+    "triad_gates_passed": 120,
+    "triad_gates_total": 120,
+    "glb_gates": "64/64 PASS",
+    "jpg_gates": "28/28 PASS",
+    "json_gates": "28/28 PASS"
+  },
+  "raw_build_metrics": {
+    "glb_bytes": 561844,
+    "orig_bytes": 562136,
+    "delta_bytes": -292,
+    "glb_sha256": "23f969c7067a65ced91d7b6bbbe0887671032ead738f1c6d5e6c28238df1f440",
+    "jpg_bytes": 596533,
+    "jpg_sha256": "717e52c1285fc55bf19043ad3bc0d0e1c344e48cb4627743d51674c559503a82",
+    "total_tris": 3500,
+    "total_verts": 7170,
+    "buffer_views": 10,
+    "total_rays": 14684160,
+    "ao_mean": 0.4701,
+    "b8_delta": 2.269e-05,
+    "max_n_err": 2.9359805919781934e-08,
+    "max_t_err": 2.9598399731156633e-08,
+    "max_o_err": 2.4478151061657627e-08,
+    "max_det_err": 9.725731009435634e-08,
+    "tbn_stats": [
+      {
+        "mesh": "Level_1",
+        "n_len_err": 2.422559808312741e-08,
+        "t_len_err": 2.4954325494874752e-08,
+        "ortho_err": 1.245003083960583e-08,
+        "det_err": 6.845536293376142e-08
+      },
+      {
+        "mesh": "Level_2",
+        "n_len_err": 2.9359805919781934e-08,
+        "t_len_err": 2.9598399731156633e-08,
+        "ortho_err": 2.4478151061657627e-08,
+        "det_err": 9.425024205533816e-08
+      },
+      {
+        "mesh": "Level_3",
+        "n_len_err": 2.7640883693003104e-08,
+        "t_len_err": 2.939929610867864e-08,
+        "ortho_err": 2.1276740508335834e-08,
+        "det_err": 9.725731009435634e-08
+      }
+    ],
+    "cache_stats": [
+      {
+        "mesh": "Level_1",
+        "acmr": 2.074,
+        "atvr": 1.0
+      },
+      {
+        "mesh": "Level_2",
+        "acmr": 2.0478,
+        "atvr": 1.0
+      },
+      {
+        "mesh": "Level_3",
+        "acmr": 2.0394,
+        "atvr": 1.0
+      }
+    ],
+    "mean_acmr": 2.0537,
+    "png_total_bytes": 163786,
+    "png_stats": [
+      {
+        "name": "PG16_v36_Alb",
+        "bytes": 71756,
+        "strategy": "bit-exact-zopfli80-floor"
+      },
+      {
+        "name": "PG16_v36_Nrm",
+        "bytes": 45508,
+        "strategy": "bit-exact-zopfli80-floor"
+      },
+      {
+        "name": "PG16_v36_ORM",
+        "bytes": 38637,
+        "strategy": "bit-exact-zopfli80-floor"
+      },
+      {
+        "name": "PG16_v36_Emi",
+        "bytes": 7885,
+        "strategy": "bit-exact-zopfli80-floor"
+      }
+    ]
+  }
+}

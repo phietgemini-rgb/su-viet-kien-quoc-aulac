@@ -1,0 +1,103 @@
+{
+  "version": "71.0.0",
+  "task_id": "REFINE_PG30_v71",
+  "milestone": "64 JSON & 64 JPG (2^6) MILESTONE (264 TRIAD & 260 SELF-TESTS)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg30_c332",
+  "started_at_utc": "2026-12-21T17:10:33Z",
+  "completed_at_utc": "2026-12-21T17:12:23Z",
+  "status": "PASS",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v71.py",
+    "version": "71.0.0",
+    "bytes": 528928,
+    "lines": 11037,
+    "sha256": "74ad5f0c839075f7433b415b22edf8766d3cf4ccd5c682f920ae2f64a57c2e5a",
+    "resolver_range": "v355 -> v1",
+    "triad_hard_gates": {
+      "passed": 264,
+      "total": 264,
+      "glb": {
+        "passed": 136,
+        "total": 136,
+        "range": "G1..G136"
+      },
+      "json": {
+        "passed": 64,
+        "total": 64,
+        "range": "J1..J64"
+      },
+      "jpg": {
+        "passed": 64,
+        "total": 64,
+        "range": "I1..I64"
+      }
+    },
+    "self_tests": {
+      "passed": 260,
+      "total": 260,
+      "range": "T01..T260",
+      "all_pass": true
+    },
+    "new_gates_v71": [
+      "G135_GLB_MATERIAL_TEXTURE_INDEX_AND_TEXCOORD_NONNEG_GUARD",
+      "G136_GLB_ACCESSOR_MIN_MAX_LENGTH_AND_FINITE_ORDER_GUARD",
+      "J64_JSON_NO_DUPLICATE_OBJECT_KEYS_RAW_PARSER_GUARD",
+      "I64_JPEG_DQT_8BIT_PRECISION_AND_POSITIVE_QUANT_VALUES_GUARD"
+    ],
+    "new_self_tests_v71": [
+      "T257",
+      "T258",
+      "T259",
+      "T260"
+    ]
+  },
+  "ubo_contract": {
+    "name": "AuLacLightingV59UBO",
+    "size_bytes_std140": 3616,
+    "vec4_count": 226,
+    "uniform_count": 228,
+    "active_slots": "S222-S225",
+    "max_rts_rim_multiplier": 9.04
+  },
+  "live_benchmarks": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v59.glb",
+      "bytes": 380960,
+      "tris": 3500,
+      "draw_calls": 1,
+      "gates_passed": 136,
+      "gates_total": 136
+    },
+    "json": {
+      "filename": "aulac_lore_balance_v59.json",
+      "bytes": 442578,
+      "top_keys": 372,
+      "depth": 8,
+      "gates_passed": 64,
+      "gates_total": 64
+    },
+    "jpg": {
+      "filename": "PG30_audit_v71_qa.jpg",
+      "bytes": 1085681,
+      "sha256": "cb8b2e2a2c8c13322209160e725d1a80569ea55253fbbd8f62ee3368b85dd528",
+      "resolution": "1600x1200",
+      "chroma_subsampling": "4:4:4",
+      "quality": 95,
+      "exif_orientation": 1,
+      "sharpness": 12464.64,
+      "entropy": 4.725,
+      "gates_passed": 64,
+      "gates_total": 64
+    }
+  },
+  "next_milestone": {
+    "task_id": "REFINE_PG30_v72",
+    "title": "268 TRIAD & 264 SELF-TESTS",
+    "target_triad": "268/268 (138 GLB + 65 JSON + 65 JPG)",
+    "target_self_tests": "264/264 (T01..T264)",
+    "target_resolver": "v360 -> v1"
+  }
+}

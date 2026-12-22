@@ -1,0 +1,87 @@
+{
+  "schema_version": "26.0.0",
+  "task_id": "REFINE_PG06_v26",
+  "asset_id": "PG06",
+  "asset_name": "Nhà Dân Lạc Việt L1–L3 (Lac Viet Houses L1-L3)",
+  "wave": "v26",
+  "worker_id": "pg05_8f2a",
+  "schedule_id": "AULAC_PG05",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-19T03:37:04Z",
+  "completed_at_utc": "2026-12-19T03:40:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb": {
+      "title": "bld_house_l1_l3_v26.glb",
+      "file_id": "1wn7zZiWfM9p8m-rQXVU9n1MP6cywY4RO",
+      "view_url": "https://drive.google.com/file/d/1wn7zZiWfM9p8m-rQXVU9n1MP6cywY4RO/view?usp=drivesdk",
+      "size_bytes": 501928,
+      "size_kb": 490.16,
+      "delta_vs_v25_pct": -0.11,
+      "sha256": "38aed9af8f09fec7305276eecbec2a1f61beda19901c4c84bc4e6991b0aa7399",
+      "supersedes_v25_file_id": "1lipmtkQVPNTh_csJaBvk77Nh0ATyHj_H"
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG06_house_lacviet_qa_v26.jpg",
+      "file_id": "1zfTYqLMSmU528ejmWFOz69V7fC3YCzrV",
+      "view_url": "https://drive.google.com/file/d/1zfTYqLMSmU528ejmWFOz69V7fC3YCzrV/view?usp=drivesdk",
+      "size_bytes": 642833,
+      "size_kb": 627.77,
+      "resolution": "1600x1080",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "cc2c0c874cf4ac181e5ed205aaf2246b8c332b2d4043355525ec4b52ca912197"
+    }
+  },
+  "pg28_v26_sync": {
+    "file_id": "1fwHv-JPO5rA_Xu6M6B05sTwj6V-EXRwC",
+    "ubo_struct": "AuLacLightingV26UBO",
+    "layout": "std140",
+    "ubo_bytes": 1504,
+    "vec4_slots": 94,
+    "total_uniforms": 96,
+    "new_v26_slots_bound": [
+      "Slot 90 (1440 B): uCoLoaLimTimberOilSheen",
+      "Slot 91 (1456 B): uDongSonKilnHearthRadiance",
+      "Slot 92 (1472 B): uHoangGiangSluiceFoamCaustics",
+      "Slot 93 (1488 B): uAuLacCitadelSilhouetteRim"
+    ]
+  },
+  "metrics": {
+    "total_tris": 3500,
+    "total_verts": 6838,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "tiers": [
+      "Level_1: House_Stilt_Thatch_L1",
+      "Level_2: House_LimWood_Veranda_L2",
+      "Level_3: House_Noble_LacHau_L3"
+    ],
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 3.91e-08,
+    "max_tangent_len_err": 3.96e-08,
+    "normal_map_max_dev": 0.000015,
+    "normal_map_max_dev_v25": 0.000046,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "bin_bloat_bytes": 0,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.7824,
+    "orm_roughness_mean": 0.6475,
+    "mean_winding_dot": 0.9973,
+    "jpg_laplacian_sharpness": 3752.52,
+    "jpg_contrast_span_90": 0.6737,
+    "jpg_chroma_444": true
+  },
+  "qa_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v26.py (1Ajz6j2c6zTtpZhocxyg1svQ2pQ8TdwBJ)",
+    "glb_gates": "46/46 PASS (G1..G46 incl. G45 Scene DAG & G46 PBR Factor Bounds)",
+    "json_gates": "19/19 PASS (J1..J19 incl. J19 Key Hygiene & Size Cap)",
+    "jpg_gates": "19/19 PASS (I1..I19 incl. I19 JPEG EOI & Zero Trailing Bytes)",
+    "total_triad_gates": "84/84 PASS"
+  }
+}

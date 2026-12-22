@@ -1,0 +1,302 @@
+{
+  "schema_version": "24.0.0",
+  "task_id": "REFINE_PG16_v24",
+  "base_task_id": "PG16",
+  "asset_name": "Au Lac Flood-Control Dyke & Canal Sluice Gate L1-L3 (bld_dyke_sluice_v24.glb)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "wave": "v24",
+  "wave_milestone": "Wave v24 Hero 3D Priority Pool Opener (following 30/30 Wave v23 closure)",
+  "worker_id": "pg06_7b4d",
+  "schedule_id": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v23.py",
+    "version": "23.0.0",
+    "drive_file_id": "11SpV2TbnwXxrl8Ga5uJzbJMQuvdDqVa8",
+    "drive_url": "https://drive.google.com/file/d/11SpV2TbnwXxrl8Ga5uJzbJMQuvdDqVa8/view?usp=drivesdk",
+    "triad_gates_total": 72
+  },
+  "pg28_lighting_sync": {
+    "task_id": "REFINE_PG28_v23",
+    "report_drive_id": "1_rk0co8BqQ6PFabFt5qMugnKd2lkIqWB",
+    "preset_drive_id": "1_-CBEg65GgJXf9ALTfIDKNVDZt2BdUVH",
+    "ubo_name": "AuLacLightingV23UBO",
+    "ubo_bytes": 1312,
+    "vec4_slots": 82,
+    "total_uniforms": 84,
+    "calibrated_slots": [
+      "Slot 78 (1248 B): uStoneArchBridgeWetMoss",
+      "Slot 79 (1264 B): uFloodSluiceCanalRefract"
+    ]
+  },
+  "timestamps": {
+    "locked_at_utc": "2026-12-18T22:46:31Z",
+    "completed_at_utc": "2026-12-18T22:49:53Z",
+    "released_at_utc": "2026-12-18T22:49:55Z"
+  },
+  "baseline_v23": {
+    "report_drive_id": "1EWvRi9TUgIuEWgQeswPoAFXj1EVRkkjo",
+    "glb_filename": "bld_dyke_sluice_v23.glb",
+    "glb_drive_id": "1FZ0S1qemYNimEHehNlwhtxjxA5xBk5YG",
+    "size_bytes": 771040,
+    "size_kb": 752.97,
+    "sha256": "10703bc1e011db9e5976c4f03ffec6104b6b200a5eae85c009df497ea52c6086",
+    "prior_audit_pack": "qa_buildings_env_audit_pack_v22.py (68/68)",
+    "vertex_ao_mean": 0.7722
+  },
+  "deliverables": {
+    "lock_file": {
+      "filename": "REFINE_PG16_v24.lock.json",
+      "drive_file_id": "1bMPVDhaaVAq9liPXSLlYJiPhLsmdiUAS",
+      "drive_url": "https://drive.google.com/file/d/1bMPVDhaaVAq9liPXSLlYJiPhLsmdiUAS/view?usp=drivesdk"
+    },
+    "glb_asset": {
+      "filename": "bld_dyke_sluice_v24.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "drive_file_id": "1ngJ63i6MypNddJzdcbh8Nxo9qWTa7mss",
+      "drive_url": "https://drive.google.com/file/d/1ngJ63i6MypNddJzdcbh8Nxo9qWTa7mss/view?usp=drivesdk",
+      "size_bytes": 771084,
+      "size_kb": 753.01,
+      "delta_bytes_vs_v23": 44,
+      "sha256": "6bff45efb7090b600330929b9c2492193910c84ecb25996dd82f389a9f37c30c"
+    },
+    "contact_sheet": {
+      "filename": "PG16_dyke_v24_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1FeA7ixzSa0NWZ4SlchQ2T8KNs_zHfhqL",
+      "drive_url": "https://drive.google.com/file/d/1FeA7ixzSa0NWZ4SlchQ2T8KNs_zHfhqL/view?usp=drivesdk",
+      "size_bytes": 661012,
+      "size_kb": 645.52,
+      "dimensions": "1600x1200",
+      "sha256": "e78eb633f13faee9a73c0fa9df8e3914442a7d276ae23fd4d541e04d85142772",
+      "visual_inspection": "PASS_CLEAN_NO_CLIPPING_NO_OVERLAP"
+    }
+  },
+  "v24_upgrades": [
+    "Opened Wave v24 Hero 3D Priority Pool and achieved first-ever PG16 certification on Official PG30 Audit Pack v23.0.0 (72/72 Triad Hard Gates PASS: 40/40 GLB incl. G39/G40 + 16/16 JSON incl. J16 + 16/16 JPG incl. I16).",
+    "Calibrated normalized UINT8 COLOR_0 Vertex AO across all 3 levels (mean 0.7722 -> 0.7946: L1 0.7814, L2 0.8033, L3 0.7988) synced 1-to-1 with PG28 v23 AuLacLightingV23UBO Slot 79 (uFloodSluiceCanalRefract) & Slot 78 (uStoneArchBridgeWetMoss).",
+    "Applied two-pass float64 -> float32 Gram-Schmidt tangent orthogonalization and unit-normal precision lock (max_ortho_err 4.03e-08, max_tangent_len_err 3.78e-08, 0 degen 3D/UV tris, 0.0 m pivot drift, 0 B BIN bloat).",
+    "Preserved 3,500/3,500 Hero poly budget (100% UINT16, 1 OPAQUE Draw Call mat_aulac_dyke_sluice_pbr_v24), explicit v24 PBR texture naming across 4x 512px Pure Lossless PNG maps, and 0.000077 normal_map_max_dev (0.0% neg-Z)."
+  ],
+  "mesh_stats": {
+    "Level_1": {
+      "vertices": 1402,
+      "triangles": 676,
+      "bbox_min": [
+        -5.075,
+        0.0,
+        -2.5969
+      ],
+      "bbox_max": [
+        5.075,
+        3.76,
+        2.5969
+      ],
+      "ao_mean_v23": 0.7666,
+      "ao_mean_v24": 0.7814
+    },
+    "Level_2": {
+      "vertices": 2142,
+      "triangles": 1046,
+      "bbox_min": [
+        -5.7,
+        0.0,
+        -2.827
+      ],
+      "bbox_max": [
+        5.7,
+        5.8241,
+        2.827
+      ],
+      "ao_mean_v23": 0.7787,
+      "ao_mean_v24": 0.8033
+    },
+    "Level_3": {
+      "vertices": 3626,
+      "triangles": 1778,
+      "bbox_min": [
+        -6.5,
+        0.0,
+        -3.4097
+      ],
+      "bbox_max": [
+        6.5,
+        8.17,
+        3.4097
+      ],
+      "ao_mean_v23": 0.7712,
+      "ao_mean_v24": 0.7988
+    }
+  },
+  "texture_atlas_stats": [
+    {
+      "name": "pg16_dyke_albedo_v24",
+      "before_bytes": 192562,
+      "after_bytes": 192562,
+      "delta_bytes": 0
+    },
+    {
+      "name": "pg16_dyke_normal_v24",
+      "before_bytes": 63680,
+      "after_bytes": 63680,
+      "delta_bytes": 0
+    },
+    {
+      "name": "pg16_dyke_orm_v24",
+      "before_bytes": 95051,
+      "after_bytes": 95051,
+      "delta_bytes": 0
+    },
+    {
+      "name": "pg16_dyke_emissive_v24",
+      "before_bytes": 21072,
+      "after_bytes": 21072,
+      "delta_bytes": 0
+    }
+  ],
+  "audit_results": {
+    "glb": {
+      "gates": {
+        "G1_GLTF2_MAGIC": true,
+        "G2_NODE_HIERARCHY": true,
+        "G3_TRI_BUDGET": true,
+        "G4_DRAW_CALLS": true,
+        "G5_FILESIZE_LIMIT": true,
+        "G6_ZERO_NAN_INF": true,
+        "G7_INDEX_TYPE_CLEAN": true,
+        "G8_VEC4_TANGENTS_ORTHO": true,
+        "G9_PBR_TEXTURES_PNG_512": true,
+        "G10_EMISSIVE_NIGHT_SIEGE": true,
+        "G11_BOTTOM_PIVOT_Y0": true,
+        "G12_PBR_MATERIALS_VALID": true,
+        "G13_SMOOTH_UNIT_NORMALS": true,
+        "G14_UV_PACKED_ATLAS": true,
+        "G15_PIVOT_XZ_SYMMETRY": true,
+        "G16_ZERO_DUPLICATE_NODES": true,
+        "G17_NORMAL_ZERO_NEG_Z": true,
+        "G18_NORMAL_LATTICE_DEV": true,
+        "G19_MATERIAL_SANITY_DS": true,
+        "G20_TANGENT_BBOX_SYNC": true,
+        "G21_DEGENERATE_UV_AREA_GUARD": true,
+        "G22_ACCESSOR_ALIGNMENT_ORPHAN_GUARD": true,
+        "G23_SCENE_NODE_TRANSFORM_GUARD": true,
+        "G24_TEXTURE_SAMPLER_PBR_FACTOR_GUARD": true,
+        "G25_CREASED_BEVEL_DIHEDRAL_38DEG_GUARD": true,
+        "G26_PBR_ORM_CHANNEL_SANITY_AND_BUFFER_PACK_GUARD": true,
+        "G27_VERTEX_COLOR_AO_AND_INDEX_TYPE_GUARD": true,
+        "G28_MATERIAL_TEXCOORD_AND_EMISSIVE_GUARD": true,
+        "G29_SAMPLER_FILTER_AND_WRAP_GUARD": true,
+        "G30_NODE_TRANSFORM_AND_SCENE_HYGIENE_GUARD": true,
+        "G31_IMAGE_FORMAT_AND_POW2_ATLAS_GUARD": true,
+        "G32_ACCESSOR_BOUNDS_AND_BUFFER_ALIGNMENT_GUARD": true,
+        "G33_VERTEX_AO_COLOR_FORMAT_AND_RANGE_GUARD": true,
+        "G34_GLTF_EXTENSION_AND_ATTRIBUTE_SEMANTIC_GUARD": true,
+        "G35_GLTF_ASSET_HEADER_AND_SCENE_ROOT_GUARD": true,
+        "G36_INDEX_RANGE_AND_PRIMITIVE_MODE_GUARD": true,
+        "G37_POSITION_BOUNDS_AND_WORLD_SCALE_GUARD": true,
+        "G38_MATERIAL_PBR_FACTORS_AND_ALPHA_GUARD": true,
+        "G39_UV_BOUNDS_AND_FINITE_TEXCOORD_GUARD": true,
+        "G40_NORMAL_UNIT_LENGTH_AND_ZERO_DEGEN_GUARD": true
+      },
+      "gates_passed": 40,
+      "gates_total": 40,
+      "score": 100.0,
+      "all_pass": true,
+      "metrics": {
+        "filename": "bld_dyke_sluice_v24.glb",
+        "size_bytes": 771084,
+        "size_kb": 753.01,
+        "sha256": "6bff45efb7090b600330929b9c2492193910c84ecb25996dd82f389a9f37c30c",
+        "total_tris": 3500,
+        "total_verts": 7170,
+        "draw_calls": 1,
+        "total_primitives": 3,
+        "min_y": 0.0,
+        "pivot_xz_offset_m": 0.0,
+        "max_ortho_err": 4.03e-08,
+        "max_tangent_len_err": 3.78e-08,
+        "bbox_meta_max_drift_m": 0.0,
+        "normal_map_max_dev": 7.7e-05,
+        "normal_neg_z_pct": 0.0,
+        "degen_3d_tris": 0,
+        "degen_uv_tris": 0,
+        "buffer_views_total": 22,
+        "buffer_views_used": 22,
+        "mean_winding_dot": 0.9999,
+        "bin_bloat_bytes": 0,
+        "orm_roughness_mean": 0.6753,
+        "vertex_ao_meshes": 3,
+        "vertex_ao_mean": 0.7946,
+        "max_axis_extent_m": 13.0
+      }
+    },
+    "jpg": {
+      "gates": {
+        "I1_JPEG_MAGIC_SOI_EOI": true,
+        "I2_DIMENSIONS_BOUNDS": true,
+        "I3_FILESIZE_BOUNDS": true,
+        "I4_NON_BLANK_VARIANCE": true,
+        "I5_EXPOSURE_CLIP_GUARD": true,
+        "I6_RGB_DYNAMIC_RANGE": true,
+        "I7_EDGE_SHARPNESS_ASPECT_GUARD": true,
+        "I8_CLIPPING_AND_CHROMA_BALANCE_GUARD": true,
+        "I9_SHANNON_ENTROPY_AND_BORDER_CONTRAST_GUARD": true,
+        "I10_COLOR_CHANNEL_BALANCE_AND_EDGE_DENSITY_GUARD": true,
+        "I11_SUBSAMPLING_AND_QUADRANT_BALANCE_GUARD": true,
+        "I12_CHROMA_GAMUT_AND_HIGHLIGHT_CLIPPING_GUARD": true,
+        "I13_COLOR_CAST_AND_BORDER_FRAME_INTEGRITY_GUARD": true,
+        "I14_CENTER_CANVAS_FOCUS_AND_DETAIL_DENSITY_GUARD": true,
+        "I15_NEON_GAMUT_CLIP_AND_OUTER_FRAME_GUARD": true,
+        "I16_COLOR_SPACE_AND_CONTRAST_FLOOR_GUARD": true
+      },
+      "gates_passed": 16,
+      "gates_total": 16,
+      "score": 100.0,
+      "all_pass": true,
+      "metrics": {
+        "filename": "PG16_dyke_v24_qa.jpg",
+        "size_bytes": 661012,
+        "size_kb": 645.52,
+        "sha256": "e78eb633f13faee9a73c0fa9df8e3914442a7d276ae23fd4d541e04d85142772",
+        "dimensions": "1600x1200",
+        "aspect_ratio": 1.333,
+        "mode": "RGB",
+        "luma_dynamic_range": 0.8659,
+        "rgb_std": 0.2074,
+        "laplacian_sharpness": 2475.95,
+        "chroma_spread": 0.1231,
+        "luma_entropy_bits": 6.29,
+        "midtone_spread": 0.4917,
+        "rgb_channel_ratio": 1.04,
+        "edge_density": 0.1545,
+        "bytes_per_pixel": 2.7542,
+        "min_quadrant_std": 0.1572,
+        "contrast_span_90": 0.5779,
+        "mean_rgb_val": 0.2235,
+        "white_clip_pct": 0.0,
+        "black_clip_pct": 0.0228,
+        "saturation_mean": 0.3846,
+        "color_cast_ratio": 1.0397,
+        "top_border_luma": 0.0799,
+        "bot_border_luma": 0.1411,
+        "center_std": 0.1884,
+        "center_edge_density": 0.0815,
+        "neon_clip_pct": 0.0074,
+        "border_white_pct": 0.0
+      }
+    },
+    "json": {
+      "gates_passed": 16,
+      "gates_total": 16,
+      "score": 100.0,
+      "all_pass": true
+    },
+    "triad_total_passed": 72,
+    "triad_total_gates": 72,
+    "triad_score_pct": 100.0,
+    "verdict": "CERTIFIED_PASS_72_OF_72_PG30_V23"
+  },
+  "status": "COMPLETED"
+}

@@ -1,0 +1,104 @@
+{
+  "version": "70.0.0",
+  "task_id": "REFINE_PG30_v70",
+  "milestone": "PLATINUM v70 MILESTONE (260 TRIAD & 256=2^8 SELF-TESTS)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg30_5009",
+  "started_at_utc": "2026-12-21T16:04:36Z",
+  "completed_at_utc": "2026-12-21T16:06:45Z",
+  "status": "PASS",
+  "audit_pack": {
+    "filename": "qa_buildings_env_audit_pack_v70.py",
+    "version": "70.0.0",
+    "bytes": 519868,
+    "lines": 10853,
+    "sha256": "a28777be20d54bfa5d2e98b36eb5e14e3e30347c2b529d86fba344c39a0a17d7",
+    "resolver_range": "v350 -> v1",
+    "triad_hard_gates": {
+      "passed": 260,
+      "total": 260,
+      "glb": {
+        "passed": 134,
+        "total": 134,
+        "range": "G1..G134"
+      },
+      "json": {
+        "passed": 63,
+        "total": 63,
+        "range": "J1..J63"
+      },
+      "jpg": {
+        "passed": 63,
+        "total": 63,
+        "range": "I1..I63"
+      }
+    },
+    "self_tests": {
+      "passed": 256,
+      "total": 256,
+      "range": "T01..T256",
+      "all_pass": true
+    },
+    "new_gates_v70": [
+      "G133_GLB_PRIMITIVE_INDICES_UNSIGNED_SCALAR_AND_TRIANGLE_COUNT_GUARD",
+      "G134_GLB_BUFFER_VIEW_BOUNDS_AND_BYTE_STRIDE_MULT4_GUARD",
+      "J63_JSON_NO_NULL_ESCAPE_AND_BOUNDED_OBJECT_KEY_COUNT_GUARD",
+      "I63_JPEG_SOS_3COMP_HUFFMAN_SELECTORS_AND_SPECTRAL_0_63_GUARD"
+    ],
+    "new_self_tests_v70": [
+      "T253",
+      "T254",
+      "T255",
+      "T256"
+    ]
+  },
+  "ubo_contract": {
+    "name": "AuLacLightingV59UBO",
+    "size_bytes_std140": 3616,
+    "vec4_count": 226,
+    "uniform_count": 228,
+    "active_slots": "S222-S225",
+    "max_rts_rim_multiplier": 9.04
+  },
+  "live_benchmarks": {
+    "glb": {
+      "filename": "bld_shrine_bronze_drum_v59.glb",
+      "bytes": 418720,
+      "tris": 3500,
+      "draw_calls": 1,
+      "gates_passed": 134,
+      "gates_total": 134
+    },
+    "json": {
+      "filename": "env_sky_lighting_presets.json",
+      "wave": "v59.0.0",
+      "bytes": 441193,
+      "top_keys": 345,
+      "depth": 6,
+      "gates_passed": 63,
+      "gates_total": 63
+    },
+    "jpg": {
+      "filename": "PG30_audit_v70_qa.jpg",
+      "bytes": 1083195,
+      "sha256": "e0f1934d8a358399b6e53abafcdb821491ce0f39ee3828e8a5124d35b8bcb872",
+      "resolution": "1600x1200",
+      "chroma_subsampling": "4:4:4",
+      "quality": 95,
+      "exif_orientation": 1,
+      "sharpness": 12546.49,
+      "entropy": 4.729,
+      "gates_passed": 63,
+      "gates_total": 63
+    }
+  },
+  "next_milestone": {
+    "task_id": "REFINE_PG30_v71",
+    "title": "POST-PLATINUM v71 (264 TRIAD & 260 SELF-TESTS)",
+    "target_triad": "264/264 (136 GLB + 64 JSON + 64 JPG)",
+    "target_self_tests": "260/260 (T01..T260)",
+    "target_resolver": "v355 -> v1"
+  }
+}

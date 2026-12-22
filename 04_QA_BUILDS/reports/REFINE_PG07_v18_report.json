@@ -1,0 +1,88 @@
+{
+  "job_id": "REFINE_PG07_v18",
+  "base_task_id": "PG07",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "owner_slot": "AULAC_PG07",
+  "worker_id": "pg07_c2f5",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "version": "v18.0",
+  "status": "PASSED",
+  "completed_at_utc": "2026-12-18T06:59:30Z",
+  "asset_name": "Mô hình 3D Ruộng lúa & kho thóc Cổ Loa L1–L3 (Stylized PBR v18.0 Adaptive 5-Filter PNG & Indexed UINT16)",
+  "hierarchy": {
+    "root": "bld_rice_farm_l1_l3_Root",
+    "levels": ["Level_1", "Level_2", "Level_3"]
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_rice_farm_l1_l3_v18.glb",
+      "drive_file_id": "1T5J7Bm2eiBhNWVNpFdufd5llcY0DGQ7c",
+      "view_url": "https://drive.google.com/file/d/1T5J7Bm2eiBhNWVNpFdufd5llcY0DGQ7c/view?usp=drivesdk",
+      "size_bytes": 1472348,
+      "sha256": "2c085ac9066a50ed1b5ade617ccc4057af4331c5aa33c7aed1b7bccb14a13513"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG07_farm_v18_qa.jpg",
+      "drive_file_id": "18YqrwsCKjtvnuzDgYcLawqiEuHf57FHv",
+      "view_url": "https://drive.google.com/file/d/18YqrwsCKjtvnuzDgYcLawqiEuHf57FHv/view?usp=drivesdk",
+      "size_bytes": 417242,
+      "sha256": "20978c2a22d180e2d314be0929a59ebedaa46b8123c4eb5d667215e68a4c64db",
+      "visual_qa_verified": true
+    }
+  },
+  "previous_baseline": {
+    "job_id": "REFINE_PG07_v17",
+    "glb_file_id": "13ValvUj-n0cKktN7VeaE_yJFImp4_1en",
+    "glb_view_url": "https://drive.google.com/file/d/13ValvUj-n0cKktN7VeaE_yJFImp4_1en/view?usp=drivesdk",
+    "report_file_id": "1qVguZumbqyB3sXRmzh0GPYeZ0OfsrRQ3",
+    "size_bytes": 1476100,
+    "total_tris": 3500
+  },
+  "metrics": {
+    "total_tris": 3500,
+    "total_verts": 6910,
+    "indexed_uint16_primitives": 12,
+    "materials": 4,
+    "embedded_textures": 13,
+    "texture_resolution": "512x512",
+    "normal_maps_lossless_png": 4,
+    "png_bytes_saved_vs_pillow": 2004,
+    "total_bytes_saved_vs_v17": 3752,
+    "normal_max_dev": 0.00609,
+    "max_draw_calls_per_level": 4,
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "budget_checks": {
+      "tris_400_to_3500": true,
+      "draw_calls_lte_4_per_level": true,
+      "glb_size_lte_1_5mb": true,
+      "textures_lte_512px": true
+    },
+    "per_level": {
+      "Level_1": {
+        "tris": 644,
+        "verts": 1270,
+        "draw_calls": 4,
+        "dimensions_m": [5.6, 3.176, 5.52]
+      },
+      "Level_2": {
+        "tris": 948,
+        "verts": 1866,
+        "draw_calls": 4,
+        "dimensions_m": [5.6, 4.72, 5.75]
+      },
+      "Level_3": {
+        "tris": 1908,
+        "verts": 3774,
+        "draw_calls": 4,
+        "dimensions_m": [5.66, 6.26, 5.9]
+      }
+    }
+  },
+  "v18_upgrades": [
+    "Áp dụng nén PNG không mất dữ liệu đa bộ lọc thích ứng theo dòng (Adaptive 5-Filter None/Sub/Up/Avg/Paeth + zlib level 9 DEFAULT/FILTERED) cho 4/4 bản đồ Normal Map 512px, tiết kiệm -3,752 B tổng dung lượng GLB so với v17 (từ 1,476,100 B xuống 1,472,348 B = 1.40 MB) và -2,004 B riêng phần PNG so với Pillow optimize=True.",
+    "Tái chuẩn hóa đơn vị toàn bộ 4/4 Normal Map tiếp tuyến với độ lệch tối đa max_dev giảm thêm xuống 0.00609 (< 0.007).",
+    "Bảo toàn trọn vẹn lưới Indexed UINT16 (12/12 primitive, 6,910 đỉnh, chính xác 3,500 tam giác), 4 draw calls/level, 13 bản đồ PBR 512px, pivot min_y = 0.0 và đã kiểm định trực quan đủ 6 góc nhìn."
+  ]
+}

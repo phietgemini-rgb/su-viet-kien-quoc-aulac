@@ -1,0 +1,150 @@
+{
+  "job_id": "REFINE_PG27_v61",
+  "task_id": "PG27",
+  "version": "v61.0",
+  "worker_id": "pg27_17b2",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-20T02:21:36Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "upgrades_v61": [
+    "Added 4 Outer-Ring Lac Hong Watch-Bastions at (±70.0, ±44.0)m (clearance 8.25m)",
+    "Added Twin Middle-Ring Royal Signal Braziers at (52.0, 10.0)m and (-52.0, -10.0)m (clearance 10.00m)",
+    "Expanded Night Siege Emissive network to 336 warm anchors (+6 vs v60)",
+    "Preserved Unified Single 48-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO (9 bufferViews, 100% bit-exact POSITION/NORMAL/TEXCOORD_0/TANGENT/indices, 0 B BIN bloat, explicit mode=4, glTF 2.0 spec-exact JSON compaction)",
+    "Preserved 100% pixel-bit-exact unquantized terrain_normal & water_normal (0 px diff, max_normal_dev=0.003868 < 0.004)",
+    "Reduced GLB footprint to 179772 bytes (-32 B vs v60) with 0px-diff Paeth Zopfli-80 on terrain_normal + Paeth Zopfli-120 on water_normal + Zopfli-60 on modified 24-bit RGB PNGs <= 512px"
+  ],
+  "verification": {
+    "triangles_total": 1490,
+    "vertices_total": 809,
+    "draw_calls": 2,
+    "unified_interleaved_vbo_stride_bytes": 48,
+    "buffer_views_count": 9,
+    "geometry_bit_exact_vs_v60": true,
+    "bbox_min_glb_m": [
+      -120.0,
+      -0.0,
+      -120.0
+    ],
+    "bbox_max_glb_m": [
+      120.0,
+      7.517,
+      120.0
+    ],
+    "pivot_bottom_center": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "nan_inf_count": 0,
+    "max_normal_dev": 0.003868,
+    "all_7_textures_pure_24bit_lossless_png": true,
+    "night_siege_anchors_count": 336,
+    "textures": [
+      {
+        "name": "terrain_basecolor",
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "bytes": 19365,
+        "unique_colors": 4,
+        "pixel_bit_exact_vs_v60": false
+      },
+      {
+        "name": "terrain_normal",
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "bytes": 76435,
+        "unique_colors": 4883,
+        "pixel_bit_exact_vs_v60": true
+      },
+      {
+        "name": "terrain_orm",
+        "size": [
+          512,
+          512
+        ],
+        "mode": "RGB",
+        "bytes": 9389,
+        "unique_colors": 3,
+        "pixel_bit_exact_vs_v60": false
+      },
+      {
+        "name": "terrain_emissive",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 4887,
+        "unique_colors": 3,
+        "pixel_bit_exact_vs_v60": false
+      },
+      {
+        "name": "water_basecolor",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 932,
+        "unique_colors": 2,
+        "pixel_bit_exact_vs_v60": true
+      },
+      {
+        "name": "water_normal",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 14844,
+        "unique_colors": 82,
+        "pixel_bit_exact_vs_v60": true
+      },
+      {
+        "name": "water_orm",
+        "size": [
+          256,
+          256
+        ],
+        "mode": "RGB",
+        "bytes": 2837,
+        "unique_colors": 2,
+        "pixel_bit_exact_vs_v60": true
+      }
+    ]
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "env_coloa_heightmap.glb",
+      "size_bytes": 179772,
+      "sha256": "e970a21fd523435008ac1b25231caf703a563944cb4951fc11fc7f815bfb43b0",
+      "delta_vs_v60_bytes": -32
+    },
+    "layout_json": {
+      "filename": "env_coloa_terrain_layout.json",
+      "schema_version": "61.0.0",
+      "size_bytes": 1568059,
+      "sha256": "c1d166547e9cbc4db6e24c485e5ca8f8813bd156680cf1c149a56124bff0617d"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG27_terrain_qa_v61.jpg",
+      "dimensions": [
+        1600,
+        1040
+      ],
+      "jpeg_quality": 95,
+      "size_bytes": 455293,
+      "sha256": "f3f47cd88007609f777223f2d7b00c78d667f5c47a22d18b5d8389995fbc4888"
+    }
+  }
+}

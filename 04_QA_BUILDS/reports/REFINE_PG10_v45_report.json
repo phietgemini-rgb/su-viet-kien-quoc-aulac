@@ -1,0 +1,63 @@
+{
+  "job_id": "REFINE_PG10_v45",
+  "asset_id": "PG10",
+  "asset_name": "Cho_Phien_Au_Lac_L1_L3",
+  "version": "45.0.0",
+  "milestone": "Milestone Wave v45.0.0",
+  "worker_id": "pg10_1114",
+  "schedule": "AULAC_PG10",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-19T22:33:10Z",
+  "deliverables": {
+    "glb_title": "bld_market_l1_l3.glb",
+    "glb_file_id": "1HT-XAAkWrxqhe8aQNzzZvQIfxWZ4cAhL",
+    "glb_url": "https://drive.google.com/file/d/1HT-XAAkWrxqhe8aQNzzZvQIfxWZ4cAhL/view?usp=drivesdk",
+    "qa_jpg_title": "PG10_market_qa_v45.jpg",
+    "qa_jpg_file_id": "1FJ47IWJX69Q3DZZoqhNqjONrKSTBpeqs",
+    "qa_jpg_url": "https://drive.google.com/file/d/1FJ47IWJX69Q3DZZoqhNqjONrKSTBpeqs/view?usp=drivesdk"
+  },
+  "metrics": {
+    "total_tris": 3495,
+    "tri_budget": 3500,
+    "total_verts": 6601,
+    "total_emissive": 56,
+    "draw_calls": 1,
+    "material_name": "mat_aulac_market_pbr_v45",
+    "glb_bytes": 518152,
+    "glb_kb": 506.01,
+    "jpg_bytes": 389071,
+    "jpg_kb": 379.95,
+    "jpg_resolution": "1600x1080",
+    "buffer_views": 6,
+    "color_0_ao_modules": "3/3",
+    "ao_rays_per_vertex": 384,
+    "ao_total_rays": 2534784,
+    "ao_bounces": 14,
+    "ao_mean": 0.6863,
+    "ao_b14_delta_max": 2.98e-08,
+    "tbn_method": "Hyper-Deep Coupled Joint 3D (+/-7 ULP)^3 40,000-Pair Float32 Normal+Tangent + True Exact |det([N,T,B])-1| Minimization",
+    "tbn_ortho_err_max": 2.436e-08,
+    "tbn_unit_err_max": 2.883e-08,
+    "tbn_det_err_max": 2.883e-08,
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified Single UINT16 IBO (6 total bufferViews, 0 B BIN bloat, explicit mode=4)",
+    "gpu_cache_method": "Forsyth LRU-32 + Vertex Fetch Reordering",
+    "gpu_acmr_mean": 1.8908,
+    "gpu_atvr_mean": 1.0,
+    "png_encoder": "Spectral Fiedler + 2-Opt TSP + Adaptive 5-Filter + Top-2 Zopfli-150 (0px-diff)",
+    "normal_max_dev": 0.000015,
+    "nan_inf_errors": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "axes": "+Y up, +Z forward, 1m scale",
+    "modules": [
+      {"name": "Level_1", "tris": 927, "verts": 1724, "emissive": 12, "acmr": 1.8598, "atvr": 1.0},
+      {"name": "Level_2", "tris": 946, "verts": 1829, "emissive": 18, "acmr": 1.9334, "atvr": 1.0},
+      {"name": "Level_3", "tris": 1622, "verts": 3048, "emissive": 26, "acmr": 1.8792, "atvr": 1.0}
+    ]
+  },
+  "upgrades_vs_v44": [
+    "Unified all 3 market tiers into a Single 52-Byte Interleaved Core VBO + Single UINT16 IBO with explicit mode=4, cutting total GLB bufferViews from 10 to 6 and setting a new all-time compact VEC4 TANGENT GLB record of 518,152 B (506.01 KB, -164 B vs v44 and -140 B vs v42).",
+    "Expanded Coupled Joint 3D TBN solver to Hyper-Deep (+/-7 ULP)^3 40,000-Pair optimization with True Exact |det([N,T,B])-1| Minimization, tightening tbn_ortho_err_max to 2.436e-08 while holding tbn_unit_err_max = 2.883e-08 and tbn_det_err_max = 2.883e-08 (all three < 2.9e-08).",
+    "Preserved 384-Ray Fibonacci MT (2,534,784 rays) + 14-Bounce Float32 floor Radiosity AO (ao_b14_delta_max = 2.98e-08), Top-2 Zopfli-150 (0px-diff), Forsyth LRU-32 ATVR = 1.0000 (3/3 tiers), normal_max_dev = 0.000015, 56 Night Emissive, and 3,495/3,500 tris."
+  ]
+}

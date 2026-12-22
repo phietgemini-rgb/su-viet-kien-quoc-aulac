@@ -1,0 +1,63 @@
+{
+  "job_id": "REFINE_PG01_v15",
+  "task_id": "PG01",
+  "wave": "Phase2_v15",
+  "version": "15.0.0",
+  "supersedes_version": "13.0.0",
+  "supersedes_asset_id": "19rG_f96S_sC2mIr0fmLV_D0ktO9THcJg",
+  "v14_bridge_note": "REFINE_PG01_v14 released partial (QA sheet 1MXb5HIXsbPGyFu6Bp5QVCtbTCU_t6EF3); v15 directly supersedes verified v13 JSON with full Wave v15 alignment.",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "worker_id": "pg30_3e7b",
+  "schedule": "AULAC_PG30",
+  "account": "phiet.gemini@gmail.com",
+  "lock_file_id": "167mQmdFWGAW8tdiWHzWx0AKb3QLylAn6",
+  "started_at_utc": "2026-12-18T08:19:15Z",
+  "completed_at_utc": "2026-12-18T08:22:00Z",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "lore_balance_json": {
+      "filename": "aulac_lore_balance_v15.json",
+      "drive_file_id": "1y6eAJn3_8z5ZXVymsy-YzZA-J7ZEfukh",
+      "view_url": "https://drive.google.com/file/d/1y6eAJn3_8z5ZXVymsy-YzZA-J7ZEfukh/view?usp=drivesdk",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "schema_version": "15.0.0",
+      "bytes": 91926,
+      "delta_bytes_vs_v13": 6206,
+      "top_level_keys": 64,
+      "inherited_v1_v13_keys_preserved": "57/57 (100%)",
+      "nesting_depth": 8,
+      "sha256": "ea67be8f95c63bddb1f973146d42feea08b0076f9e2385f2c40727edeae60c4c"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG01_lore_balance_v15_qa.jpg",
+      "drive_file_id": "1nsxPprR5lPh1l9emvpRdoBNdgHPl_ETi",
+      "view_url": "https://drive.google.com/file/d/1nsxPprR5lPh1l9emvpRdoBNdgHPl_ETi/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "format": "JPEG Q95 RGB",
+      "bytes": 481470,
+      "sha256": "705eae998d333d79088b86b3ad82fb5623efd8820963fd57a5bade1bafac248a",
+      "luma_dynamic_range": 0.7346,
+      "laplacian_sharpness": 2518.01,
+      "chroma_spread": 0.1251,
+      "visually_inspected": true
+    }
+  },
+  "v15_upgrades": [
+    "v15_stylized_pbr_cross_spec_sync: synced to PG30 v15 (40 Triad Hard Gates, 36/36 self-tests), PG28 v15 (AuLacLightingV15UBO 800 B / 50 vec4 / 52 uniforms), and PG02 v14 (76 keys, 10/10 monotonic buildings)",
+    "v15_nolo_bronze_bolt_glint_and_hearth_ember_combat: bound uBronzeForgeGlint (slot 46) with Nolo volley telegraphing, 1850-2450K ember shimmer, ACES <= 0.950, and flicker <= 1.55 Hz across 4 ToD presets",
+    "v15_monsoon_cloud_radiance_and_rice_terrace_economy: bound uMonsoonCloudRadiance (slot 47) with Red River Delta cumulonimbus silver-lining, cloud gobo pacing, rice terrace diffuse wrap, and harvest/concealment modifiers",
+    "v15_citadel_moat_fog_shore_ao_and_hero_rim_tactics: bound uMoatFogShoreAO (slot 48) and uHeroPainterlyRim (slot 49) with indigo-slate shadow anchor (#2A384C) & Au Lac gold/vermilion rim (#E6C87A / #D94E34) raising tactical contrast to 5.4:1-6.7:1",
+    "v15_triad_hard_gate_40_compliance_contract & v15_quantitative_economy_combat_audit: verified 33/33 monotonic 3-tier entities (100%) and 6 siege waves [1.08..1.21] in [1.05..1.25]"
+  ],
+  "verification_gates": {
+    "pg30_v15_json_gates": "8/8 PASS (J1..J8, 100.0%)",
+    "pg30_v15_jpg_gates": "8/8 PASS (I1..I8, 100.0%)",
+    "entities_monotonic_3tier": "33/33 (100.0%)",
+    "siege_waves_survival_margin": "6/6 in [1.08..1.21] within [1.05..1.25]"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "schema_version": "21.0.0",
+  "task_id": "VO27_v21",
+  "base_task_id": "VO27",
+  "phase": "phase_21_imperial_diamond_v21",
+  "release_candidate": "rc-steam-2.1-v21",
+  "release_tier": "imperial-diamond-v21",
+  "imperial_diamond_api": "2.1.0",
+  "worker_id": "vo27_c4e9",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at_utc": "2026-12-18T11:58:30Z",
+  "style_contract_version": "2.0.0",
+  "v4_masterwork_socket_and_bounds_registry": {
+    "synced_sockets_min": 38,
+    "synced_scene_nodes_min": 42,
+    "new_v21_sockets": [
+      "Socket_Imperial_DiamondCrest",
+      "Socket_Citadel_PrismBeacon"
+    ],
+    "new_v21_scene_nodes": [
+      "Node_Imperial_DiamondCrestRig",
+      "Node_Citadel_PrismBeaconStage"
+    ]
+  },
+  "v21_imperial_diamond": {
+    "global_export": "window.SVKQ_VFX_EXT",
+    "threejs_compat": "r128",
+    "signatures": {
+      "v21": "338d5263",
+      "v20": "691facf5",
+      "v19": "fc3fb23a"
+    },
+    "self_check": {
+      "function": "runImperialDiamondSelfCheck",
+      "passed": true,
+      "passed_count": 66,
+      "total_count": 66
+    },
+    "imperial_diamond_suites": [
+      "imperial_1_co_loa_diamond_crest",
+      "imperial_2_hong_river_prism_beacon",
+      "imperial_3_lac_viet_celestial_sparks",
+      "imperial_4_au_lac_imperial_finale"
+    ],
+    "steam_cloud": {
+      "schema": "svkq.vfx.v21",
+      "bytes": 133,
+      "max_bytes": 2048,
+      "auto_migration_from": ["v20", "v19", "v18", "v17", "v16", "v15", "v14", "v13", "v12", "v11", "v10", "v9", "v8"]
+    },
+    "benchmark": {
+      "frames": 1800,
+      "waves": 15,
+      "total_units": 4960,
+      "seed": 20270921,
+      "fixed_gpu_draw_calls": 4,
+      "desync_count": 0,
+      "nan_inf_count": 0,
+      "dispose_zero_leak": true,
+      "p95_ms": {
+        "SteamDeck_OLED_90Hz": 8.58,
+        "SteamDeck_OLED_60FPS": 12.44,
+        "SteamDeck_OLED_120Hz": 7.60,
+        "NextGen_Console_120Hz_RT": 7.32,
+        "Desktop_4K_HDR": 8.34,
+        "Ultrawide_21_9_HDR": 9.16
+      }
+    },
+    "auditor": {
+      "script": "qa_units_ui_audit_pack.py",
+      "version": "21.0.0",
+      "flags": "--tasks VO27 --strict-pbr --strict-v3..v21 --require-all --no-write",
+      "exit_code": 0,
+      "summary": "PASS: 1 | WARN: 0 | FAIL: 0 | MISSING: 0"
+    }
+  },
+  "deliverables": {
+    "code_vfx_particles.js": {
+      "file_id": "1sNrWfh9wO3hSsy7oevu4p8RshdfCiBoc",
+      "path": "03_SOURCE_CODE/vfx/code_vfx_particles.js",
+      "bytes": 348073,
+      "lines": 8414,
+      "sha256": "9a22f206e6492b3b555aea1de9cc9bcdfd316d0073277a46e2eb66724335dc92"
+    },
+    "VO27_vfx_particles_qa_v21.jpg": {
+      "file_id": "1uKCXr_M6-cgAtN0FVy5erQkd9UpSwI8T",
+      "path": "04_QA_BUILDS/contact_sheets/VO27_vfx_particles_qa_v21.jpg",
+      "bytes": 382397,
+      "dimensions": "1600x1080",
+      "sha256": "6648086ebfece9bc96801e4e06bcf96f32a7d5bc112421bbb7e5ab8e3d943fbb"
+    }
+  }
+}

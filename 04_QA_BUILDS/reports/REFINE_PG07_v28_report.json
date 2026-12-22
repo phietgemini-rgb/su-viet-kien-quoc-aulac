@@ -1,0 +1,71 @@
+{
+  "task_id": "REFINE_PG07_v28",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "version": "28.0",
+  "worker_id": "pg07_e28a",
+  "schedule_slot": "AULAC_PG07",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-18T16:40:35Z",
+  "status": "PASSED_28_OF_28_HARD_GATES",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb_file": {
+      "name": "bld_rice_farm_l1_l3_v28.glb",
+      "drive_id": "1tKKtWRr7CT0CXVTJICZqpYP979fbL161",
+      "view_url": "https://drive.google.com/file/d/1tKKtWRr7CT0CXVTJICZqpYP979fbL161/view?usp=drivesdk",
+      "size_bytes": 1571900,
+      "size_mb": 1.4991,
+      "sha256": "b845fecfef3477b7c286c5dd1f2ad8f4d213e0e8ec08c991292d70f2dd2b2a5f"
+    },
+    "qa_contact_sheet": {
+      "name": "PG07_farm_v28_qa.jpg",
+      "drive_id": "1YRXZgMsF26_Mpf4y3S7UBxWFH3IFkrYY",
+      "view_url": "https://drive.google.com/file/d/1YRXZgMsF26_Mpf4y3S7UBxWFH3IFkrYY/view?usp=drivesdk",
+      "size_bytes": 507460,
+      "sha256": "833bbacf98155369f8de3b52cf492148d48b8e3e2d27984c8fe1369a6c45fff7"
+    },
+    "lock_file_id": "1cuUjOW4TZZKz-n0EvlR_qGUJVaEdMMag"
+  },
+  "upgrades_v28": [
+    "Tối ưu độ chuẩn hóa vectơ đơn vị (unit-length quantization) trên toàn bộ 4/4 Normal Map 512x512 (tinh chỉnh 44.810 texel), giảm sai số cực đại normal_max_dev thêm -36,5% (0,00609 -> 0,003868, chạm sàn lượng tử hóa 8-bit lý thuyết 1/255), RMS = 0,002061 và nâng min_z_byte từ 137 lên 139",
+    "Tái nén 4/4 Normal Map bằng bộ mã hóa PNG thích ứng từng dòng 2 lượt (zlib cấp 9) hoàn toàn không mất dữ liệu (965.850 B)",
+    "Bảo toàn bit-exact không tái nén cho Albedo Q88, ORM 4:4:4 Q85 và Emissive Q92 từ v27 để triệt tiêu suy hao thế hệ",
+    "Bổ sung cổng cứng G28 (kiểm định độ chính xác đơn vị Normal Map sau giải mã roundtrip), đạt 28/28 cổng cứng PASS"
+  ],
+  "metrics": {
+    "hard_gates_passed": "28/28",
+    "total_tris": 3500,
+    "total_verts": 6910,
+    "interleaved_vertex_stride_bytes": 48,
+    "vertex_buffer_views": 1,
+    "index_buffer_views": 1,
+    "total_buffer_views": 15,
+    "accessors_with_exact_bounds": 60,
+    "total_accessors": 60,
+    "acmr_fifo32": 1.9743,
+    "atvr_fifo32": 1.0,
+    "degenerate_tris": 0,
+    "flipped_winding_tris": 0,
+    "min_tri_area_m2": 0.000173,
+    "uv_bounds": [[0.02, 0.02], [0.98, 0.98]],
+    "max_vert_normal_dev": 0.0,
+    "max_tangent_ortho_err": 1e-7,
+    "explicit_vec4_tangents_primitives": 12,
+    "materials": 4,
+    "embedded_textures": 13,
+    "normal_maps_lossless_png": 4,
+    "normal_texels_unit_refined": 44810,
+    "normal_max_dev": 0.003868,
+    "normal_rms_dev": 0.002061,
+    "normal_map_min_z_byte": 139,
+    "orm_chroma_subsampling": "4:4:4",
+    "albedo_jpeg_q": 88,
+    "orm_jpeg_q": 85,
+    "emissive_jpeg_q": 92,
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "neg_zeros_remaining": 0
+  }
+}

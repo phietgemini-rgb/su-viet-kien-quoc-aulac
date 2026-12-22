@@ -1,0 +1,125 @@
+{
+  "job_id": "REFINE_PG30_v25",
+  "task_id": "PG30",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG30",
+  "worker_id": "pg30_2340",
+  "owner": "phiet.gemini@gmail.com",
+  "version": "25.0.0",
+  "schema_version": "25.0.0",
+  "wave": "v25",
+  "status": "PASS",
+  "score": 100.0,
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "started_at_utc": "2026-12-19T00:16:00Z",
+  "completed_at_utc": "2026-12-19T00:18:00Z",
+  "supersedes": {
+    "job_id": "REFINE_PG30_v24",
+    "version": "24.0.0",
+    "audit_pack_url": "https://drive.google.com/file/d/1--_NbgaxRkaqvlOF0DKMK0Fl7DwrKlYQ/view?usp=drivesdk",
+    "report_url": "https://drive.google.com/file/d/1z__KrC6Lyzk_3lcfAVWfnzPGgpAJN8Qo/view?usp=drivesdk"
+  },
+  "lock_lifecycle": {
+    "lock_file": "REFINE_PG30_v25.lock.json",
+    "lock_drive_url": "https://drive.google.com/file/d/1uGlPU4zfip0BSihNvEwCrd6MhHMTfReZ/view?usp=drivesdk",
+    "locked_at_utc": "2026-12-19T00:16:00Z",
+    "released_at_utc": "2026-12-19T00:18:00Z"
+  },
+  "deliverables": {
+    "audit_pack": {
+      "filename": "qa_buildings_env_audit_pack_v25.py",
+      "file_id": "1CAtkuf_E-6YzUvXVssOqqWjBglxnXEZT",
+      "url": "https://drive.google.com/file/d/1CAtkuf_E-6YzUvXVssOqqWjBglxnXEZT/view?usp=drivesdk",
+      "size_bytes": 133068,
+      "line_count": 2781,
+      "sha256": "9406df563550b73bddad15ebc42abe5c217adf3a0751b9361970b978619cea5d",
+      "resolver_range": "v110 -> v1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v25_qa.jpg",
+      "file_id": "11OEFAcpwdTpEkVEPl4FVtAizfBNV2NyG",
+      "url": "https://drive.google.com/file/d/11OEFAcpwdTpEkVEPl4FVtAizfBNV2NyG/view?usp=drivesdk",
+      "size_bytes": 797996,
+      "size_kb": 779.29,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4",
+      "sha256": "a7d885845db0000a99ef3d67e31e54de0852da354a08e15f7edd5da29dfab1df"
+    }
+  },
+  "v25_upgrade_summary": {
+    "triad_hard_gates_total": 80,
+    "triad_hard_gates_passed": 80,
+    "glb_gates": 44,
+    "json_gates": 18,
+    "jpg_gates": 18,
+    "self_tests_total": 76,
+    "self_tests_passed": 76,
+    "new_hard_gates_v25": [
+      {
+        "id": "G43_V25",
+        "gate": "G43_TANGENT_W_HANDEDNESS_AND_UNIT_XYZ_GUARD",
+        "domain": "GLB",
+        "self_test": "T73_GLB_G43_BAD_TANGENT_W",
+        "rule": "Present TANGENT VEC4 attributes must be finite with unit-length xyz (|len-1|<=0.05) and exact handedness w in {-1, +1} (|abs(w)-1|<=0.02)."
+      },
+      {
+        "id": "G44_V25",
+        "gate": "G44_TEXTURE_SAMPLER_AND_MIME_INTEGRITY_GUARD",
+        "domain": "GLB",
+        "self_test": "T74_GLB_G44_BAD_IMAGE_MIME",
+        "rule": "Embedded image MIME types must match PNG/JPEG binary magic headers and all glTF 2.0 sampler wrap/filter enums must be valid."
+      },
+      {
+        "id": "J18_V25",
+        "gate": "J18_VERSION_SEMVER_AND_NO_PLACEHOLDER_STRINGS_GUARD",
+        "domain": "JSON",
+        "self_test": "T75_JSON_J18_PLACEHOLDER_TOKEN",
+        "rule": "Top-level version/schema_version strings must follow SemVer and zero unfinished placeholder markers or bare ellipsis strings may exist."
+      },
+      {
+        "id": "I18_V25",
+        "gate": "I18_JPEG_EXIF_ORIENTATION_AND_RESOLUTION_CAP_GUARD",
+        "domain": "JPG",
+        "self_test": "T76_JPG_I18_OVERSIZED_RESOLUTION",
+        "rule": "QA contact sheets must satisfy max(w,h)<=1600, min(w,h)>=600, and upright EXIF orientation (Orientation==1 or absent)."
+      }
+    ]
+  },
+  "live_triad_benchmark": {
+    "all_pass": true,
+    "glb": {
+      "filename": "bld_house_l1_l3_v24.glb",
+      "source_url": "https://drive.google.com/file/d/1hguNyEpLLaWsP0_ewQCkuRxf9J70snhB/view?usp=drivesdk",
+      "sha256": "43c17a29214e02a49bf495e4c38188d0367492e4124c0f8b28f3102c31e8f53e",
+      "gates_passed": 44,
+      "gates_total": 44,
+      "size_bytes": 504688,
+      "total_tris": 3500,
+      "draw_calls": 1,
+      "normal_map_max_dev": 0.000046,
+      "bin_bloat_bytes": 0
+    },
+    "json": {
+      "filename": "waves_campaign_aulac_v24.json",
+      "source_url": "https://drive.google.com/file/d/1_2zY-4Sgk-_x8Rtvp0NBO_tCWKxuTmh0/view?usp=drivesdk",
+      "sha256": "1a5c8c276670965ff2eee5cb2e1be684bad1fcf36a6d42064d8367bf980f08ee",
+      "gates_passed": 18,
+      "gates_total": 18,
+      "top_level_keys": 124,
+      "depth": 8
+    },
+    "jpg": {
+      "filename": "PG30_audit_v25_qa.jpg",
+      "source_url": "https://drive.google.com/file/d/11OEFAcpwdTpEkVEPl4FVtAizfBNV2NyG/view?usp=drivesdk",
+      "sha256": "a7d885845db0000a99ef3d67e31e54de0852da354a08e15f7edd5da29dfab1df",
+      "gates_passed": 18,
+      "gates_total": 18,
+      "size_bytes": 797996,
+      "laplacian_sharpness": 8004.49,
+      "edge_density": 0.2291,
+      "bytes_per_pixel": 3.325,
+      "contrast_span_90": 0.6272,
+      "chroma_444": true
+    }
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "task_id": "REFINE_PG11_v24",
+  "asset_id": "PG11",
+  "asset_name": "bld_barracks_l1_l3_v24.glb",
+  "display_name": "Doanh Trai Quan Lac Viet L1-L3 (Au Lac Barracks)",
+  "version": "24.0.0",
+  "wave": "v24",
+  "worker_id": "pg11_4e8d",
+  "schedule_id": "AULAC_PG11",
+  "status": "COMPLETED_QA_PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "started_at_utc": "2026-12-19T00:09:15Z",
+  "completed_at_utc": "2026-12-19T00:13:21Z",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v24.0.0",
+    "script": "qa_buildings_env_audit_pack_v24.py",
+    "drive_file_id": "1--_NbgaxRkaqvlOF0DKMK0Fl7DwrKlYQ",
+    "sha256": "3081619406a068c596b68210f2fa16da2eedc5f56829cb564f0b4e1cc51cf977",
+    "triad_gates_total": 76,
+    "glb_gates": "42/42",
+    "jpg_gates": "17/17",
+    "json_gates": "17/17"
+  },
+  "timestamps": {
+    "started_at_utc": "2026-12-19T00:09:15Z",
+    "completed_at_utc": "2026-12-19T00:13:21Z"
+  },
+  "baseline_v23": {
+    "glb_filename": "bld_barracks_l1_l3_v23.glb",
+    "glb_drive_id": "1VozJ-iZgOSlVaXZUzehhv0M_VwiKSn8W",
+    "glb_size_bytes": 869560,
+    "glb_sha256": "93352f2845a4ce7d076911097903a709d06bca063da8285541c70147afe8829d",
+    "normal_map_max_dev": 0.000354,
+    "report_drive_id": "1Hsxn13O-9TSKLcoHCL6FYEgOixRvtfZM"
+  },
+  "deliverables": {
+    "lock_file": {
+      "filename": "REFINE_PG11_v24.lock.json",
+      "drive_id": "1tSq2w1vEWXItMfOPScX79gdPlyQ6PqAY",
+      "view_url": "https://drive.google.com/file/d/1tSq2w1vEWXItMfOPScX79gdPlyQ6PqAY/view?usp=drivesdk"
+    },
+    "glb": {
+      "filename": "bld_barracks_l1_l3_v24.glb",
+      "drive_id": "1PM0He1xUaTsO80wGRE9exQr8r0AUMrvj",
+      "view_url": "https://drive.google.com/file/d/1PM0He1xUaTsO80wGRE9exQr8r0AUMrvj/view?usp=drivesdk",
+      "size_bytes": 862332,
+      "size_kb": 842.12,
+      "delta_bytes_vs_v23": -7228,
+      "delta_pct_vs_v23": -0.83,
+      "sha256": "8352c15bbae4b3ddbc63b8bd34ed328b34fe3908add800f260f1b6638817111e"
+    },
+    "contact_sheet": {
+      "filename": "PG11_barracks_v24_qa.jpg",
+      "drive_id": "1fdWwM2-IEqmqfErNM5w-pIFGcMU7F-TA",
+      "view_url": "https://drive.google.com/file/d/1fdWwM2-IEqmqfErNM5w-pIFGcMU7F-TA/view?usp=drivesdk",
+      "size_bytes": 731436,
+      "sha256": "082aadb6f8055ee7ed910f90407ca5e6b4c3767f373647684bcb168df7023fe4",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4"
+    }
+  },
+  "v24_upgrades": [
+    "High-precision unit-sphere normal map lattice re-normalization reducing normal_map_max_dev from 0.000354 to 0.000077 (>4.5x tighter) with 0.0% negative-Z texels.",
+    "Lossless adaptive per-row PNG filter optimization (filters 0-4 + zlib level 9) shrinking normal_512 by 7,419 B and total GLB from 869,560 B to 862,332 B (-7,228 B / -0.83% vs v23) with 0 B binary bloat.",
+    "Float64 vertex NORMAL normalization (max_dev 3.885e-08) and VEC4 TANGENT re-orthonormalization (max_ortho_err 3.188e-08).",
+    "Verified Official PG30 v24.0.0 new hard gates: G41 UINT16 index dtype/bounds, G42 UINT8 normalized COLOR_0 AO (mean 0.8110), I17 JPEG chroma 4:4:4 & 4:3 aspect, and J17 UTF-8 clean & ISO8601 Z timestamps."
+  ],
+  "mesh_breakdown": [
+    {
+      "level": "Level_1",
+      "mesh_name": "Barracks_RecruitCamp_L1",
+      "triangles": 753,
+      "vertices": 1615,
+      "min_y": 0.0,
+      "max_y": 4.118,
+      "bbox_size": [
+        5.6,
+        4.118,
+        5.19
+      ]
+    },
+    {
+      "level": "Level_2",
+      "mesh_name": "Barracks_GarrisonHall_L2",
+      "triangles": 1056,
+      "vertices": 2253,
+      "min_y": 0.0,
+      "max_y": 5.797,
+      "bbox_size": [
+        6.917,
+        5.797,
+        5.71
+      ]
+    },
+    {
+      "level": "Level_3",
+      "mesh_name": "Barracks_RoyalGuardCitadel_L3",
+      "triangles": 1691,
+      "vertices": 3534,
+      "min_y": 0.0,
+      "max_y": 7.5935,
+      "bbox_size": [
+        7.74,
+        7.5935,
+        6.46
+      ]
+    }
+  ],
+  "geometry_and_pbr_metrics": {
+    "total_triangles": 3500,
+    "triangle_budget_max": 3500,
+    "total_vertices": 7402,
+    "draw_calls": 1,
+    "draw_calls_max": 4,
+    "normal_map_max_dev": 7.7e-05,
+    "normal_map_neg_z_pct": 0.0,
+    "vertex_normal_max_dev": 3.885e-08,
+    "max_ortho_err": 3.188e-08,
+    "vertex_ao_mean": 0.811,
+    "orm_roughness_mean": 0.6983,
+    "orm_metallic_mean": 0.1562
+  },
+  "png_sizes_bytes": {
+    "albedo_512": 181365,
+    "normal_512": 127828,
+    "orm_512": 116338,
+    "emissive_512": 25796
+  },
+  "glb_audit": {
+    "gates_passed": 42,
+    "gates_total": 42,
+    "status": "PASS"
+  },
+  "jpg_audit": {
+    "gates_passed": 17,
+    "gates_total": 17,
+    "status": "PASS"
+  },
+  "visual_inspection": {
+    "inspected": true,
+    "panels": 6,
+    "findings": "All 3 barracks tiers (L1 Recruit Camp, L2 Garrison Hall, L3 Royal Guard Citadel), L3 Front Elevation, L3 Rear-Right 3/4, and 4x512 PBR Atlas render cleanly with exact min_y=0.0 grounding, crisp terracotta/wood/stone/bronze contrast, active emissive braziers/torches, and zero typography artifacts."
+  }
+}

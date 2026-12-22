@@ -1,0 +1,60 @@
+{
+  "task_id": "REFINE_PG17_v31",
+  "asset_id": "PG17",
+  "category": "buildings",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0 — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg17_8a2f",
+  "run_number": 34,
+  "completed_at_utc": "2026-12-18T22:54:45Z",
+  "status": "PASS",
+  "pg30_hard_gates": {
+    "status": "PASS",
+    "errors": 0,
+    "warnings": 0,
+    "total_triangles": 3500,
+    "triangle_budget_max": 3500,
+    "budget_utilization_pct": 100.0,
+    "total_vertices": 5812,
+    "draw_calls": 4,
+    "draw_calls_max": 4,
+    "glb_size_bytes": 1033956,
+    "glb_size_kb": 1009.72,
+    "delta_vs_v30_bytes": -4208,
+    "glb_size_limit_mb": 1.5,
+    "index_component_type": "UNSIGNED_SHORT (5123)",
+    "vertex_color_ao": {
+      "attribute": "COLOR_0 (VEC4 UNSIGNED_BYTE normalized)",
+      "meshes_covered": "4/4",
+      "mean_ao": 0.7637
+    },
+    "crease_angle_deg": 38.0,
+    "nan_inf_count": 0,
+    "bad_normals_count": 0,
+    "normal_map_max_dev": 0.000231,
+    "bbox_min": [-4.9455, 0.0, -1.4691],
+    "bbox_max": [4.9455, 2.5769, 1.4691],
+    "pivot_xz": [0.0, 0.0],
+    "embedded_textures": 4,
+    "atlas_resolution": "512x512"
+  },
+  "semantic_nodes": {
+    "Trap_Bamboo_Pit": 1184,
+    "Trap_River_Stakes": 1010,
+    "Trap_Bronze_Caltrops": 944,
+    "Trap_Emissive_FX": 362
+  },
+  "v31_upgrades": [
+    "Projected all 512x512 lossless 24-bit RGB Normal pixels onto an exact 8-bit integer unit-hemisphere lattice, cutting normal_map_max_dev 4.46x from 0.001031 (v30) down to 0.000231.",
+    "Reduced GLB payload by 4,208 bytes (-0.41% vs v30) down to 1,009.72 KB while retaining 4/4 COLOR_0 Vertex AO and lossless 24-bit Normal map.",
+    "Deepened grounded contact Vertex AO near y=0.0 across 4/4 semantic meshes (mean_ao = 0.7637, range 0.52..1.00) for crisper AoE IV / Manor Lords silhouette grounding."
+  ],
+  "artifacts": {
+    "glb_file_id": "1Wo22_zlpwnAl6mNxpGAdL7CmOc4Q-Ap5",
+    "glb_url": "https://drive.google.com/file/d/1Wo22_zlpwnAl6mNxpGAdL7CmOc4Q-Ap5/view?usp=drivesdk",
+    "glb_sha256": "1a7cc555085b48f99c3d110e55e5dfd40363d0e3453c8887899d2e0c1f146bed",
+    "qa_contact_sheet_id": "1F7OyvWGBKI8M_MXQLKFdtIBcoTbAUDBd",
+    "qa_contact_sheet_url": "https://drive.google.com/file/d/1F7OyvWGBKI8M_MXQLKFdtIBcoTbAUDBd/view?usp=drivesdk",
+    "lock_file_id": "1iKWw-y6cuPrOfO0alOCswMxZ6rLZC7vh"
+  }
+}

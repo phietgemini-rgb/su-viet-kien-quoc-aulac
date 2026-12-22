@@ -1,0 +1,101 @@
+{
+  "task_id": "REFINE_PG18_v13",
+  "asset_code": "PG18",
+  "asset_name": "Cầu gỗ & cầu đá nối 3 vòng thành Cổ Loa L1–L3 (14m x 6m)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC PG18",
+  "worker_id": "pg18_b4c7",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_BUILDING",
+  "category": "buildings",
+  "version": "v13",
+  "baseline_version": "v12",
+  "baseline_report_ids": [
+    "1ia0xQt9MSjt_Ir0zl7e5TYi4XvjAyqtt",
+    "1pfjq5EeM5J2Zg0xr2w4yOEXgItd28-iR"
+  ],
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "status": "PASS",
+  "qa_score": 100,
+  "completed_at_utc": "2026-12-18T03:53:05Z",
+  "deliverables": {
+    "glb_filename": "bld_bridge_wooden_stone_v13.glb",
+    "glb_drive_id": "1GIGexJjm7qCaAuHm__AlqdxMA69T9EnY",
+    "glb_drive_url": "https://drive.google.com/file/d/1GIGexJjm7qCaAuHm__AlqdxMA69T9EnY/view?usp=drivesdk",
+    "glb_size_bytes": 535764,
+    "glb_sha256": "2d98a0fcd735a60383d9a1ea7bf16e6843c63fc609cb548790d3b528656212a8",
+    "qa_image_filename": "PG18_bridge_v13_qa.jpg",
+    "qa_image_drive_id": "1xF2aJV4DO8Srwkz9DBU9RXVm2pcChAvI",
+    "qa_image_drive_url": "https://drive.google.com/file/d/1xF2aJV4DO8Srwkz9DBU9RXVm2pcChAvI/view?usp=drivesdk",
+    "qa_image_size_bytes": 624071,
+    "qa_image_resolution": "1600x1060",
+    "qa_image_format": "JPEG Q95 (6-panel contact sheet)",
+    "qa_image_sha256": "d68c80aaefbc7e6db0255abe72a6a087403ec2a92ce39bf3b0b1380764d05715",
+    "lock_drive_id": "1plNCvS7wCYAxR3YYs0bkAjCYRqjDQdRN"
+  },
+  "geometry_and_pbr_metrics": {
+    "hierarchy": [
+      "CoLoa_Bridge_Root/Level_1/Bridge_Timber_L1",
+      "CoLoa_Bridge_Root/Level_2/Bridge_StoneArch_L2",
+      "CoLoa_Bridge_Root/Level_3/Bridge_RoyalPavilion_L3"
+    ],
+    "total_tris": 3350,
+    "poly_budget_max": 3500,
+    "tris_by_level": {
+      "Level_1": 764,
+      "Level_2": 948,
+      "Level_3": 1638
+    },
+    "total_verts": 6465,
+    "verts_by_level": {
+      "Level_1": 1482,
+      "Level_2": 1802,
+      "Level_3": 3181
+    },
+    "index_type": "UINT16",
+    "draw_calls_per_level": 1,
+    "total_draw_calls": 3,
+    "material_count": 1,
+    "material_name": "mat_coloa_bridge_pbr_v13",
+    "smooth_vertex_ratio": 0.6708,
+    "crease_angle_deg": 38,
+    "tangent_space": "MikkTSpace VEC4 explicit orthonormal",
+    "max_ortho_err": 4.455e-08,
+    "texture_atlas": {
+      "resolution": "512x512",
+      "tiles": 8,
+      "format": "Pure Lossless PNG (0 JPEG)",
+      "albedo_bytes": 31960,
+      "normal_bytes": 140768,
+      "orm_bytes": 22610,
+      "emissive_bytes": 5746,
+      "normal_map_max_dev": 0.00554,
+      "normal_map_mean_z": 0.9731,
+      "orm_ao_mean": 216.1,
+      "orm_rough_mean": 157.4
+    },
+    "bounds_meters": {
+      "Level_1": {"min": [-3.1, 0.0, -7.05], "max": [3.1, 3.05, 7.05]},
+      "Level_2": {"min": [-3.75, 0.0, -7.0], "max": [3.75, 4.59, 7.0]},
+      "Level_3": {"min": [-4.1, 0.0, -7.1], "max": [4.1, 7.46, 7.1]},
+      "min_y_all_levels": 0.0
+    },
+    "hard_gates": {
+      "up_axis": "+Y",
+      "forward_axis": "+Z",
+      "scale_unit": "1m",
+      "pivot": [0.0, 0.0, 0.0],
+      "nan_inf_oob_count": 0
+    }
+  },
+  "delta_vs_v12": {
+    "glb_size_vs_v12_3level_pct": -32.44,
+    "glb_size_vs_v12_single_pct": -14.39,
+    "total_verts_vs_v12_3level_pct": -25.95,
+    "upgrades": [
+      "Hợp nhất hệ tiến trình 3 cấp độ L1–L3 (Cầu gỗ lim dã chiến -> Cầu đá 3 vòm trụ rẽ nước -> Cầu Thượng Gia Hạ Kiều Hoàng Gia Cổ Loa) trong cùng 1 tệp GLB nhẹ chỉ 523.2 KB (-32.4% so với v12 3 cấp 774.5 KB và -14.4% so với v12 1 cấp 611.2 KB).",
+      "Mượt hóa 67.1% số đỉnh (crease 38°) cùng tiếp tuyến trực chuẩn MikkTSpace VEC4 (sai số trực giao 4.46e-8), giảm 25.9% số đỉnh (8,730 -> 6,465) trong khi nâng chi tiết lên 3,350/3,500 tris.",
+      "Đình Cầu L3 bổ sung mái ngói mũi hài cong hình thuyền, nóc đồng nâng +9cm triệt tiêu z-fighting, chóp Chim Lạc đồng Đông Sơn, 2 phù điêu Mặt Trời Đông Sơn ở hồi mái, 4 cờ hiệu lụa đỏ Lạc Việt và 12 đèn lồng phát sáng Emissive cho Đêm Công Thành (PG28)."
+    ]
+  }
+}

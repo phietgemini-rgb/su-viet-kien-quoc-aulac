@@ -1,0 +1,92 @@
+{
+  "task_id": "REFINE_PG27_v113",
+  "base_task_id": "PG27",
+  "account": "phiet.gemini@gmail.com",
+  "worker_id": "pg27_2d53",
+  "completed_at_utc": "2026-12-22T10:55:45Z",
+  "status": "PASS_100_PCT",
+  "milestone": "v113 QUAD-SUB2.7E12 + SUB-4.0E14 ORTHO",
+  "glb_telemetry": {
+    "file": "env_coloa_heightmap.glb",
+    "bytes": 179764,
+    "bloat_bytes": 0,
+    "sha256": "8a49dfcd7cc4a21862d6568af62f82362cdf6ae4bab8c5932c67a1b1f863b510",
+    "triangles": 1490,
+    "vertices": 809,
+    "draw_calls": 2,
+    "buffer_views": 9,
+    "nan_inf_count": 0,
+    "forsyth_lru32": {
+      "CoLoa_Terrain": {
+        "misses": 976,
+        "acmr": 0.6694,
+        "atvr": 1.2449
+      },
+      "HoangGiang_Water": {
+        "misses": 25,
+        "atvr": 1.0
+      }
+    }
+  },
+  "tbn_pareto_audit": {
+    "unique_vertices_updated": 55,
+    "max_angular_delta_rad": 0.095177,
+    "regressions": 0,
+    "CoLoa_Terrain_v112": {
+      "n_unit_max": 1.9881873924987303e-12,
+      "t_unit_max": 2.3085977574055505e-12,
+      "nt_ortho_max": 4.574118861455645e-14,
+      "det_dev_max": 2.667421838964401e-12
+    },
+    "CoLoa_Terrain_v113": {
+      "n_unit_max": 1.738165167353145e-12,
+      "t_unit_max": 1.9984014443252818e-12,
+      "nt_ortho_max": 3.956969300833446e-14,
+      "det_dev_max": 2.667421838964401e-12
+    },
+    "improvement_pct_vs_v112": {
+      "n_unit_max": -12.58,
+      "t_unit_max": -13.44,
+      "nt_ortho_max": -13.49,
+      "det_dev_max": 0.0
+    },
+    "HoangGiang_Water_v113": {
+      "n_unit_max": 0.0,
+      "t_unit_max": 0.0,
+      "nt_ortho_max": 0.0,
+      "det_dev_max": 0.0
+    },
+    "top10_next_bottlenecks": [
+      644,
+      386,
+      236,
+      507,
+      582,
+      662,
+      359,
+      411,
+      86,
+      239
+    ]
+  },
+  "pbr_textures_audit": {
+    "count": 7,
+    "format": "24-bit Lossless RGB PNG",
+    "max_res": 512,
+    "pixel_diff": 0,
+    "night_emissive_anchors": 342,
+    "max_normal_dev": 0.003868
+  },
+  "layout_json": {
+    "file": "env_coloa_terrain_layout.json",
+    "schema_version": "113.0.0",
+    "bytes": 1675356
+  },
+  "qa_contact_sheet": {
+    "file": "PG27_terrain_qa_v113.jpg",
+    "dimensions": "1600x1040",
+    "quality": 95,
+    "subsampling": "4:4:4",
+    "bytes": 509887
+  }
+}

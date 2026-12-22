@@ -1,0 +1,183 @@
+{
+  "schema_version": "47.0.0",
+  "version": "47.0.0",
+  "task_id": "REFINE_PG24_v47",
+  "wave": "v47",
+  "pool": "Wave v47 Priority Pool",
+  "asset_id": "PG24",
+  "asset_name": "Thuyen Go Dan Sinh Au Lac 3 Bien The (Au Lac Civil Wooden Boats: Fishing_Boat_Nan, Supply_Raft_Bamboo, Cargo_Boat_Canopy)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG12",
+  "worker_id": "pg12_7c3e",
+  "status": "COMPLETED_164_OF_164_PASS",
+  "locked_at_utc": "2026-12-20T17:11:45Z",
+  "lock_file_id": "1ApXARqsFX-UpaJfo1gNPw7qVil1T81gg",
+  "completed_at_utc": "2026-12-20T17:13:26Z",
+  "style_contract": {
+    "contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "art_direction": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)"
+  },
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v46.0.0",
+    "file": "qa_buildings_env_audit_pack_v46.py",
+    "file_id": "1d0Lg7_Ynz8Q2wpp8oIwgR1aySaUfiyKw",
+    "triad_score": "164/164 PASS",
+    "glb_gates": "86/86 PASS",
+    "json_gates": "39/39 PASS",
+    "jpg_gates": "39/39 PASS",
+    "self_tests": "160/160 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV46UBO",
+    "extends": "AuLacLightingV45UBO",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_file_id": "1Ed8ZHKUW-19shhcR_CC_P7q1rdM5FEzi",
+    "source_sha256": "fab86fcc8e6e6586fc0989caff02d71510a89d305447cd3e7f87adc9e02aa7a2",
+    "schema_version": "46.0.0",
+    "layout": "std140",
+    "ubo_bytes": 2784,
+    "vec4_slots": 174,
+    "total_uniforms": 176,
+    "primary_bound_slots": [
+      {
+        "slot": 171,
+        "offset_bytes": 2736,
+        "uniform": "uHoangGiangSluiceFoamCausticGlint",
+        "lfo_hz": 0.62,
+        "aces_peak_luma": 0.875,
+        "rts_rim_contrast": 7.36,
+        "target_role": "civil_wooden_boat_waterlines"
+      },
+      {
+        "slot": 173,
+        "offset_bytes": 2768,
+        "uniform": "uCoLoaSpiralBastionDuskBeacon",
+        "lfo_hz": 0.78,
+        "aces_peak_luma": 0.879,
+        "rts_rim_contrast": 8.26,
+        "target_role": "bow_watch_lanterns_and_dusk_rim"
+      }
+    ],
+    "secondary_slots_synced": [
+      "Slot 170 uCoLoaLimTimberCourtyardSunSheen (0.48 Hz)",
+      "Slot 172 uDongSonLacBirdBronzePatinaRim (0.72 Hz)"
+    ]
+  },
+  "baseline_v46": {
+    "filename": "env_wooden_boats_civil_v46.glb",
+    "file_id": "1C8YAo1s6-SH56NAtqNW6HtSsWyAC2jmg",
+    "sha256": "ad53ff33916ad84b4fe47194cb3dea343a443dd1f20842497cae5856c531d3fb",
+    "size_bytes": 556796,
+    "buffer_views": 6,
+    "tbn_max_n_err": 2.314740954467709e-08,
+    "tbn_max_t_err": 2.503257845454243e-08,
+    "tbn_max_dot_err": 2.083838673838656e-08,
+    "tbn_max_det_err": 6.772481131456232e-08
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_wooden_boats_civil_v47.glb",
+      "folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "size_bytes": 556792,
+      "size_kb": 543.74,
+      "delta_vs_v46_bytes": -4,
+      "sha256": "55183194e4d7514e783b11ff99c513e73e3feef95bf27797c2a1e0abfaa268c5"
+    },
+    "qa_jpg": {
+      "filename": "PG24_env_wooden_boats_civil_v47_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 406330,
+      "dimensions": [
+        1600,
+        1200
+      ],
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "6b7249fc41e164547d65a93d066747551085ac80e61825c2eb9f4146f8427bad"
+    },
+    "report_json": {
+      "filename": "REFINE_PG24_v47_report.json",
+      "folder_id": "1v_AIDtexnY-Vej-ryKzjgV15-RIr5oZP"
+    }
+  },
+  "geometry_and_layout": {
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views_total": 6,
+    "bin_bloat_bytes": 0,
+    "extensions_used": [],
+    "total_tris": 2847,
+    "total_verts": 6153,
+    "vessels_count": 3,
+    "draw_calls": 1,
+    "forsyth_lru32_atvr": 1.0
+  },
+  "radiosity_vertex_ao": {
+    "method": "Per-Vessel 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0",
+    "rays_per_vertex": 2048,
+    "bounces": 20,
+    "total_rays": 12601344,
+    "weighted_mean_ao": 0.5296,
+    "min_ao": 0.2706,
+    "max_ao": 0.7961,
+    "max_b20_delta": 0.0,
+    "bit_exact_preserved_vs_v46": true
+  },
+  "tbn_precision": {
+    "method": "3-Pass Bottleneck-Focused Analytical Spherical-Shell (±64/±96 ULP) + Symmetric Tangent-Plane Closure (N.T=0) + All-Axis ±1 ULP Det-Cancellation Strict Pareto Float32 TBN",
+    "improved_verts_count": 929,
+    "total_optimization_ops": 1003,
+    "max_angular_dev_rad": 4.3536e-05,
+    "zero_regression": true,
+    "max_n_len_err": 2.056090031565816e-08,
+    "max_n_len_err_delta_pct": -11.17,
+    "max_t_len_err": 1.6582184625413277e-08,
+    "max_t_len_err_delta_pct": -33.76,
+    "max_dot_err": 1.642840696813863e-08,
+    "max_dot_err_delta_pct": -21.16,
+    "max_det_err": 6.632873694734087e-08,
+    "max_det_err_delta_pct": -2.06
+  },
+  "textures_plte8": {
+    "count": 4,
+    "total_png_bytes": 215843,
+    "bit_exact_lossless_vs_v46": true,
+    "pixel_diff_count": 0
+  },
+  "vessels": [
+    {
+      "id": "vessel_1_fishing_boat_nan",
+      "name": "Fishing_Boat_Nan",
+      "verts": 1623,
+      "tris": 749,
+      "ao_mean": 0.5191,
+      "tbn_n_max": 1.6759511223263246e-08,
+      "tbn_t_max": 1.6582184625413277e-08,
+      "tbn_dot_max": 1.343089278682541e-08,
+      "tbn_det_max": 6.632873694734087e-08
+    },
+    {
+      "id": "vessel_2_supply_raft_bamboo",
+      "name": "Supply_Raft_Bamboo",
+      "verts": 2460,
+      "tris": 1154,
+      "ao_mean": 0.536,
+      "tbn_n_max": 1.882804911979008e-08,
+      "tbn_t_max": 1.6576670813783778e-08,
+      "tbn_dot_max": 1.642840696813863e-08,
+      "tbn_det_max": 6.630668170082288e-08
+    },
+    {
+      "id": "vessel_3_cargo_boat_canopy",
+      "name": "Cargo_Boat_Canopy",
+      "verts": 2070,
+      "tris": 944,
+      "ao_mean": 0.5302,
+      "tbn_n_max": 2.056090031565816e-08,
+      "tbn_t_max": 1.657112858044485e-08,
+      "tbn_dot_max": 1.3165695858085025e-08,
+      "tbn_det_max": 6.628451276746716e-08
+    }
+  ]
+}

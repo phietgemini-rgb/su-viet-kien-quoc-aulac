@@ -1,0 +1,89 @@
+{
+  "schema_version": "18.0",
+  "job_id": "REFINE_PG18_v18",
+  "task_id": "PG18",
+  "wave": "v18",
+  "lane": "ASSET_BUILDING",
+  "title": "Nâng cấp Stylized PBR v18.0 — Cầu gỗ & cầu đá nối 3 vòng thành Cổ Loa L1–L3 (14m x 8m)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG14",
+  "worker_id": "pg14_ce77",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASSED",
+  "qa_score": 100,
+  "triad_standard": "PG30 v17/v18 16/16 Triad Hard Gates PASS",
+  "supersedes_report_id": "1YZ767d-YriID6RVCG09AACEHV7Rje9Ew",
+  "completed_at_utc": "2026-12-18T12:30:30Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_bridge_wooden_stone_v18.glb",
+      "drive_file_id": "1a4mKRxKbB4f9P_Xyr_3bpJ_VbTTnEDdP",
+      "drive_url": "https://drive.google.com/file/d/1a4mKRxKbB4f9P_Xyr_3bpJ_VbTTnEDdP/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 679364,
+      "size_kb": 663.44,
+      "sha256": "1e3eec56481916bf83eda26496d1c7dc9471ce6b0606d288ea68f36b15b96692"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG18_bridge_v18_qa.jpg",
+      "drive_file_id": "1AEiNClZjYrfsj704miwTsq50Xh81XYAK",
+      "drive_url": "https://drive.google.com/file/d/1AEiNClZjYrfsj704miwTsq50Xh81XYAK/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1080",
+      "quality": "JPEG Q95",
+      "size_bytes": 791657,
+      "panels": 6,
+      "visually_inspected": true,
+      "displayed_inline": true
+    },
+    "lock_file_id": "1Py4PfY2had33Nbj2RUeefQFPXt_xb8TS"
+  },
+  "metrics": {
+    "gltf_version": 2,
+    "strict_core_zero_extensions": true,
+    "index_type": "UINT16",
+    "hierarchy": [
+      "CoLoa_Bridge_Root/Level_1/Bridge_Timber_L1",
+      "CoLoa_Bridge_Root/Level_2/Bridge_StoneArch_L2",
+      "CoLoa_Bridge_Root/Level_3/Bridge_RoyalPavilion_L3"
+    ],
+    "total_triangles": 3484,
+    "poly_budget_max": 3500,
+    "budget_utilization_pct": 99.54,
+    "total_vertices": 4788,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "materials": ["Mat_CoLoa_Bridge_StylizedPBR_v18"],
+    "single_sided_all_materials": true,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "p95_welded_dihedral_deg": 35.98,
+    "max_welded_dihedral_deg": 36.0,
+    "welded_dihedral_gt38_pct": 0.0,
+    "welded_dihedral_gt55_pct": 0.0,
+    "pivot_min_y_m": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 5.01e-08,
+    "max_tangent_len_err": 2.96e-08,
+    "buffer_views_used": "19/19",
+    "pbr_atlas": "4/4 Pure Lossless 512x512 PNG (0 JPEG, Albedo 162.9KB, Normal 133.6KB, ORM 109.4KB, Emissive 8.2KB)",
+    "normal_map_max_dev": 0.002964,
+    "normal_map_mean_z": 0.9955,
+    "normal_map_neg_z_pct": 0.0,
+    "orm_metal_max": 0.922,
+    "emissive_kelvin": 2250,
+    "hard_gates_passed": "16/16",
+    "levels": {
+      "Level_1": {"tris": 908, "verts": 1362, "min_xyz": [-2.78, 0.0, -7.0], "max_xyz": [2.78, 2.47, 7.0]},
+      "Level_2": {"tris": 908, "verts": 1310, "min_xyz": [-3.87, 0.0, -7.0], "max_xyz": [3.87, 5.50, 7.0]},
+      "Level_3": {"tris": 1668, "verts": 2116, "min_xyz": [-4.34, 0.0, -7.0], "max_xyz": [4.34, 8.85, 7.0]}
+    }
+  },
+  "v18_upgrades_over_v17": [
+    "Tăng +45,9% mật độ chi tiết kiến trúc 3 cấp lên 3,484/3,500 tris (99,54% ngân sách so với 2,388 tris ở v17) vẫn giữ đúng 1 Draw Call/cấp (19/19 bufferViews, UINT16): bổ sung giàn thanh giằng chữ X & cọc gỗ lim tròn mượt L1 (908 tris), 3 vòm đá cong thực thụ kèm trụ mũi rẽ dòng lục giác, tường thành răng cưa & cổng gác mái ngói L2 (908 tris), và Lầu Mái Cong 2 Tầng sơn son thếp vàng cao 8,85m kèm 4 đèn lồng lụa + 4 đài lửa đồng 2250K L3 (1,668 tris).",
+    "Duy trì chuẩn lưới mượt 0,00% góc nhị diện hàn > 38 độ và 0,00% > 55 độ (max 36,0 độ, p95 35,98 độ), 0 tam giác suy biến 3D/UV, sai số trực giao MikkTSpace VEC4 TANGENT 5,01e-08 và tâm neo đáy chính xác (0.0, 0.0, 0.0) cho cả 3 cấp độ L1–L3.",
+    "Tối ưu trọn bộ 4/4 Pure Lossless 512x512 PNG PBR Atlas (0 JPEG): giảm dung lượng Normal Map -41,7% (133,6 KB so với 229,0 KB ở v17) nhưng vẫn giữ chuẩn đơn vị lưới 3x3 max_dev = 0,002964 (< 0,003), mean_z = 0,9955, 0,0% neg Z, đồng thau Đông Sơn metallic 0,922 và kênh Emissive Night-Siege 2250K 0px-bleed."
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "schema_version": "2.1.0",
+  "job_id": "REFINE_PG29_v97",
+  "worker_id": "pg29_8c3e",
+  "lane": "ASSET_ENV_QA",
+  "asset_name": "Mũi tên đồng 3 cạnh, loạt Nỏ Thần & sóng nước Trống Đồng",
+  "timestamp_utc": "2026-12-21T14:19:00Z",
+  "status": "PASS",
+  "style_contract": {
+    "version": "2.0.0",
+    "style": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords)",
+    "project_config_version": "2.1.0"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "vfx_projectiles_traps_v97.glb",
+      "drive_file_id": "10-7jPOFGHWKzaI4hWkoNJUUroGaqNs4B",
+      "url": "https://drive.google.com/file/d/10-7jPOFGHWKzaI4hWkoNJUUroGaqNs4B/view?usp=drivesdk",
+      "size_bytes": 538956,
+      "size_kb": 526.32,
+      "delta_bytes_vs_v96": 0,
+      "sha256": "061fe386a57911c5f1f2dda533f5274090b2b8b04c95a8303db00f460b3a82c2"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG29_vfx_v97_qa.jpg",
+      "drive_file_id": "1kULJ7osJiml1n_39NwpKvm15NtPx4yyU",
+      "url": "https://drive.google.com/file/d/1kULJ7osJiml1n_39NwpKvm15NtPx4yyU/view?usp=drivesdk",
+      "size_bytes": 560897,
+      "resolution": "1600x1040",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_present": true,
+      "visual_inspection": "PASS"
+    }
+  },
+  "geometry_and_pbr": {
+    "format": "glTF 2.0 Core Binary (.glb)",
+    "extensions_count": 0,
+    "triangles": 1500,
+    "vertices": 1771,
+    "draw_calls": 3,
+    "buffer_views": 10,
+    "vbo_stride_bytes": 52,
+    "ibo_type": "UINT16",
+    "atvr": 1.0,
+    "textures_embedded": "8/8 512x512 PLTE8 PNG lossless (433,622 B)",
+    "normal_png_unit_dev": 0.000015,
+    "radiosity_ao": {
+      "rays_per_vertex": 4096,
+      "bounces": 10,
+      "total_rays": 7254016,
+      "b10_delta": 1.534e-07,
+      "mean_ao": 0.7082,
+      "min_ao": 0.6196
+    },
+    "nodes": [
+      {
+        "name": "Bolt_Bronze_3Wing",
+        "triangles": 288,
+        "vertices": 378
+      },
+      {
+        "name": "Volley_Divine_Crossbow_5",
+        "triangles": 732,
+        "vertices": 1031
+      },
+      {
+        "name": "Wave_Water_Bronze_Drum",
+        "triangles": 480,
+        "vertices": 362
+      }
+    ]
+  },
+  "tbn_precision_upgrade": {
+    "milestone": "GLOBAL QUAD-SUB1.13E11 & TRIPLE-SUB1.09E11 & SUB-1.08E11 TANGENT; Bolt_Bronze_3Wing SUB-1.0E11 DETDEV; Volley_Divine_Crossbow_5 FULL QUAD-SUB1.09E11; Wave_Water_Bronze_Drum FULL QUAD-SUB1.0E11",
+    "vertices_improved": 59,
+    "vertices_targeted": 103,
+    "regressions": 0,
+    "runtime_seconds": 144.4,
+    "global": {
+      "normal_len_err": 1.1202e-11,
+      "tangent_len_err": 1.0719e-11,
+      "tangent_len_delta_pct": -1.5,
+      "ortho_nt_err": 1.0890e-11,
+      "det_dev_err": 1.0839e-11
+    },
+    "per_mesh": {
+      "Bolt_Bronze_3Wing": {
+        "improved": "15/24",
+        "unique_improved": 23,
+        "normal_len_err": 1.1202e-11,
+        "tangent_len_err": 1.0470e-11,
+        "ortho_nt_err": 1.0890e-11,
+        "det_dev_err": 9.9893e-12,
+        "det_dev_delta_pct": -7.61,
+        "badge": "SUB-1.0E11 DETDEV"
+      },
+      "Volley_Divine_Crossbow_5": {
+        "improved": "44/79",
+        "unique_improved": 73,
+        "normal_len_err": 1.0604e-11,
+        "tangent_len_err": 1.0719e-11,
+        "tangent_len_delta_pct": -1.5,
+        "ortho_nt_err": 1.0804e-11,
+        "ortho_nt_delta_pct": -0.53,
+        "det_dev_err": 1.0839e-11,
+        "badge": "FULL QUAD-SUB1.09E11"
+      },
+      "Wave_Water_Bronze_Drum": {
+        "improved": "0/0",
+        "normal_len_err": 9.0628e-12,
+        "tangent_len_err": 9.7975e-12,
+        "ortho_nt_err": 9.8674e-12,
+        "det_dev_err": 9.9947e-12,
+        "badge": "HISTORIC FULL QUAD-SUB1.0E11"
+      }
+    }
+  },
+  "pg30_official_audit": {
+    "pack_version": "67.0.0",
+    "pack_filename": "qa_buildings_env_audit_pack_v67.py",
+    "pack_drive_file_id": "1fESZu2gQoG8NIiMWRGEh_k6xMupqn1x5",
+    "glb_gates_total": "128/128",
+    "glb_gates_g61_g128": "68/68",
+    "glb_all_pass": true,
+    "jpg_gates_total": "60/60",
+    "jpg_gates_range": "I1-I60",
+    "jpg_all_pass": true
+  }
+}

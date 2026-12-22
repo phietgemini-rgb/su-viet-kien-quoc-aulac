@@ -1,0 +1,180 @@
+{
+  "version": "57.0.0",
+  "schema_version": "66.0.0",
+  "job_id": "REFINE_PG14_v57",
+  "task_id": "PG14",
+  "wave": "v57",
+  "pool": "MAINLINE_BUILDINGS_HOME_FLAGSHIP",
+  "worker_id": "pg14_70aa",
+  "schedule": "AULAC_PG14",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-21T12:28:40Z",
+  "completed_at_utc": "2026-12-21T12:32:57Z",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "asset": {
+    "filename": "bld_crossbow_tower_l1_l3_v57.glb",
+    "drive_file_id": "1tEEAYS1O3oinEzzGQsTtzg9jPyaPgKl9",
+    "drive_url": "https://drive.google.com/file/d/1tEEAYS1O3oinEzzGQsTtzg9jPyaPgKl9/view?usp=drivesdk",
+    "baseline_filename": "bld_crossbow_tower_l1_l3_v56.glb",
+    "baseline_drive_file_id": "1j7Mzg-tg-NYxFM5i2J4nz_iBbKG7J41e",
+    "category": "buildings",
+    "title_vi": "Tháp Nỏ Thần Liên Châu Cổ Loa L1–L3 + Turret",
+    "file_size_bytes": 537836,
+    "byte_delta_vs_v56": 0,
+    "json_chunk_bytes": 4972,
+    "bin_chunk_bytes": 532836,
+    "bin_delta_bytes": 0,
+    "sha256": "d721da652ad3ad88bb0ebc8eb6df843fa82ba04bd221791bd0d2cddfd9968cc5",
+    "meshes": 4,
+    "triangles": 3376,
+    "vertices": 6932,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "turret_pivot_m": [
+      0.0,
+      5.74,
+      0.0
+    ],
+    "radiosity_ao_mean": 0.4164,
+    "textures": "4/4 PLTE8 PNG lossless embedded",
+    "textures_total_bytes": 152110,
+    "per_mesh": [
+      {
+        "name": "Level_1_Mesh",
+        "verts": 1517,
+        "tris": 742,
+        "ao_mean": 0.3615,
+        "tbn": {
+          "max_eN": 3.1580449366686025e-10,
+          "max_eT": 3.3377745012330706e-10,
+          "max_eNT": 2.0555868118776743e-10,
+          "max_eDet": 3.161837458520722e-10
+        }
+      },
+      {
+        "name": "Level_2_Mesh",
+        "verts": 1329,
+        "tris": 638,
+        "ao_mean": 0.3703,
+        "tbn": {
+          "max_eN": 2.7604929453417526e-10,
+          "max_eT": 3.0504088144311936e-10,
+          "max_eNT": 2.0071688755507466e-10,
+          "max_eDet": 2.773326013283395e-10
+        }
+      },
+      {
+        "name": "Level_3_Mesh",
+        "verts": 2269,
+        "tris": 1122,
+        "ao_mean": 0.4433,
+        "tbn": {
+          "max_eN": 3.236979573273402e-10,
+          "max_eT": 3.189370989531426e-10,
+          "max_eNT": 2.0005197498562666e-10,
+          "max_eDet": 2.977991186980944e-10
+        }
+      },
+      {
+        "name": "turret_Mesh",
+        "verts": 1817,
+        "tris": 874,
+        "ao_mean": 0.4624,
+        "tbn": {
+          "max_eN": 2.9634295017899603e-10,
+          "max_eT": 3.169285944792932e-10,
+          "max_eNT": 2.0326773597645342e-10,
+          "max_eDet": 2.936806353659449e-10
+        }
+      }
+    ]
+  },
+  "tbn_optimization": {
+    "method": "Vectorized Exact-Unit Float32 Grid + Analytical Orthogonal Circle + +/-1 ULP Det-Cancellation Strict Pareto Ultra-Sniper",
+    "baseline_v56": {
+      "max_eN": 3.291020789220056e-10,
+      "max_eT": 3.354720945480949e-10,
+      "max_eNT": 2.0745755113793507e-10,
+      "max_eDet": 3.4762281941880246e-10
+    },
+    "upgraded_v57": {
+      "max_eN": 3.236979573273402e-10,
+      "max_eT": 3.3377745012330706e-10,
+      "max_eNT": 2.0555868118776743e-10,
+      "max_eDet": 3.161837458520722e-10
+    },
+    "delta_pct": {
+      "max_eN": -1.64,
+      "max_eT": -0.51,
+      "max_eNT": -0.92,
+      "max_eDet": -9.04
+    },
+    "unique_groups_improved": 401,
+    "total_groups": 1497,
+    "improved_vertices": 1078,
+    "max_angular_deviation_rad": 0.001246533328,
+    "regression_count": 0,
+    "axes_improved": 4
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV57UBO",
+    "spec_drive_file_id": "1p5tijzmYUTKD0oUlLF-MhBPhO7It1B43",
+    "ubo_bytes": 3488,
+    "vec4_slots": 218,
+    "total_uniforms": 220,
+    "active_slots": "214-217",
+    "primary_slot": {
+      "slot": 216,
+      "offset_bytes": 3456,
+      "uniform": "uDongSonBronzeHalberdNoonGlint",
+      "lfo_hz": 0.5,
+      "aces_peak_luma": 0.887,
+      "rts_rim_contrast": 8.48
+    },
+    "secondary_slots": [
+      {
+        "slot": 217,
+        "offset_bytes": 3472,
+        "uniform": "uCoLoaPalaceGateNightBrazierRim",
+        "lfo_hz": 0.58,
+        "aces_peak_luma": 0.891,
+        "rts_rim_contrast": 8.92
+      },
+      {
+        "slot": 214,
+        "offset_bytes": 3424,
+        "uniform": "uCoLoaInnerMoatLotusDawnMist",
+        "lfo_hz": 0.26,
+        "aces_peak_luma": 0.88,
+        "rts_rim_contrast": 7.28
+      }
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG14_crossbow_tower_l1_l3_v57_qa.jpg",
+    "drive_file_id": "1XTZBq0HqkM_4bQZ7xP5tZNzYTNmfXn-j",
+    "drive_url": "https://drive.google.com/file/d/1XTZBq0HqkM_4bQZ7xP5tZNzYTNmfXn-j/view?usp=drivesdk",
+    "file_size_bytes": 574472,
+    "resolution": "1600x1200",
+    "subsampling": "4:4:4",
+    "jpeg_quality": 95,
+    "exif_orientation": 1,
+    "sha256": "537bcd593d81e53363e5a724637e0ac698f928bac6cd547151b38ea55e68ce10",
+    "visual_inspection": "PASS (0 clipping, 0 overlap via view_file)"
+  },
+  "audit_certification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v66.py",
+    "audit_pack_file_id": "10VsZ1Rn-TpnEagLdv6yTpKy-xyxJmaQW",
+    "audit_pack_sha256": "1eb57ae2468fd16eace9dcfa966b9ee94ac0c395d2bd18cbdb14b4722eab1f57",
+    "audit_pack_version": "66.0.0",
+    "milestone": "244/244 Triad Hard Gates (126 GLB + 59 JSON + 59 JPG)",
+    "glb_gates": "126/126 PASS",
+    "jpg_gates": "59/59 PASS",
+    "json_gates": "59/59 PASS",
+    "status": "CERTIFIED_244_OF_244_PASS"
+  },
+  "runtime_sec": 2.84,
+  "create_only_enforced": true
+}

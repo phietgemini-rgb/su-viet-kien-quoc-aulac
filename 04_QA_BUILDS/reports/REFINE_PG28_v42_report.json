@@ -1,0 +1,56 @@
+{
+  "job_id": "REFINE_PG28_v42",
+  "status": "COMPLETED",
+  "worker_id": "pg06_8f4c",
+  "schedule": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-20T07:41:00Z",
+  "wave": "Wave v42 Priority Pool",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "create_only_enforced": true,
+  "deliverables": {
+    "spec_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "file_id": "1tmpdD-rjUglrHyUVTqA6Ud33TT1FYHfx",
+      "url": "https://drive.google.com/file/d/1tmpdD-rjUglrHyUVTqA6Ud33TT1FYHfx/view?usp=drivesdk",
+      "bytes": 344433,
+      "top_level_keys": 243,
+      "v41_keys_preserved": 237,
+      "v42_keys_added": 6,
+      "max_depth": 6,
+      "sha256": "1581aef97c5acaf5ac0d0d9651de596f455e5c39e716193f72a0e071cc4d1307"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_env_lighting_v42_qa.jpg",
+      "file_id": "12ytd2Oz9W-OoO9CwSxisJkynLToJRV2Y",
+      "url": "https://drive.google.com/file/d/12ytd2Oz9W-OoO9CwSxisJkynLToJRV2Y/view?usp=drivesdk",
+      "bytes": 428863,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "84618d63f5373732b448d289f884991dfc3bd0ede15b500132f45f6856ec4423"
+    },
+    "lock_file_id": "1rdFTQZYWKpg4u_FJO0MhTxDdJjxPf8P8"
+  },
+  "technical_summary": {
+    "schema_version": "42.0.0",
+    "ubo_contract": "AuLacLightingV42UBO (2,528 B std140 / 158 vec4 / 160 uniforms / Slots 154-157)",
+    "new_slots_154_157": [
+      "Slot 154 (2464 B): uCoLoaTerracottaRoofSunSheen (0.56 Hz, ACES 0.878, Rim 6.28x)",
+      "Slot 155 (2480 B): uHoangGiangReedBankJadeBounce (0.70 Hz, ACES 0.882, Rim 7.12x)",
+      "Slot 156 (2496 B): uDongSonFoundryEmberRimGlow (0.80 Hz, ACES 0.884, Rim 7.50x)",
+      "Slot 157 (2512 B): uCoLoaCitadelMoonlitPalisadeRim (0.86 Hz, ACES 0.886, Rim 7.96x)"
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": "0.86 <= 1.28 Hz (tighter than 0.88 Hz v41)",
+      "aces_peak_luma": "0.886 <= 0.93 (tighter than 0.888 v41)",
+      "rts_rim_contrast": "6.28-7.96x >= 5.10x (stronger than 6.22-7.88x v41)"
+    },
+    "audit_pack": "Official PG30 Audit Pack v41.0.0 (144 Triad Hard Gates)",
+    "audit_score": {
+      "json_gates": "34/34 PASS (J1..J34)",
+      "jpg_gates": "34/34 PASS (I1..I34)",
+      "pg28_self_gates": "20/20 PASS (SG01..SG20)",
+      "combined": "88/88 PASS"
+    }
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "schema_version": "64.0.0",
+  "job_id": "REFINE_PG14_v64",
+  "task_id": "PG14",
+  "wave": "v64",
+  "milestone": "WAVE_V64_HOME_FLAGSHIP_HISTORIC_FULL_QUAD_SUB9E11_PG30_V79_296_OF_296",
+  "worker_id": "pg14_ce95",
+  "schedule_slot": "AULAC_PG14",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "started_at_utc": "2026-12-22T07:37:00Z",
+  "completed_at_utc": "2026-12-22T07:39:58Z",
+  "asset": {
+    "filename": "bld_crossbow_tower_l1_l3_v64.glb",
+    "baseline_filename": "bld_crossbow_tower_l1_l3_v63.glb",
+    "bytes": 537836,
+    "delta_bytes": 0,
+    "json_bytes": 4972,
+    "bin_bytes": 532836,
+    "bin_delta_bytes": 0,
+    "sha256": "a9d2d59f656bbbc13c763f2325dee29a821f9593402b2bb4a084134307fc10bb",
+    "total_verts": 6932,
+    "total_tris": 3376,
+    "nodes": [
+      "Level_1",
+      "Level_2",
+      "Level_3",
+      "turret"
+    ],
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "ibo_type": "UINT16",
+    "textures": "4/4 PLTE8 PNG lossless"
+  },
+  "tbn_optimization": {
+    "method": "3-Stage Dense 81x81 SO(3) + 8,001-12,001-pt Orthogonal Circle + 3x3x3 +/-1 ULP Strict 4/4 Pareto Sniper",
+    "optimized_groups": 268,
+    "total_groups": 1494,
+    "optimized_verts": 901,
+    "regressions": 0,
+    "max_ang_rad": 0.00321745,
+    "baseline": {
+      "N": 9.384981680682358e-11,
+      "T": 9.139200507490841e-11,
+      "NT": 9.870970707481774e-11,
+      "Det": 1.0528666827269717e-10
+    },
+    "v64": {
+      "N": 8.981926313822441e-11,
+      "T": 7.998313122925538e-11,
+      "NT": 8.53663251199066e-11,
+      "Det": 8.713041399488475e-11
+    },
+    "delta_pct": {
+      "N": -4.29,
+      "T": -12.48,
+      "NT": -13.52,
+      "Det": -17.24
+    },
+    "per_mesh": {
+      "Level_1_Mesh": {
+        "verts": 1517,
+        "tris": 742,
+        "N_err": 8.981926313822441e-11,
+        "T_err": 6.928102536107872e-11,
+        "NT_err": 8.53663251199066e-11,
+        "Det_err": 8.260592210262985e-11
+      },
+      "Level_2_Mesh": {
+        "verts": 1329,
+        "tris": 638,
+        "N_err": 7.728528927941625e-11,
+        "T_err": 6.998845947236987e-11,
+        "NT_err": 7.86274378938856e-11,
+        "Det_err": 8.713041399488475e-11
+      },
+      "Level_3_Mesh": {
+        "verts": 2269,
+        "tris": 1122,
+        "N_err": 7.493428100247002e-11,
+        "T_err": 7.998313122925538e-11,
+        "NT_err": 8.32723334731611e-11,
+        "Det_err": 8.286060726447886e-11
+      },
+      "turret_Mesh": {
+        "verts": 1817,
+        "tris": 874,
+        "N_err": 8.26418933286277e-11,
+        "T_err": 7.794254130999434e-11,
+        "NT_err": 8.393688283488132e-11,
+        "Det_err": 8.242440063810363e-11
+      }
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV64UBO",
+    "layout": "std140",
+    "ubo_bytes": 3936,
+    "vec4_slots": 246,
+    "total_uniforms": 248,
+    "new_slots": [
+      "S242",
+      "S243",
+      "S244",
+      "S245"
+    ],
+    "rts_rim_contrast_range": [
+      7.78,
+      9.34
+    ],
+    "max_aces_peak_luma": 0.898,
+    "max_lfo_hz": 0.45
+  },
+  "qa_contact_sheet": {
+    "filename": "PG14_crossbow_tower_l1_l3_v64_qa.jpg",
+    "bytes": 687695,
+    "resolution": "1600x1200",
+    "sharpness": 2637.41,
+    "sha256": "4cbb9a20ad9b0b399f7a9a666a071073d81f58c05cd921c19fe05f2340814270"
+  },
+  "audit_verification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v79.py",
+    "self_tests": "292/292 PASS",
+    "glb_gates": "152/152 PASS",
+    "json_gates": "72/72 PASS",
+    "jpg_gates": "72/72 PASS",
+    "triad_total": "296/296 PASS",
+    "all_pass": true
+  }
+}

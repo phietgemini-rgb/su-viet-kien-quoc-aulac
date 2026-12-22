@@ -1,0 +1,207 @@
+{
+  "schema_version": "25.0.0",
+  "version": "25.0.0",
+  "task_id": "REFINE_PG09_v25",
+  "asset_id": "PG09",
+  "asset_name": "Bến Thuyền Sông Hoàng Giang L1-L3 (Hoang Giang River Dock L1-L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg09_c8a2",
+  "schedule_slot": "AULAC_PG09",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack_version": "25.0.0",
+  "audit_pack_file": {
+    "filename": "qa_buildings_env_audit_pack_v25.py",
+    "drive_id": "1CAtkuf_E-6YzUvXVssOqqWjBglxnXEZT",
+    "view_url": "https://drive.google.com/file/d/1CAtkuf_E-6YzUvXVssOqqWjBglxnXEZT/view?usp=drivesdk"
+  },
+  "completed_at_utc": "2026-12-19T02:12:05Z",
+  "status": "COMPLETED_80_OF_80_PASS",
+  "baseline_reference": {
+    "task_id": "REFINE_PG09_v24",
+    "glb_filename": "bld_river_dock_l1_l3_v24.glb",
+    "glb_drive_id": "172cpiP3qPsp0GXi4WcT2hpJ73maH7i5o",
+    "glb_size_bytes": 581564,
+    "glb_sha256": "047507ab0966578429aaeca874af408b2c8345d6bad64ed4d96dfeb40edfa79f",
+    "report_drive_id": "1Pi5eHycFvnwhc2cMKXuW14jWBRyUV1v4",
+    "normal_map_max_dev": 7.7e-05,
+    "bin_bloat_bytes": 3
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v25.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "drive_id": "1vlx-xy-2rwZ8FBofEDCgwUJYbASn0XJI",
+      "view_url": "https://drive.google.com/file/d/1vlx-xy-2rwZ8FBofEDCgwUJYbASn0XJI/view?usp=drivesdk",
+      "size_bytes": 568572,
+      "size_kb": 555.25,
+      "sha256": "3439c3d8fde3e934c27c2602d7cdd8b36b0c454b594458ba2fb400a3e2a6976d",
+      "size_delta_bytes": -12992,
+      "size_delta_pct": -2.23
+    },
+    "contact_sheet": {
+      "filename": "PG09_dock_v25_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_id": "1eWW4ENui8ZmzeJ515RRff37YUoeajOMX",
+      "view_url": "https://drive.google.com/file/d/1eWW4ENui8ZmzeJ515RRff37YUoeajOMX/view?usp=drivesdk",
+      "size_bytes": 691024,
+      "size_kb": 674.83,
+      "sha256": "ea6bd839afe8b48b975863822d87eea4bf62a229657d47315645bfe3c7c2945d",
+      "dimensions": "1600x1200",
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1
+    },
+    "lock": {
+      "filename": "REFINE_PG09_v25.lock.json",
+      "folder": "00_STATE/locks",
+      "drive_id": "1PS-f1q8YQQ_EQztF_AemO83f9TugnD0A"
+    }
+  },
+  "upgrades_v25": {
+    "pbr_textures_512_plte8_lossless": [
+      {
+        "name": "Tex_PG09_v25_Albedo_PLTE8_Lossless",
+        "v24_bytes": 115188,
+        "v25_bytes": 106109,
+        "delta_pct": -7.88,
+        "mime": "image/png"
+      },
+      {
+        "name": "Tex_PG09_v25_Normal_UnitLattice_PLTE8_Lossless",
+        "v24_bytes": 83982,
+        "v25_bytes": 84123,
+        "delta_pct": 0.17,
+        "mime": "image/png",
+        "normal_map_max_dev": 4.6e-05,
+        "normal_neg_z_pct": 0.0
+      },
+      {
+        "name": "Tex_PG09_v25_ORM_PLTE8_Lossless",
+        "v24_bytes": 121765,
+        "v25_bytes": 119315,
+        "delta_pct": -2.01,
+        "mime": "image/png"
+      },
+      {
+        "name": "Tex_PG09_v25_Emissive_PLTE8_Lossless",
+        "v24_bytes": 10833,
+        "v25_bytes": 9441,
+        "delta_pct": -12.85,
+        "mime": "image/png"
+      }
+    ],
+    "geometry_and_material": {
+      "material_name": "Mat_HoangGiang_RiverDock_StylizedPBR_v25",
+      "generator": "SU_VIET_KIEN_QUOC_AULAC_PG09_v25_StylizedPBR_Optimizer",
+      "levels": [
+        {
+          "node": "Level_1",
+          "mesh": "Dock_TimberPier_L1",
+          "tris": 394
+        },
+        {
+          "node": "Level_2",
+          "mesh": "Dock_TradeWharf_L2",
+          "tris": 746
+        },
+        {
+          "node": "Level_3",
+          "mesh": "Dock_RoyalNavalPort_L3",
+          "tris": 1132
+        }
+      ],
+      "total_tris": 2272,
+      "total_verts": 4441,
+      "draw_calls": 1,
+      "tangent_orthogonality": "Double-pass Float64 Gram-Schmidt, w strictly in {-1.0, +1.0}, max_ortho_err=1.13e-08, max_tangent_len_err=3.01e-08",
+      "normal_lattice_improvement_pct": -40.26,
+      "bin_bloat_eliminated_bytes": 3
+    },
+    "pg28_v25_ubo_sync": {
+      "spec_file": "env_sky_lighting_presets.json",
+      "spec_drive_id": "1baNZ1zcWvNvLhgIQSCmaI178Oks7CZTL",
+      "ubo_struct": "AuLacLightingV25UBO (1440 B / 90 vec4 / 92 uniforms)",
+      "bound_slots": [
+        {
+          "slot": 84,
+          "uniform": "uHoangGiangSampanWakeFoam",
+          "role": "River dock wake foam along timber pilings and stone wharf"
+        },
+        {
+          "slot": 88,
+          "uniform": "uRedRiverAlluvialMistParallax",
+          "role": "Red River alluvial mist parallax across dock tiers"
+        }
+      ]
+    }
+  },
+  "audit_results": {
+    "triad_total_gates": 80,
+    "triad_passed_gates": 80,
+    "glb_gates": "44/44",
+    "glb_pass": true,
+    "glb_metrics": {
+      "filename": "bld_river_dock_l1_l3_v25.glb",
+      "size_bytes": 568572,
+      "size_kb": 555.25,
+      "sha256": "3439c3d8fde3e934c27c2602d7cdd8b36b0c454b594458ba2fb400a3e2a6976d",
+      "total_tris": 2272,
+      "total_verts": 4441,
+      "draw_calls": 1,
+      "total_primitives": 3,
+      "min_y": 0.0,
+      "pivot_xz_offset_m": 0.0,
+      "max_ortho_err": 1.13e-08,
+      "max_tangent_len_err": 3.01e-08,
+      "bbox_meta_max_drift_m": 0.0,
+      "normal_map_max_dev": 4.6e-05,
+      "normal_neg_z_pct": 0.0,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0,
+      "buffer_views_total": 22,
+      "buffer_views_used": 22,
+      "mean_winding_dot": 1.0,
+      "bin_bloat_bytes": 0,
+      "orm_roughness_mean": 0.6,
+      "vertex_ao_meshes": 3,
+      "vertex_ao_mean": 0.7667,
+      "max_axis_extent_m": 8.7636
+    },
+    "jpg_gates": "18/18",
+    "jpg_pass": true,
+    "jpg_metrics": {
+      "filename": "PG09_dock_v25_qa.jpg",
+      "size_bytes": 691024,
+      "size_kb": 674.83,
+      "sha256": "ea6bd839afe8b48b975863822d87eea4bf62a229657d47315645bfe3c7c2945d",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "mode": "RGB",
+      "luma_dynamic_range": 0.7707,
+      "rgb_std": 0.228,
+      "laplacian_sharpness": 3758.86,
+      "chroma_spread": 0.1879,
+      "luma_entropy_bits": 6.599,
+      "midtone_spread": 0.5285,
+      "rgb_channel_ratio": 1.378,
+      "edge_density": 0.1403,
+      "bytes_per_pixel": 2.8793,
+      "min_quadrant_std": 0.1679,
+      "contrast_span_90": 0.6246,
+      "mean_rgb_val": 0.3101,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0057,
+      "saturation_mean": 0.4072,
+      "color_cast_ratio": 1.3779,
+      "top_border_luma": 0.1269,
+      "bot_border_luma": 0.1269,
+      "center_std": 0.2037,
+      "center_edge_density": 0.062,
+      "neon_clip_pct": 0.0019,
+      "border_white_pct": 0.0,
+      "chroma_444": true
+    },
+    "json_gates": "18/18",
+    "json_pass": true
+  }
+}

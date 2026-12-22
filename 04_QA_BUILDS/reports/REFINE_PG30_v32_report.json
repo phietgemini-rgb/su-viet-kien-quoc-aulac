@@ -1,0 +1,105 @@
+{
+  "schema_version": "32.0.0",
+  "version": "32.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG30_v32",
+  "job_id": "REFINE_PG30_v32",
+  "asset_id": "PG30",
+  "asset_name": "Official PG30 Triad Hard-Gate Audit Pack v32.0.0 (108/108 Triad & 104/104 Self-Tests)",
+  "category": "qa_audit_pack",
+  "wave": "v32",
+  "pool": "PRIORITY_POOL",
+  "worker_id": "pg19_8b4e",
+  "schedule": "AULAC_PG19",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-19T13:55:00Z",
+  "completed_at_utc": "2026-12-19T13:56:55Z",
+  "supersedes": {
+    "task_id": "REFINE_PG30_v31",
+    "script_filename": "qa_buildings_env_audit_pack_v31.py",
+    "script_drive_id": "1vjNcPRb9p2v-foN-kBQ_ppjIdnlKD9J4",
+    "report_drive_id": "1z5o5gyJfrJaH65dvQnz6blaCWZ-jTGp7",
+    "triad_gates": 104,
+    "self_tests": 100
+  },
+  "style_contract": {
+    "contract": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "art_direction": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords)"
+  },
+  "deliverables": {
+    "audit_script": {
+      "filename": "qa_buildings_env_audit_pack_v32.py",
+      "drive_folder": "04_QA_BUILDS/reports",
+      "drive_file_id": "1-VoN7GFa17zAk7BUztlVs2I9z4-litMg",
+      "view_url": "https://drive.google.com/file/d/1-VoN7GFa17zAk7BUztlVs2I9z4-litMg/view?usp=drivesdk",
+      "size_bytes": 189031,
+      "size_kb": 184.6,
+      "lines": 3970,
+      "sha256": "1f2473ded79ad271fad46822ad25ecd5b0cdba5ffe473d942ef43de6975be39c"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v32_qa.jpg",
+      "drive_folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1tjOIMcyJtP2K53AOrd_CyjODnmDHnJuv",
+      "view_url": "https://drive.google.com/file/d/1tjOIMcyJtP2K53AOrd_CyjODnmDHnJuv/view?usp=drivesdk",
+      "size_bytes": 897105,
+      "size_kb": 876.08,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "4cfa2205c948b2349723c8ec9a740ce723df7edf8ea5016e460a37d1dbf06a85"
+    },
+    "lock": {
+      "filename": "REFINE_PG30_v32.lock.json",
+      "drive_file_id": "10AIhv0eoyDUtt7VxPeYvHApQicza4UQR",
+      "view_url": "https://drive.google.com/file/d/10AIhv0eoyDUtt7VxPeYvHApQicza4UQR/view?usp=drivesdk"
+    }
+  },
+  "upgrades_v31_to_v32": [
+    "Reached 108/108 Triad Hard Gates (+4 vs v31: 58 GLB + 25 JSON + 25 JPG) and 104/104 Deterministic Self-Tests (T01..T104).",
+    "Added G57_GLB_TEXTURE_SAMPLER_AND_SOURCE_BOUNDS_GUARD (valid texture source/sampler index bounds & glTF 2.0 sampler filter/wrap enums) + T101_GLB_G57_OOB_TEXTURE_SOURCE_REJECTED.",
+    "Added G58_GLB_BUFFER_AND_BUFFERVIEW_BOUNDS_GUARD (buffer byteLength <= BIN size, bufferView offset+length bounds, 4-byte aligned byteStride in [4..252], valid target) + T102_GLB_G58_BUFFERVIEW_EXCEEDS_BUFFER_REJECTED.",
+    "Added J25_JSON_NO_DUPLICATE_KEYS_AND_VALID_UTF8_GUARD (zero duplicate object keys at all nesting depths, strict UTF-8 with 0 replacement chars) + T103_JSON_J25_DUPLICATE_KEYS_REJECTED.",
+    "Added I25_JPEG_SOS_VALID_COMPONENT_SELECTORS_AND_SPECTRAL_GUARD (SOS 3-component unique selectors matching SOF, valid Huffman Td/Ta <= 3, valid spectral range 0 <= Ss <= Se <= 63) + T104_JPG_I25_CORRUPT_SOS_SELECTORS_REJECTED.",
+    "Extended multi-version resolver range to v150 -> v1 with .tmp/.bak/.lock/.wip/.part guard."
+  ],
+  "live_triad_benchmark": {
+    "live_glb": {
+      "filename": "bld_shrine_bronze_drum_v32.glb",
+      "drive_file_id": "1NkTyiADRD0NKriVRiby1GL8dx67D9xJu",
+      "size_bytes": 419820,
+      "sha256": "9b298c27a3dec7fbe55e59897c3cd55bc65ab6735c4fe2fa453aa7ffd48a7723",
+      "gates_passed": 58,
+      "gates_total": 58,
+      "all_pass": true
+    },
+    "live_json": {
+      "filename": "REFINE_PG19_v32_report.json",
+      "drive_file_id": "1qNGu26H41PCjc4RtiaLm99brUeF--aD3",
+      "size_bytes": 5199,
+      "sha256": "1061b93e94eedca8951556e712ba9a290d1f25e425c12ace2ab7873be348e39e",
+      "gates_passed": 25,
+      "gates_total": 25,
+      "all_pass": true
+    },
+    "self_jpg": {
+      "filename": "PG30_audit_v32_qa.jpg",
+      "drive_file_id": "1tjOIMcyJtP2K53AOrd_CyjODnmDHnJuv",
+      "size_bytes": 897105,
+      "laplacian_sharpness": 10126.25,
+      "edge_density": 0.2627,
+      "bytes_per_pixel": 3.7379,
+      "chroma_444": true,
+      "gates_passed": 25,
+      "gates_total": 25,
+      "all_pass": true
+    },
+    "triad_total_passed": 108,
+    "triad_total_gates": 108,
+    "self_tests_passed": 104,
+    "self_tests_total": 104,
+    "all_pass": true
+  }
+}

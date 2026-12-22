@@ -1,0 +1,109 @@
+{
+  "version": "40.0.0",
+  "task_id": "REFINE_PG30_v40",
+  "worker_id": "pg30_754c",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_name": "Official PG30 Triad Hard-Gate Audit Pack v40.0.0",
+  "previous_version": "39.0.0",
+  "style_contract": "Stylized PBR Painterly Realism v2.0",
+  "status": "PASS",
+  "started_at_utc": "2026-12-20T04:19:45Z",
+  "completed_at_utc": "2026-12-20T04:22:37Z",
+  "upgrade_summary": {
+    "triad_hard_gates_total": 140,
+    "triad_hard_gates_passed": 140,
+    "triad_hard_gates_delta_vs_v39": 4,
+    "glb_gates": "74/74 (G1..G74)",
+    "json_gates": "33/33 (J1..J33)",
+    "jpg_gates": "33/33 (I1..I33)",
+    "self_tests_total": 136,
+    "self_tests_passed": 136,
+    "self_tests_range": "T01..T136",
+    "multi_version_resolver_range": "v200 -> v1",
+    "new_v40_gates": [
+      {
+        "id": "G73",
+        "name": "G73_GLB_INDEX_ACCESSOR_SCALAR_INTEGER_AND_NONZERO_COUNT_GUARD",
+        "self_test": "T133_GLB_G73_FLOAT_INDEX_ACCESSOR_REJECTED",
+        "scope": "GLB primitive index accessor SCALAR integer type, count >= 3, and multiple of 3 for TRIANGLES"
+      },
+      {
+        "id": "G74",
+        "name": "G74_GLB_MATERIAL_TEXCOORD_ATTRIBUTES_PRESENT_AND_NO_EMPTY_MESH_GUARD",
+        "self_test": "T134_GLB_G74_MISSING_REFERENCED_TEXCOORD_ATTRIBUTE_REJECTED",
+        "scope": "GLB non-empty meshes, POSITION attribute presence, and material-referenced TEXCOORD_k presence"
+      },
+      {
+        "id": "J33",
+        "name": "J33_JSON_NO_WHITESPACE_ONLY_KEYS_AND_VALID_NUMBER_RANGE_GUARD",
+        "self_test": "T135_JSON_J33_WHITESPACE_ONLY_KEY_REJECTED",
+        "scope": "JSON zero whitespace-only object keys and finite numbers within |v| <= 1e15"
+      },
+      {
+        "id": "I33",
+        "name": "I33_JPEG_VALID_APP0_JFIF_OR_EXIF_AND_NO_ZERO_LENGTH_SEGMENT_GUARD",
+        "self_test": "T136_JPG_I33_INVALID_JFIF_UNITS_OR_BAD_APP_SEGMENT_REJECTED",
+        "scope": "JPEG valid pre-SOS marker segment lengths and valid APP0 JFIF / APP1 Exif headers"
+      }
+    ]
+  },
+  "deliverables": {
+    "audit_pack_script": {
+      "filename": "qa_buildings_env_audit_pack_v40.py",
+      "drive_view_url": "https://drive.google.com/file/d/1x3Ek-jWuIivyrDdno9dWz73Y4MCoREpQ/view?usp=drivesdk",
+      "size_bytes": 274453,
+      "size_kb": 268.02,
+      "lines": 5763,
+      "sha256": "7fab66a292ae2340050d9558e93a4123b41e8e95533657a1d47f884e0b6367ab"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v40_qa.jpg",
+      "drive_view_url": "https://drive.google.com/file/d/1C87ZRanKzSDU5DyRsl9r9LTZdN1RpOkf/view?usp=drivesdk",
+      "size_bytes": 993562,
+      "size_kb": 970.28,
+      "dimensions": "1600x1200",
+      "laplacian_sharpness": 12139.64,
+      "edge_density": 0.2991,
+      "bytes_per_pixel": 4.1398,
+      "chroma_444": true,
+      "sha256": "9185abf4a0ce3961dc58cbb4ea8bb1941fb13a551b517223af4256735ed042a4"
+    },
+    "lock_file_url": "https://drive.google.com/file/d/1WYj9heCWx2r__qhjhKAFE1KKCnnBnnf4/view?usp=drivesdk"
+  },
+  "live_triad_benchmark": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v36.glb",
+      "gates_passed": 74,
+      "gates_total": 74,
+      "all_pass": true,
+      "size_bytes": 538196,
+      "total_tris": 3376,
+      "draw_calls": 1,
+      "sha256": "b3b2cb62c13e30f2778d5d38858422aa03fccd79b1cb14e9f3cfdbf82670ac65"
+    },
+    "json": {
+      "filename": "buildings_catalog_v39.json",
+      "gates_passed": 33,
+      "gates_total": 33,
+      "all_pass": true,
+      "size_bytes": 694089,
+      "top_level_keys": 251,
+      "depth": 7,
+      "sha256": "f654fee540602be94a67b019af5a7ee22ea13bed6cb336bf8edfe93252646493"
+    },
+    "jpg": {
+      "filename": "PG30_audit_v40_qa.jpg",
+      "gates_passed": 33,
+      "gates_total": 33,
+      "all_pass": true,
+      "size_bytes": 993562,
+      "dimensions": "1600x1200",
+      "sha256": "9185abf4a0ce3961dc58cbb4ea8bb1941fb13a551b517223af4256735ed042a4"
+    },
+    "self_tests": {
+      "passed": 136,
+      "total": 136,
+      "all_pass": true
+    }
+  }
+}

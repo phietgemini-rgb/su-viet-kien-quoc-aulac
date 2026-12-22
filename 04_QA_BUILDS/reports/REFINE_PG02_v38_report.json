@@ -1,0 +1,85 @@
+{
+  "job_id": "REFINE_PG02_v38",
+  "wave": "v38",
+  "schedule": "AULAC_PG14",
+  "worker_id": "pg14_b12e",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-20T01:33:15Z",
+  "create_only_enforced": true,
+  "lock_file": {
+    "title": "REFINE_PG02_v38.lock.json",
+    "file_id": "1xdKYZtkgs_AWmdtv8SeJxYZ-2HaGH364",
+    "view_url": "https://drive.google.com/file/d/1xdKYZtkgs_AWmdtv8SeJxYZ-2HaGH364/view?usp=drivesdk"
+  },
+  "baseline_v37": {
+    "title": "buildings_catalog_v37.json",
+    "file_id": "13a97Td4502SOUPy39SmBEMQqF3LTiCP3",
+    "size_bytes": 674382,
+    "top_level_keys": 237,
+    "max_depth": 7
+  },
+  "deliverables": {
+    "catalog_json": {
+      "title": "buildings_catalog_v38.json",
+      "folder": "01_DATA_REFS/specs",
+      "file_id": "1H0j0jADTHmzjFuwY-pI9D7eRrbZIotOm",
+      "view_url": "https://drive.google.com/file/d/1H0j0jADTHmzjFuwY-pI9D7eRrbZIotOm/view?usp=drivesdk",
+      "size_bytes": 683895,
+      "sha256": "06fe684bac8205ca0ce1b6a1ad08fb60a3ceeddc9fccb4c722adcee9153ee1c4",
+      "schema_version": "v38.0.0",
+      "top_level_keys": 244,
+      "v38_keys_added": 7,
+      "max_depth": 7,
+      "buildings_count": 10,
+      "tiers_count": 30,
+      "monotonic_ehp_and_cost": true
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG02_buildings_catalog_v38_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "file_id": "1hOcUfYJdYHmMt-2HqpS6nnaBhQHWNsGU",
+      "view_url": "https://drive.google.com/file/d/1hOcUfYJdYHmMt-2HqpS6nnaBhQHWNsGU/view?usp=drivesdk",
+      "size_bytes": 392294,
+      "sha256": "c63804d9fe3998bf0cc7d0984eb7f47d16dc2cc6dca148e73d0abbc8e251597d",
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "visual_qa_verified": true
+    }
+  },
+  "wave_v38_sync": {
+    "lighting_presets_ref": {
+      "title": "env_sky_lighting_presets.json",
+      "file_id": "1u5jnLopNDCTa6Yq9SKRXisHFP3kIO9ii",
+      "ubo_name": "AuLacLightingV38UBO",
+      "ubo_bytes_std140": 2272,
+      "ubo_vec4_count": 142,
+      "uniforms_count": 144,
+      "slots_added": [
+        "138: uCoLoaMoatEveningMistCaustic (0.64 Hz)",
+        "139: uLacVietIronwoodLacquerRainSheen (0.78 Hz)",
+        "140: uDongSonSunbirdDrumGoldRim (0.88 Hz)",
+        "141: uAnDuongVuongCitadelDawnHaze (0.94 Hz)"
+      ],
+      "safety_bounds": {
+        "lfo_hz": "0.94 <= 1.28",
+        "aces_peak": "0.894 <= 0.93",
+        "rts_rim_ratio": "6.02x - 7.64x"
+      }
+    },
+    "building_glbs_synced": 10,
+    "building_glb_slots": ["PG05", "PG06", "PG07", "PG08", "PG09", "PG10", "PG11", "PG13", "PG14", "PG20"]
+  },
+  "official_audit": {
+    "audit_pack": "Official PG30 Audit Pack v38.0.0",
+    "script_title": "qa_buildings_env_audit_pack_v38.py",
+    "script_file_id": "1NlD9D01jGAcx9GdiiDuTPIiq7Bv-yMR0",
+    "json_hard_gates": "31/31 PASS (J1..J31)",
+    "jpg_hard_gates": "31/31 PASS (I1..I31)",
+    "pg02_self_gates": "24/24 PASS (SG01..SG24)",
+    "combined_applicable_score": "86/86 PASS (100%)",
+    "failures": 0
+  }
+}

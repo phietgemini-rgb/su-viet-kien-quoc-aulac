@@ -1,0 +1,114 @@
+{
+  "report_version": "2.4.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "job_id": "REFINE_PG29_v24",
+  "asset_id": "PG29",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg29_e41a",
+  "timestamp_utc": "2026-12-18T12:55:00Z",
+  "status": "PASS",
+  "style_contract": {
+    "name": "ASSET_STYLE_CONTRACT.json",
+    "version": "2.0.0",
+    "project_config_version": "2.1.0",
+    "art_direction": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords)"
+  },
+  "baseline_reference": {
+    "version": "v23.0",
+    "file_name": "vfx_projectiles_traps_v23.glb",
+    "drive_file_id": "1kdCGPL7oU1RdXsKjGsalL6UcIMYu5-mN",
+    "size_bytes": 244064
+  },
+  "deliverables": {
+    "glb": {
+      "file_name": "vfx_projectiles_traps_v24.glb",
+      "drive_file_id": "1bQpYCjy_HrsfqDDZS7-lFqf-wsxuve-b",
+      "view_url": "https://drive.google.com/file/d/1bQpYCjy_HrsfqDDZS7-lFqf-wsxuve-b/view?usp=drivesdk",
+      "size_bytes": 243696,
+      "size_kb": 237.98,
+      "size_delta_vs_v23_bytes": -368,
+      "sha256": "e168d967b39374851f6e9e3a3cd5ea86c76f2b4dbedf153acd4e243c631832da"
+    },
+    "contact_sheet": {
+      "file_name": "PG29_vfx_v24_qa.jpg",
+      "drive_file_id": "1WWBWpOcl0ip2cmeGNg7rf_D5xaOpHdYe",
+      "view_url": "https://drive.google.com/file/d/1WWBWpOcl0ip2cmeGNg7rf_D5xaOpHdYe/view?usp=drivesdk",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "size_bytes": 372831,
+      "visual_qa_passed": true
+    }
+  },
+  "geometry_metrics": {
+    "total_triangles": 1500,
+    "triangle_budget": "150-1500",
+    "total_vertices": 1771,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "buffer_views_before": 23,
+    "buffer_views_after": 14,
+    "interleaved_vertex_stride_bytes": 48,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-1.55, 0.0, -1.55],
+    "bbox_max": [1.55, 1.312, 1.55],
+    "nan_inf_count": 0,
+    "degenerate_triangles": 0,
+    "tangent_handedness_valid": true,
+    "attributes": ["POSITION", "NORMAL", "TANGENT", "TEXCOORD_0"],
+    "max_normal_unit_dev": 5.960464477539063e-08,
+    "max_tangent_unit_dev": 5.960464477539063e-08,
+    "max_nt_orthogonality_dev": 5.681067705154419e-08,
+    "nodes": [
+      {
+        "name": "Bolt_Bronze_3Wing",
+        "triangles": 288,
+        "vertices": 378,
+        "interleaved_stride_bytes": 48,
+        "forsyth_acmr_fifo16": 1.3125,
+        "forsyth_acmr_lru32": 1.3125,
+        "fetch_locality_ratio": 1.0,
+        "degenerate_tris": 0
+      },
+      {
+        "name": "Volley_Divine_Crossbow_5",
+        "triangles": 732,
+        "vertices": 1031,
+        "interleaved_stride_bytes": 48,
+        "forsyth_acmr_fifo16": 1.4085,
+        "forsyth_acmr_lru32": 1.4085,
+        "fetch_locality_ratio": 1.0,
+        "degenerate_tris": 0
+      },
+      {
+        "name": "Wave_Water_Bronze_Drum",
+        "triangles": 480,
+        "vertices": 362,
+        "interleaved_stride_bytes": 48,
+        "forsyth_acmr_fifo16": 0.7542,
+        "forsyth_acmr_lru32": 0.7542,
+        "fetch_locality_ratio": 1.0,
+        "degenerate_tris": 0
+      }
+    ]
+  },
+  "pbr_materials_and_textures": {
+    "normal_scale": 1.48,
+    "normal_png_max_unit_dev": 0.000015,
+    "zero_generational_reencode": true,
+    "materials": [
+      {
+        "name": "Mat_CoLoa_Bronze_DivineVFX_v24",
+        "emissive_factor": [1.0, 1.0, 0.74]
+      },
+      {
+        "name": "Mat_HoangGiang_NgocLu_WaterDrum_v24",
+        "emissive_factor": [1.0, 1.0, 1.0]
+      }
+    ]
+  },
+  "key_upgrades_v24": [
+    "Interleaved all 4 vertex attributes (POSITION 12B + NORMAL 12B + TANGENT 16B + TEXCOORD_0 8B = 48-byte GPU cache-friendly byteStride) per mesh, cutting bufferViews from 23 -> 14 (-39.1%) and shrinking GLB by -368 B (244,064 -> 243,696 B / 237.98 KB) with zero texture re-encoding.",
+    "Preserved 1.000x Forsyth LRU-32/FIFO-16 ACMR, 1.000x monotonic Linear Vertex-Fetch Locality, valid tangent handedness (w in {-1, +1}), 0 degenerate triangles, and exact 8-bit 0.000015 Normal Map PNG optimum.",
+    "Tuned PBR normalScale to 1.48 and Night Siege emissive balance ([1.0, 1.0, 0.74] bronze divine volley & [1.0, 1.0, 1.0] jade-turquoise water drum crest)."
+  ]
+}

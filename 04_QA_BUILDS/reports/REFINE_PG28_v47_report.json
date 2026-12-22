@@ -1,0 +1,106 @@
+{
+  "schema_version": "47.0.0",
+  "task_id": "REFINE_PG28_v47",
+  "milestone": "WAVE_V47_PRIORITY_POOL_13_OF_13_COMPLETE",
+  "worker_id": "pg06_6d2e",
+  "schedule": "AULAC_PG06",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "drive_policy": "CREATE_ONLY_ENFORCED",
+  "completed_at_utc": "2026-12-20T17:45:45Z",
+  "baseline_source": {
+    "filename": "env_sky_lighting_presets.json",
+    "version": "46.0.0",
+    "drive_file_id": "1Ed8ZHKUW-19shhcR_CC_P7q1rdM5FEzi",
+    "bytes": 364818,
+    "top_level_keys": 267
+  },
+  "outputs": {
+    "spec_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "version": "47.0.0",
+      "drive_file_id": "1UZCD6YlyUwYK0PJkEtyAAJa_x7e8Nfba",
+      "view_url": "https://drive.google.com/file/d/1UZCD6YlyUwYK0PJkEtyAAJa_x7e8Nfba/view?usp=drivesdk",
+      "bytes": 370055,
+      "top_level_keys": 273,
+      "added_v47_keys": 6,
+      "max_depth": 6,
+      "sha256": "9833091d14a32a4077c5960485cd859450d83733e3a494a958e1f17938c35f94"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_env_lighting_v47_qa.jpg",
+      "drive_file_id": "1bVEXLx9I1alpQ6XvHyyiGFyE_Es8zEMt",
+      "view_url": "https://drive.google.com/file/d/1bVEXLx9I1alpQ6XvHyyiGFyE_Es8zEMt/view?usp=drivesdk",
+      "bytes": 401815,
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_present": true,
+      "laplacian_sharpness": 2367.06,
+      "visual_qa": "PASS_ZERO_OVERLAP",
+      "sha256": "b090fa0bde1a9477044463a332673ea7d97cbfaa2fe5e3fe2c34580a5347d7d2"
+    }
+  },
+  "ubo_contract": {
+    "name": "AuLacLightingV47UBO",
+    "extends": "AuLacLightingV46UBO",
+    "std140_bytes": 2848,
+    "vec4_slots": 178,
+    "uniform_count": 180,
+    "new_slots": [
+      {
+        "slot": 174,
+        "offset_bytes": 2784,
+        "uniform": "uCoLoaRammedEarthWallOchreBounce",
+        "lfo_hz": 0.46,
+        "aces_peak_luma": 0.868,
+        "rts_rim_contrast": 6.58,
+        "tint_srgb": [0.89, 0.67, 0.44]
+      },
+      {
+        "slot": 175,
+        "offset_bytes": 2800,
+        "uniform": "uHoangGiangLotusMoatDawnShimmer",
+        "lfo_hz": 0.60,
+        "aces_peak_luma": 0.873,
+        "rts_rim_contrast": 7.42,
+        "tint_srgb": [0.49, 0.85, 0.82]
+      },
+      {
+        "slot": 176,
+        "offset_bytes": 2816,
+        "uniform": "uLacVietCrossbowBronzeBoltGlint",
+        "lfo_hz": 0.70,
+        "aces_peak_luma": 0.876,
+        "rts_rim_contrast": 7.84,
+        "tint_srgb": [0.97, 0.81, 0.36]
+      },
+      {
+        "slot": 177,
+        "offset_bytes": 2832,
+        "uniform": "uCoLoaInnerPalaceHearthAmberRim",
+        "lfo_hz": 0.76,
+        "aces_peak_luma": 0.878,
+        "rts_rim_contrast": 8.32,
+        "tint_srgb": [0.99, 0.71, 0.33]
+      }
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.76,
+      "lfo_cap_hz": 1.28,
+      "peak_aces_luma": 0.878,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [6.58, 8.32],
+      "rts_tactical_floor": 5.10
+    }
+  },
+  "audit_verification": {
+    "audit_pack": "Official PG30 Audit Pack v47.0.0 (168 Triad Hard Gates)",
+    "audit_pack_drive_id": "11pc0t5vwLeLx4UudO5Wp5UyWKz21w1fY",
+    "json_hard_gates": "40/40 PASS (J1..J40 incl. J40_JSON_NO_INFINITE_NAN_AND_BOUNDED_ARRAY_DENSITY_GUARD)",
+    "jpg_hard_gates": "40/40 PASS (I1..I40 incl. I40_JPEG_VALID_SOS_HEADER_AND_COMPONENT_SELECTORS_GUARD)",
+    "pg28_self_gates": "20/20 PASS (SG01..SG20)",
+    "combined_applicable_score": "100/100 PASS"
+  },
+  "lock_file_id": "1IpGUndPvhg0UJisjlM2w3RC4AErNX6JS"
+}

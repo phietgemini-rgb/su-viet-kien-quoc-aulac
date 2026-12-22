@@ -1,0 +1,113 @@
+{
+  "schema_version": "62.0.0",
+  "version": "62.0.0",
+  "report_version": "62.0.0",
+  "task_id": "REFINE_PG16_v62",
+  "milestone": "WAVE_V62_3D_PRIORITY_POOL_OPENER_PG30_V75_280_OF_280_TRIAD_PASS",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "chapter": "Chuong_01_Au_Lac_Co_Loa",
+  "worker_id": "pg14_c826",
+  "schedule_slot": "AULAC_PG14",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-21T21:44:38Z",
+  "completed_at_utc": "2026-12-21T21:47:22Z",
+  "contracts": {
+    "project_config": "2.1.0",
+    "asset_style_contract": "2.0.0"
+  },
+  "asset": {
+    "asset_id": "bld_dyke_sluice",
+    "filename": "bld_dyke_sluice_v62.glb",
+    "version": "62.0.0",
+    "baseline_filename": "bld_dyke_sluice_v61.glb",
+    "baseline_drive_file_id": "1zZKjFnzUV5ikWLV9xiE3_upH4iJEl2Mw",
+    "drive_file_id": "1BH3FFkZp8Xt0cFVz9YcrUh4BtXiFZO_8",
+    "drive_url": "https://drive.google.com/file/d/1BH3FFkZp8Xt0cFVz9YcrUh4BtXiFZO_8/view?usp=drivesdk",
+    "parent_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+    "size_bytes": 561396,
+    "delta_bytes_vs_v61": 0,
+    "bin_delta_bytes_vs_v61": 0,
+    "sha256": "d14c77ec5ef2c4234cfce4013af25ef640f01ef6cad9b317b24d3ae2cb3e1ec1",
+    "triangles": 3500,
+    "vertices": 7170,
+    "meshes": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "textures": "4/4 PLTE8 PNG lossless"
+  },
+  "tbn_pareto_optimization": {
+    "method": "71x71 SO(3) Tangent Disk + 10,001-pt Orthogonal Circle Strict 4/4 Pareto Sniper",
+    "strict_4_of_4_pareto": true,
+    "regressions": 0,
+    "optimized_groups": 217,
+    "optimized_vertices": 509,
+    "max_angular_shift_rad": 0.00246359,
+    "baseline_v61_max": {
+      "normal_err": 1.0060396959943319e-10,
+      "tangent_err": 4.4568615464868344e-10,
+      "ortho_dot_err": 1.3401002529889183e-10,
+      "det_dev_err": 7.658389478137906e-10
+    },
+    "v62_final_max": {
+      "normal_err": 8.745382196195806e-11,
+      "tangent_err": 3.024986927613327e-10,
+      "ortho_dot_err": 9.635769959714935e-11,
+      "det_dev_err": 4.870219783015273e-10
+    },
+    "deltas_pct": {
+      "normal_err_pct": -13.07,
+      "tangent_err_pct": -32.13,
+      "ortho_dot_err_pct": -28.1,
+      "det_dev_err_pct": -36.41
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV62UBO",
+    "source_report": "REFINE_PG28_v62_report.json",
+    "layout": "std140",
+    "total_bytes": 3808,
+    "vec4_slots": 238,
+    "total_uniforms": 240,
+    "new_slots": [
+      "S234",
+      "S235",
+      "S236",
+      "S237"
+    ],
+    "rts_rim_contrast_range_x": [
+      7.62,
+      9.22
+    ],
+    "max_lfo_hz": 0.48,
+    "max_aces_peak_luma": 0.896
+  },
+  "qa_contact_sheet": {
+    "filename": "PG16_dyke_sluice_v62_qa.jpg",
+    "drive_file_id": "1FGklz61Qwgd7FrMOTYfTfkXPDz-_mnlo",
+    "drive_url": "https://drive.google.com/file/d/1FGklz61Qwgd7FrMOTYfTfkXPDz-_mnlo/view?usp=drivesdk",
+    "size_bytes": 563871,
+    "sha256": "6e6e1f56e75f4d45824ed15cd619cfc807a6c3b529c3603849371fc642863f9f",
+    "dimensions": "1600x1200",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "encoding": "Baseline DCT SOF0",
+    "exif_orientation": 1,
+    "visual_verification": "PASS (0 overlap, 0 clipping)"
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v75.py",
+    "audit_pack_version": "75.0.0",
+    "audit_pack_file_id": "1Mzcg8FDkoNdUmd1G4aITFX3RpnkgVLtY",
+    "triad_hard_gates": "280/280 PASS",
+    "glb_gates": "144/144 PASS",
+    "jpg_gates": "68/68 PASS",
+    "json_gates": "68/68 PASS",
+    "self_tests": "276/276 PASS"
+  },
+  "lock_file_id": "1voZe7CMoFiK94Vgp-CRz_UQSnIZauYQk"
+}

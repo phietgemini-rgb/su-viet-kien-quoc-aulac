@@ -1,0 +1,123 @@
+{
+  "schema_version": "32.0.0",
+  "version": "32.0.0",
+  "job_id": "REFINE_PG08_v32",
+  "task_id": "REFINE_PG08_v32",
+  "asset_id": "PG08",
+  "asset_name": "Lò Đúc Đồng Đông Sơn L1–L3 (Dong Son Bronze Foundry L1–L3)",
+  "wave": "v32",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG08",
+  "worker_id": "pg08_c4a9",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-19T14:08:30Z",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "baseline_v31": {
+    "filename": "bld_bronze_foundry_l1_l3_v31.glb",
+    "drive_file_id": "10lx7uG-cr8wg1pxWbAvcByAPIWcSN3we",
+    "size_bytes": 420260,
+    "sha256": "2515a251aa773f8bf15a6cc70bc2d7e2d0fa786d62fcc364840fc4a428d7e7bd"
+  },
+  "deliverables": {
+    "glb_asset": {
+      "filename": "bld_bronze_foundry_l1_l3_v32.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "size_bytes": 420188,
+      "size_kb": 410.34,
+      "delta_vs_v31_bytes": -72,
+      "delta_vs_v31_pct": -0.02,
+      "sha256": "e09de6c1a0f1af21447bc66f8266f5b4a04ff7a8b254e1a44bae4f9ce0fb701c",
+      "triangles": 3413,
+      "vertices": 6172,
+      "draw_calls": 1,
+      "bin_bloat_bytes": 0,
+      "normal_map_max_dev": 1.5e-05
+    },
+    "qa_contact_sheet": {
+      "filename": "PG08_bronze_foundry_v32_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "size_bytes": 364827,
+      "size_kb": 356.28,
+      "sha256": "7c43acf4629be89caa7f4f67ea3c554501eb2132a766f6fee126f220d55e24d1",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1"
+    }
+  },
+  "upgrades_v32": {
+    "color0_vertex_ao": {
+      "method": "512-Ray Fibonacci Hemisphere Moller-Trumbore Ray-Traced Vertex AO",
+      "total_rays": 3160064,
+      "multiplier_vs_v31": "2x",
+      "tier_means": [
+        0.44,
+        0.3636,
+        0.3331
+      ],
+      "overall_mean": 0.3789
+    },
+    "tbn_orthonormalization": {
+      "method": "3-Pass Float64 Gram-Schmidt TBN",
+      "max_len_error": 4.449e-08,
+      "max_ortho_error": 3.85e-08
+    },
+    "bitexact_png_optimization": {
+      "PG08_v32_Albedo": {
+        "old_bytes": 40273,
+        "new_bytes": 40273,
+        "delta_bytes": 0,
+        "strategy": "orig_keep",
+        "psnr": "inf"
+      },
+      "PG08_v32_Normal": {
+        "old_bytes": 12221,
+        "new_bytes": 12221,
+        "delta_bytes": 0,
+        "strategy": "orig_keep",
+        "psnr": "inf"
+      },
+      "PG08_v32_ORM": {
+        "old_bytes": 17313,
+        "new_bytes": 17272,
+        "delta_bytes": -41,
+        "strategy": "tsp2opt+up+zopfli60",
+        "psnr": "inf"
+      },
+      "PG08_v32_Emissive": {
+        "old_bytes": 3723,
+        "new_bytes": 3720,
+        "delta_bytes": -3,
+        "strategy": "freq+none+zopfli60",
+        "psnr": "inf"
+      }
+    },
+    "total_png_saved_bytes": -44,
+    "lighting_ubo_sync": {
+      "preset_file": "env_sky_lighting_presets.json",
+      "preset_version": "32.0.0",
+      "preset_drive_id": "16XBH9mMydbGGW3hmaxjtMNTAH531Xiug",
+      "ubo_name": "AuLacLightingV32UBO",
+      "layout": "std140",
+      "total_bytes": 1888,
+      "vec4_slots": 118,
+      "total_uniforms": 120,
+      "v32_slots": [
+        "114:uCoLoaTerracottaRoofMossDampGlint",
+        "115:uDongSonPatinaVerdigrisFresnelShift",
+        "116:uHoangGiangReedMarshHorizonHaze",
+        "117:uAuLacCitadelBeaconEmberPlume"
+      ]
+    }
+  },
+  "audit_verification": {
+    "audit_pack_filename": "qa_buildings_env_audit_pack_v32.py",
+    "audit_pack_drive_id": "1-VoN7GFa17zAk7BUztlVs2I9z4-litMg",
+    "audit_pack_sha256": "1f2473ded79ad271fad46822ad25ecd5b0cdba5ffe473d942ef43de6975be39c",
+    "glb_hard_gates": "58/58 PASS",
+    "json_hard_gates": "25/25 PASS",
+    "jpg_hard_gates": "25/25 PASS",
+    "triad_total": "108/108 PASS (100.0%)"
+  },
+  "lock_file_id": "1HNqNafA_H2_vRUwWrXGX1UwTRvth0IHs"
+}

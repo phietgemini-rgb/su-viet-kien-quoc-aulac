@@ -1,0 +1,146 @@
+{
+  "schema_version": "39.0.0",
+  "version": "39.0.0",
+  "job_id": "REFINE_PG23_v39",
+  "task_id": "PG23",
+  "wave": "v39",
+  "pool": "Wave v39 Priority Pool (PG16..PG26)",
+  "schedule_id": "AULAC_PG19",
+  "run_number": 61,
+  "worker_id": "pg19_c4e2",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "audit_verdict": "PASS",
+  "completed_at_utc": "2026-12-20T02:21:30Z",
+  "create_only_enforced": true,
+  "lock_file_id": "18suF-xsgExSZoTb-f9OFpbw-63-Bbtbg",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v38.0.0",
+    "script": "qa_buildings_env_audit_pack_v38.py",
+    "drive_file_id": "1NlD9D01jGAcx9GdiiDuTPIiq7Bv-yMR0",
+    "triad_score": "132/132 PASS (100%)",
+    "glb_gates": "70/70 PASS (G1..G70)",
+    "json_gates": "31/31 PASS (J1..J31)",
+    "jpg_gates": "31/31 PASS (I1..I31)",
+    "failures": 0
+  },
+  "baseline_v38": {
+    "title": "env_river_rocks_cliffs_v38.glb",
+    "drive_file_id": "1m4GKgUFk5zby8DxoJRzOi1ZqO8JFPa4F",
+    "size_bytes": 282292,
+    "sha256": "d3b2e9e4d9afc2bdbed0505beea08c97a7af5e6c17b29306fa53bbc3453346be",
+    "ubo": "AuLacLightingV37UBO (2,208 B / 138 vec4 / Slots 134-137)"
+  },
+  "deliverables": {
+    "glb": {
+      "title": "env_river_rocks_cliffs_v39.glb",
+      "drive_file_id": "1JCPG6Lp6t-50c03D9EZ0NDEpuVSpHI6T",
+      "view_url": "https://drive.google.com/file/d/1JCPG6Lp6t-50c03D9EZ0NDEpuVSpHI6T/view?usp=drivesdk",
+      "parent_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "size_bytes": 282292,
+      "size_kb": 275.68,
+      "delta_bytes_vs_v38": 0,
+      "sha256": "c7d88537eac5de59a47074dffa9dd0875a9442ec3abd47df33e95ea6119566cb",
+      "root_node": "HoangGiang_Riverbank_Root",
+      "meshes": [
+        "Rocks_Cliffs_And_Riprap_Mesh",
+        "Riverbank_Rammed_Earth_Mesh",
+        "Embankment_Ironwood_Bamboo_Mesh"
+      ],
+      "total_tris": 1500,
+      "total_verts": 3178,
+      "draw_calls": 1,
+      "vbo_stride_bytes": 52,
+      "buffer_views": 6,
+      "bin_bloat_bytes": 0,
+      "alpha_mode": "OPAQUE"
+    },
+    "qa_contact_sheet": {
+      "title": "PG23_river_rocks_cliffs_v39_r2_qa.jpg",
+      "drive_file_id": "1Ce6pFSQ9lZBQteps9kLxmhK22en43HOY",
+      "view_url": "https://drive.google.com/file/d/1Ce6pFSQ9lZBQteps9kLxmhK22en43HOY/view?usp=drivesdk",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 653754,
+      "size_kb": 638.43,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "laplacian_sharpness": 2670.64,
+      "visual_qa_verified": true,
+      "sha256": "12c887360b5f5e74a3d36af0b2143f18093b5cc31f757ee419aec7d8eb9957d8"
+    }
+  },
+  "geometry_and_shading_telemetry": {
+    "forsyth_lru32": {
+      "acmr_mean": 1.6509,
+      "atvr_mean": 0.956,
+      "per_mesh_acmr": [
+        1.5382,
+        1.0398,
+        2.3747
+      ],
+      "per_mesh_atvr": [
+        1.0036,
+        1.011,
+        0.8533
+      ]
+    },
+    "radiosity_ao": {
+      "algorithm": "Full-Scene Coupled 2,048-Ray 20-Bounce Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+      "rays_per_vertex": 2048,
+      "bounces": 20,
+      "total_rays_cast": 6508544,
+      "b1_mean": 0.0386,
+      "b20_max_delta": 0.0,
+      "final_mean": 0.3667,
+      "final_min": 0.16,
+      "mesh_means": {
+        "Rocks_Cliffs_And_Riprap_Mesh": 0.4969,
+        "Riverbank_Rammed_Earth_Mesh": 0.3476,
+        "Embankment_Ironwood_Bamboo_Mesh": 0.3174
+      }
+    },
+    "tbn_precision": {
+      "algorithm": "Sign-Balanced Hyper-Deep 62,500-Pair (250x250) Coupled Joint 3D (+-7 ULP)^3 Pareto-Monotonic Float32 TBN + Exact Determinant Minimization",
+      "max_n_err": 2.7251722434229464e-08,
+      "max_t_err": 3.0768157133209684e-08,
+      "max_ortho_err": 2.9434993553678623e-08,
+      "max_det_err": 5.153401816393455e-08,
+      "det_err_improvement_vs_v38_pct": -13.26
+    },
+    "textures": {
+      "count": 4,
+      "format": "4x 512px PLTE8 PNG Bit-Exact 0px-diff (PSNR=inf)",
+      "total_bytes": 103747,
+      "normal_map_max_dev": 1.5e-05,
+      "orm_roughness_mean": 0.651
+    }
+  },
+  "lighting_ubo_sync": {
+    "name": "AuLacLightingV39UBO",
+    "upgraded_from": "AuLacLightingV37UBO (+2 generations)",
+    "source_preset_drive_id": "1ROPLWRQqsE88M_2e74izbFYSTICBg6QJ",
+    "source_preset_sha256": "03db7978578706b9180fd5d131a99bdb3c747c5dd3a8494cf0abdc1930877c08",
+    "size_bytes": 2336,
+    "vec4_count": 146,
+    "uniform_count": 148,
+    "slots": "142-145",
+    "highlighted_slots": [
+      {
+        "slot": 143,
+        "uniform": "uHoangGiangReedBankAmberDrift",
+        "lfo_hz": 0.76
+      },
+      {
+        "slot": 145,
+        "uniform": "uCoLoaSpiralCitadelMoonRim",
+        "lfo_hz": 0.92
+      }
+    ],
+    "max_lfo_hz": 0.92,
+    "aces_peak_luma": 0.892,
+    "rts_rim_contrast_range": [
+      6.1,
+      7.72
+    ]
+  }
+}

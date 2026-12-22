@@ -1,0 +1,92 @@
+{
+  "task_id": "REFINE_PG13_v19",
+  "asset_id": "PG13",
+  "asset_name": "Cổng Thành & Cầu Rút Cổ Loa (L1–L3)",
+  "category": "buildings",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg13_e41b",
+  "schedule": "AULAC_PG13",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "gates_passed": "16/16",
+  "completed_at_utc": "2026-12-18T15:42:00Z",
+  "baseline": {
+    "task_id": "REFINE_PG13_v18",
+    "glb_file": "bld_gatehouse_l1_l3_v18.glb",
+    "glb_file_id": "1tgN2YvLRoAL7DExOpZi6N63xt7DIx4zq",
+    "glb_size_bytes": 973032,
+    "normal_map_max_dev": 0.000569
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_gatehouse_l1_l3_v19.glb",
+      "file_id": "1SreS_U5Bohk8zfyTOQCCaLymmqRuedni",
+      "view_url": "https://drive.google.com/file/d/1SreS_U5Bohk8zfyTOQCCaLymmqRuedni/view?usp=drivesdk",
+      "size_bytes": 840644,
+      "size_kb": 820.94,
+      "delta_bytes_vs_v18": -132388,
+      "sha256": "0748572c731d6d5d6cf89e4dd50b84ff8c44bcbac269669b33cbf07534132e36"
+    },
+    "contact_sheet": {
+      "filename": "PG13_gatehouse_v19_qa.jpg",
+      "file_id": "1iXOczMjQrsckNaUdZf6CgNkTjALUEO9I",
+      "view_url": "https://drive.google.com/file/d/1iXOczMjQrsckNaUdZf6CgNkTjALUEO9I/view?usp=drivesdk",
+      "resolution": [1600, 1080],
+      "size_bytes": 624705,
+      "sha256": "bad13ab94e0fb7ab9b7d2f40d862f3562710b12b8e6dea1808de18821710ad53"
+    }
+  },
+  "metrics": {
+    "total_tris": 3500,
+    "tri_budget_max": 3500,
+    "tri_budget_pct": 100.0,
+    "per_node_tris": {
+      "Level_1": 738,
+      "Level_2": 1120,
+      "Level_3": 1642
+    },
+    "total_verts": 6381,
+    "per_node_verts": {
+      "Level_1": 1346,
+      "Level_2": 2031,
+      "Level_3": 3004
+    },
+    "index_type": "UNSIGNED_SHORT (UINT16)",
+    "color_0_format": "VEC4 UNSIGNED_BYTE normalized",
+    "explicit_texcoord_0_bindings": 5,
+    "draw_calls": 3,
+    "materials": 1,
+    "bbox_min": [-11.6528, 0.0, -1.917],
+    "bbox_max": [11.61, 8.98, 4.125],
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "bad_normals": 0,
+    "bad_tangents": 0,
+    "smooth_vertex_ratio": 0.5509,
+    "p95_welded_dihedral_deg": 5.19,
+    "welded_over_38_pct": 0.0,
+    "welded_over_55_pct": 0.0,
+    "tangent_ortho_err_max": 6e-08,
+    "normal_map_max_dev": 0.0002,
+    "normal_map_mean_dev": 3.2e-05,
+    "normal_map_neg_z_pct": 0.0,
+    "bin_padding_bytes": 2,
+    "embedded_textures": [
+      {"name": "PG13_v19_Albedo_Lossless", "size": [512, 512], "format": "PNG", "bytes": 215367},
+      {"name": "PG13_v19_Normal_15x15x15_Lossless", "size": [512, 512], "format": "PNG", "bytes": 181000},
+      {"name": "PG13_v19_ORM_Lossless", "size": [512, 512], "format": "PNG", "bytes": 68755},
+      {"name": "PG13_v19_Emissive_Lossless", "size": [512, 512], "format": "PNG", "bytes": 17840}
+    ]
+  },
+  "upgrades_vs_v18": [
+    "Lượng tử hóa pháp tuyến 15x15x15 chính xác trên mặt cầu đơn vị: giảm normal_map_max_dev từ 0.000569 xuống 0.000200 (-64.9%), mean_dev 0.000032, 0.0% negZ; đồng thời giảm dung lượng Normal PNG từ 236,980 B xuống 181,000 B (-55,980 B / -23.6%).",
+    "Lượng tử hóa thuộc tính COLOR_0 Vertex AO từ VEC4 FLOAT32 sang chuẩn glTF 2.0 VEC4 UNSIGNED_BYTE normalized: tiết kiệm 76,572 B bộ đệm đỉnh mà giữ nguyên sắc độ AO.",
+    "Khai báo tường minh texCoord: 0 trên toàn bộ 5/5 liên kết texture PBR của vật liệu (baseColor, metallicRoughness, normal, occlusion, emissive).",
+    "Nén Pure Lossless 512x512 PNG đa chiến lược (4/4 PNG, 0 JPEG), đưa tổng dung lượng GLB từ 973,032 B (950.23 KB) xuống 840,644 B (820.94 KB) — nhẹ hơn v18 tới -132,388 B (-13.6%).",
+    "Nâng cấp lưới mặt đất chia ô 13x9 trong bộ render kiểm định 1600x1080 JPEG Q95 loại bỏ hoàn toàn hiện tượng cắt mặt gần (near-plane clipping) trên cả 4 góc máy."
+  ],
+  "visual_qa_verdict": "PASS — Cả 4 góc nhìn (Hero 3/4 trước L1-L3, Cận cảnh Level 3, Chế độ Đêm Emissive, Mặt sau 3/4 + Atlas 4/4 PNG) đều sắc nét, tiếp đất chuẩn y=0.0, không xuyên cắt, hoa văn Mặt Trời Đông Sơn rõ nét, nhãn Atlas không chồng chữ."
+}

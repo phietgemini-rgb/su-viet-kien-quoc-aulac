@@ -1,0 +1,78 @@
+{
+  "task_id": "REFINE_PG07_v36",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "version": "v36.0",
+  "worker_id": "pg07_f36a",
+  "slot": "AULAC_PG07",
+  "timestamp_utc": "2026-12-19T01:11:40Z",
+  "status": "PASSED",
+  "hard_gates_passed": "36/36",
+  "baseline": {
+    "version": "v35.0",
+    "glb_title": "bld_rice_farm_l1_l3_v35.glb",
+    "glb_file_id": "1rxlqHlI8RCcs2b6v1lFmejngJKcFfIWh",
+    "glb_size_bytes": 1047360,
+    "glb_sha256": "2a90317ce9606b458c5b4cd634b0a80aa78289b3a96856bbee88aa3dc9ec6c29"
+  },
+  "deliverables": {
+    "glb": {
+      "title": "bld_rice_farm_l1_l3_v36.glb",
+      "file_id": "1--6wLcq0oPiWjAFifytMFdSkheTOJQpm",
+      "view_url": "https://drive.google.com/file/d/1--6wLcq0oPiWjAFifytMFdSkheTOJQpm/view?usp=drivesdk",
+      "size_bytes": 1020028,
+      "size_kb": 996.12,
+      "size_mb": 0.9728,
+      "delta_vs_v35_bytes": -27332,
+      "delta_vs_v35_pct": -2.61,
+      "sha256": "52620c8f64f01cc3092143175884ecdead92c697e43df2eaee16e85094085387"
+    },
+    "contact_sheet": {
+      "title": "PG07_farm_v36_qa.jpg",
+      "file_id": "16lA-mVSTllU1eHzr2C_0IsfNMchSIewF",
+      "view_url": "https://drive.google.com/file/d/16lA-mVSTllU1eHzr2C_0IsfNMchSIewF/view?usp=drivesdk",
+      "size_bytes": 388667,
+      "sha256": "0cb256c879c61c36d7725610420ae7d1e581b666d8474c1ef125d17bfb0c147e"
+    }
+  },
+  "v36_upgrades": {
+    "summary": "8/8 Lossless PLTE8 Indexed PNG PBR Data Maps (4x 512px Normal + 4x 256px ORM with zero YCbCr cross-channel bleed & exact dielectric Metallic=0 lock) + Sub-1,000 KB GLB Breakthrough (996.12 KB)",
+    "plte8_normal_maps": 4,
+    "plte8_orm_maps": 4,
+    "dielectric_orm_max_metallic_byte": 0,
+    "bronze_orm_max_metallic_byte": 217,
+    "preserved_9_maps_pixel_diffs_vs_v35": 0,
+    "normal_max_dev": 0.000415,
+    "normal_rms_dev": 0.000067,
+    "normal_map_min_z_byte": 196,
+    "orm_plte8_breakdown": [
+      {"name": "img_bund_orm", "v35_jpeg_bytes": 25388, "v36_plte8_bytes": 19427, "delta_bytes": -5961, "colors": 48, "B_max": 0, "mae_u8": 0.7363},
+      {"name": "img_rice_orm", "v35_jpeg_bytes": 26042, "v36_plte8_bytes": 21475, "delta_bytes": -4567, "colors": 48, "B_max": 0, "mae_u8": 0.4179},
+      {"name": "img_wood_orm", "v35_jpeg_bytes": 43898, "v36_plte8_bytes": 28435, "delta_bytes": -15463, "colors": 48, "B_max": 0, "mae_u8": 1.1584},
+      {"name": "img_bronze_orm", "v35_jpeg_bytes": 9428, "v36_plte8_bytes": 9196, "delta_bytes": -232, "colors": 64, "B_max": 217, "mae_u8": 0.2411}
+    ],
+    "normal_repack_saved_bytes": 458
+  },
+  "preserved_geometry_and_pbr_metrics": {
+    "total_tris": 3500,
+    "tris_per_level": {"Level_1": 644, "Level_2": 948, "Level_3": 1908},
+    "total_verts": 6910,
+    "draw_calls_per_level": 4,
+    "interleaved_vbo_stride_bytes": 52,
+    "buffer_views": 15,
+    "bounded_accessors": 72,
+    "color0_vertex_ao": {"prims": 12, "min": 0.6431, "mean": 0.7731, "max": 1.0},
+    "auto_smooth_38deg_verts": 452,
+    "mikktspace_handedness_mismatches": 0,
+    "acmr_fifo32": 1.9743,
+    "atvr_fifo32": 1.0,
+    "pivot_min_y": 0.0,
+    "max_pivot_xz_err_m": 0.0,
+    "nan_inf_count": 0
+  },
+  "visual_qa": {
+    "inspected": true,
+    "verdict": "PASS",
+    "notes": "6/6 multi-angle views + clean zero-bleed Ironwood PLTE8 ORM strip + Ironwood PLTE8 Normal strip + v36.0 telemetry panel verified crisp with zero artifacts."
+  }
+}

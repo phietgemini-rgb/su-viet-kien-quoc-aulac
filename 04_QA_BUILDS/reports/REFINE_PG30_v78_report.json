@@ -1,0 +1,103 @@
+{
+  "version": "78.0.0",
+  "task_id": "REFINE_PG30_v78",
+  "milestone": "150 GLB MILESTONE",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg30_4c92",
+  "started_at_utc": "2026-12-22T00:01:12Z",
+  "completed_at_utc": "2026-12-22T00:02:33Z",
+  "status": "PASS",
+  "resolver_chain": "v390 -> v1",
+  "triad_summary": {
+    "total_gates": 292,
+    "passed_gates": 292,
+    "glb_gates": "150/150 (G1..G150)",
+    "json_gates": "71/71 (J1..J71)",
+    "jpg_gates": "71/71 (I1..I71)",
+    "self_tests": "288/288 (T01..T288)"
+  },
+  "new_v78_hard_gates": [
+    {
+      "gate": "G149_GLB_ASSET_VERSION_EXACT_2_0_AND_NO_UNSUPPORTED_EXTENSIONS_REQUIRED_GUARD",
+      "self_test": "T285",
+      "domain": "GLB",
+      "status": "PASS"
+    },
+    {
+      "gate": "G150_GLB_ACCESSOR_COMPONENT_TYPE_AND_TYPE_ENUM_VALID_GUARD",
+      "self_test": "T286",
+      "domain": "GLB",
+      "status": "PASS"
+    },
+    {
+      "gate": "J71_JSON_UTF8_NO_BOM_AND_NO_NUL_BYTES_OBJECT_ROOT_GUARD",
+      "self_test": "T287",
+      "domain": "JSON",
+      "status": "PASS"
+    },
+    {
+      "gate": "I71_JPEG_EXACT_SOI_PREFIX_AND_EXACT_EOI_SUFFIX_NO_TRAILING_BYTES_GUARD",
+      "self_test": "T288",
+      "domain": "JPG",
+      "status": "PASS"
+    }
+  ],
+  "lighting_ubo_contract": {
+    "name": "AuLacLightingV63UBO",
+    "std140_bytes": 3872,
+    "vec4_count": 242,
+    "uniform_count": 244,
+    "slots": "S238-S241",
+    "rts_rim_range": "7.70x-9.28x"
+  },
+  "live_benchmarks": {
+    "glb": {
+      "filename": "bld_bronze_foundry_l1_l3_v62.glb",
+      "size_bytes": 418780,
+      "triangles": 3413,
+      "draw_calls": 1,
+      "score": "150/150 PASS"
+    },
+    "json": {
+      "filename": "buildings_catalog_v62.json",
+      "size_bytes": 922444,
+      "top_keys": 412,
+      "max_depth": 7,
+      "score": "71/71 PASS"
+    },
+    "jpg": {
+      "filename": "PG30_audit_v78_qa.jpg",
+      "size_bytes": 1092341,
+      "resolution": "1600x1200",
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sharpness": 12158.82,
+      "entropy": 4.718,
+      "sha256": "39934640aff3d9c82d03a2ce9e37551b19d1c5dba332fc09b229af3be278ec84",
+      "score": "71/71 PASS"
+    }
+  },
+  "deliverables": {
+    "audit_pack_py": {
+      "filename": "qa_buildings_env_audit_pack_v78.py",
+      "size_bytes": 582784,
+      "line_count": 12117,
+      "sha256": "88e3a4cdf9363b0add56b86df2a9f1828900cab6bb673331bf8dca9a1916d485"
+    },
+    "contact_sheet_jpg": {
+      "filename": "PG30_audit_v78_qa.jpg",
+      "size_bytes": 1092341,
+      "sha256": "39934640aff3d9c82d03a2ce9e37551b19d1c5dba332fc09b229af3be278ec84"
+    }
+  },
+  "next_milestone": {
+    "task_id": "REFINE_PG30_v79",
+    "label": "PRE-300 TRIAD WAVE v63 GUARD",
+    "target_triad": "296/296",
+    "target_self_tests": "292/292",
+    "target_resolver": "v395 -> v1"
+  }
+}

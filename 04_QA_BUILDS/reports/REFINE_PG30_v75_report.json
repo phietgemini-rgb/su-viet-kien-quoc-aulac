@@ -1,0 +1,103 @@
+{
+  "version": "75.0.0",
+  "task_id": "REFINE_PG30_v75",
+  "milestone": "DIAMOND v75 MILESTONE",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg30_4a9a",
+  "started_at_utc": "2026-12-21T21:02:11Z",
+  "completed_at_utc": "2026-12-21T21:04:28Z",
+  "status": "PASS",
+  "resolver_chain": "v375 -> v1",
+  "triad_summary": {
+    "total_gates": 280,
+    "passed_gates": 280,
+    "glb_gates": "144/144 (G1..G144)",
+    "json_gates": "68/68 (J1..J68)",
+    "jpg_gates": "68/68 (I1..I68)",
+    "self_tests": "276/276 (T01..T276)"
+  },
+  "new_v75_hard_gates": [
+    {
+      "gate": "G143_GLB_MATERIAL_NORMAL_AND_OCCLUSION_TEXTURE_SCALE_STRENGTH_GUARD",
+      "self_test": "T273",
+      "domain": "GLB",
+      "status": "PASS"
+    },
+    {
+      "gate": "G144_GLB_BUFFER_VIEW_UNIQUE_BYTE_RANGE_AND_NONZERO_ACCESSOR_COUNT_GUARD",
+      "self_test": "T274",
+      "domain": "GLB",
+      "status": "PASS"
+    },
+    {
+      "gate": "J68_JSON_NO_EMPTY_STRING_KEYS_AND_BOUNDED_KEY_LENGTH_GUARD",
+      "self_test": "T275",
+      "domain": "JSON",
+      "status": "PASS"
+    },
+    {
+      "gate": "I68_JPEG_VALID_DQT_PRECISION_AND_NONZERO_QUANT_VALUES_GUARD",
+      "self_test": "T276",
+      "domain": "JPG",
+      "status": "PASS"
+    }
+  ],
+  "lighting_ubo_contract": {
+    "name": "AuLacLightingV61UBO",
+    "std140_bytes": 3744,
+    "vec4_count": 234,
+    "uniform_count": 236,
+    "slots": "S230-S233",
+    "rts_rim_range": "7.54x-9.16x"
+  },
+  "live_benchmarks": {
+    "glb": {
+      "filename": "env_village_props_v61.glb",
+      "size_bytes": 392460,
+      "triangles": 2075,
+      "draw_calls": 1,
+      "score": "144/144 PASS"
+    },
+    "json": {
+      "filename": "aulac_lore_balance_v61.json",
+      "size_bytes": 460973,
+      "top_keys": 386,
+      "max_depth": 8,
+      "score": "68/68 PASS"
+    },
+    "jpg": {
+      "filename": "PG30_audit_v75_qa.jpg",
+      "size_bytes": 1090077,
+      "resolution": "1600x1200",
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sharpness": 12331.6,
+      "entropy": 4.731,
+      "sha256": "796ad4025c227b8377dbb57687d86b1571703bfae5d2f0505ccad7c51d261987",
+      "score": "68/68 PASS"
+    }
+  },
+  "deliverables": {
+    "audit_pack_py": {
+      "filename": "qa_buildings_env_audit_pack_v75.py",
+      "size_bytes": 561290,
+      "line_count": 11701,
+      "sha256": "dd5bde62057a0518298a7cc7fda817a58b858c80396974b965e0e455cfe89236"
+    },
+    "contact_sheet_jpg": {
+      "filename": "PG30_audit_v75_qa.jpg",
+      "size_bytes": 1090077,
+      "sha256": "796ad4025c227b8377dbb57687d86b1571703bfae5d2f0505ccad7c51d261987"
+    }
+  },
+  "next_milestone": {
+    "task_id": "REFINE_PG30_v76",
+    "label": "POST-DIAMOND WAVE v61/v62 GUARD",
+    "target_triad": "284/284",
+    "target_self_tests": "280/280",
+    "target_resolver": "v380 -> v1"
+  }
+}

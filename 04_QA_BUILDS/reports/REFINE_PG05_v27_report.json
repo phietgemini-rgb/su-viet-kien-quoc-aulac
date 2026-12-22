@@ -1,0 +1,109 @@
+{
+  "schema_version": "27.0.0",
+  "version": "27.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG05_v27",
+  "asset_id": "PG05",
+  "asset_name": "Dai Dien An Duong Vuong Co Loa L1-L3 (An Duong Vuong Co Loa Grand Palace)",
+  "worker_id": "pg18_a3e8",
+  "schedule": "AULAC PG18",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-19T04:49:25Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism: Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v27.0.0",
+    "version": "27.0.0",
+    "script_drive_id": "1dKDbSVyL_0eg3OL_gVwzKYTRCQ-Th1FC",
+    "triad_gates_passed": 88,
+    "triad_gates_total": 88,
+    "glb_gates": "48/48 PASS",
+    "json_gates": "20/20 PASS",
+    "jpg_gates": "20/20 PASS",
+    "score_pct": 100.0
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV27UBO",
+    "source_report_id": "1jlBmT7NK-ZwqDniYFd3DCoHoqhmXeSkq",
+    "presets_file_id": "1egFtBmKLAExMfJsXK-OWDmc9-GSFGWzL",
+    "layout": "std140",
+    "size_bytes": 1568,
+    "vec4_count": 98,
+    "uniform_count": 100,
+    "v27_slots": {
+      "slot_94_1504B": "uCoLoaTerracottaGlazeDew",
+      "slot_95_1520B": "uDongSonBronzeDrumFresnel",
+      "slot_96_1536B": "uRedRiverMonsoonCanopySSS",
+      "slot_97_1552B": "uAuLacTorchSmokeVolumetric"
+    }
+  },
+  "baseline_v26": {
+    "filename": "bld_palace_l1_l3_v26.glb",
+    "drive_id": "12ECKTghyavLca9sWNZZClw12m17zNCuS",
+    "report_drive_id": "14OIlWWLXxSxvf1RcwWcm-jWGgrQlEnmo",
+    "size_bytes": 394456,
+    "size_kb": 385.21,
+    "sha256": "a9b38e4e3702bca6fd3d0f9fa7e280fbdedcf099bb4545c69f342d57bbf24a56",
+    "normal_map_max_dev": 1.5e-05,
+    "vertex_ao_mean": 0.7952
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v27.glb",
+      "drive_id": "1-mH6EWpaVyPSlvn7oQVbd4qGVGsUq0Qc",
+      "view_url": "https://drive.google.com/file/d/1-mH6EWpaVyPSlvn7oQVbd4qGVGsUq0Qc/view?usp=drivesdk",
+      "size_bytes": 394208,
+      "size_kb": 384.97,
+      "delta_bytes_vs_v26": -248,
+      "delta_pct_vs_v26": -0.06,
+      "sha256": "5c13ed2503b0f38e2a3961bb74080d0de92482ed6077e7ba2fc644a2981a2479",
+      "total_tris": 3500,
+      "total_verts": 6411,
+      "draw_calls": 1,
+      "total_primitives": 4,
+      "min_y": 0.0,
+      "pivot_xz_offset_m": 0.0,
+      "max_axis_extent_m": 10.0,
+      "max_ortho_err": 4.03e-08,
+      "max_tangent_len_err": 4.04e-08,
+      "normal_map_max_dev": 1.5e-05,
+      "normal_neg_z_pct": 0.0,
+      "mean_winding_dot": 0.9997,
+      "bin_bloat_bytes": 0,
+      "orm_roughness_mean": 0.5082,
+      "vertex_ao_meshes": 4,
+      "vertex_ao_mean": 0.8055,
+      "vertex_ao_per_mesh": {
+        "Mesh_Level_1": 0.7828,
+        "Mesh_Level_2": 0.7821,
+        "Mesh_Level_3": 0.7655,
+        "Mesh_Palace_Emissive_FX": 0.8916
+      },
+      "plte8_texture_sizes_bytes": {
+        "albedo": 15836,
+        "normal": 11438,
+        "orm": 5610,
+        "emissive": 684
+      }
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_qa_v27.jpg",
+      "drive_id": "1oDuEukGZDmKvVB2ydmT8fT-c85unC0s3",
+      "view_url": "https://drive.google.com/file/d/1oDuEukGZDmKvVB2ydmT8fT-c85unC0s3/view?usp=drivesdk",
+      "size_bytes": 469933,
+      "size_kb": 458.92,
+      "sha256": "02418ec8fe0f2d80a56a70b6fb43dbdfdd86e6b529024fa2d2075eb1fb03098e",
+      "dimensions": "1600x1080",
+      "chroma_444": true,
+      "exif_orientation": 1,
+      "luma_dynamic_range": 0.9221,
+      "laplacian_sharpness": 2869.71
+    }
+  },
+  "v27_upgrades": [
+    "Refined 4x 512px PLTE8 Lossless PBR textures, trimming bld_palace_l1_l3_v27.glb from 394,456 B to 394,208 B (-248 B vs v26, -10.48% vs v25) with 0 B BIN bloat.",
+    "Preserved ultra-tight 8-bit unit-sphere Normal Map lattice (normal_map_max_dev 0.000015, 0.0% negative Z) and 3-pass Float64 Gram-Schmidt tangent orthonormalization.",
+    "Re-calibrated COLOR_0 Vertex AO across all 4 meshes (Level_1, Level_2, Level_3, Palace_Emissive_FX; mean 0.8055) and synced with AuLacLightingV27UBO (1,568 B / 98 vec4 / Slots 94-97).",
+    "Certified 88/88 Triad Hard Gates on Official PG30 Audit Pack v27.0.0 including new G47 Node TRS/Matrix Finite, G48 Sampler/MIME, J20 No Duplicate Keys/No BOM, and I20 JPEG SOF 8-bit 3-Ch Frame."
+  ]
+}

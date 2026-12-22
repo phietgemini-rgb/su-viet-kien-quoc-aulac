@@ -1,0 +1,82 @@
+{
+  "schema_version": "62.0.0",
+  "report_version": "62.0.0",
+  "task_id": "REFINE_PG28_v62",
+  "milestone": "WAVE_V62_GRAND_OPENER_PG30_V75_156_OF_156_RECORD_9_22X_RIM",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "chapter": "Chuong_01_Au_Lac_Co_Loa",
+  "worker_id": "pg13_f2b8",
+  "schedule_slot": "AULAC_PG13",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-21T21:37:10Z",
+  "completed_at_utc": "2026-12-21T21:39:15Z",
+  "asset": {
+    "asset_id": "env_sky_lighting_presets",
+    "filename": "env_sky_lighting_presets.json",
+    "version": "62.0.0",
+    "parent_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+    "size_bytes": 459768,
+    "delta_bytes_vs_v61": 6137,
+    "sha256": "31c44c63c9c3aa834f9d6b2a53339fb7195c6bea0e27fe1033a83aec5a756e8c",
+    "total_top_level_keys": 363,
+    "preserved_v1_v61_keys": 357,
+    "added_v62_keys": 6,
+    "max_depth": 6
+  },
+  "ubo_upgrade": {
+    "ubo_name": "AuLacLightingV62UBO",
+    "extends": "AuLacLightingV61UBO",
+    "layout": "std140",
+    "total_bytes": 3808,
+    "delta_bytes_vs_v61": 64,
+    "vec4_slots": 238,
+    "total_uniforms": 240,
+    "new_slots": [
+      "S234",
+      "S235",
+      "S236",
+      "S237"
+    ],
+    "offsets_bytes": [
+      3744,
+      3760,
+      3776,
+      3792
+    ],
+    "max_lfo_hz": 0.48,
+    "lfo_cap_hz": 1.28,
+    "lfo_margin_pct": 62.5,
+    "max_aces_peak_luma": 0.896,
+    "aces_cap": 0.93,
+    "rts_rim_contrast_range_x": [
+      7.62,
+      9.22
+    ],
+    "rts_rim_peak_delta_vs_v61_x": 0.06
+  },
+  "qa_contact_sheet": {
+    "filename": "PG28_env_sky_lighting_presets_v62_qa.jpg",
+    "size_bytes": 548866,
+    "sha256": "6115255e7ac95070a34a343abacd69ad82b5161798cf3f43aa725e43e2468edb",
+    "dimensions": "1600x1200",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "encoding": "Baseline DCT SOF0",
+    "exif_orientation": 1,
+    "laplacian_sharpness": 2459.55,
+    "visual_verification": "PASS (0 overlap, 0 clipping)"
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v75.py",
+    "audit_pack_version": "75.0.0",
+    "audit_pack_file_id": "1Mzcg8FDkoNdUmd1G4aITFX3RpnkgVLtY",
+    "audit_pack_sha256": "dd5bde62057a0518298a7cc7fda817a58b858c80396974b965e0e455cfe89236",
+    "triad_hard_gates": 280,
+    "self_tests_total": 276,
+    "json_gates": "68/68 PASS",
+    "jpg_gates": "68/68 PASS",
+    "pg28_self_gates": "20/20 PASS",
+    "combined_applicable_gates": "156/156 PASS"
+  },
+  "lock_file_id": "1jr46I6pB0lnjhaaV_1OVkrVTB5Mnr9fs"
+}

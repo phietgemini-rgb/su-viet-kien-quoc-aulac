@@ -1,0 +1,70 @@
+{
+  "schema_version": "2.1.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "job_id": "REFINE_PG29_v30",
+  "asset_code": "PG29",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg29_be44",
+  "completed_at_utc": "2026-12-18T19:22:15Z",
+  "status": "PASS",
+  "milestone": "v30.0 — 5x5x5 Sphere-Shell Coupled-TBN & Sub-190KB Night Siege Emissive",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0 — Stylized PBR Painterly Realism (AoE IV / Manor Lords)",
+  "deliverables": {
+    "glb_filename": "vfx_projectiles_traps_v30.glb",
+    "glb_drive_id": "1hNoWtnlOIXPxzGArJ8FQMvF-73A3YiM8",
+    "glb_url": "https://drive.google.com/file/d/1hNoWtnlOIXPxzGArJ8FQMvF-73A3YiM8/view?usp=drivesdk",
+    "glb_size_bytes": 193556,
+    "glb_size_kb": 189.02,
+    "glb_delta_vs_v29_bytes": -92,
+    "glb_delta_vs_v29_pct": -0.05,
+    "glb_sha256": "b69ac3a260738e1632ff8b5aa9934813dd508d209b0e8942829c8dc591f5f02a",
+    "qa_filename": "PG29_vfx_v30_qa.jpg",
+    "qa_drive_id": "1efsZLofqho234elRye946XI51OHAXXje",
+    "qa_url": "https://drive.google.com/file/d/1efsZLofqho234elRye946XI51OHAXXje/view?usp=drivesdk",
+    "qa_size_bytes": 377869,
+    "qa_resolution": "1600x1040",
+    "qa_visual_inspection": "PASS — Clean milestone header, 4 sharp viewports including Night Siege Emissive, 8 bit-exact 512x512 PBR maps, 0 artifacts"
+  },
+  "geometry_and_gpu_optimization": {
+    "extensions_used": ["KHR_mesh_quantization"],
+    "interleaved_vertex_stride_bytes": 20,
+    "buffer_views": 10,
+    "unified_vbo_bytes": 35420,
+    "unified_ibo_bytes": 9000,
+    "json_chunk_bytes": 4176,
+    "pos_encoding": "PER_NODE_TIGHT_SNORM16_NORMALIZED_ZERO_DRIFT",
+    "tbn_encoding": "SPHERE_SHELL_5x5x5_COUPLED_SNORM8",
+    "uv_encoding": "UNORM16_NORMALIZED",
+    "total_triangles": 1500,
+    "triangle_budget": "150-1500",
+    "total_vertices": 1771,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "nodes": {
+      "Bolt_Bronze_3Wing": {"tris": 288, "verts": 378, "scale": 0.928, "pos_drift_mm": 0.0, "n_dev": 0.002508, "t_dev": 0.002763, "nt_ortho": 0.00248, "forsyth_acmr": 1.3125, "vflr": 1.0},
+      "Volley_Divine_Crossbow_5": {"tris": 732, "verts": 1031, "scale": 1.3125, "pos_drift_mm": 0.0, "n_dev": 0.002607, "t_dev": 0.002693, "nt_ortho": 0.002852, "forsyth_acmr": 1.4085, "vflr": 1.0},
+      "Wave_Water_Bronze_Drum": {"tris": 480, "verts": 362, "scale": 1.55, "pos_drift_mm": 0.0, "n_dev": 0.002632, "t_dev": 0.002755, "nt_ortho": 0.002604, "forsyth_acmr": 0.7542, "vflr": 1.0}
+    },
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-1.55, 0.0, -1.55],
+    "bbox_max": [1.55, 1.312, 1.55],
+    "nan_inf_count": 0,
+    "degenerate_tris": 0,
+    "max_normal_unit_dev": 0.002632,
+    "max_tangent_unit_dev": 0.002763,
+    "max_nt_orthogonality_dev": 0.002852,
+    "tbn_sub_0003_triple_gate": "PASS (all 3 TBN metrics < 0.003; 2.38x tighter T-dev vs v29, 5.89x tighter |N.T| vs v28)"
+  },
+  "pbr_textures_and_materials": {
+    "embedded_textures_count": 8,
+    "texture_resolution": "512x512",
+    "bit_exact_preserved": true,
+    "bolt_normal_png_max_dev": 0.000015,
+    "water_normal_png_max_dev": 0.000015,
+    "normal_scale": 1.58,
+    "materials": {
+      "Mat_CoLoa_Bronze_DivineVFX_v30": {"emissiveFactor": [1.0, 1.0, 0.85]},
+      "Mat_HoangGiang_NgocLu_WaterDrum_v30": {"emissiveFactor": [1.0, 1.0, 1.0]}
+    }
+  }
+}

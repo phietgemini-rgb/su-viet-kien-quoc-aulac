@@ -1,0 +1,84 @@
+{
+  "job_id": "REFINE_PG01_v13",
+  "task_id": "PG01",
+  "wave": "Phase2_v13",
+  "schema_version": "13.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "worker_id": "pg30_a94c",
+  "account": "phiet.gemini@gmail.com",
+  "lock_file_id": "1K7YFjgEXs3oqMTR9E6UylKF4hGvHTVvW",
+  "started_at_utc": "2026-12-18T04:21:42Z",
+  "completed_at_utc": "2026-12-18T04:59:30Z",
+  "status": "completed",
+  "verdict": "PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "spec_json": {
+      "filename": "aulac_lore_balance_v13.json",
+      "drive_file_id": "19rG_f96S_sC2mIr0fmLV_D0ktO9THcJg",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "view_url": "https://drive.google.com/file/d/19rG_f96S_sC2mIr0fmLV_D0ktO9THcJg/view?usp=drivesdk",
+      "size_bytes": 85720,
+      "sha256": "57ebc8be782b7a473f426dd8fd9a4485b8561be36e25ffc48bd1744243f11928",
+      "top_level_keys_total": 57,
+      "v12_keys_preserved": 51,
+      "v13_new_keys_added": 6,
+      "supersedes_v12_file_id": "1NcwPHbPGmXODDTxaQ9y_0Q18WuRIDtzC"
+    },
+    "contact_sheet_jpg": {
+      "filename": "PG01_lore_balance_v13_qa.jpg",
+      "drive_file_id": "1UO_paie4DhfxMWjk1zCJkYLGSFFHZkoF",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "view_url": "https://drive.google.com/file/d/1UO_paie4DhfxMWjk1zCJkYLGSFFHZkoF/view?usp=drivesdk",
+      "dimensions": "1600x1080",
+      "jpeg_quality": 95,
+      "size_bytes": 291736,
+      "sha256": "582ea0f2689db97b02de7ac89601800a8690de278a3dd3df9ae160c1cc5e4ff2"
+    }
+  },
+  "cross_spec_references": {
+    "pg01_v12_baseline_report_id": "1ClgJ_W98vlrBAB-to0VpZWSSBkmoSOs4",
+    "pg28_v12_lighting_spec_id": "1z1gQsT7XPF4StCYywe-HxWscuQ9GO-MJ",
+    "pg28_v12_report_id": "19n-40rw4Wf6ad2Zlk__XplsW0Wtqj1pe",
+    "pg30_v13_auditor_script_id": "1c_IAnmNXcmLbKGpz4DM4hxpQHn1xe5hA",
+    "pg30_v13_report_id": "1FhofpPmJrckPG0EYc4CMTuyuw6Lmg1rw"
+  },
+  "v13_upgrades": [
+    "Preserved 51/51 backward-compatible top-level keys from v12 and 33/33 monotonic 3-tier entity progressions (2 heroes, 9 Au Lac units, 9 enemy units, 7 defensive forts, 6 economic buildings) plus 6 siege waves (survival margins 1.08..1.21).",
+    "Added v13_stylized_pbr_cross_spec_sync binding PG01 lore/balance parameters to PG28 v12 AuLacLightingV12UBO (40 uniforms / 608 B / 38 vec4 std140) and photosensitive-safe siege lightning limits (<= 0.25 Hz, maxLumaDelta <= 0.14).",
+    "Added v13_moat_caustics_and_sluice_chokepoint_tactics modeling Hoang Giang sluice surge slowdown (-28% infantry, -35% siege rams, -12% night accuracy) with BRDF specular energy cap <= 95%.",
+    "Added v13_lantern_halo_and_indigo_shadow_ambush_matrix coupling 2250 K silk lantern halos and painterly indigo shadows to tactical contrast floors (5.1:1..6.4:1 >= 4.5:1) and ambush detection radii across 4 time-of-day presets.",
+    "Added v13_triad_hard_gate_32_compliance_contract & v13_quantitative_economy_combat_audit aligned with PG30 v13 32-gate Triad Auditor (G1..G20 + J1..J6 + I1..I6)."
+  ],
+  "pg30_v13_audit_results": {
+    "auditor": "qa_buildings_env_audit_pack_v13.py",
+    "json_gates": {
+      "passed": 6,
+      "total": 6,
+      "score": 100.0,
+      "details": {
+        "J1_utf8_clean": "PASS (0 BOM, 0 U+FFFD)",
+        "J2_valid_json": "PASS",
+        "J3_no_nan_inf": "PASS (0 NaN/Inf)",
+        "J4_no_placeholders": "PASS (0 TODO/TBD/...)",
+        "J5_no_dup_keys_semver": "PASS (0 duplicate keys, SemVer 13.0.0)",
+        "J6_ctrl_chars_depth": "PASS (0 ctrl chars, max_depth=8 <= 24)"
+      }
+    },
+    "jpg_gates": {
+      "passed": 6,
+      "total": 6,
+      "score": 100.0,
+      "details": {
+        "I1_jpeg_magic": "PASS",
+        "I2_max_dim": "PASS (1600x1080 <= 1600px)",
+        "I3_luma_std": "PASS (0.2019)",
+        "I4_file_size": "PASS (291736 B)",
+        "I5_aspect_ratio": "PASS (1.481 in [0.50..2.50])",
+        "I6_rgb_dyn_range": "PASS (RGB, luma_dyn=0.7183 >= 0.25)"
+      }
+    }
+  }
+}

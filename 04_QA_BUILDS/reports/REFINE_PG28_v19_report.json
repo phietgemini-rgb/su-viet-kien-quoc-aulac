@@ -1,0 +1,89 @@
+{
+  "task_id": "REFINE_PG28_v19",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG05",
+  "worker_id": "pg05_9c4e",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-18T14:46:40Z",
+  "milestone": "WAVE_V19_PRIORITY_POOL_13_OF_13_CLOSED",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "schema_version": "19.0.0",
+  "baseline_reference": {
+    "file": "env_sky_lighting_presets.json",
+    "version": "18.0.0",
+    "file_id": "1qg6cEE7JwUIUAVd-_gxYg0GUykH_-_Nv",
+    "url": "https://drive.google.com/file/d/1qg6cEE7JwUIUAVd-_gxYg0GUykH_-_Nv/view?usp=drivesdk",
+    "size_bytes": 167925
+  },
+  "audit_pack_reference": {
+    "file": "qa_buildings_env_audit_pack_v19.py",
+    "file_id": "1VrQ462g_B5aDSbprD-M82tw5i-B5WhDM",
+    "url": "https://drive.google.com/file/d/1VrQ462g_B5aDSbprD-M82tw5i-B5WhDM/view?usp=drivesdk",
+    "gates": "56/56 Triad Hard Gates (32 GLB + 12 JSON + 12 JPG)"
+  },
+  "deliverables": {
+    "env_lighting_json": {
+      "title": "env_sky_lighting_presets.json",
+      "file_id": "14gRlZymBHefNUotdiYFS2vCr9er1Jnf7",
+      "url": "https://drive.google.com/file/d/14gRlZymBHefNUotdiYFS2vCr9er1Jnf7/view?usp=drivesdk",
+      "size_bytes": 174067,
+      "delta_bytes_vs_v18": 6142,
+      "sha256": "8782793126fad38e683ac838a43f016071d7d5d1fd9205399d0fcf0055478455"
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG28_env_lighting_v19_qa.jpg",
+      "file_id": "1mz3LJ_axL67oxtXHMVDJLdwLMX3eEEno",
+      "url": "https://drive.google.com/file/d/1mz3LJ_axL67oxtXHMVDJLdwLMX3eEEno/view?usp=drivesdk",
+      "size_bytes": 453019,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB",
+      "sha256": "0b6a7b3dd6a540e0b5147bd22916845cfddc9067ac0049d44c6d20807b1d3784"
+    }
+  },
+  "ubo_and_lighting_metrics": {
+    "ubo_name": "AuLacLightingV19UBO",
+    "extends": "AuLacLightingV18UBO",
+    "layout": "std140",
+    "alignment_bytes": 16,
+    "ubo_bytes": 1056,
+    "vec4_slots": 66,
+    "total_uniforms": 68,
+    "top_level_keys": 105,
+    "v1_to_v18_keys_preserved": "99/99",
+    "new_v19_slots": [
+      "slot 62 (offset 992): uDongSonBronzeReliefIridescence",
+      "slot 63 (offset 1008): uCoLoaSpiralMoatRefraction",
+      "slot 64 (offset 1024): uPainterlyCanopyBreezeDapple",
+      "slot 65 (offset 1040): uTacticalSiegeFogElevation"
+    ],
+    "diurnal_presets_synced": ["dawn_build", "noon_sun", "dusk_alert", "night_siege"],
+    "photosensitive_lfo_max_hz": 1.32,
+    "aces_highlight_rolloff_cap": 0.94,
+    "battalion_rim_contrast_min": 4.8
+  },
+  "qa_image_metrics": {
+    "luma_dynamic_range": 0.8005,
+    "rgb_std": 0.2599,
+    "laplacian_sharpness": 1765.0,
+    "chroma_spread": 0.1257,
+    "luma_entropy_bits": 5.453,
+    "midtone_spread": 0.6448,
+    "rgb_channel_ratio": 1.209,
+    "edge_density": 0.0931,
+    "bytes_per_pixel": 1.8876,
+    "min_quadrant_std": 0.1217,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0,
+    "saturation_mean": 0.392
+  },
+  "audit_scorecard": {
+    "total_passed": 44,
+    "total_gates": 44,
+    "pg28_internal_gates": "20/20 PASS (P01..P20)",
+    "pg30_v19_json_gates": "12/12 PASS (J1..J12, 100.0%)",
+    "pg30_v19_jpg_gates": "12/12 PASS (I1..I12, 100.0%)",
+    "verdict": "PASS"
+  },
+  "lock_file_id": "1z9xxNnsl0ScDJRnW6PTSh-uHgN4UCH1N"
+}

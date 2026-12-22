@@ -1,0 +1,97 @@
+{
+  "job_id": "REFINE_PG29_v62",
+  "worker_id": "pg29_62e4",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "lane": "ASSET_ENV_QA",
+  "asset_name": "vfx_projectiles_traps_v62.glb",
+  "qa_contact_sheet": "PG29_vfx_v62_qa.jpg",
+  "timestamp_utc": "2026-12-20T03:04:15Z",
+  "status": "PASS",
+  "visual_qa": "PASS (4-angle render + 8 embedded 512px PBR maps verified via view_file)",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "pg30_audit_pack": {
+    "version": "39.0.0",
+    "script_file_id": "1iWpoZTPswmwwL2xu0GAfGr2rk8BqWAG8",
+    "jpg_gates_i1_i32": "32/32 PASS",
+    "jpg_laplacian": 2326.12,
+    "glb_gates_g61_g72": "12/12 PASS"
+  },
+  "geometry_and_budget": {
+    "gltf_version": "2.0 Core (0 extensions)",
+    "file_size_bytes": 237728,
+    "file_size_kb": 232.16,
+    "delta_vs_v61_bytes": 0,
+    "delta_vs_v40_bytes": -5664,
+    "sha256": "1d7d084e676ecc7d24fd8fc093dc8acfe211130a09bc75c881a77bb936c5260c",
+    "total_triangles": 1500,
+    "total_vertices": 1771,
+    "draw_calls": 3,
+    "buffer_views": 10,
+    "vbo_stride_bytes": 48,
+    "pivot": [0.0, 0.0, 0.0],
+    "atvr_lru32": 1.0,
+    "pos_drift_mm": 0.0
+  },
+  "tbn_optimization": {
+    "method": "Pareto-Monotonic 2,096,704-Pair (1448x1448) +/-24 ULP Float32 TBN",
+    "deep_vertices_searched": 45,
+    "vertices_improved": 41,
+    "max_normal_unit_dev": 2.079e-08,
+    "max_tangent_unit_dev": 2.648e-08,
+    "max_nt_orthogonality_dev": 1.935e-08,
+    "max_tbn_det_dev": 3.409e-08,
+    "highlights": [
+      "4/4 Pareto-monotonic improvement across all global TBN metrics vs v61",
+      "Global max_normal_unit_dev reduced -5.6% (2.202e-08 -> 2.079e-08, shattered <2.1e-08)",
+      "Global max_tangent_unit_dev reduced -1.6% (2.691e-08 -> 2.648e-08, new record)",
+      "Global max_tbn_det_dev set new record 3.409e-08 (vs 3.413e-08 in v61)",
+      "Volley_Divine_Crossbow_5 |N.T| dropped -10.8% (1.653e-08 -> 1.474e-08)"
+    ]
+  },
+  "radiosity_and_pbr": {
+    "color0_vertex_ao_rays_per_vert": 4096,
+    "color0_vertex_ao_bounces": 10,
+    "color0_total_scene_rays": 7254016,
+    "color0_ao_mean": 0.7082,
+    "color0_ao_min": 0.6196,
+    "color0_b10_delta": 1.534e-07,
+    "pbr_textures_512px_bit_exact": 8,
+    "normal_png_unit_dev": 0.000015
+  },
+  "nodes": [
+    {
+      "name": "Bolt_Bronze_3Wing",
+      "tris": 288,
+      "verts": 378,
+      "n_dev": 1.375e-08,
+      "t_dev": 1.525e-08,
+      "nt_ortho": 1.534e-08,
+      "tbn_det_dev": 4.648e-09,
+      "ao_mean": 0.6346,
+      "ao_min": 0.6196
+    },
+    {
+      "name": "Volley_Divine_Crossbow_5",
+      "tris": 732,
+      "verts": 1031,
+      "n_dev": 1.708e-08,
+      "t_dev": 2.369e-08,
+      "nt_ortho": 1.474e-08,
+      "tbn_det_dev": 2.187e-08,
+      "ao_mean": 0.6767,
+      "ao_min": 0.6196
+    },
+    {
+      "name": "Wave_Water_Bronze_Drum",
+      "tris": 480,
+      "verts": 362,
+      "n_dev": 2.079e-08,
+      "t_dev": 2.648e-08,
+      "nt_ortho": 1.935e-08,
+      "tbn_det_dev": 3.409e-08,
+      "ao_mean": 0.8749,
+      "ao_min": 0.7255
+    }
+  ]
+}

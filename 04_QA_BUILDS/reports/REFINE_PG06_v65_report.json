@@ -1,0 +1,108 @@
+{
+  "schema_version": "81.0.0",
+  "version": "65.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG06_v65",
+  "worker_id": "pg20_7e1b",
+  "schedule": "AULAC_PG20",
+  "wave": "v65",
+  "wave_role": "WAVE_V65_MAINLINE_3D_BUILDINGS",
+  "status": "COMPLETED",
+  "timestamp_utc": "2026-12-22T09:26:55Z",
+  "asset": {
+    "name": "Nhà Sàn Âu Lạc L1–L3 (Stilt Thatch / Lim Wood Veranda / Noble Lac Hau)",
+    "filename": "bld_house_l1_l3_v65.glb",
+    "drive_id": "1116KoEyfr4uEiFsK5ZCrQ6sMn0WxZLRo",
+    "drive_url": "https://drive.google.com/file/d/1116KoEyfr4uEiFsK5ZCrQ6sMn0WxZLRo/view?usp=drivesdk",
+    "baseline_filename": "bld_house_l1_l3_v64.glb",
+    "baseline_drive_id": "1qVjENBlTh74t42omgWSj8vdjJb9-XgL7",
+    "size_bytes": 482668,
+    "bloat_bytes": 0,
+    "bin_bloat_bytes": 0,
+    "sha256": "e44e8447440b8f01ef4f4fded37fef5842507b202ebd239bb334fb378206723f",
+    "triangles": 3500,
+    "vertices": 6838,
+    "meshes": 3,
+    "mesh_breakdown": {
+      "House_Stilt_Thatch_L1": 1833,
+      "House_LimWood_Veranda_L2": 1998,
+      "House_Noble_LacHau_L3": 3007
+    },
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_layout": "Unified 52B VBO + UINT16 IBO",
+    "textures": "4x PLTE8 PNG lossless"
+  },
+  "tbn_optimization": {
+    "algorithm": "3-Pass Progressive Cap-Tightening C++ OpenMP Strict Pareto (SO(3) Tangent-Disk 71..101 + Orthogonal Circle 3001..7201-pt + 3x3x3 +/-1 ULP)",
+    "groups_total": 2141,
+    "groups_optimized": 628,
+    "vertices_total": 6838,
+    "vertices_optimized": 824,
+    "max_angle_rad": 0.003437351940271384,
+    "regressions": 0,
+    "elapsed_seconds": 7.14,
+    "baseline_max_dev": {
+      "N": 9.0087048931764e-11,
+      "T": 9.885914309393229e-11,
+      "NT": 8.755890457123883e-11,
+      "det": 5.672329272954357e-11
+    },
+    "final_max_dev": {
+      "N": 8.348954860792901e-11,
+      "T": 9.129363931492662e-11,
+      "NT": 8.158607123220918e-11,
+      "det": 4.750566606759321e-11
+    },
+    "percent_delta": {
+      "N": -7.32,
+      "T": -7.65,
+      "NT": -6.82,
+      "det": -16.25
+    },
+    "highlight": "FULL GLOBAL QUAD-SUB-9.2e-11 & SUB-4.8e-11 |det|-1 (4.7506e-11, -16.25%) with 4/4 TBN axes reduced -6.82% to -16.25% and 0 regressions"
+  },
+  "lighting_contract": {
+    "ubo_name": "AuLacLightingV65UBO",
+    "preset_file": "env_sky_lighting_presets.json",
+    "preset_version": "65.0.0",
+    "std140_bytes": 4000,
+    "vec4_count": 250,
+    "uniform_count": 252,
+    "slots": [
+      "S246",
+      "S247",
+      "S248",
+      "S249"
+    ],
+    "rts_rim_range": "7.86x-9.40x",
+    "lfo_max_hz": 0.44,
+    "aces_peak": 0.899
+  },
+  "qa_contact_sheet": {
+    "filename": "PG06_house_l1_l3_v65_qa.jpg",
+    "drive_id": "1j2OyazWma5HrjuWLwrGuvmzfD7GX0okZ",
+    "drive_url": "https://drive.google.com/file/d/1j2OyazWma5HrjuWLwrGuvmzfD7GX0okZ/view?usp=drivesdk",
+    "size_bytes": 561616,
+    "sha256": "63d5cc93bf3ef4e8605043ca03744deb5559111933af606ebc2ebfcdbfd3c173",
+    "resolution": "1600x1200",
+    "format": "Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "visual_inspection": "PASS (0 overlap, 0 clipping)"
+  },
+  "audit_pack": {
+    "tool": "qa_buildings_env_audit_pack_v81.py",
+    "version": "81.0.0",
+    "milestone": "POST-300 TRIAD WAVE v65 GUARD & 300 SELF-TESTS MILESTONE",
+    "drive_id": "14CLXh5-ce1HG423DRyXkblNHZZBnbkWo",
+    "glb_gates": "156/156 PASS",
+    "jpg_gates": "74/74 PASS",
+    "json_gates": "74/74 PASS",
+    "triad_total": "304/304 PASS",
+    "self_tests": "300/300 PASS"
+  },
+  "lock": {
+    "active_lock_file": "REFINE_PG06_v65.lock.json",
+    "active_lock_drive_id": "1vyLpeodK_yA8saYwsx5cvBOeQ-LYJJF6",
+    "released_lock_file": "REFINE_PG06_v65.released.json"
+  }
+}

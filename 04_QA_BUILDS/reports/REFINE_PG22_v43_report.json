@@ -1,0 +1,94 @@
+{
+  "job_id": "REFINE_PG22_v43",
+  "asset_id": "PG22",
+  "asset_name": "env_banyan_ancient_trees.glb",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg22_3842",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "version": "v43.0",
+  "status": "QA_PASS",
+  "completed_at_utc": "2026-12-19T07:19:05Z",
+  "deliverables": {
+    "glb": {
+      "file_name": "env_banyan_ancient_trees.glb",
+      "drive_file_id": "1h7bn8Y-d8XWJKv8OFZxfQZQsETdmTJZC",
+      "view_url": "https://drive.google.com/file/d/1h7bn8Y-d8XWJKv8OFZxfQZQsETdmTJZC/view?usp=drivesdk",
+      "size_bytes": 393512,
+      "size_kb": 384.3,
+      "budget_max_bytes": 1048576,
+      "sha256": "7841cb039c387d7b5c1f090f81657240df473c0abc4911e3e792909041ed05c2"
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG22_trees_v43_qa.jpg",
+      "drive_file_id": "1xg3QsAQFgIAkAtjNtQ4nRAgfuPTYOe_F",
+      "view_url": "https://drive.google.com/file/d/1xg3QsAQFgIAkAtjNtQ4nRAgfuPTYOe_F/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 678136,
+      "size_kb": 662.2,
+      "sha256": "ee857a36c1ac075000d8e3f969ec8a7af6be02a3e2f1ed61a7079d7642e51619"
+    },
+    "lock_file": {
+      "file_name": "REFINE_PG22_v43.lock.json",
+      "drive_file_id": "1I06Jn8nTOu63SngdBfrwYo7Dc4Y_V9eT",
+      "view_url": "https://drive.google.com/file/d/1I06Jn8nTOu63SngdBfrwYo7Dc4Y_V9eT/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "format": "binary glTF 2.0",
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m, bottom-center pivot (0.0, 0.0, 0.0)",
+    "total_triangles": 1492,
+    "triangle_budget_max": 1500,
+    "total_vertices": 2417,
+    "draw_calls": 3,
+    "materials": 1,
+    "textures": 4,
+    "creased_normals_max_deg": 35,
+    "nan_inf_count": 0,
+    "validation_passed": true,
+    "nodes": [
+      {
+        "name": "Tree_Banyan_Ancient",
+        "triangles": 445,
+        "vertices": 696,
+        "bounds_m": [7.076, 7.494, 6.423],
+        "pivot_min_y": 0.0,
+        "scene_translation": [0.0, 0.0, 0.0]
+      },
+      {
+        "name": "Tree_Kapok_Red",
+        "triangles": 679,
+        "vertices": 1078,
+        "bounds_m": [6.042, 9.497, 5.912],
+        "pivot_min_y": 0.0,
+        "scene_translation": [8.4, 0.0, -1.2]
+      },
+      {
+        "name": "Reeds_Riverbank",
+        "triangles": 368,
+        "vertices": 643,
+        "bounds_m": [1.869, 2.423, 1.636],
+        "pivot_min_y": 0.0,
+        "scene_translation": [3.9, 0.0, 4.4]
+      }
+    ],
+    "embedded_textures": {
+      "compression": "4/4 PLTE8 (mode=P) Pure Lossless PNG",
+      "albedo_512_bytes": 80037,
+      "normal_512_bytes": 138209,
+      "normal_map_max_dev": 0.000384,
+      "normal_map_rms_dev": 0.000127,
+      "orm_512_bytes": 43280,
+      "emissive_256_bytes": 2145
+    }
+  },
+  "v43_upgrades": [
+    "Pythagorean Unit-Sphere Normal Palette Optimizer (±4 uint8 lattice search): giảm normal_map_max_dev 15.38× từ 0.005907 (v42) xuống 0.000384 (rms_dev = 0.000127) trong khi giữ nguyên 4/4 PLTE8 Pure Lossless PNG dưới 400 KB.",
+    "Q0 Bark/Stone/Bronze: rãnh vỏ đa cổ thụ sâu hơn (power 0.54, [18,9,5] tới gờ sáng [242,196,138]), rêu thân sống động [100,170,80], đá vôi Cổ Loa roughness 0.64, đồng Đông Sơn ánh vàng [255,214,102].",
+    "Q1 Foliage: 784 nét lá painterly + 268 đốm nắng vàng-lục đỉnh tán (255,255,180), AO tán dưới sâu hơn (0.23 + 0.77h), leaf roughness 0.44 - 0.14h, normal relief 7.0.",
+    "Q2 Kapok & Emissive: 520 chùm hoa gạo đỏ son-chu sa điểm nhị vàng sáng (255,255,162) và ánh đèn miếu hổ phách ấm [255,212,92] -> [255,255,240] (emissiveFactor [1.0, 1.0, 0.98]).",
+    "Q3 Reeds & Silt: dải lá lau sậy ven hào đậm-sáng [20,112,34] -> [202,234,118], thân sậy vàng sáng [255,248,160], bùn phù sa ẩm bóng nhẹ (roughness 0.15)."
+  ]
+}

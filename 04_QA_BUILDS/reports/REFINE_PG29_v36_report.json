@@ -1,0 +1,138 @@
+{
+  "job_id": "REFINE_PG29_v36",
+  "worker_id": "pg29_5d8f",
+  "lane": "ASSET_ENV_QA",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_name": "Mô hình 3D Mũi tên đồng 3 cạnh, loạt Nỏ Thần & sóng nước",
+  "version": "v36.0",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-19T01:11:45Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0 & PROJECT_CONFIG.json v2.1.0 & Audit Pack v25.0",
+  "deliverables": {
+    "glb_file": {
+      "name": "vfx_projectiles_traps_v36.glb",
+      "file_id": "1iCREcgqJNKG6HcDW7akZ9QC7eWMtsCDj",
+      "view_url": "https://drive.google.com/file/d/1iCREcgqJNKG6HcDW7akZ9QC7eWMtsCDj/view?usp=drivesdk",
+      "file_size_bytes": 200972,
+      "file_size_kb": 196.26,
+      "delta_vs_v35_bytes": 7424,
+      "sha256": "9d8be9e4ace55067889bd1705f088af5fcb464a18f84fc00e11b0f9648f84d23"
+    },
+    "qa_contact_sheet": {
+      "name": "PG29_vfx_v36_qa.jpg",
+      "file_id": "1-01o7JfwCgiqHV4wZsR5kAlzy9AI-EFk",
+      "view_url": "https://drive.google.com/file/d/1-01o7JfwCgiqHV4wZsR5kAlzy9AI-EFk/view?usp=drivesdk",
+      "file_size_bytes": 383385,
+      "resolution": "1600x1040",
+      "format": "JPEG Q95"
+    }
+  },
+  "v36_upgrades": [
+    "3/3 Procedural Baked COLOR_0 Vertex AO (UNORM8 VEC4 normalized, mean AO = 0.959) matching Audit Pack v25.0 Stylized PBR crevice & trough grounding",
+    "4-byte aligned 24B Interleaved Unified VBO (42,504 B, 10 bufferViews preserved, total GLB 196.26 KB strictly < 200 KB)",
+    "Bit-exact preservation of Milestone v35.0 Pareto-Optimal 11x11x11 Dual-Constraint 192x192 SNORM8 TBN (chebyshev_linf = 0.002446, max |N.T| = 0.001860, max_tbn_det_dev = 0.004402)",
+    "Bit-exact preservation of all 8 embedded 512x512 PBR maps (Normal PNG max_dev = 0.000015), 0.0 mm position drift, 1.0000 ATVR, and 1.000x VFLR"
+  ],
+  "geometry_and_budget": {
+    "total_tris": 1500,
+    "tri_budget": "150-1500",
+    "total_verts": 1771,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-1.55, 0.0, -1.55],
+    "bbox_max": [1.55, 1.312, 1.55],
+    "nan_inf_count": 0,
+    "degenerate_tris": 0,
+    "buffer_views": 10,
+    "unified_vbo_bytes": 42504,
+    "unified_ibo_bytes": 9000,
+    "interleaved_vertex_stride_bytes": 24,
+    "extensions_used": ["KHR_mesh_quantization"]
+  },
+  "color0_vertex_ao": {
+    "encoding": "UNORM8_VEC4_NORMALIZED_PROCEDURAL_AO",
+    "nodes_covered": 3,
+    "global_mean_ao": 0.959
+  },
+  "tbn_and_quantization": {
+    "pos_encoding": "PER_NODE_TIGHT_SNORM16_NORMALIZED_ZERO_DRIFT",
+    "tbn_encoding": "PARETO_DUAL_BOUND_11x11x11_192x192_COUPLED_SNORM8",
+    "uv_encoding": "UNORM16_NORMALIZED",
+    "max_normal_unit_dev": 0.002328,
+    "max_tangent_unit_dev": 0.002446,
+    "max_nt_orthogonality_dev": 0.001860,
+    "max_tbn_det_dev": 0.004402,
+    "chebyshev_linf_tbn_bound": 0.002446
+  },
+  "textures_and_materials": {
+    "embedded_512_maps": 8,
+    "bolt_normal_png_max_dev": 0.000015,
+    "water_normal_png_max_dev": 0.000015,
+    "normal_texture_scale": 1.66,
+    "materials": [
+      {
+        "name": "Mat_CoLoa_Bronze_DivineVFX_v36",
+        "emissive_factor": [1.0, 1.0, 0.94]
+      },
+      {
+        "name": "Mat_HoangGiang_NgocLu_WaterDrum_v36",
+        "emissive_factor": [1.0, 1.0, 1.0]
+      }
+    ]
+  },
+  "nodes": [
+    {
+      "name": "Bolt_Bronze_3Wing",
+      "tris": 288,
+      "verts": 378,
+      "scale": 0.928,
+      "pos_drift_mm": 0.0,
+      "n_dev": 0.001831,
+      "t_dev": 0.002230,
+      "nt_ortho": 0.001426,
+      "tbn_det_dev": 0.002047,
+      "vertex_ao_mean": 0.9572,
+      "vertex_ao_min": 0.8980,
+      "fifo16_acmr": 1.3125,
+      "lru32_acmr": 1.3125,
+      "atvr_lru32": 1.0,
+      "vflr": 1.0
+    },
+    {
+      "name": "Volley_Divine_Crossbow_5",
+      "tris": 732,
+      "verts": 1031,
+      "scale": 1.3125,
+      "pos_drift_mm": 0.0,
+      "n_dev": 0.002260,
+      "t_dev": 0.002230,
+      "nt_ortho": 0.001860,
+      "tbn_det_dev": 0.001984,
+      "vertex_ao_mean": 0.9550,
+      "vertex_ao_min": 0.8863,
+      "fifo16_acmr": 1.4085,
+      "lru32_acmr": 1.4085,
+      "atvr_lru32": 1.0,
+      "vflr": 1.0
+    },
+    {
+      "name": "Wave_Water_Bronze_Drum",
+      "tris": 480,
+      "verts": 362,
+      "scale": 1.55,
+      "pos_drift_mm": 0.0,
+      "n_dev": 0.002328,
+      "t_dev": 0.002446,
+      "nt_ortho": 0.001736,
+      "tbn_det_dev": 0.004402,
+      "vertex_ao_mean": 0.9648,
+      "vertex_ao_min": 0.9059,
+      "fifo16_acmr": 0.7542,
+      "lru32_acmr": 0.7542,
+      "atvr_lru32": 1.0,
+      "vflr": 1.0
+    }
+  ],
+  "visual_qa_inspection": "PASS — 4-angle PBR render + 8-map 512x512 atlas verified via view_file; clean crevice/trough Vertex AO shading, zero z-fighting, crisp 14-ray Ngoc Lu drum hub and Night Siege emissive rim."
+}

@@ -1,0 +1,74 @@
+{
+  "task_id": "REFINE_PG26_v52",
+  "worker_id": "pg16_8a2d",
+  "schedule": "AULAC PG16",
+  "asset_id": "env_banner_flags_aulac",
+  "version": "v52",
+  "optimization_mode": "INTERLEAVED_48B_CORE_VBO_LOSSLESS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "timestamp_utc": "2026-12-19T18:00:22Z",
+  "source": {
+    "file": "env_banner_flags_aulac_v51.glb",
+    "file_id": "135oswQ7nYNT7dYzcLmOcFlEVMdGcEgHM",
+    "size_bytes": 179012,
+    "sha256": "cfa8f08dd8cba36216fef228a0bb22982b08aff0168894f8b48f012a93a90674"
+  },
+  "output": {
+    "file": "env_banner_flags_aulac_v52.glb",
+    "file_id": "1-VbQ3NaleAVGa0jI_N1gUvPL--PJ3CXE",
+    "size_bytes": 178404,
+    "sha256": "8c02dc90d000e8f52ebea3ec1a43582c22fc5b397e3bb7c603f97958afb1b301",
+    "delta_bytes": -608,
+    "delta_pct": -0.34,
+    "bufferViews_before": 19,
+    "bufferViews_after": 10,
+    "vbo_stride_bytes": 48,
+    "json_bytes": 3904,
+    "bin_bytes": 174472,
+    "strictly_smaller_than_source": true
+  },
+  "qa_contact_sheet": {
+    "file": "PG26_flags_v52_qa.jpg",
+    "file_id": "1RM7o-R88chHQJai7cfJ9eMxOMTqaql73",
+    "size_bytes": 441282,
+    "resolution": "1600x1040",
+    "format": "JPEG Q95"
+  },
+  "lock_file": {
+    "file": "REFINE_PG26_v52.lock.json",
+    "file_id": "1zmh5ciVwlEEZwQY0lpEjtRBW2VQq4Vv6"
+  },
+  "geometry": {
+    "nodes": 4,
+    "meshes": 3,
+    "draw_calls": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "vec4_tangent_preserved": true,
+    "nan_inf_count": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44]
+  },
+  "pbr": {
+    "max_texture_px": 512,
+    "normal_max_dev": 0.001613,
+    "normal_mean_dev": 0.00011,
+    "normal_scales": [1.55, 1.73, 1.4],
+    "emissive_factor": [1.0, 0.71, 0.47],
+    "texture_bytes": {
+      "albedo_v51": 32378,
+      "albedo_v52": 32378,
+      "normal_v51": 72796,
+      "normal_v52": 72796,
+      "orm_v51": 24402,
+      "orm_v52": 24402,
+      "emissive_v51": 5554,
+      "emissive_v52": 5554
+    },
+    "pixel_loss": "0 px (all 4 textures byte-identical to v50/v51)"
+  },
+  "status": "PASS",
+  "note": "Gop xen ke POSITION/NORMAL/UV/TANGENT thanh 48-Byte Interleaved Core glTF 2.0 VBO cho ca 3 mesh (giam 19->10 bufferViews, 0 B BIN bloat, 0 px loss), tiet kiem them -608 B va toi uu locality GPU."
+}

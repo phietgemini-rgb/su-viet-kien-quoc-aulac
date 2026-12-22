@@ -1,0 +1,79 @@
+{
+  "task_id": "REFINE_PG27_v17",
+  "asset_id": "PG27",
+  "worker_id": "pg27_c1f6",
+  "version": "17.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 (Stylized PBR Painterly Realism)",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-18T05:55:05Z",
+  "lock_file": {
+    "name": "REFINE_PG27_v17.lock.json",
+    "file_id": "1TGeY0NE8_xl_QTs0rz1lzGMb9gFQkaJg",
+    "url": "https://drive.google.com/file/d/1TGeY0NE8_xl_QTs0rz1lzGMb9gFQkaJg/view?usp=drivesdk"
+  },
+  "deliverables": {
+    "glb": {
+      "name": "env_coloa_heightmap.glb",
+      "file_id": "1z_f4fAp-7DA2IepjJg0uIAldk9qaG4yf",
+      "url": "https://drive.google.com/file/d/1z_f4fAp-7DA2IepjJg0uIAldk9qaG4yf/view?usp=drivesdk",
+      "size_bytes": 313876,
+      "size_kb": 306.52,
+      "delta_vs_v16_bytes": -66456,
+      "delta_vs_v16_pct": -17.47,
+      "sha256": "82dc45631437a84036690484e31a4d42731bebdf260f910076a07080f8e2b74b"
+    },
+    "layout_json": {
+      "name": "env_coloa_terrain_layout.json",
+      "schema_version": "17.0.0",
+      "file_id": "180TK1vfhBGomswjJc6-TV0Hhxq4ceGog",
+      "url": "https://drive.google.com/file/d/180TK1vfhBGomswjJc6-TV0Hhxq4ceGog/view?usp=drivesdk",
+      "size_bytes": 199974,
+      "sha256": "5805e8dd7405b54605d922e8c7cd7ccd8b73204c562eb32b72415552ac6e06b8"
+    },
+    "qa_contact_sheet": {
+      "name": "PG27_terrain_qa_v17.jpg",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "file_id": "1eghdR1d5JY31JiJTVwVtVSmyYyjBzhN5",
+      "url": "https://drive.google.com/file/d/1eghdR1d5JY31JiJTVwVtVSmyYyjBzhN5/view?usp=drivesdk",
+      "size_bytes": 429212,
+      "sha256": "f249233407b44e2d3810f0c8a20cf1044f40f9526caa7c7699d0f2ac5e1d9f06"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "triangles": 1490,
+    "terrain_triangles": 1458,
+    "water_triangles": 32,
+    "triangle_budget": 1500,
+    "vertices": 809,
+    "draw_calls": 2,
+    "draw_call_budget": 3,
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min_m": [-120.0, 0.0, -120.0],
+    "bbox_max_m": [120.0, 7.121, 120.0],
+    "water_y_glb_m": 0.6,
+    "water_y_world_m": 0.0,
+    "nan_or_inf_count": 0,
+    "textures_pure_24bit_lossless_png": "7/7 (<= 512px)",
+    "texture_sizes_bytes": {
+      "terrain_basecolor": 67989,
+      "terrain_normal": 87009,
+      "terrain_orm": 34541,
+      "terrain_emissive": 8070,
+      "water_basecolor": 35716,
+      "water_normal": 16632,
+      "water_orm": 12321
+    },
+    "max_normal_dev": 0.003868,
+    "max_normal_dev_limit": 0.004,
+    "night_siege_emissive_anchors": 72
+  },
+  "v17_upgrades": [
+    "Added Royal War-Elephant & Cavalry Stables Courtyard at (-64, 34) with packed-earth paddock and cut-limestone hitching curb",
+    "Added Royal Siege-Crossbow Arsenal Workshop Pad at (64, -34) with cut-stone fabrication terrace and bronze-inlaid assembly ring",
+    "Expanded Night Siege Emissive anchors from 66 to 72 (+2 SW war-elephant stables lanterns, +2 NE siege-crossbow arsenal lanterns, +2 outer north moat-bridge guard torches)",
+    "Rebuilt clean Stylized PBR Atlas with per-scanline adaptive lossless PNG compression, cutting GLB size by 66,456 B (-17.47%) vs v16 down to 313,876 B while keeping 7/7 pure 24-bit Lossless PNGs and max_normal_dev = 0.003868"
+  ],
+  "visual_qa_inspection": "PASS — verified 4-panel contact sheet showing SW War-Elephant Stables, NE Siege-Crossbow Arsenal, all 4 inner quadrants, 72 Night Siege anchors, 7-texture PBR Atlas, and green QA audit box."
+}

@@ -1,0 +1,77 @@
+{
+  "schema_version": "54.0.0",
+  "job_id": "REFINE_PG04_v54",
+  "task_code": "PG04",
+  "asset_name": "Đặc Tả Âm Thanh & DSP Ngũ Cung Bắc Bộ Âu Lạc",
+  "target_version": "v54",
+  "baseline_version": "v53",
+  "milestone": "MILESTONE_WAVE_V54_GRAND_FINALE_30_OF_30",
+  "schedule_slot": "AULAC_PG11",
+  "worker_id": "pg11_b4e2",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-21T08:37:30Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "spec_json": {
+      "filename": "audio_sfx_spec_v54.json",
+      "drive_file_id": "1OZEotNiyBmSQr9h6y7NSebV7sq0WgydG",
+      "drive_url": "https://drive.google.com/file/d/1OZEotNiyBmSQr9h6y7NSebV7sq0WgydG/view?usp=drivesdk",
+      "bytes": 494845,
+      "delta_bytes_vs_v53": 7502,
+      "top_level_keys_total": 243,
+      "top_level_keys_preserved": 238,
+      "top_level_keys_added_v54": 5,
+      "max_depth": 7,
+      "sha256": "ccc31a450e985fac4e4ab26d74c3880a8eeffaa39d3a2e9148e5e47acfd9d198"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG04_audio_sfx_spec_v54_qa.jpg",
+      "drive_file_id": "1UL452pjW56GCerIALotvQFbZ4torllgF",
+      "drive_url": "https://drive.google.com/file/d/1UL452pjW56GCerIALotvQFbZ4torllgF/view?usp=drivesdk",
+      "bytes": 582117,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "laplacian_sharpness": 4279.1,
+      "color_cast_ratio": 1.2825,
+      "sha256": "f9f9e33e55bb0034aa0d52fa0de33f55145402d39953f3b9519b01052de549b3"
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV54UBO",
+    "layout": "std140",
+    "ubo_bytes": 3296,
+    "vec4_slots": 206,
+    "total_uniforms": 208,
+    "active_slots": "S202-S205",
+    "slot_sync": [
+      "S202 uCoLoaInnerCitadelTileMorningHaze (0.32 Hz, RTS Rim 7.00x, -18.0 LUFS)",
+      "S203 uHoangGiangLotusCanalSunGlint (0.46 Hz, RTS Rim 7.84x, -16.8 LUFS)",
+      "S204 uDongSonBronzeDrumNoonPatinaGleam (0.56 Hz, RTS Rim 8.26x, -14.5 LUFS)",
+      "S205 uCoLoaSpiralWatchtowerBeaconEmber (0.64 Hz, RTS Rim 8.74x, -15.2 LUFS)"
+    ],
+    "source_preset_file_id": "1CFxtz_MoR_9tEKcrzO65OnzN4jWXJ_eb"
+  },
+  "audio_dsp_telemetry": {
+    "sample_rate_hz": 48000,
+    "bit_depth": 24,
+    "encoding": "PCM_SIGNED",
+    "integrated_lufs": -16.0,
+    "true_peak_dbtp": -1.2,
+    "dc_offset": 0.0,
+    "polyphony_allocated_voices": 40,
+    "polyphony_cap_voices": 48,
+    "voice_headroom": 8,
+    "scale": "Ngu Cung Bac Bo (D-Minor Pentatonic: D4, F4, G4, A4, C5, D5)"
+  },
+  "audit_certification": {
+    "audit_pack": "Official PG30 Audit Pack v62.0.0",
+    "audit_pack_file_id": "1QT82GgWd5F-FM9RfUi4ePnsqOTAal8lW",
+    "spec_json_gates": "55/55 PASS",
+    "qa_jpg_gates": "55/55 PASS",
+    "report_json_gates": "55/55 PASS",
+    "released_json_gates": "55/55 PASS",
+    "verdict": "100% PASS (Official PG30 Audit Pack v62.0.0)"
+  }
+}

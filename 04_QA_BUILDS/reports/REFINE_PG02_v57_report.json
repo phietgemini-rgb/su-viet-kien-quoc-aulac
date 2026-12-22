@@ -1,0 +1,114 @@
+{
+  "schema_version": "57.0.0",
+  "task_id": "REFINE_PG02_v57",
+  "asset_id": "PG02_buildings_catalog",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_slot": "AULAC_PG11",
+  "worker_id": "pg11_c47b",
+  "wave": "Wave v57 Mainline Specs",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-21T13:12:42Z",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "official_standards": {
+    "pg30_audit_pack": {
+      "filename": "qa_buildings_env_audit_pack_v66.py",
+      "version": "66.0.0",
+      "milestone": "240 SELF-TEST MILESTONE (244/244 Triad Hard Gates: 126 GLB + 59 JSON + 59 JPG; 240/240 Self-Tests)",
+      "file_id": "10VsZ1Rn-TpnEagLdv6yTpKy-xyxJmaQW",
+      "url": "https://drive.google.com/file/d/10VsZ1Rn-TpnEagLdv6yTpKy-xyxJmaQW/view?usp=drivesdk",
+      "size_bytes": 489459,
+      "sha256": "1eb57ae2468fd16eace9dcfa966b9ee94ac0c395d2bd18cbdb14b4722eab1f57"
+    },
+    "lighting_ubo": {
+      "filename": "env_sky_lighting_presets.json",
+      "version": "57.0.0",
+      "ubo_struct": "AuLacLightingV57UBO",
+      "milestone": "FIRST 220-UNIFORM UBO (3,488 B std140 / 218 vec4 / 220 uniforms / Slots 214-217)",
+      "file_id": "1p5tijzmYUTKD0oUlLF-MhBPhO7It1B43",
+      "url": "https://drive.google.com/file/d/1p5tijzmYUTKD0oUlLF-MhBPhO7It1B43/view?usp=drivesdk",
+      "slots": {
+        "S214": {
+          "lfo_hz": 0.26,
+          "rts_rim_x": 7.28
+        },
+        "S215": {
+          "lfo_hz": 0.4,
+          "rts_rim_x": 8.04
+        },
+        "S216": {
+          "lfo_hz": 0.5,
+          "rts_rim_x": 8.48
+        },
+        "S217": {
+          "lfo_hz": 0.58,
+          "rts_rim_x": 8.92
+        }
+      },
+      "max_lfo_hz": 0.58,
+      "lfo_ceiling_hz": 1.28,
+      "aces_peak": 0.891,
+      "aces_ceiling": 0.93,
+      "rts_rim_range_x": [
+        7.28,
+        8.92
+      ]
+    },
+    "baseline_spec": {
+      "filename": "buildings_catalog_v56.json",
+      "file_id": "1-ivlu2D-GJebDQ85m89E4i8fKL-VC7-D",
+      "url": "https://drive.google.com/file/d/1-ivlu2D-GJebDQ85m89E4i8fKL-VC7-D/view?usp=drivesdk",
+      "size_bytes": 861306,
+      "top_level_keys": 370
+    }
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "buildings_catalog_v57.json",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "file_id": "1Sw0lHbFrJmYMUw-Dq5ub2TED4i3xkH29",
+      "url": "https://drive.google.com/file/d/1Sw0lHbFrJmYMUw-Dq5ub2TED4i3xkH29/view?usp=drivesdk",
+      "size_bytes": 871312,
+      "delta_bytes_vs_v56": 10006,
+      "top_level_keys": 377,
+      "preserved_v1_v56_keys": 370,
+      "added_v57_keys": [
+        "v57_live_asset_sync_manifest",
+        "v57_lighting_ubo_3488b_and_material_coupling",
+        "v57_triad_v66_g125_g126_building_contract",
+        "v57_ubo_slots_214_217_building_synergy_matrix",
+        "v57_structural_ehp_and_cost_monotonicity_audit",
+        "v57_triad_hard_gate_244_compliance_matrix",
+        "qa_summary_v57"
+      ],
+      "max_nesting_depth": 7,
+      "buildings_count": 10,
+      "tiers_count": 30,
+      "ehp_cost_monotonic": "10/10 PASS",
+      "sha256": "b12f285e2fe77c20237aa744b0d95397c7f576ceb8ad04e9ca95bd86faee5701"
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG02_buildings_catalog_v57_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "file_id": "1N8ybhpcRZrVFEGAPMARuV7F7kqh0Nmk2",
+      "url": "https://drive.google.com/file/d/1N8ybhpcRZrVFEGAPMARuV7F7kqh0Nmk2/view?usp=drivesdk",
+      "size_bytes": 581135,
+      "dimensions": "1600x1200",
+      "encoding": "Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "visual_qa_status": "VERIFIED_SPOTLESS_ZERO_OVERLAP_ZERO_CLIPPING",
+      "sha256": "70b73fc0c2d4de56fd5413d2dc0ffa6819dd410aa4242e4c8a0a953924667c30"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG02_v57.lock.json",
+      "folder_id": "1-O3vyKf-FKkqvNAn_BuaNj8ZNTkSnGxj",
+      "file_id": "1oZb3JbasbEkwK6z1Y6EwOUdhy0A2w7ki",
+      "size_bytes": 532
+    }
+  },
+  "audit_results": {
+    "combined_score": "144/144 PASS",
+    "pg30_v66_json_gates": "59/59 PASS",
+    "pg30_v66_jpg_gates": "59/59 PASS",
+    "pg02_self_gates": "26/26 PASS",
+    "overall_pass": true
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "task_id": "REFINE_PG01_v31",
+  "wave": "v31.0.0",
+  "worker_id": "pg06_7a4c",
+  "schedule_id": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "completed_at_utc": "2026-12-19T12:39:40Z",
+  "status": "PASS_CERTIFIED",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v31.py",
+    "version": "31.0.0",
+    "drive_id": "1vjNcPRb9p2v-foN-kBQ_ppjIdnlKD9J4",
+    "sha256": "76bf0d5bf72c9fdfa057eb4bc2dd8f2c98825ebeb041d3fef11bf2143603f913",
+    "score": "68/68 PASS",
+    "breakdown": {
+      "pg01_v31_self_gates": "20/20 PASS",
+      "pg30_v31_json_gates": "24/24 PASS",
+      "pg30_v31_jpg_gates": "24/24 PASS"
+    }
+  },
+  "baseline": {
+    "file": "aulac_lore_balance_v30.json",
+    "drive_id": "1sLOQDVgx31w5cWgzpUMSjpRD8xUW6avH",
+    "bytes": 211436,
+    "top_level_keys": 169
+  },
+  "synced_dependencies": {
+    "pg28_v31_lighting_ubo": {
+      "file": "env_sky_lighting_presets.json",
+      "drive_id": "1X1NezRL5uQHbgUGqqP_qTlpZGCxYvQ0a",
+      "sha256": "8408f3ba9417b4c07d459620da104f4c565cd3ba6b64972e98b41ffbcdf57871",
+      "ubo_struct": "AuLacLightingV31UBO",
+      "ubo_bytes": 1824,
+      "vec4_slots": 114,
+      "new_slots": [110, 111, 112, 113]
+    }
+  },
+  "deliverables": {
+    "spec_json": {
+      "title": "aulac_lore_balance_v31.json",
+      "drive_id": "1oHzGr8txwQ3DpE0Vb7xsqdwtXja6AJZs",
+      "view_url": "https://drive.google.com/file/d/1oHzGr8txwQ3DpE0Vb7xsqdwtXja6AJZs/view?usp=drivesdk",
+      "bytes": 217277,
+      "top_level_keys": 176,
+      "keys_preserved_from_v30": 169,
+      "keys_added_in_v31": 7,
+      "max_nesting_depth": 8,
+      "sha256": "872eb17f122b334f175784bfae6ea7614825ac17d2ec63fba4b50de70371dae7"
+    },
+    "qa_contact_sheet": {
+      "title": "PG01_lore_balance_v31_qa.jpg",
+      "drive_id": "1kmjnyO8jlFEXBH4xpUT4i_T1JpLDekft",
+      "view_url": "https://drive.google.com/file/d/1kmjnyO8jlFEXBH4xpUT4i_T1JpLDekft/view?usp=drivesdk",
+      "bytes": 386699,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "ca6aae70e74515217eac0ab7de011ce72441d8b98af65dedb2d98db0a5df8de9",
+      "metrics": {
+        "laplacian_sharpness": 1982.08,
+        "edge_density": 0.0948,
+        "bytes_per_pixel": 1.6112,
+        "chroma_444": true,
+        "white_clip_pct": 0.0,
+        "black_clip_pct": 0.0,
+        "visual_inspection": "PASS (4 panels clean, zero overlap/clipping)"
+      }
+    }
+  },
+  "lock_file_id": "1XwvCUgdvlOxN1fGEuYwL9Dy_MZhnsSvJ"
+}

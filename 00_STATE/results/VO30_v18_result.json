@@ -1,0 +1,42 @@
+{
+  "task_id": "VO30",
+  "phase": "phase_18_ultimate_edition_v18",
+  "schema_version": "18.0.0",
+  "audit_pack_version": "18.0.0",
+  "release_candidate": "rc-steam-1.8-v18",
+  "release_tier": "ultimate-edition-v18",
+  "partition": "phiet.veo01@gmail.com",
+  "worker_id": "vo30loop_vo30_v18_7e2a",
+  "lock_id": "REFINE_VO30_v18",
+  "completed_at_utc": "2026-12-18T08:23:20Z",
+  "proposed_status": "ready_for_qa",
+  "protocol": "zero_overlap_create_only",
+  "outputs": {
+    "audit_pack_script": {
+      "path": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+      "file_id": "1JLFQ6u656MssQ9eN2N5SOq2H5KWz9jG3",
+      "view_url": "https://drive.google.com/file/d/1JLFQ6u656MssQ9eN2N5SOq2H5KWz9jG3/view?usp=drivesdk",
+      "lines": 3911,
+      "size_bytes": 223258
+    },
+    "qa_contact_sheet": {
+      "path": "04_QA_BUILDS/contact_sheets/VO30_audit_pack_qa_v18.jpg",
+      "file_id": "1eY4oNw2ILLXuU9OL7ZHgTi7_ShFuusc_",
+      "view_url": "https://drive.google.com/file/d/1eY4oNw2ILLXuU9OL7ZHgTi7_ShFuusc_/view?usp=drivesdk",
+      "size_bytes": 373048,
+      "resolution": "1600x1060",
+      "format": "JPEG_Q95"
+    }
+  },
+  "capabilities_added": [
+    "--strict-v18 (Phase 18 Ultimate Edition v18.0.0: GLB pbr_v18_ready, JS runUltimateEditionSelfCheck, JSON v18_ultimate_edition_ready, 00_STATE Phase 18 tracking)",
+    "Expanded built-in self-test suite from 76/76 to 80/80 PASS (cases 77..80 for v18 PASS/FAIL across GLB, JS, JSON, 00_STATE)"
+  ],
+  "verification": {
+    "self_test": "80/80 PASS (EXIT 0)",
+    "live_regression_target": "VO09_v18 (1EhI8Oc2JrGZreAtAwmWjDXf19OZnZqvx) + VO30_v18",
+    "live_regression_flags": "--tasks VO09,VO30 --strict-pbr --strict-v3 .. --strict-v18 --require-all --no-write",
+    "live_regression_summary": "EXIT 0 | Tasks: 2 | Files: 3 | PASS: 3 | WARN: 0 | FAIL: 0 | MISSING: 0 | GLB PBR v2..v18: 1/1",
+    "visual_qa_verified": true
+  }
+}

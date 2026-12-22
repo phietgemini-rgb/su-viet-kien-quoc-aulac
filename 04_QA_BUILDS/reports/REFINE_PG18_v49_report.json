@@ -1,0 +1,155 @@
+{
+  "schema_version": "50.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "job_id": "REFINE_PG18_v49",
+  "wave": "v49",
+  "pool": "Wave v49 Priority Pool (PG16..PG26, PG28, PG30)",
+  "worker_id": "pg14_f131",
+  "schedule": "AULAC_PG14",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-20T20:46:05Z",
+  "completed_at_utc": "2026-12-20T20:49:32Z",
+  "asset_info": {
+    "asset_code": "PG18",
+    "asset_name": "Cau Go / Cau Da Vom / Thuong Gia Ha Kieu Co Loa L1-L3",
+    "category": "buildings",
+    "output_glb_filename": "bld_bridge_wooden_stone_v49.glb",
+    "output_glb_drive_id": "1QzfCsn2fz1y5nJMkHt3LEQMzZBYpG-e3",
+    "output_glb_url": "https://drive.google.com/file/d/1QzfCsn2fz1y5nJMkHt3LEQMzZBYpG-e3/view?usp=drivesdk",
+    "baseline_glb_filename": "bld_bridge_wooden_stone_v48.glb",
+    "baseline_glb_drive_id": "1xllhevuq2mYQL4P5m8UCtPZ3yLstXrlh",
+    "qa_contact_sheet_filename": "PG18_bridge_wooden_stone_v49_qa.jpg",
+    "qa_contact_sheet_drive_id": "1EB_xZG0GPWxOazZIoinQgCVuPR56ifAv",
+    "qa_contact_sheet_url": "https://drive.google.com/file/d/1EB_xZG0GPWxOazZIoinQgCVuPR56ifAv/view?usp=drivesdk",
+    "lock_file_drive_id": "13APpXwKgdcSzMNhgeAD_4IcCWxzTq-pi"
+  },
+  "geometry_and_packaging": {
+    "file_size_bytes": 440452,
+    "baseline_size_bytes": 440452,
+    "size_delta_bytes": 0,
+    "json_chunk_bytes": 3892,
+    "bin_chunk_bytes": 436532,
+    "bin_delta_bytes": 0,
+    "glb_sha256": "229176ef0abff55aedbd7c943ebe03b54ecf96b72c2fc91903253409a40066d2",
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views": 6,
+    "extensions_used": 0,
+    "draw_calls": 1,
+    "total_tris": 3372,
+    "total_verts": 6714,
+    "forsyth_atvr": 1.0,
+    "radiosity_ao": {
+      "bounces": 20,
+      "total_rays": 13750272,
+      "ao_mean": 0.5308,
+      "b20_delta": 0.0
+    },
+    "textures": {
+      "count": 4,
+      "format": "PLTE8 PNG lossless",
+      "total_bytes": 67169
+    },
+    "per_tier_breakdown": [
+      {
+        "name": "Bridge_Timber_L1",
+        "verts": 1805,
+        "tris": 916,
+        "ao_mean": 0.5309,
+        "tbn": {
+          "max_eN": 8.49690273696524e-09,
+          "max_eT": 1.496625490204906e-08,
+          "max_eNT": 9.121445210258372e-09,
+          "max_eDet": 2.7223752363525477e-08
+        }
+      },
+      {
+        "name": "Bridge_StoneArch_L2",
+        "verts": 1808,
+        "tris": 904,
+        "ao_mean": 0.5774,
+        "tbn": {
+          "max_eN": 3.011353943982442e-09,
+          "max_eT": 1.90321358672918e-09,
+          "max_eNT": 1.0298453739093771e-09,
+          "max_eDet": 7.61285479100593e-09
+        }
+      },
+      {
+        "name": "Bridge_RoyalPavilion_L3",
+        "verts": 3101,
+        "tris": 1552,
+        "ao_mean": 0.5037,
+        "tbn": {
+          "max_eN": 1.1375254072021335e-08,
+          "max_eT": 5.751576437340589e-09,
+          "max_eNT": 2.227675044430555e-09,
+          "max_eDet": 3.4253638925285657e-08
+        }
+      }
+    ]
+  },
+  "tbn_float32_optimization": {
+    "method": "Global-Safe 4-Round Deduplicated Symmetric [N->T, T->N] Spherical-Shell +-24 ULP + Analytical Tangent-Plane Closure (61 angles) + +-1 ULP Determinant-Cancellation Strict Pareto-Monotonic",
+    "regressions": 0,
+    "improved_vertices": 228,
+    "bottlenecks_checked": 684,
+    "max_angular_drift_rad": 4.211008042422115e-05,
+    "before_v48": {
+      "max_eN": 1.3851406244214104e-08,
+      "max_eT": 1.6560687154942855e-08,
+      "max_eNT": 1.0443926612424548e-08,
+      "max_eDet": 4.538521347630109e-08
+    },
+    "after_v49": {
+      "max_eN": 1.1375254072021335e-08,
+      "max_eT": 1.496625490204906e-08,
+      "max_eNT": 9.121445210258372e-09,
+      "max_eDet": 3.4253638925285657e-08
+    },
+    "delta_pct": {
+      "max_eN_pct": -17.88,
+      "max_eT_pct": -9.63,
+      "max_eNT_pct": -12.66,
+      "max_eDet_pct": -24.53
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_version": "AuLacLightingV48UBO",
+    "source_report": "REFINE_PG28_v48_report.json",
+    "std140_bytes": 2912,
+    "vec4_count": 182,
+    "uniform_count": 184,
+    "slots_range": "178-181",
+    "slots": {
+      "S178": "uCoLoaTerracottaRampartDawnWarmth (0.44 Hz, aces 0.869, rim 6.64x)",
+      "S179": "uHoangGiangReedEstuaryMistCaustic (0.58 Hz, aces 0.874, rim 7.48x)",
+      "S180": "uDongSonSunbirdBronzeFoundrySheen (0.68 Hz, aces 0.877, rim 7.90x)",
+      "S181": "uCoLoaSpiralCitadelWatchfireRim (0.75 Hz, aces 0.879, rim 8.38x)"
+    },
+    "safety_envelope": {
+      "max_lfo_hz": 0.75,
+      "peak_aces_luma": 0.879,
+      "rts_rim_contrast_min": 6.64,
+      "rts_rim_contrast_max": 8.38
+    }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG18_bridge_wooden_stone_v49_qa.jpg",
+    "size_bytes": 732021,
+    "sha256": "636a92a6c0e69b2d92c1caf21808ba0368dccb0fba00255e65048725ead05a25",
+    "resolution": "1600x1200",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "exif_orientation": 1,
+    "visual_inspection": "PASS - 6/6 panels clean, centered, zero edge clipping, L1-L3 tiers + Night Siege S181 Emissive + 20-Bounce AO Wireframe + 4/4 PLTE8 Atlas verified"
+  },
+  "official_pg30_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v50.py",
+    "audit_pack_version": "50.0.0",
+    "glb_gates": "94/94",
+    "jpg_gates": "43/43",
+    "json_gates": "43/43",
+    "triad_total": "180/180",
+    "triad_verdict": "PASS"
+  }
+}

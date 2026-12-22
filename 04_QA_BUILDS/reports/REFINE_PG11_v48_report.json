@@ -1,0 +1,99 @@
+{
+  "schema_version": "48.0.0",
+  "version": "48.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "task_id": "REFINE_PG11_v48",
+  "asset_id": "PG11",
+  "asset_name": "Doanh Trại Luyện Binh Cổ Loa L1–L3 (Co Loa Barracks L1–L3)",
+  "wave": "Wave v48 Mainline Buildings",
+  "worker_id": "pg18_3e7b",
+  "schedule": "AULAC_PG18",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASSED_AND_PUBLISHED",
+  "visual_inspection_passed": true,
+  "completed_at_utc": "2026-12-20T19:57:15Z",
+  "create_only_enforced": true,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v49.0.0",
+    "file_id": "1UnRA8u0TOFQQH7DqkqRbbmvCeF5MPsGM",
+    "triad_score": "176/176 PASS",
+    "glb_gates": "92/92 PASS",
+    "json_gates": "42/42 PASS",
+    "jpg_gates": "42/42 PASS",
+    "self_tests": "172/172 PASS"
+  },
+  "baseline_v47": {
+    "filename": "bld_barracks_l1_l3_v47.glb",
+    "drive_id": "1JDhoBcvgh2Me-aovWF-L4pGWqxVTXn2r",
+    "size_bytes": 514812
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_barracks_l1_l3_v48.glb",
+      "drive_id": "1_rrnchkxIlYmhD4Kd6_F0tzyRWvEZztW",
+      "view_url": "https://drive.google.com/file/d/1_rrnchkxIlYmhD4Kd6_F0tzyRWvEZztW/view?usp=drivesdk",
+      "size_bytes": 514812,
+      "delta_vs_v47_bytes": 0,
+      "sha256": "3fdfba92fa4901315ce58c707fbd561a1eb6087c06b2a72c0a84d43f1394616e",
+      "total_tris": 3500,
+      "total_verts": 7402,
+      "tiers_count": 3,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "textures_bytes": 105027,
+      "normal_map_max_dev": 1.5e-05
+    },
+    "qa_jpg": {
+      "filename": "PG11_barracks_l1_l3_v48_qa.jpg",
+      "drive_id": "1zAStWo8V2LM6LbRZh-mDRul770TF-Ev1",
+      "view_url": "https://drive.google.com/file/d/1zAStWo8V2LM6LbRZh-mDRul770TF-Ev1/view?usp=drivesdk",
+      "size_bytes": 462507,
+      "sha256": "cd1d0b31ec67e7181548fbac70caa9105c6c180150e1649b6078d6df184f18a7",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 4:4:4 EXIF=1"
+    },
+    "lock_file_id": "1qoG_FLa5lJ2CeW-7F5IqP94J-tg09Ird"
+  },
+  "tbn_optimization": {
+    "method": "Two-Pass Analytical Spherical-Shell |N|=1 + Tangent-Plane Closure N·T=0 + All-Axis ±1 ULP Determinant-Cancellation Strict Pareto-Monotonic Float32 TBN",
+    "vertices_improved": 1348,
+    "max_angular_dev_rad": 4.014959924111925e-05,
+    "before": {
+      "max_n_err": 1.6855056350628672e-08,
+      "max_t_err": 3.003613446850295e-08,
+      "max_nt_dot": 9.968522729497664e-09,
+      "max_det_dev": 3.587400199123181e-08
+    },
+    "after": {
+      "max_n_err": 1.601623966784871e-08,
+      "max_t_err": 1.7114256789518834e-08,
+      "max_nt_dot": 9.968522729497664e-09,
+      "max_det_dev": 3.2772760394372824e-08
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV48UBO",
+    "extends": "AuLacLightingV47UBO",
+    "presets_report_id": "1j17j1_pDexZaFR7shhnZmIRFQiGuTuKq",
+    "std140_bytes": 2912,
+    "vec4_slots": 182,
+    "uniforms_count": 184,
+    "primary_slots": [
+      "S178: uCoLoaTerracottaRampartDawnWarmth (0.44 Hz, ACES 0.869, Rim 6.64x)",
+      "S180: uDongSonSunbirdBronzeFoundrySheen (0.68 Hz, ACES 0.877, Rim 7.90x)",
+      "S181: uCoLoaSpiralCitadelWatchfireRim (0.75 Hz, ACES 0.879, Rim 8.38x)"
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.75,
+      "lfo_cap_hz": 1.28,
+      "peak_aces_luma": 0.879,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [
+        6.64,
+        8.38
+      ],
+      "rts_tactical_floor": 5.1
+    }
+  },
+  "published_at": "2026-12-20T19:58:07Z"
+}

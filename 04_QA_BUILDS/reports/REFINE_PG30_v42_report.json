@@ -1,0 +1,93 @@
+{
+  "task_id": "REFINE_PG30_v42",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_c230",
+  "version": "42.0.0",
+  "contract_version": "ASSET_STYLE_CONTRACT.json v2.0",
+  "config_version": "PROJECT_CONFIG.json v2.1",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-20T08:13:30Z",
+  "milestone": "Official PG30 Triad Hard-Gate Audit Pack v42.0.0",
+  "upgrade_from": {
+    "version": "41.0.0",
+    "filename": "qa_buildings_env_audit_pack_v41.py",
+    "drive_url": "https://drive.google.com/file/d/1hxpv4sKwJFL-5Ah85Qzj_QoUYhP6Kzjh/view?usp=drivesdk",
+    "triad_gates_total": 144,
+    "self_tests_total": 140,
+    "resolver_range": "v205 -> v1"
+  },
+  "audit_pack_v42": {
+    "filename": "qa_buildings_env_audit_pack_v42.py",
+    "drive_url": "https://drive.google.com/file/d/1kJH8neriBgz7WZWvZkmGrhuuc3acOY45/view?usp=drivesdk",
+    "size_bytes": 292934,
+    "lines": 6162,
+    "sha256": "2df2373bbcb14e9913c24dcf3182270228c627012cf6f403f830896aed05b636",
+    "triad_gates_total": 148,
+    "glb_gates_total": 78,
+    "json_gates_total": 35,
+    "jpg_gates_total": 35,
+    "self_tests_total": 144,
+    "resolver_range": "v210 -> v1",
+    "new_gates_v42": [
+      "G77_GLB_TEXTURE_SAMPLER_AND_SOURCE_INDICES_VALID_GUARD",
+      "G78_GLB_SKIN_AND_CAMERA_INDICES_VALID_AND_NO_EMPTY_ACCESSORS_GUARD",
+      "J35_JSON_VALID_UTF8_NON_EMPTY_ARRAY_OR_OBJECT_AND_NO_NAN_STRINGS_GUARD",
+      "I35_JPEG_SOF_DIMENSIONS_MATCH_DECODED_IMAGE_AND_VALID_DRI_GUARD"
+    ],
+    "new_self_tests_v42": [
+      "T141_GLB_G77_INVALID_TEXTURE_SOURCE_OR_SAMPLER_REJECTED",
+      "T142_GLB_G78_ZERO_COUNT_ACCESSOR_OR_BAD_NODE_REF_REJECTED",
+      "T143_JSON_J35_NAN_STRING_PLACEHOLDER_REJECTED",
+      "T144_JPG_I35_INVALID_DRI_SEGMENT_LENGTH_REJECTED"
+    ]
+  },
+  "qa_dashboard_jpg": {
+    "filename": "PG30_audit_v42_qa.jpg",
+    "drive_url": "https://drive.google.com/file/d/1i_zBtAna2LEHEetpgyOrK65QLcivK5Lk/view?usp=drivesdk",
+    "size_bytes": 1043545,
+    "sha256": "39172dd03dbbe9868b8cacae94ad67f95b8dae6d385af3ba57d5f1456d91586d",
+    "dimensions": "1600x1200",
+    "chroma_444": true,
+    "laplacian_sharpness": 12403.25,
+    "gates_passed": 35,
+    "gates_total": 35,
+    "all_pass": true
+  },
+  "live_triad_benchmark": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v42.glb",
+      "drive_url": "https://drive.google.com/file/d/1lfxpvfw61dtfXS61eYGlD3Y4LhqVpm85/view?usp=drivesdk",
+      "size_bytes": 381240,
+      "sha256": "f4fe2e7c463f89fdd0aaaea0e329324d01e10e4dde71cb9290879e6d53b9daa1",
+      "gates_passed": 78,
+      "gates_total": 78,
+      "all_pass": true
+    },
+    "json": {
+      "filename": "aulac_lore_balance_v41.json",
+      "drive_url": "https://drive.google.com/file/d/1Z3t9bMu8-l4Qny3CkgllzfZLPxY5QGN7/view?usp=drivesdk",
+      "size_bytes": 289157,
+      "sha256": "0a1596361c7ac25e418c9b3df0f393831ead7f6f3f1da51a3e511b99aae27d71",
+      "gates_passed": 35,
+      "gates_total": 35,
+      "all_pass": true
+    },
+    "jpg": {
+      "filename": "PG30_audit_v42_qa.jpg",
+      "drive_url": "https://drive.google.com/file/d/1i_zBtAna2LEHEetpgyOrK65QLcivK5Lk/view?usp=drivesdk",
+      "size_bytes": 1043545,
+      "sha256": "39172dd03dbbe9868b8cacae94ad67f95b8dae6d385af3ba57d5f1456d91586d",
+      "gates_passed": 35,
+      "gates_total": 35,
+      "all_pass": true
+    }
+  },
+  "self_test_summary": {
+    "passed": 144,
+    "total": 144,
+    "all_pass": true
+  },
+  "triad_gates_passed": 148,
+  "triad_gates_total": 148,
+  "all_pass": true
+}

@@ -1,0 +1,87 @@
+{
+  "report_schema": "AULAC_PG19_QA_REPORT_v44.0.0",
+  "task_id": "REFINE_PG06_v44",
+  "asset_code": "PG06",
+  "asset_title": "Nha Dan Lac Viet Co Loa L1-L3",
+  "wave": "v44",
+  "worker_id": "pg19_3f7a",
+  "schedule": "AULAC PG19",
+  "run_number": 71,
+  "completed_utc": "2026-12-20T12:14:20Z",
+  "create_only_enforced": true,
+  "lock_file_id": "1ICWAVs2RI9ZrAQcib7e6Y-fTe2ph9PN8",
+  "baseline_v43": {
+    "filename": "bld_house_l1_l3_v43.glb",
+    "file_id": "1sGRsahiWYtQ9d6NhBcejpP4HrSvbhleq",
+    "bytes": 482780,
+    "sha256": "500332af7bbd008a8c1ae5785530978a67cfe1a86617b01b83b2488dc43be69f"
+  },
+  "deliverables": {
+    "glb_asset": {
+      "filename": "bld_house_l1_l3_v44.glb",
+      "file_id": "12ApYEkTEGrLzsdSst3EM5rGnzquVLSHo",
+      "view_url": "https://drive.google.com/file/d/12ApYEkTEGrLzsdSst3EM5rGnzquVLSHo/view?usp=drivesdk",
+      "bytes": 482780,
+      "delta_bytes_vs_v43": 0,
+      "json_chunk_bytes": 4292,
+      "bin_chunk_bytes": 478460,
+      "triangles": 3500,
+      "vertices": 6838,
+      "tiers": 3,
+      "draw_calls": 1,
+      "core_layout": "Unified Single 52-Byte Interleaved VBO + Unified UINT16 IBO (6 BufferViews, 0 Extensions)",
+      "plte8_png_bytes": 101881,
+      "forsyth_atvr": 1.0,
+      "radiosity_ao": "Per-Tier 2,048-Ray 20-Bounce Sky-Horizon Indirect Radiosity COLOR_0 AO (14,004,224 rays, mean 0.4292, B20 f32=0.0)",
+      "sha256": "f4a1d87a9b2455c7294148d28bfa8977c2cfd0a8f605e9e2ae3b3a0490ac90a1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG06_house_l1_l3_v44_qa.jpg",
+      "file_id": "1h7_7yF8C3cIn_113vkBk7M2-WqpvgsbC",
+      "view_url": "https://drive.google.com/file/d/1h7_7yF8C3cIn_113vkBk7M2-WqpvgsbC/view?usp=drivesdk",
+      "bytes": 772934,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 3588.84,
+      "visual_qa_verified": true,
+      "sha256": "cb264a8062a5bde6a01f435c23a4230e2d780331238e08e34a407313ab90b5d3"
+    }
+  },
+  "tbn_pareto_optimization": {
+    "algorithm": "Two-Pass Bottleneck-Focused Analytical Spherical-Shell Strict Component-Wise Pareto-Monotonic Coupled Joint 3D Float32 TBN",
+    "improved_vertex_updates": 1215,
+    "bottleneck_vertices_pass1": 634,
+    "max_angular_deviation_rad": 5.395e-06,
+    "zero_regression_verified": true,
+    "metrics": {
+      "n_err": {"v43": 2.058580e-08, "v44": 1.924841e-08, "delta_pct": -6.50},
+      "t_err": {"v43": 2.782997e-08, "v44": 2.768329e-08, "delta_pct": -0.53},
+      "nt_err": {"v43": 2.281855e-08, "v44": 2.278557e-08, "delta_pct": -0.14},
+      "det_err": {"v43": 6.540395e-08, "v44": 6.474624e-08, "delta_pct": -1.01}
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV44UBO",
+    "source_file": "env_sky_lighting_presets.json",
+    "source_file_id": "1RW6H6ebALSO-c2KNOopWJIE0nLaAo51S",
+    "source_sha256": "dcd5f472f7f9841fd3aea844459219a5fbbc9883135c6f10bca48c118d8f8015",
+    "layout": "2,656 B std140 / 166 vec4 / 168 uniforms / Slots 162-165",
+    "primary_bound_slots": [
+      "S162 uCoLoaRammedEarthDawnWarmth (0.52 Hz, ACES 0.874, Rim 6.40x)",
+      "S163 uHoangGiangBambooDockMistSheen (0.66 Hz, ACES 0.878, Rim 7.24x)",
+      "S165 uCoLoaOuterRampartTorchRim (0.82 Hz, ACES 0.882, Rim 8.12x)"
+    ]
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v44.py",
+    "audit_pack_file_id": "1Kg1-5zWFXNgqdofcGyHpW34eycuQ3Qma",
+    "audit_pack_version": "44.0.0",
+    "glb_hard_gates": "82/82 PASS (G1..G82)",
+    "json_hard_gates": "37/37 PASS (J1..J37)",
+    "jpg_hard_gates": "37/37 PASS (I1..I37)",
+    "combined_triad_gates": "156/156 PASS",
+    "status": "CERTIFIED_PASS"
+  }
+}

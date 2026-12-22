@@ -1,0 +1,85 @@
+{
+  "task_id": "REFINE_PG30_v36",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "wave": "Wave v36 Priority Pool",
+  "worker_id": "pg06_7c4b",
+  "schedule": "AULAC_PG06",
+  "status": "COMPLETED",
+  "completed_utc": "2026-12-19T20:57:30Z",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "audit_pack_version": "36.0.0",
+  "baseline_version": "35.0.0",
+  "baseline_script_id": "1AMVnSK2KHvYGXpe1ypWKjxHL2eSLXLmq",
+  "deliverables": {
+    "audit_script": {
+      "filename": "qa_buildings_env_audit_pack_v36.py",
+      "drive_id": "1VXcPViIrIdEun7KJ10UNhd234GT0t8vz",
+      "view_url": "https://drive.google.com/file/d/1VXcPViIrIdEun7KJ10UNhd234GT0t8vz/view?usp=drivesdk",
+      "size_bytes": 228529,
+      "lines": 4805,
+      "sha256": "1d6dd059b8de4b59192fda9524888e9fca66076eb58de8399777040a425ad321"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v36_qa.jpg",
+      "drive_id": "1aAzO94YXIl5JRn5K8Nw4f7_8_td3Jc35",
+      "view_url": "https://drive.google.com/file/d/1aAzO94YXIl5JRn5K8Nw4f7_8_td3Jc35/view?usp=drivesdk",
+      "size_bytes": 941776,
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "1e242ad15042cd6038bfe3e86a03ce4253bd9544ff1fbe4c63e5af3d645b758d",
+      "visual_inspection": "PASS_ZERO_OVERLAP_ZERO_CLIPPING"
+    }
+  },
+  "upgrade_delta_v36": {
+    "triad_hard_gates_total": 124,
+    "triad_breakdown": {
+      "glb_gates": 66,
+      "json_gates": 29,
+      "jpg_gates": 29
+    },
+    "new_hard_gates": [
+      "G65_GLB_MATERIAL_NORMAL_OCCLUSION_SCALE_BOUNDS_GUARD",
+      "G66_GLB_POSITION_ACCESSOR_MIN_MAX_REQUIRED_AND_SYNC_GUARD",
+      "J29_JSON_NO_ESCAPED_NUL_AND_TRIMMED_KEYS_GUARD",
+      "I29_JPEG_SOF_SAMPLING_MCU_AND_DQT_REF_GUARD"
+    ],
+    "self_tests_total": 120,
+    "self_tests_passed": 120,
+    "new_self_tests": [
+      "T117_GLB_G65_INVALID_OCCLUSION_STRENGTH_REJECTED",
+      "T118_GLB_G66_MISSING_POSITION_MIN_MAX_REJECTED",
+      "T119_JSON_J29_UNTRIMMED_KEY_REJECTED",
+      "T120_JPG_I29_UNDEFINED_DQT_REF_IN_SOF_REJECTED"
+    ],
+    "multi_version_resolver_range": "v180 -> v1"
+  },
+  "live_wave_v36_triad_benchmark": {
+    "live_glb": {
+      "filename": "bld_palace_l1_l3_v36.glb",
+      "drive_id": "1bgC4rVQoXObjxOOFwwMMK_Ji6FMq_Flz",
+      "gates_passed": 66,
+      "gates_total": 66,
+      "all_pass": true
+    },
+    "live_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "version": "36.0.0",
+      "drive_id": "1uDZoMVOFDrpBaz36oV3xHNzpceiJFmI5",
+      "ubo_contract": "AuLacLightingV36UBO (2,144 B std140 / 134 vec4 / 136 uniforms / Slots 130-133)",
+      "gates_passed": 29,
+      "gates_total": 29,
+      "all_pass": true
+    },
+    "self_jpg": {
+      "filename": "PG30_audit_v36_qa.jpg",
+      "gates_passed": 29,
+      "gates_total": 29,
+      "all_pass": true
+    },
+    "triad_score": "124/124 PASS",
+    "all_pass": true
+  },
+  "lock_file_id": "152_jXgFGjATew7NXAnpPCLfITT1iLUJz"
+}

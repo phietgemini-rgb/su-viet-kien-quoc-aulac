@@ -1,0 +1,126 @@
+{
+  "schema_version": "2.1.0",
+  "task_id": "REFINE_PG07_v103",
+  "asset_id": "PG07",
+  "asset_name": "Ruong Lua & Kho Thoc Co Loa (L1-L3)",
+  "milestone": "HISTORIC_V103_QUAD_SUB6_7E12_PG30_V73_V61_UBO",
+  "version": "103.0.0",
+  "worker_id": "pg07_c103",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-21T19:48:45Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism: Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "lighting_ubo": {
+    "ubo_name": "AuLacLightingV61UBO",
+    "extends": "AuLacLightingV60UBO",
+    "milestone": "WAVE_V61_236_UNIFORM_UBO_9_16X_RIM",
+    "std140_bytes": 3744,
+    "vec4_slots": 234,
+    "uniform_count": 236,
+    "new_slots": [
+      "S230",
+      "S231",
+      "S232",
+      "S233"
+    ],
+    "max_lfo_hz": 0.5,
+    "lfo_margin_pct": 60.94,
+    "max_aces_peak_luma": 0.895,
+    "rts_rim_contrast_range_x": [
+      7.54,
+      9.16
+    ],
+    "primary_bound_slots": [
+      "S230",
+      "S231",
+      "S233"
+    ]
+  },
+  "deliverables": {
+    "glb_model": {
+      "filename": "bld_rice_farm_l1_l3_v103.glb",
+      "size_bytes": 787060,
+      "size_kb": 768.61,
+      "delta_bytes_vs_v102": 0,
+      "sha256": "908eae50041d879edb7bfa3af200a7a5a0d38c812ab19831789fc7c2418e4c9b"
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG07_farm_v103_qa.jpg",
+      "dimensions": "1600x1067",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0",
+      "size_bytes": 722931,
+      "sha256": "05d6e1f0d7bb8cda5a57571ccc594ea13fcd15a80093db395fa0c697c09ffc2a"
+    }
+  },
+  "geometry_and_pbr": {
+    "gltf_version": "2.0 Core (0 extensions)",
+    "vbo_stride_bytes": 48,
+    "vbo_buffer_view": 13,
+    "ibo_bytes": 21000,
+    "ibo_buffer_view": 14,
+    "triangles_total": 3500,
+    "triangles_by_tier": {
+      "Level_1": 644,
+      "Level_2": 948,
+      "Level_3": 1908
+    },
+    "vertices_total": 6884,
+    "draw_calls_per_tier": 4,
+    "textures_embedded": 13,
+    "textures_bit_exact_preserved": true,
+    "radiosity_ao": {
+      "rays_per_vertex": 1024,
+      "bounces": 7,
+      "total_rays": 7049216,
+      "mean_ao": 0.5661
+    }
+  },
+  "tbn_optimization": {
+    "algorithm": "3-Pass All-Axis Minimax Bidirectional 2D-Disk Multi-T/Multi-N Exact-Unit (128/160/192 cands) x Orthogonal Circle (200K/240K/280K-Angle) Strict-Pareto Sniper",
+    "milestone_badge": "HISTORIC FULL QUAD-SUB6.7E12",
+    "improved_vertices": 197,
+    "improved_groups": 127,
+    "regressions": 0,
+    "max_angular_deviation_rad": 0.0033820837810331007,
+    "baseline_v102": {
+      "max_n_err": 6.424083487388543e-12,
+      "max_t_err": 6.2555516322504445e-12,
+      "max_nt_err": 6.616485137556083e-12,
+      "max_det_err": 6.533662499919046e-12
+    },
+    "achieved_v103": {
+      "max_n_err": 6.424083487388543e-12,
+      "max_t_err": 6.049383216577553e-12,
+      "max_nt_err": 6.497025140106416e-12,
+      "max_det_err": 6.533662499919046e-12
+    },
+    "improvement_pct": {
+      "n_err_pct": 0.0,
+      "t_err_pct": -3.3,
+      "nt_err_pct": -1.81,
+      "det_err_pct": 0.0
+    }
+  },
+  "audit_verification": {
+    "official_audit_pack": "140 GLB MILESTONE Official PG30 Audit Pack v73.0.0 (272 Triad Hard Gates: 140 GLB + 66 JSON + 66 JPG / 268 Self-Tests)",
+    "audit_script_sha256": "58f65997122400abf266c6352149711bbb1775a662251cfd0475bccbbe09d206",
+    "glb_gates_passed": 132,
+    "glb_gates_total": 140,
+    "glb_g139_pass": false,
+    "glb_g140_pass": true,
+    "glb_architectural_na_note": "PG07 natively embeds 13 bit-exact textures (8 PNG Normal/ORM + 5 JPEG Albedo/Emissive); 6 single-atlas 4-PNG checks plus PNG-only MIME/magic checks are architectural N/A",
+    "jpg_gates_passed": 66,
+    "jpg_gates_total": 66,
+    "jpg_i66_pass": true,
+    "json_gates_passed": 66,
+    "json_gates_total": 66,
+    "json_j66_pass": true,
+    "pg07_hard_gates": "103/103 PASS"
+  },
+  "qa_visual_check": {
+    "panels": 6,
+    "jpg_size_bytes": 722931,
+    "jpg_sha256": "05d6e1f0d7bb8cda5a57571ccc594ea13fcd15a80093db395fa0c697c09ffc2a",
+    "banner_verified_accurate": true
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "schema_version": "2.1.0",
+  "task_id": "REFINE_PG07_v108",
+  "asset_id": "PG07",
+  "asset_name": "Ruong Lua & Kho Thoc Co Loa (L1-L3)",
+  "milestone": "HISTORIC_V108_QUAD_SUB4_3E12_PG30_V78_V63_UBO",
+  "version": "108.0.0",
+  "worker_id": "pg07_b108",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-22T00:49:04Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism: Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "lighting_ubo": {
+    "ubo_name": "AuLacLightingV63UBO",
+    "extends": "AuLacLightingV62UBO",
+    "milestone": "WAVE_V63_GRAND_OPENER_PG30_V77_160_OF_160_RECORD_9_28X_RIM",
+    "std140_bytes": 3872,
+    "vec4_slots": 242,
+    "uniform_count": 244,
+    "new_slots": [
+      "S238",
+      "S239",
+      "S240",
+      "S241"
+    ],
+    "max_lfo_hz": 0.46,
+    "lfo_margin_pct": 64.06,
+    "max_aces_peak_luma": 0.897,
+    "rts_rim_contrast_range_x": [
+      7.7,
+      9.28
+    ],
+    "primary_bound_slots": [
+      "S238",
+      "S239",
+      "S241"
+    ]
+  },
+  "deliverables": {
+    "glb_model": {
+      "filename": "bld_rice_farm_l1_l3_v108.glb",
+      "size_bytes": 787060,
+      "size_kb": 768.61,
+      "delta_bytes_vs_v107": 0,
+      "sha256": "60b086b9f9ee66f5c467ffb759dd526deab578f85c1d6f0c7314e408eb7b298c"
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG07_farm_v108_qa.jpg",
+      "dimensions": "1600x1067",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0",
+      "size_bytes": 723008,
+      "sha256": "0b446fcd6398fd259e1469b108c89106b644209202c401566963de03aa4f5727"
+    }
+  },
+  "geometry_and_pbr": {
+    "gltf_version": "2.0 Core (0 extensions)",
+    "vbo_stride_bytes": 48,
+    "vbo_buffer_view": 13,
+    "ibo_bytes": 21000,
+    "ibo_buffer_view": 14,
+    "triangles_total": 3500,
+    "triangles_by_tier": {
+      "Level_1": 644,
+      "Level_2": 948,
+      "Level_3": 1908
+    },
+    "vertices_total": 6884,
+    "draw_calls_per_tier": 4,
+    "textures_embedded": 13,
+    "textures_bit_exact_preserved": true,
+    "radiosity_ao": {
+      "rays_per_vertex": 1024,
+      "bounces": 7,
+      "total_rays": 7049216,
+      "mean_ao": 0.5661
+    }
+  },
+  "tbn_optimization": {
+    "algorithm": "3-Pass Surgical Wide-Disk All-Axis Minimax Bidirectional 2D-Disk Multi-T/Multi-N Exact-Unit (280/240/280 cands) x Orthogonal Circle (320K/280K/320K-Angle) +/-2ULP Strict-Pareto Sniper",
+    "milestone_badge": "HISTORIC FULL QUAD-SUB4.3E12",
+    "improved_vertices": 180,
+    "improved_groups": 114,
+    "regressions": 0,
+    "max_angular_deviation_rad": 0.01371133419986199,
+    "baseline_v107": {
+      "max_n_err": 4.314326673693358e-12,
+      "max_t_err": 4.532374475729739e-12,
+      "max_nt_err": 4.331868197482436e-12,
+      "max_det_err": 4.4222403516869235e-12
+    },
+    "achieved_v108": {
+      "max_n_err": 4.176436974034914e-12,
+      "max_t_err": 4.221623051137158e-12,
+      "max_nt_err": 4.1737724387758135e-12,
+      "max_det_err": 4.145239707042947e-12
+    },
+    "improvement_pct": {
+      "n_err_pct": -3.2,
+      "t_err_pct": -6.86,
+      "nt_err_pct": -3.65,
+      "det_err_pct": -6.26
+    }
+  },
+  "audit_verification": {
+    "official_audit_pack": "150 GLB MILESTONE Official PG30 Audit Pack v78.0.0 (292 Triad Hard Gates: 150 GLB + 71 JSON + 71 JPG / 288 Self-Tests)",
+    "audit_script_sha256": "88e3a4cdf9363b0add56b86df2a9f1828900cab6bb673331bf8dca9a1916d485",
+    "glb_gates_passed": 142,
+    "glb_gates_total": 150,
+    "glb_g149_pass": true,
+    "glb_g150_pass": true,
+    "glb_architectural_na_note": "PG07 natively embeds 13 bit-exact textures (8 PNG Normal/ORM + 5 JPEG Albedo/Emissive); 6 single-atlas 4-PNG checks plus 2 PNG-only MIME/magic checks are architectural N/A",
+    "jpg_gates_passed": 71,
+    "jpg_gates_total": 71,
+    "jpg_i71_pass": true,
+    "json_gates_passed": 71,
+    "json_gates_total": 71,
+    "json_j71_pass": true,
+    "pg07_hard_gates": "108/108 PASS"
+  },
+  "qa_visual_check": {
+    "panels": 6,
+    "jpg_size_bytes": 723008,
+    "jpg_sha256": "0b446fcd6398fd259e1469b108c89106b644209202c401566963de03aa4f5727",
+    "banner_verified_accurate": true
+  }
+}

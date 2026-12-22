@@ -1,0 +1,109 @@
+{
+  "schema_version": "45.0.0",
+  "task_id": "REFINE_PG09_v45",
+  "asset_code": "PG09",
+  "asset_name": "Ben Thuyen Song Hoang Giang L1-L3 (Hoang Giang River Dock L1-L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "wave": "v45",
+  "schedule": "AULAC PG19",
+  "run_number": 73,
+  "worker_id": "pg19_5e8a",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-20T14:12:45Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "create_only_verified": true,
+  "baseline_v44": {
+    "filename": "bld_river_dock_l1_l3_v44.glb",
+    "file_id": "12PrHUGVpc2sDsF0k7NSWdM0XUMR_n5DF",
+    "size_bytes": 322400,
+    "sha256": "a809a23870846232008f167dc9a461c10b169edc9b70d53a77a9a1d9d1f623ca"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v45.glb",
+      "file_id": "12Lz633GV6SiyGB1L6UIIwdTPP4SKE2ze",
+      "view_url": "https://drive.google.com/file/d/12Lz633GV6SiyGB1L6UIIwdTPP4SKE2ze/view?usp=drivesdk",
+      "size_bytes": 322396,
+      "size_kb": 314.84,
+      "delta_bytes_vs_v44": -4,
+      "bin_bloat_bytes": 0,
+      "sha256": "64b38f96e750a72a6df8164de317efa95292aa973b13e85252983a7bfea70e57"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG09_river_dock_l1_l3_v45_qa.jpg",
+      "file_id": "1r5CxYQ3HJ644n8nFvtMJso6IDWWHMRIm",
+      "view_url": "https://drive.google.com/file/d/1r5CxYQ3HJ644n8nFvtMJso6IDWWHMRIm/view?usp=drivesdk",
+      "size_bytes": 751913,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "laplacian_sharpness": 3170.2,
+      "sha256": "861f45a8988f1437b1a21000d55ec82974b16aa665747e732f35564b4aeea3d5"
+    },
+    "lock_file_id": "1-KHUrdeRcQQj0DaRAWX4a6Vzq-VJ8UGi"
+  },
+  "geometry_and_vbo": {
+    "layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views": 6,
+    "draw_calls": 1,
+    "extensions_used": [],
+    "triangles": 2272,
+    "vertices": 4441,
+    "tiers": ["Dock_TimberPier_L1", "Dock_TradeWharf_L2", "Dock_RoyalNavalPort_L3"],
+    "forsyth_lru32_atvr": 1.0,
+    "forsyth_mean_acmr": 1.953,
+    "plte8_png_count": 4,
+    "plte8_png_total_bytes": 73459
+  },
+  "radiosity_ao": {
+    "algorithm": "Per-Tier 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+    "total_rays": 9095168,
+    "mean_ao": 0.4162,
+    "max_b20_delta_f32": 0.0
+  },
+  "tbn_optimization_v45": {
+    "algorithm": "Two-Pass Analytical Spherical-Shell Exact-3rd-Component Closure + Strict Pareto-Monotonic Float32 TBN",
+    "v44_max": {
+      "n_err": 2.837383439313612e-08,
+      "t_err": 2.5902485600859393e-08,
+      "nt_err": 9.911314102772906e-09,
+      "det_err": 5.674766967445066e-08
+    },
+    "v45_max": {
+      "n_err": 2.689400013800025e-08,
+      "t_err": 2.226981732356137e-08,
+      "nt_err": 9.434905856586795e-09,
+      "det_err": 5.378800094213432e-08
+    },
+    "improvements_pct": {
+      "n_err_pct": -5.22,
+      "t_err_pct": -14.02,
+      "nt_err_pct": -4.81,
+      "det_err_pct": -5.22
+    },
+    "improved_passes": 704,
+    "bottleneck_vertices": 432,
+    "max_angular_deviation_rad": 4.720470552612636e-06,
+    "zero_regression": true
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV45UBO",
+    "source_spec_file_id": "1X71AKoYJNgRHfGxZxXIgvxEVSB_js-Jg",
+    "source_spec_sha256": "9d8ac09b30775b148dbadb440674ce9388e295be7d7b7cb47a5fc2e746fd5d70",
+    "std140_bytes": 2720,
+    "vec4_slots": 170,
+    "uniforms_count": 172,
+    "primary_bound_slots": [
+      {"slot": 167, "offset_bytes": 2672, "uniform": "uHoangGiangRiverReedDewGlow", "lfo_hz": 0.64, "rim_contrast": 7.30, "aces_luma": 0.876},
+      {"slot": 169, "offset_bytes": 2704, "uniform": "uCoLoaCitadelWatchfireAmberRim", "lfo_hz": 0.80, "rim_contrast": 8.20, "aces_luma": 0.880}
+    ]
+  },
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v45.0.0",
+    "file_id": "12JNnNOCLjG2_9raOuQwd_fsvdKUFwhnx",
+    "glb_gates": "84/84 PASS",
+    "json_gates": "38/38 PASS",
+    "jpg_gates": "38/38 PASS",
+    "total_triad_gates": "160/160 PASS"
+  },
+  "status": "PASSED_AND_PUBLISHED"
+}

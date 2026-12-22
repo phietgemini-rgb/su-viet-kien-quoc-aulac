@@ -1,0 +1,73 @@
+{
+  "task_id": "VO17",
+  "schema_version": "22.0.0",
+  "phase": "phase_22_celestial_mythic_v22",
+  "release_candidate": "rc-steam-2.2-v22",
+  "release_tier": "celestial-mythic-v22",
+  "celestial_mythic_v22_ready": true,
+  "celestial_mythic_api": "2.2.0",
+  "save_schema": "svkq.save.v22",
+  "worker_id": "vo17loop_vo17_v22_7c1d",
+  "account": "phiet.veo01@gmail.com",
+  "completed_at": "2026-12-18T12:52:30Z",
+  "proposed_status": "ready_for_qa",
+  "v4_masterwork_socket_and_bounds_registry": {
+    "pivot": [0.0, 0.0, 0.0],
+    "bounds_min": [-1.15, 0.0, -2.37],
+    "bounds_max": [1.15, 3.3616, 2.37],
+    "socket_count": 40,
+    "new_v22_sockets": [
+      "Socket_Celestial_MythicHalo",
+      "Socket_Mythic_StarlightAura"
+    ]
+  },
+  "v22_celestial_mythic": {
+    "emissive_factor_iron": [1.0, 0.53, 0.17],
+    "nodes_total": 44,
+    "sockets_total": 40,
+    "target_profile": "Celestial_Mythic_4K_HDR_120Hz_RT_CrossPlay",
+    "compatible_gates": ["v2", "v3", "v4", "v5", "v6", "v7", "v8", "v9", "v10", "v11", "v12", "v13", "v14", "v15", "v16", "v17", "v18", "v19", "v20", "v21", "v22"]
+  },
+  "outputs": [
+    {
+      "path": "02_ASSETS_3D/units_enemy/enemy_qin_ram.glb",
+      "drive_file_id": "1wOmBnZEEn_ufrx5-PUvqeUVqqJvBK6dy",
+      "view_url": "https://drive.google.com/file/d/1wOmBnZEEn_ufrx5-PUvqeUVqqJvBK6dy/view?usp=drivesdk",
+      "size_bytes": 584048,
+      "size_kb": 570.36,
+      "sha256": "dc37a55d7f92ea23bb4288c435b32d01bef018cc5b39398640d048fde30dc9bc",
+      "metrics": {
+        "triangles": 1186,
+        "vertices": 2254,
+        "draw_calls": 3,
+        "pbr_textures_embedded": 10,
+        "nan_inf_count": 0,
+        "nodes_total": 44,
+        "sockets_count": 40
+      }
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO17_qin_ram_qa.jpg",
+      "drive_file_id": "1Y-OrmXsMDXUoKB3SWi4VtOr-oBq2mlcr",
+      "view_url": "https://drive.google.com/file/d/1Y-OrmXsMDXUoKB3SWi4VtOr-oBq2mlcr/view?usp=drivesdk",
+      "size_bytes": 388265,
+      "size_kb": 379.17,
+      "resolution": "1600x1100",
+      "format": "JPEG_Q95",
+      "sha256": "e340087de049267283f72488722c1321536ad06babf59d8137f77ad46b0167d7"
+    }
+  ],
+  "qa_audit": {
+    "auditor_script": "04_QA_BUILDS/reports/qa_units_ui_audit_pack.py",
+    "auditor_version": "22.0.0",
+    "auditor_file_id": "1KxEVGmdBp5l-qveQWiyQId7Z-2JHl5QS",
+    "flags": "--tasks VO17 --strict-pbr --strict-v3..--strict-v22 --require-all --no-write",
+    "status": "PASS",
+    "pass_count": 2,
+    "warn_count": 0,
+    "fail_count": 0,
+    "missing_count": 0,
+    "glb_pbr_v2_to_v22": "1/1",
+    "visual_qa_verified": true
+  }
+}

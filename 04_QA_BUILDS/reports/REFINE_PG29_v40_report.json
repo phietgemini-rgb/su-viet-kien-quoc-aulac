@@ -1,0 +1,146 @@
+{
+  "job_id": "REFINE_PG29_v40",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "lane": "ASSET_ENV_QA",
+  "asset_code": "PG29",
+  "asset_name": "Mũi tên đồng 3 cạnh, loạt Nỏ Thần & sóng nước Trống Đồng",
+  "milestone": "v40.0",
+  "worker_id": "pg29_4f1c",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-19T05:08:00Z",
+  "contracts": {
+    "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+    "project_config": "PROJECT_CONFIG.json v2.1.0",
+    "audit_pack": "Official PG30 Audit Pack v26.0.0"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "vfx_projectiles_traps_v40.glb",
+      "drive_file_id": "1xkA1XdFiH1fWcw9ATu8V84wtx5M2vBrR",
+      "view_url": "https://drive.google.com/file/d/1xkA1XdFiH1fWcw9ATu8V84wtx5M2vBrR/view?usp=drivesdk",
+      "file_size_bytes": 243392,
+      "file_size_kb": 237.69,
+      "delta_vs_v39_bytes": -7024,
+      "delta_vs_v39_pct": -2.80,
+      "sha256": "2eff30dbc03943745126f6ed19b013423e080b0288d8212be88de5b6f70239e6"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG29_vfx_v40_qa.jpg",
+      "drive_file_id": "1X6SLI-HkaZY9L17b3xvqkIjScsuEVyNA",
+      "view_url": "https://drive.google.com/file/d/1X6SLI-HkaZY9L17b3xvqkIjScsuEVyNA/view?usp=drivesdk",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "file_size_bytes": 385654,
+      "visual_qa_inspected": true,
+      "visual_qa_status": "PASS"
+    }
+  },
+  "upgrades_v40": [
+    "48B 16-Byte-Aligned Core glTF 2.0 Zero-Extension Unified VBO (FLOAT32 POS 12B + FLOAT32 NRM 12B + FLOAT32 TAN 16B + Core UNORM16 UV 4B + UNORM8 COLOR_0 4B), cutting VBO from 92,092 B to 85,008 B (-7,084 B) and total GLB from 250,416 B to 243,392 B (237.69 KB < 240 KB, -2.80%)",
+    "256-Ray Scene-Wide Fibonacci Hemisphere Ray-Traced Geometric AO + Bent-Normal Indirect Radiosity (453,376 total rays across all 1,500 triangles; global mean AO 0.8274, min AO 0.6196, bent_normal_mean_deg 9.48)",
+    "Bit-exact preservation of Double-Precision Gram-Schmidt FLOAT32 TBN (max_n_dev 3.54e-08, max_t_dev 3.54e-08, max |N.T| 5.393e-08, max_tbn_det_dev 1.18e-07), Identity Node Transforms, 0.0 mm position drift, ATVR 1.0000, VFLR 1.000x, and all 8 embedded 512x512 PBR maps (Normal PNG max_dev 0.000015)"
+  ],
+  "geometry_and_pbr_metrics": {
+    "core_gltf2_zero_extensions": true,
+    "identity_node_transforms": true,
+    "buffer_views": 10,
+    "json_chunk_bytes": 4424,
+    "bin_chunk_bytes": 238940,
+    "unified_vbo_bytes": 85008,
+    "unified_ibo_bytes": 9000,
+    "interleaved_vertex_stride_bytes": 48,
+    "total_tris": 1500,
+    "budget_tris": "150-1500",
+    "total_verts": 1771,
+    "draw_calls": 3,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-1.55, 0.0, -1.55],
+    "bbox_max": [1.55, 1.312, 1.55],
+    "nan_inf_count": 0,
+    "degenerate_tris": 0,
+    "max_normal_unit_dev": 3.54e-08,
+    "max_tangent_unit_dev": 3.54e-08,
+    "max_nt_orthogonality_dev": 5.393e-08,
+    "max_tbn_det_dev": 1.18e-07,
+    "color0_vertex_ao_nodes": 3,
+    "color0_vertex_ao_rays_per_vert": 256,
+    "color0_total_scene_rays": 453376,
+    "color0_vertex_ao_mean": 0.8274,
+    "color0_vertex_ao_min": 0.6196,
+    "bent_normal_mean_deg": 9.48,
+    "textures_embedded": 8,
+    "texture_resolution": "512x512",
+    "bolt_normal_png_max_dev": 0.000015,
+    "water_normal_png_max_dev": 0.000015,
+    "normal_texture_scale": 1.66,
+    "materials": [
+      {
+        "name": "Mat_CoLoa_Bronze_DivineVFX_v40",
+        "emissive_factor": [1.0, 1.0, 0.94]
+      },
+      {
+        "name": "Mat_HoangGiang_NgocLu_WaterDrum_v40",
+        "emissive_factor": [1.0, 1.0, 1.0]
+      }
+    ],
+    "nodes": [
+      {
+        "name": "Bolt_Bronze_3Wing",
+        "tris": 288,
+        "verts": 378,
+        "baked_scale_identity": true,
+        "pos_drift_mm": 0.0,
+        "n_dev": 3.511e-08,
+        "t_dev": 3.298e-08,
+        "nt_ortho": 5.393e-08,
+        "tbn_det_dev": 1.124e-07,
+        "vertex_ao_mean": 0.7198,
+        "vertex_ao_min": 0.6196,
+        "ao_ray_hit_rate": 0.7171,
+        "bent_normal_mean_deg": 14.72,
+        "fifo16_acmr": 1.3125,
+        "lru32_acmr": 1.3125,
+        "atvr_lru32": 1.0,
+        "vflr": 1.0
+      },
+      {
+        "name": "Volley_Divine_Crossbow_5",
+        "tris": 732,
+        "verts": 1031,
+        "baked_scale_identity": true,
+        "pos_drift_mm": 0.0,
+        "n_dev": 3.54e-08,
+        "t_dev": 3.54e-08,
+        "nt_ortho": 5.3e-08,
+        "tbn_det_dev": 1.18e-07,
+        "vertex_ao_mean": 0.7987,
+        "vertex_ao_min": 0.6196,
+        "ao_ray_hit_rate": 0.4704,
+        "bent_normal_mean_deg": 11.44,
+        "fifo16_acmr": 1.4085,
+        "lru32_acmr": 1.4085,
+        "atvr_lru32": 1.0,
+        "vflr": 1.0
+      },
+      {
+        "name": "Wave_Water_Bronze_Drum",
+        "tris": 480,
+        "verts": 362,
+        "baked_scale_identity": true,
+        "pos_drift_mm": 0.0,
+        "n_dev": 2.816e-08,
+        "t_dev": 3.061e-08,
+        "nt_ortho": 2.315e-08,
+        "tbn_det_dev": 1.114e-07,
+        "vertex_ao_mean": 0.9636,
+        "vertex_ao_min": 0.8431,
+        "ao_ray_hit_rate": 0.0603,
+        "bent_normal_mean_deg": 2.29,
+        "fifo16_acmr": 0.7542,
+        "lru32_acmr": 0.7542,
+        "atvr_lru32": 1.0,
+        "vflr": 1.0
+      }
+    ]
+  }
+}

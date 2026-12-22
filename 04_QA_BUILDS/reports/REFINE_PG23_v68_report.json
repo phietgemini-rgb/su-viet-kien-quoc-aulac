@@ -1,0 +1,110 @@
+{
+  "schema_version": "68.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG23_v68",
+  "worker_id": "pg11_9a4e",
+  "schedule_slot": "AULAC_PG11",
+  "wave": "WAVE_v68_PRIORITY_POOL",
+  "asset_name": "Đá & Vách Sông Hoàng Giang (River Rocks, Cliffs & Embankment)",
+  "asset_file": "env_river_rocks_cliffs_v68.glb",
+  "parent_asset": "env_river_rocks_cliffs_v67.glb",
+  "status": "PASSED",
+  "completed_at_utc": "2026-12-22T14:27:56Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v85.py",
+    "version": "85.0.0",
+    "milestone": "320_TRIAD_MILESTONE",
+    "triad_summary": "320/320 PASS (164 GLB + 78 JSON + 78 JPG)",
+    "glb_gates": "164/164 PASS",
+    "jpg_gates": "78/78 PASS",
+    "json_gates": "78/78 PASS",
+    "self_tests": "316/316 PASS"
+  },
+  "lighting_ubo": {
+    "struct_name": "AuLacLightingV68UBO",
+    "std140_bytes": 4192,
+    "vec4_slots": 262,
+    "uniform_count": 264,
+    "new_slots": [
+      "S258",
+      "S259",
+      "S260",
+      "S261"
+    ],
+    "rts_rim_range": [
+      8.1,
+      9.58
+    ],
+    "max_lfo_hz": 0.41,
+    "lfo_margin_pct": 67.97,
+    "max_aces_peak_luma": 0.902,
+    "sync_status": "1:1_VERIFIED"
+  },
+  "glb_metrics": {
+    "filename": "env_river_rocks_cliffs_v68.glb",
+    "drive_file_id": "191QFdjOvwvABJyx8WmDAQogptoRiCUZX",
+    "drive_view_url": "https://drive.google.com/file/d/191QFdjOvwvABJyx8WmDAQogptoRiCUZX/view?usp=drivesdk",
+    "size_bytes": 282044,
+    "delta_bytes_vs_v67": 0,
+    "bin_delta_bytes_vs_v67": 0,
+    "sha256": "f15fc53ef8fe48f8a29d9a4fba13e5332c506e67fbaaaa6e7fe221dfd24e81b3",
+    "triangles": 1500,
+    "vertices": 3178,
+    "meshes": [
+      "Rocks_Cliffs_And_Riprap_Mesh",
+      "Riverbank_Rammed_Earth_Mesh",
+      "Embankment_Ironwood_Bamboo_Mesh"
+    ],
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_layout": "Unified 52B Interleaved VBO + UINT16 IBO",
+    "textures": "4 PLTE8 PNG lossless"
+  },
+  "tbn_optimization": {
+    "solver": "C++17 OpenMP 4-Pass Strict Pareto Float32 TBN Sniper (0 regression)",
+    "groups_improved": 764,
+    "groups_total": 1453,
+    "verts_improved": 1463,
+    "verts_total": 3178,
+    "max_ang_rad": 0.005569418337747865,
+    "elapsed_sec": 13.82,
+    "before": {
+      "N": 3.691513761339138e-11,
+      "T": 4.6078141302530184e-11,
+      "NT": 4.593658786689048e-11,
+      "det": 4.463274194677069e-11
+    },
+    "after": {
+      "N": 2.8984814548493887e-11,
+      "T": 4.2177705772417085e-11,
+      "NT": 4.593658786689048e-11,
+      "det": 3.9688252684300096e-11
+    },
+    "improvements_pct": {
+      "N": -21.48,
+      "T": -8.46,
+      "NT": 0.0,
+      "det": -11.08
+    },
+    "milestone": "FULL GLOBAL QUAD-SUB-4.6e-11, SUB-4.0e-11 DETDEV & SUB-2.9e-11 NORMAL"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG23_env_river_rocks_cliffs_v68_qa.jpg",
+    "drive_file_id": "1bLQh70psv8-DK-wKPTB83hNozQqmkiOf",
+    "drive_view_url": "https://drive.google.com/file/d/1bLQh70psv8-DK-wKPTB83hNozQqmkiOf/view?usp=drivesdk",
+    "size_bytes": 430350,
+    "sha256": "042ed1ca20cb1af47fb416800f11ddb5b3db2e50049474daaba294354e0df5b0",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+    "laplacian_sharpness": 1708.6,
+    "visual_qa_inspection": "PASSED (0 text overlap, 0 clipping)"
+  },
+  "lock_lifecycle": {
+    "lock_file": "REFINE_PG23_v68.lock.json",
+    "lock_drive_id": "1n6lK1yDCBe5HQeKUuNqVlcKT0sBPn9NN",
+    "released_file": "REFINE_PG23_v68.released.json",
+    "create_only_policy": true
+  }
+}

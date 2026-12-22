@@ -1,0 +1,76 @@
+{
+  "task_id": "REFINE_PG07_v19",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "version": "19.0",
+  "worker_id": "pg07_a19d",
+  "schedule_slot": "AULAC_PG07",
+  "completed_at": "2026-12-18T07:47:30Z",
+  "status": "PASSED",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "previous_baseline": {
+    "task_id": "REFINE_PG07_v18",
+    "glb_file": "bld_rice_farm_l1_l3_v18.glb",
+    "glb_file_id": "1T5J7Bm2eiBhNWVNpFdufd5llcY0DGQ7c",
+    "report_file_id": "1WmqlX4vw6lEb9DVRBhM5iDM7QmKClNi7",
+    "size_bytes": 1472348
+  },
+  "outputs": {
+    "glb_file": "bld_rice_farm_l1_l3_v19.glb",
+    "glb_file_id": "1eCNHZ_A58OIKq2-fXSXYy79igxIpNRR0",
+    "glb_url": "https://drive.google.com/file/d/1eCNHZ_A58OIKq2-fXSXYy79igxIpNRR0/view?usp=drivesdk",
+    "glb_size_bytes": 1563784,
+    "glb_sha256": "2138a2063be92224b35734351ab4806697d1f1c4efe2912db9361cca105b5765",
+    "qa_contact_sheet": "PG07_farm_v19_qa.jpg",
+    "qa_file_id": "1Jeh21yJ-Z-HDWffRqYfag8lffwttc5xb",
+    "qa_url": "https://drive.google.com/file/d/1Jeh21yJ-Z-HDWffRqYfag8lffwttc5xb/view?usp=drivesdk",
+    "qa_size_bytes": 418400,
+    "qa_sha256": "f27c477401e0fab12298ec0573637c3f2d5d3aa6eb21fb751aac10bf1f0fdc1c",
+    "lock_file_id": "1d_WWlNgu0yDRUqIFUyEkU0XvIkHCa7Ky"
+  },
+  "v19_upgrades": [
+    "Explicit Lengyel orthogonalized VEC4 TANGENT (tx, ty, tz, w) baked into all 12/12 primitives for deterministic glTF 2.0 MikkTSpace-compatible tangent-space shading across engines (Godot/Unity/Unreal/Three.js)",
+    "Vertex normal unit-length re-normalization (max_vert_normal_dev = 1e-7) and tangent orthogonality verification (max_tangent_ortho_err = 1e-7)",
+    "Retained 4/4 Lossless Adaptive 5-Filter PNG (zlib level 9) Normal Maps (normal_max_dev = 0.00609) and Indexed UNSIGNED_SHORT vertex welding (6,910 verts, -34.19% vs unindexed)",
+    "Balanced Albedo/ORM JPEG quality at Q93 (Emissive Q94) to accommodate +110 KB explicit VEC4 TANGENT buffers while staying strictly within the 1.50 MB GLB budget (1,563,784 B / 1.491 MB)"
+  ],
+  "metrics": {
+    "total_tris": 3500,
+    "total_verts": 6910,
+    "indexed_uint16_primitives": 12,
+    "explicit_vec4_tangents_primitives": 12,
+    "max_vert_normal_dev": 1e-07,
+    "max_tangent_ortho_err": 1e-07,
+    "materials": 4,
+    "embedded_textures": 13,
+    "texture_resolution": "512x512",
+    "normal_maps_lossless_png": 4,
+    "albedo_orm_jpeg_q": 93,
+    "emissive_jpeg_q": 94,
+    "normal_max_dev": 0.00609,
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "hierarchy": "bld_rice_farm_l1_l3_Root -> [Level_1, Level_2, Level_3]",
+    "levels": {
+      "Level_1": {
+        "tris": 644,
+        "verts": 1270,
+        "draw_calls": 4,
+        "bounds_m": [5.6, 3.176, 5.52]
+      },
+      "Level_2": {
+        "tris": 948,
+        "verts": 1866,
+        "draw_calls": 4,
+        "bounds_m": [5.6, 4.72, 5.75]
+      },
+      "Level_3": {
+        "tris": 1908,
+        "verts": 3774,
+        "draw_calls": 4,
+        "bounds_m": [5.66, 6.26, 5.9]
+      }
+    }
+  },
+  "visual_qa_verified": true
+}

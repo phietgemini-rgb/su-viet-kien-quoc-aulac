@@ -1,0 +1,97 @@
+{
+  "schema_version": "30.0.0",
+  "version": "30.0.0",
+  "job_id": "REFINE_PG16_v30",
+  "task_id": "REFINE_PG16_v30",
+  "asset_id": "PG16",
+  "asset_name": "Cống Đê và Cống Thoát Nước Cổ Loa L1–L3 (Dyke and Sluice Gate L1–L3)",
+  "wave": "v30",
+  "pool": "Priority Pool (PG16..PG26, PG28, PG30)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG05",
+  "worker_id": "pg05_4c8a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-19T09:40:20Z",
+  "completed_at_utc": "2026-12-19T09:43:15Z",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "baseline": {
+    "filename": "bld_dyke_sluice_v29.glb",
+    "drive_file_id": "1-OF1cRH0wMuD6i7vpSzbij6rRdm-r2dJ",
+    "size_bytes": 566328
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v30.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "drive_file_id": "1Kg8Gd1jUVsX4ADMwJTWWDgejeGNQgx6s",
+      "drive_url": "https://drive.google.com/file/d/1Kg8Gd1jUVsX4ADMwJTWWDgejeGNQgx6s/view?usp=drivesdk",
+      "size_bytes": 566092,
+      "size_kb": 552.82,
+      "delta_vs_v29_bytes": -236,
+      "delta_vs_v29_pct": -0.04,
+      "sha256": "1f038c9dcd8209711104454760e56228e30b870c6e87d89fafefebdccc8582b8"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG16_dyke_sluice_v30_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1MAAcAJeGVDiSS_I9pMpatyECaiNwX_qI",
+      "drive_url": "https://drive.google.com/file/d/1MAAcAJeGVDiSS_I9pMpatyECaiNwX_qI/view?usp=drivesdk",
+      "size_bytes": 501858,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1 Upright",
+      "sha256": "576212b9a6be05c0d2a6b75bc6134fe7dc55a988f917e6a90234f02176e6fb1c",
+      "luma_entropy_bits": 5.903,
+      "midtone_spread": 0.3192,
+      "laplacian_sharpness": 2511.74,
+      "chroma_444": true
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "tiers": ["Level_1", "Level_2", "Level_3"],
+    "total_triangles": 3500,
+    "total_vertices": 7170,
+    "draw_calls": 1,
+    "material_name": "Mat_Aulac_DykeSluice_StylizedPBR_v30",
+    "bin_bloat_bytes": 0,
+    "normal_map_max_dev": 0.000015,
+    "normal_map_negz_pct": 0.0,
+    "color0_vertex_ao": {
+      "method": "64-Ray Fibonacci Moller-Trumbore Hemisphere Ray-Traced AO",
+      "total_rays": 458880,
+      "tier_means": [0.7012, 0.6491, 0.6243],
+      "overall_mean": 0.6467
+    },
+    "texture_optimization_bitexact": [
+      {"index": 0, "name": "pg16_dyke_albedo_v30", "old_bytes": 74722, "new_bytes": 74669, "delta_bytes": -53, "strategy": "morton3d+adaptive+zopfli25", "psnr": "inf"},
+      {"index": 1, "name": "pg16_dyke_normal_v30", "old_bytes": 45553, "new_bytes": 45545, "delta_bytes": -8, "strategy": "freq_desc+none+zopfli25", "psnr": "inf"},
+      {"index": 2, "name": "pg16_dyke_orm_v30", "old_bytes": 38717, "new_bytes": 38692, "delta_bytes": -25, "strategy": "luma_desc+none+zopfli25", "psnr": "inf"},
+      {"index": 3, "name": "pg16_dyke_emissive_v30", "old_bytes": 8113, "new_bytes": 8103, "delta_bytes": -10, "strategy": "morton3d+up+zopfli25", "psnr": "inf"}
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV29UBO",
+    "source_file_id": "1hOmZSkBw_FYsQBVzjh2iaa1Fiw3KAlR4",
+    "source_sha256": "7507b8f0a066701a686f90621ccaecd1d175c6c86a335a92eab4bb005a3c5946",
+    "layout": "std140",
+    "size_bytes": 1696,
+    "vec4_slots": 106,
+    "total_uniforms": 108,
+    "v29_slots": [
+      "Slot 102 (1632 B): uCoLoaRammedEarthMonsoonSheen",
+      "Slot 103 (1648 B): uDongSonBronzeArrowGlint",
+      "Slot 104 (1664 B): uHoangGiangPaddyTerraceBounce",
+      "Slot 105 (1680 B): uAuLacCitadelBeaconBloom"
+    ]
+  },
+  "audit_results": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v29.py (v29.0.0, 16un2I-J-vDQ3hONAIbTfqY7-lZsqAZvU)",
+    "glb_gates": "52/52 PASS",
+    "jpg_gates": "22/22 PASS",
+    "json_gates": "22/22 PASS",
+    "triad_total": "96/96 PASS (100.0%)"
+  },
+  "lock_file_id": "1BwgJ39OyH3sAh_DiubPgc6KXvQyRkxux",
+  "lock_url": "https://drive.google.com/file/d/1BwgJ39OyH3sAh_DiubPgc6KXvQyRkxux/view?usp=drivesdk"
+}

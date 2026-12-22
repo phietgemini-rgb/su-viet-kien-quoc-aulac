@@ -1,0 +1,101 @@
+{
+  "schema_version": "2.1",
+  "task_id": "REFINE_PG30_v17",
+  "asset_group": "PG30",
+  "wave": "v17",
+  "version": "17.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "worker_id": "pg30_8f2c",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASS",
+  "score": 100,
+  "started_at_utc": "2026-12-18T11:14:45Z",
+  "completed_at_utc": "2026-12-18T11:18:00Z",
+  "lock_file_id": "1VnCjjeYWParF0ZroW-fZOCVvv5x9m_K1",
+  "supersedes": {
+    "audit_pack_file": "qa_buildings_env_audit_pack_v16.py",
+    "audit_pack_file_id": "1ViDslgTRW2dNDHeFBN4jxRzKnYCFeexG",
+    "report_file": "REFINE_PG30_v16_report.json",
+    "report_file_id": "156kNT0kc42LryV7sTv1dvPzPgtc3zud-"
+  },
+  "outputs": {
+    "audit_pack_py": {
+      "filename": "qa_buildings_env_audit_pack_v17.py",
+      "drive_file_id": "1anuZVEb7d61Aklby7SxUwVLs0gHcmRd1",
+      "folder_id": "1v_AIDtexnY-Vej-ryKzjgV15-RIr5oZP",
+      "size_bytes": 73296,
+      "lines": 1563,
+      "sha256": "46a921f0e2294466689b353556f85203b901a04bcc8e76f5dee47d23e2433d69",
+      "resolver_range": "v50 -> v1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v17_qa.jpg",
+      "drive_file_id": "1tDW53GNTxWL8RVTyKjCu1IUIwPOwzc19",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1200",
+      "aspect_ratio": 1.333,
+      "format": "JPEG Q95 RGB",
+      "size_bytes": 689190,
+      "sha256": "5c192178e0f6dbef927b6eced495823ca3cd4696b750b5ea418a7c6be39a8aae",
+      "luma_dynamic_range": 0.793,
+      "laplacian_sharpness": 5757.52,
+      "chroma_spread": 0.1044,
+      "luma_entropy_bits": 3.987,
+      "midtone_spread": 0.194,
+      "rgb_channel_ratio": 1.564,
+      "edge_density": 0.1737,
+      "visual_inspection": "PASS_CLEAN"
+    }
+  },
+  "triad_hard_gates": {
+    "total_gates": 48,
+    "glb_gates": "G1..G28 (28/28)",
+    "json_gates": "J1..J10 (10/10)",
+    "jpg_gates": "I1..I10 (10/10)",
+    "new_v17_gates": [
+      "G27_VERTEX_COLOR_AO_AND_INDEX_TYPE_GUARD",
+      "G28_MATERIAL_TEXCOORD_AND_EMISSIVE_GUARD",
+      "J10_SHA256_AND_UBO_V17_CONTRACT_GUARD",
+      "I10_COLOR_CHANNEL_BALANCE_AND_EDGE_DENSITY_GUARD"
+    ]
+  },
+  "self_tests": {
+    "passed": 44,
+    "total": 44,
+    "all_pass": true,
+    "new_v17_tests": [
+      "T41_GLB_G27_UINT32_INDEX_BLOAT",
+      "T42_GLB_G28_BAD_EMISSIVE_FACTOR",
+      "T43_JSON_J10_INVALID_SHA256",
+      "T44_JPG_I10_LOW_EDGE_DENSITY"
+    ]
+  },
+  "live_benchmarks": {
+    "primary_glb": {
+      "filename": "env_river_rocks_cliffs_v17.glb",
+      "gates": "28/28 PASS",
+      "total_tris": 1498,
+      "vertex_ao_meshes": 3,
+      "vertex_ao_mean": 0.6015,
+      "normal_map_max_dev": 0.000384,
+      "mean_winding_dot": 0.9965,
+      "bin_bloat_bytes": 0
+    },
+    "secondary_glbs": [
+      {"filename": "bld_palace_l1_l3_v17.glb", "gates": "28/28 PASS", "total_tris": 3092},
+      {"filename": "bld_shrine_bronze_drum_v17.glb", "gates": "28/28 PASS", "total_tris": 3500, "vertex_ao_meshes": 4}
+    ],
+    "live_json": {
+      "filename": "waves_campaign_aulac_v16.json",
+      "gates": "10/10 PASS",
+      "size_bytes": 360667,
+      "top_level_keys": 71,
+      "depth": 8
+    },
+    "self_jpg": {
+      "filename": "PG30_audit_v17_qa.jpg",
+      "gates": "10/10 PASS"
+    }
+  }
+}

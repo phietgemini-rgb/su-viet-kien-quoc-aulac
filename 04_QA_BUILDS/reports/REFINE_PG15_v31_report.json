@@ -1,0 +1,70 @@
+{
+  "task_id": "REFINE_PG15_v31",
+  "base_task_id": "PG15",
+  "version": "31.0",
+  "worker_id": "pg15_1604",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-18T18:41:25Z",
+  "artifacts": {
+    "glb_title": "bld_watchtower_bell_v31.glb",
+    "glb_file_id": "12k9tnw4wokc6V3CSzkRqp2i2sDrGPN7P",
+    "glb_view_url": "https://drive.google.com/file/d/12k9tnw4wokc6V3CSzkRqp2i2sDrGPN7P/view?usp=drivesdk",
+    "glb_bytes": 1061916,
+    "glb_mb": 1.013,
+    "sha256": "09ffd2a9d54e0f7443d52d76d546035cf66ac2397769995c80abd077b5e60754",
+    "v30_bytes": 1061368,
+    "size_delta_bytes": 548,
+    "qa_title": "PG15_watchtower_qa_v31.jpg",
+    "qa_file_id": "1QzhXtwKNHC_V7hhUvD8q3BuOfrDadrBI",
+    "qa_view_url": "https://drive.google.com/file/d/1QzhXtwKNHC_V7hhUvD8q3BuOfrDadrBI/view?usp=drivesdk",
+    "qa_bytes": 275153,
+    "lock_file_id": "18pGxFF1mUSEdNG_dFHKjCzopa7Z06lnr"
+  },
+  "metrics": {
+    "total_tris": 3496,
+    "budget_tris": 3500,
+    "free_tris": 4,
+    "total_verts": 7061,
+    "attributes": ["POSITION", "NORMAL", "TANGENT", "TEXCOORD_0"],
+    "buffer_views": 24,
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "groups": {
+      "Foundation_RammedEarth": 288,
+      "Timber_Tower_Structure": 1086,
+      "Curved_Terracotta_Roof": 390,
+      "DongSon_Drum_And_Beacon": 1732
+    },
+    "atlas": "4x 512x512 PNG (4x2 full-frame TILE 128x256, 0% empty)",
+    "bbox_min": [-3.975, 0.0, -3.22],
+    "bbox_max": [3.975, 11.13, 3.67],
+    "pivot_min_y": 0.0,
+    "nan_inf": 0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "max_nrm_dev": 5.960464477539063e-08,
+    "max_tan_dev": 5.960464477539063e-08,
+    "max_ortho_err": 3.922235497499926e-08,
+    "normal_map_max_dev_before": 0.005227,
+    "normal_map_max_dev_after": 0.003991,
+    "normal_map_pixels_refined": 1689,
+    "orm_roughness_clamped_px": 0
+  },
+  "upgrades_v31": [
+    "Stripped 2 degenerate 3D triangles from Curved_Terracotta_Roof (392 -> 390 tris, total 3,498 -> 3,496 tris; achieved degen_3d_tris=0 and degen_uv_tris=0)",
+    "Refined 1,689 quantized RGB normal-map pixels to cut tangent-space unit-vector deviation from 0.005227 down to 0.003991",
+    "Audited ORM roughness channel (0 px out of [0.12, 0.96]) and verified 24/24 aligned bufferViews, UINT16 indices, TANGENT VEC4 ortho_err=3.92e-08"
+  ],
+  "visual_qa_inspection": {
+    "front_3_4": "PASS - balanced silhouette, ridge wing tips, banners and lotus guards crisp",
+    "rear_3_4": "PASS - symmetric rear landing pennants and corner walkway pennants",
+    "side_profile": "PASS - upward-swept ridge finials, wind-bells, arrow-slit fins, grounded plinth",
+    "top_down": "PASS - clean footprint and glowing corner beacons",
+    "closeup_belfry": "PASS - crisp terracotta tiles, Dong Son drum relief, enriched emissive fire core",
+    "pbr_atlas": "PASS - 4x2 full-frame 512x512 maps populated (Albedo, Normal, ORM, Emissive)"
+  }
+}

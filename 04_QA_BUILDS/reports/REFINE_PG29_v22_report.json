@@ -1,0 +1,122 @@
+{
+  "report_version": "2.2.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "job_id": "REFINE_PG29_v22",
+  "asset_id": "PG29",
+  "lane": "ASSET_ENV_QA",
+  "worker_id": "pg29_7f4b",
+  "timestamp_utc": "2026-12-18T11:14:40Z",
+  "status": "PASS",
+  "style_contract": {
+    "name": "ASSET_STYLE_CONTRACT.json",
+    "version": "2.0.0",
+    "project_config_version": "2.1.0",
+    "art_direction": "Stylized PBR Painterly Realism (Age of Empires IV / Manor Lords)"
+  },
+  "baseline_reference": {
+    "version": "v21.0",
+    "file_name": "vfx_projectiles_traps_v21.glb",
+    "drive_file_id": "1c0ngTzM2wQ8sLhukQIlmoiyZqVWRmqLv",
+    "size_bytes": 244260
+  },
+  "deliverables": {
+    "glb": {
+      "file_name": "vfx_projectiles_traps_v22.glb",
+      "drive_file_id": "17UlXnyU5MIRJRlLysudAxwNDXCxEKDHb",
+      "view_url": "https://drive.google.com/file/d/17UlXnyU5MIRJRlLysudAxwNDXCxEKDHb/view?usp=drivesdk",
+      "size_bytes": 244256,
+      "size_kb": 238.53,
+      "size_delta_vs_v21_bytes": -4,
+      "sha256": "4bb8a44622156c5dc733207c9fd414d05c8945f0b15440ac3b9d3175243a7f3e"
+    },
+    "contact_sheet": {
+      "file_name": "PG29_vfx_v22_qa.jpg",
+      "drive_file_id": "14f1FKBCCglts0MkF-IIAZeE3ZCoFnRLM",
+      "view_url": "https://drive.google.com/file/d/14f1FKBCCglts0MkF-IIAZeE3ZCoFnRLM/view?usp=drivesdk",
+      "resolution": "1600x1040",
+      "format": "JPEG Q95",
+      "size_bytes": 368763,
+      "visual_qa_passed": true
+    }
+  },
+  "geometry_metrics": {
+    "total_triangles": 1500,
+    "triangle_budget": "150-1500",
+    "total_vertices": 1771,
+    "draw_calls": 3,
+    "max_draw_calls": 3,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-1.55, 0.0, -1.55],
+    "bbox_max": [1.55, 1.312, 1.55],
+    "nan_inf_count": 0,
+    "degenerate_triangles": 0,
+    "attributes": ["POSITION", "NORMAL", "TANGENT", "TEXCOORD_0"],
+    "max_normal_unit_dev": 5.960464477539063e-08,
+    "max_tangent_unit_dev": 5.960464477539063e-08,
+    "max_nt_orthogonality_dev": 5.681067705154419e-08,
+    "nodes": [
+      {
+        "name": "Bolt_Bronze_3Wing",
+        "triangles": 288,
+        "vertices": 378,
+        "forsyth_acmr_fifo16": 1.3125,
+        "forsyth_acmr_lru32": 1.3125,
+        "fetch_locality_ratio": 1.0,
+        "monotonic_first_touch": true,
+        "degenerate_tris": 0,
+        "min_tri_area": 2.92283311864594e-05
+      },
+      {
+        "name": "Volley_Divine_Crossbow_5",
+        "triangles": 732,
+        "vertices": 1031,
+        "forsyth_acmr_fifo16": 1.4085,
+        "forsyth_acmr_lru32": 1.4085,
+        "fetch_locality_ratio": 1.0,
+        "monotonic_first_touch": true,
+        "degenerate_tris": 0,
+        "min_tri_area": 0.0001176330988528207
+      },
+      {
+        "name": "Wave_Water_Bronze_Drum",
+        "triangles": 480,
+        "vertices": 362,
+        "forsyth_acmr_fifo16": 0.7542,
+        "forsyth_acmr_lru32": 0.7542,
+        "fetch_locality_ratio": 1.0,
+        "monotonic_first_touch": true,
+        "degenerate_tris": 0,
+        "min_tri_area": 0.004690668545663357
+      }
+    ]
+  },
+  "pbr_materials_and_textures": {
+    "normal_scale": 1.46,
+    "normal_png_max_unit_dev": 0.000015,
+    "materials": [
+      {
+        "name": "Mat_CoLoa_Bronze_DivineVFX_v22",
+        "emissive_factor": [1.0, 1.0, 0.70]
+      },
+      {
+        "name": "Mat_HoangGiang_NgocLu_WaterDrum_v22",
+        "emissive_factor": [1.0, 1.0, 0.99]
+      }
+    ],
+    "texture_sizes_bytes": {
+      "bolt_albedo": 27500,
+      "bolt_normal": 17249,
+      "bolt_orm": 18132,
+      "bolt_emissive": 8056,
+      "water_albedo": 21176,
+      "water_normal": 25237,
+      "water_orm": 11153,
+      "water_emissive": 16420
+    }
+  },
+  "key_upgrades_v22": [
+    "Row-Adaptive 5-Filter + 4-Order Palette lossless PNG optimization (including first-appearance spatial coherence ordering) reduced both Normal PNGs bit-exact lossless (bolt_normal 17,250->17,249 B, water_normal 25,238->25,237 B) while retaining exact 8-bit optimum 0.000015.",
+    "Verified 1.000x Linear Vertex-Fetch Locality (monotonic first-touch index stream) + 1.000x theoretical Forsyth LRU-32/FIFO-16 ACMR optimum and 0 degenerate triangles across all 3 meshes.",
+    "Tuned PBR micro-relief normalScale to 1.46 and Night Siege emissive balance ([1.0, 1.0, 0.70] & [1.0, 1.0, 0.99]); final GLB footprint shrank to 244,256 B (-4 B vs v21)."
+  ]
+}

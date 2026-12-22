@@ -1,0 +1,80 @@
+{
+  "task_id": "REFINE_PG07_v37",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "version": "v37.0",
+  "worker_id": "pg07_e37c",
+  "slot": "AULAC_PG07",
+  "timestamp_utc": "2026-12-19T01:51:45Z",
+  "status": "PASSED",
+  "hard_gates_passed": "37/37",
+  "baseline": {
+    "version": "v36.0",
+    "glb_title": "bld_rice_farm_l1_l3_v36.glb",
+    "glb_file_id": "1--6wLcq0oPiWjAFifytMFdSkheTOJQpm",
+    "glb_size_bytes": 1020028,
+    "glb_sha256": "52620c8f64f01cc3092143175884ecdead92c697e43df2eaee16e85094085387"
+  },
+  "deliverables": {
+    "glb": {
+      "title": "bld_rice_farm_l1_l3_v37.glb",
+      "file_id": "18h09pluS1WJffyj0Z_1gdJ6zBieoaG59",
+      "view_url": "https://drive.google.com/file/d/18h09pluS1WJffyj0Z_1gdJ6zBieoaG59/view?usp=drivesdk",
+      "size_bytes": 992492,
+      "size_kb": 969.23,
+      "size_mb": 0.9465,
+      "delta_vs_v36_bytes": -27536,
+      "delta_vs_v36_pct": -2.7,
+      "sha256": "c0aab46598168a831911aa1121cd41e40806d1a9112987970b79259979f50d79"
+    },
+    "contact_sheet": {
+      "title": "PG07_farm_v37_qa.jpg",
+      "file_id": "1VTIf0SwHDn30xZZRLQidXFX3ynUAIa2q",
+      "view_url": "https://drive.google.com/file/d/1VTIf0SwHDn30xZZRLQidXFX3ynUAIa2q/view?usp=drivesdk",
+      "size_bytes": 388264,
+      "sha256": "c3b77a09eb0c50f0ecfa5378014120477eb84333a7732c27640ef819232d1298"
+    }
+  },
+  "v37_upgrades": {
+    "summary": "Core glTF 2.0 (0 Extensions) 16-Byte GPU Cache-Line Aligned 48-Byte Unified Interleaved VBO with UINT16 Normalized TEXCOORD_0 + Historic Sub-1,000,000 Bytes GLB Breakthrough (992,492 B / 969.23 KB)",
+    "vbo_stride_bytes": 48,
+    "vbo_bytes": 331680,
+    "vbo_saved_vs_v36_bytes": 27640,
+    "vbo_layout": [
+      {"attribute": "POSITION", "offset": 0, "bytes": 12, "type": "VEC3 FLOAT"},
+      {"attribute": "NORMAL", "offset": 12, "bytes": 12, "type": "VEC3 FLOAT"},
+      {"attribute": "TANGENT", "offset": 24, "bytes": 16, "type": "VEC4 FLOAT"},
+      {"attribute": "TEXCOORD_0", "offset": 40, "bytes": 4, "type": "VEC2 UNSIGNED_SHORT normalized"},
+      {"attribute": "COLOR_0", "offset": 44, "bytes": 4, "type": "VEC4 UNSIGNED_BYTE normalized"}
+    ],
+    "uv_uint16_norm_prims": 12,
+    "uv_max_quantization_err": 7.63e-06,
+    "uv_max_texel_err_512px": 0.00391,
+    "zero_extensions_core_gltf2": true,
+    "all_13_textures_pixel_diffs_vs_v36": 0
+  },
+  "preserved_geometry_and_pbr_metrics": {
+    "total_tris": 3500,
+    "tris_per_level": {"Level_1": 644, "Level_2": 948, "Level_3": 1908},
+    "total_verts": 6910,
+    "draw_calls_per_level": 4,
+    "buffer_views": 15,
+    "bounded_accessors": 72,
+    "plte8_normal_maps": 4,
+    "plte8_orm_maps": 4,
+    "normal_max_dev": 0.000415,
+    "normal_rms_dev": 0.000067,
+    "dielectric_orm_max_metallic_byte": 0,
+    "color0_vertex_ao": {"prims": 12, "min": 0.6431, "mean": 0.7731, "max": 1.0},
+    "acmr_fifo32": 1.9737,
+    "atvr_fifo32": 1.0,
+    "pivot_min_y": 0.0,
+    "max_pivot_xz_err_m": 0.0,
+    "nan_inf_count": 0
+  },
+  "visual_qa": {
+    "inspected": true,
+    "verdict": "PASS",
+    "notes": "6/6 multi-angle views + 6 texture strips + v37.0 telemetry panel verified crisp with zero UV quantization distortion (0.0039 px max)."
+  }
+}

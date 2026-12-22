@@ -1,0 +1,102 @@
+{
+  "schema_version": "53.0.0",
+  "version": "51.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "task_id": "REFINE_PG18_v51",
+  "milestone": "WAVE_V51_PRIORITY_POOL_OPENER",
+  "asset_id": "PG18",
+  "asset_name": "Cầu Gỗ & Cầu Đá Vòm / Thượng Gia Hạ Kiều Cổ Loa L1–L3 (14m x 6m)",
+  "wave": "Wave v51 Priority Pool Opener",
+  "worker_id": "pg18_7e2a",
+  "schedule": "AULAC_PG18",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASSED_AND_PUBLISHED",
+  "visual_inspection_passed": true,
+  "completed_at_utc": "2026-12-21T00:12:20Z",
+  "create_only_enforced": true,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v53.0.0",
+    "file_id": "14ffe09R87AGQ4Tz_O89go86dRWKHH0ig",
+    "triad_score": "192/192 PASS",
+    "glb_gates": "100/100 PASS",
+    "json_gates": "46/46 PASS",
+    "jpg_gates": "46/46 PASS",
+    "self_tests": "188/188 PASS"
+  },
+  "baseline_v50": {
+    "filename": "bld_bridge_wooden_stone_v50.glb",
+    "drive_id": "1XPEAP-hvOfzYVu5Xy3criGRA9-3aRW9H",
+    "size_bytes": 440452
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_bridge_wooden_stone_v51.glb",
+      "drive_id": "https://drive.google.com/file/d/1efu6t_WFK97ie8UKJTapcxD1is_5Rt0G/view?usp=drivesdk",
+      "view_url": "https://drive.google.com/file/d/1efu6t_WFK97ie8UKJTapcxD1is_5Rt0G/view?usp=drivesdk",
+      "size_bytes": 440452,
+      "delta_vs_v50_bytes": 0,
+      "sha256": "b4a7d52ec0ba5d2b9de50d448fb5fd7827c0657550ab4e7ad24488ac0d446398",
+      "total_tris": 3372,
+      "total_verts": 6714,
+      "meshes_count": 3,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "textures_bytes": 67169,
+      "normal_map_max_dev": 1.5e-05
+    },
+    "qa_jpg": {
+      "filename": "PG18_bridge_wooden_stone_v51_qa.jpg",
+      "drive_id": "https://drive.google.com/file/d/12JwSw3czF3YrQMZrDMgMen6zSKIO_bsL/view?usp=drivesdk",
+      "view_url": "https://drive.google.com/file/d/12JwSw3czF3YrQMZrDMgMen6zSKIO_bsL/view?usp=drivesdk",
+      "size_bytes": 470396,
+      "sha256": "5f1139d7f7a0d24b1704484d6dcba19b5fdf8441c9a70b12bc0a6f1ddab1b2d1",
+      "dimensions": "1600x1080",
+      "format": "JPEG Q95 4:4:4 EXIF=1"
+    },
+    "lock_file_id": "17_x0TroNG0r3cy8vx-AR6xWYH9o16TlT"
+  },
+  "tbn_optimization": {
+    "method": "Symmetric 3-Pass Dense Spherical-Shell |N|=1 + Dual-Axis Exact Analytical Orthogonal Closure N·T=0 + All-Axis ±1 ULP Determinant-Cancellation Strict Pareto-Monotonic Float32 TBN",
+    "vertices_improved": 310,
+    "total_updates": 561,
+    "max_angular_dev_rad": 5.491989889178643e-05,
+    "before": {
+      "max_n_err": 2.1105284186972995e-09,
+      "max_t_err": 1.2091225909394154e-08,
+      "max_nt_dot": 3.886580890455349e-09,
+      "max_det_dev": 2.324690473454183e-08
+    },
+    "after": {
+      "max_n_err": 1.5141006226571108e-09,
+      "max_t_err": 8.361257908262587e-09,
+      "max_nt_dot": 2.2115143050172037e-09,
+      "max_det_dev": 1.6701248273243152e-08
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV50UBO",
+    "extends": "AuLacLightingV49UBO",
+    "presets_file_id": "1VCWWMPJZ-g9oMWcSyCLhPdvn98R8PUpR",
+    "source_report_id": "11IeauRgLBe9J9R-Dxfr5lcBpnMoPMBep",
+    "std140_bytes": 3040,
+    "vec4_slots": 190,
+    "uniforms_count": 192,
+    "primary_slots": [
+      "S187: uHoangGiangMoatRipplesDewCaustic (0.54 Hz, ACES 0.876, Rim 7.60x)",
+      "S186: uCoLoaTerracottaEaveSunriseGlaze (0.40 Hz, ACES 0.871, Rim 6.76x)",
+      "S189: uCoLoaNineRingCitadelNightBeaconRim (0.72 Hz, ACES 0.881, Rim 8.50x)"
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.72,
+      "lfo_cap_hz": 1.28,
+      "peak_aces_luma": 0.881,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [
+        6.76,
+        8.5
+      ],
+      "rts_tactical_floor": 5.1
+    }
+  },
+  "published_at_utc": "2026-12-21T00:13:45Z"
+}

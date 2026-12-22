@@ -1,0 +1,103 @@
+{
+  "schema_version": "52.0.0",
+  "version": "50.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "task_id": "REFINE_PG28_v50",
+  "milestone": "MILESTONE_AULAC_LIGHTING_V50_UBO_3040B",
+  "asset_id": "PG28",
+  "asset_name": "Đặc tả Ánh Sáng & Bầu Trời Âu Lạc (env_sky_lighting_presets.json v50.0.0 / AuLacLightingV50UBO)",
+  "wave": "Wave v50 Priority Pool (10/13)",
+  "worker_id": "pg06_3b9d",
+  "schedule": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-20T23:02:40Z",
+  "create_only_enforced": true,
+  "baseline_v49": {
+    "filename": "env_sky_lighting_presets.json",
+    "version": "49.0.0",
+    "drive_id": "1yxnhqgWlkvdR5yOtIzWM62NPtln3gIHk",
+    "size_bytes": 380445,
+    "top_level_keys": 285,
+    "sha256": "4c385fb8f1e5aee7d7c5fd02631aa137a6d80b391b399e41e7dfcd44681ff0cb"
+  },
+  "spec_metrics": {
+    "filename": "env_sky_lighting_presets.json",
+    "version": "50.0.0",
+    "drive_id": "1VCWWMPJZ-g9oMWcSyCLhPdvn98R8PUpR",
+    "view_url": "https://drive.google.com/file/d/1VCWWMPJZ-g9oMWcSyCLhPdvn98R8PUpR/view?usp=drivesdk",
+    "size_bytes": 385853,
+    "top_level_keys": 291,
+    "added_v50_keys": 6,
+    "max_depth": 6,
+    "sha256": "665b35a10697ca5c0b4adc7dc425abfdf0ba0fc97a104b5723df0bf5b2533f14"
+  },
+  "ubo_contract": {
+    "name": "AuLacLightingV50UBO",
+    "extends": "AuLacLightingV49UBO",
+    "std140_bytes": 3040,
+    "vec4_slots": 190,
+    "uniform_count": 192,
+    "max_lfo_hz": 0.72,
+    "aces_peak_luma": 0.881,
+    "rts_rim_contrast_range": [6.76, 8.50],
+    "new_slots": [
+      {
+        "slot": 186,
+        "offset_bytes": 2976,
+        "uniform": "uCoLoaTerracottaEaveSunriseGlaze",
+        "lfo_hz": 0.40,
+        "aces_peak_luma": 0.871,
+        "rts_rim_contrast": 6.76,
+        "tint_srgb": [0.94, 0.73, 0.44]
+      },
+      {
+        "slot": 187,
+        "offset_bytes": 2992,
+        "uniform": "uHoangGiangMoatRipplesDewCaustic",
+        "lfo_hz": 0.54,
+        "aces_peak_luma": 0.876,
+        "rts_rim_contrast": 7.60,
+        "tint_srgb": [0.45, 0.88, 0.86]
+      },
+      {
+        "slot": 188,
+        "offset_bytes": 3008,
+        "uniform": "uDongSonLacBirdBronzeCrestSpecular",
+        "lfo_hz": 0.64,
+        "aces_peak_luma": 0.879,
+        "rts_rim_contrast": 8.02,
+        "tint_srgb": [0.98, 0.84, 0.39]
+      },
+      {
+        "slot": 189,
+        "offset_bytes": 3024,
+        "uniform": "uCoLoaNineRingCitadelNightBeaconRim",
+        "lfo_hz": 0.72,
+        "aces_peak_luma": 0.881,
+        "rts_rim_contrast": 8.50,
+        "tint_srgb": [0.99, 0.68, 0.29]
+      }
+    ]
+  },
+  "qa_jpg_metrics": {
+    "filename": "PG28_env_lighting_v50_qa.jpg",
+    "drive_id": "1XnTHvnw21k6qjYt26xv0cpFyOen0hfuF",
+    "view_url": "https://drive.google.com/file/d/1XnTHvnw21k6qjYt26xv0cpFyOen0hfuF/view?usp=drivesdk",
+    "size_bytes": 399237,
+    "sha256": "99e33f248a31ec4d6437ee275ee7328970fb4594e4a4b176c84347f7adb2561b",
+    "dimensions": "1600x1200",
+    "laplacian_sharpness": 2344.6,
+    "format": "JPEG Q95 4:4:4 EXIF=1"
+  },
+  "official_pg30_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v52.py",
+    "audit_pack_drive_id": "1_ppLYkTqpxZgKQRfTc_gdApgOSj7Gu_L",
+    "triad_total_gates": 188,
+    "json_gates": "45/45 PASS",
+    "jpg_gates": "45/45 PASS",
+    "pg28_self_gates": "20/20 PASS",
+    "combined_applicable": "110/110 PASS"
+  },
+  "lock_file_id": "1I5qwf9EEUCSAxSHSfb1910RgG9vEzntb"
+}

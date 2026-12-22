@@ -1,0 +1,61 @@
+{
+  "task_id": "REFINE_PG02_v13",
+  "base_task_id": "PG02",
+  "schedule_name": "Chạy tự động AULAC PG20",
+  "worker_id": "pg20_e6b9",
+  "owner": "phiet.gemini@gmail.com",
+  "project_code": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "schema_version": "13.0.0",
+  "supersedes_report_id": "1rXs3Zt7BbXmEcxjvdRy3YUZb3YRS_x04",
+  "supersedes_spec_id": "175TFe8xK6lgu6oc5bnaH10TIMCCCEMXB",
+  "completed_at_utc": "2026-12-18T04:28:00Z",
+  "status": "QA_PASS",
+  "qa_score": 100,
+  "deliverables": {
+    "spec_json": {
+      "filename": "buildings_catalog_v13.json",
+      "drive_id": "1m-6ehTq8_BXAVJSUpHLjTyaq3k7BKZhc",
+      "view_url": "https://drive.google.com/file/d/1m-6ehTq8_BXAVJSUpHLjTyaq3k7BKZhc/view?usp=drivesdk",
+      "bytes": 385546,
+      "sha256": "5c7d85596b96a1d0e1038ca8219aae0516a4384e255843c6f687f06027c436c6",
+      "top_level_keys": 69,
+      "inherited_v1_v12_keys": 62,
+      "added_v13_keys": 7
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG02_buildings_catalog_v13_qa.jpg",
+      "drive_id": "1CbDpaWFXKRWoXZkgrg5ePgn8tSsSlKlx",
+      "view_url": "https://drive.google.com/file/d/1CbDpaWFXKRWoXZkgrg5ePgn8tSsSlKlx/view?usp=drivesdk",
+      "bytes": 313089,
+      "sha256": "207849052cc29d73d22781fcfda22a457d8c235a676522456689dfa9b13e8f81",
+      "dimensions": "1600x1080",
+      "aspect_ratio": 1.481,
+      "i6_luma_p99_minus_p01": 0.658
+    },
+    "lock_file": {
+      "filename": "REFINE_PG02_v13.lock.json",
+      "drive_id": "1Uy1opKYzvrPGm_5V4c7UNqTaWE9MHoME"
+    }
+  },
+  "cross_links_verified": {
+    "pg04_v12_audio_spec_id": "1801yiXkQNqJO6r0E6dtdWjahnipaaMBJ",
+    "pg19_v13_shrine_glb_id": "1ntgUSxYQgE2c3Rnex911_tIfaPcDznG8",
+    "pg20_v13_armory_glb_id": "1HavAsE2Fwbf9PG1QXWzHbUmYtAc2zNHR",
+    "pg28_v12_lighting_spec_id": "1z1gQsT7XPF4StCYywe-HxWscuQ9GO-MJ",
+    "pg30_v13_report_id": "1FhofpPmJrckPG0EYc4CMTuyuw6Lmg1rw",
+    "pg30_v13_script_id": "1c_IAnmNXcmLbKGpz4DM4hxpQHn1xe5hA",
+    "pg30_v13_hard_gates_total": 32
+  },
+  "qa_gates": {
+    "J1_UTF8_VALID_JSON": "PASS",
+    "J2_NO_NAN_INF_TODO": "PASS (0 NaN/Inf, 0 TODO)",
+    "J3_BACKWARD_COMPAT_V1_V12": "PASS (62/62 keys preserved = 100%)",
+    "J4_MONOTONIC_EHP_AND_COST": "PASS (10/10 core buildings, 30/30 tiers L1->L3)",
+    "J5_UNIQUE_KEYS_SEMVER": "PASS (0 duplicate keys, SemVer 13.0.0)",
+    "J6_DEPTH_CTRL_GUARD": "PASS (max nesting depth 7 <= 24, 0 raw ASCII control chars)",
+    "I1_I6_QA_IMAGE_GATES": "PASS (1600x1080 Q95 RGB, AR 1.481, I6 p99-p01=0.6580 >= 0.25, visual QA clean)",
+    "assets_synced_pg05_pg20": "16/16 v12+ (100%), 11/16 v13-v16 (68.8%)"
+  }
+}

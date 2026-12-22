@@ -1,0 +1,87 @@
+{
+  "schema_version": "46.0.0",
+  "version": "46.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "task_id": "REFINE_PG16_v46",
+  "asset_id": "PG16",
+  "asset_name": "Cống Đê & Cống Thoát Nước Cổ Loa L1–L3 (Co Loa Dyke & Sluice Gate L1–L3)",
+  "wave": "Wave v46 Priority Pool (PG16..PG26, PG28, PG30)",
+  "worker_id": "pg08_d38a",
+  "schedule": "AULAC_PG08",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-20T14:55:58Z",
+  "create_only_enforced": true,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v45.0.0",
+    "file": "qa_buildings_env_audit_pack_v45.py",
+    "drive_file_id": "12JNnNOCLjG2_9raOuQwd_fsvdKUFwhnx",
+    "triad_score": "160/160 PASS",
+    "breakdown": {
+      "glb_gates": "84/84 PASS (G1-G84 incl. G83 & G84)",
+      "json_gates": "38/38 PASS (J1-J38 incl. J38)",
+      "jpg_gates": "38/38 PASS (I1-I38 incl. I38)"
+    }
+  },
+  "baseline_v45": {
+    "filename": "bld_dyke_sluice_v45.glb",
+    "drive_id": "1QTm8nXABo_SL7aWsZ4c0g0oHplkH5upb",
+    "size_bytes": 561468,
+    "sha256": "ceb4674dd3c612840f0dd45144fb396f1b61fc3034c770eee68c076958d24406"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v46.glb",
+      "drive_file_id": "1nGWUZn27rVWzSJ_9aNvhalQnDq-zpCuv",
+      "view_url": "https://drive.google.com/file/d/1nGWUZn27rVWzSJ_9aNvhalQnDq-zpCuv/view?usp=drivesdk",
+      "size_bytes": 561436,
+      "delta_vs_v45_bytes": -32,
+      "sha256": "cd5f1e020dc4058b38827f71cf1a95687c85b8b7ac1b81d11e2d2fb89429a739",
+      "total_tris": 3500,
+      "total_verts": 7170,
+      "tiers_count": 3,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "textures_bytes": 163786,
+      "ao_rays": "14,684,160 rays (2,048-Ray 20-Bounce Radiosity)"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG16_dyke_sluice_v46_qa.jpg",
+      "drive_file_id": "19QhthiThlYaqxyj3G2tIlSDSA2koPOQp",
+      "view_url": "https://drive.google.com/file/d/19QhthiThlYaqxyj3G2tIlSDSA2koPOQp/view?usp=drivesdk",
+      "size_bytes": 412203,
+      "sha256": "bc4514a10aff7187c1fa5358796ab5e3c7444205333775e555d6a289ef393d24",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 4:4:4 EXIF=1"
+    }
+  },
+  "tbn_optimization": {
+    "method": "Two-Pass Analytical Spherical-Shell Strict Pareto-Monotonic Float32 TBN",
+    "bottlenecks_scanned": 552,
+    "vertices_improved": 789,
+    "max_angular_dev_rad": 3.485806187386869e-05,
+    "before": {
+      "max_n_err": 2.7040191752369935e-08,
+      "max_t_err": 2.955520472802675e-08,
+      "max_nt_dot": 2.1400793137615892e-08,
+      "max_det_dev": 6.80841327760362e-08
+    },
+    "after": {
+      "max_n_err": 2.541628341123925e-08,
+      "max_t_err": 2.955520472802675e-08,
+      "max_nt_dot": 1.6255562068287488e-08,
+      "max_det_dev": 6.491727300161898e-08
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV45UBO",
+    "presets_file_id": "1X71AKoYJNgRHfGxZxXIgvxEVSB_js-Jg",
+    "std140_bytes": 2720,
+    "vec4_slots": 170,
+    "uniforms_count": 172,
+    "primary_slots": [
+      "S167: uHoangGiangRiverReedDewGlow (0.64 Hz, ACES 0.876, Rim 7.30x)",
+      "S169: uCoLoaCitadelWatchfireAmberRim (0.80 Hz, ACES 0.880, Rim 8.20x)"
+    ]
+  }
+}

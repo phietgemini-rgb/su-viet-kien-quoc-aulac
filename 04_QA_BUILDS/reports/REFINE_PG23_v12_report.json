@@ -1,0 +1,89 @@
+{
+  "report_id": "REFINE_PG23_v12",
+  "base_task_id": "PG23",
+  "title": "Đá ghềnh, vách đá & kè bờ sông Hoàng Giang (env_river_rocks_cliffs_v12.glb)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG13",
+  "worker_id": "pg13_e4b9",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_QA_PASSED",
+  "qa_score": 100.0,
+  "contract_version": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-18T02:20:30Z",
+  "baseline_refs": {
+    "v11_report_file_id": "1EP0taRcP4WL1vJeeLpOe_0HAbBxMMjjy",
+    "active_lock_file_id": "1rUZX6uR2INFTJCMK87gK8KneNkCaviRm"
+  },
+  "deliverables": {
+    "glb_v12": {
+      "filename": "env_river_rocks_cliffs_v12.glb",
+      "drive_file_id": "1jlrGCwFv4jazMEm70lfufdnOntoOPzJb",
+      "drive_url": "https://drive.google.com/file/d/1jlrGCwFv4jazMEm70lfufdnOntoOPzJb/view?usp=drivesdk",
+      "size_bytes": 416940,
+      "size_kb": 407.17,
+      "sha256": "32f3d3db7ba1c61c3c97e9538ea4552a60e224fbf3006701f09b5298dc036081"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG23_rocks_v12_qa.jpg",
+      "drive_file_id": "1mWth6yT_61mFYcAAflNid6k57mVH0aqg",
+      "drive_url": "https://drive.google.com/file/d/1mWth6yT_61mFYcAAflNid6k57mVH0aqg/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG_Q95",
+      "size_bytes": 565172,
+      "sha256": "426ceadb7bea262c0df4a998c0e696cb866d64e358a7e0900657335202b63c17"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "category": "environment_and_vfx",
+    "poly_budget_range": "150..1500",
+    "total_tris": 1100,
+    "total_verts": 1932,
+    "per_node_tris": {
+      "Rocks_Cliffs_And_Riprap": 562,
+      "Riverbank_Rammed_Earth": 60,
+      "Embankment_Ironwood_Bamboo": 478
+    },
+    "per_node_verts": {
+      "Rocks_Cliffs_And_Riprap": 911,
+      "Riverbank_Rammed_Earth": 120,
+      "Embankment_Ironwood_Bamboo": 901
+    },
+    "materials": 1,
+    "draw_calls": 3,
+    "draw_call_budget_max": 3,
+    "size_budget_mb_max": 1.0,
+    "index_type": "UINT16",
+    "has_vec4_tangent": true,
+    "tangent_ortho_err_max": 4e-08,
+    "has_color_0_ao": true,
+    "normal_map_format": "Lossless 24-bit PNG (512x512)",
+    "normal_map_max_dev": 0.002964,
+    "smooth_vertex_ratio": 0.5585,
+    "crease_angle_deg": 38.0,
+    "bbox_min": [-3.3179, 0.0, -1.9287],
+    "bbox_max": [3.2266, 3.42, 2.0003],
+    "nan_inf_count": 0,
+    "bad_normals": 0,
+    "bad_tangents": 0
+  },
+  "v12_upgrades_over_v11": [
+    "Rocks_Cliffs_And_Riprap (408 -> 562 tris): tăng độ mịn silhouette vách đá vôi (segs=8), bổ sung 2 tảng đá ghềnh bờ sông phủ rêu mới và cụm 4 bậc đá bến thuyền Cổ Loa kèm tường má đá ghép hai bên ăn xuống sát mực nước sông Hoàng Giang (Y=0.00m).",
+    "Riverbank_Rammed_Earth (40 -> 60 tris): bổ sung 2 vai đất nện bậc thang (earthen shoulder buttresses) liên kết khối vách đá với thân đê đất nện Cổ Loa.",
+    "Embankment_Ironwood_Bamboo (410 -> 478 tris): mở hành lang bến thuyền trung tâm giữa hai cánh cọc gỗ lim, bổ sung 4 thanh giằng gỗ lim neo chéo vào thân đê, dầm gỗ lim đầu bậc + thanh chắn tre dọc lối lên xuống, chóp đồng Đông Sơn nhọn và lá cờ hiệu sơn son trên cọc đèn canh bến sông.",
+    "Giữ nguyên kiến trúc 1 Unified PBR Material / 3 Draw Calls, dung lượng 407.17 KB (<< 1.0 MB), Lossless 24-bit PNG Normal (max_dev=0.002964), VEC4 TANGENT trực chuẩn (ortho_err=4e-08), COLOR_0 AO và hiệu ứng Emissive Night-Siege."
+  ],
+  "qa_gates": {
+    "G01_GLB_VALID_2_0": "PASS",
+    "G02_POLY_BUDGET_150_1500": "PASS",
+    "G03_DRAW_CALLS_LE_3": "PASS",
+    "G04_SIZE_LE_1MB": "PASS",
+    "G05_PIVOT_MIN_Y_ZERO": "PASS",
+    "G06_ZERO_NAN_INF": "PASS",
+    "G07_SMOOTH_NORMALS_38DEG": "PASS",
+    "G08_VEC4_TANGENT_ORTHO": "PASS",
+    "G09_LOSSLESS_PNG_NORMAL": "PASS",
+    "G10_COLOR_0_AO_AND_EMISSIVE": "PASS",
+    "G11_REQUIRED_NODES_PRESERVED": "PASS",
+    "G12_CONTACT_SHEET_1600X1080_Q95": "PASS"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "job_id": "REFINE_PG10_v35",
+  "worker_id": "pg10_6b24",
+  "schedule": "AULAC_PG10",
+  "asset_name": "Cho Phien Au Lac L1-L3 (bld_market_l1_l3.glb)",
+  "version": "35.0.0",
+  "milestone": "WAVE_v35_MILESTONE",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-19T12:20:50Z",
+  "status": "PASS",
+  "qa_visual_inspection": "PASS",
+  "metrics": {
+    "total_triangles": 3495,
+    "triangle_budget_max": 3500,
+    "total_vertices": 6601,
+    "draw_calls": 1,
+    "material_name": "mat_aulac_market_pbr_v35",
+    "glb_size_bytes": 413180,
+    "glb_size_kb": 403.5,
+    "glb_delta_vs_v34_bytes": -6036,
+    "glb_delta_vs_v34_pct": -1.44,
+    "glb_delta_vs_v33_bytes": -14660,
+    "glb_delta_vs_v33_pct": -3.43,
+    "contact_sheet_bytes": 385861,
+    "contact_sheet_kb": 376.82,
+    "contact_sheet_resolution": "1600x1080",
+    "contact_sheet_format": "JPEG Q95",
+    "color_0_ao_modules": "3/3",
+    "color_0_ao_method": "128-Ray Fibonacci Hemisphere Moller-Trumbore Ray-Traced Vertex AO",
+    "color_0_ao_total_rays": 844928,
+    "color_0_ao_format": "Core glTF 2.0 UNSIGNED_BYTE normalized VEC3",
+    "color_0_ao_mean": 0.6551,
+    "normal_map_encoding": "2-Opt TSP Co-Occurrence + Per-Row Adaptive 5-Filter + Zopfli-25 Bit-Exact PLTE-256 PNG (0px-diff)",
+    "normal_max_dev": 0.000015,
+    "total_night_emissive": 56,
+    "nan_inf_errors": 0,
+    "coordinate_system": "+Y up, +Z forward, 1m scale, pivot (0.0, min_y=0.0, 0.0)",
+    "modules": {
+      "Level_1": {"triangles": 927, "vertices": 1724, "emissive_sources": 12},
+      "Level_2": {"triangles": 946, "vertices": 1829, "emissive_sources": 18},
+      "Level_3": {"triangles": 1622, "vertices": 3048, "emissive_sources": 26}
+    }
+  },
+  "wave_v35_upgrades": [
+    "Doubled Ray-Traced COLOR_0 Vertex AO to 128-Ray Fibonacci Hemisphere Moller-Trumbore (844,928 rays across 6,601 vertices, ao_mean=0.6551) with early ground-occluded ray skipping",
+    "Implemented 2-Opt TSP pixel co-occurrence palette ordering + Per-Row Adaptive 5-Filter (None/Sub/Up/Avg/Paeth) + Zopfli-25 bit-exact (0px-diff verified) PNG encoding on Normal PLTE-256 & ORM PLTE-128, shrinking GLB by -6,036 B (-1.44% vs v34; -14,660 B / -3.43% vs v33) to 413,180 B (403.50 KB)",
+    "Preserved full 3,495/3,500 tris, 1 draw call (mat_aulac_market_pbr_v35), Pythagorean-Floor normal_max_dev = 0.000015, 56 Night Emissive sources, and 0 NaN/Inf"
+  ],
+  "deliverables": {
+    "glb": {
+      "file_name": "bld_market_l1_l3.glb",
+      "file_id": "1ubvYveT2W4_6mpK1r99x0y0-iW7JEC_C",
+      "view_url": "https://drive.google.com/file/d/1ubvYveT2W4_6mpK1r99x0y0-iW7JEC_C/view?usp=drivesdk"
+    },
+    "contact_sheet": {
+      "file_name": "PG10_market_qa_v35.jpg",
+      "file_id": "1DehLq-IPoESoG2ne4vAw6PRMRsJew8uQ",
+      "view_url": "https://drive.google.com/file/d/1DehLq-IPoESoG2ne4vAw6PRMRsJew8uQ/view?usp=drivesdk"
+    },
+    "lock_file": {
+      "file_name": "REFINE_PG10_v35.lock.json",
+      "file_id": "1PxEryU0234PCB60lSngySSSlwR3Jj_YJ",
+      "view_url": "https://drive.google.com/file/d/1PxEryU0234PCB60lSngySSSlwR3Jj_YJ/view?usp=drivesdk"
+    }
+  }
+}

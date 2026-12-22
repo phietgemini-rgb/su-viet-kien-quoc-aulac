@@ -1,0 +1,200 @@
+{
+  "schema_version": "26.0.0",
+  "job_id": "REFINE_PG20_v26",
+  "task_id": "PG20",
+  "asset_name": "Xưởng Khí Giới & Máy Công Thành Cổ Loa L1–L3 (Au Lac Armory & Siege Workshop L1–L3)",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG08",
+  "worker_id": "pg08_f7a3",
+  "version": "26.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v26.py (Official PG30 v26.0.0)",
+  "status": "PASS",
+  "timestamp_utc": "2026-12-19T03:00:30Z",
+  "generated_at_utc": "2026-12-19T03:00:30Z",
+  "deliverables": {
+    "glb_filename": "bld_armory_siege_workshop_v26.glb",
+    "glb_size_bytes": 688260,
+    "glb_size_kb": 672.13,
+    "glb_sha256": "3069fed6900217060881d96d6107d4cd2319ced5919d6c006c0192c76baaedb6",
+    "contact_sheet_filename": "PG20_armory_v26_qa.jpg",
+    "contact_sheet_size_bytes": 512175,
+    "contact_sheet_sha256": "7e2234a46a98a3f8b97ee6b285cd2b5e1cd49ae9b425fde812e3eba261b0ba6d",
+    "contact_sheet_dimensions": "1600x1200",
+    "contact_sheet_chroma": "4:4:4"
+  },
+  "baseline_comparison": {
+    "baseline_version": "25.0.0",
+    "baseline_glb": "bld_armory_siege_workshop_v25.glb",
+    "baseline_size_bytes": 697020,
+    "v26_size_bytes": 688260,
+    "delta_bytes": -8760,
+    "delta_pct": -1.26,
+    "upgrade_highlights": [
+      "Tightened 512x512 PLTE8 Normal Map onto ultra-unit hemisphere lattice (normal_map_max_dev=0.000015 vs 0.000077 in v25, 0.0% negZ) while keeping 4/4 Pure Lossless PLTE8 PNG PBR Atlas",
+      "Optimized GLB footprint by -8,760 B (-1.26%) from 697,020 B (v25) to 688,260 B (v26)",
+      "Certified Official PG30 Audit Pack v26.0.0 84/84 Triad Hard Gates PASS including G45 Scene DAG/Node Names, G46 PBR Material Bounds/Alpha, J19 JSON Key Hygiene, and I19 Clean JPEG EOI",
+      "Synchronized material & lighting contract to AuLacLightingV26UBO (std140, 1,504 B, 94 vec4, Slots 90-93: uCoLoaLimTimberOilSheen, uDongSonKilnHearthRadiance, uHoangGiangSluiceFoamCaustics, uAuLacCitadelSilhouetteRim)",
+      "Rendered studio-lit 1600x1200 JPEG Q95 RGB 4:4:4 (subsampling=0, EXIF orientation 1, clean EOI) 6-panel QA contact sheet passing all 19/19 JPG gates (I1..I19)"
+    ]
+  },
+  "geometry_and_pbr_metrics": {
+    "filename": "bld_armory_siege_workshop_v26.glb",
+    "size_bytes": 688260,
+    "size_kb": 672.13,
+    "sha256": "3069fed6900217060881d96d6107d4cd2319ced5919d6c006c0192c76baaedb6",
+    "total_tris": 3500,
+    "total_verts": 7022,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 1.79e-08,
+    "max_tangent_len_err": 3.09e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 22,
+    "buffer_views_used": 22,
+    "mean_winding_dot": 1.0,
+    "bin_bloat_bytes": 3,
+    "orm_roughness_mean": 0.64,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.8301,
+    "max_axis_extent_m": 7.815
+  },
+  "texture_metrics": {
+    "albedo": {
+      "orig_bytes": 101927,
+      "new_bytes": 101927,
+      "delta_bytes": 0,
+      "orig_uniq": 240,
+      "new_uniq": 240,
+      "mode": "P",
+      "psnr_db": "inf (bit-exact)"
+    },
+    "normal": {
+      "orig_bytes": 74235,
+      "new_bytes": 65473,
+      "delta_bytes": -8762,
+      "orig_uniq": 220,
+      "new_uniq": 120,
+      "mode": "P",
+      "psnr_db": 50.46,
+      "lattice_tol": 1.6e-05
+    },
+    "orm": {
+      "orig_bytes": 105445,
+      "new_bytes": 105445,
+      "delta_bytes": 0,
+      "orig_uniq": 251,
+      "new_uniq": 251,
+      "mode": "P",
+      "psnr_db": "inf (bit-exact)"
+    },
+    "emissive": {
+      "orig_bytes": 24521,
+      "new_bytes": 24521,
+      "delta_bytes": 0,
+      "orig_uniq": 256,
+      "new_uniq": 256,
+      "mode": "P",
+      "psnr_db": "inf (bit-exact)"
+    }
+  },
+  "contact_sheet_metrics": {
+    "filename": "PG20_armory_v26_qa.jpg",
+    "size_bytes": 512175,
+    "size_kb": 500.17,
+    "sha256": "7e2234a46a98a3f8b97ee6b285cd2b5e1cd49ae9b425fde812e3eba261b0ba6d",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.783,
+    "rgb_std": 0.1968,
+    "laplacian_sharpness": 1974.04,
+    "chroma_spread": 0.0874,
+    "luma_entropy_bits": 6.551,
+    "midtone_spread": 0.48,
+    "rgb_channel_ratio": 1.039,
+    "edge_density": 0.1222,
+    "bytes_per_pixel": 2.1341,
+    "min_quadrant_std": 0.1636,
+    "contrast_span_90": 0.6505,
+    "mean_rgb_val": 0.2444,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0092,
+    "saturation_mean": 0.3013,
+    "color_cast_ratio": 1.0391,
+    "top_border_luma": 0.1012,
+    "bot_border_luma": 0.0946,
+    "center_std": 0.1906,
+    "center_edge_density": 0.0651,
+    "neon_clip_pct": 0.0028,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  },
+  "ubo_v26_sync": {
+    "ubo_name": "AuLacLightingV26UBO",
+    "layout": "std140",
+    "ubo_bytes": 1504,
+    "vec4_slots": 94,
+    "total_uniforms": 96,
+    "new_v26_slots": [
+      "Slot 90 (1440 B): uCoLoaLimTimberOilSheen",
+      "Slot 91 (1456 B): uDongSonKilnHearthRadiance",
+      "Slot 92 (1472 B): uHoangGiangSluiceFoamCaustics",
+      "Slot 93 (1488 B): uAuLacCitadelSilhouetteRim"
+    ]
+  },
+  "hierarchy": {
+    "levels": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "meshes": [
+      {
+        "level": "Level_1",
+        "tris": 774,
+        "verts": 1551
+      },
+      {
+        "level": "Level_2",
+        "tris": 1148,
+        "verts": 2303
+      },
+      {
+        "level": "Level_3",
+        "tris": 1578,
+        "verts": 3168
+      }
+    ],
+    "total_tris": 3500,
+    "poly_budget_tris": 3500,
+    "draw_calls": 1,
+    "material": "mat_aulac_armory_pbr_v26",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m"
+  },
+  "qa_audit_summary": {
+    "audit_pack_version": "26.0.0",
+    "glb_gates_passed": 46,
+    "glb_gates_total": 46,
+    "jpg_gates_passed": 19,
+    "jpg_gates_total": 19,
+    "json_gates_passed": 19,
+    "json_gates_total": 19,
+    "triad_gates_passed": 84,
+    "triad_gates_total": 84,
+    "overall_score": 100.0,
+    "verdict": "PASS"
+  }
+}

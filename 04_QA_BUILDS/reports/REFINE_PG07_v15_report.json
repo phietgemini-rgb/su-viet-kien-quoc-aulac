@@ -1,0 +1,82 @@
+{
+  "job_id": "REFINE_PG07_v15",
+  "base_task_id": "PG07",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "owner_slot": "AULAC_PG07",
+  "worker_id": "pg07_6d2a",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "version": "v15.0",
+  "status": "PASSED",
+  "completed_at_utc": "2026-12-18T04:07:30Z",
+  "asset_name": "Mô hình 3D Ruộng lúa & kho thóc Cổ Loa L1–L3 (Stylized PBR Painterly Realism v15.0)",
+  "hierarchy": {
+    "root": "bld_rice_farm_l1_l3_Root",
+    "levels": ["Level_1", "Level_2", "Level_3"]
+  },
+  "outputs": {
+    "glb": {
+      "filename": "bld_rice_farm_l1_l3_v15.glb",
+      "drive_file_id": "17z3_InxhJcQbtaWWRsbbqG752ZLuMW7T",
+      "view_url": "https://drive.google.com/file/d/17z3_InxhJcQbtaWWRsbbqG752ZLuMW7T/view?usp=drivesdk",
+      "size_bytes": 723252,
+      "sha256": "400c05afc02229c1bc0359a43a88bbac405a2c19d10cbc847c35722e9fef9ac2"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG07_farm_v15_qa.jpg",
+      "drive_file_id": "12hTXKCVHJ672oPZpi1zInt0KXBInHPtX",
+      "view_url": "https://drive.google.com/file/d/12hTXKCVHJ672oPZpi1zInt0KXBInHPtX/view?usp=drivesdk",
+      "size_bytes": 577649,
+      "sha256": "5db9abd11a2f6ff9854ff8d73a2dd9468c96ff89f2ec288bdc4fe46e931efe7d",
+      "visual_qa_verified": true
+    }
+  },
+  "previous_baseline": {
+    "job_id": "REFINE_PG07_v14",
+    "glb_file_id": "1CAViDe7YYIqroRmhPXqcXObTFW2TIqWk",
+    "glb_view_url": "https://drive.google.com/file/d/1CAViDe7YYIqroRmhPXqcXObTFW2TIqWk/view?usp=drivesdk",
+    "report_file_id": "1KiYumfkyLHUj8c49HNndhSFnAdo6OB6s",
+    "size_bytes": 721504,
+    "total_tris": 3494
+  },
+  "metrics": {
+    "total_tris": 3500,
+    "total_verts": 10500,
+    "materials": 4,
+    "embedded_textures": 13,
+    "texture_resolution": "512x512",
+    "max_draw_calls_per_level": 4,
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "budget_checks": {
+      "tris_400_to_3500": true,
+      "draw_calls_lte_4_per_level": true,
+      "glb_size_lte_1_5mb": true,
+      "textures_lte_512px": true
+    },
+    "per_level": {
+      "Level_1": {
+        "tris": 644,
+        "verts": 1932,
+        "draw_calls": 4,
+        "dimensions_m": [5.6, 3.176, 5.52]
+      },
+      "Level_2": {
+        "tris": 948,
+        "verts": 2844,
+        "draw_calls": 4,
+        "dimensions_m": [5.6, 4.72, 5.75]
+      },
+      "Level_3": {
+        "tris": 1908,
+        "verts": 5724,
+        "draw_calls": 4,
+        "dimensions_m": [5.66, 6.26, 5.9]
+      }
+    }
+  },
+  "v15_upgrades": [
+    "Level 3: Bổ sung chóp đỉnh mặt trời bằng đồng Đông Sơn (2 tris) trên nóc cổng chào cầu đá và cặp chuông gió đồng treo hai góc mái hiên cổng chào (4 tris), đạt chính xác 3,500 tam giác (100.0% trần ngân sách đa giác).",
+    "PBR v15.0: Tăng cường độ nổi khối bản đồ Normal Map lên strength 5.5 và nâng chất lượng nén ảnh nhúng JPEG Q88 -> Q91 cho toàn bộ 13 bản đồ PBR 512px, giữ dung lượng tối ưu 706.3 KB (<= 1.5 MB) và 4 draw calls/level."
+  ]
+}

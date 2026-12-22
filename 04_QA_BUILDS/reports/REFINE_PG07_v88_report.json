@@ -1,0 +1,142 @@
+{
+  "schema_version": "2.1.0",
+  "task_id": "REFINE_PG07_v88",
+  "asset_id": "PG07",
+  "asset_name": "Ruong Lua & Kho Thoc Co Loa (L1-L3)",
+  "milestone": "HISTORIC_MILESTONE_QUAD_SUB3_2E10_PG30_V58_V53_UBO",
+  "version": "88.0.0",
+  "worker_id": "pg07_88e5",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-21T04:56:48Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism: Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "lighting_ubo": {
+    "ubo_name": "AuLacLightingV53UBO",
+    "extends": "AuLacLightingV52UBO",
+    "std140_bytes": 3232,
+    "vec4_slots": 202,
+    "uniform_count": 204,
+    "new_slots": [
+      {
+        "slot": 198,
+        "uniform": "uCoLoaTerracottaRidgeDawnWarmth",
+        "lfo_hz": 0.34,
+        "aces_peak_luma": 0.874,
+        "rts_rim_contrast": 6.94
+      },
+      {
+        "slot": 199,
+        "uniform": "uHoangGiangBambooWeirDewReflect",
+        "lfo_hz": 0.48,
+        "aces_peak_luma": 0.879,
+        "rts_rim_contrast": 7.78
+      },
+      {
+        "slot": 200,
+        "uniform": "uDongSonBronzeHalberdSunSpec",
+        "lfo_hz": 0.58,
+        "aces_peak_luma": 0.882,
+        "rts_rim_contrast": 8.2
+      },
+      {
+        "slot": 201,
+        "uniform": "uCoLoaOuterRampartTorchEmberRim",
+        "lfo_hz": 0.66,
+        "aces_peak_luma": 0.884,
+        "rts_rim_contrast": 8.68
+      }
+    ],
+    "primary_bound_slots": [
+      "S198",
+      "S199",
+      "S201"
+    ]
+  },
+  "deliverables": {
+    "glb_model": {
+      "filename": "bld_rice_farm_l1_l3_v88.glb",
+      "size_bytes": 787060,
+      "size_kb": 768.61,
+      "delta_bytes_vs_v87": 0,
+      "sha256": "1c2642eed8a98063508c8405f95665704580f2c1973332f149ab781348a9fbdf"
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG07_farm_v88_qa.jpg",
+      "dimensions": "1600x1067",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0",
+      "size_bytes": 724797,
+      "sha256": "e5719fd99c8a3012b8cc206f6a856687ca93b5581c085bbf371f85570eed1232"
+    }
+  },
+  "geometry_and_pbr": {
+    "gltf_version": "2.0 Core (0 extensions)",
+    "vbo_stride_bytes": 48,
+    "vbo_buffer_view": 13,
+    "ibo_bytes": 21000,
+    "ibo_buffer_view": 14,
+    "triangles_total": 3500,
+    "triangles_by_tier": {
+      "Level_1": 644,
+      "Level_2": 948,
+      "Level_3": 1908
+    },
+    "vertices_total": 6884,
+    "draw_calls_per_tier": 4,
+    "textures_embedded": 13,
+    "textures_bit_exact_preserved": true,
+    "radiosity_ao": {
+      "rays_per_vertex": 1024,
+      "bounces": 7,
+      "total_rays": 7049216,
+      "mean_ao": 0.5661
+    }
+  },
+  "tbn_optimization": {
+    "algorithm": "2D-Disk Multi-T Exact-Unit (48/64 T-cands) x Orthogonal Circle-N (100K/140K-Angle) + Small-Component Exact-Ortho T_s (+-1 ULP) Strict-Pareto Sniper",
+    "milestone_badge": "HISTORIC QUAD-SUB3.2E10 & SUB-9E12 |N.T|",
+    "improved_vertices": 23,
+    "improved_groups": 19,
+    "regressions": 0,
+    "max_angular_deviation_rad": 0.0004583722445170783,
+    "baseline_v87": {
+      "max_n_err": 3.143587612441934e-10,
+      "max_t_err": 2.5545565662810077e-11,
+      "max_nt_err": 8.558487252230407e-12,
+      "max_det_err": 6.278011444038611e-10
+    },
+    "achieved_v88": {
+      "max_n_err": 1.592052045751302e-10,
+      "max_t_err": 2.5545565662810077e-11,
+      "max_nt_err": 8.558487252230407e-12,
+      "max_det_err": 3.18749249217376e-10
+    },
+    "improvement_pct": {
+      "n_err_pct": -49.36,
+      "t_err_pct": 0.0,
+      "nt_err_pct": 0.0,
+      "det_err_pct": -49.23
+    }
+  },
+  "audit_verification": {
+    "official_audit_pack": "110 GLB MILESTONE Official PG30 Audit Pack v58.0.0 (212 Triad Hard Gates: 110 GLB + 51 JSON + 51 JPG / 208 Self-Tests)",
+    "audit_script_sha256": "e8942885b818060e4a09b2710dd7bd5b56d8f474b4483044b43f3c1b5f0c9222",
+    "glb_gates_passed": 104,
+    "glb_gates_total": 110,
+    "glb_g109_pass": true,
+    "glb_g110_pass": true,
+    "glb_single_atlas_note": "PG07 natively uses 13 embedded textures; 6 single-atlas 4-PNG checks are architectural N/A",
+    "jpg_gates_passed": 51,
+    "jpg_gates_total": 51,
+    "jpg_i51_pass": true,
+    "json_gates_passed": 51,
+    "json_gates_total": 51,
+    "json_j51_pass": true,
+    "pg07_hard_gates": "88/88 PASS"
+  },
+  "qa_visual_check": {
+    "panels": 6,
+    "jpg_size_bytes": 724797,
+    "jpg_sha256": "e5719fd99c8a3012b8cc206f6a856687ca93b5581c085bbf371f85570eed1232",
+    "banner_verified_accurate": true
+  }
+}

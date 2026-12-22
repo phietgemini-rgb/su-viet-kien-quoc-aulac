@@ -1,0 +1,143 @@
+{
+  "job_id": "REFINE_PG08_v54",
+  "task_code": "PG08",
+  "asset_name": "Lò Đúc Đồng Đông Sơn Cổ Loa L1-L3",
+  "target_version": "v54",
+  "baseline_version": "v53",
+  "wave": "Wave v54 Mainline Buildings",
+  "schedule_slot": "AULAC_PG11",
+  "worker_id": "pg11_5908",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-21T07:20:10Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_bronze_foundry_l1_l3_v54.glb",
+      "drive_file_id": "1v6BCDNAihcD8E7OFDb-y1A9lDV1cHmeX",
+      "drive_url": "https://drive.google.com/file/d/1v6BCDNAihcD8E7OFDb-y1A9lDV1cHmeX/view?usp=drivesdk",
+      "bytes": 418780,
+      "delta_bytes_vs_v53": 0,
+      "bin_delta_bytes": 0,
+      "sha256": "cc6b19681af5c3dcf5f453bda8266e41ea7d87a982fdf9b4e73783920420ba01"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG08_bronze_foundry_l1_l3_v54_qa.jpg",
+      "drive_file_id": "1ltTqRXyd_MmdiPvYii0B9kmHt5K9fGS-",
+      "drive_url": "https://drive.google.com/file/d/1ltTqRXyd_MmdiPvYii0B9kmHt5K9fGS-/view?usp=drivesdk",
+      "bytes": 624781,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "laplacian_sharpness": 2969.6,
+      "color_cast_ratio": 1.1504,
+      "sha256": "73864766fc6193fa0dba4ab6c31cdae8d6108c66953c146eedbefdaa0dfbcc3a"
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV54UBO",
+    "layout": "std140",
+    "ubo_bytes": 3296,
+    "vec4_slots": 206,
+    "total_uniforms": 208,
+    "new_v54_slots": "S202-S205",
+    "primary_slots": [
+      "S204 uDongSonBronzeDrumNoonPatinaGleam (0.56 Hz, ACES 0.883, RTS Rim 8.26x)",
+      "S205 uCoLoaSpiralWatchtowerBeaconEmber (0.64 Hz, ACES 0.885, RTS Rim 8.74x)",
+      "S202 uCoLoaInnerCitadelTileMorningHaze (0.32 Hz, ACES 0.875, RTS Rim 7.00x)"
+    ],
+    "source_preset_file_id": "1CFxtz_MoR_9tEKcrzO65OnzN4jWXJ_eb"
+  },
+  "geometry_and_pbr": {
+    "core_layout": "Unified Single 52-Byte Interleaved VBO + UINT16 IBO (6 bufferViews, 0 extensions)",
+    "total_tris": 3413,
+    "total_verts": 6172,
+    "tiers": 3,
+    "draw_calls": 1,
+    "forsyth_atvr": 1.0,
+    "radiosity_ao": "Per-Tier 2,048-Ray 20-Bounce Sky-Horizon COLOR_0 AO (12,640,256 rays, B20=0, mean=0.5448)",
+    "textures_plte8_png_lossless_bytes": 73486,
+    "texture_breakdown_bytes": {
+      "albedo_512": 40273,
+      "normal_512": 12221,
+      "orm_512": 17272,
+      "emissive_512": 3720
+    },
+    "per_tier": [
+      {
+        "name": "Mesh_Level_1",
+        "tris": 584,
+        "verts": 1014,
+        "ao_mean": 0.5597,
+        "ao_min": 0.3529,
+        "tbn": {
+          "max_eN": 1.0397590566313397e-09,
+          "max_eT": 9.809758449996764e-09,
+          "max_eNT": 4.412434861933434e-10,
+          "max_eDet": 1.8700761605927596e-08
+        }
+      },
+      {
+        "name": "Mesh_Level_2",
+        "tris": 842,
+        "verts": 1520,
+        "ao_mean": 0.5383,
+        "ao_min": 0.3373,
+        "tbn": {
+          "max_eN": 9.031565495476457e-10,
+          "max_eT": 1.2474817845387065e-08,
+          "max_eNT": 3.857087427228123e-10,
+          "max_eDet": 2.368008555908574e-08
+        }
+      },
+      {
+        "name": "Mesh_Level_3",
+        "tris": 1987,
+        "verts": 3638,
+        "ao_mean": 0.5363,
+        "ao_min": 0.3373,
+        "tbn": {
+          "max_eN": 1.1225496088229647e-09,
+          "max_eT": 1.272381711103776e-08,
+          "max_eNT": 4.358615135480193e-10,
+          "max_eDet": 2.513177865814953e-08
+        }
+      }
+    ]
+  },
+  "tbn_pareto_optimization": {
+    "method": "Symmetric 3-Pass Analytical Spherical-Shell + Exact Orthogonal Closure + +/-1 ULP Det-Cancellation Strict Pareto Float32",
+    "bottlenecks_checked": 1057,
+    "vertices_improved": 1838,
+    "max_angular_dev_rad": 7.495542404102034e-05,
+    "regression_count": 0,
+    "before": {
+      "eN": 1.1247685005599806e-09,
+      "eT": 1.3035378998438318e-08,
+      "eNT": 4.5120956970734483e-10,
+      "eDet": 2.518317154809324e-08
+    },
+    "after": {
+      "eN": 1.1225496088229647e-09,
+      "eT": 1.272381711103776e-08,
+      "eNT": 4.412434861933434e-10,
+      "eDet": 2.513177865814953e-08
+    },
+    "delta_pct": {
+      "eN": -0.2,
+      "eT": -2.39,
+      "eNT": -2.21,
+      "eDet": -0.2
+    }
+  },
+  "audit_certification": {
+    "audit_pack": "DIAMOND MILESTONE Official PG30 Audit Pack v60.0.0",
+    "audit_pack_file_id": "1hKE4Z9YeeJrZwz4l8qj0ai55E4T0w82R",
+    "triad_total_gates": 220,
+    "glb_gates": "114/114 PASS",
+    "jpg_gates": "53/53 PASS",
+    "json_gates": "53/53 PASS",
+    "verdict": "220/220 PASS"
+  },
+  "schema_version": "54.0.0"
+}

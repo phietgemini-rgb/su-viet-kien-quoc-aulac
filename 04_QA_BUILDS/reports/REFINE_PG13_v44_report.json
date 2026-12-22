@@ -1,0 +1,258 @@
+{
+  "schema_version": "2.1.0",
+  "version": "44.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "task_id": "REFINE_PG13_v44",
+  "asset_code": "PG13",
+  "asset_title": "Cổng Thành & Cầu Rút Cổ Loa L1–L3 (Co Loa Gatehouse & Drawbridge L1–L3)",
+  "worker_id": "pg20_7d4a",
+  "schedule": "AULAC PG20",
+  "status": "COMPLETED",
+  "completed_at": "2026-12-20T12:25:15Z",
+  "wave": "Wave v44 Mainline Buildings",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v44.0.0",
+    "script": "qa_buildings_env_audit_pack_v44.py",
+    "script_drive_id": "1Kg1-5zWFXNgqdofcGyHpW34eycuQ3Qma",
+    "triad_score": "156/156 PASS",
+    "glb_gates": "82/82",
+    "jpg_gates": "37/37",
+    "json_gates": "37/37",
+    "all_pass": true
+  },
+  "lighting_ubo": {
+    "name": "AuLacLightingV44UBO",
+    "layout": "std140",
+    "byte_size": 2656,
+    "vec4_count": 166,
+    "uniform_count": 168,
+    "presets_sha256": "dcd5f472f7f9841fd3aea844459219a5fbbc9883135c6f10bca48c118d8f8015",
+    "primary_slots": [
+      "Slot 162 (2592 B): uCoLoaRammedEarthDawnWarmth (0.52 Hz, ACES 0.874, Rim 6.40x)",
+      "Slot 163 (2608 B): uHoangGiangBambooDockMistSheen (0.66 Hz, ACES 0.878, Rim 7.24x)",
+      "Slot 165 (2640 B): uCoLoaOuterRampartTorchRim (0.82 Hz, ACES 0.882, Rim 8.12x)"
+    ],
+    "all_v44_slots": [
+      "Slot 162 (2592 B): uCoLoaRammedEarthDawnWarmth (0.52 Hz, ACES 0.874, Rim 6.40x)",
+      "Slot 163 (2608 B): uHoangGiangBambooDockMistSheen (0.66 Hz, ACES 0.878, Rim 7.24x)",
+      "Slot 164 (2624 B): uDongSonCrossbowBronzeGlint (0.76 Hz, ACES 0.880, Rim 7.64x)",
+      "Slot 165 (2640 B): uCoLoaOuterRampartTorchRim (0.82 Hz, ACES 0.882, Rim 8.12x)"
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.82,
+      "limit_lfo_hz": 1.28,
+      "aces_peak_luma": 0.882,
+      "limit_aces_peak_luma": 0.93,
+      "rts_rim_contrast_range": "6.40x-8.12x",
+      "min_rts_rim_contrast": 5.1
+    }
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "bld_gatehouse_l1_l3_v44.glb",
+      "drive_id": "1bYTQJKA1Auv1bK6I1PiTZQSlNTk4baFt",
+      "view_url": "https://drive.google.com/file/d/1bYTQJKA1Auv1bK6I1PiTZQSlNTk4baFt/view?usp=drivesdk",
+      "size_bytes": 476192,
+      "size_kb": 465.03,
+      "delta_vs_v43_bytes": -4,
+      "delta_vs_v43_pct": -0.0008,
+      "sha256": "a466c3355f7f3ba1f4bfc1e8eae6eb703c1aad249af7f30f0b67dcde03ca96c5",
+      "baseline_glb": "bld_gatehouse_l1_l3_v43.glb",
+      "baseline_sha256": "3ba8be8bb9432f892a3690e4fa4aabb8ae4e31f55e6272eb3032657c7f6c163e"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG13_gatehouse_l1_l3_v44_qa.jpg",
+      "drive_id": "1XsivqWfR1V58lSBM-UeclhuxqpbpQtUm",
+      "view_url": "https://drive.google.com/file/d/1XsivqWfR1V58lSBM-UeclhuxqpbpQtUm/view?usp=drivesdk",
+      "size_bytes": 428230,
+      "size_kb": 418.19,
+      "sha256": "c47772a8c668378131bd2a7bbbb3d72aee812a554a243a8785b4600813c5d2d8",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG13_v44.lock.json",
+      "drive_id": "1wDP56hFGuz0cGXQL3sqNiECV4n09TPed",
+      "view_url": "https://drive.google.com/file/d/1wDP56hFGuz0cGXQL3sqNiECV4n09TPed/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "total_tris": 3500,
+    "total_verts": 6381,
+    "tiers_count": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_layout": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO (0 B BIN bloat)",
+    "textures": {
+      "count": 4,
+      "format": "Bit-Exact PLTE8 PNG Lossless",
+      "individual_bytes": [
+        37407,
+        65530,
+        11469,
+        4890
+      ],
+      "total_bytes": 119296,
+      "normal_map_max_dev": 1.5e-05,
+      "orm_roughness_mean": 0.6155
+    },
+    "radiosity_ao": {
+      "method": "Per-Tier 2,048-Ray 20-Bounce Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+      "total_rays": 13068288,
+      "overall_mean": 0.6001,
+      "overall_min": 0.3569,
+      "max_b20_delta": 1.11e-16
+    },
+    "tbn_optimization": {
+      "method": "Strict Component-Wise Pareto-Monotonic 90,000-Pair (300x300) (±20 ULP)^3 Float32 TBN",
+      "vertices_improved": 2344,
+      "max_n_err": 2.7863e-08,
+      "max_t_err": 2.8965e-08,
+      "max_ortho_err": 1.7467e-08,
+      "max_det_err": 6.8329e-08,
+      "baseline_v43": {
+        "max_n_err": 2.7876e-08,
+        "max_t_err": 2.8965e-08,
+        "max_o_err": 1.7467e-08,
+        "max_det_err": 6.8377e-08
+      }
+    },
+    "forsyth_lru32": {
+      "cache_size": 32,
+      "atvr_all_tiers": 1.0,
+      "tiers": {
+        "Level_1": {
+          "tris": 738,
+          "verts": 1346,
+          "bbox_min": [
+            -11.6314,
+            0.0,
+            -2.643
+          ],
+          "bbox_max": [
+            -5.9258,
+            5.8076,
+            2.021
+          ],
+          "ao_mean": 0.5908,
+          "ao_min": 0.3569,
+          "b20_delta": 1.11e-16,
+          "tbn_n_err": 1.8646e-08,
+          "tbn_t_err": 2.5038e-08,
+          "tbn_ortho_err": 1.4517e-08,
+          "tbn_det_err": 6.8329e-08,
+          "tbn_improved_verts": 526,
+          "acmr": 1.8238,
+          "atvr": 1.0
+        },
+        "Level_2": {
+          "tris": 1120,
+          "verts": 2031,
+          "bbox_min": [
+            -3.8564,
+            0.0,
+            -2.805
+          ],
+          "bbox_max": [
+            2.6992,
+            7.6996,
+            2.521
+          ],
+          "ao_mean": 0.6047,
+          "ao_min": 0.3647,
+          "b20_delta": 1.11e-16,
+          "tbn_n_err": 2.7863e-08,
+          "tbn_t_err": 2.8965e-08,
+          "tbn_ortho_err": 1.19e-08,
+          "tbn_det_err": 5.8216e-08,
+          "tbn_improved_verts": 711,
+          "acmr": 1.8134,
+          "atvr": 1.0
+        },
+        "Level_3": {
+          "tris": 1642,
+          "verts": 3004,
+          "bbox_min": [
+            3.6114,
+            0.0,
+            -3.021
+          ],
+          "bbox_max": [
+            11.6314,
+            8.98,
+            3.021
+          ],
+          "ao_mean": 0.6011,
+          "ao_min": 0.3647,
+          "b20_delta": 1.11e-16,
+          "tbn_n_err": 2.7626e-08,
+          "tbn_t_err": 2.811e-08,
+          "tbn_ortho_err": 1.7467e-08,
+          "tbn_det_err": 5.5426e-08,
+          "tbn_improved_verts": 1107,
+          "acmr": 1.8295,
+          "atvr": 1.0
+        }
+      }
+    }
+  },
+  "glb_audit_metrics": {
+    "filename": "bld_gatehouse_l1_l3_v44.glb",
+    "size_bytes": 476192,
+    "size_kb": 465.03,
+    "sha256": "a466c3355f7f3ba1f4bfc1e8eae6eb703c1aad249af7f30f0b67dcde03ca96c5",
+    "total_tris": 3500,
+    "total_verts": 6381,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 1.75e-08,
+    "max_tangent_len_err": 2.9e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 6,
+    "buffer_views_used": 6,
+    "mean_winding_dot": 0.9999,
+    "bin_bloat_bytes": 0,
+    "orm_roughness_mean": 0.6155,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.5989,
+    "max_axis_extent_m": 8.98
+  },
+  "jpg_audit_metrics": {
+    "filename": "PG13_gatehouse_l1_l3_v44_qa.jpg",
+    "size_bytes": 428230,
+    "size_kb": 418.19,
+    "sha256": "c47772a8c668378131bd2a7bbbb3d72aee812a554a243a8785b4600813c5d2d8",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.6787,
+    "rgb_std": 0.1286,
+    "laplacian_sharpness": 1470.34,
+    "chroma_spread": 0.083,
+    "luma_entropy_bits": 6.215,
+    "midtone_spread": 0.2583,
+    "rgb_channel_ratio": 1.079,
+    "edge_density": 0.0878,
+    "bytes_per_pixel": 1.7843,
+    "min_quadrant_std": 0.0932,
+    "contrast_span_90": 0.2772,
+    "mean_rgb_val": 0.2075,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0,
+    "saturation_mean": 0.3256,
+    "color_cast_ratio": 1.0792,
+    "top_border_luma": 0.1017,
+    "bot_border_luma": 0.1017,
+    "center_std": 0.1195,
+    "center_edge_density": 0.0384,
+    "neon_clip_pct": 0.0,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  }
+}

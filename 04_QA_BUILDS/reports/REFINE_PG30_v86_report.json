@@ -1,0 +1,156 @@
+{
+  "version": "86.0.0",
+  "task_id": "REFINE_PG30_v86",
+  "milestone": "320 SELF-TESTS MILESTONE",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "lighting_ubo_contract": {
+    "ubo_name": "AuLacLightingV68UBO",
+    "size_bytes": 4192,
+    "layout": "std140",
+    "vec4_slots": 262,
+    "uniform_count": 264,
+    "new_slots": "S258-S261",
+    "rts_rim_range": "8.10x-9.58x",
+    "lfo_max_hz": 0.41,
+    "aces_exposure": 0.902
+  },
+  "worker_id": "pg30_025f",
+  "started_at_utc": "2026-12-22T14:26:43Z",
+  "completed_at_utc": "2026-12-22T14:28:45Z",
+  "status": "PASS",
+  "resolver_range": "v430 -> v1",
+  "triad_summary": {
+    "triad_gates_passed": 324,
+    "triad_gates_total": 324,
+    "glb_gates_passed": 166,
+    "glb_gates_total": 166,
+    "json_gates_passed": 79,
+    "json_gates_total": 79,
+    "jpg_gates_passed": 79,
+    "jpg_gates_total": 79,
+    "self_tests_passed": 320,
+    "self_tests_total": 320,
+    "all_pass": true
+  },
+  "new_gates_v86": [
+    "G165_GLB_TEXTURE_SOURCE_AND_SAMPLER_INDICES_IN_BOUNDS_GUARD",
+    "G166_GLB_NODE_ROTATION_UNIT_QUATERNION_AND_FINITE_TRS_GUARD",
+    "J79_JSON_STRICT_RFC8259_NO_NAN_OR_INFINITY_CONSTANTS_GUARD",
+    "I79_JPEG_VALID_8BIT_DQT_TABLES_AND_NONZERO_QUANT_VALUES_GUARD"
+  ],
+  "new_self_tests_v86": [
+    "T317_GLB_G165_OOB_TEXTURE_SOURCE_INDEX_REJECTED",
+    "T318_GLB_G166_NON_UNIT_NODE_ROTATION_QUAT_REJECTED",
+    "T319_JSON_J79_NONSTANDARD_NAN_CONSTANT_REJECTED",
+    "T320_JPG_I79_ZERO_DQT_QUANT_ENTRY_REJECTED"
+  ],
+  "live_benchmarks": {
+    "glb": {
+      "filename": "bld_bridge_wooden_stone_v68.glb",
+      "drive_file_id": "1W-qS31dTsCvAjFj-yGQtQRA-woEy0tWp",
+      "gates_passed": 166,
+      "gates_total": 166,
+      "all_pass": true,
+      "metrics": {
+        "filename": "bld_bridge_wooden_stone_v68.glb",
+        "size_bytes": 440452,
+        "size_kb": 430.13,
+        "sha256": "ba121d445eb12d690634425aacdcec99bbffc74f786db808d4d2c27f9994dee5",
+        "total_tris": 3372,
+        "total_verts": 6714,
+        "draw_calls": 1,
+        "total_primitives": 3,
+        "min_y": 0.0,
+        "pivot_xz_offset_m": 0.0,
+        "max_ortho_err": 3.62e-11,
+        "max_tangent_len_err": 2.71e-11,
+        "bbox_meta_max_drift_m": 0.0,
+        "normal_map_max_dev": 1.5e-05,
+        "normal_neg_z_pct": 0.0,
+        "degen_3d_tris": 0,
+        "degen_uv_tris": 0,
+        "buffer_views_total": 6,
+        "buffer_views_used": 6,
+        "mean_winding_dot": 1.0,
+        "bin_bloat_bytes": 0,
+        "orm_roughness_mean": 0.6075,
+        "vertex_ao_meshes": 3,
+        "vertex_ao_mean": 0.5373,
+        "max_axis_extent_m": 14.0
+      }
+    },
+    "json": {
+      "filename": "buildings_catalog_v67.json",
+      "drive_file_id": "1YVjo_yVqiwaP45VqTZiWiOeium74HT_p",
+      "gates_passed": 79,
+      "gates_total": 79,
+      "all_pass": true,
+      "metrics": {
+        "filename": "buildings_catalog_v67.json",
+        "size_bytes": 978314,
+        "sha256": "247774f161e25f439e892fd156329c2f2f107124eb4c103dc17750eb91cca1d7",
+        "depth": 7,
+        "top_level_keys": 447
+      }
+    },
+    "self_jpg": {
+      "filename": "PG30_audit_v86_qa.jpg",
+      "gates_passed": 79,
+      "gates_total": 79,
+      "all_pass": true,
+      "metrics": {
+        "filename": "PG30_audit_v86_qa.jpg",
+        "size_bytes": 1085901,
+        "size_kb": 1060.45,
+        "sha256": "dac1162a0fd379d80c014d5e240c5ad3c9a6ae3c0cac4b5174198d58d06e5336",
+        "dimensions": "1600x1200",
+        "aspect_ratio": 1.333,
+        "mode": "RGB",
+        "luma_dynamic_range": 0.8507,
+        "rgb_std": 0.1949,
+        "laplacian_sharpness": 11724.36,
+        "chroma_spread": 0.1108,
+        "luma_entropy_bits": 4.678,
+        "midtone_spread": 0.5403,
+        "rgb_channel_ratio": 1.527,
+        "edge_density": 0.3105,
+        "bytes_per_pixel": 4.5246,
+        "min_quadrant_std": 0.186,
+        "contrast_span_90": 0.6357,
+        "mean_rgb_val": 0.1887,
+        "white_clip_pct": 0.0,
+        "black_clip_pct": 0.0,
+        "saturation_mean": 0.4653,
+        "color_cast_ratio": 1.5268,
+        "top_border_luma": 0.1004,
+        "bot_border_luma": 0.0584,
+        "center_std": 0.2306,
+        "center_edge_density": 0.2367,
+        "neon_clip_pct": 0.0,
+        "border_white_pct": 0.0,
+        "chroma_444": true
+      }
+    }
+  },
+  "deliverables": {
+    "audit_pack_script": {
+      "filename": "qa_buildings_env_audit_pack_v86.py",
+      "size_bytes": 643427,
+      "lines": 13344,
+      "sha256": "b0274e818388a6477992f81af51c5e9f457297f7e5b9ca67b062cbdeca2e9d96"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v86_qa.jpg",
+      "size_bytes": 1085901,
+      "sha256": "dac1162a0fd379d80c014d5e240c5ad3c9a6ae3c0cac4b5174198d58d06e5336"
+    }
+  },
+  "next_milestone_ready": {
+    "task_id": "REFINE_PG30_v87",
+    "version": "87.0.0",
+    "target_triad": "328/328 (168 GLB + 80 JSON + 80 JPG — 80 JSON & 80 JPG MILESTONE)",
+    "target_self_tests": "324/324 (T01..T324)",
+    "target_resolver": "v435 -> v1"
+  }
+}

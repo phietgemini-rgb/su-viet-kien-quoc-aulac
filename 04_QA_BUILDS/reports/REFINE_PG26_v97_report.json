@@ -1,0 +1,103 @@
+{
+  "task_id": "REFINE_PG26_v97",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC PG16",
+  "worker_id": "pg16_4c9e",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at": "2026-12-21T15:49:53Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "milestone": "TRIPLE-SUB-1.0e-11 + QUAD-SUB-1.001e-11",
+  "method": "Fast 2-Stage ±7/±9ULP Sub-1e-11 Sniper (w_det=1.0, vmm >= 9.95e-12, Stage 1 radius=4800/half_k=360/max_angle=1.35e-3/n_angles=2401/stride=16/pm_k=7/cycles=2, Stage 2 radius=6400/half_k=420/max_angle=1.85e-3/n_angles=2801/stride=20/pm_k=9/cycles=2)",
+  "optimization_stats": {
+    "s1_targeted": 3,
+    "s1_improved": 0,
+    "s2_targeted": 3,
+    "s2_improved": 3,
+    "regressions": 0
+  },
+  "lock": {
+    "file_name": "REFINE_PG26_v97.lock.json",
+    "file_id": "1KbtaaSPPt0-DihGNEa36kpV-DMaNT1nL",
+    "created_at": "2026-12-21T15:48:55Z",
+    "expires_at": "2026-12-21T16:33:55Z"
+  },
+  "source_baseline": {
+    "task_id": "REFINE_PG26_v96",
+    "file_name": "env_banner_flags_aulac_v96.glb",
+    "file_id": "1-CGxCpPClz2DbqlGzASXFIC6A4YOcpIw",
+    "view_url": "https://drive.google.com/file/d/1-CGxCpPClz2DbqlGzASXFIC6A4YOcpIw/view?usp=drivesdk",
+    "size_bytes": 176052,
+    "sha256": "eb448ac1cd8826520823fe188c3f1d872f2a506f6d0ca38d6181f87efa84ffed"
+  },
+  "output_asset": {
+    "file_name": "env_banner_flags_aulac_v97.glb",
+    "file_id": "1KCFwfif5eJWlUf4Q3aZDbKmEVX0wl3fT",
+    "view_url": "https://drive.google.com/file/d/1KCFwfif5eJWlUf4Q3aZDbKmEVX0wl3fT/view?usp=drivesdk",
+    "size_bytes": 176052,
+    "delta_bytes": 0,
+    "delta_pct": 0.0,
+    "sha256": "12ca3ef609f2ce76933d47227ddbae5f72b6c3d50c52b4b563cd3c7c3e38f68f",
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 48
+  },
+  "qa_contact_sheet": {
+    "file_name": "PG26_flags_v97_qa.jpg",
+    "file_id": "1WWdSBbDQINPnhAs0gTnwa7ibobmMaCfJ",
+    "view_url": "https://drive.google.com/file/d/1WWdSBbDQINPnhAs0gTnwa7ibobmMaCfJ/view?usp=drivesdk",
+    "size_bytes": 442140,
+    "resolution": "1600x1040",
+    "jpeg_quality": 95
+  },
+  "geometry_checks": {
+    "nodes": 4,
+    "node_names": [
+      "Banner_WoodStone_Base",
+      "Banner_DongSon_Bronze",
+      "Banner_Lacquer_Cloth_Emissive",
+      "env_banner_flags_aulac"
+    ],
+    "meshes": 3,
+    "draw_calls": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "vec4_tangent_preserved": true,
+    "nan_inf_count": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44]
+  },
+  "textures_lossless_512px": {
+    "albedo_bytes": 32378,
+    "normal_bytes": 72796,
+    "normal_max_dev": 0.001613,
+    "normal_mean_dev": 0.00011,
+    "normal_scales": [1.55, 1.73, 1.4],
+    "orm_bytes": 24402,
+    "emissive_bytes": 5554,
+    "emissive_factor": [1.0, 0.71, 0.47],
+    "recompressed": false
+  },
+  "tbn_metrics": {
+    "before_v96": {
+      "max_n_err": 1.1786127629420662e-11,
+      "max_t_err": 1.0295320151954002e-11,
+      "max_ortho_err": 1.028066520802895e-11,
+      "max_det_dev": 1.007105510097972e-11
+    },
+    "after_v97": {
+      "max_n_err": 9.958256441677804e-12,
+      "max_t_err": 9.778844400898379e-12,
+      "max_ortho_err": 9.821476965043985e-12,
+      "max_det_dev": 1.0007106254761311e-11
+    },
+    "delta_pct": {
+      "max_n_err": -15.51,
+      "max_t_err": -5.02,
+      "max_ortho_err": -4.47,
+      "max_det_dev": -0.63
+    }
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "task_id": "REFINE_PG05_v16",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG18",
+  "worker_id": "pg18_e7b4",
+  "account": "phiet.gemini@gmail.com",
+  "asset_name": "Đại Điện Cổ Loa L1-L3 (bld_palace_l1_l3_v16.glb)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "PASS",
+  "qa_score": 100,
+  "completed_at_utc": "2026-12-18T09:16:43Z",
+  "baseline_comparison": {
+    "previous_version": "REFINE_PG05_v15",
+    "previous_report_id": "1fFQzOq9aACgvk4ox1eVTpXb-gWydEzrv",
+    "v15_glb_bytes": 330444,
+    "v16_glb_bytes": 360996,
+    "delta_bytes": 30552,
+    "delta_percent": 9.25,
+    "v15_tris": 2380,
+    "v16_tris": 2672,
+    "v15_smooth_ratio": 0.6548,
+    "v16_smooth_ratio": 0.6592
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v16.glb",
+      "drive_file_id": "1d9EpnPPHZRjenXq_y6Tsdx2USGWS77L_",
+      "view_url": "https://drive.google.com/file/d/1d9EpnPPHZRjenXq_y6Tsdx2USGWS77L_/view?usp=drivesdk",
+      "size_bytes": 360996,
+      "size_kb": 352.54,
+      "sha256": "c09d5a31f4d0913c632d4d3e777d6ee75227d18d8e1bbf32998159ecccb1015a"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_qa_v16.jpg",
+      "drive_file_id": "16FqvZjqDF_jEbYZoqM0VAzMSIaQ8owrj",
+      "view_url": "https://drive.google.com/file/d/16FqvZjqDF_jEbYZoqM0VAzMSIaQ8owrj/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "size_bytes": 497384,
+      "size_kb": 485.73,
+      "sha256": "be0a5efc85402bc675d88cfb28ea43646be4836a112dac253f2a4f9066b17126",
+      "luma_std": 0.2752,
+      "luma_dyn": 0.7996
+    },
+    "lock_file_id": "1Z69NyxfwjtDXIy074h6TrnaYH-4266rK"
+  },
+  "geometry_audit": {
+    "root_node": "Palace_L1_L3_Root",
+    "draw_calls": 4,
+    "materials": 1,
+    "material_name": "Mat_PalaceCoLoa_StylizedPBR_v16",
+    "index_type": "UINT16",
+    "extensions_used": [],
+    "total_triangles": 2672,
+    "triangle_budget": "400..3500",
+    "triangles_per_node": {
+      "Level_1": 280,
+      "Level_2": 604,
+      "Level_3": 1428,
+      "Palace_Emissive_FX": 360
+    },
+    "total_vertices": 5281,
+    "smooth_ratio": 0.6592,
+    "crease_angle_deg": 38.0,
+    "tangent_space": "Explicit Orthonormal MikkTSpace VEC4",
+    "max_ortho_error": 2.9802322387695312e-08,
+    "coordinate_system": "+Y Up, +Z Forward, 1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "min_y_m": 0.0,
+    "bounds_l3_m": {
+      "min": [-5.384, 0.0, -3.4],
+      "max": [5.384, 8.24, 4.036]
+    },
+    "nan_inf_oob_count": 0
+  },
+  "pbr_atlas_audit": {
+    "resolution": "512x512",
+    "format": "100% Pure Lossless PNG (0 JPEG)",
+    "tile_layout": "8-tile Stylized PBR Atlas",
+    "textures_bytes": {
+      "base_color": 20206,
+      "normal_24bit": 35064,
+      "orm_ao_rough_metal": 20735,
+      "emissive_2250k": 10415
+    },
+    "normal_max_dev": 0.0048,
+    "normal_mean_z": 0.9977,
+    "orm_ao_mean": 0.9258,
+    "orm_rough_mean": 0.5326,
+    "orm_metal_max": 0.9216
+  },
+  "v16_upgrades": [
+    "Level 1: Added twin carved Lac Viet wooden roof-ridge horn finials (280 tris).",
+    "Level 2: Added gilded bronze imperial lintel plaque above doorway + flanking limestone stair landing finials (604 tris).",
+    "Level 3: Added gilded bronze imperial clerestory plaque ('AU LAC DAI DIEN'), 4 Tier 1 bronze corner eave finials, and 2 bronze-capped royal stair balustrade posts (1,428 tris + 360 Emissive FX tris).",
+    "Smooth ratio improved to 65.92% (<= 38 deg crease), 100% UINT16, 4/4 draw calls, 0 NaN/Inf/OOB, visually inspected via 6-panel QA contact sheet."
+  ]
+}

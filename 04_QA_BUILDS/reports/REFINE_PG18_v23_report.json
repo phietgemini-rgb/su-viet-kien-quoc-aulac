@@ -1,0 +1,154 @@
+{
+  "schema_version": "23.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG12",
+  "task_id": "REFINE_PG18_v23",
+  "asset_code": "PG18",
+  "asset_name": "Cau Go / Cau Da Vom / Thuong Gia Ha Kieu Co Loa L1-L3",
+  "wave": "v23",
+  "worker_id": "pg12_6e2b",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-18T21:17:58Z",
+  "completed_at_utc": "2026-12-18T21:21:12Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE IV / Manor Lords)",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v23.py",
+    "version": "23.0.0",
+    "drive_file_id": "11SpV2TbnwXxrl8Ga5uJzbJMQuvdDqVa8",
+    "drive_url": "https://drive.google.com/file/d/11SpV2TbnwXxrl8Ga5uJzbJMQuvdDqVa8/view?usp=drivesdk",
+    "triad_total_gates": 72,
+    "triad_passed_gates": 72,
+    "triad_all_pass": true
+  },
+  "baseline_reference": {
+    "previous_task_id": "REFINE_PG18_v22",
+    "previous_glb_file": "bld_bridge_wooden_stone_v22.glb",
+    "previous_glb_drive_id": "1LfeXa012ppRNpXJxm3ygs80nbUQvLPoe",
+    "previous_size_bytes": 872840,
+    "previous_normal_map_max_dev": 0.002289
+  },
+  "deliverables": {
+    "lock_file": {
+      "filename": "REFINE_PG18_v23.lock.json",
+      "drive_file_id": "1EzmBR7e0BDxIyClzjQKDphIHNBf9qtjg",
+      "drive_url": "https://drive.google.com/file/d/1EzmBR7e0BDxIyClzjQKDphIHNBf9qtjg/view?usp=drivesdk"
+    },
+    "glb_asset": {
+      "filename": "bld_bridge_wooden_stone_v23.glb",
+      "drive_file_id": "1vMU2st07jpavXxfpHs1Y0NtpB3bufhz1",
+      "drive_url": "https://drive.google.com/file/d/1vMU2st07jpavXxfpHs1Y0NtpB3bufhz1/view?usp=drivesdk",
+      "size_bytes": 863524,
+      "size_delta_vs_v22_bytes": -9316,
+      "sha256": "2e8cb258c5c3535854d9a861c2096f9cd918f4133e9c354e73daad9613ffe5cb"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG18_bridge_qa_v23.jpg",
+      "drive_file_id": "1AuRzUjpc7_37n9AM1xuyp2vOvq0Jg6ij",
+      "drive_url": "https://drive.google.com/file/d/1AuRzUjpc7_37n9AM1xuyp2vOvq0Jg6ij/view?usp=drivesdk",
+      "size_bytes": 640349,
+      "dimensions": "1600x1080",
+      "sha256": "e64e04261a5bfd54e028313f7ffb9583d9e7e74e88de619305275b4b3b7695b6"
+    }
+  },
+  "v23_upgrades": [
+    "5x5x5 RGB8 unit-sphere lattice normal map optimization reducing normal_map_max_dev from 0.002289 (v22) to 0.001491 (-34.9%) with 0.0% negative-Z",
+    "Lossless 512px PNG Paeth, Average, and per-scanline adaptive filtering reducing total GLB size from 872,840 B (v22) to 863,524 B (-9,316 B / -1.07%)",
+    "Stylized PBR Painterly Realism v2.0 albedo, ORM (mean roughness 0.6066), Vertex AO (mean 0.8541 across 3/3 UINT8 meshes), and 2250K Night-Siege lantern emissive polish",
+    "Full Official PG30 Audit Pack v23.0.0 certification: 72/72 Triad Hard Gates PASS (40/40 GLB + 16/16 JSON + 16/16 JPG)"
+  ],
+  "geometry_summary": {
+    "total_tris": 3372,
+    "tri_budget": 3500,
+    "total_verts": 6714,
+    "draw_calls": 1,
+    "levels": [
+      {
+        "id": "L1",
+        "node": "Bridge_Timber_L1",
+        "tris": 916
+      },
+      {
+        "id": "L2",
+        "node": "Bridge_StoneArch_L2",
+        "tris": 904
+      },
+      {
+        "id": "L3",
+        "node": "Bridge_RoyalPavilion_L3",
+        "tris": 1552
+      }
+    ]
+  },
+  "audit_results": {
+    "glb": {
+      "gates_passed": 40,
+      "gates_total": 40,
+      "score": 100.0,
+      "all_pass": true,
+      "metrics": {
+        "filename": "bld_bridge_wooden_stone_v23.glb",
+        "size_bytes": 863524,
+        "size_kb": 843.29,
+        "sha256": "2e8cb258c5c3535854d9a861c2096f9cd918f4133e9c354e73daad9613ffe5cb",
+        "total_tris": 3372,
+        "total_verts": 6714,
+        "draw_calls": 1,
+        "total_primitives": 3,
+        "min_y": 0.0,
+        "pivot_xz_offset_m": 0.0,
+        "max_ortho_err": 3.53e-08,
+        "max_tangent_len_err": 3.01e-08,
+        "bbox_meta_max_drift_m": 0.0,
+        "normal_map_max_dev": 0.001491,
+        "normal_neg_z_pct": 0.0,
+        "degen_3d_tris": 0,
+        "degen_uv_tris": 0,
+        "buffer_views_total": 22,
+        "buffer_views_used": 22,
+        "mean_winding_dot": 1.0,
+        "bin_bloat_bytes": 0,
+        "orm_roughness_mean": 0.6066,
+        "vertex_ao_meshes": 3,
+        "vertex_ao_mean": 0.8541,
+        "max_axis_extent_m": 14.0
+      }
+    },
+    "jpg": {
+      "gates_passed": 16,
+      "gates_total": 16,
+      "score": 100.0,
+      "all_pass": true,
+      "metrics": {
+        "filename": "PG18_bridge_qa_v23.jpg",
+        "size_bytes": 640349,
+        "size_kb": 625.34,
+        "sha256": "e64e04261a5bfd54e028313f7ffb9583d9e7e74e88de619305275b4b3b7695b6",
+        "dimensions": "1600x1080",
+        "aspect_ratio": 1.481,
+        "mode": "RGB",
+        "luma_dynamic_range": 0.9285,
+        "rgb_std": 0.3135,
+        "laplacian_sharpness": 3240.55,
+        "chroma_spread": 0.1683,
+        "luma_entropy_bits": 6.739,
+        "midtone_spread": 0.8352,
+        "rgb_channel_ratio": 1.061,
+        "edge_density": 0.1509,
+        "bytes_per_pixel": 2.9646,
+        "min_quadrant_std": 0.2567,
+        "contrast_span_90": 0.8603,
+        "mean_rgb_val": 0.3931,
+        "white_clip_pct": 0.0005,
+        "black_clip_pct": 0.0256,
+        "saturation_mean": 0.3986,
+        "color_cast_ratio": 1.061,
+        "top_border_luma": 0.0827,
+        "bot_border_luma": 0.0827,
+        "center_std": 0.2596,
+        "center_edge_density": 0.094,
+        "neon_clip_pct": 0.0122,
+        "border_white_pct": 0.0
+      }
+    }
+  }
+}

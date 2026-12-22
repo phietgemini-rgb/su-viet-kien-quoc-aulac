@@ -1,0 +1,132 @@
+{
+  "schema_version": "48.0.0",
+  "version": "48.0.0",
+  "task_id": "REFINE_PG23_v48",
+  "asset_id": "PG23",
+  "asset_name": "Đá Tảng & Vách Đá Ven Sông Hoàng Giang (Hoang Giang River Rocks & Cliffs)",
+  "wave": "v48",
+  "pool": "Wave v48 Priority Pool",
+  "worker_id": "pg19_e2d9",
+  "run_number": 77,
+  "completed_at_utc": "2026-12-20T19:04:15Z",
+  "status": "PASS",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v48.0.0",
+    "file": "qa_buildings_env_audit_pack_v48.py",
+    "drive_id": "126fFagF3JBSQoJ1sgQpHRCHihxBwbz4Q",
+    "glb_gates": "90/90",
+    "json_gates": "41/41",
+    "jpg_gates": "41/41",
+    "total_gates": "172/172",
+    "all_pass": true
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs_v48.glb",
+      "folder": "02_ASSETS_3D/environment",
+      "drive_id": "1T1d56Uw4RSmIfcqtfNwNedNECAiMfOOr",
+      "view_url": "https://drive.google.com/file/d/1T1d56Uw4RSmIfcqtfNwNedNECAiMfOOr/view?usp=drivesdk",
+      "size_bytes": 282044,
+      "delta_bytes_vs_v47": 0,
+      "json_chunk_bytes": 4004,
+      "bin_chunk_bytes": 278012,
+      "bin_bloat_bytes": 0,
+      "sha256": "781886591f3a4c0b4742aa11984f148240e0ba078a2aece029c2ac0e67fc2bb9"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG23_river_rocks_cliffs_v48_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_id": "1JJgTScfdCzpoInjBd3Y_ACq3XfMegUTP",
+      "view_url": "https://drive.google.com/file/d/1JJgTScfdCzpoInjBd3Y_ACq3XfMegUTP/view?usp=drivesdk",
+      "size_bytes": 403664,
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 1623.54,
+      "sha256": "d612d1186615e6799dee48f3ee9bed985028d8b9e49ac2a4823bff644038ca40"
+    },
+    "baseline_v47": {
+      "filename": "env_river_rocks_cliffs_v47.glb",
+      "drive_id": "1mjuTUVjxikU1GVHjaon9YFN1gPar6kwr",
+      "size_bytes": 282044,
+      "sha256": "06a1d3eed555a4d42bdad8d948ae1fd4d4f50babe59122916060a56dcea43527"
+    }
+  },
+  "geometry_and_pbr": {
+    "triangles": 1500,
+    "vertices": 3178,
+    "meshes": [
+      "Rocks_Cliffs_And_Riprap_Mesh",
+      "Riverbank_Rammed_Earth_Mesh",
+      "Embankment_Ironwood_Bamboo_Mesh"
+    ],
+    "draw_calls": 1,
+    "buffer_layout": "Unified Single 52B Interleaved Core VBO + Unified UINT16 IBO (6 BufferViews, 0 extensions)",
+    "forsyth_lru32": {
+      "atvr": 1.0
+    },
+    "textures": {
+      "count": 4,
+      "format": "PLTE8 PNG lossless",
+      "total_bytes": 103747
+    },
+    "radiosity_ao": {
+      "attribute": "COLOR_0",
+      "bounces": 20,
+      "total_rays": 6508544,
+      "ao_mean": 0.3839,
+      "b20_delta": 0.0
+    }
+  },
+  "tbn_optimization": {
+    "milestone": "QUAD_SUB5E9_ALL_TIME_RECORD",
+    "method": "2-Pass Analytical Spherical-Shell + Tangent-Plane Closure (N.T=0) + All-Axis +-1/+-2 ULP Strict Global-Safe Pareto-Monotonic Float32 TBN",
+    "improved_passes": 762,
+    "bottleneck_verts": 310,
+    "max_ang_rad": 4.3499682517045645e-05,
+    "records_broken": "4/4",
+    "regressions": 0,
+    "metrics_v47_to_v48": {
+      "max_norm_N_err": {
+        "v47": 6.196804291924707e-09,
+        "v48": 2.419366040840032e-09,
+        "delta_pct": -60.96
+      },
+      "max_norm_T_err": {
+        "v47": 3.6484202325937076e-09,
+        "v48": 2.117954478464412e-09,
+        "delta_pct": -41.95
+      },
+      "max_abs_N_dot_T": {
+        "v47": 4.587354995866377e-09,
+        "v48": 2.7508701982981165e-09,
+        "delta_pct": -40.03
+      },
+      "max_det_err": {
+        "v47": 1.0460355359676043e-08,
+        "v48": 4.980460044379242e-09,
+        "delta_pct": -52.39
+      }
+    },
+    "per_mesh_v48": {
+      "Rocks_Cliffs_And_Riprap_Mesh": [2.419366040840032e-09, 1.7141261743347513e-09, 2.6530747598840776e-09, 4.4541543786635884e-09],
+      "Riverbank_Rammed_Earth_Mesh": [1.8602022144875718e-09, 1.9615800095351688e-09, 2.7508701982981165e-09, 3.707217643977856e-09],
+      "Embankment_Ironwood_Bamboo_Mesh": [2.243989882799724e-09, 2.117954478464412e-09, 2.350938110851075e-09, 4.980460044379242e-09]
+    }
+  },
+  "lighting_contract": {
+    "ubo": "AuLacLightingV47UBO",
+    "std140_bytes": 2848,
+    "vec4_slots": 178,
+    "uniforms": 180,
+    "active_slots": "174-177",
+    "primary_bound_slots": [
+      "S175: uHoangGiangLotusMoatDawnShimmer (0.60 Hz, Rim 7.42x, ACES 0.873)",
+      "S174: uCoLoaRammedEarthWallOchreBounce (0.46 Hz, Rim 6.58x, ACES 0.868)",
+      "S177: uCoLoaInnerPalaceHearthAmberRim (0.76 Hz, Rim 8.32x, ACES 0.878)"
+    ],
+    "preset_file_id": "1UZCD6YlyUwYK0PJkEtyAAJa_x7e8Nfba",
+    "preset_sha256": "9833091d14a32a4077c5960485cd859450d83733e3a494a958e1f17938c35f94"
+  }
+}

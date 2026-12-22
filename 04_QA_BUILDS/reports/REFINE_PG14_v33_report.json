@@ -1,0 +1,205 @@
+{
+  "schema_version": "33.0.0",
+  "version": "33.0.0",
+  "task_id": "REFINE_PG14_v33",
+  "asset_id": "PG14",
+  "asset_name": "Thap No Than / Lien Chau No Co Loa L1-L3 + Turret",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG12",
+  "worker_id": "pg12_7c3a",
+  "completed_at": "2026-12-19T16:32:30Z",
+  "status": "PASS",
+  "wave": "Wave v33",
+  "supersedes": "bld_crossbow_tower_l1_l3_v32.glb",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v33.glb",
+      "view_url": "https://drive.google.com/file/d/1uDGiWWKiaLQfWkhKDCCJ8zgcIZE95i2V/view?usp=drivesdk",
+      "bytes": 538216,
+      "kilobytes": 525.6,
+      "baseline_v32_bytes": 538768,
+      "delta_bytes": -552,
+      "delta_pct": -0.1,
+      "sha256": "a220fef193a924f31c997e40bc66786ad3c5c7b36a6591d639b607b08a1a8761",
+      "buffer_views": 12,
+      "vbo_layout": "52-Byte Interleaved Core glTF 2.0",
+      "bin_bloat_bytes": 0
+    },
+    "contact_sheet": {
+      "filename": "PG14_crossbow_tower_v33_qa.jpg",
+      "view_url": "https://drive.google.com/file/d/189ehKjxz2QTsw1nhmmDlDzIAhmP75_Yu/view?usp=drivesdk",
+      "bytes": 682156,
+      "resolution": "1600x1080",
+      "subsampling": "4:4:4",
+      "quality": 95,
+      "exif_orientation": 1,
+      "sha256": "8b43120799d5a78ab908a356d71d5b6e5e3c9ccd7fdc7c1fb727375974baddc6"
+    }
+  },
+  "geometry": {
+    "total_triangles": 3376,
+    "total_vertices": 6932,
+    "mesh_count": 4,
+    "draw_calls": 1,
+    "nodes": [
+      "Level_1",
+      "Level_2",
+      "Level_3",
+      "turret"
+    ],
+    "turret_pivot": [
+      0.0,
+      5.74,
+      0.0
+    ],
+    "gpu_cache_lru32": {
+      "method": "Forsyth LRU-32 + Sequential Vertex Fetch Reordering",
+      "per_mesh": [
+        {
+          "mesh": "Level_1_Mesh",
+          "acmr": 2.0445,
+          "atvr": 1.0
+        },
+        {
+          "mesh": "Level_2_Mesh",
+          "acmr": 2.0831,
+          "atvr": 1.0
+        },
+        {
+          "mesh": "Level_3_Mesh",
+          "acmr": 2.0223,
+          "atvr": 1.0
+        },
+        {
+          "mesh": "turret_Mesh",
+          "acmr": 2.0789,
+          "atvr": 1.0
+        }
+      ],
+      "atvr_all_meshes": 1.0
+    }
+  },
+  "pbr_and_baking": {
+    "vertex_ao": {
+      "method": "512-Ray 6-Bounce Converged Indirect Radiosity COLOR_0 Vertex AO",
+      "rays_per_vertex": 512,
+      "bounces": 6,
+      "total_rays": 3549184,
+      "mean_ao": 0.5856,
+      "min_ao": 0.3298,
+      "max_ao": 1.0,
+      "b6_convergence_delta": 0.0001355
+    },
+    "tbn_precision": {
+      "method": "3-Pass Float64 Gram-Schmidt + Exhaustive 729-Pair Coupled Joint 3D +/-1 ULP Float32",
+      "max_normal_len_err": 2.572e-08,
+      "max_tangent_len_err": 2.953e-08,
+      "max_ortho_err": 1.932e-08,
+      "per_mesh": [
+        {
+          "mesh": "Level_1_Mesh",
+          "n_len_err": 2.2176369296467158e-08,
+          "t_len_err": 2.3813632177294153e-08,
+          "ortho_err": 1.768124358036971e-08
+        },
+        {
+          "mesh": "Level_2_Mesh",
+          "n_len_err": 2.571633617165503e-08,
+          "t_len_err": 2.4877303994585986e-08,
+          "ortho_err": 1.8178410110536447e-08
+        },
+        {
+          "mesh": "Level_3_Mesh",
+          "n_len_err": 1.8499081377854054e-08,
+          "t_len_err": 2.432706991406519e-08,
+          "ortho_err": 1.687629169744298e-08
+        },
+        {
+          "mesh": "turret_Mesh",
+          "n_len_err": 2.4827257361081934e-08,
+          "t_len_err": 2.9527457701128412e-08,
+          "ortho_err": 1.9324057687342133e-08
+        }
+      ]
+    },
+    "textures_plte8": {
+      "method": "Morton/Freq/Lum + 5-Filter + Zopfli-80 Bit-Exact (0px-diff)",
+      "total_bytes": 152110,
+      "saved_bytes": 3,
+      "normal_map_max_dev": 1.5e-05,
+      "maps": [
+        {
+          "name": "PG14_v33_Alb",
+          "orig_bytes": 62815,
+          "opt_bytes": 62815,
+          "saved_bytes": 0,
+          "strategy": "original"
+        },
+        {
+          "name": "PG14_v33_Nrm",
+          "orig_bytes": 63253,
+          "opt_bytes": 63251,
+          "saved_bytes": 2,
+          "strategy": "freq_desc_f0_zopfli80"
+        },
+        {
+          "name": "PG14_v33_ORM",
+          "orig_bytes": 19071,
+          "opt_bytes": 19071,
+          "saved_bytes": 0,
+          "strategy": "original"
+        },
+        {
+          "name": "PG14_v33_Emi",
+          "orig_bytes": 6974,
+          "opt_bytes": 6973,
+          "saved_bytes": 1,
+          "strategy": "orig_f2_zopfli80"
+        }
+      ]
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV33UBO",
+    "source_preset": "env_sky_lighting_presets.json (v33.0.0)",
+    "std140_bytes": 1952,
+    "vec4_slots": 122,
+    "uniform_count": 124,
+    "v33_slots_118_121": [
+      {
+        "slot": 118,
+        "offset_bytes": 1888,
+        "name": "uCoLoaSpiralMoatSiltTurbiditySheen",
+        "freq_hz": 0.72
+      },
+      {
+        "slot": 119,
+        "offset_bytes": 1904,
+        "name": "uLacVietIronwoodLacquerRainAnisotropy",
+        "freq_hz": 0.9
+      },
+      {
+        "slot": 120,
+        "offset_bytes": 1920,
+        "name": "uDongSonBronzeFurnaceSlagIridescence",
+        "freq_hz": 0.98
+      },
+      {
+        "slot": 121,
+        "offset_bytes": 1936,
+        "name": "uAuLacMonsoonCanopyDappledShaft",
+        "freq_hz": 1.04
+      }
+    ]
+  },
+  "qa_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v33.py",
+    "audit_pack_version": "33.0.0",
+    "glb_gates": "60/60 PASS",
+    "jpg_gates": "26/26 PASS",
+    "json_gates": "26/26 PASS",
+    "triad_total": "112/112 PASS"
+  }
+}

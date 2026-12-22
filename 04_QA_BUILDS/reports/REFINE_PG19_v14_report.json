@@ -1,0 +1,69 @@
+{
+  "task_id": "REFINE_PG19_v14",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG19",
+  "worker_id": "pg19_8f3c",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-18T05:11:30Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "config_version": "PROJECT_CONFIG.json v2.1",
+  "asset": {
+    "name": "bld_shrine_bronze_drum_v14.glb",
+    "category": "buildings",
+    "drive_id": "1RXAYFpqCrOEKStDL-yns2mqPuGrlwVUZ",
+    "view_url": "https://drive.google.com/file/d/1RXAYFpqCrOEKStDL-yns2mqPuGrlwVUZ/view?usp=drivesdk",
+    "size_bytes": 826828,
+    "size_kb": 807.45,
+    "sha256": "d884cab35e4cc577b66bb50dc46fdab0dc60dd872848c6a0c81b6a0b5748697f"
+  },
+  "contact_sheet": {
+    "name": "PG19_shrine_v14_qa.jpg",
+    "drive_id": "143XqULdrtu_B5MFnTK3Jddza-DU9pjDM",
+    "view_url": "https://drive.google.com/file/d/143XqULdrtu_B5MFnTK3Jddza-DU9pjDM/view?usp=drivesdk",
+    "resolution": "1600x1080",
+    "format": "JPEG Q95",
+    "size_bytes": 401184,
+    "sha256": "a141ac8187ee4cac8976342e1506ccfc2ba7276bdb9505f48ecb53959a201f01"
+  },
+  "baseline_comparison_v13_to_v14": {
+    "baseline_asset": "bld_shrine_bronze_drum_v13.glb",
+    "baseline_report_drive_id": "1LXjFpXw8XvbgMzUGzlTEuqINAxzdAEST",
+    "size_kb": { "before": 824.42, "after": 807.45, "delta": -16.97 },
+    "triangles": { "before": 3492, "after": 3500, "delta": 8, "budget": "400..3500" },
+    "vertices": { "before": 5274, "after": 5283, "delta": 9 },
+    "vertex_ao_color_0": { "before": "None", "after": "VEC4 UNSIGNED_BYTE normalized (min 0.58, mean 0.8461)" },
+    "normal_map_max_dev": { "before": 0.002227, "after": 0.001277, "improvement_pct": -42.66 },
+    "max_vtx_nrm_dev": { "before": 1.19e-07, "after": 5.96e-08 },
+    "smooth_ratio": { "before": 0.6318, "after": 0.6324 },
+    "p95_welded_dihedral_deg": { "before": 27.99, "after": 27.79 },
+    "welded_over_55_pct": { "before": 0.0, "after": 0.0 },
+    "tangent_mikkt_ortho_err": { "before": 2.57e-16, "after": 2.57e-16 }
+  },
+  "qa_v10_audit": {
+    "auditor": "qa_buildings_env_audit_pack_v10.py",
+    "passed_count": 14,
+    "total_gates": 14,
+    "score": 100.0,
+    "gates": {
+      "G1_HEADER": "PASS (OK)",
+      "G2_POLY_BUDGET": "PASS (3500 tris / 400..3500, non_u16=0)",
+      "G3_SIZE_DC": "PASS (807.45 KB, 4/4 DC)",
+      "G4_PBR_TEXTURES": "PASS (alb=True, orm=True, nrm=True, max=512px)",
+      "G5_VERTEX_NORMALS": "PASS (max_dev=5.96e-08, smooth=63.24%)",
+      "G6_PIVOT_GROUND": "PASS (min_y=0.00000m)",
+      "G7_FINITE_DATA": "PASS (nan_inf=0)",
+      "G8_INDEX_BOUNDS": "PASS (oob_idx=0)",
+      "G9_UV_BOUNDS": "PASS (missing_uv=0, uv_oob=0)",
+      "G10_NODE_HIERARCHY": "PASS (nodes=5 OK)",
+      "G11_LOSSLESS_NORMAL": "PASS (PNG max_dev=0.001277, negZ=0.00%)",
+      "G12_ORM_EMISSIVE": "PASS (AO=0.76, R_std=0.189, M_max=0.93, Emis=True)",
+      "G13_CREASE_BEVEL_38DEG": "PASS (p95=27.79deg, >55=0.00%, degen=0.00%)",
+      "G14_ALBEDO_PAINTERLY": "PASS (L_mean=0.41, L_std=0.188, S_std=0.222)"
+    }
+  },
+  "upgrades_summary": [
+    "Baked Painterly Vertex AO (COLOR_0 VEC4 UINT8 normalized) across all 4 meshes (ground contact darkening, under-eave & drum-waist crevices, sunlit tympanum & lotus finials, warm ember bowl uplift) with 0 extra draw calls (4/4 DC).",
+    "Added 8-tri smooth Dong Son Apex Sunburst Collar Cap flush atop the Hero Ngoc Lu Bronze Drum tympanum, reaching the exact 3,500/3,500 Hero triangle ceiling with 0.00% >55 deg creases (p95 lowered to 27.79 deg).",
+    "Upgraded G11 Normal Map quantization from 5x5x5 to 7x7x7 lattice search, cutting normal_map_max_dev by 42.7% (0.002227 -> 0.001277, negZ=0.00%) while deep multi-filter lossless PNG compression shrank total GLB size by -16.97 KB (824.42 -> 807.45 KB)."
+  ]
+}

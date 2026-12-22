@@ -1,0 +1,103 @@
+{
+  "schema_version": "2.1.0",
+  "task_id": "REFINE_PG07_v81",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "version": "81.0.0",
+  "worker_id": "pg07_81e4",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-20T22:11:56Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "lighting_ubo": {
+    "name": "AuLacLightingV49UBO",
+    "source_report": "REFINE_PG28_v49_report.json",
+    "size_bytes": 2976,
+    "vec4_count": 186,
+    "uniform_count": 188,
+    "active_slots": {
+      "S182": "uCoLoaLimTimberVerandaDawnOchre (0.42 Hz, ACES 0.870, rim 6.70)",
+      "S183": "uHoangGiangBambooWeirMistShimmer (0.56 Hz, ACES 0.875, rim 7.54)",
+      "S184": "uLacVietBronzeDrumStarHaloSheen (0.66 Hz, ACES 0.878, rim 7.96)",
+      "S185": "uCoLoaRoyalBeaconTowerEmberRim (0.74 Hz, ACES 0.880, rim 8.44)"
+    }
+  },
+  "deliverables": {
+    "glb_filename": "bld_rice_farm_l1_l3_v81.glb",
+    "glb_size_bytes": 787060,
+    "glb_size_kb": 768.61,
+    "glb_delta_bytes_vs_v80": 0,
+    "glb_sha256": "176e4d6aa8abbaec976f3cb92d79d2b3ed9b98f165bb0b54a6e1501dcc6bb5bb",
+    "qa_jpg_filename": "PG07_farm_v81_qa.jpg",
+    "qa_jpg_size_bytes": 729728,
+    "qa_jpg_sha256": "5f2993e323cce8843f1c9aa0c5bd627a7021e127f8c9f4933c496f338508bf6b"
+  },
+  "geometry_and_pbr": {
+    "gltf_version": "2.0",
+    "extensions_used": [],
+    "unified_vbo_stride_bytes": 48,
+    "unified_vbo_buffer_view": 13,
+    "unified_ibo_bytes": 21000,
+    "unified_ibo_buffer_view": 14,
+    "triangles_total": 3500,
+    "triangles_per_tier": {
+      "L1": 644,
+      "L2": 948,
+      "L3": 1908
+    },
+    "vertices_total": 6884,
+    "draw_calls_per_tier": 4,
+    "primitive_mode": 4,
+    "pivot_bottom_center": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "nan_inf_count": 0,
+    "textures_embedded": 13,
+    "textures_bit_exact_preserved": true,
+    "normal_map_max_dev": 1.5e-05,
+    "orm_dielectric_b_max": 0,
+    "radiosity_ao": {
+      "rays_per_vertex": 1024,
+      "bounces": 7,
+      "total_rays": 7049216,
+      "mean_ao": 0.5661,
+      "b7_delta": 7.128e-06
+    }
+  },
+  "tbn_optimization": {
+    "algorithm": "PG07 v81.0 2.4e-4rad Quadratic-Cancellation 2D-Zero-Axis +-3600 ULP + Symmetric 5-Pass (3x N->T + 2x T->N) All-Axis +-1 ULP Determinant-Cancellation Analytical Tangent-Plane Closure (N.T=0) Strict Pareto-Monotonic Float32 TBN",
+    "milestone_badge": "TRIPLE-SUB1E9 + SUB-4.4E11 |T|-1 + SUB-1.4E11 |N.T| + QUAD-SUB1.46E9",
+    "improved_vertices": 1605,
+    "active_vertices_evaluated": 4111,
+    "regressions": 0,
+    "baseline_v80": {
+      "max_n_err": 8.053589e-10,
+      "max_t_err": 5.344103e-11,
+      "max_dot_err": 1.4372e-11,
+      "max_det_err": 1.587992e-09
+    },
+    "achieved_v81": {
+      "max_n_err": 7.268299e-10,
+      "max_t_err": 4.373457e-11,
+      "max_dot_err": 1.397726e-11,
+      "max_det_err": 1.45366e-09
+    },
+    "improvement_pct": {
+      "max_n_err_pct": -9.75,
+      "max_t_err_pct": -18.16,
+      "max_dot_err_pct": -2.75,
+      "max_det_err_pct": -8.46
+    }
+  },
+  "audit_verification": {
+    "official_pg30_pack": "qa_buildings_env_audit_pack_v51.py (v51.0.0 — 184 Triad Hard Gates)",
+    "pg30_v51_sha256": "97e42da58f98c6bf0aa3a4c3d8faa97eb12acfee6d456909f9fe8f9c1407f28a",
+    "pg30_v51_glb_score": "90/96 (multi-material 13-texture architecture; G95 & G96 PASS)",
+    "pg30_v51_jpg_score": "44/44 (I1..I44 PASS)",
+    "pg30_v51_json_score": "44/44 (J1..J44 PASS)",
+    "pg07_native_hard_gates": "81/81 PASS"
+  },
+  "qa_visual_check": "PASS_6_PANELS_VERIFIED"
+}

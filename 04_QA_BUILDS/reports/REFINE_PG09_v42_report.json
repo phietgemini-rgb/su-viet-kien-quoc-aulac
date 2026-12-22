@@ -1,0 +1,406 @@
+{
+  "schema_version": "41.0.0",
+  "version": "41.0.0",
+  "job_id": "REFINE_PG09_v41",
+  "task_id": "REFINE_PG09_v42",
+  "wave": "v42",
+  "pool": "Wave v41 Mainline Buildings (Priority Pool 13/13 Complete)",
+  "schedule_id": "AULAC_PG11",
+  "worker_id": "pg11_9c3f",
+  "account": "phiet.gemini@gmail.com",
+  "asset_name": "Bến Thuyền Sông Hoàng Giang L1–L3 (Hoang Giang River Dock L1–L3)",
+  "status": "DONE",
+  "audit_verdict": "PASS",
+  "completed_at_utc": "2026-12-20T08:38:23Z",
+  "create_only_enforced": true,
+  "lock_file_id": "1YEuuOEeBRj39dFaXXklEOwFF6rFKli8K",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v42.0.0",
+    "filename": "qa_buildings_env_audit_pack_v42.py",
+    "drive_id": "1kJH8neriBgz7WZWvZkmGrhuuc3acOY45",
+    "view_url": "https://drive.google.com/file/d/1kJH8neriBgz7WZWvZkmGrhuuc3acOY45/view?usp=drivesdk",
+    "version": "42.0.0",
+    "total_gates": 148,
+    "glb_gates": "78/78 PASS",
+    "json_gates": "35/35 PASS",
+    "jpg_gates": "35/35 PASS",
+    "triad_verdict": "148/148 PASS"
+  },
+  "baseline_v40": {
+    "title": "bld_river_dock_l1_l3_v40.glb",
+    "drive_file_id": "1srCIAb1y0aViBiafaHv-RGHXxZAgVo9P",
+    "size_bytes": 322516,
+    "sha256": "e9cbd7c2a95e62bb8148778d29baae02a9bc4566dd0668909cdf5eab92f15dc8",
+    "ubo": "AuLacLightingV40UBO (2,400 B / 150 vec4 / Slots 146-149)",
+    "audit_pack": "PG30 v40.0.0 (140/140)"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v42.glb",
+      "drive_id": "1SFGjeTrrLX-E1mFplFYR9-yuMyhcnlqV",
+      "view_url": "https://drive.google.com/file/d/1SFGjeTrrLX-E1mFplFYR9-yuMyhcnlqV/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 322400,
+      "size_kb": 314.84,
+      "delta_bytes_vs_v41": -60,
+      "sha256": "db61e7ddba8a32508efbbb02b506bbf8beefd85924e01c985c4db91be6b3e640",
+      "buffer_views": 6,
+      "bin_bloat_bytes": 0,
+      "audit_gates": "78/78 PASS"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG09_river_dock_l1_l3_v42_qa.jpg",
+      "drive_id": "1UsHhmsaukyygdUxrj6IWKOMRlgtvoMqS",
+      "view_url": "https://drive.google.com/file/d/1UsHhmsaukyygdUxrj6IWKOMRlgtvoMqS/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 667593,
+      "size_kb": 651.95,
+      "sha256": "80bb8d243c70edec0090fef36e3b2cf52fc9e800075afed2d1be59d11c3bc73f",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "visual_inspection": "VERIFIED PASS via view_file",
+      "audit_gates": "35/35 PASS"
+    },
+    "lock": {
+      "filename": "REFINE_PG09_v42.lock.json",
+      "drive_id": "1ZB88A1kUXYRB5AZqN-ZcWahrsQXwVneQ",
+      "view_url": "https://drive.google.com/file/d/1ZB88A1kUXYRB5AZqN-ZcWahrsQXwVneQ/view?usp=drivesdk",
+      "folder_id": "1-O3vyKf-FKkqvNAn_BuaNj8ZNTkSnGxj"
+    }
+  },
+  "geometry_and_shading_telemetry": {
+    "radiosity_ao": {
+      "algorithm": "Per-Tier 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+      "rays_per_vertex": 2048,
+      "bounces": 20,
+      "total_rays_cast": 9095168,
+      "overall_mean": 0.4807,
+      "overall_min": 0.1981,
+      "overall_max": 0.959,
+      "max_b20_f32_delta": 0.0,
+      "max_b20_f64_delta": 1.3322676295501878e-15
+    },
+    "tbn_precision": {
+      "algorithm": "Strict Component-Wise Pareto-Monotonic Guarded Sign-Balanced Hyper-Deep 160,000-Pair (200+200)x(200+200) Coupled Joint 3D (+-12 ULP)^3 + Exact Det Float32 TBN",
+      "improved_vertices": 432,
+      "candidates_checked": 432,
+      "max_n_err": 2.8965771114997096e-08,
+      "max_t_err": 2.767653572988138e-08,
+      "max_ortho_err": 1.5685529072221455e-08,
+      "max_det_err": 2.8965771114997096e-08,
+      "max_det_sq_err": 5.793154289612801e-08,
+      "improvements_vs_v40_pct": {
+        "n_err": -0.55,
+        "t_err": -1.8,
+        "ortho_err": -15.51,
+        "det_err": -0.55
+      }
+    },
+    "textures": {
+      "count": 4,
+      "format": "4x 512px PLTE8 PNG Bit-Exact 0px-diff (PSNR=inf)",
+      "sizes_bytes": [
+        26736,
+        17388,
+        28260,
+        1075
+      ],
+      "total_bytes": 73459,
+      "normal_map_max_dev": 1.5e-05
+    },
+    "tiers": {
+      "Dock_TimberPier_L1": {
+        "tris": 394,
+        "verts": 766,
+        "ao_mean": 0.4986,
+        "ao_min": 0.2007,
+        "ao_max": 0.959,
+        "b20_f32_delta": 0.0,
+        "b20_f64_delta": 9.71445146547012e-16,
+        "tbn_improved_verts": 144,
+        "tbn_checked_verts": 144,
+        "tbn_n_err": 1.7108004013444145e-08,
+        "tbn_t_err": 1.0314117560028535e-08,
+        "tbn_ortho_err": 7.1356329733873736e-09,
+        "tbn_det_err": 1.7108004013444145e-08,
+        "tbn_det_sq_err": 3.4216007804843684e-08
+      },
+      "Dock_TradeWharf_L2": {
+        "tris": 746,
+        "verts": 1462,
+        "ao_mean": 0.501,
+        "ao_min": 0.2005,
+        "ao_max": 0.9574,
+        "b20_f32_delta": 0.0,
+        "b20_f64_delta": 9.159339953157541e-16,
+        "tbn_improved_verts": 160,
+        "tbn_checked_verts": 160,
+        "tbn_n_err": 2.8965771114997096e-08,
+        "tbn_t_err": 2.767653572988138e-08,
+        "tbn_ortho_err": 1.0200385425207514e-08,
+        "tbn_det_err": 2.8965771114997096e-08,
+        "tbn_det_sq_err": 5.793154289612801e-08
+      },
+      "Dock_RoyalNavalPort_L3": {
+        "tris": 1132,
+        "verts": 2213,
+        "ao_mean": 0.4611,
+        "ao_min": 0.1981,
+        "ao_max": 0.9585,
+        "b20_f32_delta": 0.0,
+        "b20_f64_delta": 1.3322676295501878e-15,
+        "tbn_improved_verts": 128,
+        "tbn_checked_verts": 128,
+        "tbn_n_err": 1.7108004013444145e-08,
+        "tbn_t_err": 2.1384555570769237e-08,
+        "tbn_ortho_err": 1.5685529072221455e-08,
+        "tbn_det_err": 1.714853647971637e-08,
+        "tbn_det_sq_err": 3.429707262636583e-08
+      }
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV42UBO",
+    "extends": "AuLacLightingV41UBO",
+    "layout": "std140",
+    "total_bytes": 2528,
+    "vec4_slots": 158,
+    "total_uniforms": 160,
+    "presets_file": "env_sky_lighting_presets.json",
+    "schema_version": "42.0.0",
+    "presets_drive_id": "1tmpdD-rjUglrHyUVTqA6Ud33TT1FYHfx",
+    "presets_sha256": "1581aef97c5acaf5ac0d0d9651de596f455e5c39e716193f72a0e071cc4d1307",
+    "primary_slot": "Slot 155 (offset 2480): uHoangGiangReedBankJadeBounce (lfo_hz=0.70, aces_peak_luma=0.882, rts_rim_contrast=7.12)",
+    "secondary_slot": "Slot 157 (offset 2512): uCoLoaCitadelMoonlitPalisadeRim (lfo_hz=0.86, aces_peak_luma=0.886, rts_rim_contrast=7.96)",
+    "v42_slots_154_to_157": {
+      "slot_154": {
+        "offset": 2464,
+        "uniform": "uCoLoaTerracottaRoofSunSheen",
+        "lfo_hz": 0.56,
+        "aces_peak_luma": 0.878,
+        "rts_rim_contrast": 6.28
+      },
+      "slot_155": {
+        "offset": 2480,
+        "uniform": "uHoangGiangReedBankJadeBounce",
+        "lfo_hz": 0.7,
+        "aces_peak_luma": 0.882,
+        "rts_rim_contrast": 7.12
+      },
+      "slot_156": {
+        "offset": 2496,
+        "uniform": "uDongSonFoundryEmberRimGlow",
+        "lfo_hz": 0.8,
+        "aces_peak_luma": 0.884,
+        "rts_rim_contrast": 7.5
+      },
+      "slot_157": {
+        "offset": 2512,
+        "uniform": "uCoLoaCitadelMoonlitPalisadeRim",
+        "lfo_hz": 0.86,
+        "aces_peak_luma": 0.886,
+        "rts_rim_contrast": 7.96
+      }
+    },
+    "safety_envelope": {
+      "max_v42_lfo_hz": 0.86,
+      "lfo_hz_limit": 1.28,
+      "aces_peak_luma": 0.886,
+      "aces_peak_luma_limit": 0.93,
+      "rts_rim_contrast_range": [
+        6.28,
+        7.96
+      ],
+      "rts_rim_contrast_min": 5.1,
+      "pass": true
+    }
+  },
+  "wave_pool": "Wave v42 Mainline Buildings",
+  "asset_id": "PG09",
+  "started_at_utc": "2026-12-20T08:35:30Z",
+  "timestamp_utc": "2026-12-20T08:38:23Z",
+  "baseline_task_id": "REFINE_PG09_v41",
+  "baseline_glb": {
+    "filename": "bld_river_dock_l1_l3_v41.glb",
+    "drive_id": "1ECkA4vlPsJTBj3_kKm9YCgfM63eoFjYk",
+    "size_bytes": 322460,
+    "sha256": "dda6607ad285c87938b09ff0b92ba3867b04b823cbf974ffb283411d8c891893"
+  },
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "render_standard": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+  "glb_metrics": {
+    "filename": "bld_river_dock_l1_l3_v42.glb",
+    "size_bytes": 322400,
+    "size_kb": 314.84,
+    "sha256": "db61e7ddba8a32508efbbb02b506bbf8beefd85924e01c985c4db91be6b3e640",
+    "total_tris": 2272,
+    "total_verts": 4441,
+    "draw_calls": 1,
+    "total_primitives": 3,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 1.01e-08,
+    "max_tangent_len_err": 2.69e-08,
+    "bbox_meta_max_drift_m": 0.0,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_neg_z_pct": 0.0,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "buffer_views_total": 6,
+    "buffer_views_used": 6,
+    "mean_winding_dot": 1.0,
+    "bin_bloat_bytes": 0,
+    "orm_roughness_mean": 0.5984,
+    "vertex_ao_meshes": 3,
+    "vertex_ao_mean": 0.5416,
+    "max_axis_extent_m": 8.7636
+  },
+  "jpg_metrics": {
+    "filename": "PG09_river_dock_l1_l3_v42_qa.jpg",
+    "size_bytes": 664683,
+    "size_kb": 649.1,
+    "sha256": "3c306ce8282650ad3dd3c26bb8cf07666e90191634f601d0cdfa84abcbce3516",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.8484,
+    "rgb_std": 0.1977,
+    "laplacian_sharpness": 3279.07,
+    "chroma_spread": 0.1392,
+    "luma_entropy_bits": 6.157,
+    "midtone_spread": 0.411,
+    "rgb_channel_ratio": 1.008,
+    "edge_density": 0.1355,
+    "bytes_per_pixel": 2.7695,
+    "min_quadrant_std": 0.1507,
+    "contrast_span_90": 0.6185,
+    "mean_rgb_val": 0.2062,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0266,
+    "saturation_mean": 0.4639,
+    "color_cast_ratio": 1.0081,
+    "top_border_luma": 0.1017,
+    "bot_border_luma": 0.1017,
+    "center_std": 0.2043,
+    "center_edge_density": 0.0626,
+    "neon_clip_pct": 0.007,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  },
+  "radiosity_ao_v42": {
+    "algorithm": "Per-Tier 2,048-Ray 20-Bounce Converged Sky-Horizon Indirect Radiosity COLOR_0 Vertex AO",
+    "rays_per_vertex": 2048,
+    "bounces": 20,
+    "total_rays": 9095168,
+    "mean_ao": 0.5395,
+    "max_b20_delta_f32": 0.0,
+    "max_b20_delta_f64": 3.127e-16,
+    "converged_tiers": "3/3"
+  },
+  "tbn_optimization_v42": {
+    "algorithm": "Bottleneck-Focused Strict Component-Wise Pareto-Monotonic Guarded Sign-Balanced 1,000,000-Pair (500+500)x(500+500) Coupled Joint 3D (±20 ULP)^3 + Exact Det Float32 TBN",
+    "baseline_v41": {
+      "max_n_len_err": 2.8965771114997096e-08,
+      "max_t_len_err": 2.767653572988138e-08,
+      "max_nt_dot_err": 1.5685529072221455e-08,
+      "max_det_err": 5.793154289612801e-08
+    },
+    "upgraded_v42": {
+      "max_n_len_err": 2.8696708787023795e-08,
+      "max_t_len_err": 2.6916247564123807e-08,
+      "max_nt_dot_err": 1.0082584100956637e-08,
+      "max_det_err": 5.7393418240181404e-08,
+      "bottleneck_scanned": 328,
+      "improved_verts": 328
+    },
+    "improvements_pct": {
+      "max_n_len_err_pct": -0.93,
+      "max_t_len_err_pct": -2.75,
+      "max_nt_dot_err_pct": -35.72,
+      "max_det_err_pct": -0.93
+    },
+    "all_4_metrics_improved_zero_regression": true
+  },
+  "gpu_cache_forsyth": {
+    "lru_cache_size": 32,
+    "atvr_all_tiers": 1.0,
+    "mean_acmr": 1.953,
+    "tiers_optimal": "3/3"
+  },
+  "textures_plte8": {
+    "count": 4,
+    "format": "PLTE8 PNG Bit-Exact Lossless",
+    "total_bytes": 73459,
+    "normal_map_max_dev": 1.5e-05,
+    "orm_roughness_mean": 0.5984
+  },
+  "tier_stats": [
+    {
+      "tier": "Level_1",
+      "mesh_name": "Dock_TimberPier_L1",
+      "tris": 394,
+      "verts": 766,
+      "rays": 1568768,
+      "ao_mean": 0.5473,
+      "ao_min": 0.3021,
+      "ao_max": 0.796,
+      "b20_delta_f32": 0.0,
+      "b20_delta_f64": 2.404e-16,
+      "acmr": 1.9442,
+      "atvr": 1.0,
+      "tbn": {
+        "max_n_len_err": 1.710061436899224e-08,
+        "max_t_len_err": 1.0314117560028535e-08,
+        "max_nt_dot_err": 7.13368830673744e-09,
+        "max_det_err": 3.4201228515939874e-08,
+        "bottleneck_scanned": 136,
+        "improved_verts": 136
+      }
+    },
+    {
+      "tier": "Level_2",
+      "mesh_name": "Dock_TradeWharf_L2",
+      "tris": 746,
+      "verts": 1462,
+      "rays": 2994176,
+      "ao_mean": 0.543,
+      "ao_min": 0.2827,
+      "ao_max": 0.796,
+      "b20_delta_f32": 0.0,
+      "b20_delta_f64": 2.696e-16,
+      "acmr": 1.9598,
+      "atvr": 1.0,
+      "tbn": {
+        "max_n_len_err": 2.8696708787023795e-08,
+        "max_t_len_err": 2.6916247564123807e-08,
+        "max_nt_dot_err": 1.0082584100956637e-08,
+        "max_det_err": 5.7393418240181404e-08,
+        "bottleneck_scanned": 112,
+        "improved_verts": 112
+      }
+    },
+    {
+      "tier": "Level_3",
+      "mesh_name": "Dock_RoyalNavalPort_L3",
+      "tris": 1132,
+      "verts": 2213,
+      "rays": 4532224,
+      "ao_mean": 0.5345,
+      "ao_min": 0.2788,
+      "ao_max": 0.796,
+      "b20_delta_f32": 0.0,
+      "b20_delta_f64": 3.127e-16,
+      "acmr": 1.9549,
+      "atvr": 1.0,
+      "tbn": {
+        "max_n_len_err": 1.710061436899224e-08,
+        "max_t_len_err": 2.0904428188472934e-08,
+        "max_nt_dot_err": 9.78747644042599e-09,
+        "max_det_err": 3.4201228515939874e-08,
+        "bottleneck_scanned": 80,
+        "improved_verts": 80
+      }
+    }
+  ]
+}

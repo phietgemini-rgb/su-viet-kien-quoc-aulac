@@ -1,0 +1,73 @@
+{
+  "job_id": "REFINE_PG10_v18",
+  "base_package_id": "PG10",
+  "asset_name": "Chợ làng Âu Lạc / Bến trao đổi (L1–L3)",
+  "version": "18.0.0",
+  "worker_id": "pg10_28bb",
+  "schedule": "AULAC_PG10",
+  "account": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-18T12:26:55Z",
+  "status": "PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_market_l1_l3.glb",
+      "drive_file_id": "1t3S-_gEqJPCYDERITfV0PlRMJO8D-g9E",
+      "drive_view_url": "https://drive.google.com/file/d/1t3S-_gEqJPCYDERITfV0PlRMJO8D-g9E/view?usp=drivesdk",
+      "file_size_bytes": 478112,
+      "file_size_kb": 466.91,
+      "sha256": "6933a7f47b1927b72c446691b73a8f904da3a8b515cc2e79ac7efa7f5a4c0eb1"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG10_market_qa_v18.jpg",
+      "drive_file_id": "1CFIzrdLh6s1AxCIS2CcydYd3CMu5ZlqN",
+      "drive_view_url": "https://drive.google.com/file/d/1CFIzrdLh6s1AxCIS2CcydYd3CMu5ZlqN/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG Q95",
+      "file_size_bytes": 308261,
+      "file_size_kb": 301.04,
+      "sha256": "195bbe5df295132dd37899b8f60fe088cb4fa383965636fad113e443990bf0f7"
+    },
+    "lock_file_id": "1FQs32ls43XrRwFNa4wqYygs1S0UGvy_s"
+  },
+  "geometry_telemetry": {
+    "modules_count": 3,
+    "modules": {
+      "Level_1": {"triangles": 697, "shared_vertices": 1399, "bounds_m": [5.12, 3.78, 4.425], "min_y": 0.0},
+      "Level_2": {"triangles": 770, "shared_vertices": 1544, "bounds_m": [6.201, 4.9, 4.69], "min_y": 0.0},
+      "Level_3": {"triangles": 1420, "shared_vertices": 2834, "bounds_m": [7.728, 8.136, 5.62], "min_y": 0.0}
+    },
+    "total_triangles": 2887,
+    "total_shared_vertices": 5777,
+    "draw_calls": 1,
+    "material_name": "mat_aulac_market_pbr_v18",
+    "crease_angle_deg": 36.0,
+    "nan_inf_count": 0,
+    "coordinate_system": "+Y up, +Z forward, 1m scale",
+    "pivot": [0.0, 0.0, 0.0]
+  },
+  "pbr_textures": {
+    "atlas_resolution": "512x512",
+    "tiles": 16,
+    "maps": [
+      "Albedo (JPEG Q92)",
+      "Tangent Normal (PNG)",
+      "ORM (AO/Roughness/Metallic PNG)",
+      "Emissive (JPEG Q90)"
+    ]
+  },
+  "v18_enhancements": [
+    "Level_1: bổ sung cần cẩu gỗ bốc hàng bến sông kèm kiện hàng treo trên cầu gỗ và cụm chum rượu gốm cạnh cầu ván nối bờ.",
+    "Level_2: bổ sung sạp gốm sứ & đồ đồng mái vải chàm đối xứng với sạp thổ cẩm đỏ cùng cặp trụ đèn đá chạm khắc hai bên bậc tam cấp chính.",
+    "Level_3: bổ sung 8 đao mái cong mạ đồng ở 4 góc hai tầng mái, bệ ấn tín thương hội bằng đồng tại đại sảnh trệt và nâng lên 14 nguồn sáng Emissive ban đêm (6 đèn lồng mái hiên 2 tầng + 2 đỉnh lửa sân trước + 2 trụ đèn đá tam cấp + 2 cửa sổ tầng lầu + 2 ô sáng đại sảnh tầng trệt)."
+  ],
+  "qa_gates": {
+    "triangle_budget_400_3500": "PASS (2,887 tris)",
+    "file_size_under_1_5mb": "PASS (466.91 KB)",
+    "draw_call_single_atlas": "PASS (1 draw call)",
+    "zero_nan_inf": "PASS (0)",
+    "bottom_center_pivot_min_y_0": "PASS (3/3 modules)",
+    "visual_inspection_jpg": "PASS (zero clipping, crisp AoE IV silhouette, clean 14-Emissive night render)"
+  }
+}

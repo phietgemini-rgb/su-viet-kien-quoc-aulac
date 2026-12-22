@@ -1,0 +1,66 @@
+{
+  "schema_version": "26.0.0",
+  "task_id": "REFINE_PG28_v26",
+  "asset_id": "PG28",
+  "worker_id": "pg06_a7e4",
+  "schedule_id": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-19T02:42:30Z",
+  "completed_at_utc": "2026-12-19T02:44:35Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "deliverables": {
+    "env_sky_lighting_presets_v26": {
+      "title": "env_sky_lighting_presets.json",
+      "schema_version": "26.0.0",
+      "file_id": "1fwHv-JPO5rA_Xu6M6B05sTwj6V-EXRwC",
+      "view_url": "https://drive.google.com/file/d/1fwHv-JPO5rA_Xu6M6B05sTwj6V-EXRwC/view?usp=drivesdk",
+      "size_bytes": 234054,
+      "sha256": "76fecea953fb680247e6f3a5395cfca4ad0a49056145fc30f1c5424a86cd684f",
+      "top_level_keys": 147,
+      "preserved_v25_keys": "141/141",
+      "supersedes_v25_file_id": "1baNZ1zcWvNvLhgIQSCmaI178Oks7CZTL"
+    },
+    "qa_contact_sheet_jpg": {
+      "title": "PG28_env_lighting_v26_qa.jpg",
+      "file_id": "1eyInbX7GOIqXvZbgfYMX7LUX3oeOkNgd",
+      "view_url": "https://drive.google.com/file/d/1eyInbX7GOIqXvZbgfYMX7LUX3oeOkNgd/view?usp=drivesdk",
+      "size_bytes": 478068,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "sha256": "86d699231135fd5714f4ba9dc5db7ca3a7815262634d1913eae2510c14a6ad07"
+    }
+  },
+  "ubo_upgrade": {
+    "ubo_name": "AuLacLightingV26UBO",
+    "extends": "AuLacLightingV25UBO",
+    "layout": "std140",
+    "ubo_bytes": 1504,
+    "vec4_slots": 94,
+    "total_uniforms": 96,
+    "new_v26_slots": [
+      "Slot 90 (1440 B): uCoLoaLimTimberOilSheen",
+      "Slot 91 (1456 B): uDongSonKilnHearthRadiance",
+      "Slot 92 (1472 B): uHoangGiangSluiceFoamCaustics",
+      "Slot 93 (1488 B): uAuLacCitadelSilhouetteRim"
+    ]
+  },
+  "qa_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v26.py (1Ajz6j2c6zTtpZhocxyg1svQ2pQ8TdwBJ, 84 Triad Hard Gates)",
+    "pg28_self_gates": "20/20 PASS",
+    "pg30_v26_json_gates": "19/19 PASS (J1..J19 incl. J19 Key Hygiene & Size Cap)",
+    "pg30_v26_jpg_gates": "19/19 PASS (I1..I19 incl. I19 EOI & Zero Trailing Garbage)",
+    "total_gates": "58/58 PASS",
+    "max_lfo_hz": 1.14,
+    "lfo_cap_hz": 1.28,
+    "max_aces_peak": 0.914,
+    "aces_cap": 0.93,
+    "min_rim_contrast": 5.48,
+    "max_rim_contrast": 7.12,
+    "jpg_contrast_span_90": 0.6048,
+    "jpg_laplacian_sharpness": 2038.93,
+    "jpg_chroma_444": true
+  }
+}

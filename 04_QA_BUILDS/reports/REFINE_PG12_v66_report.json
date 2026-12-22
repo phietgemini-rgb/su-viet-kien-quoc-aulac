@@ -1,0 +1,81 @@
+{
+  "schema_version": "66.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG12_v66",
+  "milestone": "WAVE_V66_HOME_FLAGSHIP_PG12_PG30_V83_312_TRIAD_160_GLB_MILESTONE",
+  "schedule_slot": "AULAC_PG12",
+  "worker_id": "pg12_7c2f",
+  "completed_at_utc": "2026-12-22T11:39:00Z",
+  "status": "PASS",
+  "deliverables": {
+    "glb_file": "bld_wall_straight_corner_v66.glb",
+    "glb_bytes": 429096,
+    "glb_delta_bytes_vs_v65": 0,
+    "glb_sha256": "e104238ba9cc4d3a4dc2a5baf0c710e67607bac6c284d6a0710ac891c086c598",
+    "triangles": 3056,
+    "vertices": 5744,
+    "modules": 6,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "qa_contact_sheet": "PG12_wall_straight_corner_v66_qa.jpg",
+    "qa_contact_sheet_bytes": 387255,
+    "qa_contact_sheet_sha256": "795496ddbefd5209c19fecfe82a16d6aa32f0d74fd360b9e6870de9cc5b7b892",
+    "qa_contact_sheet_format": "1600x1200 JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "qa_contact_sheet_sharpness": 1492.95
+  },
+  "tbn_optimization": {
+    "algorithm": "4-Pass C++17 OpenMP SO(3) 105..141 + 16,001..28,001-pt Orthogonal Circle + Joint N+T +-1 ULP + +-3 ULP Strict Pareto Zero-Regression",
+    "groups_optimized": 733,
+    "total_groups": 1201,
+    "verts_optimized": 1234,
+    "total_verts": 5744,
+    "max_angular_deviation_rad": 0.003196059,
+    "v65_metrics": {
+      "normal_dev": 8.15521e-11,
+      "tangent_dev": 8.184031e-11,
+      "ortho_dev": 6.57856e-11,
+      "det_dev": 7.621548e-11
+    },
+    "v66_metrics": {
+      "normal_dev": 5.560352e-11,
+      "tangent_dev": 5.437539e-11,
+      "ortho_dev": 5.381007e-11,
+      "det_dev": 4.835821e-11
+    },
+    "delta_pct": {
+      "normal_dev": -31.82,
+      "tangent_dev": -33.56,
+      "ortho_dev": -18.2,
+      "det_dev": -36.55
+    }
+  },
+  "ubo_lighting_sync": {
+    "ubo_name": "AuLacLightingV66UBO",
+    "std140_bytes": 4064,
+    "vec4_slots": 254,
+    "total_uniforms": 256,
+    "active_slots": [
+      "S250",
+      "S251",
+      "S252",
+      "S253"
+    ],
+    "rts_rim_contrast_range": [
+      7.94,
+      9.46
+    ],
+    "max_aces_peak_luma": 0.9,
+    "max_lfo_hz": 0.43,
+    "lfo_margin_pct": 66.41
+  },
+  "official_audit": {
+    "pack_file": "qa_buildings_env_audit_pack_v83.py",
+    "pack_version": "83.0.0",
+    "pack_sha256": "5ac17070169d3cdd159770c4e2de0dcf0f9349be6e2d56e34f10f8ff1455dc53",
+    "self_tests": "308/308 PASS",
+    "glb_gates": "160/160 PASS",
+    "jpg_gates": "76/76 PASS",
+    "json_gates": "76/76 PASS",
+    "triad_total": "312/312 PASS"
+  }
+}

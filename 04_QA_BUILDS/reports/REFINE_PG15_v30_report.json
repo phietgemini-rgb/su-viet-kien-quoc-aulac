@@ -1,0 +1,64 @@
+{
+  "task_id": "REFINE_PG15_v30",
+  "base_task_id": "PG15",
+  "version": "30.0",
+  "worker_id": "pg15_e190",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-18T17:48:50Z",
+  "artifacts": {
+    "glb_title": "bld_watchtower_bell_v30.glb",
+    "glb_file_id": "1iLpNl2kAdrqgO_C_KwmzNSwNrXO9C4nA",
+    "glb_view_url": "https://drive.google.com/file/d/1iLpNl2kAdrqgO_C_KwmzNSwNrXO9C4nA/view?usp=drivesdk",
+    "glb_bytes": 1061368,
+    "glb_mb": 1.012,
+    "sha256": "a579c5ee8977418a32391992b0a1d726c91f090fdc09ca18e5f821252ca9e176",
+    "v29_bytes": 947808,
+    "size_delta_bytes": 113560,
+    "qa_title": "PG15_watchtower_qa_v30.jpg",
+    "qa_file_id": "1qiPF0ot1sRGYzH4yEmr4dsqpi_t5Z6_h",
+    "qa_view_url": "https://drive.google.com/file/d/1qiPF0ot1sRGYzH4yEmr4dsqpi_t5Z6_h/view?usp=drivesdk",
+    "qa_bytes": 275000,
+    "lock_file_id": "19tRokzrr6-2FR_i4pmXDCXUwuaakCAwk"
+  },
+  "metrics": {
+    "total_tris": 3498,
+    "budget_tris": 3500,
+    "free_tris": 2,
+    "total_verts": 7061,
+    "attributes": ["POSITION", "NORMAL", "TANGENT", "TEXCOORD_0"],
+    "draw_calls": 4,
+    "max_draw_calls": 4,
+    "groups": {
+      "Foundation_RammedEarth": 288,
+      "Timber_Tower_Structure": 1086,
+      "Curved_Terracotta_Roof": 392,
+      "DongSon_Drum_And_Beacon": 1732
+    },
+    "atlas": "4x 512x512 PNG (4x2 full-frame TILE 128x256, 0% empty)",
+    "bbox_min": [-3.975, 0.0, -3.22],
+    "bbox_max": [3.975, 11.13, 3.67],
+    "pivot_min_y": 0.0,
+    "nan_inf": 0,
+    "max_nrm_dev": 5.960464477539063e-08,
+    "max_tan_dev": 5.960464477539063e-08,
+    "max_ortho_err": 3.922235497499926e-08,
+    "normal_map_max_dev": 0.005227
+  },
+  "upgrades_v30": [
+    "Added Gram-Schmidt orthonormalized TANGENT VEC4 attribute across all 4 meshes (7,061 verts x 16 B) for accurate glTF 2.0 tangent-space normal mapping",
+    "Verified max_ortho_err = 3.92e-08, max_tan_dev = 5.96e-08, max_nrm_dev = 5.96e-08, and 0 NaN/Inf across all attributes",
+    "Verified UINT16 index buffers, exact 4/4 draw calls, 3,498/3,500 tris, 1.012 MB (<= 1.5 MB budget), and lossless PNG PBR maps"
+  ],
+  "visual_qa_inspection": {
+    "front_3_4": "PASS - balanced silhouette, ridge wing tips, banners and lotus guards crisp",
+    "rear_3_4": "PASS - symmetric rear landing pennants and corner walkway pennants",
+    "side_profile": "PASS - upward-swept ridge finials, wind-bells, arrow-slit fins, grounded plinth",
+    "top_down": "PASS - clean footprint and glowing corner beacons",
+    "closeup_belfry": "PASS - crisp terracotta tiles, Dong Son drum relief, enriched emissive fire core",
+    "pbr_atlas": "PASS - 4x2 full-frame 512x512 maps populated (Albedo, Normal, ORM, Emissive)"
+  }
+}

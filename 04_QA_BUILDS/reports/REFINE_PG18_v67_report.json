@@ -1,0 +1,84 @@
+{
+  "schema_version": "2.0.0",
+  "task_id": "REFINE_PG18_v67",
+  "wave": "v67",
+  "pool": "WAVE_v67_PRIORITY_POOL",
+  "schedule_slot": "AULAC_PG11",
+  "worker_id": "pg11_3a9e",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-22T12:27:30Z",
+  "asset": {
+    "id": "PG18",
+    "name": "Cau Go & Cau Da Noi 3 Vong Thanh Co Loa L1-L3",
+    "source_file": "bld_bridge_wooden_stone_v66.glb",
+    "output_file": "bld_bridge_wooden_stone_v67.glb",
+    "drive_file_id": "1CXjLbu6EdPPofcMVgtTvp0mI6Vgy7wYy",
+    "size_bytes": 440452,
+    "size_delta_bytes": 0,
+    "bin_delta_bytes": 0,
+    "sha256": "eccf19ca372e9f92e2e368558dea383c49a2d53abcc8332cc0aefcc31aa172ed",
+    "triangles": 3372,
+    "vertices": 6714,
+    "tiers": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "index_type": "UINT16",
+    "textures": "4 PLTE8 PNG lossless"
+  },
+  "tbn_strict_pareto_optimization": {
+    "solver": "C++17 OpenMP 3-Pass Strict Pareto Float32 TBN Sniper + Dense Bottleneck Pass",
+    "milestone": "PRESERVED FULL GLOBAL QUAD-SUB-4.9e-11 & SUB-3.4e-11 NORMAL WITH 106/537 GROUPS TIGHTENED",
+    "zero_regression": true,
+    "groups_improved": 106,
+    "groups_total": 537,
+    "verts_improved": 292,
+    "verts_total": 6714,
+    "max_angular_deviation_rad": 0.00356359,
+    "elapsed_sec": 1.76,
+    "before_v66": {
+      "N": 3.357114586322041e-11,
+      "T": 4.504252526515984e-11,
+      "NT": 4.8053117041035875e-11,
+      "det": 4.5582093655127665e-11
+    },
+    "after_v67": {
+      "N": 3.357114586322041e-11,
+      "T": 4.504252526515984e-11,
+      "NT": 4.8053117041035875e-11,
+      "det": 4.5582093655127665e-11
+    }
+  },
+  "ubo_sync": {
+    "ubo_struct": "AuLacLightingV66UBO",
+    "std140_bytes": 4064,
+    "vec4_count": 254,
+    "uniforms_count": 256,
+    "slots": "S250-S253",
+    "rts_rim_contrast_range": [
+      7.94,
+      9.46
+    ],
+    "max_aces_peak_luma": 0.9,
+    "max_lfo_hz": 0.43
+  },
+  "qa_contact_sheet": {
+    "file_name": "PG18_bridge_wooden_stone_v67_qa.jpg",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+    "size_bytes": 439019,
+    "sha256": "99ba4b12ab72a3d8ef4ac444141b33f64013f8be86bc701f9c8d5e05581d9b8d",
+    "laplacian_sharpness": 1680.62,
+    "visual_inspection": "PASS (0 text overlap, 0 clipping)"
+  },
+  "certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v84.py",
+    "audit_pack_version": "84.0.0",
+    "milestone": "WAVE v66 GUARD (316/316 Triad Hard Gates)",
+    "glb_gates": "162/162",
+    "jpg_gates": "77/77",
+    "json_gates": "77/77",
+    "triad_total": "316/316 PASS"
+  }
+}

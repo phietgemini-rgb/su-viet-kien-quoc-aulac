@@ -1,0 +1,55 @@
+{
+  "job_id": "REFINE_PG16_v18",
+  "task_id": "PG16",
+  "title": "Mô hình 3D Đê trị thủy & cống hào nước",
+  "worker_id": "pg12_9e4c",
+  "schedule": "AULAC_PG12",
+  "completed_at_utc": "2026-12-18T12:30:10Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "qa_status": "PASS",
+  "deliverables": {
+    "glb_path": "02_ASSETS_3D/buildings/bld_dyke_sluice.glb",
+    "glb_view_url": "https://drive.google.com/file/d/15no1WxcqDaSmR2Ee195FiOSIbN1162v4/view?usp=drivesdk",
+    "glb_size_bytes": 692936,
+    "glb_size_kb": 676.7,
+    "glb_sha256": "c3574495c6dc57757200f251d701f23a261656ce981790348923f3e430974a8f",
+    "qa_image_path": "04_QA_BUILDS/contact_sheets/PG16_dyke_qa_v18.jpg",
+    "qa_image_view_url": "https://drive.google.com/file/d/1QAAPzgzNUUycZV5ZYJHuMDDCJVnrsFXc/view?usp=drivesdk",
+    "qa_image_size_bytes": 464813,
+    "qa_image_sha256": "2d4e4e67f79e8e541adca07e109b8f5d6325745578fde71b3633a304bb4e4ba0"
+  },
+  "technical_audit": {
+    "format": "glTF 2.0 Binary (.glb)",
+    "axes": "+Y up, +Z forward, 1 unit = 1m",
+    "pivot": "(0.0, min_y=0.0, 0.0)",
+    "nan_inf_count": 0,
+    "node_names": ["Level_1", "Level_2", "Level_3"],
+    "total_triangles": 3490,
+    "triangle_budget": "400-3500",
+    "budget_utilization_pct": 99.71,
+    "size_budget_kb": 1536,
+    "size_delta_vs_v17_kb": -314.07,
+    "num_materials": 1,
+    "num_packed_textures": 4,
+    "texture_resolution": "512x512 (4x2 painterly atlas: Albedo JPEG, Normal PNG, ORM PNG, Emissive PNG)",
+    "roughness_mean": 0.6774,
+    "shading": "Smooth Normals with Crease Angle <= 36 deg",
+    "qa_image_telemetry": {
+      "resolution": "1600x1080",
+      "luma_entropy_bits": 6.381,
+      "midtone_spread": 0.745
+    },
+    "modules": {
+      "Level_1": {"triangles": 676, "vertices": 2028, "width_x_m": 10.15, "height_m": 3.76, "depth_z_m": 5.194, "min_y": 0.0},
+      "Level_2": {"triangles": 1046, "vertices": 3138, "width_x_m": 11.4, "height_m": 5.824, "depth_z_m": 5.654, "min_y": 0.0},
+      "Level_3": {"triangles": 1768, "vertices": 5304, "width_x_m": 13.0, "height_m": 7.737, "depth_z_m": 6.819, "min_y": 0.0}
+    }
+  },
+  "visual_qa_notes": [
+    "Upgraded geometric density from 2,220 tris (v17) to 3,490/3,500 tris (99.71% Hero budget) while reducing GLB size by -314.07 KB (-31.7%) from 990.77 KB to 676.70 KB.",
+    "Level_1: sloped rammed-earth & grassy dyke wings, woven-bamboo waterline gabions, breakwater stakes, timber sluice gate with bronze straps, overhead windlass gantry, footbridge, and dual oil-torch posts.",
+    "Level_2: battered ashlar stone dyke flanks, pointed hexagonal stone cutwater pier, twin bronze-banded lift gates, elevated hoist gallery with twin bronze winch wheels, curved boat-shaped terracotta roof, 2 bronze braziers, and crimson banner.",
+    "Level_3: stepped limestone hydraulic fortress bastions with crenellated merlons, central cutwater pier + dolphin breakwater pile, twin bronze-studded lift gates, 4 bronze hoist gear wheels, 2-tier curved terracotta watch pavilion with Dong Son bronze sun-star finial, glowing interior lanterns, 4 bronze braziers, and twin crimson imperial banners."
+  ]
+}

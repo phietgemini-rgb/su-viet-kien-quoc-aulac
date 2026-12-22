@@ -1,0 +1,124 @@
+{
+  "schema_version": "84.0.0",
+  "task_id": "REFINE_PG20_v67",
+  "milestone": "WAVE_V67_HOME_FLAGSHIP_PG30_V84_316_OF_316",
+  "worker_id": "pg20_4d8b",
+  "schedule_slot": "AULAC_PG20",
+  "account": "phiet.gemini@gmail.com",
+  "wave": "v67",
+  "asset_code": "PG20",
+  "asset_name": "Xưởng Khí Giới & Máy Công Thành Cổ Loa (L1–L3)",
+  "category": "buildings",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-22T12:27:33Z",
+  "source_asset": {
+    "filename": "bld_armory_siege_workshop_v66.glb",
+    "file_id": "1qt0d5dU3-vxU8LLtyWBPOaBR2e0rruhj",
+    "url": "https://drive.google.com/file/d/1qt0d5dU3-vxU8LLtyWBPOaBR2e0rruhj/view?usp=drivesdk",
+    "size_bytes": 616336
+  },
+  "output_asset": {
+    "filename": "bld_armory_siege_workshop_v67.glb",
+    "file_id": "1G768UZf0QnV7tpu-u_iNtvBT21Cv3gMi",
+    "url": "https://drive.google.com/file/d/1G768UZf0QnV7tpu-u_iNtvBT21Cv3gMi/view?usp=drivesdk",
+    "size_bytes": 616336,
+    "size_delta_bytes": 0,
+    "bin_delta_bytes": 0,
+    "sha256": "d58999e95cf1b0ace656d83f2a8b13a9e94945a17051ba972b8f7ade131e1b81",
+    "triangles": 3500,
+    "vertices": 7022,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "textures_plte8_lossless": 4
+  },
+  "qa_contact_sheet": {
+    "filename": "PG20_armory_siege_workshop_v67_qa.jpg",
+    "file_id": "1kK4cqdmxSJwftNOuvbWRhYYbzwzhSApW",
+    "url": "https://drive.google.com/file/d/1kK4cqdmxSJwftNOuvbWRhYYbzwzhSApW/view?usp=drivesdk",
+    "size_bytes": 599461,
+    "sha256": "7b80e707940fafa44a546b9623858523df9f6cbf7640d35885ec684a6232b0fd",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "laplacian_sharpness": 2501.22
+  },
+  "tbn_optimization": {
+    "method": "C++17 OpenMP 4-Pass Dense SO(3) 75..151 + 4,201..18,001-pt Orthogonal Circle + 3x3x3 ±1 ULP Strict 4/4 Pareto",
+    "total_groups": 1893,
+    "optimized_groups": 1003,
+    "optimized_verts": 2132,
+    "total_verts": 7022,
+    "max_ang_rad": 0.0034429029355776135,
+    "elapsed_sec": 4.53,
+    "regressions": 0,
+    "before": {
+      "N": 5.42335065745192e-11,
+      "T": 8.605061108113432e-11,
+      "NT": 2.944311461305915e-11,
+      "det": 9.830647407227389e-11
+    },
+    "after": {
+      "N": 4.4157566492231126e-11,
+      "T": 7.607070529047633e-11,
+      "NT": 2.6612045900265002e-11,
+      "det": 8.004308327258514e-11
+    },
+    "pct_delta": {
+      "N": -18.58,
+      "T": -11.6,
+      "NT": -9.62,
+      "det": -18.58
+    },
+    "per_mesh": {
+      "Level_1": {
+        "verts": 1551,
+        "N": 4.2734704663871526e-11,
+        "T": 6.994382850677994e-11,
+        "NT": 1.953170958302053e-11,
+        "det": 7.749467734186055e-11
+      },
+      "Level_2": {
+        "verts": 2303,
+        "N": 3.9712233501632e-11,
+        "T": 7.607070529047633e-11,
+        "NT": 2.6612045900265002e-11,
+        "det": 8.004308327258514e-11
+      },
+      "Level_3": {
+        "verts": 3168,
+        "N": 4.4157566492231126e-11,
+        "T": 7.478906383084905e-11,
+        "NT": 2.0704993275444394e-11,
+        "det": 7.658718104153195e-11
+      }
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV66UBO",
+    "layout": "std140",
+    "ubo_bytes": 4064,
+    "vec4_slots": 254,
+    "total_uniforms": 256,
+    "slots": [
+      "S250",
+      "S251",
+      "S252",
+      "S253"
+    ],
+    "rts_rim_contrast_range": [
+      7.94,
+      9.46
+    ],
+    "max_lfo_hz": 0.43,
+    "aces_peak_luma": 0.9
+  },
+  "official_audit": {
+    "pack": "qa_buildings_env_audit_pack_v84.py",
+    "pack_version": "84.0.0",
+    "glb_gates": "162/162 PASS",
+    "json_gates": "77/77 PASS",
+    "jpg_gates": "77/77 PASS",
+    "triad_total": "316/316 PASS",
+    "self_tests": "312/312 PASS"
+  }
+}

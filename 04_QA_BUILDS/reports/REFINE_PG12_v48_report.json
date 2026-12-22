@@ -1,0 +1,82 @@
+{
+  "schema_version": "49.0.0",
+  "version": "48.0.0",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "task_id": "REFINE_PG12_v48",
+  "asset_id": "PG12",
+  "asset_name": "Tường Thành & Pháo Đài Góc Cổ Loa L1–L3 (Wall Straight & Corner Bastion L1–L3)",
+  "wave": "Wave v48 Mainline Buildings",
+  "worker_id": "pg08_9d3c",
+  "schedule": "AULAC_PG08",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-20T20:04:09Z",
+  "create_only_enforced": true,
+  "baseline_v47": {
+    "filename": "bld_wall_straight_corner_v47.glb",
+    "drive_id": "1CHJ_qDg8Y75Kzrrx57F5BX4-QRqO_Wvu",
+    "size_bytes": 429096,
+    "sha256": "ec59bfcc1bb31e12b5058189a8d1621630bcf208014c7b1cd80d9ca54664f6e6"
+  },
+  "glb_metrics": {
+    "filename": "bld_wall_straight_corner_v48.glb",
+    "drive_id": "1OjEUQeHa8ICzToFTRM57Z3mW8E6dDj0S",
+    "view_url": "https://drive.google.com/file/d/1OjEUQeHa8ICzToFTRM57Z3mW8E6dDj0S/view?usp=drivesdk",
+    "size_bytes": 429096,
+    "delta_vs_v47_bytes": 0,
+    "sha256": "19634feaff733c04bd980a19eae4d070e1fb2978f3f7ba1f7293faac79548763",
+    "total_tris": 3056,
+    "total_verts": 5744,
+    "modules_count": 6,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "textures_bytes": 105944,
+    "tbn_optimization": {
+      "method": "Symmetric 3-Pass (N->T, T->N, N->T Polish) Analytical Spherical-Shell + Tangent-Plane Closure N.T=0 (49 angles) + All-Axis +/-1 ULP Strict Global-Safe Pareto-Monotonic Float32",
+      "bottlenecks_scanned": 280,
+      "vertices_improved": 483,
+      "max_angular_dev_rad": 4.499687586240222e-05,
+      "before": {
+        "max_n_err": 1.0536511663161718e-08,
+        "max_t_err": 1.0368079728095836e-08,
+        "max_nt_dot": 3.3663966059194195e-09,
+        "max_det_dev": 2.0736158568013252e-08
+      },
+      "after": {
+        "max_n_err": 8.914091687017844e-09,
+        "max_t_err": 4.413886922627341e-09,
+        "max_nt_dot": 2.0002521305961807e-09,
+        "max_det_dev": 1.2500901536149911e-08
+      }
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV48UBO",
+    "presets_file_id": "1gazNAy1a0QBKMilGkFvEXaP7ITHZJBH2",
+    "std140_bytes": 2912,
+    "vec4_slots": 182,
+    "uniforms_count": 184,
+    "primary_slots": [
+      "S178: uCoLoaTerracottaRampartDawnWarmth (0.44 Hz, ACES 0.869, Rim 6.64x)",
+      "S180: uDongSonSunbirdBronzeFoundrySheen (0.68 Hz, ACES 0.877, Rim 7.90x)",
+      "S181: uCoLoaSpiralCitadelWatchfireRim (0.75 Hz, ACES 0.879, Rim 8.38x)"
+    ]
+  },
+  "qa_jpg_metrics": {
+    "filename": "PG12_wall_straight_corner_v48_qa.jpg",
+    "drive_id": "1ZmES4l7-SoC-zCvdJQK2NjR0CSGL15Y4",
+    "view_url": "https://drive.google.com/file/d/1ZmES4l7-SoC-zCvdJQK2NjR0CSGL15Y4/view?usp=drivesdk",
+    "size_bytes": 426434,
+    "sha256": "2c2122fc27041b8e5be6dbb53372e9bae24774071a2f2971dfeb9e8e7b17b9da",
+    "dimensions": "1600x1200",
+    "format": "JPEG Q95 4:4:4 EXIF=1"
+  },
+  "official_pg30_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v49.py",
+    "audit_pack_drive_id": "1UnRA8u0TOFQQH7DqkqRbbmvCeF5MPsGM",
+    "glb_gates": "92/92 PASS",
+    "json_gates": "42/42 PASS",
+    "jpg_gates": "42/42 PASS",
+    "triad_total": "176/176 PASS"
+  }
+}

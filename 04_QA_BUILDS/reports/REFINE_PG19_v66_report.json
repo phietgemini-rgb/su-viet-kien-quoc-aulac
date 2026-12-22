@@ -1,0 +1,145 @@
+{
+  "schema_version": "66.0.0",
+  "task_id": "REFINE_PG19_v66",
+  "base_task_id": "PG19",
+  "asset_name": "Kỳ đài Trống Đồng Ngọc Lũ Hero",
+  "wave": "v66",
+  "worker_id": "pg19_1623",
+  "owner": "phiet.gemini@gmail.com",
+  "generated_at_utc": "2026-12-22T10:13:00Z",
+  "art_style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "deliverables": {
+    "glb_filename": "bld_shrine_bronze_drum_v66.glb",
+    "glb_bytes": 418716,
+    "glb_size_delta_vs_v65_bytes": -4,
+    "bin_size_delta_vs_v65_bytes": 0,
+    "qa_jpg_filename": "PG19_shrine_bronze_drum_v66_qa.jpg",
+    "qa_jpg_bytes": 548872,
+    "qa_jpg_resolution": "1600x1200",
+    "qa_jpg_format": "JPEG Q95, RGB 4:4:4 (subsampling=0), Baseline SOF0, EXIF Orientation=1"
+  },
+  "geometry_and_pbr_metrics": {
+    "triangles": 3500,
+    "vertices": 4822,
+    "meshes": 4,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "materials": 1,
+    "textures_plte8_png": 4,
+    "coordinate_system": "+Y Up, +Z Forward, 1 unit = 1m, pivot bottom-center (0.0, 0.0, 0.0)",
+    "nan_inf_count": 0
+  },
+  "tbn_optimization": {
+    "method": "5-Pass Multi-Scale Dense SO(3) Tangent-Disk (51..91) + 3x3x3 +-1 ULP + Orthogonal Circle (3,201..10,001-pt) Strict Pareto",
+    "unique_groups_total": 2417,
+    "groups_optimized": 246,
+    "vertices_optimized": 503,
+    "max_angular_deviation_rad": 0.0034146,
+    "regressions": 0,
+    "baseline_v65": {
+      "normal_unit_max_err": 9.99778038135446e-11,
+      "tangent_unit_max_err": 1.0519163318178926e-10,
+      "ortho_dot_max_err": 9.86242199019216e-11,
+      "det_unit_max_err": 1.2885492672864984e-10
+    },
+    "upgraded_v66": {
+      "normal_unit_max_err": 9.99778038135446e-11,
+      "tangent_unit_max_err": 1.0506084890948841e-10,
+      "ortho_dot_max_err": 9.677525447671087e-11,
+      "det_unit_max_err": 1.190614273838264e-10
+    },
+    "delta_pct_vs_v65": {
+      "normal_pct": 0.0,
+      "tangent_pct": -0.12,
+      "ortho_pct": -1.87,
+      "det_pct": -7.6
+    },
+    "per_mesh": {
+      "Shrine_Sun_Plinth": {
+        "tris": 912,
+        "verts": 1321,
+        "v65": {
+          "n": 9.57527390710311e-11,
+          "t": 9.999867600640755e-11,
+          "nt": 9.86242199019216e-11,
+          "det": 1.0357747992628674e-10
+        },
+        "v66": {
+          "n": 9.57527390710311e-11,
+          "t": 9.999867600640755e-11,
+          "nt": 8.966866138493401e-11,
+          "det": 9.66104973798565e-11
+        }
+      },
+      "Hero_NgocLu_Bronze_Drum": {
+        "tris": 916,
+        "verts": 1257,
+        "v65": {
+          "n": 9.99778038135446e-11,
+          "t": 1.0519163318178926e-10,
+          "nt": 9.828204916573213e-11,
+          "det": 1.2885492672864984e-10
+        },
+        "v66": {
+          "n": 9.99778038135446e-11,
+          "t": 1.0506084890948841e-10,
+          "nt": 9.415024315728715e-11,
+          "det": 1.0289014085174131e-10
+        }
+      },
+      "Ceremonial_Pavilion_Pillars": {
+        "tris": 1008,
+        "verts": 1332,
+        "v65": {
+          "n": 9.673062351112094e-11,
+          "t": 1.0233902614231738e-10,
+          "nt": 9.745437790087408e-11,
+          "det": 1.1025125257191348e-10
+        },
+        "v66": {
+          "n": 9.649903098818413e-11,
+          "t": 1.0233902614231738e-10,
+          "nt": 9.677525447671087e-11,
+          "det": 1.1025125257191348e-10
+        }
+      },
+      "Sacred_Braziers_Emissive": {
+        "tris": 664,
+        "verts": 912,
+        "v65": {
+          "n": 9.779066445503304e-11,
+          "t": 9.85966863709109e-11,
+          "nt": 9.850417703738401e-11,
+          "det": 1.190614273838264e-10
+        },
+        "v66": {
+          "n": 9.779066445503304e-11,
+          "t": 9.85966863709109e-11,
+          "nt": 8.858708211434418e-11,
+          "det": 1.190614273838264e-10
+        }
+      }
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV65UBO",
+    "schema_version": "65.0.0",
+    "std140_bytes": 4000,
+    "vec4_slots": 250,
+    "new_slots": "S246-S249",
+    "rts_rim_contrast_range": "7.86x-9.40x",
+    "max_lfo_hz": 0.44,
+    "aces_peak_luma": 0.899
+  },
+  "audit_certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v81.py",
+    "audit_pack_version": "81.0.0",
+    "glb_gates": "156/156",
+    "jpg_gates": "74/74",
+    "json_gates": "74/74",
+    "triad_total": "304/304",
+    "all_pass": true
+  },
+  "status": "PASS",
+  "elapsed_seconds": 30.3
+}

@@ -1,0 +1,121 @@
+{
+  "schema_version": "40.0.0",
+  "version": "40.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG04_v40",
+  "refine_id": "REFINE_PG04_v40",
+  "wave": "v40",
+  "worker_id": "pg12_7c4e",
+  "schedule_id": "AULAC_PG12",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-20T05:19:45Z",
+  "completed_at_utc": "2026-12-20T05:22:21Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1 — Stylized PBR Painterly Realism v40.0",
+  "status": "PASS",
+  "create_only_enforced": true,
+  "lock_file": {
+    "file_name": "REFINE_PG04_v40.lock.json",
+    "file_id": "14ciHBXVzeXPJcjiWSZNcxvye87zSdbXS",
+    "view_url": "https://drive.google.com/file/d/14ciHBXVzeXPJcjiWSZNcxvye87zSdbXS/view?usp=drivesdk"
+  },
+  "baseline_v39": {
+    "file_name": "audio_sfx_spec_v39.json",
+    "file_id": "1XdDMUqpiUHqyNedzoTFmXzpOCTqrS_Ys",
+    "view_url": "https://drive.google.com/file/d/1XdDMUqpiUHqyNedzoTFmXzpOCTqrS_Ys/view?usp=drivesdk",
+    "size_bytes": 319323,
+    "sha256": "0e60c42bd795cc2ac9f6ffbb6aef827e3d55283beff7d7f2b16d4c1c8d33f87d",
+    "top_level_keys": 168
+  },
+  "deliverables": {
+    "spec_json": {
+      "file_name": "audio_sfx_spec_v40.json",
+      "folder": "01_DATA_REFS/specs",
+      "file_id": "1k8X_7bhwPsYpxuIOLxT9-Vc1HlgCiP4g",
+      "view_url": "https://drive.google.com/file/d/1k8X_7bhwPsYpxuIOLxT9-Vc1HlgCiP4g/view?usp=drivesdk",
+      "size_bytes": 332819,
+      "sha256": "d5bec7c92eeee42977caa594e7077d4576a22b41d6b60a32ca7a5542ee34ae8b",
+      "top_level_keys": 173,
+      "preserved_v39_keys": 168,
+      "new_v40_keys": 5,
+      "max_depth": 8
+    },
+    "qa_contact_sheet_jpg": {
+      "file_name": "PG04_audio_sfx_v40_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "file_id": "14Wdk2TimU_jBwcUrFrWR1TpHBR-Pe5y3",
+      "view_url": "https://drive.google.com/file/d/14Wdk2TimU_jBwcUrFrWR1TpHBR-Pe5y3/view?usp=drivesdk",
+      "size_bytes": 647947,
+      "sha256": "9a6cab7a3edbdc5d91fd8b9c037fe77dffe2ca273255b7249703db2f577e3c07",
+      "dimensions": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "laplacian_sharpness": 5100.26,
+      "visual_qa_verified": true
+    }
+  },
+  "audio_master_budget": {
+    "sample_rate_hz": 48000,
+    "bit_depth_pcm": 24,
+    "integrated_loudness_lufs": -16.0,
+    "true_peak_ceiling_dbtp": -1.2,
+    "dc_offset": 0.0,
+    "max_concurrent_voices": 48,
+    "mixer_bus_count": 7,
+    "max_coupled_lfo_hz": 0.9,
+    "photosensitive_lfo_cap_hz": 1.28,
+    "new_v40_sfx_events_count": 8
+  },
+  "pg28_v40_lighting_sync": {
+    "file_name": "env_sky_lighting_presets.json",
+    "file_id": "14ff8p-wVhMjTVuslsriAoN2nFT_1xIJ0",
+    "view_url": "https://drive.google.com/file/d/14ff8p-wVhMjTVuslsriAoN2nFT_1xIJ0/view?usp=drivesdk",
+    "ubo_name": "AuLacLightingV40UBO",
+    "ubo_bytes": 2400,
+    "vec4_slots": 150,
+    "total_uniforms": 152,
+    "synced_slots": [
+      {
+        "id": "slot_146",
+        "slot": 146,
+        "offset_bytes": 2336,
+        "uniform": "uCoLoaMoatLotusMistRefract",
+        "lfo_hz": 0.6
+      },
+      {
+        "id": "slot_147",
+        "slot": 147,
+        "offset_bytes": 2352,
+        "uniform": "uLacVietBronzeDrumSunGlaze",
+        "lfo_hz": 0.74
+      },
+      {
+        "id": "slot_148",
+        "slot": 148,
+        "offset_bytes": 2368,
+        "uniform": "uHoangGiangLanternFerryBloom",
+        "lfo_hz": 0.84
+      },
+      {
+        "id": "slot_149",
+        "slot": 149,
+        "offset_bytes": 2384,
+        "uniform": "uCoLoaCitadelBeaconFrostRim",
+        "lfo_hz": 0.9
+      }
+    ]
+  },
+  "qa_audit_summary": {
+    "audit_pack": "qa_buildings_env_audit_pack_v40.py",
+    "audit_pack_file_id": "1x3Ek-jWuIivyrDdno9dWz73Y4MCoREpQ",
+    "audit_pack_version": "40.0.0",
+    "triad_hard_gates_total": 140,
+    "spec_json_gates": "33/33 PASS (J1..J33)",
+    "report_json_gates": "33/33 PASS (J1..J33)",
+    "qa_jpg_gates": "33/33 PASS (I1..I33)",
+    "pg04_self_gates": "20/20 PASS (SG01..SG20)",
+    "combined_applicable_gates": "86/86 PASS (100%)",
+    "failures": 0,
+    "visual_qa_verdict": "PASS"
+  }
+}

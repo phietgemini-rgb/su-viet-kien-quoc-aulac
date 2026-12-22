@@ -1,0 +1,67 @@
+{
+  "job_id": "REFINE_PG12_v19",
+  "asset_id": "PG12",
+  "asset_name": "Tường thành Cổ Loa — Thẳng & Góc (L1-L3)",
+  "version": "19.0.0",
+  "worker_id": "pg10_2322",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-18T15:05:00Z",
+  "status": "PASS",
+  "outputs": {
+    "glb": {
+      "file_name": "bld_wall_straight_corner.glb",
+      "drive_file_id": "1HPJMhVdaio5w6l9sNNzdBHEtBcCy2dX-",
+      "drive_url": "https://drive.google.com/file/d/1HPJMhVdaio5w6l9sNNzdBHEtBcCy2dX-/view?usp=drivesdk",
+      "size_bytes": 429372,
+      "size_kb": 419.31,
+      "sha256": "5b2a86245c939df9b0f467bbe7b86ae5df43ab3ad5fbb4909909c2d2849d5edf"
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG12_wall_qa_v19.jpg",
+      "drive_file_id": "1okZFosutwnekTsZ7xTzqID2KAb1R51xx",
+      "drive_url": "https://drive.google.com/file/d/1okZFosutwnekTsZ7xTzqID2KAb1R51xx/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG_Q95",
+      "size_bytes": 292705,
+      "size_kb": 285.84,
+      "sha256": "c20f70a027e9bf1f44e2ca5b411c1425a1f2ecbdfedf05f9ed0f3c945fd905ee"
+    }
+  },
+  "telemetry": {
+    "total_triangles": 2016,
+    "budget_triangles": [400, 3500],
+    "total_shared_vertices": 4102,
+    "draw_calls": 1,
+    "shared_material": "mat_aulac_wall_pbr_v19",
+    "pbr_atlas_px": 512,
+    "pbr_maps": ["Albedo_JPEG_Q92", "Normal_Tangent_PNG", "ORM_PNG", "Emissive_JPEG_Q90"],
+    "crease_angle_deg": 36.0,
+    "nan_inf_count": 0,
+    "axis_convention": "+Y_UP_+Z_FORWARD_1M",
+    "pivot": [0.0, 0.0, 0.0],
+    "modules": {
+      "Straight_L1": { "triangles": 363, "vertices": 747, "size_m": [4.04, 2.6, 2.938], "min_y": 0.0 },
+      "Corner_L1":   { "triangles": 294, "vertices": 604, "size_m": [3.119, 2.57, 3.176], "min_y": 0.0 },
+      "Straight_L2": { "triangles": 234, "vertices": 472, "size_m": [4.18, 4.472, 2.24], "min_y": 0.0 },
+      "Corner_L2":   { "triangles": 153, "vertices": 308, "size_m": [3.46, 6.36, 3.18], "min_y": 0.0 },
+      "Straight_L3": { "triangles": 426, "vertices": 861, "size_m": [4.1, 5.23, 2.62], "min_y": 0.0 },
+      "Corner_L3":   { "triangles": 546, "vertices": 1110, "size_m": [4.31, 9.74, 4.02], "min_y": 0.0 }
+    }
+  },
+  "v19_upgrades": [
+    "Level_1 (Straight_L1 & Corner_L1): bổ sung sọt tre kè đất (gabion) gia cố chân lũy bên trong và trống canh gỗ-đồng đặt trên sàn canh góc.",
+    "Level_2 (Straight_L2 & Corner_L2): bổ sung thùng tên gỗ nẹp sắt, ống tên đồng trên mặt tường và cờ lệnh Lạc Việt đỏ-vàng treo trên chòi góc.",
+    "Level_3 (Straight_L3 & Corner_L3): bổ sung phù điêu mặt trời Đông Sơn mạ đồng chính diện mặt tường ngoài cùng cặp lỗ châu mai đá, sàn hắt đá gỗ lim vươn ngoài (machicolation) dưới mái chòi canh và nâng cấp lên 16 nguồn sáng Emissive ban đêm (thêm 2 giỏ lửa báo hiệu hai bên bệ Nỏ Liên Châu)."
+  ],
+  "qa_gates": {
+    "triangle_budget": "PASS",
+    "file_size_under_1_5mb": "PASS",
+    "single_draw_call": "PASS",
+    "smooth_bevel_crease_le_38deg": "PASS",
+    "zero_nan_inf": "PASS",
+    "bottom_center_pivot": "PASS",
+    "visual_inspection_jpg": "PASS"
+  }
+}

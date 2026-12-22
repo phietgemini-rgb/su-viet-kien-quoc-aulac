@@ -1,0 +1,69 @@
+{
+  "task_id": "REFINE_PG03_v15",
+  "base_task_id": "PG03",
+  "wave": "v15",
+  "title": "Dữ liệu 6 wave chiến dịch & 8 tuyến hành quân 3D (Waves Campaign Spec v15.0)",
+  "schedule_name": "AULAC_PG13",
+  "worker_id": "pg13_7c3f",
+  "account": "phiet.gemini@gmail.com",
+  "project_code": "SU_VIET_KIEN_QUOC_AULAC",
+  "completed_at_utc": "2026-12-18T08:33:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "schema_version": "15.0.0",
+  "supersedes_report_id": "14ZCKaOW82Ejimjq7O0r2BvSs_VdfwlSV",
+  "supersedes_spec_id": "1riRBXF5XHRkQlUhoK95KhOusDaxTXsjT",
+  "lock_file_id": "1n8TZACbLqkXALUwcTjtqqWdi9nuC-fDB",
+  "status": "QA_PASS",
+  "qa_score": 100.0,
+  "deliverables": {
+    "waves_campaign_spec_v15": {
+      "filename": "waves_campaign_aulac_v15.json",
+      "drive_file_id": "1aJPOKrDcQ63x0Z-RjtJPHWyTsHbkGy5x",
+      "view_url": "https://drive.google.com/file/d/1aJPOKrDcQ63x0Z-RjtJPHWyTsHbkGy5x/view?usp=drivesdk",
+      "folder_id": "1KW8vWuD1LCZrv6Nn2pskdOKL-WLbn1cV",
+      "bytes": 355089,
+      "size_kb": 346.77,
+      "sha256": "4c2beffe769fd142c8675efd1c8de78d8d5da773388c2622848e041d386eb5c4",
+      "top_level_keys": 66,
+      "inherited_v1_v14_keys": 61,
+      "added_v15_keys": 5,
+      "max_nesting_depth": 8
+    },
+    "qa_contact_sheet": {
+      "filename": "PG03_waves_campaign_v15_qa.jpg",
+      "drive_file_id": "1ez9RLxTQwWubKmOnu8BdLTDAjMSbP3F0",
+      "view_url": "https://drive.google.com/file/d/1ez9RLxTQwWubKmOnu8BdLTDAjMSbP3F0/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1080",
+      "aspect_ratio": 1.481,
+      "format": "JPEG Q95",
+      "bytes": 522776,
+      "sha256": "0483aca465e191c32c1d72fa306c3c771653832766bd85bfb361f7d396fec49c",
+      "visually_inspected": true
+    }
+  },
+  "pg30_v15_audit": {
+    "json_gates_passed": "8/8 (J1..J8)",
+    "json_score": 100.0,
+    "jpg_gates_passed": "8/8 (I1..I8)",
+    "jpg_score": 100.0,
+    "luma_dyn": 0.7485,
+    "total_3d_waypoints_verified": 73,
+    "total_night_siege_emissive_anchors": 45,
+    "total_campaign_raw_ehp": 163500.0,
+    "total_campaign_post_pg17_trap_ehp": 127261.5,
+    "total_campaign_post_v14_eff_ehp": 113793.5,
+    "total_campaign_post_v15_eff_ehp": 104315.5,
+    "combined_defense_ehp_reduction_pct": 36.2,
+    "peak_webgl2_draw_calls_v15": 61,
+    "peak_webgl2_vram_mb_v15": 28.42,
+    "wave_v15_closure_milestone": "30/30 (100.0%)"
+  },
+  "upgrades_over_v14": [
+    "Bảo toàn 100% 61/61 khóa cấp cao v1..v14 và bổ sung 5 khối dữ liệu v15 (tổng 66 khóa, độ sâu tối đa 8 <= 24, 0 NaN/Inf/TODO), đạt 16/16 cổng kiểm định PG30 v15.0 (8/8 JSON Gates J1..J8 + 8/8 JPG Gates I1..I8).",
+    "Liên kết trực tiếp mô hình PG13 v15 (Cổng Thành & Cầu Rút Cổ Loa bld_gatehouse_l1_l3_v15.glb — 3.462 tris, 3 DC, 840,29 KB, normal_map_max_dev 0.001675) với 6 điểm chốt cổng thành và 45 điểm neo ánh sáng Night-Siege (39 đuốc PG25 + 6 lư đồng ban công PG13 v15), đưa tổng EHP hiệu dụng toàn chiến dịch từ 113.793,5 xuống 104.315,5 (-8,33% so với v14, -36,20% so với EHP gốc 163.500).",
+    "Tối ưu ngân sách WebGL2 v15 trên 8 tuyến hành quân 3D thực tế (73 waypoint): giảm đỉnh Draw Calls Wave 6 từ 64 xuống 61/140 DC (-4,69%) và đỉnh VRAM từ 29,88 xuống 28,42/48,0 MB (-4,89%).",
+    "Hoàn tất cột mốc khép kín 30/30 (100%) Wave v15 toàn dự án SU_VIET_KIEN_QUOC_AULAC (đồng bộ nhóm tiên phong v20 gồm PG15, PG21, PG22)."
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "task_id": "REFINE_VO09_v22",
+  "base_task_id": "VO09",
+  "title": "Kỵ binh Trinh sát Âu Lạc — Celestial Mythic v22.0.0",
+  "phase": "phase_22_celestial_mythic_v22",
+  "version": "22.0.0",
+  "schema_version": "22.0.0",
+  "release_candidate": "rc-steam-2.2-v22",
+  "release_tier": "celestial-mythic-v22",
+  "celestial_mythic_api": "2.2.0",
+  "imperial_diamond_api": "2.1.0",
+  "sovereign_platinum_api": "2.0.0",
+  "save_schema_version": "svkq.save.v22",
+  "owner_account": "phiet.veo01@gmail.com",
+  "worker_id": "vo09loop_vo09_v22_7a3d",
+  "lock_file_id": "1dRAR7JasNNFZ_YKTLerE-UzzkovoUzFd",
+  "previous_result_id": "1YOkQ0IvLggj1tHtof3X985KH5PN0Bolv",
+  "proposed_status": "ready_for_qa",
+  "completed_at": "2026-12-18T12:21:15Z",
+  "deliverables": [
+    {
+      "path": "02_ASSETS_3D/units_aulac/unit_aulac_cavalry_scout.glb",
+      "file_id": "1b2566xOXFi6wL-cyfKrKUT1dLCp-zQPs",
+      "view_url": "https://drive.google.com/file/d/1b2566xOXFi6wL-cyfKrKUT1dLCp-zQPs/view?usp=drivesdk",
+      "mime_type": "model/gltf-binary",
+      "size_bytes": 429108,
+      "size_kb": 419.05,
+      "sha256": "589551029a857bf95f1889c00921cbcfe53076f36e0bfded55f463a9d74dceaa"
+    },
+    {
+      "path": "04_QA_BUILDS/contact_sheets/VO09_cavalry_qa.jpg",
+      "file_id": "13ae_P86A7IRoYd1YXEkKsXObWkdo-bCr",
+      "view_url": "https://drive.google.com/file/d/13ae_P86A7IRoYd1YXEkKsXObWkdo-bCr/view?usp=drivesdk",
+      "mime_type": "image/jpeg",
+      "size_bytes": 319185,
+      "size_kb": 311.7,
+      "resolution": "1600x1060",
+      "sha256": "e4e0d0dee4bd6e0317f43e226bf93ad26ed87cd2ad5e6c5dcceb693ffc4e5f3a"
+    }
+  ],
+  "metrics": {
+    "triangles": 1093,
+    "triangle_budget": 1200,
+    "vertices": 1790,
+    "draw_calls": 3,
+    "draw_call_budget": 3,
+    "embedded_pbr_maps": 10,
+    "pbr_resolution": "4x512px + 6x256px",
+    "sockets_count": 40,
+    "scene_nodes_count": 44,
+    "new_v21_sockets": [
+      "Socket_Imperial_DiamondCrest",
+      "Socket_Diamond_VaultPedestal"
+    ],
+    "new_v22_sockets": [
+      "Socket_Celestial_MythicHalo",
+      "Socket_Mythic_ShrinePlinth"
+    ],
+    "dimensions_m": [0.817, 1.995, 1.868],
+    "pivot": [0.0, 0.0, 0.0],
+    "crease_angle_deg": 38.0,
+    "tangent_vec4": true,
+    "nan_inf_count": 0
+  },
+  "qa_audit": {
+    "auditor": "qa_units_ui_audit_pack.py",
+    "auditor_version": "21.0.0",
+    "auditor_file_id": "1ElwjBXJCpD9oTqMi9YTwVOMbJTSbOFW6",
+    "self_test": "PASS (92/92)",
+    "strict_flags": "--strict-pbr --strict-v3..--strict-v21 --require-all --no-write",
+    "exit_code": 0,
+    "pass": 2,
+    "warn": 0,
+    "fail": 0,
+    "missing": 0,
+    "glb_pbr_gates": "v2..v21: 1/1",
+    "visual_qa_inspected": true
+  },
+  "protocol": "zero_overlap_create_only"
+}

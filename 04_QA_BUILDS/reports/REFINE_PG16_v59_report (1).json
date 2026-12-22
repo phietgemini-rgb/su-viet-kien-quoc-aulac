@@ -1,0 +1,121 @@
+{
+  "schema_version": "69.0.0",
+  "task_id": "REFINE_PG16_v59",
+  "asset_code": "PG16",
+  "asset_name": "Đê Bao & Cống Thoát Nước Cổ Loa (L1–L3)",
+  "wave": "v59",
+  "worker_id": "pg14_3b20",
+  "schedule": "AULAC_PG14",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "PASSED_AND_PUBLISHED",
+  "visual_inspection_passed": true,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v69.py",
+  "baseline": {
+    "version": "v58",
+    "glb_file": "bld_dyke_sluice_v58.glb",
+    "drive_file_id": "1sH0-YAnoRUPEgnDnHQKx_C7TvH-bTBMK",
+    "glb_bytes": 561396
+  },
+  "artifacts": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v59.glb",
+      "bytes": 561396,
+      "delta_bytes": 0,
+      "sha256": "03f51a2cf891d7adc1d4c15c4a0ff8684cc3c8670d6abfd4350bdaeecd61dbec",
+      "drive_file_id": "1M1gEsPaUAdYTQtoSgnH96QkUN2U_nZCC",
+      "drive_url": "https://drive.google.com/file/d/1M1gEsPaUAdYTQtoSgnH96QkUN2U_nZCC/view?usp=drivesdk"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG16_dyke_sluice_v59_qa.jpg",
+      "bytes": 556967,
+      "sha256": "0a76afa90ff0c95a025b13371463e532be4c655d0d6c4640c26f605d7318e57d",
+      "resolution": "1600x1200",
+      "jpeg_quality": 95,
+      "chroma_subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "drive_file_id": "1Aj8vhiR-D_R1W9RlRgQtktLhdOUMZlGU",
+      "drive_url": "https://drive.google.com/file/d/1Aj8vhiR-D_R1W9RlRgQtktLhdOUMZlGU/view?usp=drivesdk"
+    }
+  },
+  "geometry": {
+    "triangles": 3500,
+    "vertices": 7170,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "ibo_format": "UINT16",
+    "extensions_used": [],
+    "forsyth_atvr": 1.0,
+    "radiosity_ao": {
+      "rays_per_vertex": 2048,
+      "bounces": 20,
+      "mean": 0.4244,
+      "b20_delta": 0.0
+    }
+  },
+  "textures": {
+    "count": 4,
+    "format": "PLTE8 PNG lossless",
+    "total_bytes": 163786
+  },
+  "tbn_pareto_optimization": {
+    "method": "2-Stage Vectorized Exact-Unit Float32 Grid (73x73) + Exact-Unit T-Solve + 1001-pt Orthogonal Circle + Global-Capped +/-1 ULP Dot-Cancellation Strict Pareto Sniper",
+    "improved_vertices": 1460,
+    "touched_groups": 553,
+    "total_groups": 1748,
+    "max_angular_shift_rad": 0.0016441454720818032,
+    "regressions": 0,
+    "before": {
+      "n_err": 1.0060396959943319e-10,
+      "t_err": 4.915856610665514e-10,
+      "dot_err": 1.3406137311378075e-10,
+      "det_err": 7.963497639096317e-10
+    },
+    "after": {
+      "n_err": 1.0038814224344605e-10,
+      "t_err": 3.759703659511615e-10,
+      "dot_err": 1.336919186467611e-10,
+      "det_err": 7.170793958621857e-10
+    },
+    "delta_pct": {
+      "n_err": -0.21,
+      "t_err": -23.52,
+      "dot_err": -0.28,
+      "det_err": -9.95
+    }
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV59UBO",
+    "std140_bytes": 3616,
+    "vec4_slots": 226,
+    "uniform_count": 228,
+    "active_slots": [
+      "S222",
+      "S223",
+      "S224",
+      "S225"
+    ],
+    "primary_slots": [
+      "S223 uHoangGiangReedMarshRiverMist (0.36 Hz, ACES 0.886, rim 8.18)",
+      "S222 uCoLoaIronwoodPillarsDawnDew (0.22 Hz, ACES 0.882, rim 7.42)",
+      "S225 uCoLoaCitadelTorchNightEmberRim (0.54 Hz, ACES 0.893, rim 9.04)"
+    ],
+    "safety_envelope": {
+      "max_lfo_hz": 0.54,
+      "lfo_cap_hz": 1.28,
+      "aces_peak_luma": 0.893,
+      "aces_cap": 0.93,
+      "rts_rim_contrast_range": [
+        7.42,
+        9.04
+      ],
+      "rim_floor": 5.1
+    }
+  },
+  "completed_at_utc": "2026-12-21T15:50:41Z",
+  "milestone": "WAVE_V59_PRIORITY_POOL_3D_OPENER_SUB_3.76E10_TANGENT_AND_256_TRIAD_PG30_V69",
+  "pg30_v69_verdict": "256/256 TRIAD PASS (132/132 GLB + 62/62 JSON + 62/62 JPG) & 252/252 Self-Tests PASS"
+}

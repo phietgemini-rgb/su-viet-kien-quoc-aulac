@@ -1,0 +1,123 @@
+{
+  "schema_version": "81.0.0",
+  "task_id": "REFINE_PG11_v65",
+  "wave": "v65",
+  "wave_role": "WAVE v65 HOME FLAGSHIP",
+  "schedule_slot": "AULAC_PG11",
+  "worker_id": "pg11_9a2f",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_name": "Doanh Trai Au Lac L1-L3 (Au Lac Barracks L1-L3)",
+  "asset_category": "buildings",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0 — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-22T09:35:30Z",
+  "completed_at_utc": "2026-12-22T09:37:12Z",
+  "audit_standard": {
+    "name": "POST-300 TRIAD & 300 SELF-TESTS MILESTONE Official PG30 Audit Pack v81.0.0",
+    "script": "qa_buildings_env_audit_pack_v81.py",
+    "drive_id": "14CLXh5-ce1HG423DRyXkblNHZZBnbkWo",
+    "url": "https://drive.google.com/file/d/14CLXh5-ce1HG423DRyXkblNHZZBnbkWo/view?usp=drivesdk",
+    "triad_total_gates": 304,
+    "glb_gates": "156/156 PASS",
+    "jpg_gates": "74/74 PASS",
+    "json_gates": "74/74 PASS",
+    "triad_summary": "304/304 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV65UBO",
+    "source_preset": "env_sky_lighting_presets.json v65.0.0",
+    "source_report": "REFINE_PG28_v65_report.json",
+    "source_report_id": "1N3GSWJxfsWa9VwmenNpi4p78cyeYHf24",
+    "ubo_bytes_std140": 4000,
+    "vec4_count": 250,
+    "uniform_count": 252,
+    "new_slots": "S246-S249 [3936..3984]",
+    "rts_rim_contrast_range": [
+      7.86,
+      9.4
+    ],
+    "max_aces_peak_luma": 0.899,
+    "max_lfo_hz": 0.44,
+    "lfo_safety_margin_pct": 65.62
+  },
+  "source_asset": {
+    "filename": "bld_barracks_l1_l3_v64.glb",
+    "drive_id": "109DGWTQFpbJzXGtOgVqDyMLlRatJZyZR",
+    "url": "https://drive.google.com/file/d/109DGWTQFpbJzXGtOgVqDyMLlRatJZyZR/view?usp=drivesdk",
+    "size_bytes": 514804
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_barracks_l1_l3_v65.glb",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_id": "1VSWHaCDpo4LTG4Wv5yA6dY4zPlKNBCOM",
+      "url": "https://drive.google.com/file/d/1VSWHaCDpo4LTG4Wv5yA6dY4zPlKNBCOM/view?usp=drivesdk",
+      "size_bytes": 514804,
+      "bloat_bytes": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "7f79c19386a06a31241d9160f021ffee5c100158da11006c77e2cb10d0cecb6f",
+      "json_chunk_bytes": 3836,
+      "bin_chunk_bytes": 510940,
+      "triangles": 3500,
+      "vertices": 7402,
+      "tiers": [
+        "Barracks_RecruitCamp_L1",
+        "Barracks_GarrisonHall_L2",
+        "Barracks_RoyalGuardCitadel_L3"
+      ],
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "layout": "Unified 52B VBO + UINT16 IBO + 4 PLTE8 PNG lossless"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG11_barracks_l1_l3_v65_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_id": "1H4H9iQBtI0phWVl7-PikuKGxJhoUI3Ss",
+      "url": "https://drive.google.com/file/d/1H4H9iQBtI0phWVl7-PikuKGxJhoUI3Ss/view?usp=drivesdk",
+      "size_bytes": 443845,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "laplacian_sharpness": 1696.35,
+      "sha256": "b729173308bbe09952c6f8cab88bfdb0faacf71a8e2b22e009861350b62f4053",
+      "visual_inspection": "PASS (0 text overlap, 0 clipping, 3 tiers + scorecard verified via view_file)"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG11_v65.lock.json",
+      "drive_id": "1BptPohOOZTGcM929XwtCvgOI9IjQdtZO",
+      "url": "https://drive.google.com/file/d/1BptPohOOZTGcM929XwtCvgOI9IjQdtZO/view?usp=drivesdk"
+    }
+  },
+  "tbn_optimization": {
+    "method": "C++ OpenMP 3-Pass Progressive Cap-Tightening Strict Pareto Float32 TBN Sniper",
+    "groups_improved": 462,
+    "groups_total": 1226,
+    "verts_improved": 1199,
+    "verts_total": 7402,
+    "max_angle_delta_rad": 0.003581584847086556,
+    "elapsed_sec": 1.93,
+    "zero_regression": true,
+    "clean_4_of_4_sweep": true,
+    "milestone": "FULL GLOBAL QUAD-SUB-2.0e-10 & FIRST-EVER SUB-2.1e-11 ORTHO (-30.28% to -37.78% across all 4 axes)",
+    "before": {
+      "N": 1.815880779076906e-10,
+      "T": 2.287839917514134e-10,
+      "NT": 2.9812596835654404e-11,
+      "det": 3.1038371872682546e-10
+    },
+    "after": {
+      "N": 1.2357226353287842e-10,
+      "T": 1.5168621914085634e-10,
+      "NT": 2.0786761201208037e-11,
+      "det": 1.931119708586948e-10
+    },
+    "delta_pct": {
+      "N": -31.95,
+      "T": -33.7,
+      "NT": -30.28,
+      "det": -37.78
+    }
+  }
+}

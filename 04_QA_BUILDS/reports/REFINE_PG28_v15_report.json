@@ -1,0 +1,79 @@
+{
+  "job_id": "REFINE_PG28_v15",
+  "task_id": "PG28",
+  "wave": "Phase2_v15",
+  "version": "15.0.0",
+  "supersedes_version": "14.0.0",
+  "supersedes_asset_id": "1whKuDOsaaBxR3ljVVA3kilpB9_0FRmyq",
+  "supersedes_report_id": "1GXsnSMoZXUPDkfqoY3SbyoAJD2TMrs4K",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "worker_id": "pg05_9e2a",
+  "schedule": "AULAC_PG05",
+  "account": "phiet.gemini@gmail.com",
+  "lock_file_id": "1DuZ_9SM9b1q33DiPuJQDCRZaKRWftKDV",
+  "started_at_utc": "2026-12-18T07:45:55Z",
+  "completed_at_utc": "2026-12-18T07:49:00Z",
+  "status": "PASS",
+  "qa_status": "PASS",
+  "qa_score": 100.0,
+  "milestone": "Closes 13/13 (100%) Priority Queue (PG16..PG26, PG28, PG30) at Wave v15",
+  "deliverables": {
+    "lighting_spec_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "1n6nZRqXOudgSzqCdNu4sxeYvUswoJOtM",
+      "view_url": "https://drive.google.com/file/d/1n6nZRqXOudgSzqCdNu4sxeYvUswoJOtM/view?usp=drivesdk",
+      "folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "schema_version": "15.0.0",
+      "bytes": 143569,
+      "delta_bytes_vs_v14": 9159,
+      "top_level_keys": 81,
+      "inherited_v1_v14_keys_preserved": "75/75 (100%)",
+      "nesting_depth": 6,
+      "sha256": "e080a570907e63f9f892ef8769bd794431680ab506793eb37a66ad866edd7feb"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG28_lighting_v15_qa.jpg",
+      "drive_file_id": "1-HqXxmKSbKKXLd25hztvcUoMpMPi-r4P",
+      "view_url": "https://drive.google.com/file/d/1-HqXxmKSbKKXLd25hztvcUoMpMPi-r4P/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "format": "JPEG Q95 RGB",
+      "bytes": 428772,
+      "sha256": "49c182a9f544bce49aa06f176fa7591d08d0a79296da4a969fb8e44cbdb2214a",
+      "luma_dynamic_range": 0.7395,
+      "laplacian_sharpness": 1921.26,
+      "chroma_spread": 0.1339,
+      "visually_inspected": true
+    }
+  },
+  "ubo_spec": {
+    "ubo_name": "AuLacLightingV15UBO",
+    "extends": "AuLacLightingV14UBO",
+    "layout": "std140",
+    "alignment_bytes": 16,
+    "total_uniforms": 52,
+    "total_bytes": 800,
+    "vec4_slots": 50,
+    "new_slots": ["uBronzeForgeGlint (46)", "uMonsoonCloudRadiance (47)", "uMoatFogShoreAO (48)", "uHeroPainterlyRim (49)"]
+  },
+  "v15_upgrades": [
+    "nolo_bronze_bolt_glint_and_hearth_ember_v15: calibrated Nỏ Liên Châu bronze bolt glint, Armory/Kiln hearth embers (1850K-2450K), and Cổ Loa brazier shimmer under ACES <= 0.950 and photosensitive-safe flicker <= 1.55 Hz",
+    "monsoon_sky_clouds_and_rice_terrace_radiance_v15: Red River Delta monsoon cumulonimbus silver-lining, cloud shadow gobo pacing, and rice terrace diffuse wrap guarding midday albedo washout",
+    "citadel_moat_fog_stratification_and_shore_ao_v15: dual-layer Cổ Loa triple-spiral moat vapor & rampart crest haze with wet-bank shore contact AO",
+    "painterly_rim_palette_and_hero_readability_v15: cool indigo-slate shadow anchor (#2A384C) paired with warm gold/vermilion Au Lac faction rim highlights (#E6C87A / #D94E34), raising tactical contrast to 5.4:1-6.7:1 across all 4 ToD presets",
+    "AuLacLightingV15UBO: expanded std140 UBO from 736 B (46 vec4 / 48 uniforms) to 800 B (50 vec4 / 52 uniforms), 100% 16-byte aligned"
+  ],
+  "verification_gates": {
+    "pg28_internal_gates": "18/18 PASS",
+    "pg30_v15_json_gates": "8/8 PASS (J1..J8, 100.0%)",
+    "pg30_v15_jpg_gates": "8/8 PASS (I1..I8, 100.0%)",
+    "tod_summary": {
+      "dawn_build": {"acesPeakMax": 0.9385, "energyConservationSum": 0.93, "tacticalContrastRatio": 5.9, "maxFlickerHz": 1.15},
+      "noon_sun": {"acesPeakMax": 0.9482, "energyConservationSum": 0.94, "tacticalContrastRatio": 6.7, "maxFlickerHz": 0.95},
+      "dusk_alert": {"acesPeakMax": 0.9428, "energyConservationSum": 0.94, "tacticalContrastRatio": 5.6, "maxFlickerHz": 1.38},
+      "night_siege": {"acesPeakMax": 0.9296, "energyConservationSum": 0.95, "tacticalContrastRatio": 5.4, "maxFlickerHz": 1.52}
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "17.0",
+  "job_id": "REFINE_PG11_v17",
+  "task_id": "PG11",
+  "wave": "v17",
+  "lane": "ASSET_BUILDINGS",
+  "title": "Nâng cấp Stylized PBR v17.0 — Doanh Trại Quân Đội Âu Lạc L1–L3 (Barracks)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG11",
+  "worker_id": "pg11_0032",
+  "account": "phiet.gemini@gmail.com",
+  "status": "PASSED",
+  "qa_score": 100,
+  "triad_standard": "Official PG30 v17.0 Triad Hard-Gate Audit Pack (28/28 GLB + 10/10 JPG PASS)",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism - AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-18T11:39:30Z",
+  "lock_file_id": "1xaZddjDcZnApin9OpxUop02Gv6zBFR6j",
+  "supersedes": {
+    "glb_filename": "bld_barracks_l1_l3_v16.glb",
+    "glb_file_id": "1AwahurM-V8Yk34LyM3yM0koJmW04jG47",
+    "qa_jpg_filename": "PG11_barracks_v16_qa.jpg",
+    "qa_jpg_file_id": "1zIo7_EO38B1y9rKXkbSeIVzBsRMHDX_x"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_barracks_l1_l3_v17.glb",
+      "drive_file_id": "1u5rVm7MEepoWB654eNOu8RZgZizdpq8g",
+      "drive_url": "https://drive.google.com/file/d/1u5rVm7MEepoWB654eNOu8RZgZizdpq8g/view?usp=drivesdk",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 834836,
+      "size_kb": 815.27,
+      "sha256": "ca9676450177ae328d4a5d45fbe38e3d1240bc53057dc885302549fc4c61db04"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG11_barracks_v17_qa.jpg",
+      "drive_file_id": "1MTzUVRqgCzy1YE4JhHm48gD1kTYdqnWT",
+      "drive_url": "https://drive.google.com/file/d/1MTzUVRqgCzy1YE4JhHm48gD1kTYdqnWT/view?usp=drivesdk",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "resolution": "1600x1200",
+      "aspect_ratio": 1.333,
+      "format": "JPEG Q95 RGB",
+      "size_bytes": 474909,
+      "size_kb": 463.78,
+      "sha256": "860c8b3e1deb8f00c771c91c007ae1a19f5c137ab9e9518ca7b697787850b348",
+      "visually_inspected": true,
+      "displayed_inline": true
+    }
+  },
+  "metrics": {
+    "gltf_version": 2,
+    "strict_core_zero_extensions": true,
+    "index_type": "UINT16",
+    "meshes": ["Level_1", "Level_2", "Level_3", "Barracks_Emissive_FX"],
+    "total_triangles": 2962,
+    "triangle_budget": "<= 3500",
+    "total_vertices": 5597,
+    "draw_calls": 2,
+    "draw_call_budget": "<= 4",
+    "materials": ["AuLac_Barracks_PBR_v17", "AuLac_Barracks_Emissive_v17"],
+    "single_sided_all_materials": true,
+    "degen_3d_tris": 0,
+    "degen_uv_tris": 0,
+    "min_y": 0.0,
+    "pivot_xz_offset_m": 0.0,
+    "max_ortho_err": 2.91e-08,
+    "max_tangent_len_err": 3.53e-08,
+    "mean_winding_dot": 0.9972,
+    "buffer_views_used": "28/28",
+    "bin_bloat_bytes": 0,
+    "vertex_ao_meshes": 4,
+    "vertex_ao_mean": 0.736,
+    "normal_map_max_dev": 0.001429,
+    "normal_map_max_dev_v16": 0.001736,
+    "normal_neg_z_pct": 0.0,
+    "orm_roughness_mean": 0.6628,
+    "pbr_atlas_png_bytes": {
+      "albedo": 159281,
+      "normal": 196793,
+      "orm": 140224,
+      "emissive": 23240
+    },
+    "glb_hard_gates": "28/28 PASS",
+    "jpg_hard_gates": "10/10 PASS",
+    "jpg_metrics": {
+      "luma_dynamic_range": 0.8108,
+      "laplacian_sharpness": 1410.82,
+      "chroma_spread": 0.1404,
+      "luma_entropy_bits": 5.96,
+      "midtone_spread": 0.4817,
+      "rgb_channel_ratio": 1.036,
+      "edge_density": 0.0907
+    }
+  },
+  "v17_upgrades_over_v16": [
+    "Bổ sung Baked Per-Vertex Ambient Occlusion (COLOR_0 VEC4 UNSIGNED_BYTE normalized) trên toàn bộ 4/4 mesh (Level_1, Level_2, Level_3, Barracks_Emissive_FX; mean AO 0.736) tạo chiều sâu tiếp địa, bóng hắt dưới mái hiên và tương phản chuẩn AoE IV / Manor Lords (đạt chuẩn G27 v17).",
+    "Tinh chỉnh bản đồ pháp tuyến không gian tiếp tuyến bằng tìm kiếm lượng tử 5x5x5 giúp giảm normal_map_max_dev từ 0.001736 (v16) xuống 0.001429 (0.0% negative Z), đồng thời giữ nguyên cấu trúc nén PNG không suy hao tối ưu từng dòng (815.27 KB <= 1,536 KB, 0 B binary bloat, 28/28 bufferViews dùng hết).",
+    "Chuẩn hóa liên kết texCoord: 0 tường minh, scale/occlusion/emissiveFactor theo G28 v17, tái trực giao hóa VEC4 TANGENT 2 lượt Gram-Schmidt (max_ortho_err 2.91e-08) và xuất bảng kiểm định 6 khung hình 1600x1200 Q95 RGB đạt 10/10 JPG PG30 v17.0."
+  ]
+}

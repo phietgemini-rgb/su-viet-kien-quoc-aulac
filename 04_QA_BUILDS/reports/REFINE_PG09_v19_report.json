@@ -1,0 +1,92 @@
+{
+  "schema_version": "19.0.0",
+  "task_id": "REFINE_PG09_v19",
+  "pg_id": "PG09",
+  "version": "19.0.0",
+  "asset_name": "Bến Đò & Quân Cảng Sông Hồng (River Dock L1-L3)",
+  "worker_id": "pg09_7b2f",
+  "schedule_id": "AULAC_PG09",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-18T14:56:13Z",
+  "completed_at_utc": "2026-12-18T14:58:50Z",
+  "lock_file_id": "14b7yxyC90vabbd_l9CeJ20PHVjYGpd2X",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v19.py (v19.0.0 — 56 Triad Hard Gates)",
+  "status": "PASS",
+  "score": 100.0,
+  "supersedes": {
+    "glb_file": "bld_river_dock_l1_l3_v18.glb",
+    "glb_drive_id": "18oEaCqy9gYWdacRMJ8ZvJM1q2PqegLz3",
+    "report_file": "REFINE_PG09_v18_report.json",
+    "report_drive_id": "1YgAJfc44HdWiw_P2OjUwTtPWkkKpNutD"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v19.glb",
+      "drive_id": "1qPGzBPHoQ8qMM6qVyVkO6gAWfBrekdvP",
+      "url": "https://drive.google.com/file/d/1qPGzBPHoQ8qMM6qVyVkO6gAWfBrekdvP/view?usp=drivesdk",
+      "size_bytes": 767860,
+      "size_kb": 749.86,
+      "delta_vs_v18_bytes": -660,
+      "sha256": "4c83b34f2efe65bd159ad0e2c521d10ce29ce67438d3e18645d63eabf0d22b23"
+    },
+    "contact_sheet": {
+      "filename": "PG09_dock_qa_v19.jpg",
+      "drive_id": "10Rxp5e3M3JyFSfE6MoV9W5-XHKwr6AyQ",
+      "url": "https://drive.google.com/file/d/10Rxp5e3M3JyFSfE6MoV9W5-XHKwr6AyQ/view?usp=drivesdk",
+      "size_bytes": 444487,
+      "size_kb": 434.07,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB (4:4:4)",
+      "sha256": "a69c57b4a34d1da75860b07d045fc899d71784b574fb1b63c4179c004c0f7e3b"
+    }
+  },
+  "audit_results": {
+    "glb_gates_passed": 32,
+    "glb_gates_total": 32,
+    "jpg_gates_passed": 12,
+    "jpg_gates_total": 12,
+    "total_gates_passed": 44,
+    "total_gates_checked": 44,
+    "glb_metrics": {
+      "total_tris": 3500,
+      "poly_budget": 3500,
+      "total_verts": 7059,
+      "verts_welded_vs_v18": -27,
+      "draw_calls": 1,
+      "min_y": 0.0,
+      "pivot_xz_offset_m": 0.0,
+      "max_ortho_err": 3.73e-08,
+      "max_tangent_len_err": 3.64e-08,
+      "normal_map_max_dev": 0.001031,
+      "normal_neg_z_pct": 0.0,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0,
+      "mean_winding_dot": 0.9998,
+      "bin_bloat_bytes": 0,
+      "orm_roughness_mean": 0.6758,
+      "vertex_ao_meshes": 3,
+      "vertex_ao_mean": 0.8656
+    },
+    "jpg_metrics": {
+      "luma_dynamic_range": 0.7507,
+      "rgb_std": 0.1733,
+      "laplacian_sharpness": 1456.63,
+      "chroma_spread": 0.1083,
+      "luma_entropy_bits": 5.212,
+      "midtone_spread": 0.4248,
+      "rgb_channel_ratio": 1.037,
+      "edge_density": 0.1045,
+      "bytes_per_pixel": 1.852,
+      "min_quadrant_std": 0.1519,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.011,
+      "saturation_mean": 0.357
+    }
+  },
+  "v18_to_v19_upgrades": [
+    "Welded 27 redundant vertices across Level_1..Level_3 (7,086 -> 7,059 verts; GLB 768,520 B -> 767,860 B, -660 B lighter) preserving 3,500/3,500 Hero tris and 1 draw call.",
+    "Upgraded baked COLOR_0 Vertex AO across 3/3 levels synced 1-to-1 with PG28 v19 AuLacLightingV19UBO (1056 B / 66 vec4, slots 62-65): Red River/Co Loa moat refraction waterline bounce (y < 0.90m), Dong Son bronze relief lantern iridescence, and painterly canopy zenith highlight (mean 0.8656).",
+    "Tightened MikkTSpace Gram-Schmidt VEC4 tangent orthogonalization (max_ortho_err 4.88e-08 -> 3.73e-08; max_tangent_len_err 8.32e-08 -> 3.64e-08), verified strict G31 PNG 512x512 pow2 atlases & G32 4-byte buffer alignment (0 bloat), achieving 32/32 GLB + 12/12 JPG = 44/44 PASS on Official Audit Pack v19.0."
+  ]
+}

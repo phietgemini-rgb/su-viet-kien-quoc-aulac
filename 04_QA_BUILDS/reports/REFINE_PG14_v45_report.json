@@ -1,0 +1,258 @@
+{
+  "schema_version": "44.0.0",
+  "task_id": "REFINE_PG14_v45",
+  "asset_id": "PG14",
+  "asset_name": "Crossbow Tower L1-L3 + Turret (Thap No Than / Lien Chau No Co Loa)",
+  "wave": "v45",
+  "milestone": "FINAL 3D asset closing 100% of Wave v45 3D Buildings & Environment models (MILESTONE 160/160 Triad PASS)",
+  "worker_id": "pg05_5d1c",
+  "schedule": "AULAC_PG05",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-20T12:33:00Z",
+  "status": "PASSED",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v45.0.0",
+    "script": "qa_buildings_env_audit_pack_v45.py",
+    "script_file_id": "12JNnNOCLjG2_9raOuQwd_fsvdKUFwhnx",
+    "version": "45.0.0",
+    "triad_total_gates": 160,
+    "triad_passed_gates": 160,
+    "glb_gates": "84/84 PASS",
+    "json_gates": "38/38 PASS",
+    "jpg_gates": "38/38 PASS",
+    "status": "160/160 PASS"
+  },
+  "lighting_ubo": {
+    "name": "AuLacLightingV45UBO",
+    "spec_file": "env_sky_lighting_presets.json",
+    "spec_version": "45.0.0",
+    "spec_file_id": "1X71AKoYJNgRHfGxZxXIgvxEVSB_js-Jg",
+    "std140_bytes": 2720,
+    "vec4_count": 170,
+    "uniform_count": 172,
+    "slots": "166-169",
+    "slot_bindings": {
+      "slot_166": {
+        "offset_bytes": 2656,
+        "uniform": "uCoLoaTerracottaRoofSunWarmth",
+        "freq_hz": 0.5,
+        "aces": 0.872,
+        "rim_mult": 6.46
+      },
+      "slot_167": {
+        "offset_bytes": 2672,
+        "uniform": "uHoangGiangRiverReedDewGlow",
+        "freq_hz": 0.64,
+        "aces": 0.876,
+        "rim_mult": 7.3
+      },
+      "slot_168": {
+        "offset_bytes": 2688,
+        "uniform": "uLacVietBronzeHalberdSpecular",
+        "freq_hz": 0.74,
+        "aces": 0.878,
+        "rim_mult": 7.72
+      },
+      "slot_169": {
+        "offset_bytes": 2704,
+        "uniform": "uCoLoaCitadelWatchfireAmberRim",
+        "freq_hz": 0.8,
+        "aces": 0.88,
+        "rim_mult": 8.2
+      }
+    },
+    "primary_bindings": [
+      "Slot 166 (uCoLoaTerracottaRoofSunWarmth) - L2/L3 terracotta hip-roof warmth",
+      "Slot 168 (uLacVietBronzeHalberdSpecular) - Dong Son bronze Lien Chau No turret & corner braziers",
+      "Slot 169 (uCoLoaCitadelWatchfireAmberRim) - Night siege watchfire rim & parapet torch highlights"
+    ]
+  },
+  "artifacts": {
+    "baseline_glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v43.glb",
+      "bytes": 537836
+    },
+    "output_glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v44.glb",
+      "drive_id": "1CbfnOpLc8tPML53qf39AjmG7pqzOql-h",
+      "view_url": "https://drive.google.com/file/d/1CbfnOpLc8tPML53qf39AjmG7pqzOql-h/view?usp=drivesdk",
+      "bytes": 537836,
+      "delta_bytes": 0,
+      "json_chunk_bytes": 4972,
+      "bin_chunk_bytes": 532836,
+      "bin_delta_bytes": 0,
+      "sha256": "1d8f2469322309f78a196a20b9e57104a9301a9f5a280f0d4c107a454071b9b6"
+    },
+    "contact_sheet_jpg": {
+      "filename": "PG14_crossbow_tower_l1_l3_v44_qa.jpg",
+      "drive_id": "1qLEOHh08qCu4n-TrTVhIfLeg6k0iBQ5Q",
+      "view_url": "https://drive.google.com/file/d/1qLEOHh08qCu4n-TrTVhIfLeg6k0iBQ5Q/view?usp=drivesdk",
+      "bytes": 741823,
+      "resolution": "1600x1200",
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "exif_orientation": 1,
+      "sha256": "8fc4992d445e7e734ccd11f403890aaf727b8d35e1d6ec91306b6c1cf992c136"
+    }
+  },
+  "geometry_and_gpu": {
+    "format": "Unified Single 52-Byte Interleaved Core glTF 2.0 VBO + Unified UINT16 IBO",
+    "buffer_views": 6,
+    "extensions_used": 0,
+    "meshes": 4,
+    "nodes": [
+      "Level_1",
+      "Level_2",
+      "Level_3",
+      "turret"
+    ],
+    "turret_pivot": [
+      0.0,
+      5.74,
+      0.0
+    ],
+    "draw_calls": 1,
+    "triangles": 3376,
+    "vertices": 6932,
+    "radiosity_ao": {
+      "rays_per_vertex": 2048,
+      "bounces": 20,
+      "total_rays": 14196736,
+      "mean_ao": 0.4164,
+      "min_ao": 0.2,
+      "max_ao": 0.8588,
+      "b20_delta": 0.0
+    },
+    "textures": {
+      "count": 4,
+      "format": "4/4 PLTE8 PNG lossless",
+      "total_bytes": 152110
+    },
+    "per_mesh": [
+      {
+        "name": "Level_1_Mesh",
+        "verts": 1517,
+        "tris": 742,
+        "ao_mean": 0.3615,
+        "ao_min": 0.2157,
+        "tbn": {
+          "max_eN": 1.575448571600191e-08,
+          "max_eT": 1.7106753458229207e-08,
+          "max_eNT": 1.5615672754876186e-08,
+          "max_eDet": 1.7106753458229207e-08
+        }
+      },
+      {
+        "name": "Level_2_Mesh",
+        "verts": 1329,
+        "tris": 638,
+        "ao_mean": 0.3703,
+        "ao_min": 0.2,
+        "tbn": {
+          "max_eN": 2.5310765705555127e-08,
+          "max_eT": 1.7106753458229207e-08,
+          "max_eNT": 1.1974652158741605e-08,
+          "max_eDet": 2.5310765705555127e-08
+        }
+      },
+      {
+        "name": "Level_3_Mesh",
+        "verts": 2269,
+        "tris": 1122,
+        "ao_mean": 0.4433,
+        "ao_min": 0.2,
+        "tbn": {
+          "max_eN": 1.3462821524257151e-08,
+          "max_eT": 1.7106753458229207e-08,
+          "max_eNT": 7.184750017152908e-09,
+          "max_eDet": 1.7106753458229207e-08
+        }
+      },
+      {
+        "name": "turret_Mesh",
+        "verts": 1817,
+        "tris": 874,
+        "ao_mean": 0.4624,
+        "ao_min": 0.2,
+        "tbn": {
+          "max_eN": 1.6743785469230943e-08,
+          "max_eT": 2.5374475520756334e-08,
+          "max_eNT": 2.3313482720721534e-08,
+          "max_eDet": 2.480392757853167e-08
+        }
+      }
+    ]
+  },
+  "tbn_optimization": {
+    "algorithm": "Bottleneck-Focused Extreme-Deep 1,000,000-Pair (500+500)x(500+500) (±56 ULP)^3 Strict Pareto-Monotonic Float32 TBN Optimizer",
+    "ulp_radius": 56,
+    "grid_size": "113^3 = 1,442,897",
+    "pairs_per_vertex": 1000000,
+    "improved_vertices": 212,
+    "total_vertices": 6932,
+    "regression_count": 0,
+    "before_v44": {
+      "max_eN": 2.5310765705555127e-08,
+      "max_eT": 2.5374475520756334e-08,
+      "max_eNT": 2.3313482720721534e-08,
+      "max_eDet": 2.5310765705555127e-08
+    },
+    "after_v45": {
+      "max_eN": 2.5181721818867686e-08,
+      "max_eT": 2.4906074314046123e-08,
+      "max_eNT": 1.543087790878417e-08,
+      "max_eDet": 2.5181721818867686e-08
+    },
+    "delta_percent": {
+      "max_eN_pct": -0.51,
+      "max_eT_pct": -1.85,
+      "max_eNT_pct": -33.81,
+      "max_eDet_pct": -0.51
+    },
+    "max_eN": 2.5181721818867686e-08,
+    "max_eT": 2.4906074314046123e-08,
+    "max_eNT": 1.543087790878417e-08,
+    "max_eDet": 2.5181721818867686e-08
+  },
+  "visual_qa": {
+    "inspected_via_view_file": true,
+    "panels": 6,
+    "uncropped_framing_verified": true,
+    "night_emissive_verified": true,
+    "pbr_atlas_verified": true
+  },
+  "version": "45.0.0",
+  "generated_at_utc": "2026-12-20T14:48:05Z",
+  "asset_file": "bld_crossbow_tower_l1_l3_v45.glb",
+  "glb_file": "bld_crossbow_tower_l1_l3_v45.glb",
+  "glb_file_id": "1scKN0TwD3wJUidKVgVhOkPV9h2MdqTDS",
+  "glb_view_url": "https://drive.google.com/file/d/1scKN0TwD3wJUidKVgVhOkPV9h2MdqTDS/view?usp=drivesdk",
+  "glb_bytes": 537836,
+  "glb_delta_bytes": 0,
+  "glb_sha256": "469a461382e0532e28cc6f2cd0e78f7059b60ac1caef01f882b14a9f0190b773",
+  "json_chunk_bytes": 4972,
+  "bin_chunk_bytes": 532836,
+  "bin_delta_bytes": 0,
+  "baseline_glb": "bld_crossbow_tower_l1_l3_v44.glb",
+  "baseline_glb_file_id": "1CbfnOpLc8tPML53qf39AjmG7pqzOql-h",
+  "contact_sheet": "PG14_crossbow_tower_l1_l3_v45_qa.jpg",
+  "contact_sheet_file_id": "1k7DoWLGaicD2Fyl-ZhVI1BquVLz6SrL-",
+  "contact_sheet_view_url": "https://drive.google.com/file/d/1k7DoWLGaicD2Fyl-ZhVI1BquVLz6SrL-/view?usp=drivesdk",
+  "contact_sheet_bytes": 743837,
+  "contact_sheet_sha256": "fc195f4ee9ae7164bf244bcec90e8a8d41abc522013de93fccd0b0acef6e36ac",
+  "lock_file_id": "1Sjtqc537zpOih4V3YsZZLAy_Ew8IEOkw",
+  "pg30_audit_v45": {
+    "name": "Official PG30 Audit Pack v45.0.0",
+    "script": "qa_buildings_env_audit_pack_v45.py",
+    "script_file_id": "12JNnNOCLjG2_9raOuQwd_fsvdKUFwhnx",
+    "version": "45.0.0",
+    "triad_total_gates": 160,
+    "triad_passed_gates": 160,
+    "glb_gates": "84/84 PASS",
+    "json_gates": "38/38 PASS",
+    "jpg_gates": "38/38 PASS",
+    "status": "160/160 PASS"
+  }
+}

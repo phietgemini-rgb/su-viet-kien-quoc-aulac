@@ -1,0 +1,88 @@
+{
+  "task_id": "REFINE_PG07_v22",
+  "asset_id": "PG07",
+  "asset_name": "Ruộng lúa & kho thóc Cổ Loa (L1–L3)",
+  "version": "22.0",
+  "worker_id": "pg07_e22c",
+  "schedule_slot": "AULAC_PG07",
+  "completed_at": "2026-12-18T10:40:10Z",
+  "status": "PASSED",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "previous_baseline": {
+    "task_id": "REFINE_PG07_v21",
+    "glb_file": "bld_rice_farm_l1_l3_v21.glb",
+    "glb_file_id": "1Xq9WUaPUZiHolKbFw39wUeFzg2KRYvjy",
+    "report_file_id": "1FEdW3yXmmlkL_11YdfAaEOBfBy77-N5J",
+    "size_bytes": 1566704
+  },
+  "outputs": {
+    "glb_file": "bld_rice_farm_l1_l3_v22.glb",
+    "glb_file_id": "1fNozK8zHhfSkbgp3fXgq_lNr6mDYddLF",
+    "glb_url": "https://drive.google.com/file/d/1fNozK8zHhfSkbgp3fXgq_lNr6mDYddLF/view?usp=drivesdk",
+    "glb_size_bytes": 1570776,
+    "glb_sha256": "d7bbfcf45e83c14c317d46322af44e74f735f12afcab5631205e42abdf82de6e",
+    "qa_contact_sheet": "PG07_farm_v22_qa.jpg",
+    "qa_file_id": "1APfc2ia0VEVrK86ii5Caqd_yI__W5M09",
+    "qa_url": "https://drive.google.com/file/d/1APfc2ia0VEVrK86ii5Caqd_yI__W5M09/view?usp=drivesdk",
+    "qa_size_bytes": 407186,
+    "qa_sha256": "4f17e2a1a44aa4dfcbe5337bef9e962bd1fa19c3fe07c66792329dc18cffeb41",
+    "lock_file_id": "16E5Os6tQZ82Ueu17ESRU3_-zm5Uh-x1r"
+  },
+  "v22_upgrades": [
+    "Interleaved 48-byte stride Vertex Buffer layout (POSITION 12B + NORMAL 12B + TANGENT 16B + TEXCOORD_0 8B = 48B) across all 12/12 primitives, reducing vertex bufferViews from 48 down to 12 (-75%) for single-cache-line GPU vertex fetches",
+    "Higher PBR texture fidelity enabled by interleaved JSON savings: Albedo JPEG Q86 -> Q88 and Chroma 4:4:4 zero-bleed ORM Q82 -> Q84 while staying strictly within the 1.50 MB GLB budget (1,570,776 B / 1.498 MB)",
+    "Verified 100% positive-Z tangent-space normal maps across all 4x512px Lossless PNGs (normal_map_min_z_byte = 137 >= 129, normal_max_dev = 0.00609)",
+    "Full stride-aware self-readback verification confirming exact 3,500 tris, 6,910 verts, ATVR 1.0000, ACMR 1.9743, 0 degenerate/flipped tris, max_vert_normal_dev = 0.0, max_tangent_ortho_err = 1e-7, pivot min_y = 0.0, 0 NaN/Inf"
+  ],
+  "metrics": {
+    "total_tris": 3500,
+    "total_verts": 6910,
+    "interleaved_vertex_stride_bytes": 48,
+    "vertex_buffer_views_before": 48,
+    "vertex_buffer_views_after": 12,
+    "total_buffer_views": 37,
+    "indexed_uint16_primitives": 12,
+    "explicit_vec4_tangents_primitives": 12,
+    "max_vert_normal_dev": 0.0,
+    "max_tangent_ortho_err": 1e-07,
+    "acmr_fifo32": 1.9743,
+    "atvr_fifo32": 1.0,
+    "degenerate_tris": 0,
+    "flipped_winding_tris": 0,
+    "min_tri_area_m2": 0.000173,
+    "orm_chroma_subsampling": "4:4:4",
+    "albedo_jpeg_q": 88,
+    "orm_jpeg_q": 84,
+    "emissive_jpeg_q": 94,
+    "materials": 4,
+    "embedded_textures": 13,
+    "texture_resolution": "512x512",
+    "normal_maps_lossless_png": 4,
+    "normal_max_dev": 0.00609,
+    "normal_map_min_z_byte": 137,
+    "pivot_min_y": 0.0,
+    "nan_inf_count": 0,
+    "hierarchy": "bld_rice_farm_l1_l3_Root -> [Level_1, Level_2, Level_3]",
+    "levels": {
+      "Level_1": {
+        "tris": 644,
+        "verts": 1270,
+        "draw_calls": 4,
+        "bounds_m": [5.6, 3.176, 5.52]
+      },
+      "Level_2": {
+        "tris": 948,
+        "verts": 1866,
+        "draw_calls": 4,
+        "bounds_m": [5.6, 4.72, 5.75]
+      },
+      "Level_3": {
+        "tris": 1908,
+        "verts": 3774,
+        "draw_calls": 4,
+        "bounds_m": [5.66, 6.26, 5.9]
+      }
+    }
+  },
+  "visual_qa_verified": true
+}

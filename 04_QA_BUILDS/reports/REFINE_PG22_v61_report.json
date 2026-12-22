@@ -1,0 +1,75 @@
+{
+  "job_id": "REFINE_PG22_v61",
+  "task_id": "PG22",
+  "worker_id": "pg22_b494",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at": "2026-12-20T02:30:00Z",
+  "status": "QA_PASS",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "asset": {
+    "filename": "env_banyan_ancient_trees.glb",
+    "folder": "02_ASSETS_3D/environment",
+    "size_bytes": 367168,
+    "size_kb": 358.56,
+    "sha256": "8ea213a88226ae0ebf516d5944d1741500d9f59a3823e6ab6f484fc72c7b87ee",
+    "format": "glTF 2.0 binary (.glb)",
+    "extensions_used": [],
+    "buffer_views": 6,
+    "vertex_buffer_layout": "Unified Single 52-Byte Interleaved Core VBO (P12+N12+UV8+T16+C0_4) + Unified Single UINT16 IBO",
+    "total_triangles": 1492,
+    "poly_budget_max": 1500,
+    "total_vertices": 2417,
+    "draw_calls": 3,
+    "materials": 1,
+    "textures": 4,
+    "nan_inf_count": 0,
+    "up_axis": "+Y",
+    "forward_axis": "+Z",
+    "unit_scale": "1 unit = 1m",
+    "pivot": [0.0, 0.0, 0.0],
+    "creased_normals_max_deg": 35
+  },
+  "textures_embedded_plte8": {
+    "albedo_512_bytes": 67941,
+    "normal_512_bytes": 123429,
+    "orm_512_bytes": 35934,
+    "emissive_256_bytes": 985,
+    "normal_map_max_dev": 0.00001538,
+    "normal_map_rms_dev": 0.00001538,
+    "compression": "PLTE8 5-Ordering Adaptive-Filter Zopfli-60"
+  },
+  "tbn_precision_250000_pair_12ulp_sign_balanced": {
+    "method": "Sign-Balanced Hyper-Deep 250,000-Pair ((250+250) x (250+250) of 15,625) Coupled Joint 3D (+/-12 ULP)^3 Float32 TBN + Balanced Chebyshev Minimax Exact Det",
+    "max_n_unit_err": 4.161e-08,
+    "max_t_unit_err": 3.829e-08,
+    "max_nt_dot": 4.109e-08,
+    "max_det_dev": 5.619e-08
+  },
+  "vertex_ao_radiosity": {
+    "method": "2,048-Ray 16-Bounce Float32 Fixed-Point Converged Sky-Horizon Radiosity COLOR_0",
+    "total_rays": 4950016,
+    "overall_mean": 0.8178,
+    "min": 0.6471,
+    "max": 1.0
+  },
+  "gpu_cache_forsyth_lru32": {
+    "Tree_Banyan_Ancient": {"acmr": 1.564, "atvr": 1.0},
+    "Tree_Kapok_Red": {"acmr": 1.5876, "atvr": 1.0},
+    "Reeds_Riverbank": {"acmr": 1.7473, "atvr": 1.0}
+  },
+  "painterly_v61_upgrades": [
+    "All-time < 359 KB GLB size record: 367,168 B (358.56 KB, -744 B vs v60) with record albedo_512 (67,941 B < 68 KB) & orm_512 (35,934 B < 36 KB) on Unified Single 52B VBO + Unified UINT16 IBO (6 bufferViews, 0 extensions)",
+    "Sign-Balanced Hyper-Deep 250,000-Pair (+/-12 ULP)^3 Float32 TBN + Exact Det Minimization improving all 4 TBN metrics simultaneously vs v60 (DetDev = 5.6187e-08)",
+    "Preserved 2,048-Ray 16-Bounce Float32 Fixed-Point Converged Sky-Horizon Radiosity COLOR_0 AO (4,950,016 rays, mean 0.8178) & Forsyth LRU-32 ATVR=1.0000 3/3",
+    "Painterly v61.0 atlas polish: bark relief power 0.35, 1,128 leaf strokes + 464 sunlit crown highlights, 768 Kapok crimson blossom clusters; 6-panel 1600x1080 JPEG Q95 QA verified visually"
+  ],
+  "qa_contact_sheet": {
+    "filename": "PG22_trees_v61_qa.jpg",
+    "folder": "04_QA_BUILDS/contact_sheets",
+    "resolution": "1600x1080",
+    "size_bytes": 732115,
+    "sha256": "b171d333a880e71b2e102672a62e2b6b8a9c452c12bf99eaf808984c500c9318"
+  },
+  "validation_passed": true
+}

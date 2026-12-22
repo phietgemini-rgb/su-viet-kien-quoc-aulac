@@ -1,0 +1,105 @@
+{
+  "schema_version": "31.0.0",
+  "version": "31.0.0",
+  "task_id": "REFINE_PG11_v31",
+  "asset_id": "PG11",
+  "asset_name": "Doanh Trại Luyện Binh Cổ Loa L1–L3 (Au Lac Barracks L1–L3)",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule_id": "AULAC_PG11",
+  "worker_id": "pg11_4c9d",
+  "account": "phiet.gemini@gmail.com",
+  "status": "DONE",
+  "verdict": "PASS",
+  "wave": "v31",
+  "started_at_utc": "2026-12-19T12:20:40Z",
+  "completed_at_utc": "2026-12-19T12:26:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "supersedes": {
+    "job_id": "REFINE_PG11_v30",
+    "filename": "bld_barracks_l1_l3_v30.glb",
+    "drive_file_id": "1u0TrKARe_fxrjS8u1_m5AMHlh0fIwEtX",
+    "size_bytes": 516668
+  },
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v31.py",
+    "version": "31.0.0",
+    "drive_file_id": "1vjNcPRb9p2v-foN-kBQ_ppjIdnlKD9J4",
+    "drive_url": "https://drive.google.com/file/d/1vjNcPRb9p2v-foN-kBQ_ppjIdnlKD9J4/view?usp=drivesdk",
+    "triad_hard_gates": "104/104 PASS (56/56 GLB + 24/24 JSON + 24/24 JPG)"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_barracks_l1_l3_v31.glb",
+      "drive_file_id": "12nJ_fFIweE_Q_Fh69VUVVkDVEe2sysOe",
+      "drive_url": "https://drive.google.com/file/d/12nJ_fFIweE_Q_Fh69VUVVkDVEe2sysOe/view?usp=drivesdk",
+      "folder": "02_ASSETS_3D/buildings",
+      "size_bytes": 516404,
+      "size_kb": 504.3,
+      "sha256": "10ea79f4e2317e4e42955020acdfaddff7cca5e3d9329b0b046c530331341a7c",
+      "baseline_v30_bytes": 516668,
+      "delta_bytes": -264,
+      "delta_pct": -0.05,
+      "triangles": 3500,
+      "vertices": 7402,
+      "draw_calls": 1,
+      "bin_bloat_bytes": 0,
+      "normal_map_max_dev": 1.5e-05,
+      "png_optimization": {
+        "method": "Bit-Exact 0px-diff Multi-Ordering (Spatial Co-Occurrence 2-Opt TSP / Luma / Morton3D) + Zopfli-50 PLTE8",
+        "orig_png_bytes": 105765,
+        "new_png_bytes": 105079,
+        "delta_png_bytes": -686,
+        "map_bytes": {
+          "albedo": 36393,
+          "normal": 38749,
+          "orm": 24672,
+          "emissive": 5265
+        }
+      },
+      "ray_traced_vertex_ao": {
+        "method": "Per-Level 256-Ray Fibonacci Hemisphere Moller-Trumbore COLOR_0 Vertex AO",
+        "rays_per_vertex": 256,
+        "total_rays": 1894912,
+        "ao_mean": 0.4529
+      },
+      "tbn_refinement": {
+        "method": "3-Pass Float64 Gram-Schmidt Orthonormal TBN",
+        "max_ortho_err": 2.865e-08,
+        "max_unit_dev": 3.885e-08
+      }
+    },
+    "qa_contact_sheet": {
+      "filename": "PG11_barracks_v31_qa.jpg",
+      "drive_file_id": "1YWG3cwS9MLjq9zOJVW3Q6zVlIKCOyaLC",
+      "drive_url": "https://drive.google.com/file/d/1YWG3cwS9MLjq9zOJVW3Q6zVlIKCOyaLC/view?usp=drivesdk",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "size_bytes": 632359,
+      "size_kb": 617.54,
+      "sha256": "a65ab5f3e55b5628819910ff2d0cca1e119b6616edcbd66a60ed59050e904d33",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1",
+      "chroma_444": true,
+      "laplacian_sharpness": 1341.79,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0266,
+      "visual_inspection": "PASS (6 panels verified via view_file: full L1-L3 lineup, L3 royal guard hero, RTS top-down, night siege emissive, 256-ray AO+wireframe, 4-map PBR atlas)"
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV31UBO",
+    "extends": "AuLacLightingV30UBO",
+    "layout": "std140",
+    "total_bytes": 1824,
+    "vec4_slots": 114,
+    "total_uniforms": 116,
+    "source_spec_drive_id": "1X1NezRL5uQHbgUGqqP_qTlpZGCxYvQ0a",
+    "new_slots_110_113": [
+      "Slot 110 (1760 B): uCoLoaLateriteMoatCausticBounce (LFO 0.72 Hz)",
+      "Slot 111 (1776 B): uDongSonLacquerGoldLeafSpec (LFO 0.98 Hz)",
+      "Slot 112 (1792 B): uHoangGiangMorningMistScattering (LFO 1.02 Hz)",
+      "Slot 113 (1808 B): uAuLacSiegeArrowFireTrailRim (LFO 1.08 Hz)"
+    ]
+  },
+  "lock_file_id": "10GEiFhHWfwXe6KVBVr5r_otAiOqF5l_v"
+}

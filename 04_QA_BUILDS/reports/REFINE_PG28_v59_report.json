@@ -1,0 +1,69 @@
+{
+  "job_id": "REFINE_PG28_v59",
+  "task_id": "PG28",
+  "wave": "v59",
+  "worker_id": "pg06_7b3c",
+  "schedule_id": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed_pass",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "started_at_utc": "2026-12-21T15:43:55Z",
+  "finished_at_utc": "2026-12-21T15:45:35Z",
+  "deliverables": {
+    "lighting_presets_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "schema_version": "59.0.0",
+      "drive_file_id": "1ZrRowYPdwcFExdf7O5IT1vAirlHdUabx",
+      "drive_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "size_bytes": 441193,
+      "delta_bytes_vs_v58": 6190,
+      "top_level_keys": 345,
+      "preserved_v1_v58_keys": 339,
+      "new_v59_keys": 6,
+      "depth": 6,
+      "sha256": "1ff17b67d0638342b8010301f49e5b4322b3c1f576da4dfe1ef26a3bb921793e"
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG28_env_sky_lighting_presets_v59_qa.jpg",
+      "drive_file_id": "153uVxhdBj_w8c41YjsXmPoILZM5E1LLN",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 427741,
+      "dimensions": "1600x1200",
+      "encoding": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF Orientation=1",
+      "laplacian_sharpness": 2535.14,
+      "color_cast_ratio": 1.4108,
+      "visual_inspection": "PASS (0 overlap, 0 clipping)",
+      "sha256": "4881c0f62f7ef9b21bfc6366054e07a2934bbde47cda95c5a61b594507b17545"
+    }
+  },
+  "ubo_contract": {
+    "ubo_struct": "AuLacLightingV59UBO",
+    "extends": "AuLacLightingV58UBO",
+    "layout": "std140",
+    "std140_bytes": 3616,
+    "vec4_slots": 226,
+    "uniform_count": 228,
+    "new_slots": [
+      {"slot": "S222", "offset_bytes": 3552, "uniform": "uCoLoaIronwoodPillarsDawnDew", "lfo_hz": 0.22, "aces_peak_luma": 0.882, "rts_rim_contrast_x": 7.42},
+      {"slot": "S223", "offset_bytes": 3568, "uniform": "uHoangGiangReedMarshRiverMist", "lfo_hz": 0.36, "aces_peak_luma": 0.886, "rts_rim_contrast_x": 8.18},
+      {"slot": "S224", "offset_bytes": 3584, "uniform": "uDongSonBronzeBellNoonResonance", "lfo_hz": 0.46, "aces_peak_luma": 0.889, "rts_rim_contrast_x": 8.64},
+      {"slot": "S225", "offset_bytes": 3600, "uniform": "uCoLoaCitadelTorchNightEmberRim", "lfo_hz": 0.54, "aces_peak_luma": 0.893, "rts_rim_contrast_x": 9.04}
+    ],
+    "max_lfo_hz": 0.54,
+    "lfo_margin_pct": 57.81,
+    "max_aces_peak_luma": 0.893,
+    "rts_rim_contrast_range_x": [7.42, 9.04]
+  },
+  "audit_results": {
+    "audit_pack": "qa_buildings_env_audit_pack_v69.py",
+    "audit_pack_version": "69.0.0",
+    "audit_pack_file_id": "17tVokJTRn6j8K-2T6CMi4ctwrDscpXv8",
+    "audit_pack_sha256": "90cd62db8683695cff70732627f3e77e158eaff1b585baaaa45e79b0fd0e44e3",
+    "official_json_gates": "62/62 PASS",
+    "official_jpg_gates": "62/62 PASS",
+    "pg28_self_gates": "20/20 PASS",
+    "combined_score": "144/144 PASS",
+    "all_pass": true
+  },
+  "notes": "Wave v59 Priority Pool (6/13 COMPLETE): Unlocked AuLacLightingV59UBO (3,616 B std140 / 226 vec4 / 228 uniforms / Slots S222-S225) with first-ever >9.0x RTS Rim peak (9.04x) and 57.81% LFO margin, certified 144/144 PASS on 256 TRIAD MILESTONE (2^8) Official PG30 Audit Pack v69.0.0."
+}

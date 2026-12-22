@@ -1,0 +1,88 @@
+{
+  "version": "50.0.0",
+  "job_id": "REFINE_PG30_v50",
+  "task_id": "REFINE_PG30_v50",
+  "worker_id": "pg30_2c06",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "milestone": "MILESTONE_PG30_v50_180_TRIAD_HARD_GATES",
+  "style_contract_version": "2.0.0",
+  "project_config_version": "2.1.0",
+  "audit_pack_version": "50.0.0",
+  "ubo_contract": "AuLacLightingV48UBO",
+  "ubo_size_bytes": 2912,
+  "ubo_vec4_slots": 182,
+  "ubo_uniform_count": 184,
+  "started_at_utc": "2026-12-20T20:13:21Z",
+  "completed_at_utc": "2026-12-20T20:16:14Z",
+  "status": "COMPLETED",
+  "triad_hard_gates": {
+    "total_gates": 180,
+    "glb_gates": 94,
+    "json_gates": 43,
+    "jpg_gates": 43,
+    "delta_vs_v49": 4,
+    "all_pass": true
+  },
+  "new_v50_gates": [
+    "G93_GLB_ASSET_VERSION_EXACT_2_0_AND_REQUIRED_KEYS_GUARD",
+    "G94_GLB_PRIMITIVE_MODE_TRIANGLES_AND_INDEX_DIVISIBLE_BY_3_GUARD",
+    "J43_JSON_NO_EXCESSIVE_ARRAY_NESTING_AND_VALID_UTF8_FILE_GUARD",
+    "I43_JPEG_VALID_SOI_EOI_NO_CORRUPT_RESTART_OR_DNL_MARKER_GUARD"
+  ],
+  "self_tests": {
+    "total_fixtures": 176,
+    "passed_fixtures": 176,
+    "glb_fixtures": 90,
+    "json_fixtures": 45,
+    "jpg_fixtures": 41,
+    "new_v50_fixtures": [
+      "T173_GLB_G93_INVALID_ASSET_VERSION_OR_MISSING_ROOT_KEYS_REJECTED",
+      "T174_GLB_G94_NON_TRIANGLE_MODE_OR_INDICES_NOT_DIV3_REJECTED",
+      "T175_JSON_J43_EXCESSIVE_ARRAY_NESTING_DEPTH_REJECTED",
+      "T176_JPG_I43_UNSUPPORTED_DAC_OR_BAD_DRI_MARKER_REJECTED"
+    ],
+    "all_pass": true
+  },
+  "multi_version_resolver": {
+    "range": "v250->v1",
+    "temp_suffix_guard": true
+  },
+  "live_benchmark": {
+    "glb_asset": "bld_crossbow_tower_l1_l3_v48.glb",
+    "glb_url": "https://drive.google.com/file/d/1Rxwp3U4kYOTs3teqq0Beax6BPg7Ho_ei/view?usp=drivesdk",
+    "glb_size_bytes": 537836,
+    "glb_score": "94/94",
+    "json_asset": "buildings_catalog_v47.json",
+    "json_url": "https://drive.google.com/file/d/1iEziazwY8TSLg3D8EThC_YAQtN82bnYB/view?usp=drivesdk",
+    "json_size_bytes": 772822,
+    "json_score": "43/43",
+    "jpg_asset": "PG30_audit_v50_qa.jpg",
+    "jpg_url": "https://drive.google.com/file/d/1oC4fWdh3MoWwziPGAZ74wb0S9Tk85fw6/view?usp=drivesdk",
+    "jpg_size_bytes": 1056326,
+    "jpg_sha256": "b7231d957be73a8dd5323fa1ae1a9aeb8d32c8f13fc71bf0fb7bb509710206d9",
+    "jpg_resolution": "1600x1200",
+    "jpg_laplacian_sharpness": 12825.86,
+    "jpg_luma_entropy_bits": 4.793,
+    "jpg_score": "43/43",
+    "visual_qa_verified": true
+  },
+  "deliverables": {
+    "audit_pack_py": {
+      "filename": "qa_buildings_env_audit_pack_v50.py",
+      "url": "https://drive.google.com/file/d/1WmP9cNBEHgJbnkgkrHmFahkCpBbGgVZA/view?usp=drivesdk",
+      "size_bytes": 357693,
+      "line_count": 7557,
+      "sha256": "5d5a6fd47b5665b3660b6fbf45327ec0d2537f005a37df87e3763f9b01e1863c"
+    },
+    "contact_sheet_jpg": {
+      "filename": "PG30_audit_v50_qa.jpg",
+      "url": "https://drive.google.com/file/d/1oC4fWdh3MoWwziPGAZ74wb0S9Tk85fw6/view?usp=drivesdk",
+      "size_bytes": 1056326,
+      "sha256": "b7231d957be73a8dd5323fa1ae1a9aeb8d32c8f13fc71bf0fb7bb509710206d9"
+    },
+    "lock_json": {
+      "filename": "REFINE_PG30_v50.lock.json",
+      "url": "https://drive.google.com/file/d/1cf-PSeN2pB6OuVzl-HF7qFR4DeMRjCZK/view?usp=drivesdk"
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "schema_version": "21.0.0",
+  "job_id": "REFINE_PG19_v21",
+  "task_id": "PG19",
+  "wave": "v21",
+  "version": "21.0.0",
+  "asset_name": "Kỳ đài Trống Đồng Ngọc Lũ Hero (Bronze Drum Shrine)",
+  "worker_id": "pg14_153d",
+  "schedule_id": "AULAC_PG14",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-18T17:48:54Z",
+  "completed_at_utc": "2026-12-18T17:51:30Z",
+  "lock_file_id": "1vyKHXD2pETTzsdsPPRksEuQfOwoDEHv3",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v20.py (v20.0.0 — 60 Triad Hard Gates)",
+  "lighting_reference": {
+    "file": "env_sky_lighting_presets.json (v21.0.0)",
+    "file_id": "1nUjHPoMcAssemzKsF2wBJyJHwR8KT7CN",
+    "ubo": "AuLacLightingV21UBO (1184 B / 74 vec4 / 76 uniforms, slots 70-73)"
+  },
+  "status": "PASS",
+  "score": 100.0,
+  "supersedes": {
+    "glb_file": "bld_shrine_bronze_drum_v20.glb",
+    "glb_drive_id": "1rk7lc-_mwDvKCZU1Iitf-zSfhqf2NYWh",
+    "report_file": "REFINE_PG19_v20_report.json",
+    "report_drive_id": "1gzDog0gsE_GmR_3Hn37037vvxAjWJNsa"
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_shrine_bronze_drum_v21.glb",
+      "drive_id": "1u83AHsJcu16GCwwpBStNd_S93iKxgpqL",
+      "url": "https://drive.google.com/file/d/1u83AHsJcu16GCwwpBStNd_S93iKxgpqL/view?usp=drivesdk",
+      "parent_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 807836,
+      "size_kb": 788.9,
+      "delta_vs_v20_bytes": 248,
+      "sha256": "7a224c2ff15c0ce030b4287abd4e7272943af3a6e061eecf8979c483c0ec0a46"
+    },
+    "contact_sheet": {
+      "filename": "PG19_shrine_v21_qa.jpg",
+      "drive_id": "1Tzd2iREYyitHq_pHIt-vffNSQhTS3hLn",
+      "url": "https://drive.google.com/file/d/1Tzd2iREYyitHq_pHIt-vffNSQhTS3hLn/view?usp=drivesdk",
+      "parent_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 409665,
+      "size_kb": 400.06,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB (4:4:4)",
+      "sha256": "65d1ba9cb223e43e31a2be0b0e0360010dd86ca6cdba9f5038f3b50f92cee203"
+    }
+  },
+  "audit_results": {
+    "glb_gates_passed": 34,
+    "glb_gates_total": 34,
+    "jpg_gates_passed": 13,
+    "jpg_gates_total": 13,
+    "total_gates_passed": 47,
+    "total_gates_checked": 47,
+    "glb_metrics": {
+      "total_tris": 3500,
+      "poly_budget": 3500,
+      "total_verts": 4822,
+      "draw_calls": 1,
+      "total_primitives": 4,
+      "min_y": 0.0,
+      "pivot_xz_offset_m": 0.0,
+      "max_ortho_err": 3.38e-08,
+      "max_tangent_len_err": 3.98e-08,
+      "normal_map_max_dev": 0.000138,
+      "normal_neg_z_pct": 0.0,
+      "degen_3d_tris": 0,
+      "degen_uv_tris": 0,
+      "mean_winding_dot": 0.9853,
+      "bin_bloat_bytes": 0,
+      "orm_roughness_mean": 0.5737,
+      "vertex_ao_meshes": 4,
+      "vertex_ao_mean": 0.7745
+    },
+    "jpg_metrics": {
+      "luma_dynamic_range": 0.7539,
+      "rgb_std": 0.1349,
+      "laplacian_sharpness": 1457.2,
+      "chroma_spread": 0.0895,
+      "luma_entropy_bits": 4.444,
+      "midtone_spread": 0.1584,
+      "rgb_channel_ratio": 1.168,
+      "edge_density": 0.0935,
+      "bytes_per_pixel": 1.7069,
+      "min_quadrant_std": 0.1069,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0,
+      "saturation_mean": 0.3308,
+      "color_cast_ratio": 1.1675,
+      "top_border_luma": 0.1382,
+      "bot_border_luma": 0.1382,
+      "visual_inspection": "PASS"
+    }
+  },
+  "v20_to_v21_upgrades": [
+    "Calibrated sculptural semantic COLOR_0 Vertex AO (UINT8 normalized VEC4) across all 4 shrine meshes (vertex_ao_mean 0.8912 -> 0.7745: Shrine_Sun_Plinth 0.7260, Hero_NgocLu_Bronze_Drum 0.7773, Ceremonial_Pavilion_Pillars 0.8050, Sacred_Braziers_Emissive 0.7896) with ground-contact darkening, drum-waist occlusion, and PG28 v21 AuLacLightingV21UBO alignment (slots 70-73).",
+    "Tightened float64 Gram-Schmidt MikkTSpace VEC4 tangent orthogonalization (max_ortho_err 3.52e-08 -> 3.38e-08) while keeping 100% bit-exact lossless 512x512 PNG PBR atlases, 3,500/3,500 Hero tris, 1 draw call, and 0 B BIN bloat.",
+    "Certified PG19 for the first time on Official PG30 v20.0.0 Audit Pack achieving 34/34 GLB (including G33 COLOR_0 format/range & G34 glTF extension/semantic guards) + 13/13 JPG (including I13 color-cast/border guard: 0.0% white/black clip, color_cast_ratio 1.1675) = 47/47 PASS."
+  ]
+}

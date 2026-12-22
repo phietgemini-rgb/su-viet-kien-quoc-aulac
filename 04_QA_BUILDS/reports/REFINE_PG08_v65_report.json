@@ -1,0 +1,98 @@
+{
+  "job_id": "REFINE_PG08_v65",
+  "task_id": "PG08",
+  "worker_id": "pg06_87fa",
+  "account": "phiet.gemini@gmail.com",
+  "version": "65.0.0",
+  "status": "completed",
+  "phase": "phase2_stylized_pbr_v65_mainline_3d_buildings",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "audit_pack": "Official PG30 Audit Pack v81.0.0",
+  "finished_at_utc": "2026-12-22T09:42:25Z",
+  "asset": {
+    "filename": "bld_bronze_foundry_l1_l3_v65.glb",
+    "size_bytes": 418780,
+    "bloat_bytes_vs_v64": 0,
+    "sha256": "dac69d6b38fb70abbc2a9298139171bc3779c2f57d8efd9d9fdaf70d90a83713",
+    "meshes": 3,
+    "tiers": [
+      "Mesh_Level_1",
+      "Mesh_Level_2",
+      "Mesh_Level_3"
+    ],
+    "triangles": 3413,
+    "vertices": 6172,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_layout": "Unified 52B Interleaved VBO + UINT16 IBO",
+    "textures": "4 PLTE8 PNG Lossless (<=512px)",
+    "ubo_sync": "AuLacLightingV65UBO (4,000 B std140 / 250 vec4 / 252 uniforms / Slots S246-S249 / RTS Rim 7.86x-9.40x / ACES 0.899 / LFO <= 0.44 Hz)"
+  },
+  "tbn_optimization": {
+    "algorithm": "4-Pass Progressive Cap-Tightening C++ OpenMP SO(3) Tangent-Disk (61..151) + Orthogonal Circle (4,001..20,001-pt) + +-1/+-2 ULP Strict Pareto Float32 Sniper",
+    "improved_groups": "1223/1866",
+    "improved_vertices": "2201/6172",
+    "regressions": 0,
+    "max_angular_deviation_rad": 0.003449175,
+    "milestone": "HISTORIC FULL GLOBAL QUAD-SUB-7.0e-11",
+    "before_v64": {
+      "norm_err": 1.110441e-10,
+      "tan_err": 1.05987e-10,
+      "ortho_err": 1.31934e-10,
+      "det_err": 1.24565e-10
+    },
+    "after_v65": {
+      "norm_err": 6.74909e-11,
+      "tan_err": 6.369605e-11,
+      "ortho_err": 6.962775e-11,
+      "det_err": 6.500811e-11
+    },
+    "delta_percent": {
+      "norm_err": -39.22,
+      "tan_err": -39.9,
+      "ortho_err": -47.23,
+      "det_err": -47.81
+    },
+    "per_mesh_v65": {
+      "Mesh_Level_1": {
+        "verts": 1014,
+        "tris": 584,
+        "norm_err": 5.4152e-11,
+        "tan_err": 5.6615e-11,
+        "ortho_err": 5.6769e-11,
+        "det_err": 5.7732e-11
+      },
+      "Mesh_Level_2": {
+        "verts": 1520,
+        "tris": 842,
+        "norm_err": 6.7491e-11,
+        "tan_err": 6.3696e-11,
+        "ortho_err": 6.4354e-11,
+        "det_err": 6.2676e-11
+      },
+      "Mesh_Level_3": {
+        "verts": 3638,
+        "tris": 1987,
+        "norm_err": 6.1599e-11,
+        "tan_err": 6.3354e-11,
+        "ortho_err": 6.9628e-11,
+        "det_err": 6.5008e-11
+      }
+    }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG08_bronze_foundry_l1_l3_v65_qa.jpg",
+    "size_bytes": 517231,
+    "sha256": "13c36e2ad427e15beade215ada043cec9be491f6ab50e796e2abd7e520c9f886",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF Orientation=1",
+    "laplacian_sharpness": 2268.34
+  },
+  "audit_results": {
+    "glb_gates": "156/156",
+    "jpg_gates": "74/74",
+    "json_gates": "74/74",
+    "triad_total": "304/304",
+    "self_tests": "300/300"
+  }
+}

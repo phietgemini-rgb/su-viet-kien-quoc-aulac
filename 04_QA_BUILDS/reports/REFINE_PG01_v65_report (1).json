@@ -1,0 +1,70 @@
+{
+  "schema_version": "65.0.0",
+  "task_id": "REFINE_PG01_v65",
+  "asset_id": "PG01",
+  "lane": "DATA_SPEC",
+  "wave": "Wave v65 Mainline Specs",
+  "worker_id": "pg05_7e2b",
+  "schedule_id": "AULAC_PG05",
+  "owner": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-22T09:57:50Z",
+  "status": "PASS",
+  "baseline": {
+    "filename": "aulac_lore_balance_v64.json",
+    "file_size_bytes": 488055,
+    "sha256": "85449e6d7e3ac1c0d1109781946fafd518a530b5cbc01c407b380f3f9791b4f0",
+    "top_level_keys": 407
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "aulac_lore_balance_v65.json",
+      "file_size_bytes": 497243,
+      "sha256": "76f6c80b04b54d5304402d62048b982b960fad9ed2ac5fa1f740123cd9706c88",
+      "top_level_keys": 414,
+      "preserved_v1_v64_keys": 407,
+      "added_v65_keys": 7,
+      "max_depth": 8
+    },
+    "qa_contact_sheet": {
+      "filename": "PG01_aulac_lore_balance_v65_qa.jpg",
+      "file_size_bytes": 454280,
+      "sha256": "75e8145bb5677bc23371acc92a661cb4695b3f41f757105ade1ad5ffe611c35e",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1"
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV65UBO",
+    "std140_bytes": 4000,
+    "vec4_slots": 250,
+    "uniform_count": 252,
+    "new_slots": [
+      "S246",
+      "S247",
+      "S248",
+      "S249"
+    ],
+    "rts_rim_contrast_range_x": [
+      7.86,
+      9.4
+    ],
+    "max_aces_peak_luma": 0.899,
+    "max_lfo_hz": 0.44,
+    "lfo_margin_pct": 65.62
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v81.py",
+    "audit_pack_version": "81.0.0",
+    "audit_pack_sha256": "f0d732c14734c13750d7846f2150d9c98ad10abe416ad8e6e211b8950a580381",
+    "json_gates_passed": 74,
+    "json_gates_total": 74,
+    "jpg_gates_passed": 74,
+    "jpg_gates_total": 74,
+    "pg01_self_gates_passed": 20,
+    "pg01_self_gates_total": 20,
+    "combined_applicable_passed": 168,
+    "combined_applicable_total": 168,
+    "self_tests_passed": 300,
+    "self_tests_total": 300
+  }
+}

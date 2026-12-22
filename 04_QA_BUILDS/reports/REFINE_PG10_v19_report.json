@@ -1,0 +1,79 @@
+{
+  "job_id": "REFINE_PG10_v19",
+  "asset_id": "PG10",
+  "asset_name": "Chợ làng Âu Lạc / Bến trao đổi (L1-L3)",
+  "version": "19.0.0",
+  "worker_id": "pg10_3d44",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "completed_at_utc": "2026-12-18T14:10:00Z",
+  "status": "PASS",
+  "outputs": {
+    "glb": {
+      "file_name": "bld_market_l1_l3.glb",
+      "drive_file_id": "1hSgcd1zEEwNSyHEJm4s85D2DfAU27iWT",
+      "drive_url": "https://drive.google.com/file/d/1hSgcd1zEEwNSyHEJm4s85D2DfAU27iWT/view?usp=drivesdk",
+      "size_bytes": 497152,
+      "size_kb": 485.5,
+      "sha256": "181b08025cc128cd075b674859c54a843768f08d6e0532b5d55e6ac37ab1993f"
+    },
+    "qa_contact_sheet": {
+      "file_name": "PG10_market_qa_v19.jpg",
+      "drive_file_id": "19hpU-6waPAOnHX5iD97Vr8WX4e3PGccM",
+      "drive_url": "https://drive.google.com/file/d/19hpU-6waPAOnHX5iD97Vr8WX4e3PGccM/view?usp=drivesdk",
+      "resolution": "1600x1080",
+      "format": "JPEG_Q95",
+      "size_bytes": 310591,
+      "size_kb": 303.31,
+      "sha256": "9df76eb7fb9fad1810642d40481b099a9615a1511b3614432e5383875b27e84e"
+    }
+  },
+  "telemetry": {
+    "total_triangles": 3135,
+    "budget_triangles": [400, 3500],
+    "total_shared_vertices": 6279,
+    "draw_calls": 1,
+    "shared_material": "mat_aulac_market_pbr_v19",
+    "pbr_atlas_px": 512,
+    "pbr_maps": ["Albedo_JPEG_Q92", "Normal_Tangent_PNG", "ORM_PNG", "Emissive_JPEG_Q90"],
+    "crease_angle_deg": 36.0,
+    "nan_inf_count": 0,
+    "axis_convention": "+Y_UP_+Z_FORWARD_1M",
+    "pivot": [0.0, 0.0, 0.0],
+    "modules": {
+      "Level_1": {
+        "triangles": 742,
+        "vertices": 1490,
+        "size_m": [5.12, 3.78, 4.425],
+        "min_y": 0.0
+      },
+      "Level_2": {
+        "triangles": 839,
+        "vertices": 1685,
+        "size_m": [6.201, 4.9, 4.69],
+        "min_y": 0.0
+      },
+      "Level_3": {
+        "triangles": 1554,
+        "vertices": 3104,
+        "size_m": [7.728, 8.136, 5.62],
+        "min_y": 0.0
+      }
+    }
+  },
+  "v19_upgrades": [
+    "Level_1: thêm biển bến chợ sông kèm cờ lau đầu cầu gỗ và bó gỗ/tre trao đổi phía bờ sau.",
+    "Level_2: thêm giếng đá góc chợ có xà gỗ trục kéo nước và biển hiệu sơn mài chợ huyện chính diện dưới mái hiên.",
+    "Level_3: thêm cặp cột nghi môn thương quán gỗ-đồng khung bậc tam cấp, cặp vò gốm men ngọc/đất nung hai bên tiền sảnh và nâng cấp lên 16 nguồn sáng Emissive ban đêm (bổ sung 2 đèn lồng đồng góc lan can tầng 2)."
+  ],
+  "qa_gates": {
+    "triangle_budget": "PASS",
+    "file_size_under_1_5mb": "PASS",
+    "single_draw_call": "PASS",
+    "smooth_bevel_crease_le_38deg": "PASS",
+    "zero_nan_inf": "PASS",
+    "bottom_center_pivot": "PASS",
+    "visual_inspection_jpg": "PASS"
+  }
+}

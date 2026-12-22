@@ -1,0 +1,148 @@
+{
+  "job_id": "REFINE_PG09_v29",
+  "schema_version": "29.0.0",
+  "version": "29.0.0",
+  "asset_id": "PG09",
+  "asset_name": "Bến Thuyền Sông Hoàng Giang L1–L3 (Hoang Giang River Dock L1–L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "Chạy tự động AULAC PG20",
+  "worker_id": "pg20_5206",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "verdict": "PASS",
+  "started_at_utc": "2026-12-19T09:06:00Z",
+  "completed_at_utc": "2026-12-19T09:10:32Z",
+  "style_contract": "Stylized PBR Painterly Realism v2.0 (ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1)",
+  "baseline": {
+    "filename": "bld_river_dock_l1_l3_v28.glb",
+    "drive_file_id": "1nVuSnDbvjfOczBl7gxy--a8yIs324nEt",
+    "size_bytes": 383244
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v29.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "drive_file_id": "1i2obIGCn5lcxw5EDWeHuMBmT2g1-HZsC",
+      "drive_url": "https://drive.google.com/file/d/PENDING_GLB_ID/view?usp=drivesdk",
+      "size_bytes": 328952,
+      "size_kb": 321.24,
+      "delta_vs_v28_bytes": -54292,
+      "delta_vs_v28_pct": -14.17,
+      "sha256": "072d6b1b32f64b3af8cb3d39637148ea02996d4fad91b9108395baa228060262",
+      "view_url": "https://drive.google.com/file/d/1i2obIGCn5lcxw5EDWeHuMBmT2g1-HZsC/view?usp=drivesdk"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG09_river_dock_v29_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1qvOj77fvdANd0iozw5xsgQpM7sOLtAjl",
+      "drive_url": "https://drive.google.com/file/d/PENDING_JPG_ID/view?usp=drivesdk",
+      "size_bytes": 644793,
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 EXIF=1 Upright",
+      "sha256": "73659a3458316120d5f11ca99f586713d153cb965816d9273faa3768e289245f",
+      "view_url": "https://drive.google.com/file/d/1qvOj77fvdANd0iozw5xsgQpM7sOLtAjl/view?usp=drivesdk"
+    }
+  },
+  "geometry_and_pbr_metrics": {
+    "tiers": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "total_triangles": 2272,
+    "total_vertices": 4441,
+    "draw_calls": 1,
+    "bin_bloat_bytes": 0,
+    "tbn_max_ortho_err": 1.133e-08,
+    "normal_map_max_dev": 1.5e-05,
+    "normal_map_negz_pct": 0.0,
+    "color0_vertex_ao": {
+      "method": "64-Ray Fibonacci Moller-Trumbore Hemisphere Ray-Traced AO",
+      "total_rays": 284224,
+      "tier_means": [
+        0.6857,
+        0.6716,
+        0.653
+      ],
+      "overall_mean": 0.6701
+    },
+    "texture_optimization_bitexact": [
+      {
+        "index": 0,
+        "name": "Tex_PG09_v29_Albedo_Lossless",
+        "old_bytes": 34289,
+        "new_bytes": 31370,
+        "delta_bytes": -2919,
+        "strategy": "spatial_adj",
+        "psnr": "inf"
+      },
+      {
+        "index": 1,
+        "name": "Tex_PG09_v29_Normal_UnitLattice15_Lossless",
+        "old_bytes": 65713,
+        "new_bytes": 17388,
+        "delta_bytes": -48325,
+        "strategy": "spatial_adj",
+        "psnr": "inf"
+      },
+      {
+        "index": 2,
+        "name": "Tex_PG09_v29_ORM_Lossless",
+        "old_bytes": 31551,
+        "new_bytes": 28296,
+        "delta_bytes": -3255,
+        "strategy": "orig_order",
+        "psnr": "inf"
+      },
+      {
+        "index": 3,
+        "name": "Tex_PG09_v29_Emissive_Lossless",
+        "old_bytes": 1179,
+        "new_bytes": 1179,
+        "delta_bytes": 0,
+        "strategy": "baseline_orig",
+        "psnr": "inf"
+      }
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV29UBO",
+    "source_file_id": "1hOmZSkBw_FYsQBVzjh2iaa1Fiw3KAlR4",
+    "layout": "std140",
+    "size_bytes": 1696,
+    "vec4_slots": 106,
+    "total_uniforms": 108,
+    "v29_slots": [
+      "Slot 102: uCoLoaRammedEarthMonsoonSheen",
+      "Slot 103: uDongSonBronzeArrowGlint",
+      "Slot 104: uHoangGiangPaddyTerraceBounce",
+      "Slot 105: uAuLacCitadelBeaconBloom"
+    ]
+  },
+  "audit_results": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v29.py (v29.0.0, 16un2I-J-vDQ3hONAIbTfqY7-lZsqAZvU)",
+    "glb_gates": "52/52 PASS",
+    "jpg_gates": "22/22 PASS",
+    "json_gates": "22/22 PASS",
+    "triad_total": "96/96 PASS"
+  },
+  "drive_artifacts": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v29.glb",
+      "file_id": "1i2obIGCn5lcxw5EDWeHuMBmT2g1-HZsC",
+      "view_url": "https://drive.google.com/file/d/1i2obIGCn5lcxw5EDWeHuMBmT2g1-HZsC/view?usp=drivesdk",
+      "size_bytes": 328952
+    },
+    "qa_contact_sheet": {
+      "filename": "PG09_river_dock_v29_qa.jpg",
+      "file_id": "1qvOj77fvdANd0iozw5xsgQpM7sOLtAjl",
+      "view_url": "https://drive.google.com/file/d/1qvOj77fvdANd0iozw5xsgQpM7sOLtAjl/view?usp=drivesdk",
+      "size_bytes": 644793
+    },
+    "lock": {
+      "filename": "REFINE_PG09_v29.lock.json",
+      "file_id": "1yA9dVveQDbNpuy0XC-HOSVrRZUUH_Wje",
+      "view_url": "https://drive.google.com/file/d/1yA9dVveQDbNpuy0XC-HOSVrRZUUH_Wje/view?usp=drivesdk"
+    }
+  }
+}

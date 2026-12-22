@@ -1,0 +1,90 @@
+{
+  "schema_version": "2.0.0",
+  "task_id": "REFINE_PG11_v66",
+  "wave": "v66",
+  "pool": "WAVE_v66_HOME_FLAGSHIP",
+  "schedule_slot": "AULAC_PG11",
+  "worker_id": "pg11_6f2d",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-22T11:22:00Z",
+  "asset": {
+    "id": "PG11",
+    "name": "Doanh Trai Au Lac L1-L3",
+    "source_file": "bld_barracks_l1_l3_v65.glb",
+    "output_file": "bld_barracks_l1_l3_v66.glb",
+    "drive_file_id": "1hc676U7NVsJ0WNC9UOy5YmlRClhmPxJR",
+    "size_bytes": 514804,
+    "size_delta_bytes": 0,
+    "bin_delta_bytes": 0,
+    "sha256": "084a28f182647cb1ec075b10d4bd2e5e678e48baa38147ca05bf4ae722364667",
+    "triangles": 3500,
+    "vertices": 7402,
+    "tiers": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "index_type": "UINT16",
+    "textures": "4 PLTE8 PNG lossless"
+  },
+  "tbn_strict_pareto_optimization": {
+    "solver": "C++17 OpenMP 3-Pass Progressive Cap-Tightening Strict Pareto Float32 TBN Sniper",
+    "milestone": "FULL GLOBAL QUAD-SUB-1.8e-10 & FIRST-EVER SUB-1.9e-11 ORTHO",
+    "zero_regression": true,
+    "groups_improved": 498,
+    "groups_total": 1226,
+    "verts_improved": 2352,
+    "verts_total": 7402,
+    "max_angular_deviation_rad": 0.0035906432247595666,
+    "elapsed_sec": 6.86,
+    "before_v65": {
+      "N": 1.2357226353287842e-10,
+      "T": 1.5168621914085634e-10,
+      "NT": 2.0786761201208037e-11,
+      "det": 1.931119708586948e-10
+    },
+    "after_v66": {
+      "N": 1.1587419912473251e-10,
+      "T": 1.5168621914085634e-10,
+      "NT": 1.8854584560301646e-11,
+      "det": 1.7665402474165148e-10
+    },
+    "delta_pct": {
+      "N": -6.23,
+      "T": 0.0,
+      "NT": -9.3,
+      "det": -8.52
+    }
+  },
+  "ubo_sync": {
+    "ubo_struct": "AuLacLightingV66UBO",
+    "std140_bytes": 4064,
+    "vec4_count": 254,
+    "uniforms_count": 256,
+    "slots": "S250-S253",
+    "rts_rim_contrast_range": [
+      7.94,
+      9.46
+    ],
+    "max_aces_peak_luma": 0.9,
+    "max_lfo_hz": 0.43
+  },
+  "qa_contact_sheet": {
+    "file_name": "PG11_barracks_l1_l3_v66_qa.jpg",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+    "size_bytes": 438523,
+    "sha256": "af6c60e36c742c02c61ec0ea8d4cec4e72df39cd281ab035dc2998cf3b439bca",
+    "laplacian_sharpness": 1693.33,
+    "visual_inspection": "PASS (0 text overlap, 0 clipping)"
+  },
+  "certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v82.py",
+    "audit_pack_version": "82.0.0",
+    "milestone": "75 JSON & 75 JPG MILESTONE (308/308 Triad Hard Gates)",
+    "glb_gates": "158/158",
+    "jpg_gates": "75/75",
+    "json_gates": "75/75",
+    "triad_total": "308/308 PASS"
+  }
+}

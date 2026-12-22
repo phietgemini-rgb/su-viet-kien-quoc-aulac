@@ -1,0 +1,115 @@
+{
+  "version": "60.0.0",
+  "task_id": "REFINE_PG05_v60",
+  "base_task_id": "PG05",
+  "wave": "v60",
+  "milestone": "DIAMOND WAVE v60 HOME FLAGSHIP (24/30) + GLOBAL QUAD-SUB-4.0e-10 TBN BREAKTHROUGH",
+  "worker_id": "pg05_e8a4",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_name": "Dai Dien An Duong Vuong Co Loa L1-L3 + Emissive FX",
+  "completed_at_utc": "2026-12-21T18:52:00Z",
+  "create_only_compliant": true,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v72.py",
+    "version": "72.0.0",
+    "drive_file_id": "1tdwYisZWRXF7iPmGUMVLCm925hhcz-CK",
+    "triad_score": "268/268 PASS",
+    "glb_gates": "138/138 PASS",
+    "jpg_gates": "65/65 PASS",
+    "json_gates": "65/65 PASS"
+  },
+  "lighting_sync": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "version": "60.0.0",
+    "drive_file_id": "1Y2DQnV4tJGMofMhBx5x2pvRmgvJk4QTi",
+    "ubo_struct": "AuLacLightingV60UBO",
+    "ubo_bytes_std140": 3680,
+    "vec4_slots": 230,
+    "uniform_count": 232,
+    "bound_slots": {
+      "primary_1": {
+        "slot": "S229",
+        "uniform": "uCoLoaRoyalBrazierNightCrimsonRim",
+        "lfo_hz": 0.52,
+        "aces_peak": 0.894,
+        "rts_rim": "9.10x"
+      },
+      "primary_2": {
+        "slot": "S228",
+        "uniform": "uDongSonSunDrumDuskGoldHalo",
+        "lfo_hz": 0.44,
+        "aces_peak": 0.89,
+        "rts_rim": "8.70x"
+      },
+      "primary_3": {
+        "slot": "S226",
+        "uniform": "uCoLoaInnerMoatDawnLotusGlow",
+        "lfo_hz": 0.2,
+        "aces_peak": 0.883,
+        "rts_rim": "7.48x"
+      }
+    }
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v60.glb",
+      "folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "size_bytes": 380960,
+      "delta_bytes_vs_v59": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "589d25b780c3796cc951506880f4c6b04db6378d36cd31df383ac23f79d21dbf",
+      "triangles": 3500,
+      "vertices": 6411,
+      "meshes": 4,
+      "nodes": [
+        "Palace_L1_L3_Root",
+        "Level_1",
+        "Level_2",
+        "Level_3",
+        "Palace_Emissive_FX"
+      ],
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "vbo_stride_bytes": 52,
+      "textures": "4 PLTE8 PNG lossless"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_l1_l3_v60_qa.jpg",
+      "folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "size_bytes": 450109,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "sha256": "a0a826f6794a016c83680ffd71225998647a4d6029eb624c8ef95c9da5839291"
+    }
+  },
+  "tbn_optimization": {
+    "method": "2-Stage Dense 41x41 SO(3) Tangent-Disk + 1,201-pt Orthogonal Circle Strict Pareto Float32 TBN Sniper",
+    "groups_improved": 307,
+    "total_groups": 2214,
+    "vertices_improved": 495,
+    "total_vertices": 6411,
+    "max_angular_shift_rad": 0.0019971,
+    "regressions": 0,
+    "before": {
+      "n_err": 3.9909120452819025e-10,
+      "t_err": 1.0690450746864144e-09,
+      "ortho_err": 3.750672550317802e-10,
+      "det_err": 9.600114037056073e-10
+    },
+    "after": {
+      "n_err": 3.730598052698042e-10,
+      "t_err": 3.6450675811039446e-10,
+      "ortho_err": 3.4072050736355664e-10,
+      "det_err": 3.9269898444160845e-10
+    },
+    "delta_pct": {
+      "n_err_pct": -6.52,
+      "t_err_pct": -65.9,
+      "ortho_err_pct": -9.16,
+      "det_err_pct": -59.09
+    }
+  }
+}
