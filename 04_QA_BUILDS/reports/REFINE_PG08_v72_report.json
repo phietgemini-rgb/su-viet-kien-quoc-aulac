@@ -1,0 +1,146 @@
+{
+  "schema_version": "72.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG08_v72",
+  "milestone": "WAVE_V72_MAINLINE_3D_PG08_V72_PG30_V94_356_TRIAD_PASS",
+  "schedule_slot": "AULAC_PG14",
+  "worker_id": "pg14_b803",
+  "account": "phiet.gemini@gmail.com",
+  "lock_drive_id": "1QIXtH_Q-6KtUxEUZwPNZRMkESZcb5Sd4",
+  "started_at_utc": "2026-12-22T22:39:05Z",
+  "completed_at_utc": "2026-12-22T22:41:04Z",
+  "elapsed_seconds": 20.6,
+  "status": "PASS",
+  "deliverables": {
+    "glb_file": "bld_bronze_foundry_l1_l3_v72.glb",
+    "baseline_drive_id": "1HjKm2a3hQupLAGU5JiPkfoGohjBy_gAl",
+    "baseline_bytes": 418780,
+    "baseline_sha256": "b8bebe64ff6ab1e546a653fe69bb523d28ba86d067007c5503b23cc4701a2be6",
+    "glb_bytes": 418780,
+    "delta_bytes": 0,
+    "glb_sha256": "d81c41a8c4827e06b1977272a2c5cf3b96e153bc0eab2683c835dab6161c3388",
+    "triangles": 3413,
+    "vertices": 6172,
+    "meshes": [
+      "Mesh_Level_1",
+      "Mesh_Level_2",
+      "Mesh_Level_3"
+    ],
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "qa_contact_sheet": "PG08_bronze_foundry_l1_l3_v72_qa.jpg",
+    "qa_contact_sheet_bytes": 420725,
+    "qa_contact_sheet_sha256": "c52b1026ce9c3c3bc9b57a95ad0b891fd1b0c6d2b4a7f764f5ea04b9926c05d3",
+    "qa_contact_sheet_format": "1600x1200 JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "qa_contact_sheet_sharpness": 1228.51
+  },
+  "tbn_optimization": {
+    "solver": "C++17 OpenMP 3-Stage Strict 4/4 Pareto Float32 TBN Sniper",
+    "elapsed_seconds": 0.44,
+    "optimized_groups": 72,
+    "total_groups": 1825,
+    "optimized_vertices": 165,
+    "total_vertices": 6172,
+    "zero_regression": true,
+    "global_before": {
+      "N": 5.4152238249116635e-11,
+      "T": 4.725886348921904e-11,
+      "Ortho": 3.463834774564134e-11,
+      "Det": 3.647016022512162e-11
+    },
+    "global_after": {
+      "N": 5.4152238249116635e-11,
+      "T": 4.725886348921904e-11,
+      "Ortho": 3.463834774564134e-11,
+      "Det": 3.641853485447655e-11
+    },
+    "delta_pct": {
+      "N": 0.0,
+      "T": 0.0,
+      "Ortho": 0.0,
+      "Det": -0.14
+    },
+    "per_mesh": [
+      {
+        "mesh": "Mesh_Level_1",
+        "verts": 1014,
+        "tris": 584,
+        "before": [
+          5.415224e-11,
+          4.725886e-11,
+          2.53087e-11,
+          2.548828e-11
+        ],
+        "after": [
+          5.415224e-11,
+          4.725886e-11,
+          2.516581e-11,
+          2.53052e-11
+        ]
+      },
+      {
+        "mesh": "Mesh_Level_2",
+        "verts": 1520,
+        "tris": 842,
+        "before": [
+          3.078382e-11,
+          3.29039e-11,
+          3.232059e-11,
+          3.189404e-11
+        ],
+        "after": [
+          3.078382e-11,
+          3.29039e-11,
+          3.232059e-11,
+          3.189404e-11
+        ]
+      },
+      {
+        "mesh": "Mesh_Level_3",
+        "verts": 3638,
+        "tris": 1987,
+        "before": [
+          2.834755e-11,
+          2.995582e-11,
+          3.463835e-11,
+          3.647016e-11
+        ],
+        "after": [
+          2.834755e-11,
+          2.995582e-11,
+          3.463835e-11,
+          3.641853e-11
+        ]
+      }
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV72UBO",
+    "std140_bytes": 4448,
+    "vec4_slots": 278,
+    "total_uniforms": 280,
+    "active_slots": [
+      "S274",
+      "S275",
+      "S276",
+      "S277"
+    ],
+    "primary_foundry_slot": "S275_uLacVietFoundryNoonCinnabar",
+    "rts_rim_contrast_range": [
+      8.36,
+      9.88
+    ],
+    "max_aces_peak_luma": 0.906,
+    "max_lfo_hz": 0.37
+  },
+  "official_audit": {
+    "pack_file": "qa_buildings_env_audit_pack_v94.py",
+    "pack_drive_id": "1mG8wkJzUsaOsIFQXyCGc6ci3cNUcWqAO",
+    "pack_version": "94.0.0",
+    "pack_sha256": "8a908914520da70c74e061ae03890a6f6fe2dbbc3464f393ea3428e7c1b6fb3b",
+    "glb_gates": "182/182 PASS",
+    "jpg_gates": "87/87 PASS",
+    "triad_gates": "356/356 PASS",
+    "self_tests": "352/352 PASS"
+  }
+}

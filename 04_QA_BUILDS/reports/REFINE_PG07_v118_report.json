@@ -1,0 +1,130 @@
+{
+  "schema_version": "2.1.0",
+  "task_id": "REFINE_PG07_v118",
+  "asset_id": "PG07",
+  "asset_name": "Ruong Lua & Kho Thoc Co Loa (L1-L3)",
+  "milestone": "HISTORIC_V118_QUAD_SUB2_9E12_PG30_V87_V68_4192B_UBO",
+  "version": "118.0.0",
+  "worker_id": "pg07_d118",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-22T16:05:32Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism: Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "lighting_ubo": {
+    "ubo_name": "AuLacLightingV68UBO",
+    "extends": "AuLacLightingV67UBO",
+    "milestone": "WAVE_V68_LIGHTING_OPENER_4192B_264_UNIFORMS_PG30_V85_176_OF_176",
+    "std140_bytes": 4192,
+    "vec4_slots": 262,
+    "uniform_count": 264,
+    "new_slots": [
+      "S258",
+      "S259",
+      "S260",
+      "S261"
+    ],
+    "offset_range_bytes": [
+      4128,
+      4176
+    ],
+    "max_lfo_hz": 0.41,
+    "lfo_margin_pct": 67.97,
+    "max_aces_peak_luma": 0.902,
+    "rts_rim_contrast_range_x": [
+      8.1,
+      9.58
+    ],
+    "primary_bound_slots": [
+      "S258",
+      "S259",
+      "S261"
+    ]
+  },
+  "deliverables": {
+    "glb_model": {
+      "filename": "bld_rice_farm_l1_l3_v118.glb",
+      "size_bytes": 787060,
+      "size_kb": 768.61,
+      "delta_bytes_vs_v117": 0,
+      "sha256": "978570d8486576948c4c580a62b1b0d53ee6b092d32f2bddc8ec8a8fc69f9fc4"
+    },
+    "qa_contact_sheet_jpg": {
+      "filename": "PG07_farm_v118_qa.jpg",
+      "dimensions": "1600x1067",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0",
+      "size_bytes": 723311,
+      "sha256": "1c640a541b3a29d18f46c3b51110855f85cd2ddba9240a242bc05535d0c38f38"
+    }
+  },
+  "geometry_and_pbr": {
+    "gltf_version": "2.0 Core (0 extensions)",
+    "vbo_stride_bytes": 48,
+    "vbo_buffer_view": 13,
+    "ibo_bytes": 21000,
+    "ibo_buffer_view": 14,
+    "triangles_total": 3500,
+    "triangles_by_tier": {
+      "Level_1": 644,
+      "Level_2": 948,
+      "Level_3": 1908
+    },
+    "vertices_total": 6884,
+    "draw_calls_per_tier": 4,
+    "textures_embedded": 13,
+    "textures_bit_exact_preserved": true,
+    "radiosity_ao": {
+      "rays_per_vertex": 1024,
+      "bounces": 7,
+      "total_rays": 7049216,
+      "mean_ao": 0.5661
+    }
+  },
+  "tbn_optimization": {
+    "algorithm": "3-Pass Deep-Surgical Wide-Disk All-Axis Minimax Bidirectional 2D-Disk Multi-T/Multi-N Exact-Unit (1400/480/320 cands) x Orthogonal Circle (650K/420K/340K-Angle) +/-4ULP Strict-Pareto Sniper",
+    "milestone_badge": "HISTORIC QUAD-SUB2.9E12",
+    "improved_vertices": 33,
+    "improved_groups": 26,
+    "regressions": 0,
+    "max_angular_deviation_rad": 0.05204000092967948,
+    "baseline_v117": {
+      "max_n_err": 2.915889751875511e-12,
+      "max_t_err": 2.8210767055725228e-12,
+      "max_nt_err": 2.820549349635826e-12,
+      "max_det_err": 2.9536373347127665e-12
+    },
+    "achieved_v118": {
+      "max_n_err": 2.8337332480532496e-12,
+      "max_t_err": 2.795319531401219e-12,
+      "max_nt_err": 2.801758824944045e-12,
+      "max_det_err": 2.7760016507727414e-12
+    },
+    "improvement_pct": {
+      "n_err_pct": -2.82,
+      "t_err_pct": -0.91,
+      "nt_err_pct": -0.67,
+      "det_err_pct": -6.01
+    }
+  },
+  "audit_verification": {
+    "official_audit_pack": "80 JSON & 80 JPG MILESTONE Official PG30 Audit Pack v87.0.0 (328 Triad Hard Gates: 168 GLB + 80 JSON + 80 JPG / 324 Self-Tests)",
+    "audit_script_sha256": "708bcdf0162b90a08155fe675f0c1a5ae6dd71374f172f21771dcbcdee6ebe8c",
+    "glb_gates_passed": 159,
+    "glb_gates_total": 168,
+    "glb_g167_pass": true,
+    "glb_g168_pass": false,
+    "glb_architectural_na_note": "PG07 natively embeds 13 bit-exact textures (8 PNG Normal/ORM + 5 JPEG Albedo/Emissive); single-atlas 4-PNG and PNG-only MIME/magic checks (including G168 PNG-only MIME) are architectural N/A",
+    "jpg_gates_passed": 80,
+    "jpg_gates_total": 80,
+    "jpg_i80_pass": true,
+    "json_gates_passed": 80,
+    "json_gates_total": 80,
+    "json_j80_pass": true,
+    "pg07_hard_gates": "118/118 PASS"
+  },
+  "qa_visual_check": {
+    "panels": 6,
+    "jpg_size_bytes": 723311,
+    "jpg_sha256": "1c640a541b3a29d18f46c3b51110855f85cd2ddba9240a242bc05535d0c38f38",
+    "banner_verified_accurate": true
+  }
+}

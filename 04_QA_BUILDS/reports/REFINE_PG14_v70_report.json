@@ -1,0 +1,136 @@
+{
+  "schema_version": "2.1.0",
+  "task_id": "REFINE_PG14_v70",
+  "asset_id": "PG14",
+  "asset_name": "Tháp Nỏ Liên Châu Cổ Loa L1–L3 + Turret",
+  "category": "buildings",
+  "wave": "v70",
+  "version": "70.0.0",
+  "status": "COMPLETED",
+  "worker_id": "pg11_3b7c",
+  "schedule_slot": "AULAC_PG11",
+  "account": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-22T19:33:15Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v91.py",
+    "version": "91.0.0",
+    "milestone": "340 SELF-TESTS MILESTONE",
+    "drive_file_id": "1AsgvOwurLhqUus5HYgxFw5XFCqZtRZmg",
+    "triad_gates": "344/344 PASS (176 GLB + 84 JSON + 84 JPG)",
+    "self_tests": "340/340 PASS"
+  },
+  "lighting_ubo": {
+    "name": "AuLacLightingV70UBO",
+    "std140_bytes": 4320,
+    "vec4_count": 270,
+    "uniform_count": 272,
+    "active_slots": "S266-S269",
+    "rts_rim_range": "8.24x-9.72x",
+    "max_aces_peak_luma": 0.904,
+    "max_lfo_hz": 0.39,
+    "lfo_margin_pct": 69.53,
+    "source_report_id": "1s-qARQ5fu9q2aquhV0iz7vnRjtOteP2v"
+  },
+  "source_baseline": {
+    "task_id": "REFINE_PG14_v69",
+    "glb_filename": "bld_crossbow_tower_l1_l3_v69.glb",
+    "glb_drive_id": "1qedqtMVNQLLHw6zzkRvCxto1iYoIB54H",
+    "report_drive_id": "1mZVCf5HIXlj39ru0tWFDyY9epLrJTV_B",
+    "glb_size_bytes": 537836
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v70.glb",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_file_id": "1PzwQjfUtFJa-hMVrs6ikIVIJPii8_wGF",
+      "view_url": "https://drive.google.com/file/d/1PzwQjfUtFJa-hMVrs6ikIVIJPii8_wGF/view?usp=drivesdk",
+      "size_bytes": 537836,
+      "size_delta_bytes": 0,
+      "bin_delta_bytes": 0,
+      "sha256": "cff1064898e0036de5da7ee16ee1b1ded9dff9a35b21ea53482803360ae1c457",
+      "audit_gates": "176/176",
+      "audit_pass": true
+    },
+    "qa_contact_sheet": {
+      "filename": "PG14_crossbow_tower_l1_l3_v70_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1A6pKOtK8i9462Ci1Y_F6XSXXo__uzp9J",
+      "view_url": "https://drive.google.com/file/d/1A6pKOtK8i9462Ci1Y_F6XSXXo__uzp9J/view?usp=drivesdk",
+      "size_bytes": 426002,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "laplacian_sharpness": 1726.06,
+      "sha256": "bfe9b65b13ae54c9a990898a4aee69c8a260df47d97ffad6ba3fc8249f53ab5c",
+      "audit_gates": "84/84",
+      "audit_pass": true,
+      "visual_qa_verified": true
+    }
+  },
+  "geometry_budget": {
+    "triangles": 3376,
+    "vertices": 6932,
+    "meshes": [
+      "Level_1_Mesh",
+      "Level_2_Mesh",
+      "Level_3_Mesh",
+      "turret_Mesh"
+    ],
+    "mesh_count": 4,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B Interleaved VBO + UINT16 IBO",
+    "textures": "4 PLTE8 PNG lossless",
+    "extensions": 0
+  },
+  "tbn_optimization": {
+    "method": "C++17 OpenMP 7-Pass Strict Pareto Float32 TBN Sniper (4 global + 3 bottleneck-breaker passes)",
+    "zero_regression_verified": true,
+    "groups_improved": 496,
+    "groups_total": 1485,
+    "verts_improved": 2061,
+    "verts_total": 6932,
+    "max_ang_rad": 0.01678144896920348,
+    "elapsed_sec": 10.41,
+    "before": {
+      "N": 1.4726220243233e-11,
+      "T": 1.4776180279341133e-11,
+      "NT": 1.5451417922918154e-11,
+      "det": 1.684141714974885e-11
+    },
+    "after": {
+      "N": 1.4726220243233e-11,
+      "T": 1.446576192165594e-11,
+      "NT": 1.538502658604557e-11,
+      "det": 1.684141714974885e-11
+    },
+    "per_mesh_after": {
+      "Level_1_Mesh": {
+        "N": 1.4726220243233e-11,
+        "T": 1.4457768315878639e-11,
+        "NT": 1.538502658604557e-11,
+        "det": 1.684141714974885e-11
+      },
+      "Level_2_Mesh": {
+        "N": 1.1967760116249337e-11,
+        "T": 1.4155787653180596e-11,
+        "NT": 1.2760847933890318e-11,
+        "det": 1.4665046954576155e-11
+      },
+      "Level_3_Mesh": {
+        "N": 1.3894663197788759e-11,
+        "T": 1.4446666085632387e-11,
+        "NT": 1.461364362853601e-11,
+        "det": 1.463518195521374e-11
+      },
+      "turret_Mesh": {
+        "N": 1.3354206629401233e-11,
+        "T": 1.446576192165594e-11,
+        "NT": 1.501876401022173e-11,
+        "det": 1.4784284907420897e-11
+      }
+    }
+  },
+  "summary": "Hoàn thành 100% tài sản 3D cuối cùng của Wave v70 (REFINE_PG14_v70 — Tháp Nỏ Liên Châu Cổ Loa L1–L3 + Turret), bảo toàn 537,836 B (+0 B bloat & +0 B BIN), tối ưu 496/1,485 nhóm TBN (2,061/6,932 đỉnh) với 0 thoái lui, đồng bộ AuLacLightingV70UBO S266–S269 và đạt 344/344 Triad Hard Gates PASS trên Official PG30 Audit Pack v91.0.0."
+}

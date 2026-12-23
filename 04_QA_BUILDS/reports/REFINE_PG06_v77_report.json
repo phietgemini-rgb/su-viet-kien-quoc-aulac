@@ -1,0 +1,124 @@
+{
+  "schema_version": "103.0.0",
+  "version": "77.0.0",
+  "task_id": "REFINE_PG06_v77",
+  "asset_slot": "PG06",
+  "wave": "v77",
+  "wave_milestone": "WAVE_V77_MAINLINE_3D_BUILDINGS_200_GLB_GRAND_MILESTONE_PG30_V103_392_TRIAD_PASS",
+  "worker_id": "pg20_1db4",
+  "schedule_name": "AULAC_PG20",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-23T08:11:43Z",
+  "completed_at_utc": "2026-12-23T08:14:12Z",
+  "elapsed_seconds": 38.25,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v103.0.0",
+    "milestone": "200 GLB GRAND MILESTONE (392 TRIAD / 388 SELF-TESTS)",
+    "script_filename": "qa_buildings_env_audit_pack_v103.py",
+    "drive_id": "14wmurkowvmYCvijZX7F_W6Iy8CnvD7JC",
+    "sha256": "008a14793a68f1b115b8777a1d73141ee3e92d26e325aea6a64ee7bd531f70a2",
+    "glb_gates_passed": 200,
+    "glb_gates_total": 200,
+    "jpg_gates_passed": 96,
+    "jpg_gates_total": 96,
+    "json_gates_passed": 96,
+    "json_gates_total": 96,
+    "triad_passed": 392,
+    "triad_total": 392,
+    "self_tests_passed": 388,
+    "self_tests_total": 388
+  },
+  "asset_metadata": {
+    "category": "buildings",
+    "asset_title": "Au Lac Stilt House L1-L3 (Co Loa Village)",
+    "baseline_version": "76.0.0",
+    "baseline_filename": "bld_house_l1_l3_v76.glb",
+    "baseline_drive_id": "1wZVxw4tMYpebp3E_4BkwJEwoNiksd32h",
+    "baseline_size_bytes": 482668,
+    "baseline_sha256": "50918da90fd1a9f09480f939c60878b9aa69ecf4477cd53d1543c06e4c93f649",
+    "output_filename": "bld_house_l1_l3_v77.glb",
+    "output_size_bytes": 482668,
+    "delta_vs_v76_bytes": 0,
+    "output_sha256": "57dc1842a40c33c0b9fc12ceb886e5c64973ea8cd1095d012a2e48b4b4e1725c",
+    "triangles_total": 3500,
+    "vertices_total": 6838,
+    "meshes_count": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "textures": "4x PLTE8 PNG lossless",
+    "qa_image_filename": "PG06_house_l1_l3_v77_qa.jpg",
+    "qa_image_size_bytes": 571801,
+    "qa_image_sha256": "6f20ad880fc1651f31948179fce1603fa46fbd7dbf420b623ff26e3e62c71d3f",
+    "qa_image_sharpness": 2589.02,
+    "lock_drive_id": "1uA5s1hrFNicFZtvLZitL-PcdBeI9XzbV"
+  },
+  "tbn_optimization": {
+    "method": "4-Pass C++17 OpenMP Float32 Strict-Pareto TBN Sniper (0 Regressions)",
+    "groups_total": 2139,
+    "groups_optimized": 215,
+    "vertices_optimized": 320,
+    "max_angle_shift_rad": 0.00366876,
+    "baseline": {
+      "norm_err": 2.4240165430455818e-11,
+      "tang_err": 2.3958168782201028e-11,
+      "ortho_err": 3.401645631839756e-11,
+      "det_err": 1.5511147921642987e-11
+    },
+    "final": {
+      "norm_err": 2.4240165430455818e-11,
+      "tang_err": 2.1441071140770873e-11,
+      "ortho_err": 3.354388988796586e-11,
+      "det_err": 1.4694023775518872e-11
+    },
+    "pct_delta": {
+      "norm": 0.0,
+      "tang": -10.51,
+      "ortho": -1.39,
+      "det": -5.27
+    },
+    "per_mesh": {
+      "House_Stilt_Thatch_L1": {
+        "verts": 1833,
+        "N": 1.751354616885692e-11,
+        "T": 2.116373742921951e-11,
+        "NT": 2.566835632933362e-11,
+        "det": 9.666489830806313e-12
+      },
+      "House_LimWood_Veranda_L2": {
+        "verts": 1998,
+        "N": 1.518607462003274e-11,
+        "T": 2.1441071140770873e-11,
+        "NT": 3.354388988796586e-11,
+        "det": 1.3952172750464342e-11
+      },
+      "House_Noble_LacHau_L3": {
+        "verts": 3007,
+        "N": 2.4240165430455818e-11,
+        "T": 1.851752085002545e-11,
+        "NT": 2.431546630710102e-11,
+        "det": 1.4694023775518872e-11
+      }
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV77UBO",
+    "std140_bytes": 4768,
+    "vec4_slots": 298,
+    "uniform_count": 300,
+    "slots": [
+      "S294",
+      "S295",
+      "S296",
+      "S297"
+    ],
+    "rts_rim_contrast_range_x": [
+      8.68,
+      10.28
+    ],
+    "max_lfo_hz": 0.32,
+    "lfo_margin_pct": 75.0,
+    "max_aces_peak_luma": 0.908
+  },
+  "status": "PASS"
+}

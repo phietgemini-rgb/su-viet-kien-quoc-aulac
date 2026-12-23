@@ -1,0 +1,132 @@
+{
+  "schema_version": "72.0.0",
+  "version": "72.0.0",
+  "task_id": "REFINE_PG06_v72",
+  "asset_slot": "PG06",
+  "wave": "v72",
+  "wave_milestone": "WAVE_V72_HOME_FLAGSHIP_PG06_PG30_V94_356_TRIAD_352_SELF_TESTS_PASS",
+  "worker_id": "pg06_143f",
+  "schedule_name": "AULAC PG06",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-22T22:35:52Z",
+  "completed_at_utc": "2026-12-22T22:37:25Z",
+  "elapsed_seconds": 1.61,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v94.0.0",
+    "milestone": "WAVE v72 GUARD (356 TRIAD / 352 SELF-TESTS)",
+    "script_filename": "qa_buildings_env_audit_pack_v94.py",
+    "drive_id": "1mG8wkJzUsaOsIFQXyCGc6ci3cNUcWqAO",
+    "sha256": "8a908914520da70c74e061ae03890a6f6fe2dbbc3464f393ea3428e7c1b6fb3b",
+    "glb_gates_passed": 182,
+    "glb_gates_total": 182,
+    "json_gates_passed": 87,
+    "json_gates_total": 87,
+    "jpg_gates_passed": 87,
+    "jpg_gates_total": 87,
+    "triad_passed": 356,
+    "triad_total": 356,
+    "self_tests_passed": 352,
+    "self_tests_total": 352
+  },
+  "asset_metadata": {
+    "category": "buildings",
+    "asset_name": "Nha San Dan Lac Viet Co Loa L1-L3",
+    "baseline_version": "71.0.0",
+    "baseline_filename": "bld_house_l1_l3_v71.glb",
+    "baseline_drive_id": "12uTh_-sXPJKgi9-Rka8FiVLkaTzXDfxW",
+    "baseline_size_bytes": 482668,
+    "output_filename": "bld_house_l1_l3_v72.glb",
+    "output_size_bytes": 482668,
+    "delta_bytes": 0,
+    "json_chunk_bytes": 4180,
+    "bin_chunk_bytes": 478460,
+    "output_sha256": "a6572aa3f630746c9f4fb0f06ecad411189db86fccdcc55246584093f7b8965f",
+    "triangles": 3500,
+    "vertices": 6838,
+    "tiers_count": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "qa_image_filename": "PG06_house_l1_l3_v72_qa.jpg",
+    "qa_image_size_bytes": 444489,
+    "qa_image_sha256": "858c265435534194a6afcff3ce3dc5656a5d44e74d4fbfcef82c7d90ad80eda5",
+    "lock_drive_id": "127MNAQoDbN10MLgb58bsJv61h-S65r9Z"
+  },
+  "tbn_optimization": {
+    "solver": "C++17 OpenMP Global-Ceiling-Aware Sphere-Lattice + Dual-3x3x3 ULP Strict Non-Regression Sniper",
+    "solver_seconds": 0.75,
+    "optimized_groups": 37,
+    "total_groups": 2139,
+    "optimized_vertices": 49,
+    "total_vertices": 6838,
+    "max_angular_deviation_rad": 0.005499487,
+    "zero_regression": true,
+    "before": {
+      "n_dev": 2.7885249664905132e-11,
+      "t_dev": 3.311884100298812e-11,
+      "nt_ortho": 3.815958660169372e-11,
+      "det_dev": 4.1053160870774263e-11
+    },
+    "after": {
+      "n_dev": 2.7885249664905132e-11,
+      "t_dev": 3.2985392195428176e-11,
+      "nt_ortho": 3.699202055784667e-11,
+      "det_dev": 4.0666137124389934e-11
+    },
+    "delta_pct": {
+      "n_dev": 0.0,
+      "t_dev": -0.4,
+      "nt_ortho": -3.06,
+      "det_dev": -0.94
+    },
+    "per_mesh": [
+      {
+        "name": "House_Stilt_Thatch_L1",
+        "verts": 1833,
+        "tris": 986,
+        "dn": 2.3817392502678558e-11,
+        "dt": 2.745403904214072e-11,
+        "nt": 3.1341929052075557e-11,
+        "dd": 3.224154276892932e-11
+      },
+      {
+        "name": "House_LimWood_Veranda_L2",
+        "verts": 1998,
+        "tris": 1006,
+        "dn": 2.610489602261623e-11,
+        "dt": 2.950040212112981e-11,
+        "nt": 3.699202055784667e-11,
+        "dd": 3.83177933827028e-11
+      },
+      {
+        "name": "House_Noble_LacHau_L3",
+        "verts": 3007,
+        "tris": 1508,
+        "dn": 2.7885249664905132e-11,
+        "dt": 3.2985392195428176e-11,
+        "nt": 3.4649616509341286e-11,
+        "dd": 4.0666137124389934e-11
+      }
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV72UBO",
+    "spec_sha256": "747dd892c3673a909a47c8cb4ade81bdf3b2f9f55c94d0f8487d66f383618d21",
+    "std140_bytes": 4448,
+    "vec4_slots": 278,
+    "uniform_count": 280,
+    "new_slots": [
+      "S274",
+      "S275",
+      "S276",
+      "S277"
+    ],
+    "rts_rim_contrast_range_x": [
+      8.36,
+      9.88
+    ],
+    "max_lfo_hz": 0.37,
+    "lfo_margin_pct": 71.09,
+    "max_aces_peak_luma": 0.906
+  },
+  "status": "PASS"
+}

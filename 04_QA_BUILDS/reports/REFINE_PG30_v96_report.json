@@ -1,0 +1,113 @@
+{
+  "version": "96.0.0",
+  "job_id": "REFINE_PG30_v96",
+  "task_id": "PG30",
+  "milestone": "360 SELF-TESTS MILESTONE",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_6db2",
+  "account": "phiet.gemini@gmail.com",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "lighting_ubo_contract": {
+    "ubo_name": "AuLacLightingV72UBO",
+    "std140_bytes": 4448,
+    "vec4_count": 278,
+    "uniform_count": 280,
+    "slots": "S274-S277",
+    "rts_rim_range": "8.36x-9.88x",
+    "lfo_max_hz": 0.37,
+    "aces_white_point": 0.906
+  },
+  "status": "completed",
+  "started_at_utc": "2026-12-23T00:00:39Z",
+  "completed_at_utc": "2026-12-23T00:02:33Z",
+  "triad_summary": {
+    "glb_gates_passed": 186,
+    "glb_gates_total": 186,
+    "json_gates_passed": 89,
+    "json_gates_total": 89,
+    "jpg_gates_passed": 89,
+    "jpg_gates_total": 89,
+    "triad_gates_passed": 364,
+    "triad_gates_total": 364,
+    "self_tests_passed": 360,
+    "self_tests_total": 360,
+    "resolver_range": "v480 -> v1",
+    "all_pass": true
+  },
+  "new_gates_v96": [
+    {
+      "gate": "G185_GLB_MESHES_NON_EMPTY_PRIMITIVES_AND_POSITION_ATTR_GUARD",
+      "self_test": "T357_GLB_G185_MESH_EMPTY_PRIMITIVES_REJECTED",
+      "scope": "GLB",
+      "rule": "glTF meshes list is non-empty, every mesh has non-empty primitives with valid POSITION accessor."
+    },
+    {
+      "gate": "G186_GLB_BUFFER_VIEWS_POSITIVE_LEN_AND_BUFFER_IN_BOUNDS_GUARD",
+      "self_test": "T358_GLB_G186_BUFFER_VIEW_OUT_OF_BOUNDS_LEN_REJECTED",
+      "scope": "GLB",
+      "rule": "All glTF bufferViews have positive byteLength and stay strictly within referenced buffer bounds."
+    },
+    {
+      "gate": "J89_JSON_OBJECT_BRACES_AND_ZERO_REPLACEMENT_CHAR_GUARD",
+      "self_test": "T359_JSON_J89_UTF8_REPLACEMENT_CHAR_REJECTED",
+      "scope": "JSON",
+      "rule": "Stripped JSON text starts with '{', ends with '}', and has zero UTF-8 replacement chars."
+    },
+    {
+      "gate": "I89_JPEG_VALID_ASPECT_RATIO_AND_NON_DEGENERATE_DIMS_GUARD",
+      "self_test": "T360_JPG_I89_EXTREME_ASPECT_RATIO_REJECTED",
+      "scope": "JPG",
+      "rule": "Decoded JPEG dimensions stay in [64, 4096] with aspect ratio strictly in [0.25, 4.0]."
+    }
+  ],
+  "live_benchmarks": {
+    "live_glb": {
+      "filename": "bld_dyke_sluice_v73.glb",
+      "drive_file_id": "1EHMFpLFj-1MnlJZnvTR4SBqUb_zwJ9jA",
+      "size_bytes": 561396,
+      "gates_passed": 186,
+      "gates_total": 186,
+      "total_tris": 3500,
+      "total_verts": 7170,
+      "draw_calls": 1,
+      "bin_bloat_bytes": 0,
+      "max_ortho_err": 4.22e-11,
+      "normal_map_max_dev": 1.5e-05,
+      "sha256": "a25889b5496389c0695a633060e8800d2245d078f03ef9bed69f3dd17ee1ebdc"
+    },
+    "live_json": {
+      "filename": "audio_sfx_spec_v72.json",
+      "drive_file_id": "1Osc_07ZjRuB7RBEdVsQC7FVMWkwgA7q1",
+      "size_bytes": 644470,
+      "gates_passed": 89,
+      "gates_total": 89,
+      "top_level_keys": 334,
+      "depth": 7,
+      "sha256": "0c1e3733a99991940e4cca741b0b014e4cc2dd6117be07a5d9cce7d6576e6d08"
+    }
+  },
+  "deliverables": {
+    "audit_pack": {
+      "filename": "qa_buildings_env_audit_pack_v96.py",
+      "size_bytes": 709642,
+      "lines": 14676,
+      "sha256": "326d5fcacf7f814092a8a0b528bd29967135a91495aa24864fdf91b83283f917"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v96_qa.jpg",
+      "size_bytes": 1065159,
+      "dimensions": "1600x1200",
+      "laplacian_sharpness": 11173.54,
+      "edge_density": 0.3112,
+      "bytes_per_pixel": 4.4382,
+      "chroma_444": true,
+      "gates_passed": 89,
+      "gates_total": 89,
+      "sha256": "6af7cc18420880bea7972aee1f6acca2a9b2dface6b8a6350c7feb4b138521e4"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG30_v96.lock.json",
+      "drive_file_id": "11szHah4QzLCca14Nd9mNAxK9DGkEsjzE"
+    }
+  }
+}

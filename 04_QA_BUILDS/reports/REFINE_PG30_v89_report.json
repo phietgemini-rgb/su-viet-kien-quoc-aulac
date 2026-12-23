@@ -1,0 +1,145 @@
+{
+  "version": "89.0.0",
+  "job_id": "REFINE_PG30_v89",
+  "milestone": "WAVE v69 UBO GUARD",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_d12a",
+  "started_at_utc": "2026-12-22T17:22:22Z",
+  "completed_at_utc": "2026-12-22T17:24:49Z",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "lighting_ubo": {
+    "name": "AuLacLightingV69UBO",
+    "size_bytes_std140": 4256,
+    "vec4_count": 266,
+    "uniform_count": 268,
+    "slots": "S262-S265",
+    "rts_rim_range": "8.18x-9.64x",
+    "lfo_max_hz": 0.4,
+    "aces_exposure": 0.903
+  },
+  "resolver": "v445 -> v1",
+  "triad_summary": {
+    "glb_gates_passed": 172,
+    "glb_gates_total": 172,
+    "json_gates_passed": 82,
+    "json_gates_total": 82,
+    "jpg_gates_passed": 82,
+    "jpg_gates_total": 82,
+    "triad_passed": 336,
+    "triad_total": 336,
+    "self_tests_passed": 332,
+    "self_tests_total": 332,
+    "all_pass": true
+  },
+  "new_gates_v89": [
+    "G171_GLB_NODE_TRS_UNIT_QUATERNION_AND_POSITIVE_FINITE_SCALE_GUARD",
+    "G172_GLB_ACCESSOR_BYTEOFFSET_COMPONENT_ALIGNED_AND_NONNEGATIVE_GUARD",
+    "J82_JSON_NO_DUPLICATE_OBJECT_KEYS_RECURSIVE_GUARD",
+    "I82_JPEG_SOF0_444_SAMPLING_AND_VALID_QUANT_TABLE_SELECTORS_GUARD"
+  ],
+  "new_self_tests_v89": [
+    "T329_GLB_G171_NODE_NEGATIVE_SCALE_REJECTED",
+    "T330_GLB_G172_ACCESSOR_MISALIGNED_BYTEOFFSET_REJECTED",
+    "T331_JSON_J82_DUPLICATE_OBJECT_KEY_REJECTED",
+    "T332_JPG_I82_SOF0_INVALID_QUANT_SELECTOR_REJECTED"
+  ],
+  "live_benchmarks": {
+    "glb": {
+      "filename": "bld_wall_straight_corner_v69.glb",
+      "drive_id": "1wCHQ26TvnlDLDwiCC5zBi9q6TYC5dTiV",
+      "gates_passed": 172,
+      "gates_total": 172,
+      "metrics": {
+        "filename": "bld_wall_straight_corner_v69.glb",
+        "size_bytes": 429096,
+        "size_kb": 419.04,
+        "sha256": "62b2e684f6b8e0d398db94066cd94ac7289332298bc7a53eb5eafa2993b86367",
+        "total_tris": 3056,
+        "total_verts": 5744,
+        "draw_calls": 1,
+        "total_primitives": 6,
+        "min_y": 0.0,
+        "pivot_xz_offset_m": 0.09335,
+        "max_ortho_err": 2.6e-11,
+        "max_tangent_len_err": 2.6e-11,
+        "bbox_meta_max_drift_m": 0.0,
+        "normal_map_max_dev": 1.5e-05,
+        "normal_neg_z_pct": 0.0,
+        "degen_3d_tris": 0,
+        "degen_uv_tris": 0,
+        "buffer_views_total": 6,
+        "buffer_views_used": 6,
+        "mean_winding_dot": 0.9993,
+        "bin_bloat_bytes": 0,
+        "orm_roughness_mean": 0.6387,
+        "vertex_ao_meshes": 6,
+        "vertex_ao_mean": 0.5917,
+        "max_axis_extent_m": 8.585
+      }
+    },
+    "json": {
+      "filename": "waves_campaign_aulac_v68.json",
+      "drive_id": "1_Fnqxvme4kHWiIeofoYJN8JuXiNZDFad",
+      "gates_passed": 82,
+      "gates_total": 82,
+      "metrics": {
+        "filename": "waves_campaign_aulac_v68.json",
+        "size_bytes": 803560,
+        "sha256": "436a1077a2b86d35a470c3a4714c6a51e32eacf2d9b3a4a311939997413df495",
+        "depth": 8,
+        "top_level_keys": 432
+      }
+    },
+    "qa_jpg": {
+      "filename": "PG30_audit_v89_qa.jpg",
+      "gates_passed": 82,
+      "gates_total": 82,
+      "metrics": {
+        "filename": "PG30_audit_v89_qa.jpg",
+        "size_bytes": 1082035,
+        "size_kb": 1056.67,
+        "sha256": "91a34abacc3c3ba4f6f37a869f710ba605dc484381200017a5dafa09b56f7f44",
+        "dimensions": "1600x1200",
+        "aspect_ratio": 1.333,
+        "mode": "RGB",
+        "luma_dynamic_range": 0.8513,
+        "rgb_std": 0.1941,
+        "laplacian_sharpness": 11626.94,
+        "chroma_spread": 0.1109,
+        "luma_entropy_bits": 4.668,
+        "midtone_spread": 0.5291,
+        "rgb_channel_ratio": 1.529,
+        "edge_density": 0.3111,
+        "bytes_per_pixel": 4.5085,
+        "min_quadrant_std": 0.186,
+        "contrast_span_90": 0.6348,
+        "mean_rgb_val": 0.1883,
+        "white_clip_pct": 0.0,
+        "black_clip_pct": 0.0,
+        "saturation_mean": 0.4657,
+        "color_cast_ratio": 1.5293,
+        "top_border_luma": 0.1004,
+        "bot_border_luma": 0.0584,
+        "center_std": 0.2298,
+        "center_edge_density": 0.2369,
+        "neon_clip_pct": 0.0,
+        "border_white_pct": 0.0,
+        "chroma_444": true
+      }
+    }
+  },
+  "deliverables": {
+    "audit_pack_py": {
+      "filename": "qa_buildings_env_audit_pack_v89.py",
+      "size_bytes": 669776,
+      "lines": 13892,
+      "sha256": "a7924818352c8a378412c69035bfba09851ef6f831ad7a315d021b13e0fbb609"
+    },
+    "qa_dashboard_jpg": {
+      "filename": "PG30_audit_v89_qa.jpg",
+      "size_bytes": 1082035,
+      "sha256": "91a34abacc3c3ba4f6f37a869f710ba605dc484381200017a5dafa09b56f7f44"
+    }
+  },
+  "next_milestone": "REFINE_PG30_v90 — 340 TRIAD MILESTONE (340/340 Triad: 174 GLB + 83 JSON + 83 JPG, 336/336 Self-Tests, Resolver v450 -> v1)"
+}

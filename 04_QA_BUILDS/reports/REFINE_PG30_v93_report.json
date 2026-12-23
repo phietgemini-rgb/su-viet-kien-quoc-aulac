@@ -1,0 +1,113 @@
+{
+  "version": "93.0.0",
+  "job_id": "REFINE_PG30_v93",
+  "task_id": "PG30",
+  "milestone": "180 GLB MILESTONE",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_077b",
+  "account": "phiet.gemini@gmail.com",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "lighting_ubo_contract": {
+    "ubo_name": "AuLacLightingV71UBO",
+    "std140_bytes": 4384,
+    "vec4_count": 274,
+    "uniform_count": 276,
+    "slots": "S270-S273",
+    "rts_rim_range": "8.30x-9.80x",
+    "lfo_max_hz": 0.38,
+    "aces_white_point": 0.905
+  },
+  "status": "completed",
+  "started_at_utc": "2026-12-22T21:05:07Z",
+  "completed_at_utc": "2026-12-22T21:07:18Z",
+  "triad_summary": {
+    "glb_gates_passed": 180,
+    "glb_gates_total": 180,
+    "json_gates_passed": 86,
+    "json_gates_total": 86,
+    "jpg_gates_passed": 86,
+    "jpg_gates_total": 86,
+    "triad_gates_passed": 352,
+    "triad_gates_total": 352,
+    "self_tests_passed": 348,
+    "self_tests_total": 348,
+    "resolver_range": "v465 -> v1",
+    "all_pass": true
+  },
+  "new_gates_v93": [
+    {
+      "gate": "G179_GLB_MATERIALS_VALID_ALPHA_MODE_AND_CUTOFF_GUARD",
+      "self_test": "T345_GLB_G179_MATERIAL_INVALID_ALPHA_MODE_REJECTED",
+      "scope": "GLB",
+      "rule": "All glTF materials use valid alphaMode (OPAQUE/MASK/BLEND) and finite alphaCutoff in [0.0, 1.0]."
+    },
+    {
+      "gate": "G180_GLB_SCENES_NON_EMPTY_VALID_ROOT_NODE_REFS_GUARD",
+      "self_test": "T346_GLB_G180_SCENE_OUT_OF_BOUNDS_NODE_REF_REJECTED",
+      "scope": "GLB",
+      "rule": "glTF scenes list is non-empty with valid default scene index and valid root node references."
+    },
+    {
+      "gate": "J86_JSON_VALID_ROOT_OBJECT_AND_NO_TRAILING_NULL_BYTES_GUARD",
+      "self_test": "T347_JSON_J86_EMPTY_ROOT_OBJECT_REJECTED",
+      "scope": "JSON",
+      "rule": "JSON root is a non-empty object and raw payload contains zero NUL bytes."
+    },
+    {
+      "gate": "I86_JPEG_VALID_FINITE_RGB_AND_NON_ZERO_STD_GUARD",
+      "self_test": "T348_JPG_I86_FLAT_MIDGRAY_ZERO_STD_JPEG_REJECTED",
+      "scope": "JPG",
+      "rule": "Decoded JPEG has positive dimensions, finite RGB variance (std > 0), and non-zero dynamic range."
+    }
+  ],
+  "live_benchmarks": {
+    "live_glb": {
+      "filename": "bld_river_dock_l1_l3_v71.glb",
+      "drive_file_id": "1upO-MJKFkouNRRzPXnV3dpqeVl9uPP8T",
+      "size_bytes": 322400,
+      "gates_passed": 180,
+      "gates_total": 180,
+      "total_tris": 2272,
+      "total_verts": 4441,
+      "draw_calls": 1,
+      "bin_bloat_bytes": 0,
+      "max_ortho_err": 6.53e-12,
+      "normal_map_max_dev": 1.5e-05,
+      "sha256": "d04fd9f58b953e424c46aa99459b378b787f9963b4839aa6c3d814957ddac558"
+    },
+    "live_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "1Wg5jvdvWw7F8Yb9xDZiZIRBrSN21WjYx",
+      "size_bytes": 516376,
+      "gates_passed": 86,
+      "gates_total": 86,
+      "top_level_keys": 417,
+      "depth": 6,
+      "sha256": "8fe3e3a5ae07a1d7c573b5d03bef349559c1f4b8f49c31c885188464256d504b"
+    }
+  },
+  "deliverables": {
+    "audit_pack": {
+      "filename": "qa_buildings_env_audit_pack_v93.py",
+      "size_bytes": 693923,
+      "lines": 14368,
+      "sha256": "be0cbee5702544e69ef99f056011f9ec9be216b8519056913bb6e67073f2559a"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v93_qa.jpg",
+      "size_bytes": 1067708,
+      "dimensions": "1600x1200",
+      "laplacian_sharpness": 11299.21,
+      "edge_density": 0.3091,
+      "bytes_per_pixel": 4.4488,
+      "chroma_444": true,
+      "gates_passed": 86,
+      "gates_total": 86,
+      "sha256": "16cdcc7667d9a8e4666b4dd5aecda77226ea2909b1c5a9b94d99645af68e438b"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG30_v93.lock.json",
+      "drive_file_id": "1JWYkEYv8_d13PyMgm4w8DnoDuTorz_sQ"
+    }
+  }
+}

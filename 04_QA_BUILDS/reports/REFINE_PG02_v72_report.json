@@ -1,0 +1,74 @@
+{
+  "schema_version": "72.0.0",
+  "task_id": "REFINE_PG02_v72",
+  "worker_id": "pg14_2a2d",
+  "schedule_slot": "AULAC_PG14",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "wave": "WAVE v72 Mainline Specs 28/30",
+  "completed_at_utc": "2026-12-22T23:29:54Z",
+  "baseline": {
+    "file": "buildings_catalog_v71.json",
+    "drive_id": "1nwwBKWiPRtcByAxcp-XXOfXsSMXMU5Lz",
+    "bytes": 1025705,
+    "sha256": "2acb852bcdaf39d1359506f1cdb73d45decd135d4d00e4e36fc94f1fee84ce14"
+  },
+  "deliverables": {
+    "spec_json": {
+      "file": "buildings_catalog_v72.json",
+      "bytes": 1038327,
+      "sha256": "2c34d66866ef8fb0755f69bbe2cb5594d6ebd445fec3f67dd3cc9e767f3d02f0",
+      "top_level_keys": 482,
+      "preserved_v1_v71_keys": 475,
+      "added_v72_keys": 7
+    },
+    "qa_jpg": {
+      "file": "PG02_buildings_catalog_v72_qa.jpg",
+      "bytes": 486281,
+      "sha256": "51a381bacc12f9a2ea9ae8190af184898869ec11d528e7919adf144925944de9",
+      "resolution": "1600x1200",
+      "encoding": "Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "sharpness": 3064.01
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV72UBO",
+    "ubo_bytes": 4448,
+    "vec4_slots": 278,
+    "total_uniforms": 280,
+    "slots": [
+      "S274",
+      "S275",
+      "S276",
+      "S277"
+    ],
+    "rts_rim_contrast_range_x": [
+      8.36,
+      9.88
+    ],
+    "max_lfo_hz": 0.37,
+    "lfo_margin_pct": 71.09,
+    "max_aces_peak_luma": 0.906,
+    "source_preset_drive_id": "1IvkFLlbC7S72vFjvLPbW3MzuO4wC3zKq"
+  },
+  "synced_3d_fleet_v72": {
+    "buildings_count": 14,
+    "buildings_bytes": 7066144,
+    "environment_count": 4,
+    "environment_bytes": 1407348,
+    "total_assets": 18,
+    "total_bytes": 8473492,
+    "bloat_bytes_vs_v71": 0
+  },
+  "audit_results": {
+    "audit_pack": "qa_buildings_env_audit_pack_v95.py",
+    "audit_pack_version": "95.0.0",
+    "audit_pack_drive_id": "11aem3PBK94D75CXWKWhxvsjjuAuWdfXI",
+    "pg30_v95_json_gates": "88/88 PASS",
+    "pg30_v95_jpg_gates": "88/88 PASS",
+    "pg02_self_gates": "26/26 PASS",
+    "combined_applicable_gates": "202/202 PASS",
+    "pg30_v95_full_triad": "360/360 PASS",
+    "pg30_v95_self_tests": "356/356 PASS"
+  }
+}

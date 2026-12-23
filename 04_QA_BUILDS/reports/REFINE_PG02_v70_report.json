@@ -1,0 +1,70 @@
+{
+  "schema_version": "70.0.0",
+  "job_id": "REFINE_PG02_v70",
+  "task_id": "PG02",
+  "wave": "v70",
+  "milestone": "WAVE v70 MAINLINE SPECS 28/30 — 340 SELF-TESTS MILESTONE PG30 v91.0.0 194/194 COMBINED PASS",
+  "worker_id": "pg05_e74c",
+  "schedule_slot": "AULAC_PG05",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "completed_at_utc": "2026-12-22T19:40:00Z",
+  "baseline": {
+    "file": "buildings_catalog_v69.json",
+    "drive_id": "1G6EBk5i1Bznq-PxjF4RQAxdMqwQMzURf",
+    "bytes": 1001308,
+    "sha256": "5459d67577dbd7d4ac42989eb0658de65d77c90f1415b0ab374bb5dd1a1293eb",
+    "top_level_keys": 461
+  },
+  "deliverable": {
+    "file": "buildings_catalog_v70.json",
+    "bytes": 1012815,
+    "delta_bytes": 11507,
+    "sha256": "aa3565a46e77c950914d5ba41c43ee5248c8201190769f4c1ba80b2552032492",
+    "top_level_keys": 468,
+    "preserved_v1_v69_keys": 461,
+    "added_v70_keys": 7,
+    "buildings_count": 10,
+    "tiers_count": 30
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV70UBO",
+    "ubo_bytes": 4320,
+    "vec4_slots": 270,
+    "total_uniforms": 272,
+    "slots": [
+      "S266",
+      "S267",
+      "S268",
+      "S269"
+    ],
+    "rts_rim_contrast_range_x": [
+      8.24,
+      9.72
+    ],
+    "aces_peak_luma_max": 0.904,
+    "lfo_hz_max": 0.39,
+    "lfo_margin_pct": 69.53,
+    "source_drive_id": "1fUxL3Oj_9DQkI5Vydi_vPyz0Uayvm6xB",
+    "source_sha256": "352001b84f24dd4386c82bb40367c643f5291d15f24b9c7a4a06f618ccafd954"
+  },
+  "qa_contact_sheet": {
+    "file": "PG02_buildings_catalog_v70_qa.jpg",
+    "bytes": 646028,
+    "sha256": "d92ff8fd0b4e78881925734dc192754ff3e7aec2758aec423fa412fb429826db",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1"
+  },
+  "audit": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v91.py",
+    "audit_pack_version": "91.0.0",
+    "audit_pack_drive_id": "1AsgvOwurLhqUus5HYgxFw5XFCqZtRZmg",
+    "audit_pack_sha256": "0fc9d4d3ea1fc3ccd89751214cbd19f93369c065a1c719f5de9d3a76b8abdbc4",
+    "json_gates": "84/84 PASS",
+    "jpg_gates": "84/84 PASS",
+    "pg02_self_gates": "26/26 PASS",
+    "combined_applicable_gates": "194/194 PASS",
+    "self_tests": "340/340 PASS"
+  },
+  "create_only_compliant": true
+}

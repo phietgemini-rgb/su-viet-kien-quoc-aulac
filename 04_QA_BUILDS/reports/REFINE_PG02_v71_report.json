@@ -1,0 +1,71 @@
+{
+  "schema_version": "71.0.0",
+  "job_id": "REFINE_PG02_v71",
+  "task_id": "PG02",
+  "version": "71.0.0",
+  "wave": "WAVE v71 Mainline Specs 28/30",
+  "worker_id": "pg05_db21",
+  "schedule_slot": "AULAC_PG05",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-22T21:36:29Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v93.py",
+  "audit_pack_version": "93.0.0",
+  "audit_pack_milestone": "180 GLB MILESTONE Official PG30 Audit Pack v93.0.0 (352/352 Triad, 348/348 Self-Tests)",
+  "lighting_standard": {
+    "ubo_struct": "AuLacLightingV71UBO",
+    "ubo_bytes": 4384,
+    "vec4_slots": 274,
+    "total_uniforms": 276,
+    "active_slots": [
+      "S270",
+      "S271",
+      "S272",
+      "S273"
+    ],
+    "rts_rim_range_x": [
+      8.3,
+      9.8
+    ],
+    "aces_max": 0.905,
+    "lfo_max_hz": 0.38,
+    "lfo_safety_margin_pct": 70.31
+  },
+  "deliverables": {
+    "catalog_json": {
+      "filename": "buildings_catalog_v71.json",
+      "bytes": 1025705,
+      "delta_bytes_vs_v70": 12890,
+      "sha256": "2acb852bcdaf39d1359506f1cdb73d45decd135d4d00e4e36fc94f1fee84ce14",
+      "top_level_keys": 475,
+      "preserved_v1_v70_keys": 468,
+      "added_v71_keys": 7,
+      "max_depth": 7
+    },
+    "qa_contact_sheet": {
+      "filename": "PG02_buildings_catalog_v71_qa.jpg",
+      "bytes": 831989,
+      "sha256": "a0ed8534353ffdb2c14bb612545c418dc20638fb63168e6b3783fbe798d180b7",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1"
+    }
+  },
+  "fleet_sync": {
+    "buildings_count": 14,
+    "buildings_bytes": 7066144,
+    "environment_count": 4,
+    "environment_bytes": 1407348,
+    "total_fleet_bytes": 8473492,
+    "zero_byte_bloat_vs_v70": true
+  },
+  "audit_results": {
+    "pg30_v93_json_gates": "86/86 PASS",
+    "pg30_v93_jpg_gates": "86/86 PASS",
+    "pg02_self_gates": "26/26 PASS",
+    "combined_gates": "198/198 PASS",
+    "pg30_v93_self_tests": "348/348 PASS",
+    "overall_status": "PASS"
+  },
+  "drive_policy": "CREATE_ONLY_100_PERCENT"
+}

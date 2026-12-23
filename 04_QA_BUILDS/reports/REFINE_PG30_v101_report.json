@@ -1,0 +1,166 @@
+{
+  "version": "101.0.0",
+  "task_id": "REFINE_PG30_v101",
+  "milestone": "POST-CENTENNIAL v101 OPENER",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_b18b",
+  "started_at_utc": "2026-12-23T05:08:31Z",
+  "completed_at_utc": "2026-12-23T05:11:12Z",
+  "status": "COMPLETED",
+  "all_pass": true,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "lighting_ubo_contract": {
+    "name": "AuLacLightingV75UBO",
+    "size_bytes": 4640,
+    "layout": "std140",
+    "vec4_count": 290,
+    "uniform_count": 292,
+    "slots": "S286-S289",
+    "rts_rim_range": "8.54x-10.12x",
+    "lfo_max_hz": 0.34,
+    "aces_max": 0.909
+  },
+  "triad_summary": {
+    "total_hard_gates": 384,
+    "glb_gates": 196,
+    "json_gates": 94,
+    "jpg_gates": 94,
+    "deterministic_self_tests": 380,
+    "resolver_range": "v505->v1"
+  },
+  "new_hard_gates_v101": [
+    {
+      "gate": "G195_GLB_ASSET_VERSION_2_0_AND_NO_UNDECLARED_EXTS_GUARD",
+      "self_test": "T377_GLB_G195_WRONG_GLTF_VERSION_1_0_REJECTED",
+      "description": "glTF asset.version must be 2.0 and every extensionsRequired entry must be declared in extensionsUsed."
+    },
+    {
+      "gate": "G196_GLB_SAMPLERS_VALID_FILTER_AND_WRAP_ENUMS_GUARD",
+      "self_test": "T378_GLB_G196_INVALID_SAMPLER_WRAP_MODE_REJECTED",
+      "description": "All glTF samplers have valid magFilter, minFilter, wrapS, and wrapT enum codes."
+    },
+    {
+      "gate": "J94_JSON_NON_EMPTY_FILESIZE_AND_VALID_UTF8_LINE_ENDINGS_GUARD",
+      "self_test": "T379_JSON_J94_EMPTY_JSON_OBJECT_REJECTED",
+      "description": "JSON filesize >= 10 B, >= 1 top-level key, and zero bare CR line endings."
+    },
+    {
+      "gate": "I94_JPEG_NON_SATURATED_WHITE_BLACK_CLIP_AND_DYNAMIC_RANGE_GUARD",
+      "self_test": "T380_JPG_I94_ALL_WHITE_CLIPPED_JPEG_REJECTED",
+      "description": "JPEG has white_clip_pct < 50%, black_clip_pct < 80%, and luma dynamic range > 0.10."
+    }
+  ],
+  "deliverables": {
+    "audit_script": {
+      "filename": "qa_buildings_env_audit_pack_v101.py",
+      "size_bytes": 741446,
+      "line_count": 15284,
+      "sha256": "934b79d4b1e57a8eba52f32559b09933d32094f6af3937c29acaf1075db01469"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v101_qa.jpg",
+      "size_bytes": 1054193,
+      "size_kb": 1029.49,
+      "sha256": "71c6fdff226d1578269b80d15603a399a57b33f8ff69628a7eb7743aa6c1da6c",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "mode": "RGB",
+      "luma_dynamic_range": 0.8485,
+      "rgb_std": 0.1884,
+      "laplacian_sharpness": 10513.51,
+      "chroma_spread": 0.1117,
+      "luma_entropy_bits": 4.598,
+      "midtone_spread": 0.4552,
+      "rgb_channel_ratio": 1.549,
+      "edge_density": 0.3112,
+      "bytes_per_pixel": 4.3925,
+      "min_quadrant_std": 0.1787,
+      "contrast_span_90": 0.6311,
+      "mean_rgb_val": 0.1846,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0,
+      "saturation_mean": 0.4698,
+      "color_cast_ratio": 1.5495,
+      "top_border_luma": 0.1004,
+      "bot_border_luma": 0.0584,
+      "center_std": 0.2232,
+      "center_edge_density": 0.2281,
+      "neon_clip_pct": 0.0,
+      "border_white_pct": 0.0,
+      "chroma_444": true
+    },
+    "lock_file": {
+      "filename": "REFINE_PG30_v101.lock.json",
+      "drive_file_id": "1YDjAGL09hGhMZ-sl7n4qEK1lGjaMUYwv"
+    }
+  },
+  "live_benchmarks": {
+    "glb_wave_v75": {
+      "filename": "bld_river_dock_l1_l3_v75.glb",
+      "drive_file_id": "16CGtuykhV4Aqa6xzjgsV4Ra3eqeTV61H",
+      "gates_passed": 196,
+      "gates_total": 196,
+      "all_pass": true,
+      "metrics": {
+        "filename": "bld_river_dock_l1_l3_v75.glb",
+        "size_bytes": 322400,
+        "size_kb": 314.84,
+        "sha256": "b3777aa8234311c4294d7bd0e43af40b7a3b6250503a6db52d7cbde15315c3c4",
+        "total_tris": 2272,
+        "total_verts": 4441,
+        "draw_calls": 1,
+        "total_primitives": 3,
+        "min_y": 0.0,
+        "pivot_xz_offset_m": 0.0,
+        "max_ortho_err": 5.22e-12,
+        "max_tangent_len_err": 3.27e-11,
+        "bbox_meta_max_drift_m": 0.0,
+        "normal_map_max_dev": 1.5e-05,
+        "normal_neg_z_pct": 0.0,
+        "degen_3d_tris": 0,
+        "degen_uv_tris": 0,
+        "buffer_views_total": 6,
+        "buffer_views_used": 6,
+        "mean_winding_dot": 1.0,
+        "bin_bloat_bytes": 0,
+        "orm_roughness_mean": 0.5984,
+        "vertex_ao_meshes": 3,
+        "vertex_ao_mean": 0.4187,
+        "max_axis_extent_m": 8.7636
+      }
+    },
+    "json_wave_v74": {
+      "filename": "waves_campaign_aulac_v74.json",
+      "drive_file_id": "1XGmj1RNvBDLRJPpwrNuo7SHDTp0csJKo",
+      "gates_passed": 94,
+      "gates_total": 94,
+      "all_pass": true,
+      "metrics": {
+        "filename": "waves_campaign_aulac_v74.json",
+        "size_bytes": 856842,
+        "sha256": "f79f3c84fd6d1f056cf1b1a96d8660f7fc2a979fb713a10c0df6d6e98da2171f",
+        "depth": 8,
+        "top_level_keys": 474
+      }
+    },
+    "self_jpg_v101": {
+      "gates_passed": 94,
+      "gates_total": 94,
+      "all_pass": true
+    },
+    "self_tests": {
+      "passed": 380,
+      "total": 380,
+      "all_pass": true
+    }
+  },
+  "next_milestone": {
+    "task_id": "REFINE_PG30_v102",
+    "version": "102.0.0",
+    "milestone": "95 JSON & 95 JPG MILESTONE",
+    "target_triad": "388/388 (198 GLB + 95 JSON + 95 JPG)",
+    "target_self_tests": "384/384 (T01..T384)",
+    "target_resolver": "v510->v1"
+  }
+}

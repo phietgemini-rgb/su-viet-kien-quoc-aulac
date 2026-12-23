@@ -1,0 +1,98 @@
+{
+  "schema_version": "78.0.0",
+  "version": "78.0.0",
+  "job_id": "REFINE_PG18_v78",
+  "task_id": "PG18",
+  "wave": "v78",
+  "pool": "PRIORITY_POOL_3D_BUILDINGS",
+  "worker_id": "pg06_d3b8",
+  "schedule_slot": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "started_at_utc": "2026-12-23T09:49:31Z",
+  "completed_at_utc": "2026-12-23T09:52:23Z",
+  "glb_asset": {
+    "filename": "bld_bridge_wooden_stone_v78.glb",
+    "bytes": 440452,
+    "delta_bytes_vs_v77": 0,
+    "sha256": "1a435171cb798a9bb92f701641de9f7cd39ae4c4ba8cdc6054ab28349eef56c7",
+    "triangles": 3372,
+    "vertices": 6714,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "textures": "4 PLTE8 PNG lossless (Albedo/Normal/ORM/Emissive)",
+    "lighting_sync": "AuLacLightingV78UBO (4,832 B / 302 vec4 / 304 U / Slots S298–S301 / 8.76x–10.36x Rim / ACES <= 0.906 / LFO <= 0.31 Hz margin 75.78%)"
+  },
+  "tbn_optimization": {
+    "solver": "C++17 OpenMP Analytical Sphere-Lattice + Quadratic Tangent Solver",
+    "sniper_log": "ELAPSED=0.00s UNIQUE_GROUPS=529 OPT_GROUPS=0 OPT_VERTS=0 REGRESSIONS=0 MAX_ANG=0.000000e+00\nBEFORE: N=7.303713e-12 T=7.004397e-12 NT=8.012591e-12 DET=8.893219e-12\nAFTER : N=7.303713e-12 T=7.004397e-12 NT=8.012591e-12 DET=8.893219e-12\nDELTA : N=0.00% T=0.00% NT=0.00% DET=0.00%",
+    "regressions": 0,
+    "before_v77": {
+      "en": 7.303713189799055e-12,
+      "et": 7.004397062360113e-12,
+      "ent": 8.012590591022217e-12,
+      "edet": 8.893219494154891e-12,
+      "verts": 6714,
+      "tris": 3372
+    },
+    "after_v78": {
+      "en": 7.303713189799055e-12,
+      "et": 7.004397062360113e-12,
+      "ent": 8.012590591022217e-12,
+      "edet": 8.893219494154891e-12,
+      "verts": 6714,
+      "tris": 3372
+    },
+    "delta_pct": {
+      "en": 0.0,
+      "et": 0.0,
+      "ent": 0.0,
+      "edet": 0.0
+    },
+    "per_mesh_after": {
+      "Bridge_Timber_L1": {
+        "verts": 1805,
+        "tris": 916,
+        "en": 7.303713189799055e-12,
+        "et": 6.9606542751898814e-12,
+        "ent": 8.012590591022217e-12,
+        "edet": 8.893219494154891e-12
+      },
+      "Bridge_StoneArch_L2": {
+        "verts": 1808,
+        "tris": 904,
+        "en": 5.17985654369113e-12,
+        "et": 5.5500049001011575e-12,
+        "ent": 5.333608554813907e-12,
+        "edet": 5.871081398822753e-12
+      },
+      "Bridge_RoyalPavilion_L3": {
+        "verts": 3101,
+        "tris": 1552,
+        "en": 6.122546913900351e-12,
+        "et": 7.004397062360113e-12,
+        "ent": 7.385481115562698e-12,
+        "edet": 8.01758659463303e-12
+      }
+    }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG18_bridge_wooden_stone_v78_qa.jpg",
+    "bytes": 481778,
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "laplacian_sharpness": 2342.11,
+    "sha256": "cbc96be2e52062e3beff8bef52c9f1b55041fd72a9533d6dc34101392970b607"
+  },
+  "audit_verification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v105.py",
+    "official_audit_pack_file_id": "1YzsznsTw3cZXEEDV7mCR1r4C5JZdG8Gz",
+    "official_audit_pack_sha256": "a16a52ae8c5d6ebdf5e7f3e48e6cc5248bff443b4f3f689f0d4b75457f3879bb",
+    "glb_gates": "204/204 PASS",
+    "jpg_gates": "98/98 PASS",
+    "json_gates": "98/98 PASS",
+    "triad_total": "400/400 PASS",
+    "self_tests": "396/396 PASS"
+  }
+}

@@ -1,0 +1,176 @@
+{
+  "schema_version": "76.0.0",
+  "task_id": "REFINE_PG19_v76",
+  "asset_id": "PG19",
+  "asset_name": "Ky Dai Trong Dong Ngoc Lu Hero (Ngoc Lu Bronze Drum Shrine Hero)",
+  "wave": "WAVE_v76_HOME_FLAGSHIP_HERO",
+  "run_number": 132,
+  "worker_id": "pg19_8d2c",
+  "timestamp_utc": "2026-12-23T06:01:55Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE4 / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "baseline_asset": "bld_shrine_bronze_drum_v75.glb",
+  "deliverables": {
+    "glb": "bld_shrine_bronze_drum_v76.glb",
+    "qa_contact_sheet": "PG19_shrine_bronze_drum_v76_qa.jpg",
+    "report_json": "REFINE_PG19_v76_report.json"
+  },
+  "geometry_and_budget": {
+    "size_bytes": 418716,
+    "size_kb": 408.9,
+    "bloat_bytes_vs_v75": 0,
+    "json_chunk_bytes": 4700,
+    "bin_chunk_bytes": 413988,
+    "bin_bloat_bytes": 0,
+    "total_tris": 3500,
+    "total_verts": 4822,
+    "meshes": 4,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B Interleaved VBO + UINT16 IBO",
+    "textures": "4x PLTE8 PNG Lossless (Albedo/ORM/Normal/Emissive)",
+    "vertex_ao": "Radiosity Vertex AO (mean=0.4948, 4 meshes)"
+  },
+  "tbn_refinement": {
+    "engine": "3-Pass C++17 OpenMP Float32 Sphere-Lattice TBN Sniper (libtbn_sniper.so)",
+    "runtime_seconds": 4.4167,
+    "unique_groups": 2381,
+    "refined_groups": 246,
+    "refined_verts": 861,
+    "regressions": 0,
+    "max_angle_used_rad": 0.004665,
+    "before_global": {
+      "max_en": 2.4422686095704194e-11,
+      "max_et": 2.439115576180484e-11,
+      "max_ent": 2.2572277380561445e-11,
+      "max_edet": 3.680256099869439e-11,
+      "mean_en": 5.757186146774739e-12,
+      "mean_et": 6.138702638982892e-12,
+      "mean_ent": 6.202021910445385e-12,
+      "mean_edet": 7.674392160058636e-12
+    },
+    "after_global": {
+      "max_en": 2.4422686095704194e-11,
+      "max_et": 2.439115576180484e-11,
+      "max_ent": 2.2572277380561445e-11,
+      "max_edet": 3.680256099869439e-11,
+      "mean_en": 5.717645468563473e-12,
+      "mean_et": 6.135111521073377e-12,
+      "mean_ent": 5.845652718317388e-12,
+      "mean_edet": 7.802692083856719e-12
+    },
+    "delta_pct": {
+      "max_en": 0.0,
+      "max_et": 0.0,
+      "max_ent": 0.0,
+      "max_edet": 0.0
+    },
+    "per_mesh_after": {
+      "Shrine_Sun_Plinth": {
+        "max_en": 2.3313573294103662e-11,
+        "max_et": 2.3467228160711784e-11,
+        "max_ent": 2.2572277380561445e-11,
+        "max_edet": 3.218980637598179e-11,
+        "mean_en": 4.713418821701009e-12,
+        "mean_et": 4.740871082033075e-12,
+        "mean_ent": 4.930565243406658e-12,
+        "mean_edet": 6.208464728944723e-12
+      },
+      "Hero_NgocLu_Bronze_Drum": {
+        "max_en": 2.391153941516677e-11,
+        "max_et": 2.383115926818391e-11,
+        "max_ent": 2.152961142698473e-11,
+        "max_edet": 3.680256099869439e-11,
+        "mean_en": 6.575489644513215e-12,
+        "mean_et": 6.772266739264439e-12,
+        "mean_ent": 6.144704124698296e-12,
+        "mean_edet": 8.415564099910836e-12
+      },
+      "Ceremonial_Pavilion_Pillars": {
+        "max_en": 2.2120305587236544e-11,
+        "max_et": 2.3528290427066167e-11,
+        "max_ent": 2.238675911314658e-11,
+        "max_edet": 3.629330169729883e-11,
+        "mean_en": 5.19164107766708e-12,
+        "mean_et": 5.79668312016056e-12,
+        "mean_ent": 4.913120083030686e-12,
+        "mean_edet": 7.20390747388833e-12
+      },
+      "Sacred_Braziers_Emissive": {
+        "max_en": 2.4422686095704194e-11,
+        "max_et": 2.439115576180484e-11,
+        "max_ent": 2.202960036612467e-11,
+        "max_edet": 3.3395730625329634e-11,
+        "mean_en": 6.7581181878732144e-12,
+        "mean_et": 7.770719131514107e-12,
+        "mean_ent": 8.120933866056593e-12,
+        "mean_edet": 1.014170010155038e-11
+      }
+    },
+    "passes": [
+      {
+        "pass": 1,
+        "max_ang_rad": 0.0045,
+        "target_ratio": 0.55,
+        "improved_groups": 105,
+        "accepted": true,
+        "used_ang_rad": 0.004259248519857992,
+        "max_en": 2.4422686095704194e-11,
+        "max_et": 2.439115576180484e-11,
+        "max_ent": 2.2572277380561445e-11,
+        "max_edet": 3.680256099869439e-11
+      },
+      {
+        "pass": 2,
+        "max_ang_rad": 0.0048,
+        "target_ratio": 0.4,
+        "improved_groups": 87,
+        "accepted": true,
+        "used_ang_rad": 0.0036590482055973606,
+        "max_en": 2.4422686095704194e-11,
+        "max_et": 2.439115576180484e-11,
+        "max_ent": 2.2572277380561445e-11,
+        "max_edet": 3.680256099869439e-11
+      },
+      {
+        "pass": 3,
+        "max_ang_rad": 0.005,
+        "target_ratio": 0.25,
+        "improved_groups": 135,
+        "accepted": true,
+        "used_ang_rad": 0.004665299618933163,
+        "max_en": 2.4422686095704194e-11,
+        "max_et": 2.439115576180484e-11,
+        "max_ent": 2.2572277380561445e-11,
+        "max_edet": 3.680256099869439e-11
+      }
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV75UBO",
+    "std140_bytes": 4640,
+    "vec4_count": 290,
+    "uniform_count": 292,
+    "slots": "S286-S289",
+    "rts_rim_range": "8.54x-10.12x",
+    "aces_cap": 0.909,
+    "lfo_max_hz": 0.34,
+    "lfo_margin_pct": 73.44
+  },
+  "qa_contact_sheet_metrics": {
+    "filename": "PG19_shrine_bronze_drum_v76_qa.jpg",
+    "size_bytes": 466290,
+    "resolution": "1600x1200",
+    "jpeg_profile": "Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "laplacian_sharpness": 2456.45
+  },
+  "official_audit": {
+    "pack": "qa_buildings_env_audit_pack_v101.py (v101.0.0 — POST-CENTENNIAL v101 OPENER)",
+    "glb_gates": "196/196",
+    "jpg_gates": "94/94",
+    "json_gates": "94/94",
+    "triad_total": "384/384",
+    "self_tests": "380/380",
+    "status": "PASS"
+  }
+}

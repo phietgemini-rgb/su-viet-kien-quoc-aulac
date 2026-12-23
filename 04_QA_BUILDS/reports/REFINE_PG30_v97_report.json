@@ -1,0 +1,166 @@
+{
+  "version": "97.0.0",
+  "task_id": "REFINE_PG30_v97",
+  "milestone": "90 JSON & 90 JPG MILESTONE",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_532c",
+  "started_at_utc": "2026-12-23T01:26:22Z",
+  "completed_at_utc": "2026-12-23T01:29:42Z",
+  "status": "COMPLETED",
+  "all_pass": true,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "lighting_ubo_contract": {
+    "name": "AuLacLightingV73UBO",
+    "size_bytes": 4512,
+    "layout": "std140",
+    "vec4_count": 282,
+    "uniform_count": 284,
+    "slots": "S278-S281",
+    "rts_rim_range": "8.42x-9.96x",
+    "lfo_max_hz": 0.36,
+    "aces_max": 0.907
+  },
+  "triad_summary": {
+    "total_hard_gates": 368,
+    "glb_gates": 188,
+    "json_gates": 90,
+    "jpg_gates": 90,
+    "deterministic_self_tests": 364,
+    "resolver_range": "v485->v1"
+  },
+  "new_hard_gates_v97": [
+    {
+      "gate": "G187_GLB_ACCESSORS_VALID_COMPONENT_TYPE_AND_COUNT_GUARD",
+      "self_test": "T361_GLB_G187_ACCESSOR_ZERO_COUNT_REJECTED",
+      "description": "All glTF accessors must have valid componentType {5120,5121,5122,5123,5125,5126}, valid type (SCALAR/VEC2..4/MAT2..4), and positive int count > 0."
+    },
+    {
+      "gate": "G188_GLB_CHUNK_LENGTHS_4BYTE_ALIGNED_AND_EXACT_TOTAL_GUARD",
+      "self_test": "T362_GLB_G188_MISALIGNED_BIN_CHUNK_LEN_REJECTED",
+      "description": "GLB header total length matches file size and both JSON & BIN chunk lengths are > 0 and 4-byte aligned."
+    },
+    {
+      "gate": "J90_JSON_NO_DUPLICATE_KEYS_AND_FINITE_NUMS_GUARD",
+      "self_test": "T363_JSON_J90_DUPLICATE_KEY_OBJECT_REJECTED",
+      "description": "Strict zero duplicate keys in any JSON object and zero non-finite numbers (NaN/Infinity)."
+    },
+    {
+      "gate": "I90_JPEG_DQT_AND_DHT_MARKERS_PRESENT_AND_NON_BLANK_GUARD",
+      "self_test": "T364_JPG_I90_ZERO_EDGE_SOLID_COLOR_REJECTED",
+      "description": "JPEG contains both DQT (FFDB) & DHT (FFC4) markers and non-blank luma_entropy > 0.5 & edge_density > 0.0."
+    }
+  ],
+  "deliverables": {
+    "audit_script": {
+      "filename": "qa_buildings_env_audit_pack_v97.py",
+      "size_bytes": 714690,
+      "line_count": 14771,
+      "sha256": "b2dbf203d37f4abaa659d8e59ad3865b719744f6b7f4f5894ca4b37ebd92363d"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v97_qa.jpg",
+      "size_bytes": 1068063,
+      "size_kb": 1043.03,
+      "sha256": "20bbd47c2cb538e538375657fd63cb081eabb50e92c33d3e5b451ee12f77db40",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "mode": "RGB",
+      "luma_dynamic_range": 0.8524,
+      "rgb_std": 0.1911,
+      "laplacian_sharpness": 11133.91,
+      "chroma_spread": 0.1115,
+      "luma_entropy_bits": 4.629,
+      "midtone_spread": 0.4929,
+      "rgb_channel_ratio": 1.541,
+      "edge_density": 0.3123,
+      "bytes_per_pixel": 4.4503,
+      "min_quadrant_std": 0.1815,
+      "contrast_span_90": 0.6323,
+      "mean_rgb_val": 0.1863,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0,
+      "saturation_mean": 0.4681,
+      "color_cast_ratio": 1.541,
+      "top_border_luma": 0.1004,
+      "bot_border_luma": 0.0584,
+      "center_std": 0.2266,
+      "center_edge_density": 0.2342,
+      "neon_clip_pct": 0.0,
+      "border_white_pct": 0.0,
+      "chroma_444": true
+    },
+    "lock_file": {
+      "filename": "REFINE_PG30_v97.lock.json",
+      "drive_file_id": "1zSYPaIPIDgNTthMeKSulF0LGvZAD-d3f"
+    }
+  },
+  "live_benchmarks": {
+    "glb_wave_v74": {
+      "filename": "bld_bridge_wooden_stone_v74.glb",
+      "drive_file_id": "12HV5At_4kgXafMNl7_9q1F2xX5PDfMqo",
+      "gates_passed": 188,
+      "gates_total": 188,
+      "all_pass": true,
+      "metrics": {
+        "filename": "bld_bridge_wooden_stone_v74.glb",
+        "size_bytes": 440452,
+        "size_kb": 430.13,
+        "sha256": "2bb1fc95430bdaf972b6d6bcf83ea6fe3b6b16309436eaf893ebd129b17ee64d",
+        "total_tris": 3372,
+        "total_verts": 6714,
+        "draw_calls": 1,
+        "total_primitives": 3,
+        "min_y": 0.0,
+        "pivot_xz_offset_m": 0.0,
+        "max_ortho_err": 1.17e-11,
+        "max_tangent_len_err": 1.21e-11,
+        "bbox_meta_max_drift_m": 0.0,
+        "normal_map_max_dev": 1.5e-05,
+        "normal_neg_z_pct": 0.0,
+        "degen_3d_tris": 0,
+        "degen_uv_tris": 0,
+        "buffer_views_total": 6,
+        "buffer_views_used": 6,
+        "mean_winding_dot": 1.0,
+        "bin_bloat_bytes": 0,
+        "orm_roughness_mean": 0.6075,
+        "vertex_ao_meshes": 3,
+        "vertex_ao_mean": 0.5373,
+        "max_axis_extent_m": 14.0
+      }
+    },
+    "json_wave_v73": {
+      "filename": "buildings_catalog_v73.json",
+      "drive_file_id": "1bd-C4f0UbeKfDhpkU_h63xjoipxM-PED",
+      "gates_passed": 90,
+      "gates_total": 90,
+      "all_pass": true,
+      "metrics": {
+        "filename": "buildings_catalog_v73.json",
+        "size_bytes": 1050904,
+        "sha256": "239326eaca22b18f0b3bcfaf09f9fd55c7e8e5286ac01bffabb37731dc2cc8db",
+        "depth": 7,
+        "top_level_keys": 489
+      }
+    },
+    "self_jpg_v97": {
+      "gates_passed": 90,
+      "gates_total": 90,
+      "all_pass": true
+    },
+    "self_tests": {
+      "passed": 364,
+      "total": 364,
+      "all_pass": true
+    }
+  },
+  "next_milestone": {
+    "task_id": "REFINE_PG30_v98",
+    "version": "98.0.0",
+    "milestone": "190 GLB MILESTONE",
+    "target_triad": "372/372 (190 GLB + 91 JSON + 91 JPG)",
+    "target_self_tests": "368/368 (T01..T368)",
+    "target_resolver": "v490->v1"
+  }
+}

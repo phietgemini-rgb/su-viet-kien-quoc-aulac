@@ -1,0 +1,106 @@
+{
+  "schema_version": "97.0.0",
+  "version": "74.0.0",
+  "job_id": "REFINE_PG06_v74",
+  "task_id": "PG06",
+  "wave": "v74",
+  "wave_milestone": "WAVE_V74_MAINLINE_3D_BUILDINGS_FIRST_AULACLIGHTINGV74UBO_SYNC_90_JSON_JPG_PG30_V97_368_TRIAD_PASS",
+  "worker_id": "pg20_e512",
+  "schedule_slot": "AULAC_PG20",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-23T02:21:07Z",
+  "completed_at_utc": "2026-12-23T02:22:45Z",
+  "elapsed_seconds": 2.41,
+  "lock_drive_id": "1AKmNVRct-FjyQ2kGaszoBThwX7K9IEbI",
+  "asset_metadata": {
+    "category": "buildings",
+    "asset_name": "Au Lac Stilt House L1-L3 (Nha San Dan Lac Viet Co Loa)",
+    "baseline_filename": "bld_house_l1_l3_v73.glb",
+    "baseline_drive_id": "1waSeq1WnowrQ8YNjyGiEHXLHFldRbyku",
+    "baseline_bytes": 482668,
+    "output_filename": "bld_house_l1_l3_v74.glb",
+    "output_bytes": 482668,
+    "bloat_bytes": 0,
+    "bin_bloat_bytes": 0,
+    "output_sha256": "1ec6d447199d68efaebe7ed53196f85f6a1694f7b022ee507e5c6cb957afd3a9",
+    "total_tris": 3500,
+    "total_verts": 6838,
+    "meshes": {
+      "House_Stilt_Thatch_L1": 1833,
+      "House_LimWood_Veranda_L2": 1998,
+      "House_Noble_LacHau_L3": 3007
+    },
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "layout": "Unified 52B Interleaved VBO + UINT16 IBO",
+    "textures": "4x PLTE8 PNG Lossless",
+    "qa_image_filename": "PG06_house_l1_l3_v74_qa.jpg",
+    "qa_image_bytes": 559116,
+    "qa_image_sha256": "76a2bad9f5fde705d285c79fc4eff73a34e3fc89ff15274f9813f2ff5dbf6b6f",
+    "qa_image_sharpness": 2410.13
+  },
+  "tbn_pareto": {
+    "optimizer": "3-Pass C++17 OpenMP Float32 Sphere-Lattice Sniper (libtbn_sniper_v64.so)",
+    "optimized_groups": 45,
+    "total_groups": 2139,
+    "optimized_verts": 65,
+    "total_verts": 6838,
+    "max_ang_rad": 0.0029200645827732645,
+    "regressions": 0,
+    "baseline": {
+      "N": 2.7885249664905132e-11,
+      "T": 3.285194338786823e-11,
+      "NT": 3.656697167286893e-11,
+      "det": 2.013944566670034e-11
+    },
+    "final": {
+      "N": 2.7885249664905132e-11,
+      "T": 3.245148594288594e-11,
+      "NT": 3.5291713995633245e-11,
+      "det": 1.9558576980216458e-11
+    },
+    "pct_delta": {
+      "N": 0.0,
+      "T": -1.22,
+      "NT": -3.49,
+      "det": -2.88
+    },
+    "milestone": "SUB-1.96e-11 DETDEV (BROKE BELOW 2.00e-11)"
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV74UBO",
+    "presets_filename": "env_sky_lighting_presets.json",
+    "presets_version": "74.0.0",
+    "presets_drive_id": "1cDChumYRKFfYeFyVWSoySkSKGGY60ZpS",
+    "presets_report_drive_id": "1qhJqGhpJ5vxXjAscYnKp_ZwV7HOCv00v",
+    "std140_bytes": 4576,
+    "vec4_slots": 286,
+    "uniform_count": 288,
+    "new_slots": [
+      "S282",
+      "S283",
+      "S284",
+      "S285"
+    ],
+    "rts_rim_contrast_range_x": [
+      8.48,
+      10.04
+    ],
+    "max_aces_peak_luma": 0.908,
+    "max_lfo_hz": 0.35,
+    "lfo_margin_pct": 72.66
+  },
+  "audit": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v97.py",
+    "audit_pack_version": "97.0.0",
+    "audit_pack_drive_id": "1--2nQ09PfsUkb1zzvbK4PDF70UO4NR9t",
+    "audit_pack_sha256": "b2dbf203d37f4abaa659d8e59ad3865b719744f6b7f4f5894ca4b37ebd92363d",
+    "glb_gates": "188/188 PASS",
+    "jpg_gates": "90/90 PASS",
+    "json_gates": "90/90 PASS",
+    "triad_total": "368/368 PASS",
+    "self_tests": "364/364 PASS"
+  },
+  "status": "PASS",
+  "create_only_compliant": true
+}

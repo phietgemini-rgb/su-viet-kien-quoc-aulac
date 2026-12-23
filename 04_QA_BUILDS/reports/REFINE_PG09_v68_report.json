@@ -1,0 +1,110 @@
+{
+  "schema_version": "68.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG09_v68",
+  "milestone": "WAVE_V68_MAINLINE_3D_BUILDINGS_PG09_RIVER_DOCK_V68_PG30_V86_324_TRIAD",
+  "schedule_slot": "AULAC_PG19",
+  "worker_id": "pg19_9db2",
+  "completed_at_utc": "2026-12-22T15:08:00Z",
+  "status": "PASS",
+  "deliverables": {
+    "glb_file": "bld_river_dock_l1_l3_v68.glb",
+    "glb_bytes": 322400,
+    "glb_delta_bytes_vs_v67": 0,
+    "glb_sha256": "595e15848a591982d9ded25e34638a1bcdf2f635fedae65c593363dae6ede63e",
+    "triangles": 2272,
+    "vertices": 4441,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "textures": "4 PLTE8 PNG lossless",
+    "qa_contact_sheet": "PG09_river_dock_l1_l3_v68_qa.jpg",
+    "qa_contact_sheet_bytes": 415867,
+    "qa_contact_sheet_sha256": "3d4d7ef7b973f95d45ae0a147f2a071ef58f8c8c261218a79350149b9728d89e",
+    "qa_contact_sheet_format": "1600x1200 JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "qa_contact_sheet_sharpness": 1461.59
+  },
+  "tbn_pareto_optimization": {
+    "solver": "C++17 OpenMP Strict 4/4 Pareto SO(3) Tangent-Disk + 4096-pt Orthogonal Circle + 3x3x3 +/-1 ULP Polish",
+    "optimized_groups": "50/293",
+    "optimized_vertices": "328/4441",
+    "max_angular_perturbation_rad": 0.006465,
+    "regressions": 0,
+    "elapsed_sec": 0.49,
+    "before_v67": {
+      "n": 2.240696517219476e-11,
+      "t": 4.2695846858009645e-11,
+      "nt": 8.311573651553772e-12,
+      "det": 1.0660872185042081e-10
+    },
+    "after_v68": {
+      "n": 2.2071677818757962e-11,
+      "t": 4.2695846858009645e-11,
+      "nt": 7.600142737373972e-12,
+      "det": 1.0660872185042081e-10
+    },
+    "delta_pct": {
+      "n": -1.5,
+      "t": 0.0,
+      "nt": -8.56,
+      "det": 0.0
+    },
+    "per_mesh_v68": {
+      "Dock_TimberPier_L1": {
+        "verts": 766,
+        "tris": 394,
+        "n": 1.3852696767457928e-11,
+        "t": 3.2767788482601645e-11,
+        "nt": 6.52677911716637e-12,
+        "det": 6.792555407031386e-11
+      },
+      "Dock_TradeWharf_L2": {
+        "verts": 1462,
+        "tris": 746,
+        "n": 2.2071677818757962e-11,
+        "t": 3.123257208414998e-11,
+        "nt": 4.9652504330310876e-12,
+        "det": 1.0660872185042081e-10
+      },
+      "Dock_RoyalNavalPort_L3": {
+        "verts": 2213,
+        "tris": 1132,
+        "n": 1.979039154775819e-11,
+        "t": 4.2695846858009645e-11,
+        "nt": 7.600142737373972e-12,
+        "det": 8.544032148449787e-11
+      }
+    }
+  },
+  "ubo_sync": {
+    "ubo_name": "AuLacLightingV68UBO",
+    "std140_bytes": 4192,
+    "vec4_slots": 262,
+    "total_uniforms": 264,
+    "active_slots": [
+      "S258",
+      "S259",
+      "S260",
+      "S261"
+    ],
+    "rts_rim_contrast_range": [
+      8.1,
+      9.58
+    ],
+    "max_aces_peak_luma": 0.902,
+    "max_lfo_hz": 0.41,
+    "lfo_margin_pct": 67.97
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v86.py",
+    "audit_pack_version": "86.0.0",
+    "audit_pack_sha256": "b0274e818388a6477992f81af51c5e9f457297f7e5b9ca67b062cbdeca2e9d96",
+    "glb_passed": 166,
+    "glb_total": 166,
+    "jpg_passed": 79,
+    "jpg_total": 79,
+    "self_tests_passed": 320,
+    "self_tests_total": 320,
+    "self_tests_all_pass": true
+  }
+}

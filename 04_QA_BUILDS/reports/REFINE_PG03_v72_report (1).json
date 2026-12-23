@@ -1,0 +1,77 @@
+{
+  "task_id": "REFINE_PG03_v72",
+  "version": "72.0.0",
+  "schema_version": "72.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg05_e4b8",
+  "schedule_slot": "AULAC_PG05",
+  "started_at_utc": "2026-12-22T23:32:30Z",
+  "completed_at_utc": "2026-12-22T23:35:34Z",
+  "status": "PASS",
+  "milestone": "WAVE_V72_MAINLINE_SPECS_29_OF_30_PG30_V95_196_OF_196_COMBINED_PASS",
+  "deliverables": {
+    "spec_json": {
+      "filename": "waves_campaign_aulac_v72.json",
+      "bytes": 839186,
+      "delta_bytes_vs_v71": 8732,
+      "sha256": "174d21ea4c02373f7f9c810bbf721abedad1bf5442bf098ce8c09034a21354c5",
+      "top_level_keys": 460,
+      "preserved_v1_v71_keys": 453,
+      "added_v72_keys": 7,
+      "max_depth": 8
+    },
+    "qa_jpg": {
+      "filename": "PG03_waves_campaign_v72_qa.jpg",
+      "bytes": 604605,
+      "sha256": "76a667cb2e45df7cf0bc51d532d21da2547c63c04201aee17abfc35150cda102",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1"
+    }
+  },
+  "audit_results": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v95.py",
+    "official_audit_pack_version": "95.0.0",
+    "official_audit_pack_sha256": "ee022e02421fb9290cab7f857ff738d4678250e20b919ccfd818f20a6d7a0ad0",
+    "spec_json_gates": "88/88 PASS",
+    "qa_jpg_gates": "88/88 PASS",
+    "pg03_self_gates": "20/20 PASS",
+    "combined_applicable_gates": "196/196 PASS",
+    "pg30_self_tests": "356/356 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV72UBO",
+    "ubo_bytes": 4448,
+    "vec4_slots": 278,
+    "total_uniforms": 280,
+    "slots": "S274-S277",
+    "rts_rim_contrast_range_x": [
+      8.36,
+      9.88
+    ],
+    "max_aces_peak_luma": 0.906,
+    "max_lfo_hz": 0.37,
+    "lfo_margin_pct": 71.09
+  },
+  "pg03_self_gates_detail": {
+    "G01_SCHEMA_V72_0_0": true,
+    "G02_KEYS_460_EXACT": true,
+    "G03_PRESERVED_V1_V71_453": true,
+    "G04_ADDED_V72_7_KEYS": true,
+    "G05_DEPTH_LE_8": true,
+    "G06_WAVES_6_EXACT": true,
+    "G07_EHP_STRICTLY_ASCENDING": true,
+    "G08_SURVIVAL_MARGIN_WITHIN_CONTRACT": true,
+    "G09_VRAM_WITHIN_256MB": true,
+    "G10_DRAW_CALLS_WITHIN_40": true,
+    "G11_UBO_4448B_STD140": true,
+    "G12_UBO_278_VEC4_280_UNIFORMS": true,
+    "G13_SLOTS_S274_TO_S277": true,
+    "G14_RIM_RECORD_9_88X_GE_5_10X": true,
+    "G15_LFO_MAX_0_37HZ_ACES_0_906": true,
+    "G16_SPEC_JSON_88_OF_88": true,
+    "G17_QA_JPG_88_OF_88": true,
+    "G18_PG30_SELF_TESTS_356": true,
+    "G19_NO_BOM_UTF8_LF": true,
+    "G20_NO_PLACEHOLDERS_IN_V72": true
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "task_id": "REFINE_PG02_v68",
+  "version": "68.0.0",
+  "schema_version": "68.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg05_7c2e",
+  "schedule_slot": "AULAC_PG05",
+  "completed_at_utc": "2026-12-22T15:31:00Z",
+  "status": "PASS",
+  "milestone": "WAVE_V68_MAINLINE_SPECS_454_KEYS_PG30_V87_186_OF_186_COMBINED_PASS",
+  "deliverables": {
+    "spec_json": {
+      "filename": "buildings_catalog_v68.json",
+      "file_size_bytes": 988986,
+      "delta_bytes_vs_v67": 10672,
+      "sha256": "c76a6ab2e52dbd860bd91f21c8d6329fe53d7db4f86f720f1e6bfb6124e56981",
+      "top_level_keys": 454,
+      "preserved_v1_v67_keys": 447,
+      "added_v68_keys": 7,
+      "max_depth": 7
+    },
+    "qa_jpg": {
+      "filename": "PG02_buildings_catalog_v68_qa.jpg",
+      "file_size_bytes": 682506,
+      "sha256": "31242af0721aecbb6b72b752a7c56da1a6ea7db9c3b1c7eba2b1deef3da3e20a",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1"
+    }
+  },
+  "audit_results": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v87.py",
+    "official_audit_pack_version": "87.0.0",
+    "official_audit_pack_sha256": "708bcdf0162b90a08155fe675f0c1a5ae6dd71374f172f21771dcbcdee6ebe8c",
+    "spec_json_gates": "80/80 PASS",
+    "qa_jpg_gates": "80/80 PASS",
+    "pg02_self_gates": "26/26 PASS",
+    "combined_applicable_gates": "186/186 PASS",
+    "pg30_self_tests": "324/324 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV68UBO",
+    "std140_aligned_size": 4192,
+    "vec4_slots": 262,
+    "total_uniforms": 264,
+    "slots": "S258-S261",
+    "rts_rim_contrast_range_x": [
+      8.1,
+      9.58
+    ],
+    "max_aces_peak_luma": 0.902,
+    "max_lfo_hz": 0.41,
+    "lfo_margin_pct": 67.97
+  },
+  "wave_v68_live_sync": {
+    "buildings_3d_count": 14,
+    "buildings_3d_total_bytes": 7066144,
+    "environment_3d_count": 4,
+    "environment_3d_total_bytes": 1407348,
+    "catalog_buildings_count": 10,
+    "catalog_tiers_count": 30,
+    "ehp_and_cost_monotonicity": "10/10 PASS"
+  }
+}

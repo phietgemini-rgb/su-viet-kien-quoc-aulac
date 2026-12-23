@@ -1,0 +1,125 @@
+{
+  "task_id": "REFINE_PG17_v127",
+  "run_number": 130,
+  "milestone": "GRAND MILESTONE 130 RUNS — HISTORIC FULL 1e-12 DOMAIN QUAD-SUB2.00E12 & SUB-1.50E12 ORTHO + CENTENNIAL PG30 v100.0.0",
+  "worker_id": "pg17_9f3a",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset_path": "02_ASSETS_3D/buildings/bld_trap_stakes_caltrops.glb",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0 — AoE IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "version": "Official PG30 Audit Pack v100.0.0 (CENTENNIAL v100.0.0 GRAND MILESTONE)",
+    "source_report_id": "1AyOm1BDfvG-E3-TXsHyVnehdqA2lbLw7",
+    "gates_passed": 138,
+    "gates_total": 138,
+    "gate_range": "G61-G198",
+    "new_v100_gates": [
+      "G193_GLB_MATERIALS_VALID_PBR_FACTORS_AND_ALPHA_MODE_GUARD",
+      "G194_GLB_SCENES_VALID_DEFAULT_SCENE_AND_ROOT_NODES_GUARD",
+      "J93_JSON_MAX_DEPTH_BOUND_AND_CLEAN_TRAILING_EOF_GUARD",
+      "I93_JPEG_VALID_3CH_RGB_MODE_AND_REASONABLE_BPP_GUARD"
+    ],
+    "status": "PASS"
+  },
+  "glb_metrics": {
+    "file_size_bytes": 694224,
+    "file_size_kb": 677.95,
+    "bloat_bytes_vs_v70_v126": 0,
+    "sha256": "fe4899cffa35022c66383ef18671168015c6b63ffaad57e991c66cd84d2f29ce",
+    "triangles": 3500,
+    "vertices": 5812,
+    "draw_calls": 4,
+    "buffer_views": 6,
+    "extensions_used": 0,
+    "nan_inf_count": 0,
+    "bad_normals_count": 0,
+    "vbo_layout": "Unified Single 48B Interleaved Core VBO + Unified UINT16 IBO",
+    "ao_bake": {
+      "rays_per_vertex": 2048,
+      "bounces": 8,
+      "total_rays": 11902976,
+      "mean_ao": 0.7823
+    },
+    "vertex_cache": {
+      "algorithm": "Forsyth LRU-32",
+      "acmr": 1.6158,
+      "atvr": 1.0031
+    },
+    "textures": {
+      "count": 4,
+      "resolution": "512x512",
+      "format": "PLTE8 PNG lossless",
+      "albedo_bytes": 97360,
+      "normal_bytes": 155908,
+      "orm_bytes": 93563,
+      "emissive_bytes": 42760,
+      "normal_map_max_dev": 0.000015
+    }
+  },
+  "tbn_optimization": {
+    "method": "6-Pass Chunked C++17 OpenMP TBN Sniper (in-place r+b across all 5,812 verts)",
+    "limits": {
+      "lim_q": 1.995e-12,
+      "lim_o": 1.495e-12
+    },
+    "groups_solved": 342,
+    "groups_total": 342,
+    "vertices_refined": 457,
+    "regressions": 0,
+    "global_max_v127": {
+      "normal_len_dev": 1.994849e-12,
+      "tangent_len_dev": 1.994849e-12,
+      "ortho_dot_abs": 1.494915e-12,
+      "det_dev": 1.994849e-12
+    },
+    "delta_vs_v126_percent": {
+      "normal_len_dev": -2.45,
+      "tangent_len_dev": -2.39,
+      "ortho_dot_abs": -2.57,
+      "det_dev": -2.40
+    },
+    "per_mesh": {
+      "Trap_Bamboo_Pit": {
+        "triangles": 1184,
+        "vertices": 2045,
+        "normal_len_dev": 1.993405e-12,
+        "tangent_len_dev": 1.993072e-12,
+        "ortho_dot_abs": 1.494915e-12,
+        "det_dev": 1.994072e-12
+      },
+      "Trap_River_Stakes": {
+        "triangles": 1010,
+        "vertices": 1791,
+        "normal_len_dev": 1.994849e-12,
+        "tangent_len_dev": 1.989853e-12,
+        "ortho_dot_abs": 1.494804e-12,
+        "det_dev": 1.994183e-12
+      },
+      "Trap_Bronze_Caltrops": {
+        "triangles": 944,
+        "vertices": 1478,
+        "normal_len_dev": 1.987299e-12,
+        "tangent_len_dev": 1.994849e-12,
+        "ortho_dot_abs": 1.493777e-12,
+        "det_dev": 1.994849e-12
+      },
+      "Trap_Emissive_FX": {
+        "triangles": 362,
+        "vertices": 498,
+        "normal_len_dev": 1.988187e-12,
+        "tangent_len_dev": 1.961764e-12,
+        "ortho_dot_abs": 1.487255e-12,
+        "det_dev": 1.992184e-12
+      }
+    }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG17_traps_qa.jpg",
+    "size_bytes": 462103,
+    "sha256": "abd003c9950492eece07eb618a21fc2d41a32650b47281b33c0fa1563c5e5c62",
+    "dimensions": "1600x1080",
+    "encoding": "JPEG Q95 4:4:4 Baseline SOF0",
+    "visual_inspection": "PASS"
+  },
+  "next_target": "POST-130 OPENER — Run #131 REFINE_PG17_v128: DEEP 1e-12 DOMAIN QUAD-SUB1.95E12 & SUB-1.46E12 ORTHO + POST-CENTENNIAL PG30 v101.0.0"
+}

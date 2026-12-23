@@ -1,0 +1,139 @@
+{
+  "schema_version": "106.0.0",
+  "version": "78.0.0",
+  "task_id": "REFINE_PG13_v78",
+  "milestone": "WAVE_V78_MAINLINE_3D_BUILDINGS_PENULTIMATE_PG13_GATEHOUSE_4_OF_4_TRIPLE_E12_PG30_V106_404_TRIAD_400_SELF_TESTS_AND_V78_UBO_304U",
+  "asset_id": "PG13",
+  "asset_name": "Cổng Thành Cổ Loa L1–L3 (Gatehouse L1–L3)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG18",
+  "worker_id": "pg18_d92c",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "audit_pack_version": "106.0.0",
+  "completed_at_utc": "2026-12-23T11:00:38Z",
+  "asset": {
+    "filename": "bld_gatehouse_l1_l3_v78.glb",
+    "bytes": 476132,
+    "kb": 464.97,
+    "delta_bytes_vs_v77": 0,
+    "bin_bloat_bytes": 0,
+    "sha256": "72641610355b61b08d7dcc78bb8bf84356f6f55fb82f9535085d33069902fb52",
+    "triangles": 3500,
+    "vertices": 6381,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "extensions_used": [],
+    "ao_mean": 0.6001,
+    "per_mesh": [
+      {
+        "name": "Level_1",
+        "verts": 1346,
+        "tris": 738,
+        "ao_mean": 0.5908,
+        "tbn_n_max": 9.412914891981927e-12,
+        "tbn_t_max": 9.621969887518844e-12,
+        "tbn_dot_max": 9.175382675863375e-12,
+        "tbn_det_max": 8.326006550873899e-12
+      },
+      {
+        "name": "Level_2",
+        "verts": 2031,
+        "tris": 1120,
+        "ao_mean": 0.6047,
+        "tbn_n_max": 9.671818901324514e-12,
+        "tbn_t_max": 9.92406157251935e-12,
+        "tbn_dot_max": 9.03660479778523e-12,
+        "tbn_det_max": 9.0418783571522e-12
+      },
+      {
+        "name": "Level_3",
+        "verts": 3004,
+        "tris": 1642,
+        "ao_mean": 0.6011,
+        "tbn_n_max": 9.702794123711556e-12,
+        "tbn_t_max": 1.0512257730965757e-11,
+        "tbn_dot_max": 9.137968159933507e-12,
+        "tbn_det_max": 9.124478950184312e-12
+      }
+    ]
+  },
+  "tbn_float32_optimization": {
+    "algorithm": "4-Pass C++17 OpenMP Exact-Anchored Spherical-Cone + Orthogonal-Phi Bottleneck-Breaker Float32 Strict 4/4 Zero-Regression Pareto Sniper",
+    "optimized_vertices": 2935,
+    "total_vertices": 6381,
+    "unique_pairs_optimized": 1443,
+    "total_unique_pairs": 2193,
+    "max_angular_deviation_rad": 0.004449508173450801,
+    "elapsed_sec": 175.0,
+    "zero_regressions_verified": true,
+    "clean_sweep_4_of_4": true,
+    "triple_e12_domain_achieved": true,
+    "baseline_v77": {
+      "n_err": 1.8644863430949954e-11,
+      "t_err": 1.794431270241148e-11,
+      "dot_err": 1.6621370946268144e-11,
+      "det_err": 1.179001341000685e-11
+    },
+    "achieved_v78": {
+      "n_err": 9.702794123711556e-12,
+      "t_err": 1.0512257730965757e-11,
+      "dot_err": 9.175382675863375e-12,
+      "det_err": 9.124478950184312e-12
+    },
+    "delta_pct": {
+      "n_err": -47.96,
+      "t_err": -41.42,
+      "dot_err": -44.8,
+      "det_err": -22.61
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV78UBO",
+    "presets_file": "env_sky_lighting_presets.json",
+    "presets_version": "78.0.0",
+    "layout": "std140",
+    "bytes": 4832,
+    "vec4_slots": 302,
+    "uniform_count": 304,
+    "active_slots": [
+      "S298",
+      "S299",
+      "S300",
+      "S301"
+    ],
+    "max_lfo_hz": 0.31,
+    "lfo_margin_pct": 75.78,
+    "max_aces_peak_luma": 0.906,
+    "rts_rim_contrast_range_x": [
+      8.76,
+      10.36
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG13_gatehouse_l1_l3_v78_qa.jpg",
+    "bytes": 575839,
+    "resolution": "1600x1200",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "exif_orientation": 1,
+    "laplacian_sharpness": 2814.71,
+    "sha256": "cfdfa9f5f86e24e88f766596b65ffdc0a142b4d55ce237cfbca6f644b12880ea"
+  },
+  "pg30_v106_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v106.py",
+    "audit_pack_version": "106.0.0",
+    "audit_pack_drive_id": "125HqkAsNCYah7u6a6XBAXmHo0di8SoQ8",
+    "milestone": "400_SELF_TESTS_GRAND_MILESTONE_PG30_V106_404_TRIAD",
+    "glb_gates": "206/206 PASS",
+    "jpg_gates": "99/99 PASS",
+    "json_gates": "99/99 PASS",
+    "triad_total": "404/404 PASS",
+    "self_tests": "400/400 PASS",
+    "failed_gates": [],
+    "certified": true
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "schema_version": "2.1.0",
+  "task_id": "REFINE_PG24_v71",
+  "asset_id": "PG24",
+  "asset_name": "Thuyền Gỗ Dân Sinh Sông Hoàng Giang (3 biến thể)",
+  "category": "environment",
+  "wave": "v71",
+  "version": "71.0.0",
+  "status": "COMPLETED",
+  "worker_id": "pg11_7d4e",
+  "schedule_slot": "AULAC_PG11",
+  "account": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-22T20:28:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v92.py",
+    "version": "92.0.0",
+    "milestone": "85 JSON & 85 JPG MILESTONE",
+    "drive_file_id": "1rhC_3tgNuVMJpyBr7LuY0GhPpak8c79R",
+    "triad_gates": "348/348 PASS (178 GLB + 85 JSON + 85 JPG)",
+    "self_tests": "344/344 PASS"
+  },
+  "lighting_ubo": {
+    "name": "AuLacLightingV70UBO",
+    "std140_bytes": 4320,
+    "vec4_count": 270,
+    "uniform_count": 272,
+    "active_slots": "S266-S269",
+    "rts_rim_range": "8.24x-9.72x",
+    "max_aces_peak_luma": 0.904,
+    "max_lfo_hz": 0.39,
+    "lfo_margin_pct": 69.53,
+    "source_report_id": "1s-qARQ5fu9q2aquhV0iz7vnRjtOteP2v"
+  },
+  "source_baseline": {
+    "task_id": "REFINE_PG24_v70",
+    "glb_filename": "env_wooden_boats_civil_v70.glb",
+    "glb_drive_id": "1Gdl4qMsmduYv_qcWNp_ydEtnhKTihiY8",
+    "glb_size_bytes": 556792
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_wooden_boats_civil_v71.glb",
+      "drive_folder_id": "1ENO_d4IcPsf3F8-vN_z8rDxoqJWWrRxm",
+      "drive_file_id": "1_34AuBg2fKacs94p_bkgDR8wnRy1TXda",
+      "view_url": "https://drive.google.com/file/d/1_34AuBg2fKacs94p_bkgDR8wnRy1TXda/view?usp=drivesdk",
+      "size_bytes": 556792,
+      "size_delta_bytes": 0,
+      "bin_delta_bytes": 0,
+      "sha256": "9b8bc977463696a06b8f10bee2c4d6d4cba39719bd67f94ff7f8be4a6c9bb700",
+      "audit_gates": "178/178",
+      "audit_pass": true
+    },
+    "qa_contact_sheet": {
+      "filename": "PG24_env_wooden_boats_civil_v71_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1jWhTR8Iw2MuCVH9_Fc8yoHzrW5ML7PPx",
+      "view_url": "https://drive.google.com/file/d/1jWhTR8Iw2MuCVH9_Fc8yoHzrW5ML7PPx/view?usp=drivesdk",
+      "size_bytes": 442385,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "laplacian_sharpness": 1683.73,
+      "sha256": "6b7084b67789871f50e18b54e31753c9294e43499a45307ad46a01c82049ae69",
+      "audit_gates": "85/85",
+      "audit_pass": true,
+      "visual_qa_verified": true
+    }
+  },
+  "geometry_budget": {
+    "triangles": 2847,
+    "vertices": 6153,
+    "meshes": [
+      "Fishing_Boat_Nan",
+      "Supply_Raft_Bamboo",
+      "Cargo_Boat_Canopy"
+    ],
+    "mesh_count": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B Interleaved VBO + UINT16 IBO",
+    "textures": "4 PLTE8 PNG lossless",
+    "extensions": 0
+  },
+  "tbn_optimization": {
+    "method": "C++17 OpenMP 7-Pass Strict Pareto Float32 TBN Sniper (4 global + 3 bottleneck-breaker passes)",
+    "milestone": "4/4 CLEAN SWEEP FULL GLOBAL QUAD-SUB-3.24e-11 & SUB-2.85e-11 ORTHO",
+    "zero_regression_verified": true,
+    "groups_improved": 409,
+    "groups_total": 1470,
+    "verts_improved": 1278,
+    "verts_total": 6153,
+    "max_ang_rad": 0.010867383997743108,
+    "elapsed_sec": 5.1,
+    "before": {
+      "N": 3.7838177036064735e-11,
+      "T": 4.3115955250527804e-11,
+      "NT": 3.458455744009825e-11,
+      "det": 4.5568437911924775e-11
+    },
+    "after": {
+      "N": 3.1307845205219564e-11,
+      "T": 3.228417533307493e-11,
+      "NT": 2.842265311997494e-11,
+      "det": 3.2385982784433054e-11
+    },
+    "per_mesh_after": {
+      "Fishing_Boat_Nan": {
+        "N": 2.883315808333009e-11,
+        "T": 3.228417533307493e-11,
+        "NT": 2.441330471114611e-11,
+        "det": 3.178335372666652e-11
+      },
+      "Supply_Raft_Bamboo": {
+        "N": 2.7473134878164274e-11,
+        "T": 3.189337682840687e-11,
+        "NT": 2.4971413825625177e-11,
+        "det": 3.1810110101559985e-11
+      },
+      "Cargo_Boat_Canopy": {
+        "N": 3.1307845205219564e-11,
+        "T": 3.18944870514315e-11,
+        "NT": 2.842265311997494e-11,
+        "det": 3.2385982784433054e-11
+      }
+    }
+  },
+  "summary": "Hoàn thành Wave v71 Priority Pool REFINE_PG24_v71 (Thuyền Gỗ Dân Sinh Sông Hoàng Giang 3 biến thể), bảo toàn 556,792 B (+0 B bloat & +0 B BIN), lập 4/4 CLEAN SWEEP FULL GLOBAL QUAD-SUB-3.24e-11 & SUB-2.85e-11 ORTHO (-17.26% đến -28.93% với 0 thoái lui), đồng bộ AuLacLightingV70UBO S266–S269 và đạt 348/348 Triad Hard Gates PASS trên Official PG30 Audit Pack v92.0.0."
+}

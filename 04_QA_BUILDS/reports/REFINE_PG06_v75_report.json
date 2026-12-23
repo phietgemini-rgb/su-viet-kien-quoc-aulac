@@ -1,0 +1,101 @@
+{
+  "schema_version": "99.0.0",
+  "version": "75.0.0",
+  "task_id": "REFINE_PG06_v75",
+  "asset_slot": "PG06",
+  "wave": "v75",
+  "wave_milestone": "WAVE_V75_MAINLINE_3D_BUILDINGS_PRE_CENTENNIAL_PG30_V99_376_TRIAD_PASS",
+  "worker_id": "pg20_e2fd",
+  "schedule_name": "AULAC_PG20",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-23T04:01:45Z",
+  "completed_at_utc": "2026-12-23T04:04:27Z",
+  "elapsed_seconds": 80.59,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v99.0.0",
+    "milestone": "PRE-CENTENNIAL v99 MILESTONE (376 TRIAD / 372 SELF-TESTS)",
+    "script_filename": "qa_buildings_env_audit_pack_v99.py",
+    "drive_id": "1c_aeRcam-vqxYkqbhzGVZfp_61uZBqeB",
+    "sha256": "93e4d8d793153eeba5d675e02a3fef25d7f86c8fbc20ff6b8acfb1425aaf74ff",
+    "glb_gates_passed": 192,
+    "glb_gates_total": 192,
+    "jpg_gates_passed": 92,
+    "jpg_gates_total": 92,
+    "json_gates_passed": 92,
+    "json_gates_total": 92,
+    "triad_passed": 376,
+    "triad_total": 376,
+    "self_tests_passed": 372,
+    "self_tests_total": 372
+  },
+  "asset_metadata": {
+    "category": "buildings",
+    "asset_title": "Au Lac Stilt House L1-L3 (Co Loa)",
+    "baseline_version": "74.0.0",
+    "baseline_filename": "bld_house_l1_l3_v74.glb",
+    "baseline_drive_id": "1oNVAyxto1U6JBSWY0d2PQd1DengyJO_R",
+    "baseline_size_bytes": 482668,
+    "baseline_sha256": "1ec6d447199d68efaebe7ed53196f85f6a1694f7b022ee507e5c6cb957afd3a9",
+    "output_filename": "bld_house_l1_l3_v75.glb",
+    "output_size_bytes": 482668,
+    "delta_vs_v74_bytes": 0,
+    "output_sha256": "ad28bd8e59d462d5edcbb2dff0d3481bd4b123350e640c07708bd80ea43454f7",
+    "triangles_total": 3500,
+    "vertices_total": 6838,
+    "meshes_count": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "textures": "4x PLTE8 PNG lossless",
+    "qa_image_filename": "PG06_house_l1_l3_v75_qa.jpg",
+    "qa_image_size_bytes": 561053,
+    "qa_image_sha256": "24cf9f38f60b9e07fb582d41420e268559218f6bcdcacb879b6f7a07d729702d",
+    "qa_image_sharpness": 2443.8,
+    "lock_drive_id": "1B9CyeX77_jGP1NBCpxX3f_JNYcwXXQKu"
+  },
+  "tbn_optimization": {
+    "method": "3-Pass C++17 OpenMP Float32 Strict-Pareto TBN Sniper (0 Regressions)",
+    "groups_total": 2139,
+    "groups_optimized": 51,
+    "vertices_optimized": 78,
+    "max_angle_shift_rad": 0.00295792,
+    "baseline": {
+      "norm_err": 2.7885249664905132e-11,
+      "tang_err": 3.245148594288594e-11,
+      "ortho_err": 3.5291713995633245e-11,
+      "det_err": 1.9558576980216458e-11
+    },
+    "final": {
+      "norm_err": 2.7885249664905132e-11,
+      "tang_err": 3.2051139520206107e-11,
+      "ortho_err": 3.401645631839756e-11,
+      "det_err": 1.8977708293732576e-11
+    },
+    "pct_delta": {
+      "norm": 0.0,
+      "tang": -1.23,
+      "ortho": -3.61,
+      "det": -2.97
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV74UBO",
+    "std140_bytes": 4576,
+    "vec4_slots": 286,
+    "uniform_count": 288,
+    "slots": [
+      "S282",
+      "S283",
+      "S284",
+      "S285"
+    ],
+    "rts_rim_contrast_range_x": [
+      8.48,
+      10.04
+    ],
+    "max_lfo_hz": 0.35,
+    "lfo_margin_pct": 72.66,
+    "max_aces_peak_luma": 0.908
+  },
+  "status": "PASS"
+}

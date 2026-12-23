@@ -1,0 +1,196 @@
+{
+  "schema_version": "74.0.0",
+  "task_id": "REFINE_PG12_v74",
+  "asset_id": "PG12",
+  "asset_name": "Thanh Dat Nen Co Loa L1-L3 Straight & Corner (Au Lac Rampart Walls)",
+  "wave": "WAVE_v74_MAINLINE_3D_BUILDINGS",
+  "run_number": 129,
+  "worker_id": "pg19_30cb",
+  "timestamp_utc": "2026-12-23T02:58:53Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE4 / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "baseline_asset": "bld_wall_straight_corner_v73.glb",
+  "deliverables": {
+    "glb": "bld_wall_straight_corner_v74.glb",
+    "qa_contact_sheet": "PG12_wall_straight_corner_v74_qa.jpg",
+    "report_json": "REFINE_PG12_v74_report.json"
+  },
+  "geometry_and_budget": {
+    "size_bytes": 429096,
+    "size_kb": 419.04,
+    "bloat_bytes_vs_v73": 0,
+    "json_chunk_bytes": 6088,
+    "bin_chunk_bytes": 422980,
+    "bin_bloat_bytes": 0,
+    "total_tris": 3056,
+    "total_verts": 5744,
+    "meshes": 6,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B Interleaved VBO + UINT16 IBO",
+    "textures": "4x PLTE8 PNG Lossless (Albedo/Normal/ORM/Emissive)",
+    "vertex_ao": "Radiosity Vertex AO (mean=0.5918, 6 modules)"
+  },
+  "tbn_refinement": {
+    "engine": "3-Pass C++17 OpenMP Float32 Sphere-Lattice TBN Sniper (libtbn_sniper.so)",
+    "runtime_seconds": 1.0863,
+    "unique_groups": 1178,
+    "refined_groups": 261,
+    "refined_verts": 598,
+    "regressions": 0,
+    "max_angle_used_rad": 0.004733,
+    "before_global": {
+      "max_en": 1.695843465654434e-11,
+      "max_et": 1.799593807305655e-11,
+      "max_ent": 1.6779078126916147e-11,
+      "max_edet": 2.438760304812604e-11,
+      "mean_en": 1.846970483549165e-12,
+      "mean_et": 1.9540402451482107e-12,
+      "mean_ent": 1.7703238779558464e-12,
+      "mean_edet": 2.3215661635440477e-12
+    },
+    "after_global": {
+      "max_en": 1.695843465654434e-11,
+      "max_et": 1.799593807305655e-11,
+      "max_ent": 1.6779078126916147e-11,
+      "max_edet": 2.42950104478723e-11,
+      "mean_en": 1.8062017758883711e-12,
+      "mean_et": 1.8983125772330767e-12,
+      "mean_ent": 1.7612256655654145e-12,
+      "mean_edet": 2.2472984862682984e-12
+    },
+    "delta_pct": {
+      "max_en": 0.0,
+      "max_et": 0.0,
+      "max_ent": 0.0,
+      "max_edet": -0.3797
+    },
+    "per_mesh_after": {
+      "Straight_L1": {
+        "max_en": 1.695843465654434e-11,
+        "max_et": 1.7435386467923308e-11,
+        "max_ent": 1.6045831330302462e-11,
+        "max_edet": 2.41247022358948e-11,
+        "mean_en": 3.386418947404018e-12,
+        "mean_et": 3.5079904380951457e-12,
+        "mean_ent": 3.5233220024571835e-12,
+        "mean_edet": 4.284628572989578e-12
+      },
+      "Corner_L1": {
+        "max_en": 1.665867443989555e-11,
+        "max_et": 1.7435386467923308e-11,
+        "max_ent": 1.603778221337393e-11,
+        "max_edet": 2.1683876916256395e-11,
+        "mean_en": 2.9332603692286383e-12,
+        "mean_et": 3.340801633891502e-12,
+        "mean_ent": 3.0391936968925157e-12,
+        "mean_edet": 3.944277198129176e-12
+      },
+      "Straight_L2": {
+        "max_en": 1.1128320487330257e-11,
+        "max_et": 1.318678499728776e-11,
+        "max_ent": 1.3907620714792568e-11,
+        "max_edet": 1.4258150216051035e-11,
+        "mean_en": 5.523891162238877e-13,
+        "mean_et": 5.372624743682674e-13,
+        "mean_ent": 4.456772704585902e-13,
+        "mean_edet": 4.102905552048933e-13
+      },
+      "Corner_L2": {
+        "max_en": 1.660005466419534e-11,
+        "max_et": 1.799593807305655e-11,
+        "max_ent": 1.5733414571172943e-11,
+        "max_edet": 2.3896107315124482e-11,
+        "mean_en": 1.4233480742824793e-12,
+        "mean_et": 1.502781427689854e-12,
+        "mean_ent": 1.3558323877271486e-12,
+        "mean_edet": 1.6716889395652837e-12
+      },
+      "Straight_L3": {
+        "max_en": 1.439248720203068e-11,
+        "max_et": 1.6526113810755305e-11,
+        "max_ent": 1.6720846929274558e-11,
+        "max_edet": 2.42950104478723e-11,
+        "mean_en": 9.81587180962447e-13,
+        "mean_et": 9.041905813109236e-13,
+        "mean_ent": 8.462639284113517e-13,
+        "mean_edet": 1.163081625340465e-12
+      },
+      "Corner_L3": {
+        "max_en": 1.623412515527889e-11,
+        "max_et": 1.687006090378418e-11,
+        "max_ent": 1.6779078126916147e-11,
+        "max_edet": 2.2062129900746186e-11,
+        "mean_en": 1.3308708055280561e-12,
+        "mean_et": 1.337233788456038e-12,
+        "mean_ent": 1.1431021440361672e-12,
+        "mean_edet": 1.624596790152767e-12
+      }
+    },
+    "passes": [
+      {
+        "pass": 1,
+        "max_ang_rad": 0.0045,
+        "target_ratio": 0.55,
+        "improved_groups": 101,
+        "accepted": true,
+        "used_ang_rad": 5.863658998416858e-06,
+        "max_en": 1.695843465654434e-11,
+        "max_et": 1.799593807305655e-11,
+        "max_ent": 1.6779078126916147e-11,
+        "max_edet": 2.42950104478723e-11
+      },
+      {
+        "pass": 2,
+        "max_ang_rad": 0.0048,
+        "target_ratio": 0.4,
+        "improved_groups": 134,
+        "accepted": true,
+        "used_ang_rad": 0.003816002165900077,
+        "max_en": 1.695843465654434e-11,
+        "max_et": 1.799593807305655e-11,
+        "max_ent": 1.6779078126916147e-11,
+        "max_edet": 2.42950104478723e-11
+      },
+      {
+        "pass": 3,
+        "max_ang_rad": 0.005,
+        "target_ratio": 0.25,
+        "improved_groups": 215,
+        "accepted": true,
+        "used_ang_rad": 0.004732500471834036,
+        "max_en": 1.695843465654434e-11,
+        "max_et": 1.799593807305655e-11,
+        "max_ent": 1.6779078126916147e-11,
+        "max_edet": 2.42950104478723e-11
+      }
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV74UBO",
+    "std140_bytes": 4576,
+    "vec4_count": 286,
+    "uniform_count": 288,
+    "slots": "S282-S285",
+    "rts_rim_range": "8.48x-10.04x",
+    "aces_cap": 0.908,
+    "lfo_max_hz": 0.35,
+    "lfo_margin_pct": 72.66
+  },
+  "qa_contact_sheet_metrics": {
+    "filename": "PG12_wall_straight_corner_v74_qa.jpg",
+    "size_bytes": 421212,
+    "resolution": "1600x1200",
+    "jpeg_profile": "Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "laplacian_sharpness": 2215.28
+  },
+  "official_audit": {
+    "pack": "qa_buildings_env_audit_pack_v98.py (v98.0.0 — 190 GLB MILESTONE)",
+    "glb_gates": "190/190",
+    "jpg_gates": "91/91",
+    "json_gates": "91/91",
+    "triad_total": "372/372",
+    "self_tests": "368/368",
+    "status": "PASS"
+  }
+}

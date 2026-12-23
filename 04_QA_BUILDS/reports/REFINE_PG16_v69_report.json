@@ -1,0 +1,132 @@
+{
+  "schema_version": "2.1.0",
+  "version": "69.0.0",
+  "task_id": "REFINE_PG16_v69",
+  "asset_slot": "PG16",
+  "wave": "v69",
+  "wave_milestone": "WAVE_V69_PRIORITY_POOL_OPENER_PG30_V87_328_TRIAD_PASS",
+  "worker_id": "pg06_bc84",
+  "schedule_name": "AULAC PG06",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-22T16:00:35Z",
+  "completed_at_utc": "2026-12-22T16:02:30Z",
+  "elapsed_seconds": 6.17,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v87.0.0",
+    "milestone": "80 JSON & 80 JPG MILESTONE (328 TRIAD / 324 SELF-TESTS)",
+    "script_filename": "qa_buildings_env_audit_pack_v87.py",
+    "drive_id": "1l9rxAdRNNqwL5_mTH-n6ZIwIHBAcUHRg",
+    "sha256": "708bcdf0162b90a08155fe675f0c1a5ae6dd71374f172f21771dcbcdee6ebe8c",
+    "glb_gates_passed": 168,
+    "glb_gates_total": 168,
+    "json_gates_passed": 80,
+    "json_gates_total": 80,
+    "jpg_gates_passed": 80,
+    "jpg_gates_total": 80,
+    "triad_passed": 328,
+    "triad_total": 328,
+    "self_tests_passed": 324,
+    "self_tests_total": 324
+  },
+  "asset_metadata": {
+    "category": "buildings",
+    "asset_name": "De Bao & Cong Thoat Nuoc Co Loa L1-L3",
+    "baseline_version": "68.0.0",
+    "baseline_filename": "bld_dyke_sluice_v68.glb",
+    "baseline_drive_id": "1eA2n7AjdtLu8tsj_OZ7jCFjezvkWGnJj",
+    "baseline_size_bytes": 561396,
+    "output_filename": "bld_dyke_sluice_v69.glb",
+    "output_size_bytes": 561396,
+    "delta_bytes": 0,
+    "json_chunk_bytes": 3736,
+    "bin_chunk_bytes": 557632,
+    "output_sha256": "75c5845f8dc5fbd528a82d8f9a85b91b694fb8386658e0057c3e5b79b7656a99",
+    "triangles": 3500,
+    "vertices": 7170,
+    "tiers": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "qa_image_filename": "PG16_dyke_sluice_v69_qa.jpg",
+    "qa_image_size_bytes": 437166,
+    "qa_image_sha256": "bfa743dabe6dd5cac13319a94920b4417a580c7aff7ce0aa5c87a1c0d6f96f30",
+    "lock_drive_id": "1ODSgYbI3BxWaOh4CJLMpyykX4FmwQEqR"
+  },
+  "tbn_optimization": {
+    "solver": "C++17 OpenMP 2-Pass Ultra-Dense SO(3) Tangent-Disk 151..211 + 12,001..20,001-pt Orthogonal Circle + Joint 3x3x3 ULP Strict 4/4 Pareto",
+    "solver_seconds": 5.12,
+    "optimized_groups": 760,
+    "total_groups": 1713,
+    "optimized_vertices": 1825,
+    "total_vertices": 7170,
+    "max_angular_deviation_rad": 0.005499654,
+    "zero_regression": true,
+    "before": {
+      "n_dev": 3.782918422956527e-11,
+      "t_dev": 1.0425571517203025e-10,
+      "nt_ortho": 4.796429919906586e-11,
+      "det_dev": 1.8291035353001917e-10
+    },
+    "after": {
+      "n_dev": 3.782918422956527e-11,
+      "t_dev": 7.469780349822486e-11,
+      "nt_ortho": 4.796429919906586e-11,
+      "det_dev": 9.018563673635072e-11
+    },
+    "delta_pct": {
+      "n_dev": 0.0,
+      "t_dev": -28.35,
+      "nt_ortho": 0.0,
+      "det_dev": -50.69
+    },
+    "per_mesh": [
+      {
+        "name": "Level_1",
+        "verts": 1402,
+        "tris": 676,
+        "dn": 3.75832698296108e-11,
+        "dt": 4.948930154569098e-11,
+        "nt": 4.424544064463021e-11,
+        "dd": 7.424727499483197e-11
+      },
+      {
+        "name": "Level_2",
+        "verts": 2142,
+        "tris": 1046,
+        "dn": 3.699285322511514e-11,
+        "dt": 6.572387079017972e-11,
+        "nt": 4.795230879039991e-11,
+        "dd": 9.018563673635072e-11
+      },
+      {
+        "name": "Level_3",
+        "verts": 3626,
+        "tris": 1778,
+        "dn": 3.782918422956527e-11,
+        "dt": 7.469780349822486e-11,
+        "nt": 4.796429919906586e-11,
+        "dd": 9.018563673635072e-11
+      }
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV68UBO",
+    "spec_sha256": "5d11d994d386ae6844f2cde3805b06533ebcb5905f2f671599a8753b877768ca",
+    "std140_bytes": 4192,
+    "vec4_slots": 262,
+    "uniform_count": 264,
+    "new_slots": [
+      "S258",
+      "S259",
+      "S260",
+      "S261"
+    ],
+    "rts_rim_contrast_range_x": [
+      8.1,
+      9.58
+    ],
+    "max_lfo_hz": 0.41,
+    "lfo_margin_pct": 67.97,
+    "max_aces_peak_luma": 0.902
+  },
+  "status": "PASS"
+}

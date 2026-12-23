@@ -1,0 +1,125 @@
+{
+  "schema_version": "77.0.0",
+  "version": "77.0.0",
+  "task_id": "REFINE_PG09_v77",
+  "asset_slot": "PG09",
+  "wave": "wave_v77_mainline",
+  "wave_milestone": "POST-200 GLB OPENER PG30 v104.0.0 (396/396 Triad) + 300-Uniform AuLacLightingV77UBO",
+  "worker_id": "pg05_e9a1",
+  "schedule_name": "AULAC_PG05",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "file": "qa_buildings_env_audit_pack_v104.py",
+    "version": "104.0.0",
+    "glb_gates_passed": 202,
+    "glb_gates_total": 202,
+    "jpg_gates_passed": 97,
+    "jpg_gates_total": 97,
+    "json_gates_passed": 97,
+    "json_gates_total": 97,
+    "triad_gates_passed": 396,
+    "triad_gates_total": 396,
+    "self_tests_passed": 392,
+    "self_tests_total": 392,
+    "all_pass": true
+  },
+  "timestamps": {
+    "started_utc": "2026-12-23T08:51:17Z",
+    "completed_utc": "2026-12-23T08:56:40Z"
+  },
+  "asset_metadata": {
+    "asset_name_vi": "Bến Thuyền Sông Hoàng Giang L1-L3",
+    "target_glb": "bld_river_dock_l1_l3_v77.glb",
+    "baseline_glb": "bld_river_dock_l1_l3_v76.glb",
+    "file_size_bytes": 322400,
+    "baseline_size_bytes": 322400,
+    "byte_delta": 0,
+    "bin_byte_delta": 0,
+    "sha256": "7fbec4c4d1d14e04ad4f0e96ee907540cb84bcdf5bed9af7094142fd103aa745",
+    "generator": "AULAC_PG09_v77(pg05_e9a1)",
+    "extras": {
+      "ubo": "AuLacV77UBO_4768B_S294_297",
+      "audit": "PG30v104_396",
+      "ao": "2048R20B",
+      "tbn": "SS_TP_77"
+    }
+  },
+  "geometry_and_pbr_summary": {
+    "total_triangles": 2272,
+    "total_vertices": 4441,
+    "meshes": [
+      {
+        "name": "Dock_TimberPier_L1",
+        "vertices": 766,
+        "triangles": 394
+      },
+      {
+        "name": "Dock_TradeWharf_L2",
+        "vertices": 1462,
+        "triangles": 746
+      },
+      {
+        "name": "Dock_RoyalNavalPort_L3",
+        "vertices": 2213,
+        "triangles": 1132
+      }
+    ],
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B interleaved VBO + UINT16 IBO",
+    "textures": "4 PLTE8 PNG lossless (Albedo/Normal/ORM/Emissive)",
+    "ao_bake": "2048R20B"
+  },
+  "tbn_pareto_optimization": {
+    "solver": "2-Pass C++17 OpenMP Float32 ULP-Neighborhood Quad-Ceiling Sniper",
+    "elapsed_seconds": 4.112,
+    "optimized_groups": 58,
+    "total_unique_groups": 293,
+    "optimized_vertices": 242,
+    "total_vertices": 4441,
+    "max_angular_deviation_deg": 0.8111,
+    "regressions": 0,
+    "baseline_v76": {
+      "max_normal_err": 1.30751e-11,
+      "max_tangent_err": 2.962186e-11,
+      "max_ortho_err": 5.221656e-12,
+      "max_det_err": 3.987866e-11
+    },
+    "refined_v77": {
+      "max_normal_err": 1.30751e-11,
+      "max_tangent_err": 1.734168e-11,
+      "max_ortho_err": 5.221656e-12,
+      "max_det_err": 3.320322e-11
+    },
+    "delta_percent": {
+      "normal": 0.0,
+      "tangent": -41.46,
+      "ortho": 0.0,
+      "det": -16.74
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV77UBO",
+    "spec_version": "77.0.0",
+    "std140_bytes": 4768,
+    "vec4_count": 298,
+    "uniform_count": 300,
+    "new_slots": "S294-S297",
+    "rts_rim_range": "8.68x-10.28x",
+    "aces_peak_max": 0.908,
+    "lfo_max_hz": 0.32
+  },
+  "qa_contact_sheet_metrics": {
+    "file": "PG09_river_dock_l1_l3_v77_qa.jpg",
+    "file_size_bytes": 506292,
+    "sha256": "8d4d940a24d7cfb4cd9e8acd6f3fd1e3c97408137b25c8ae636f9c40d1b49c6f",
+    "dimensions": "1600x1200",
+    "sharpness": 0.0,
+    "jpeg_profile": "Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1"
+  },
+  "status": "PASS",
+  "summary_vi": "Hoàn thành nâng cấp PG09 Bến Thuyền Sông Hoàng Giang L1-L3 lên v77.0.0 (322,400 B +0 B bloat), giảm mạnh |T|-1 -41.46% (1.7342e-11) và |det|-1 -16.74% (3.3203e-11) với 0 thoái lui, đồng bộ 300-Uniform AuLacLightingV77UBO và đạt 396/396 Triad PASS trên Official PG30 Audit Pack v104.0.0."
+}

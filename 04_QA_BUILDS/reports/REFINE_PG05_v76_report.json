@@ -1,0 +1,131 @@
+{
+  "schema_version": "101.0.0",
+  "version": "76.0.0",
+  "task_id": "REFINE_PG05_v76",
+  "asset_slot": "PG05",
+  "wave": "v76",
+  "wave_milestone": "WAVE_V76_MAINLINE_3D_BUILDINGS_OPENER_PG05_PALACE_POST_CENTENNIAL_PG30_V101_384_TRIAD_PASS",
+  "worker_id": "pg20_b080",
+  "schedule_name": "AULAC_PG20",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-23T06:11:02Z",
+  "completed_at_utc": "2026-12-23T06:14:38Z",
+  "elapsed_seconds": 46.13,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v101.0.0",
+    "milestone": "POST-CENTENNIAL v101 OPENER (384 TRIAD / 380 SELF-TESTS)",
+    "script_filename": "qa_buildings_env_audit_pack_v101.py",
+    "drive_id": "1_cexjMeoQduReACyO6RxX70QTPBBVTSI",
+    "sha256": "934b79d4b1e57a8eba52f32559b09933d32094f6af3937c29acaf1075db01469",
+    "glb_gates_passed": 196,
+    "glb_gates_total": 196,
+    "jpg_gates_passed": 94,
+    "jpg_gates_total": 94,
+    "json_gates_passed": 94,
+    "json_gates_total": 94,
+    "triad_passed": 384,
+    "triad_total": 384,
+    "self_tests_passed": 380,
+    "self_tests_total": 380
+  },
+  "asset_metadata": {
+    "category": "buildings",
+    "asset_title": "An Duong Vuong Palace L1-L3 (Co Loa Citadel)",
+    "baseline_version": "75.0.0",
+    "baseline_filename": "bld_palace_l1_l3_v75.glb",
+    "baseline_drive_id": "1oDDwDy_Nto-RO9GH9ymOqBvYp--_r2YL",
+    "baseline_size_bytes": 380960,
+    "baseline_sha256": "8489337680337f9b2d6b1d7ed60ee946244bd8018797957bc5484cccacd48a69",
+    "output_filename": "bld_palace_l1_l3_v76.glb",
+    "output_size_bytes": 380960,
+    "delta_vs_v75_bytes": 0,
+    "output_sha256": "e08af3de2fefcac9014baa0fb25b514e50b990e50efda4cb3cb5e8668a149fe1",
+    "triangles_total": 3500,
+    "vertices_total": 6411,
+    "meshes_count": 4,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "textures": "4x PLTE8 PNG lossless",
+    "qa_image_filename": "PG05_palace_l1_l3_v76_qa.jpg",
+    "qa_image_size_bytes": 560584,
+    "qa_image_sha256": "c73be12156d6a0dfcec81e809ba6e982f71c17fac47669d1d13d46fda323a23b",
+    "qa_image_sharpness": 2346.3,
+    "lock_drive_id": "1mx855_gF9F-0x73xzlAiUl5OmJ0-ZbI5"
+  },
+  "tbn_optimization": {
+    "method": "4-Pass C++17 OpenMP Float32 Strict-Pareto TBN Sniper (0 Regressions)",
+    "groups_total": 2190,
+    "groups_optimized": 560,
+    "vertices_optimized": 1254,
+    "max_angle_shift_rad": 0.00386759,
+    "baseline": {
+      "norm_err": 1.1419976075899285e-11,
+      "tang_err": 1.1687872891741335e-11,
+      "ortho_err": 1.6866508190105378e-11,
+      "det_err": 6.753819725702215e-12
+    },
+    "final": {
+      "norm_err": 1.1292300428067392e-11,
+      "tang_err": 1.1687872891741335e-11,
+      "ortho_err": 1.5101864203614923e-11,
+      "det_err": 6.753819725702215e-12
+    },
+    "pct_delta": {
+      "norm": -1.12,
+      "tang": 0.0,
+      "ortho": -10.46,
+      "det": 0.0
+    },
+    "per_mesh": {
+      "Mesh_Level_1": {
+        "verts": 984,
+        "N": 1.003797045484589e-11,
+        "T": 1.0270895245412248e-11,
+        "NT": 1.4386103419639085e-11,
+        "det": 5.680123038587226e-12
+      },
+      "Mesh_Level_2": {
+        "verts": 1281,
+        "N": 1.092104184863274e-11,
+        "T": 1.1687872891741335e-11,
+        "NT": 1.442912456184331e-11,
+        "det": 6.36701802392281e-12
+      },
+      "Mesh_Level_3": {
+        "verts": 3396,
+        "N": 1.1292300428067392e-11,
+        "T": 1.0716982856706636e-11,
+        "NT": 1.5101864203614923e-11,
+        "det": 6.753819725702215e-12
+      },
+      "Mesh_Palace_Emissive_FX": {
+        "verts": 750,
+        "N": 1.0608847134108146e-11,
+        "T": 9.364176101200883e-12,
+        "NT": 1.4687973060034665e-11,
+        "det": 6.59428067706358e-12
+      }
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV75UBO",
+    "std140_bytes": 4640,
+    "vec4_slots": 290,
+    "uniform_count": 292,
+    "slots": [
+      "S286",
+      "S287",
+      "S288",
+      "S289"
+    ],
+    "rts_rim_contrast_range_x": [
+      8.54,
+      10.12
+    ],
+    "max_lfo_hz": 0.34,
+    "lfo_margin_pct": 73.44,
+    "max_aces_peak_luma": 0.909
+  },
+  "status": "PASS"
+}

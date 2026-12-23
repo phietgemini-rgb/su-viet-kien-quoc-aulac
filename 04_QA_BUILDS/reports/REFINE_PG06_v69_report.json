@@ -1,0 +1,115 @@
+{
+  "schema_version": "2.0.0",
+  "task_id": "REFINE_PG06_v69",
+  "wave": "v69",
+  "pool": "WAVE_v69_MAINLINE_3D_BUILDINGS",
+  "schedule_slot": "AULAC_PG18",
+  "worker_id": "pg18_6f1e",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "completed_at_utc": "2026-12-22T16:57:46Z",
+  "asset": {
+    "id": "PG06",
+    "name": "Nha San Dan Lac Viet L1-L3 (Stilt Thatch / Lim Wood Veranda / Noble Lac Hau)",
+    "source_file": "bld_house_l1_l3_v68.glb",
+    "output_file": "bld_house_l1_l3_v69.glb",
+    "drive_file_id": "1ike8Xppk90ZD-FwQC3u4uKle371Vjx3V",
+    "size_bytes": 482668,
+    "size_delta_bytes": 0,
+    "bin_delta_bytes": 0,
+    "sha256": "7364e5632ea6a28b89487cebaec67a9043f1e522ad0ffa354f3b8dc4a70ee2d9",
+    "triangles": 3500,
+    "vertices": 6838,
+    "tiers": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_stride_bytes": 52,
+    "index_type": "UINT16",
+    "textures": "4 PLTE8 PNG lossless",
+    "drive_url": "https://drive.google.com/file/d/1ike8Xppk90ZD-FwQC3u4uKle371Vjx3V/view?usp=drivesdk"
+  },
+  "tbn_strict_pareto_optimization": {
+    "solver": "C++17 OpenMP 3-Pass High-Density Bottleneck-Breaker SO(3) Tangent-Disk (91..171) + Orthogonal Circle (8,001..24,001-pt) + 3x3x3 +-1 ULP Strict 4/4 Pareto Sniper",
+    "milestone": "HISTORIC FULL GLOBAL QUAD-SUB-4.4e-11 (4/4 CLEAN SWEEP)",
+    "zero_regression": true,
+    "groups_improved": 1257,
+    "groups_total": 2141,
+    "verts_improved": 1688,
+    "verts_total": 6838,
+    "max_angular_deviation_rad": 0.003578111,
+    "elapsed_sec": 15.21,
+    "before_v68": {
+      "N": 5.1039061865765234e-11,
+      "T": 5.6225579747604115e-11,
+      "NT": 6.556960530090805e-11,
+      "det": 5.668354674526199e-11
+    },
+    "after_v69": {
+      "N": 3.406241955161704e-11,
+      "T": 3.40554251465619e-11,
+      "NT": 4.354133720241293e-11,
+      "det": 4.320277469105349e-11
+    },
+    "delta_percent": {
+      "N": -33.26,
+      "T": -39.43,
+      "NT": -33.6,
+      "det": -23.78
+    },
+    "per_tier_v69": {
+      "House_Stilt_Thatch_L1": {
+        "N": 3.406241955161704e-11,
+        "T": 3.40554251465619e-11,
+        "NT": 4.354133720241293e-11,
+        "det": 3.567102169199643e-11
+      },
+      "House_LimWood_Veranda_L2": {
+        "N": 2.610489602261623e-11,
+        "T": 2.950040212112981e-11,
+        "NT": 3.82242015817269e-11,
+        "det": 4.320277469105349e-11
+      },
+      "House_Noble_LacHau_L3": {
+        "N": 3.324052144648704e-11,
+        "T": 3.338584964041047e-11,
+        "NT": 3.4933833603645326e-11,
+        "det": 4.180411572463072e-11
+      }
+    }
+  },
+  "ubo_sync": {
+    "ubo_struct": "AuLacLightingV69UBO",
+    "std140_bytes": 4256,
+    "vec4_count": 266,
+    "uniforms_count": 268,
+    "slots": "S262-S265",
+    "rts_rim_contrast_range": [
+      8.18,
+      9.64
+    ],
+    "max_aces_peak_luma": 0.903,
+    "max_lfo_hz": 0.4,
+    "lfo_margin_pct": 68.75
+  },
+  "qa_contact_sheet": {
+    "file_name": "PG06_house_l1_l3_v69_qa.jpg",
+    "drive_file_id": "18K9Wj1mLbc62314SMfDnXR7BUNDZ7wIq",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+    "size_bytes": 375618,
+    "sha256": "0032330308de183ad9f86b3b474ea8c43596183d5e13ca2d126fa97e5e3c6134",
+    "laplacian_sharpness": 1447.38,
+    "visual_inspection": "PASS (0 text overlap, 0 clipping)",
+    "drive_url": "https://drive.google.com/file/d/18K9Wj1mLbc62314SMfDnXR7BUNDZ7wIq/view?usp=drivesdk"
+  },
+  "certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v88.py",
+    "audit_pack_version": "88.0.0",
+    "milestone": "170 GLB MILESTONE (332/332 Triad Hard Gates & 328/328 Self-Tests)",
+    "glb_gates": "170/170",
+    "jpg_gates": "81/81",
+    "json_gates": "81/81",
+    "triad_total": "332/332 PASS",
+    "self_tests": "328/328 PASS"
+  }
+}

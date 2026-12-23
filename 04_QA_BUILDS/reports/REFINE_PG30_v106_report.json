@@ -1,0 +1,140 @@
+{
+  "version": "106.0.0",
+  "task_id": "REFINE_PG30_v106",
+  "milestone": "400 SELF-TESTS GRAND MILESTONE",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_e0b0",
+  "started_at_utc": "2026-12-23T10:20:28Z",
+  "completed_at_utc": "2026-12-23T10:22:20Z",
+  "lock_file_id": "1VtgdqVI-Ul-DVjVDsKXEQ7LdgxnNFfnN",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "lighting_ubo_contract": {
+    "name": "AuLacLightingV78UBO",
+    "size_bytes": 4832,
+    "vec4_count": 302,
+    "uniforms": 304,
+    "slots": "S298-S301",
+    "rts_rim_range": "8.76x-10.36x",
+    "lfo_max_hz": 0.31,
+    "aces_white_point": 0.908
+  },
+  "resolver": "v530 -> v1",
+  "new_gates": [
+    "G205_GLB_MESH_PRIMITIVE_MATERIAL_INDEX_IN_BOUNDS_GUARD",
+    "G206_GLB_ACCESSOR_TYPE_VALID_ENUM_AND_BUFFERVIEW_IN_BOUNDS_GUARD",
+    "J99_JSON_NO_UTF8_BOM_AND_CLEAN_TRAILING_WHITESPACE_GUARD",
+    "I99_JPEG_MILESTONE_T400_VALID_CHROMA_SPREAD_AND_RGB_BALANCE_GUARD"
+  ],
+  "new_self_tests": [
+    "T397_GLB_G205_PRIMITIVE_OOB_MATERIAL_INDEX_REJECTED",
+    "T398_GLB_G206_ACCESSOR_INVALID_TYPE_ENUM_REJECTED",
+    "T399_JSON_J99_UTF8_BOM_PREFIX_REJECTED",
+    "T400_JPG_I99_MILESTONE_400_MONOCHROME_ZERO_CHROMA_REJECTED"
+  ],
+  "triad_summary": {
+    "glb_passed": 206,
+    "glb_total": 206,
+    "json_passed": 99,
+    "json_total": 99,
+    "jpg_passed": 99,
+    "jpg_total": 99,
+    "triad_passed": 404,
+    "triad_total": 404,
+    "self_tests_passed": 400,
+    "self_tests_total": 400,
+    "all_pass": true
+  },
+  "live_benchmarks": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v78.glb",
+      "wave": "Wave v78",
+      "drive_file_id": "1Cv4bPw21GR1Yh5rZngVH4s347TzTu6Pp",
+      "metrics": {
+        "filename": "bld_palace_l1_l3_v78.glb",
+        "size_bytes": 380960,
+        "size_kb": 372.03,
+        "sha256": "0aea51ff7e020471409ac0e8db869c89159f54f91984240f8890a67b8d7a0777",
+        "total_tris": 3500,
+        "total_verts": 6411,
+        "draw_calls": 1,
+        "total_primitives": 4,
+        "min_y": 0.0,
+        "pivot_xz_offset_m": 0.0,
+        "max_ortho_err": 8.59e-12,
+        "max_tangent_len_err": 6.52e-12,
+        "bbox_meta_max_drift_m": 0.0,
+        "normal_map_max_dev": 1.5e-05,
+        "normal_neg_z_pct": 0.0,
+        "degen_3d_tris": 0,
+        "degen_uv_tris": 0,
+        "buffer_views_total": 6,
+        "buffer_views_used": 6,
+        "mean_winding_dot": 0.9997,
+        "bin_bloat_bytes": 0,
+        "orm_roughness_mean": 0.5082,
+        "vertex_ao_meshes": 4,
+        "vertex_ao_mean": 0.4505,
+        "max_axis_extent_m": 10.0
+      }
+    },
+    "json": {
+      "filename": "audio_sfx_spec_v77.json",
+      "wave": "Wave v77",
+      "drive_file_id": "1Q4IsRtZRoEmeoxrzGi7W9ol4Tq9I-atZ",
+      "metrics": {
+        "filename": "audio_sfx_spec_v77.json",
+        "size_bytes": 677157,
+        "sha256": "976cda3c553d04c9db00d2e06148c54563df968353402e8e812b627fcf5c275c",
+        "depth": 7,
+        "top_level_keys": 359
+      }
+    }
+  },
+  "artifacts": {
+    "audit_pack_py": {
+      "filename": "qa_buildings_env_audit_pack_v106.py",
+      "size_bytes": 767010,
+      "lines": 15763,
+      "sha256": "02c8056f22b92ac042cd7e6d1bcfd10cbd91b9f9d2a5bc6a48abab438bee931f"
+    },
+    "qa_dashboard_jpg": {
+      "filename": "PG30_audit_v106_qa.jpg",
+      "size_bytes": 1043939,
+      "sha256": "5ee8f98d6145e638afa3ff9bd914445c27b92f2de673e117207207869e22cbe6",
+      "metrics": {
+        "filename": "PG30_audit_v106_qa.jpg",
+        "size_bytes": 1043939,
+        "size_kb": 1019.47,
+        "sha256": "5ee8f98d6145e638afa3ff9bd914445c27b92f2de673e117207207869e22cbe6",
+        "dimensions": "1600x1200",
+        "aspect_ratio": 1.333,
+        "mode": "RGB",
+        "luma_dynamic_range": 0.8381,
+        "rgb_std": 0.1856,
+        "laplacian_sharpness": 9961.34,
+        "chroma_spread": 0.1121,
+        "luma_entropy_bits": 4.57,
+        "midtone_spread": 0.4169,
+        "rgb_channel_ratio": 1.559,
+        "edge_density": 0.3119,
+        "bytes_per_pixel": 4.3497,
+        "min_quadrant_std": 0.1779,
+        "contrast_span_90": 0.6298,
+        "mean_rgb_val": 0.1829,
+        "white_clip_pct": 0.0,
+        "black_clip_pct": 0.0,
+        "saturation_mean": 0.4715,
+        "color_cast_ratio": 1.5587,
+        "top_border_luma": 0.1004,
+        "bot_border_luma": 0.0584,
+        "center_std": 0.2205,
+        "center_edge_density": 0.2249,
+        "neon_clip_pct": 0.0,
+        "border_white_pct": 0.0,
+        "chroma_444": true
+      }
+    }
+  },
+  "next_milestone": "100 JSON & 100 JPG CENTENNIAL GRAND MILESTONE — REFINE_PG30_v107 (408/408 Triad: 208 GLB + 100 JSON + 100 JPG, 404/404 Self-Tests, Resolver v535 -> v1)"
+}

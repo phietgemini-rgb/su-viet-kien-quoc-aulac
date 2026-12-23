@@ -1,0 +1,74 @@
+{
+  "task_id": "REFINE_PG26_v137",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset": "env_banner_flags_aulac",
+  "worker": "pg16_f1c4",
+  "owner": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-23T07:55:25Z",
+  "milestone": "SUB-1.80e-12 ORTHO & 1.925e-12 DETDEV (48/50 SOLVED, ONLY 3 LEFT >= 1.80e-12)",
+  "base_asset": {
+    "filename": "env_banner_flags_aulac_v136.glb",
+    "drive_id": "1466-BBhj_KiUC2y0AD_NoEKk42aDYFlf",
+    "bytes": 176052,
+    "sha256": "b8bb912abd84c8452af64a0267843f06bb9579036a1fbea50663b7aa969fb27b"
+  },
+  "output_asset": {
+    "filename": "env_banner_flags_aulac_v137.glb",
+    "bytes": 176052,
+    "bloat_bytes": 0,
+    "sha256": "79cfc2db86c4064adb87ccd6d4acf70ada328466126b4a981a1d05af0a3f8318"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG26_flags_v137_qa.jpg",
+    "bytes": 499752,
+    "dimensions": "1600x1000",
+    "format": "JPEG Q95 4:4:4"
+  },
+  "optimizer": {
+    "method": "C++17 OpenMP sniper_v128 (2-pass)",
+    "threshold": 1.80e-12,
+    "target_err": 1.70e-12,
+    "radius": 6500,
+    "nphi": 131072,
+    "n_cap": 5.10e-12,
+    "pass1": { "solved": 33, "targeted": 50, "timeouts": 17, "elapsed_sec": 135.87 },
+    "pass2": { "solved": 15, "targeted": 17, "timeouts": 0, "elapsed_sec": 145.80 },
+    "total_solved": 48,
+    "regressions": 0,
+    "elapsed_sec": 281.66,
+    "remaining_od_ge_1_80e_12": 3
+  },
+  "metrics_w_plus_1_407_verts": {
+    "v136": {
+      "max_norm_n_minus_1": 5.118350e-12,
+      "max_norm_t_minus_1": 4.805489e-12,
+      "max_abs_n_dot_t": 1.964651e-12,
+      "max_abs_det_minus_1": 1.983302e-12
+    },
+    "v137": {
+      "max_norm_n_minus_1": 5.118350e-12,
+      "max_norm_t_minus_1": 4.805489e-12,
+      "max_abs_n_dot_t": 1.797229e-12,
+      "max_abs_det_minus_1": 1.924905e-12
+    },
+    "delta_pct": {
+      "max_norm_n_minus_1": 0.00,
+      "max_norm_t_minus_1": 0.00,
+      "max_abs_n_dot_t": -8.52,
+      "max_abs_det_minus_1": -2.94
+    }
+  },
+  "all_692_max_norm_n_minus_1": 8.493095e-12,
+  "invariants": {
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "nodes": 4,
+    "meshes": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "nan_inf": 0,
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44]
+  }
+}

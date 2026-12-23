@@ -1,0 +1,137 @@
+{
+  "schema_version": "101.0.0",
+  "version": "75.0.0",
+  "task_id": "REFINE_PG11_v75",
+  "milestone": "WAVE_V75_MAINLINE_3D_BUILDINGS_PG11_BARRACKS_4_OF_4_CLEAN_SWEEP_SUB_8_02E12_ORTHO_PG30_V101_384_TRIAD_AND_V75_UBO_292U",
+  "asset_id": "PG11",
+  "asset_name": "Doanh Trại Âu Lạc L1–L3 (RecruitCamp / GarrisonHall / RoyalGuardCitadel)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG18",
+  "worker_id": "pg18_e73a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "audit_pack_version": "101.0.0",
+  "completed_at_utc": "2026-12-23T05:16:37Z",
+  "asset": {
+    "filename": "bld_barracks_l1_l3_v75.glb",
+    "bytes": 514804,
+    "kb": 502.74,
+    "delta_bytes_vs_v74": 0,
+    "bin_bloat_bytes": 0,
+    "sha256": "20fb2228a7ab2a5e09a15f2f76c801f6f8a20d5f5f25c7e47ce984c456e2d1ba",
+    "triangles": 3500,
+    "vertices": 7402,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "extensions_used": [],
+    "ao_mean": 0.6279,
+    "per_mesh": [
+      {
+        "name": "Barracks_RecruitCamp_L1",
+        "verts": 1615,
+        "tris": 753,
+        "ao_mean": 0.617,
+        "tbn_n_max": 1.6657342172266e-11,
+        "tbn_t_max": 1.6369128275073308e-11,
+        "tbn_dot_max": 8.01225752411483e-12,
+        "tbn_det_max": 1.1138423516854346e-11
+      },
+      {
+        "name": "Barracks_GarrisonHall_L2",
+        "verts": 2253,
+        "tris": 1056,
+        "ao_mean": 0.6249,
+        "tbn_n_max": 1.6763923582630014e-11,
+        "tbn_t_max": 1.6397327939898787e-11,
+        "tbn_dot_max": 7.210232411125617e-12,
+        "tbn_det_max": 9.58866319678009e-12
+      },
+      {
+        "name": "Barracks_RoyalGuardCitadel_L3",
+        "verts": 3534,
+        "tris": 1691,
+        "ao_mean": 0.6347,
+        "tbn_n_max": 1.651656589274353e-11,
+        "tbn_t_max": 1.722588738317654e-11,
+        "tbn_dot_max": 7.139955293666844e-12,
+        "tbn_det_max": 9.740430684246348e-12
+      }
+    ]
+  },
+  "tbn_float32_optimization": {
+    "algorithm": "4-Pass C++17 OpenMP Exact-Anchored Spherical-Cone + Orthogonal-Phi Bottleneck-Breaker Float32 Strict 4/4 Zero-Regression Pareto Sniper",
+    "optimized_vertices": 1645,
+    "total_vertices": 7402,
+    "unique_pairs_optimized": 533,
+    "total_unique_pairs": 1224,
+    "max_angular_deviation_rad": 0.004382743137099921,
+    "elapsed_sec": 113.05,
+    "zero_regressions_verified": true,
+    "clean_sweep_4_of_4": true,
+    "baseline_v74": {
+      "n_err": 2.1760815371862918e-11,
+      "t_err": 2.1938451055802943e-11,
+      "dot_err": 8.767320203162399e-12,
+      "det_err": 1.2442491481579054e-11
+    },
+    "achieved_v75": {
+      "n_err": 1.6763923582630014e-11,
+      "t_err": 1.722588738317654e-11,
+      "dot_err": 8.01225752411483e-12,
+      "det_err": 1.1138423516854346e-11
+    },
+    "delta_pct": {
+      "n_err": -22.96,
+      "t_err": -21.48,
+      "dot_err": -8.61,
+      "det_err": -10.48
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV75UBO",
+    "presets_file": "env_sky_lighting_presets.json",
+    "presets_version": "75.0.0",
+    "layout": "std140",
+    "bytes": 4640,
+    "vec4_slots": 290,
+    "uniform_count": 292,
+    "active_slots": [
+      "S286",
+      "S287",
+      "S288",
+      "S289"
+    ],
+    "max_lfo_hz": 0.34,
+    "max_aces_peak_luma": 0.909,
+    "rts_rim_contrast_range_x": [
+      8.54,
+      10.12
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG11_barracks_l1_l3_v75_qa.jpg",
+    "bytes": 542972,
+    "resolution": "1600x1200",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "exif_orientation": 1,
+    "laplacian_sharpness": 2695.09,
+    "sha256": "2f190b88ac152dd544d3bf5970c343ffc75d21bf4d54cf45eec8741526c6c5d1"
+  },
+  "pg30_v101_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v101.py",
+    "audit_pack_version": "101.0.0",
+    "audit_pack_drive_id": "1_cexjMeoQduReACyO6RxX70QTPBBVTSI",
+    "milestone": "POST_CENTENNIAL_V101_OPENER_PG30_V101",
+    "glb_gates": "196/196 PASS",
+    "jpg_gates": "94/94 PASS",
+    "json_gates": "94/94 PASS",
+    "triad_total": "384/384 PASS",
+    "self_tests": "380/380 PASS",
+    "failed_gates": [],
+    "certified": true
+  }
+}

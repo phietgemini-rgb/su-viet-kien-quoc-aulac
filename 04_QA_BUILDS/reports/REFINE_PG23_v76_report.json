@@ -1,0 +1,183 @@
+{
+  "schema_version": "2.1.0",
+  "version": "76.0.0",
+  "task_id": "REFINE_PG23_v76",
+  "asset_slot": "PG23",
+  "wave": "v76",
+  "wave_milestone": "WAVE_V76_PRIORITY_POOL_3D_ENVIRONMENT_POST_CENTENNIAL_PG30_V101_384_PASS_V75UBO_SYNC",
+  "worker_id": "pg09_a35b",
+  "schedule_name": "AULAC PG09",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v101.0.0",
+    "milestone": "POST-CENTENNIAL v101 OPENER (384 TRIAD / 380 SELF-TESTS)",
+    "script_filename": "qa_buildings_env_audit_pack_v101.py",
+    "drive_id": "1_cexjMeoQduReACyO6RxX70QTPBBVTSI",
+    "drive_url": "https://drive.google.com/file/d/1_cexjMeoQduReACyO6RxX70QTPBBVTSI/view?usp=drivesdk",
+    "triad_total_gates": 384,
+    "glb_gates_passed": 196,
+    "glb_gates_total": 196,
+    "jpg_gates_passed": 94,
+    "jpg_gates_total": 94,
+    "json_gates_passed": 94,
+    "json_gates_total": 94,
+    "self_tests_passed": 380,
+    "self_tests_total": 380,
+    "overall_status": "PASS"
+  },
+  "timestamps": {
+    "started_utc": "2026-12-23T06:13:01Z",
+    "completed_utc": "2026-12-23T06:16:05Z",
+    "local_tz": "+07:00",
+    "elapsed_sec": 73.91
+  },
+  "asset_metadata": {
+    "asset_name": "Đá & Vách Sông Hoàng Giang (Hoang Giang River Rocks, Cliffs & Embankment)",
+    "category": "environment",
+    "baseline_version": "75.0.0",
+    "baseline_filename": "env_river_rocks_cliffs_v75.glb",
+    "baseline_drive_id": "17xl0DD9dYqL_tHeSYh_N-cQ1H0BTQiSC",
+    "baseline_drive_url": "https://drive.google.com/file/d/17xl0DD9dYqL_tHeSYh_N-cQ1H0BTQiSC/view?usp=drivesdk",
+    "baseline_size_bytes": 282044,
+    "baseline_sha256": "9cc69c85c0e1a5df6d754601031ba0e8d2987d11bd3e0c817974df5ef0432622",
+    "output_filename": "env_river_rocks_cliffs_v76.glb",
+    "output_size_bytes": 282044,
+    "output_size_kb": 275.43,
+    "delta_vs_v75_bytes": 0,
+    "bin_bloat_bytes": 0,
+    "output_sha256": "f555119766b2fbc18906fbd650d8a4a1ce6e97f0794f739164d7bf2688c62c62",
+    "qa_image_filename": "PG23_env_river_rocks_cliffs_v76_qa.jpg",
+    "qa_image_size_bytes": 401932,
+    "qa_image_sha256": "b659d1cdb5a778dd33a65e57a274be2663131c8b33099e48e0d5f74bd131ce06",
+    "lock_drive_id": "1Tvl70Ng6S7qSkkuQe0xhjEfGanpRhumZ",
+    "lock_drive_url": "https://drive.google.com/file/d/1Tvl70Ng6S7qSkkuQe0xhjEfGanpRhumZ/view?usp=drivesdk"
+  },
+  "geometry_and_pbr_summary": {
+    "total_triangles": 1500,
+    "total_vertices": 3178,
+    "mesh_modules": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B VBO + UINT16 IBO",
+    "radiosity_ao": "2,048-Ray 20-Bounce COLOR_0 Baked (mean 0.3839)",
+    "textures_plte8_lossless_count": 4,
+    "per_mesh_breakdown": [
+      {
+        "name": "Rocks_Cliffs_And_Riprap_Mesh",
+        "triangles": 550,
+        "vertices": 843,
+        "ao_mean": 0.5496,
+        "max_n_err": 1.2377654456940945e-11,
+        "max_t_err": 1.4304446516177904e-11,
+        "max_nt_err": 1.9175772081325704e-11,
+        "max_det_err": 1.808686533877335e-11
+      },
+      {
+        "name": "Riverbank_Rammed_Earth_Mesh",
+        "triangles": 176,
+        "vertices": 181,
+        "ao_mean": 0.3238,
+        "max_n_err": 1.1892709039784677e-11,
+        "max_t_err": 1.333022581206933e-11,
+        "max_nt_err": 1.7703172261462896e-11,
+        "max_det_err": 1.584710140889456e-11
+      },
+      {
+        "name": "Embankment_Ironwood_Bamboo_Mesh",
+        "triangles": 774,
+        "vertices": 2154,
+        "ao_mean": 0.3241,
+        "max_n_err": 1.2496670365180762e-11,
+        "max_t_err": 1.3811174426336947e-11,
+        "max_nt_err": 1.9503176851287662e-11,
+        "max_det_err": 1.662203708008292e-11
+      }
+    ]
+  },
+  "tbn_pareto_optimization": {
+    "method": "C++17 OpenMP 3-Stage Sphere-Lattice (v67) + ULP-3x3x3 (v70) + Golden-Spiral & 5x5x5 ULP Strict Pareto Cracker (v72)",
+    "optimized_groups": 84,
+    "unique_groups": 1438,
+    "optimized_vertices": 139,
+    "max_angular_deviation_rad": 0.007172162646187921,
+    "regressions_count": 0,
+    "baseline_v75": {
+      "max_n_err": 1.3069545445887343e-11,
+      "max_t_err": 1.532507454271581e-11,
+      "max_nt_err": 1.9503176851287662e-11,
+      "max_det_err": 1.808686533877335e-11
+    },
+    "achieved_v76": {
+      "max_n_err": 1.2496670365180762e-11,
+      "max_t_err": 1.4304446516177904e-11,
+      "max_nt_err": 1.9503176851287662e-11,
+      "max_det_err": 1.808686533877335e-11
+    },
+    "delta_pct": {
+      "max_n_err_pct": -4.38,
+      "max_t_err_pct": -6.66,
+      "max_nt_err_pct": 0.0,
+      "max_det_err_pct": 0.0
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV75UBO",
+    "presets_filename": "env_sky_lighting_presets.json",
+    "presets_version": "75.0.0",
+    "presets_report_drive_id": "1TJQeKDhpFzgiFKLbbdNzrfsI9npYVss_",
+    "presets_report_drive_url": "https://drive.google.com/file/d/1TJQeKDhpFzgiFKLbbdNzrfsI9npYVss_/view?usp=drivesdk",
+    "std140_bytes": 4640,
+    "vec4_count": 290,
+    "uniform_count": 292,
+    "max_lfo_hz": 0.34,
+    "lfo_margin_pct": 73.44,
+    "max_aces_peak_luma": 0.909,
+    "rts_rim_contrast_range": [
+      8.54,
+      10.12
+    ],
+    "bound_slots": [
+      "S286",
+      "S287",
+      "S288",
+      "S289"
+    ]
+  },
+  "qa_contact_sheet_metrics": {
+    "filename": "PG23_env_river_rocks_cliffs_v76_qa.jpg",
+    "size_bytes": 401932,
+    "size_kb": 392.51,
+    "sha256": "b659d1cdb5a778dd33a65e57a274be2663131c8b33099e48e0d5f74bd131ce06",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.7254,
+    "rgb_std": 0.1527,
+    "laplacian_sharpness": 2053.58,
+    "chroma_spread": 0.0939,
+    "luma_entropy_bits": 5.181,
+    "midtone_spread": 0.3203,
+    "rgb_channel_ratio": 1.348,
+    "edge_density": 0.0915,
+    "bytes_per_pixel": 1.6747,
+    "min_quadrant_std": 0.1315,
+    "contrast_span_90": 0.5247,
+    "mean_rgb_val": 0.1722,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0,
+    "saturation_mean": 0.4818,
+    "color_cast_ratio": 1.3479,
+    "top_border_luma": 0.0754,
+    "bot_border_luma": 0.0676,
+    "center_std": 0.1506,
+    "center_edge_density": 0.0242,
+    "neon_clip_pct": 0.0,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  },
+  "status": "COMPLETED",
+  "summary_vi": "Hoàn tất nâng cấp WAVE v76 PRIORITY POOL 3D ENVIRONMENT REFINE_PG23_v76 cho Đá & Vách Sông Hoàng Giang, bảo toàn 282,044 B (+0 B bloat & 0 B BIN bloat), tối ưu Strict Pareto Float32 TBN 84/1438 nhóm (139/3,178 đỉnh, 0 thoái lui), tiên phong nâng cấp đồng bộ 1:1 AuLacLightingV75UBO (4,640 B / 290 vec4 / 292 uniforms / S286–S289 kỷ lục 10.12x Rim) và đạt 384/384 TRIAD PASS + 380/380 Self-Tests PASS trên POST-CENTENNIAL v101 OPENER Official PG30 Audit Pack v101.0.0."
+}

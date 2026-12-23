@@ -1,0 +1,91 @@
+{
+  "job_id": "REFINE_PG25_v78",
+  "task_id": "PG25",
+  "version": "78.0.0",
+  "wave": "WAVE_v78_PRIORITY_POOL_3D_ENVIRONMENT_FINALE",
+  "worker_id": "pg13_dbe7",
+  "account": "phiet.gemini@gmail.com",
+  "status": "passed",
+  "started_at_utc": "2026-12-23T10:36:42Z",
+  "finished_at_utc": "2026-12-23T10:38:38Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV78UBO",
+    "source_spec": "env_sky_lighting_presets.json v78.0.0",
+    "ubo_bytes": 4832,
+    "vec4_slots": 302,
+    "total_uniforms": 304,
+    "active_slots": [
+      "S298:uCoLoaOuterMoatDawnLotusJade (8.76x Rim)",
+      "S299:uCoLoaMarketSquareNoonTerracotta (9.50x Rim)",
+      "S300:uHoangGiangWatchtowerDuskCinnabar (9.96x Rim)",
+      "S301:uCoLoaCitadelSpireNightImperialAmber (10.36x Rim)"
+    ],
+    "aces_peak_luma": 0.908,
+    "lfo_hz_max": 0.31
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_village_props_v78.glb",
+      "size_bytes": 392460,
+      "size_delta_bytes": 0,
+      "bin_delta_bytes": 0,
+      "sha256": "0c7d3971d4f5f33d1ed60673f250cbfa7813fe9194549c2159fae07f163ccd7b",
+      "total_tris": 2075,
+      "total_verts": 3668,
+      "meshes": [
+        "Prop_Torch_Stand",
+        "Prop_Stone_Well",
+        "Prop_Haystack",
+        "Prop_Wooden_Cart",
+        "Prop_Water_Jar"
+      ],
+      "draw_calls": 1,
+      "buffer_views": 6
+    },
+    "contact_sheet": {
+      "filename": "PG25_env_village_props_v78_qa.jpg",
+      "size_bytes": 443311,
+      "sha256": "d92d68642b02f8b243cd16132d6dd6c4f0bd72b571b9d5e385e895e83206131c",
+      "resolution": "1600x1200",
+      "laplacian_sharpness": 1255.07
+    }
+  },
+  "tbn_optimization": {
+    "method": "C++17 OpenMP Float32 Strict-Pareto TBN Sniper",
+    "elapsed_seconds": 0.549,
+    "groups_optimized": 10,
+    "groups_total": 1613,
+    "verts_optimized": 37,
+    "verts_total": 3668,
+    "regressions": 0,
+    "before_v77": {
+      "norm_err": 1.8540280422030264e-11,
+      "tan_err": 1.8543389046499215e-11,
+      "ortho_err": 1.8193446749137365e-11,
+      "det_err": 9.416467605660728e-12
+    },
+    "after_v78": {
+      "norm_err": 1.8540280422030264e-11,
+      "tan_err": 1.8543389046499215e-11,
+      "ortho_err": 1.8193446749137365e-11,
+      "det_err": 9.416467605660728e-12
+    },
+    "delta_pct": {
+      "norm_err_pct": 0.0,
+      "tan_err_pct": 0.0,
+      "ortho_err_pct": 0.0,
+      "det_err_pct": 0.0
+    }
+  },
+  "pg30_audit_v106": {
+    "pack_filename": "qa_buildings_env_audit_pack_v106.py",
+    "milestone": "400 SELF-TESTS GRAND MILESTONE (206 GLB + 99 JPG + 99 JSON)",
+    "glb_gates": "206/206",
+    "jpg_gates": "99/99",
+    "json_gates": "99/99",
+    "triad_total": "404/404",
+    "self_tests": "400/400",
+    "all_pass": true
+  }
+}

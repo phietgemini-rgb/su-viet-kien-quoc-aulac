@@ -1,0 +1,151 @@
+{
+  "schema_version": "2.1.0",
+  "version": "73.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG12_v73",
+  "asset_id": "PG12",
+  "asset_name": "Thanh Dat Nen Co Loa L1-L3 (Straight & Corner)",
+  "wave": "WAVE_v73_MAINLINE_3D_BUILDINGS",
+  "schedule_slot": "AULAC_PG11",
+  "worker_id": "pg11_6c4d",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-23T01:12:45Z",
+  "completed_at_utc": "2026-12-23T01:16:15Z",
+  "style_contract": {
+    "name": "Stylized PBR Painterly Realism v2.0",
+    "reference_titles": [
+      "Age of Empires IV",
+      "Manor Lords"
+    ],
+    "config_version": "2.1.0",
+    "contract_version": "2.0.0"
+  },
+  "source_baseline": {
+    "filename": "bld_wall_straight_corner_v72.glb",
+    "drive_file_id": "1uSQBCRnmnyeF2L2Q-sOUbjJ9Z2-5cMpK",
+    "drive_url": "https://drive.google.com/file/d/1uSQBCRnmnyeF2L2Q-sOUbjJ9Z2-5cMpK/view?usp=drivesdk",
+    "size_bytes": 429096
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_wall_straight_corner_v73.glb",
+      "folder_path": "02_ASSETS_3D/buildings",
+      "drive_file_id": "1G4fXpp814x5aN0VB5yFKSavGXEGmuyUZ",
+      "drive_url": "https://drive.google.com/file/d/1G4fXpp814x5aN0VB5yFKSavGXEGmuyUZ/view?usp=drivesdk",
+      "size_bytes": 429096,
+      "bloat_bytes": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "2addb57e7fd5d199d2d1320ccda8d781b6222957ee8cf7f1c7bf0096b4aa7627",
+      "meshes": 6,
+      "triangles": 3056,
+      "vertices": 5744,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "vbo_layout": "Unified 52B Interleaved Core VBO + UINT16 IBO",
+      "textures": "4 PLTE8 PNG lossless"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG12_wall_straight_corner_v73_qa.jpg",
+      "folder_path": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "1WnTxEqskVw2yweg5clYJKCeLcw9Zh4_A",
+      "drive_url": "https://drive.google.com/file/d/1WnTxEqskVw2yweg5clYJKCeLcw9Zh4_A/view?usp=drivesdk",
+      "size_bytes": 452688,
+      "sha256": "1dcb9788a7297ff4fac7d334220e21df25c17071523d358a11b03f49c4c94798",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "laplacian_sharpness": 1799.61
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV73UBO",
+    "source_report_id": "1sfPWB4ueIeqiDCbQVjBbSBDOH6lA2660",
+    "std140_bytes": 4512,
+    "vec4_count": 282,
+    "uniform_count": 284,
+    "active_slots": "S278-S281",
+    "rts_rim_range": "8.42x-9.96x",
+    "max_aces_peak_luma": 0.907,
+    "max_lfo_hz": 0.36,
+    "lfo_margin_pct": 71.88
+  },
+  "tbn_strict_pareto_optimization": {
+    "engine": "C++17 OpenMP Strict Pareto Float32 TBN Sniper (8-pass + bottleneck)",
+    "zero_regression": true,
+    "clean_sweep_4_of_4": true,
+    "before": {
+      "N": 1.8821388891865354e-11,
+      "T": 2.312416924610261e-11,
+      "NT": 1.8735235585154442e-11,
+      "det": 3.1245228626630706e-11
+    },
+    "after": {
+      "N": 1.695843465654434e-11,
+      "T": 1.799593807305655e-11,
+      "NT": 1.6779078126916147e-11,
+      "det": 2.4387492025823576e-11
+    },
+    "delta_pct": {
+      "N": -9.9,
+      "T": -22.18,
+      "NT": -10.44,
+      "det": -21.95
+    },
+    "per_mesh_after": {
+      "Straight_L1": {
+        "N": 1.695843465654434e-11,
+        "T": 1.7783330363840832e-11,
+        "NT": 1.60563784490364e-11,
+        "det": 2.4124813258197264e-11
+      },
+      "Corner_L1": {
+        "N": 1.665867443989555e-11,
+        "T": 1.7783330363840832e-11,
+        "NT": 1.6137258196380344e-11,
+        "det": 2.1683876916256395e-11
+      },
+      "Straight_L2": {
+        "N": 1.1128320487330257e-11,
+        "T": 1.318678499728776e-11,
+        "NT": 1.3945872234799594e-11,
+        "det": 1.4258150216051035e-11
+      },
+      "Corner_L2": {
+        "N": 1.660005466419534e-11,
+        "T": 1.799593807305655e-11,
+        "NT": 1.5733414571172943e-11,
+        "det": 2.3896107315124482e-11
+      },
+      "Straight_L3": {
+        "N": 1.439248720203068e-11,
+        "T": 1.6526113810755305e-11,
+        "NT": 1.5863754754263937e-11,
+        "det": 2.4387492025823576e-11
+      },
+      "Corner_L3": {
+        "N": 1.623412515527889e-11,
+        "T": 1.687006090378418e-11,
+        "NT": 1.6779078126916147e-11,
+        "det": 2.2062129900746186e-11
+      }
+    },
+    "stats": {
+      "groups_improved": 272,
+      "groups_total": 1179,
+      "verts_improved": 452,
+      "verts_total": 5744,
+      "max_ang_rad": 0.02304266461172339,
+      "elapsed_sec": 12.64
+    }
+  },
+  "pg30_audit_certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v96.py",
+    "audit_pack_version": "96.0.0",
+    "milestone": "360 SELF-TESTS MILESTONE",
+    "audit_pack_drive_id": "1PCYSbMo6krpexex_zuAjI7TR3EBI0qkX",
+    "glb_gates": "186/186 PASS",
+    "jpg_gates": "89/89 PASS",
+    "json_gates": "89/89 PASS",
+    "triad_total": "364/364 PASS",
+    "self_tests": "360/360 PASS"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "schema_version": "2.1.0",
+  "version": "77.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG24_v77",
+  "milestone": "WAVE_V77_PRIORITY_POOL_3D_ENV_TRIPLE_SUB_1_60E11_PG30_V103_392_OF_392",
+  "schedule_slot": "AULAC_PG11",
+  "worker_id": "pg11_8c4e",
+  "account": "phiet.gemini@gmail.com",
+  "lock_drive_id": "1597tXuBCb2NsEts7sfjfFkbpeUWEDWUx",
+  "completed_at_utc": "2026-12-23T08:11:30Z",
+  "status": "PASS",
+  "deliverables": {
+    "glb_file": "env_wooden_boats_civil_v77.glb",
+    "glb_drive_id": "1HDNDpQ68xlfyPhVmbIBvguLEAglJCJGI",
+    "glb_url": "https://drive.google.com/file/d/1HDNDpQ68xlfyPhVmbIBvguLEAglJCJGI/view?usp=drivesdk",
+    "glb_bytes": 556792,
+    "glb_delta_bytes_vs_v76": 0,
+    "glb_sha256": "eaebf278f32e1813b2ca413cef73d3f01e70d4386020279ece73eec9b075a5c7",
+    "mesh_summary": {
+      "meshes": [
+        "Fishing_Boat_Nan",
+        "Supply_Raft_Bamboo",
+        "Cargo_Boat_Canopy"
+      ],
+      "triangles": 2847,
+      "vertices": 6153,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "vertex_layout": "Unified 52B VBO + UINT16 IBO",
+      "textures": "4 PLTE8 lossless PNG (<=512px)"
+    },
+    "qa_contact_sheet": "PG24_env_wooden_boats_civil_v77_qa.jpg",
+    "qa_contact_sheet_drive_id": "1CgpYrMJ7J58nK4KwNAjkThX5K3-Alptf",
+    "qa_contact_sheet_url": "https://drive.google.com/file/d/1CgpYrMJ7J58nK4KwNAjkThX5K3-Alptf/view?usp=drivesdk",
+    "qa_contact_sheet_bytes": 441330,
+    "qa_contact_sheet_sha256": "0f76a28b6cec2bf5a067797bcb7d790172a0c397eeabe18b0d9bd34bf0feb8a2",
+    "qa_contact_sheet_format": "1600x1200 JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+    "qa_contact_sheet_sharpness": 1690.67
+  },
+  "tbn_strict_pareto_optimization": {
+    "engine": "C++17 OpenMP Float32 Strict-Pareto TBN Sniper (4 Bottleneck Passes)",
+    "groups_improved": 185,
+    "groups_total": 1470,
+    "verts_improved": 552,
+    "verts_total": 6153,
+    "max_ang_rad": 0.02909125590709021,
+    "elapsed_sec": 29.14,
+    "regressions": 0,
+    "before_v76": {
+      "norm_err": 1.8354651132312938e-11,
+      "tan_err": 1.868483145983646e-11,
+      "ortho_err": 1.5878187653584064e-11,
+      "det_err": 1.8977819316035038e-11
+    },
+    "after_v77": {
+      "norm_err": 1.5260237518077702e-11,
+      "tan_err": 1.5784151763398313e-11,
+      "ortho_err": 1.4979295581696306e-11,
+      "det_err": 1.852074049679686e-11
+    },
+    "delta_pct": {
+      "norm_err_pct": -16.86,
+      "tan_err_pct": -15.52,
+      "ortho_err_pct": -5.66,
+      "det_err_pct": -2.41
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV77UBO",
+    "source_report_drive_id": "1C3s1pfv9xY_5N1p2MkJUb9G5YyM4YgjU",
+    "ubo_bytes": 4768,
+    "vec4_slots": 298,
+    "total_uniforms": 300,
+    "active_slots": [
+      "S294",
+      "S295",
+      "S296",
+      "S297"
+    ],
+    "rts_rim_contrast_range_x": [
+      8.68,
+      10.28
+    ],
+    "max_aces_peak_luma": 0.908,
+    "max_lfo_hz": 0.32,
+    "lfo_margin_pct": 75.0
+  },
+  "official_audit": {
+    "pack_file": "qa_buildings_env_audit_pack_v103.py",
+    "pack_drive_id": "14wmurkowvmYCvijZX7F_W6Iy8CnvD7JC",
+    "pack_version": "103.0.0",
+    "pack_sha256": "008a14793a68f1b115b8777a1d73141ee3e92d26e325aea6a64ee7bd531f70a2",
+    "self_tests": "388/388 PASS",
+    "glb_gates": "200/200 PASS",
+    "jpg_gates": "96/96 PASS",
+    "json_gates": "96/96 PASS",
+    "triad_total": "392/392 PASS"
+  }
+}

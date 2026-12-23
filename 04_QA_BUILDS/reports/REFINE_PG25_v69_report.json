@@ -1,0 +1,150 @@
+{
+  "schema_version": "2.1.0",
+  "version": "69.0.0",
+  "task_id": "REFINE_PG25_v69",
+  "asset_slot": "PG25",
+  "wave": "v69",
+  "wave_milestone": "WAVE_V69_PRIORITY_POOL_3D_ENVIRONMENT_PG30_V88_332_TRIAD_PASS",
+  "worker_id": "pg06_c4e2",
+  "schedule_name": "AULAC PG06",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-22T16:35:25Z",
+  "completed_at_utc": "2026-12-22T16:36:53Z",
+  "elapsed_seconds": 2.86,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v88.0.0",
+    "milestone": "170 GLB MILESTONE (332 TRIAD / 328 SELF-TESTS)",
+    "script_filename": "qa_buildings_env_audit_pack_v88.py",
+    "drive_id": "1ZA7AIuIVfE4qd8Ok1fqX1PpJTZ6PtLUB",
+    "sha256": "9b3eff111e61f3ff5ca7f87572137879b4a4b591837f1fe9cc597db23caaa63f",
+    "glb_gates_passed": 170,
+    "glb_gates_total": 170,
+    "json_gates_passed": 81,
+    "json_gates_total": 81,
+    "jpg_gates_passed": 81,
+    "jpg_gates_total": 81,
+    "triad_passed": 332,
+    "triad_total": 332,
+    "self_tests_passed": 328,
+    "self_tests_total": 328
+  },
+  "asset_metadata": {
+    "category": "environment",
+    "asset_name": "Dao Cu Lang Au Lac 5 Props",
+    "baseline_version": "68.0.0",
+    "baseline_filename": "env_village_props_v68.glb",
+    "baseline_drive_id": "1HklOD08Alqth-fxattFBdwojkA5DM1a0",
+    "baseline_size_bytes": 392460,
+    "output_filename": "env_village_props_v69.glb",
+    "output_size_bytes": 392460,
+    "delta_bytes": 0,
+    "json_chunk_bytes": 5552,
+    "bin_chunk_bytes": 386880,
+    "output_sha256": "6595e0cf096d7e02585da0366ad54af39dba036ac56dc24e4884b944e6770c32",
+    "triangles": 2075,
+    "vertices": 3668,
+    "props_count": 5,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "qa_image_filename": "PG25_env_village_props_v69_qa.jpg",
+    "qa_image_size_bytes": 402529,
+    "qa_image_sha256": "ee0e9704ddb1b88c91677c670006b1daa2bad38b66e8e00d0e1c784368ffe1bf",
+    "lock_drive_id": "16ncGGZjsvrG4_q10FsxiO3OlWACvfcsZ"
+  },
+  "tbn_optimization": {
+    "solver": "C++17 OpenMP 2-Pass Ultra-Dense SO(3) Tangent-Disk 151..211 + 12,001..20,001-pt Orthogonal Circle + Joint 3x3x3 ULP Strict 4/4 Pareto",
+    "solver_seconds": 1.77,
+    "optimized_groups": 78,
+    "total_groups": 1621,
+    "optimized_vertices": 141,
+    "total_vertices": 3668,
+    "max_angular_deviation_rad": 0.005355701,
+    "zero_regression": true,
+    "before": {
+      "n_dev": 4.952460663787406e-11,
+      "t_dev": 4.0383252297715444e-11,
+      "nt_ortho": 6.304445854254936e-11,
+      "det_dev": 5.412514880731578e-11
+    },
+    "after": {
+      "n_dev": 4.952460663787406e-11,
+      "t_dev": 3.79398734651204e-11,
+      "nt_ortho": 4.5858872255166716e-11,
+      "det_dev": 4.4024672796183495e-11
+    },
+    "delta_pct": {
+      "n_dev": 0.0,
+      "t_dev": -6.05,
+      "nt_ortho": -27.26,
+      "det_dev": -18.66
+    },
+    "per_mesh": [
+      {
+        "name": "Prop_Torch_Stand",
+        "verts": 648,
+        "tris": 353,
+        "dn": 3.196420905737796e-11,
+        "dt": 3.6566749628264006e-11,
+        "nt": 4.15032452849573e-11,
+        "dd": 3.2564839713700167e-11
+      },
+      {
+        "name": "Prop_Stone_Well",
+        "verts": 847,
+        "tris": 460,
+        "dn": 4.014388821360626e-11,
+        "dt": 3.79398734651204e-11,
+        "nt": 4.142775011928279e-11,
+        "dd": 4.4024672796183495e-11
+      },
+      {
+        "name": "Prop_Haystack",
+        "verts": 521,
+        "tris": 332,
+        "dn": 4.952460663787406e-11,
+        "dt": 3.621791755392678e-11,
+        "nt": 4.5858872255166716e-11,
+        "dd": 4.15835144096377e-11
+      },
+      {
+        "name": "Prop_Wooden_Cart",
+        "verts": 813,
+        "tris": 452,
+        "dn": 4.373046369465783e-11,
+        "dt": 3.010647287027268e-11,
+        "nt": 3.87447157690346e-11,
+        "dd": 4.147227006257026e-11
+      },
+      {
+        "name": "Prop_Water_Jar",
+        "verts": 839,
+        "tris": 478,
+        "dn": 4.0449421589983103e-11,
+        "dt": 3.656908109661572e-11,
+        "nt": 4.3236525471002096e-11,
+        "dd": 4.119549146253121e-11
+      }
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV68UBO",
+    "spec_sha256": "5d11d994d386ae6844f2cde3805b06533ebcb5905f2f671599a8753b877768ca",
+    "std140_bytes": 4192,
+    "vec4_slots": 262,
+    "uniform_count": 264,
+    "new_slots": [
+      "S258",
+      "S259",
+      "S260",
+      "S261"
+    ],
+    "rts_rim_contrast_range_x": [
+      8.1,
+      9.58
+    ],
+    "max_lfo_hz": 0.41,
+    "lfo_margin_pct": 67.97,
+    "max_aces_peak_luma": 0.902
+  },
+  "status": "PASS"
+}

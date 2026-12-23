@@ -1,0 +1,133 @@
+{
+  "schema_version": "69.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG12_v69",
+  "wave": "v69",
+  "schedule_slot": "AULAC_PG19",
+  "worker_id": "pg19_6573",
+  "completed_at_utc": "2026-12-22T17:16:27Z",
+  "status": "PASS",
+  "asset": {
+    "name": "Thanh Dat Nen Co Loa L1-L3 (Wall Straight & Corner)",
+    "file": "bld_wall_straight_corner_v69.glb",
+    "baseline_file": "bld_wall_straight_corner_v68.glb",
+    "bytes": 429096,
+    "delta_bytes_vs_v68": 0,
+    "json_chunk_bytes": 6088,
+    "bin_chunk_bytes": 422980,
+    "sha256": "62b2e684f6b8e0d398db94066cd94ac7289332298bc7a53eb5eafa2993b86367",
+    "meshes": 6,
+    "triangles": 3056,
+    "vertices": 5744,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B Interleaved Core VBO + Unified UINT16 IBO",
+    "textures": "4 PLTE8 Lossless PNG"
+  },
+  "tbn_optimization": {
+    "solver": "3-Pass C++17 OpenMP Float32 Sphere-Lattice + 12,001-pt Orthogonal Circle + 3x3x3 +/-1 ULP",
+    "groups_optimized": 153,
+    "total_groups": 1182,
+    "vertices_optimized": 249,
+    "max_angular_deviation_rad": 0.013906393191674754,
+    "elapsed_sec": 3.42,
+    "regressions": 0,
+    "global_before_v68": {
+      "max_n_err": 2.546007848991394e-11,
+      "max_t_err": 2.600064608060393e-11,
+      "max_nt_err": 2.681854738284528e-11,
+      "max_det_err": 4.904010530992764e-11
+    },
+    "global_after_v69": {
+      "max_n_err": 2.4240609519665668e-11,
+      "max_t_err": 2.600064608060393e-11,
+      "max_nt_err": 2.5984547846746864e-11,
+      "max_det_err": 4.904010530992764e-11
+    },
+    "improvement_pct": {
+      "max_n_err": -4.79,
+      "max_t_err": 0.0,
+      "max_nt_err": -3.11,
+      "max_det_err": 0.0
+    },
+    "per_mesh_after_v69": {
+      "Straight_L1": {
+        "verts": 912,
+        "max_n_err": 2.403588439392479e-11,
+        "max_t_err": 2.3711033136919468e-11,
+        "max_nt_err": 2.327771309040827e-11,
+        "max_det_err": 4.764100225429502e-11
+      },
+      "Corner_L1": {
+        "verts": 1079,
+        "max_n_err": 1.886135692075186e-11,
+        "max_t_err": 2.301425716666472e-11,
+        "max_nt_err": 2.5984547846746864e-11,
+        "max_det_err": 4.904010530992764e-11
+      },
+      "Straight_L2": {
+        "verts": 756,
+        "max_n_err": 1.6470380614919122e-11,
+        "max_t_err": 1.6928014545669612e-11,
+        "max_nt_err": 1.7807986097025108e-11,
+        "max_det_err": 3.349254207307695e-11
+      },
+      "Corner_L2": {
+        "verts": 769,
+        "max_n_err": 2.0481838447494738e-11,
+        "max_t_err": 2.600064608060393e-11,
+        "max_nt_err": 2.596406423194253e-11,
+        "max_det_err": 4.327538327686398e-11
+      },
+      "Straight_L3": {
+        "verts": 1019,
+        "max_n_err": 2.4240609519665668e-11,
+        "max_t_err": 2.4586555014138867e-11,
+        "max_nt_err": 2.2030377522241906e-11,
+        "max_det_err": 4.26630952787832e-11
+      },
+      "Corner_L3": {
+        "verts": 1209,
+        "max_n_err": 1.9784729410332602e-11,
+        "max_t_err": 2.148725641859528e-11,
+        "max_nt_err": 1.8678059099386246e-11,
+        "max_det_err": 3.9994896283701564e-11
+      }
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV69UBO",
+    "std140_bytes": 4256,
+    "vec4_slots": 266,
+    "total_uniforms": 268,
+    "active_slots": [
+      "S262",
+      "S263",
+      "S264",
+      "S265"
+    ],
+    "rts_rim_contrast_range": [
+      8.18,
+      9.64
+    ],
+    "max_aces_peak_luma": 0.903,
+    "max_lfo_hz": 0.4,
+    "lfo_margin_pct": 68.75
+  },
+  "qa_contact_sheet": {
+    "file": "PG12_wall_straight_corner_v69_qa.jpg",
+    "bytes": 368419,
+    "sha256": "0031cacecce5596ef4f9ee763851eef3df2c4c7f23720ea7f4752571864d57df",
+    "format": "1600x1200 JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "sharpness_laplacian_var": 1961.26
+  },
+  "official_audit": {
+    "pack_file": "qa_buildings_env_audit_pack_v88.py",
+    "pack_version": "88.0.0",
+    "self_tests": "328/328 PASS",
+    "glb_gates": "170/170 PASS",
+    "jpg_gates": "81/81 PASS",
+    "json_gates": "81/81 PASS",
+    "triad_total": "332/332 PASS"
+  }
+}

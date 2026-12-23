@@ -1,0 +1,183 @@
+{
+  "schema_version": "2.1.0",
+  "version": "68.0.0",
+  "task_id": "REFINE_PG11_v68",
+  "asset_slot": "PG11",
+  "wave": "v68",
+  "wave_milestone": "WAVE_V68_MAINLINE_3D_80_JSON_80_JPG_MILESTONE_PG30_V87_328_PASS",
+  "worker_id": "pg09_a7e4",
+  "schedule_name": "AULAC PG09",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v87.0.0",
+    "milestone": "80 JSON & 80 JPG MILESTONE (328 TRIAD / 324 SELF-TESTS)",
+    "script_filename": "qa_buildings_env_audit_pack_v87.py",
+    "drive_id": "1l9rxAdRNNqwL5_mTH-n6ZIwIHBAcUHRg",
+    "drive_url": "https://drive.google.com/file/d/1l9rxAdRNNqwL5_mTH-n6ZIwIHBAcUHRg/view?usp=drivesdk",
+    "triad_total_gates": 328,
+    "glb_gates_passed": 168,
+    "glb_gates_total": 168,
+    "jpg_gates_passed": 80,
+    "jpg_gates_total": 80,
+    "json_gates_passed": 80,
+    "json_gates_total": 80,
+    "self_tests_passed": 324,
+    "self_tests_total": 324,
+    "overall_status": "PASS"
+  },
+  "timestamps": {
+    "started_utc": "2026-12-22T15:17:18Z",
+    "completed_utc": "2026-12-22T15:19:58Z",
+    "local_tz": "+07:00",
+    "elapsed_sec": 85.85
+  },
+  "asset_metadata": {
+    "asset_name": "Doanh Trại Âu Lạc L1–L3 (Au Lac Barracks L1–L3)",
+    "category": "buildings",
+    "baseline_version": "67.0.0",
+    "baseline_filename": "bld_barracks_l1_l3_v67.glb",
+    "baseline_drive_id": "1sB7PwNfaFiqpf0QfVTQPWaR3b5ZJAo2W",
+    "baseline_drive_url": "https://drive.google.com/file/d/1sB7PwNfaFiqpf0QfVTQPWaR3b5ZJAo2W/view?usp=drivesdk",
+    "baseline_size_bytes": 514804,
+    "baseline_sha256": "b54260f5bf42e1042693c1f8683653fe650d8514e21f1299557b4a62ea504582",
+    "output_filename": "bld_barracks_l1_l3_v68.glb",
+    "output_size_bytes": 514804,
+    "output_size_kb": 502.74,
+    "delta_vs_v67_bytes": 0,
+    "bin_bloat_bytes": 0,
+    "output_sha256": "6e7cef5eed62273a10563a0f3d549a2eafbd92117f589b1f6abb8caafa4c5df7",
+    "qa_image_filename": "PG11_barracks_l1_l3_v68_qa.jpg",
+    "qa_image_size_bytes": 521365,
+    "qa_image_sha256": "6f6e36ceab85a597a1ff9f8d6c45e2ce61eeb13881124d62b411ad8bf4bd87b1",
+    "lock_drive_id": "13-R2a7Ve_XrB3HRrtiJPx4A63WFMDgs9",
+    "lock_drive_url": "https://drive.google.com/file/d/13-R2a7Ve_XrB3HRrtiJPx4A63WFMDgs9/view?usp=drivesdk"
+  },
+  "geometry_and_pbr_summary": {
+    "total_triangles": 3500,
+    "total_vertices": 7402,
+    "mesh_modules": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B VBO + UINT16 IBO",
+    "radiosity_ao": "2,048-Ray 20-Bounce COLOR_0 Baked",
+    "textures_plte8_lossless_count": 4,
+    "per_mesh_breakdown": [
+      {
+        "name": "Barracks_RecruitCamp_L1",
+        "triangles": 753,
+        "vertices": 1615,
+        "ao_mean": 0.617,
+        "max_n_err": 5.874323250054658e-11,
+        "max_t_err": 6.779266037426623e-11,
+        "max_nt_err": 1.4519885294106416e-11,
+        "max_det_err": 1.2591860887312123e-10
+      },
+      {
+        "name": "Barracks_GarrisonHall_L2",
+        "triangles": 1056,
+        "vertices": 2253,
+        "ao_mean": 0.6249,
+        "max_n_err": 6.257394602471322e-11,
+        "max_t_err": 6.783462680459706e-11,
+        "max_nt_err": 1.190519904881171e-11,
+        "max_det_err": 9.005729495470405e-11
+      },
+      {
+        "name": "Barracks_RoyalGuardCitadel_L3",
+        "triangles": 1691,
+        "vertices": 3534,
+        "ao_mean": 0.6347,
+        "max_n_err": 5.9245497396887e-11,
+        "max_t_err": 6.29836183207999e-11,
+        "max_nt_err": 1.2220835454712642e-11,
+        "max_det_err": 8.903722203967845e-11
+      }
+    ]
+  },
+  "tbn_pareto_optimization": {
+    "method": "C++17 OpenMP 2-Stage Ultra-Deep 141x141..401x401 SO(3) Tangent-Disk + 18,001..140,001-pt Orthogonal Circle + +/-1..2 ULP 4-Axis Ceiling Strict Pareto Float32 TBN Sniper",
+    "optimized_groups": 383,
+    "unique_groups": 1226,
+    "optimized_vertices": 2296,
+    "max_angular_deviation_rad": 0.00716925347082917,
+    "regressions_count": 0,
+    "baseline_v67": {
+      "max_n_err": 1.0505063485766186e-10,
+      "max_t_err": 1.047330000503166e-10,
+      "max_nt_err": 1.8854584560301646e-11,
+      "max_det_err": 1.65744085123265e-10
+    },
+    "achieved_v68": {
+      "max_n_err": 6.257394602471322e-11,
+      "max_t_err": 6.783462680459706e-11,
+      "max_nt_err": 1.4519885294106416e-11,
+      "max_det_err": 1.2591860887312123e-10
+    },
+    "delta_pct": {
+      "max_n_err_pct": -40.43,
+      "max_t_err_pct": -35.23,
+      "max_nt_err_pct": -22.99,
+      "max_det_err_pct": -24.03
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV68UBO",
+    "presets_filename": "env_sky_lighting_presets.json",
+    "presets_version": "68.0.0",
+    "presets_report_drive_id": "11sAJmYGrMPd_ATPQ18skPQWRwfOW1V6_",
+    "presets_report_drive_url": "https://drive.google.com/file/d/11sAJmYGrMPd_ATPQ18skPQWRwfOW1V6_/view?usp=drivesdk",
+    "std140_bytes": 4192,
+    "vec4_count": 262,
+    "uniform_count": 264,
+    "max_lfo_hz": 0.41,
+    "lfo_margin_pct": 67.97,
+    "max_aces_peak_luma": 0.902,
+    "rts_rim_contrast_range": [
+      8.1,
+      9.58
+    ],
+    "bound_slots": [
+      "S258",
+      "S259",
+      "S260",
+      "S261"
+    ]
+  },
+  "qa_contact_sheet_metrics": {
+    "filename": "PG11_barracks_l1_l3_v68_qa.jpg",
+    "size_bytes": 521365,
+    "size_kb": 509.15,
+    "sha256": "6f6e36ceab85a597a1ff9f8d6c45e2ce61eeb13881124d62b411ad8bf4bd87b1",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.7247,
+    "rgb_std": 0.1566,
+    "laplacian_sharpness": 2348.54,
+    "chroma_spread": 0.1296,
+    "luma_entropy_bits": 5.392,
+    "midtone_spread": 0.3043,
+    "rgb_channel_ratio": 1.077,
+    "edge_density": 0.1081,
+    "bytes_per_pixel": 2.1724,
+    "min_quadrant_std": 0.1319,
+    "contrast_span_90": 0.459,
+    "mean_rgb_val": 0.1734,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0,
+    "saturation_mean": 0.5213,
+    "color_cast_ratio": 1.0769,
+    "top_border_luma": 0.0754,
+    "bot_border_luma": 0.0676,
+    "center_std": 0.1372,
+    "center_edge_density": 0.0342,
+    "neon_clip_pct": 0.0,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  },
+  "status": "COMPLETED",
+  "summary_vi": "Hoàn tất nâng cấp WAVE v68 MAINLINE 3D REFINE_PG11_v68 cho Doanh Trại Âu Lạc L1–L3, bảo toàn 514,804 B (+0 B bloat & 0 B BIN bloat), tối ưu Strict Pareto Float32 TBN 383/1226 nhóm (2296/7,402 đỉnh, 0 thoái lui), đồng bộ 1:1 AuLacLightingV68UBO (4,192 B / 262 vec4 / 264 uniforms / S258–S261 kỷ lục 9.58x Rim) và đạt 328/328 TRIAD PASS + 324/324 Self-Tests PASS trên 80 JSON & 80 JPG MILESTONE Official PG30 Audit Pack v87.0.0."
+}

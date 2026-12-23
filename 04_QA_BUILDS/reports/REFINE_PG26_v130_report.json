@@ -1,0 +1,62 @@
+{
+  "task_id": "REFINE_PG26_v130",
+  "asset_id": "env_banner_flags_aulac",
+  "worker_id": "pg16_e4b7",
+  "schedule": "AULAC PG16",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "milestone": "v130 MILESTONE: 108/108 SOLVED IN 128.50s — FIRST-EVER 2e-12 ORTHO (-18.92%) & DETDEV (-18.68%)!",
+  "base_asset": {
+    "filename": "env_banner_flags_aulac_v129.glb",
+    "drive_id": "1DBsqGSmEgpfuKLxgMoT7XxhzYmhmlmsi",
+    "bytes": 176052,
+    "sha256": "0e8ca9874db1159f47c72dfd9e7c8e058b52c3fca71485f706eb1913159f19a5"
+  },
+  "output_asset": {
+    "filename": "env_banner_flags_aulac_v130.glb",
+    "bytes": 176052,
+    "bloat_bytes": 0,
+    "sha256": "0f30246decb5c81bee71d390d69cb5a1aad5c0d021a40da754c039bf05e6fb3d"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG26_flags_v130_qa.jpg",
+    "bytes": 498450,
+    "resolution": "1600x1000",
+    "encoding": "JPEG Q95 4:4:4"
+  },
+  "solver": {
+    "method": "2-Pass C++17 OpenMP exact float32 ULP sniper (Pass 1 <3.30e-12: 63/63, Pass 2 <3.00e-12: 45/45)",
+    "total_solved_passes": 108,
+    "regressions": 0,
+    "runtime_sec": 128.50,
+    "remaining_ge_3_00e12": [
+      {"mesh": 0, "vert": 38, "max_err": 5.118350e-12},
+      {"mesh": 0, "vert": 147, "max_err": 4.984013e-12},
+      {"mesh": 0, "vert": 110, "max_err": 4.984013e-12},
+      {"mesh": 0, "vert": 18, "max_err": 4.984013e-12}
+    ]
+  },
+  "metrics_wp1_407_verts": {
+    "all_692_max_normal_err": 8.493095e-12,
+    "normal_err": {"v129": 5.118350e-12, "v130": 5.118350e-12, "delta_pct": 0.00},
+    "tangent_err": {"v129": 4.805489e-12, "v130": 4.805489e-12, "delta_pct": 0.00},
+    "ortho_err": {"v129": 3.689493e-12, "v130": 2.991385e-12, "delta_pct": -18.92},
+    "det_dev": {"v129": 3.688494e-12, "v130": 2.999379e-12, "delta_pct": -18.68}
+  },
+  "invariants": {
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "nodes": 4,
+    "meshes": 3,
+    "tris": 1020,
+    "verts": 692,
+    "nan_inf": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44]
+  },
+  "lock_id": "1nngVvfFIdokrssCLGQknKBTvhMjWmeuj",
+  "next_recommended_task": "REFINE_PG26_v131 targeting sub-2.50e-12 ORTHO/DETDEV across 403/407 w=+1 vertices with C++17 OpenMP sniper"
+}

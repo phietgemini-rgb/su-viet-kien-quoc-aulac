@@ -1,0 +1,128 @@
+{
+  "schema_version": "94.0.0",
+  "task_id": "REFINE_PG11_v72",
+  "asset_id": "PG11",
+  "asset_name": "Doanh Trại Âu Lạc L1–L3 (Barracks RecruitCamp / GarrisonHall / RoyalGuardCitadel)",
+  "wave": "Wave v72 Mainline 3D Buildings",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg18_b4f2",
+  "schedule": "AULAC PG18",
+  "account": "phiet.gemini@gmail.com",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "generated_at_utc": "2026-12-22T23:07:30Z",
+  "status": "PASS",
+  "audit_standard": {
+    "pack_name": "Official PG30 Audit Pack v94.0.0",
+    "pack_file": "qa_buildings_env_audit_pack_v94.py",
+    "pack_drive_id": "1mG8wkJzUsaOsIFQXyCGc6ci3cNUcWqAO",
+    "pack_sha256": "8a908914520da70c74e061ae03890a6f6fe2dbbc3464f393ea3428e7c1b6fb3b",
+    "triad_gates_total": 356,
+    "triad_gates_passed": 356,
+    "glb_gates_passed": 182,
+    "glb_gates_total": 182,
+    "json_gates_passed": 87,
+    "json_gates_total": 87,
+    "jpg_gates_passed": 87,
+    "jpg_gates_total": 87,
+    "self_tests_standard": "352/352"
+  },
+  "lighting_standard": {
+    "ubo_name": "AuLacLightingV72UBO",
+    "std140_bytes": 4448,
+    "vec4_slots": 278,
+    "uniform_count": 280,
+    "active_slots": [
+      "S274",
+      "S275",
+      "S276",
+      "S277"
+    ],
+    "rts_rim_range": "8.36x-9.88x",
+    "max_aces_peak_luma": 0.906,
+    "max_lfo_hz": 0.37,
+    "lfo_margin_pct": 71.09
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_barracks_l1_l3_v72.glb",
+      "baseline_drive_id": "1XX1GSCPmuaO_ShUfSBlz4fKYnnG7tU1h",
+      "size_bytes": 514804,
+      "delta_bytes_vs_v71": 0,
+      "bin_delta_bytes_vs_v71": 0,
+      "sha256": "ff7c642de55cfc4f57779d0826ebc9c18eadbdbad2123a11ebf64af1b90c319c",
+      "triangles": 3500,
+      "vertices": 7402,
+      "tiers": 3,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "layout": "Unified 52B Interleaved VBO + UINT16 IBO / 4x PLTE8 PNG lossless"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG11_barracks_l1_l3_v72_qa.jpg",
+      "size_bytes": 521742,
+      "sha256": "fa8020c4c35295b6a1ef17a2ee9fc888f97ac7d7d6b08cfd71bf2d9aa9c2049c",
+      "resolution": "1600x1200",
+      "encoding": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "laplacian_sharpness": 2281.18,
+      "visual_inspection": "PASS (4-panel silhouettes & AuLacLightingV72UBO S274-S277 telemetry verified)"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG11_v72.lock.json",
+      "drive_file_id": "1-fK6d_RwZxVSuDt43nBF4-rnWQsnznDp"
+    }
+  },
+  "tbn_pareto_optimization": {
+    "engine": "3-Pass C++17 OpenMP Float32 Strict 4/4 Pareto TBN Sniper (Fast No-Sqrt Prefilter + Deep Bottleneck Cracker)",
+    "groups_optimized": 127,
+    "groups_total": 1218,
+    "vertices_optimized": 322,
+    "vertices_total": 7402,
+    "max_angle_shift_rad": 0.004479,
+    "max_angle_shift_deg": 0.2566,
+    "elapsed_sec": 1.19,
+    "regressions": 0,
+    "milestone": "4/4 CLEAN SWEEP (-8.71% to -33.13%): SUB-3.52e-11 NORMAL, SUB-3.39e-11 TANGENT, SUB-9.07e-12 ORTHO & SUB-3.01e-11 DETDEV (0 GLOBAL & 0 PER-MESH REGRESSION)",
+    "baseline_v71": {
+      "N": 4.998313e-11,
+      "T": 5.060363e-11,
+      "NT": 9.927725e-12,
+      "det": 3.995271e-11
+    },
+    "final_v72": {
+      "N": 3.516654e-11,
+      "T": 3.383949e-11,
+      "NT": 9.062695e-12,
+      "det": 3.003975e-11
+    },
+    "pct_delta": {
+      "N": -29.64,
+      "T": -33.13,
+      "NT": -8.71,
+      "det": -24.81
+    },
+    "per_mesh_v72": {
+      "Barracks_RecruitCamp_L1": {
+        "verts": 1615,
+        "N": 2.796607e-11,
+        "T": 3.189538e-11,
+        "NT": 7.763568e-12,
+        "det": 2.883294e-11
+      },
+      "Barracks_GarrisonHall_L2": {
+        "verts": 2253,
+        "N": 3.516654e-11,
+        "T": 3.383949e-11,
+        "NT": 9.062695e-12,
+        "det": 2.958433e-11
+      },
+      "Barracks_RoyalGuardCitadel_L3": {
+        "verts": 3534,
+        "N": 2.912204e-11,
+        "T": 3.011091e-11,
+        "NT": 7.779888e-12,
+        "det": 3.003975e-11
+      }
+    }
+  }
+}

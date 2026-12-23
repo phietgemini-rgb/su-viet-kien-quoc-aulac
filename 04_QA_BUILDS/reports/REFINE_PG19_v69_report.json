@@ -1,0 +1,118 @@
+{
+  "schema_version": "69.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG19_v69",
+  "milestone": "WAVE_V69_HOME_FLAGSHIP_PG19_SHRINE_BRONZE_DRUM_V69_PG30_V87_328_TRIAD",
+  "schedule_slot": "AULAC_PG19",
+  "worker_id": "pg19_9818",
+  "completed_at_utc": "2026-12-22T16:07:30Z",
+  "status": "PASS",
+  "deliverables": {
+    "glb_file": "bld_shrine_bronze_drum_v69.glb",
+    "glb_bytes": 418716,
+    "glb_delta_bytes_vs_v68": 0,
+    "glb_sha256": "824918049f581024ba04c45d23779877a05481759d829e83487e4ca2a64604a9",
+    "triangles": 3500,
+    "vertices": 4822,
+    "meshes": 4,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "textures": "4 PLTE8 PNG lossless",
+    "qa_contact_sheet": "PG19_shrine_bronze_drum_v69_qa.jpg",
+    "qa_contact_sheet_bytes": 468592,
+    "qa_contact_sheet_sha256": "ccee201d3ab95d8d0727eca6fda139ed8badec5e16014cd4613540ff78b9b2f9",
+    "qa_contact_sheet_format": "1600x1200 JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "qa_contact_sheet_sharpness": 1601.02
+  },
+  "tbn_pareto_optimization": {
+    "solver": "C++17 OpenMP 2-Pass Float32 Sphere-Lattice + 12,001-pt Orthogonal Circle + 3x3x3 +/-1 ULP Polish",
+    "optimized_groups": "1195/2395",
+    "optimized_vertices": "1965/4822",
+    "max_angular_perturbation_rad": 0.0055,
+    "regressions": 0,
+    "elapsed_sec": 16.56,
+    "before_v68": {
+      "n": 9.253753319171665e-11,
+      "t": 9.055134420066224e-11,
+      "nt": 7.202649587867427e-11,
+      "det": 8.967659947956008e-11
+    },
+    "after_v69": {
+      "n": 6.223899173818381e-11,
+      "t": 5.934142066621462e-11,
+      "nt": 4.855293944672212e-11,
+      "det": 6.166556154596492e-11
+    },
+    "delta_pct": {
+      "n": -32.74,
+      "t": -34.47,
+      "nt": -32.59,
+      "det": -31.24
+    },
+    "per_mesh_v69": {
+      "Shrine_Sun_Plinth": {
+        "verts": 1321,
+        "tris": 912,
+        "n": 5.43635136907028e-11,
+        "t": 4.865297054124085e-11,
+        "nt": 3.8968384075133145e-11,
+        "det": 5.549283255135151e-11
+      },
+      "Hero_NgocLu_Bronze_Drum": {
+        "verts": 1257,
+        "tris": 916,
+        "n": 5.192957175381707e-11,
+        "t": 5.740230513140432e-11,
+        "nt": 4.855293944672212e-11,
+        "det": 6.166556154596492e-11
+      },
+      "Ceremonial_Pavilion_Pillars": {
+        "verts": 1332,
+        "tris": 1008,
+        "n": 6.223899173818381e-11,
+        "t": 5.934142066621462e-11,
+        "nt": 4.348327253822504e-11,
+        "det": 6.013445297270437e-11
+      },
+      "Sacred_Braziers_Emissive": {
+        "verts": 912,
+        "tris": 664,
+        "n": 5.183942164421751e-11,
+        "t": 5.5202509230412034e-11,
+        "nt": 4.0363046238667266e-11,
+        "det": 5.559064319982099e-11
+      }
+    }
+  },
+  "ubo_sync": {
+    "ubo_name": "AuLacLightingV68UBO",
+    "std140_bytes": 4192,
+    "vec4_slots": 262,
+    "total_uniforms": 264,
+    "active_slots": [
+      "S258",
+      "S259",
+      "S260",
+      "S261"
+    ],
+    "rts_rim_contrast_range": [
+      8.1,
+      9.58
+    ],
+    "max_aces_peak_luma": 0.902,
+    "max_lfo_hz": 0.41,
+    "lfo_margin_pct": 67.97
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v87.py",
+    "audit_pack_version": "87.0.0",
+    "audit_pack_sha256": "708bcdf0162b90a08155fe675f0c1a5ae6dd71374f172f21771dcbcdee6ebe8c",
+    "glb_passed": 168,
+    "glb_total": 168,
+    "jpg_passed": 80,
+    "jpg_total": 80,
+    "self_tests_passed": 324,
+    "self_tests_total": 324,
+    "self_tests_all_pass": true
+  }
+}

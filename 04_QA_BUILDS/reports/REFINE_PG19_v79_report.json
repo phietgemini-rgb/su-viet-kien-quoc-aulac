@@ -1,0 +1,106 @@
+{
+  "schema_version": "79.0.0",
+  "version": "79.0.0",
+  "job_id": "REFINE_PG19_v79",
+  "task_id": "PG19",
+  "wave": "v79",
+  "pool": "PRIORITY_POOL_3D_BUILDINGS",
+  "worker_id": "pg06_7f2b",
+  "schedule_slot": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "started_at_utc": "2026-12-23T11:34:52Z",
+  "completed_at_utc": "2026-12-23T11:36:48Z",
+  "glb_asset": {
+    "filename": "bld_shrine_bronze_drum_v79.glb",
+    "bytes": 418716,
+    "delta_bytes_vs_v78": 0,
+    "sha256": "b174b32063409ccd59996603eba59e2eed4908d619ffabda8c73d90790b2b95a",
+    "triangles": 3500,
+    "vertices": 4822,
+    "meshes": 4,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "textures": "4 PLTE8 PNG lossless (Albedo/Normal/ORM/Emissive)",
+    "lighting_sync": "AuLacLightingV79UBO (4,896 B / 306 vec4 / 308 U / Slots S302–S305 / 8.84x–10.44x Rim / ACES <= 0.904 / LFO <= 0.30 Hz margin 76.56%)"
+  },
+  "tbn_optimization": {
+    "solver": "C++17 OpenMP Analytical Sphere-Lattice + Quadratic Tangent Solver",
+    "sniper_log": "ELAPSED=3.87s UNIQUE_GROUPS=2381 OPT_GROUPS=684 OPT_VERTS=1058 REGRESSIONS=0 MAX_ANG=3.996501e-03\nBEFORE: N=2.391154e-11 T=2.347367e-11 NT=2.184541e-11 DET=3.680278e-11\nAFTER : N=2.136824e-11 T=2.168354e-11 NT=2.072054e-11 DET=3.128298e-11\nDELTA : N=-10.64% T=-7.63% NT=-5.15% DET=-15.00%",
+    "regressions": 0,
+    "before_v78": {
+      "en": 2.391153941516677e-11,
+      "et": 2.347366745425461e-11,
+      "ent": 2.1845414366339355e-11,
+      "edet": 3.680256099869439e-11,
+      "verts": 4822,
+      "tris": 3500
+    },
+    "after_v79": {
+      "en": 2.1368240510355463e-11,
+      "et": 2.1683543849349007e-11,
+      "ent": 2.0720536397789147e-11,
+      "edet": 3.128297620946796e-11,
+      "verts": 4822,
+      "tris": 3500
+    },
+    "delta_pct": {
+      "en": -10.64,
+      "et": -7.63,
+      "ent": -5.15,
+      "edet": -15.0
+    },
+    "per_mesh_after": {
+      "Shrine_Sun_Plinth": {
+        "verts": 1321,
+        "tris": 912,
+        "en": 1.687583406351223e-11,
+        "et": 1.6501688904213552e-11,
+        "ent": 1.7212453684578577e-11,
+        "edet": 2.557354328303063e-11
+      },
+      "Hero_NgocLu_Bronze_Drum": {
+        "verts": 1257,
+        "tris": 916,
+        "en": 1.72055703018259e-11,
+        "et": 2.1683543849349007e-11,
+        "ent": 1.8857970740526753e-11,
+        "edet": 3.128297620946796e-11
+      },
+      "Ceremonial_Pavilion_Pillars": {
+        "verts": 1332,
+        "tris": 1008,
+        "en": 2.1368240510355463e-11,
+        "et": 2.0445867221496883e-11,
+        "ent": 1.7767121107681305e-11,
+        "edet": 2.7077895481397718e-11
+      },
+      "Sacred_Braziers_Emissive": {
+        "verts": 912,
+        "tris": 664,
+        "en": 1.9006352047767905e-11,
+        "et": 2.1632362567913788e-11,
+        "ent": 2.0720536397789147e-11,
+        "edet": 3.078193255845463e-11
+      }
+    }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG19_shrine_bronze_drum_v79_qa.jpg",
+    "bytes": 591360,
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "laplacian_sharpness": 2677.77,
+    "sha256": "6d1d5c2bbe8cc058af520b0098bb66f76138770bca7f79ea93b1881363b660ad"
+  },
+  "audit_verification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v107.py",
+    "official_audit_pack_file_id": "1I46RrThgvUoaCx4es79KgeoUsJrPa-Pt",
+    "official_audit_pack_sha256": "bd0e67e33cc8523c2fc7670f6306e3b4268233a6f0b53bde4036afca1f407506",
+    "glb_gates": "208/208 PASS",
+    "jpg_gates": "100/100 PASS",
+    "json_gates": "100/100 PASS",
+    "triad_total": "408/408 PASS",
+    "self_tests": "404/404 PASS"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "job_id": "REFINE_PG13_v77",
+  "task_id": "PG13",
+  "version": "77.0.0",
+  "wave": "WAVE_v77_HOME_FLAGSHIP_3D_BUILDING",
+  "worker_id": "pg13_5f93",
+  "account": "phiet.gemini@gmail.com",
+  "status": "passed",
+  "started_at_utc": "2026-12-23T08:41:09Z",
+  "finished_at_utc": "2026-12-23T08:45:58Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism v2.0)",
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV77UBO",
+    "source_spec": "env_sky_lighting_presets.json v77.0.0 (300-UNIFORM MILESTONE)",
+    "ubo_bytes": 4768,
+    "vec4_slots": 298,
+    "total_uniforms": 300,
+    "active_slots": [
+      "S294:uCoLoaTerraceDawnMistJade (8.68x Rim, 0.05 Hz)",
+      "S295:uHongRiverRiceGranaryNoonAmber (9.42x Rim, 0.14 Hz)",
+      "S296:uCoLoaBronzeFoundryDuskCrimson (9.88x Rim, 0.24 Hz)",
+      "S297:uAnDuongVuongKeepNightSovereignGold (10.28x Rim, 0.32 Hz)"
+    ],
+    "aces_peak_luma": 0.908,
+    "lfo_hz_max": 0.32
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_gatehouse_l1_l3_v77.glb",
+      "size_bytes": 476132,
+      "size_delta_bytes": 0,
+      "bin_delta_bytes": 0,
+      "sha256": "c0e2deea1e1869e0e9408ac35a75366046ae97466bea9ebea5598c50f09a5cb4",
+      "total_tris": 3500,
+      "total_verts": 6381,
+      "meshes": [
+        "Level_1",
+        "Level_2",
+        "Level_3"
+      ],
+      "draw_calls": 1,
+      "buffer_views": 6
+    },
+    "contact_sheet": {
+      "filename": "PG13_gatehouse_l1_l3_v77_qa.jpg",
+      "size_bytes": 536025,
+      "sha256": "4c66fa8ec3cde8306a30ae85b0f7000b62b4f0b0e7557fb7b663c542df7fd938",
+      "resolution": "1600x1200",
+      "laplacian_sharpness": 1780.09
+    }
+  },
+  "tbn_optimization": {
+    "method": "C++17 OpenMP Float32 Strict-Pareto TBN Sniper",
+    "elapsed_seconds": 0.993,
+    "groups_optimized": 175,
+    "groups_total": 2193,
+    "verts_optimized": 512,
+    "verts_total": 6381,
+    "regressions": 0,
+    "before_v76": {
+      "norm_err": 1.8644863430949954e-11,
+      "tan_err": 1.7983836642088136e-11,
+      "ortho_err": 1.6621370946268144e-11,
+      "det_err": 1.179001341000685e-11
+    },
+    "after_v77": {
+      "norm_err": 1.8644863430949954e-11,
+      "tan_err": 1.794431270241148e-11,
+      "ortho_err": 1.6621370946268144e-11,
+      "det_err": 1.179001341000685e-11
+    },
+    "delta_pct": {
+      "norm_err_pct": 0.0,
+      "tan_err_pct": -0.22,
+      "ortho_err_pct": 0.0,
+      "det_err_pct": 0.0
+    }
+  },
+  "pg30_audit_v104": {
+    "pack_filename": "qa_buildings_env_audit_pack_v104.py",
+    "glb_gates": "202/202",
+    "jpg_gates": "97/97",
+    "json_gates": "97/97",
+    "triad_total": "396/396",
+    "self_tests": "392/392",
+    "all_pass": true
+  }
+}

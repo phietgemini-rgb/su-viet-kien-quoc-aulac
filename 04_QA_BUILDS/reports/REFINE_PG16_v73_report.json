@@ -1,0 +1,137 @@
+{
+  "schema_version": "95.0.0",
+  "version": "73.0.0",
+  "task_id": "REFINE_PG16_v73",
+  "milestone": "WAVE_V73_PRIORITY_POOL_OPENER_PG16_DYKE_SLUICE_PG30_V95_360_TRIAD_AND_V72_UBO_280U",
+  "asset_id": "PG16",
+  "asset_name": "Đê Điều & Cống Điều Tiết Sông Hoàng Giang L1–L3 (Hoang Giang Dyke & Sluice)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG08",
+  "worker_id": "pg08_e39b",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "audit_pack_version": "95.0.0",
+  "completed_at_utc": "2026-12-22T23:52:55Z",
+  "asset": {
+    "filename": "bld_dyke_sluice_v73.glb",
+    "bytes": 561396,
+    "kb": 548.24,
+    "delta_bytes_vs_v72": 0,
+    "bin_bloat_bytes": 0,
+    "sha256": "a25889b5496389c0695a633060e8800d2245d078f03ef9bed69f3dd17ee1ebdc",
+    "triangles": 3500,
+    "vertices": 7170,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "extensions_used": [],
+    "ao_mean": 0.4244,
+    "per_mesh": [
+      {
+        "name": "Level_1",
+        "verts": 1402,
+        "tris": 676,
+        "ao_mean": 0.4366,
+        "tbn_n_max": 3.286548810876866e-11,
+        "tbn_t_max": 3.98843180704489e-11,
+        "tbn_dot_max": 3.2749747358451486e-11,
+        "tbn_det_max": 3.529598835427805e-11
+      },
+      {
+        "name": "Level_2",
+        "verts": 2142,
+        "tris": 1046,
+        "ao_mean": 0.4269,
+        "tbn_n_max": 2.8135271890050717e-11,
+        "tbn_t_max": 3.424238670390878e-11,
+        "tbn_dot_max": 4.2235992481209905e-11,
+        "tbn_det_max": 6.397959939619113e-11
+      },
+      {
+        "name": "Level_3",
+        "verts": 3626,
+        "tris": 1778,
+        "ao_mean": 0.4181,
+        "tbn_n_max": 3.782918422956527e-11,
+        "tbn_t_max": 6.001910080044581e-11,
+        "tbn_dot_max": 3.88225007696974e-11,
+        "tbn_det_max": 4.641775852576302e-11
+      }
+    ]
+  },
+  "tbn_float32_optimization": {
+    "algorithm": "C++17 OpenMP Multi-Scale SO(3) Tangent-Disk Bottleneck-Breaker + 8,001-pt Orthogonal Circle + Exact Float32 ULP Strict 4/4 Global-Zero-Regression Pareto Sniper",
+    "optimized_vertices": 1401,
+    "total_vertices": 7170,
+    "unique_pairs_optimized": 523,
+    "total_unique_pairs": 1687,
+    "max_angular_deviation_rad": 0.004984226098181566,
+    "elapsed_sec": 2.86,
+    "zero_regressions_verified": true,
+    "baseline_v72": {
+      "n_err": 3.782918422956527e-11,
+      "t_err": 6.073430647290934e-11,
+      "dot_err": 4.75122163834385e-11,
+      "det_err": 8.103961945948868e-11
+    },
+    "achieved_v73": {
+      "n_err": 3.782918422956527e-11,
+      "t_err": 6.001910080044581e-11,
+      "dot_err": 4.2235992481209905e-11,
+      "det_err": 6.397959939619113e-11
+    },
+    "delta_pct": {
+      "n_err": 0.0,
+      "t_err": -1.18,
+      "dot_err": -11.1,
+      "det_err": -21.05
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV72UBO",
+    "presets_file": "env_sky_lighting_presets.json",
+    "presets_version": "72.0.0",
+    "presets_report_drive_id": "106NOMx8e8YnLRA5szgmtUeBXr_zM26wj",
+    "layout": "std140",
+    "bytes": 4448,
+    "vec4_slots": 278,
+    "uniform_count": 280,
+    "active_slots": [
+      "S274",
+      "S275",
+      "S276",
+      "S277"
+    ],
+    "max_lfo_hz": 0.37,
+    "lfo_margin_pct": 71.09,
+    "max_aces_peak_luma": 0.906,
+    "rts_rim_contrast_range_x": [
+      8.36,
+      9.88
+    ]
+  },
+  "qa_contact_sheet": {
+    "filename": "PG16_dyke_sluice_v73_qa.jpg",
+    "bytes": 465678,
+    "resolution": "1600x1200",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "exif_orientation": 1,
+    "laplacian_sharpness": 2211.87,
+    "sha256": "3a14a89f8e40b57ac88860d501627fff1dfc6e77bfc822ea1aca93014d30cfbd"
+  },
+  "pg30_v95_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v95.py",
+    "audit_pack_version": "95.0.0",
+    "audit_pack_drive_id": "11aem3PBK94D75CXWKWhxvsjjuAuWdfXI",
+    "milestone": "360_TRIAD_MILESTONE_PG30_V95",
+    "glb_gates": "184/184 PASS",
+    "jpg_gates": "88/88 PASS",
+    "json_gates": "88/88 PASS",
+    "triad_total": "360/360 PASS",
+    "failed_gates": [],
+    "certified": true
+  }
+}

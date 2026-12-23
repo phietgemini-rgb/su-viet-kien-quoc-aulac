@@ -1,0 +1,113 @@
+{
+  "version": "95.0.0",
+  "job_id": "REFINE_PG30_v95",
+  "task_id": "PG30",
+  "milestone": "360 TRIAD MILESTONE",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_b01c",
+  "account": "phiet.gemini@gmail.com",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "lighting_ubo_contract": {
+    "ubo_name": "AuLacLightingV72UBO",
+    "std140_bytes": 4448,
+    "vec4_count": 278,
+    "uniform_count": 280,
+    "slots": "S274-S277",
+    "rts_rim_range": "8.36x-9.88x",
+    "lfo_max_hz": 0.37,
+    "aces_white_point": 0.906
+  },
+  "status": "completed",
+  "started_at_utc": "2026-12-22T23:08:27Z",
+  "completed_at_utc": "2026-12-22T23:10:04Z",
+  "triad_summary": {
+    "glb_gates_passed": 184,
+    "glb_gates_total": 184,
+    "json_gates_passed": 88,
+    "json_gates_total": 88,
+    "jpg_gates_passed": 88,
+    "jpg_gates_total": 88,
+    "triad_gates_passed": 360,
+    "triad_gates_total": 360,
+    "self_tests_passed": 356,
+    "self_tests_total": 356,
+    "resolver_range": "v475 -> v1",
+    "all_pass": true
+  },
+  "new_gates_v95": [
+    {
+      "gate": "G183_GLB_TEXTURES_VALID_SOURCE_AND_SAMPLER_REFS_GUARD",
+      "self_test": "T353_GLB_G183_TEXTURE_OUT_OF_BOUNDS_SOURCE_REF_REJECTED",
+      "scope": "GLB",
+      "rule": "All glTF textures reference valid image source and sampler indices."
+    },
+    {
+      "gate": "G184_GLB_NODES_VALID_MESH_AND_CHILD_REFS_GUARD",
+      "self_test": "T354_GLB_G184_NODE_SELF_CHILD_CYCLE_REJECTED",
+      "scope": "GLB",
+      "rule": "All glTF nodes reference valid mesh indices and valid acyclic child node indices."
+    },
+    {
+      "gate": "J88_JSON_NO_RAW_CONTROL_CHARS_AND_VALID_UTF8_GUARD",
+      "self_test": "T355_JSON_J88_RAW_CONTROL_CHAR_REJECTED",
+      "scope": "JSON",
+      "rule": "JSON payload is clean UTF-8 with zero raw ASCII control chars outside tab/LF/CR."
+    },
+    {
+      "gate": "I88_JPEG_EXACT_SOI_PREFIX_AND_EOI_SUFFIX_GUARD",
+      "self_test": "T356_JPG_I88_TRAILING_GARBAGE_AFTER_EOI_REJECTED",
+      "scope": "JPG",
+      "rule": "JPEG starts with exact SOI (FFD8), ends with exact EOI (FFD9), and is >= 512 bytes."
+    }
+  ],
+  "live_benchmarks": {
+    "live_glb": {
+      "filename": "bld_river_dock_l1_l3_v72.glb",
+      "drive_file_id": "1PVgtZBbY1VnKBU12uNouLlI1yGjZvCle",
+      "size_bytes": 322400,
+      "gates_passed": 184,
+      "gates_total": 184,
+      "total_tris": 2272,
+      "total_verts": 4441,
+      "draw_calls": 1,
+      "bin_bloat_bytes": 0,
+      "max_ortho_err": 5.22e-12,
+      "normal_map_max_dev": 1.5e-05,
+      "sha256": "142ab47750bc4be31d19ce336cea7ad02f09f07290191f9df31286769526d987"
+    },
+    "live_json": {
+      "filename": "env_sky_lighting_presets.json",
+      "drive_file_id": "1IvkFLlbC7S72vFjvLPbW3MzuO4wC3zKq",
+      "size_bytes": 522684,
+      "gates_passed": 88,
+      "gates_total": 88,
+      "top_level_keys": 423,
+      "depth": 6,
+      "sha256": "747dd892c3673a909a47c8cb4ade81bdf3b2f9f55c94d0f8487d66f383618d21"
+    }
+  },
+  "deliverables": {
+    "audit_pack": {
+      "filename": "qa_buildings_env_audit_pack_v95.py",
+      "size_bytes": 703735,
+      "lines": 14563,
+      "sha256": "ee022e02421fb9290cab7f857ff738d4678250e20b919ccfd818f20a6d7a0ad0"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v95_qa.jpg",
+      "size_bytes": 1064735,
+      "dimensions": "1600x1200",
+      "laplacian_sharpness": 11165.48,
+      "edge_density": 0.3098,
+      "bytes_per_pixel": 4.4364,
+      "chroma_444": true,
+      "gates_passed": 88,
+      "gates_total": 88,
+      "sha256": "b0dbc5b1ba9e5a60b4cc06cd497e187d16373d8e938b83269621b180d881ebed"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG30_v95.lock.json",
+      "drive_file_id": "1HBRm-hPs6_tcC39hwdXtd_YfJU0yAaB_"
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "schema_version": "70.0.0",
+  "task_id": "REFINE_PG25_v70",
+  "wave": "WAVE_v70_PRIORITY_POOL_3D_ENVIRONMENT_FINALE",
+  "worker_id": "pg05_b81e",
+  "schedule": "AULAC_PG05",
+  "generated_at_utc": "2026-12-22T18:38:00Z",
+  "asset_name": "env_village_props_v70.glb",
+  "baseline_asset": "env_village_props_v69.glb",
+  "file_size_bytes": 392460,
+  "baseline_file_size_bytes": 392460,
+  "byte_delta": 0,
+  "bin_bloat_bytes": 0,
+  "sha256": "3f7da897ab87519c6ef3ad022b46b45236d8ab6b18d943a76e0870ccecf4c43f",
+  "geometry": {
+    "total_tris": 2075,
+    "total_verts": 3668,
+    "meshes": 5,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "ibo_format": "UINT16",
+    "textures": "4_PLTE8_PNG_LOSSLESS"
+  },
+  "tbn_optimization": {
+    "solver": "C++17_OpenMP_3Pass_Exact_Dependent_Axis_Float32_TBN_Sniper",
+    "elapsed_seconds": 5.316,
+    "groups_optimized": 1023,
+    "groups_total": 1689,
+    "verts_optimized": 1873,
+    "verts_total": 3668,
+    "max_angular_drift_rad": 0.01272626,
+    "regressions": 0,
+    "baseline_v69": {
+      "normal_len_err": 4.952461e-11,
+      "tangent_len_err": 3.793987e-11,
+      "ortho_err": 4.585887e-11,
+      "det_dev_err": 4.402467e-11
+    },
+    "result_v70": {
+      "normal_len_err": 1.899103e-11,
+      "tangent_len_err": 1.897593e-11,
+      "ortho_err": 1.898215e-11,
+      "det_dev_err": 1.899658e-11
+    },
+    "delta_pct": {
+      "normal_len_err_pct": -61.65,
+      "tangent_len_err_pct": -49.98,
+      "ortho_err_pct": -58.61,
+      "det_dev_err_pct": -56.85
+    },
+    "per_mesh_v70": [
+      {
+        "mesh": "Prop_Torch_Stand",
+        "verts": 648,
+        "normal_len_err": 1.875389e-11,
+        "tangent_len_err": 1.864819e-11,
+        "ortho_err": 1.896555e-11,
+        "det_dev_err": 1.824296e-11
+      },
+      {
+        "mesh": "Prop_Stone_Well",
+        "verts": 847,
+        "normal_len_err": 1.836176e-11,
+        "tangent_len_err": 1.849643e-11,
+        "ortho_err": 1.881356e-11,
+        "det_dev_err": 1.899658e-11
+      },
+      {
+        "mesh": "Prop_Haystack",
+        "verts": 521,
+        "normal_len_err": 1.897904e-11,
+        "tangent_len_err": 1.893086e-11,
+        "ortho_err": 1.88507e-11,
+        "det_dev_err": 1.898104e-11
+      },
+      {
+        "mesh": "Prop_Wooden_Cart",
+        "verts": 813,
+        "normal_len_err": 1.840883e-11,
+        "tangent_len_err": 1.897593e-11,
+        "ortho_err": 1.836181e-11,
+        "det_dev_err": 1.899658e-11
+      },
+      {
+        "mesh": "Prop_Water_Jar",
+        "verts": 839,
+        "normal_len_err": 1.899103e-11,
+        "tangent_len_err": 1.889566e-11,
+        "ortho_err": 1.898215e-11,
+        "det_dev_err": 1.890965e-11
+      }
+    ]
+  },
+  "lighting_sync": {
+    "ubo_name": "AuLacLightingV69UBO",
+    "std140_bytes": 4256,
+    "vec4_slots": 266,
+    "total_uniforms": 268,
+    "slots_range": "S262-S265",
+    "rts_rim_range": [
+      8.18,
+      9.64
+    ],
+    "aces_peak_luma": 0.903,
+    "lfo_max_hz": 0.4,
+    "lfo_margin_pct": 68.75
+  },
+  "qa_contact_sheet": {
+    "filename": "PG25_env_village_props_v70_qa.jpg",
+    "file_size_bytes": 615216,
+    "sha256": "56dfb0b1064fcbff6d1ceb354f3bc2bb4d3e193cc6a628af72a1c96006647aef",
+    "resolution": "1600x1200",
+    "encoding": "JPEG_Q95_RGB_444_Baseline_SOF0_EXIF1",
+    "sharpness": 0.0
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v90.py",
+    "audit_pack_version": "90.0.0",
+    "glb_gates": "174/174",
+    "jpg_gates": "83/83",
+    "json_gates": "83/83",
+    "triad_total": "340/340",
+    "self_tests": "336/336",
+    "status": "PASS"
+  }
+}

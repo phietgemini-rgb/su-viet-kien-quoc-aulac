@@ -1,0 +1,67 @@
+{
+  "task_id": "REFINE_PG26_v127",
+  "asset_id": "env_banner_flags_aulac",
+  "worker_id": "pg16_b3e2",
+  "schedule": "AULAC PG16",
+  "owner": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism)",
+  "milestone": "REDUCED w=+1 VERTS >= 5.25e-12 FROM 6 DOWN TO 4 (0 REGRESSIONS)",
+  "base_asset": {
+    "filename": "env_banner_flags_aulac_v126.glb",
+    "drive_id": "1HObmvccKDAfM8w4qF_q14cojds1gvtZ0",
+    "bytes": 176052,
+    "sha256": "43321786dcf81935293b51101ee71fbfeb0b6a58456e34f799e8431c22f3f4df"
+  },
+  "output_asset": {
+    "filename": "env_banner_flags_aulac_v127.glb",
+    "bytes": 176052,
+    "bloat_bytes": 0,
+    "sha256": "87105487e8ba0a27eefffca6b971b5d429ceb35cf3fc2ace6a75a49768aec3cf"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG26_flags_v127_qa.jpg",
+    "bytes": 495150,
+    "resolution": "1600x1000",
+    "encoding": "JPEG Q95 4:4:4"
+  },
+  "solver": {
+    "method": "2-Pass ±2000 ULP grid + shifted candidate window & 65,536-pt full-circle tangent scan",
+    "targets_total": 9,
+    "solved_count": 2,
+    "regressions": 0,
+    "runtime_sec": 90.64,
+    "solved_vertices": [
+      {"mesh": 1, "vert": 59, "before": 5.2902e-12, "after": 1.0768e-12},
+      {"mesh": 1, "vert": 120, "before": 5.2652e-12, "after": 4.4409e-12}
+    ],
+    "remaining_ge_5_25e12": [
+      {"mesh": 2, "vert": 110, "max_err": 5.5391e-12},
+      {"mesh": 1, "vert": 115, "max_err": 5.3266e-12},
+      {"mesh": 1, "vert": 240, "max_err": 5.3040e-12},
+      {"mesh": 2, "vert": 193, "max_err": 5.2687e-12}
+    ]
+  },
+  "metrics_wp1_407_verts": {
+    "all_692_max_normal_err": 8.493095e-12,
+    "normal_err": {"v126": 5.268674e-12, "v127": 5.268674e-12, "delta_pct": 0.00},
+    "tangent_err": {"v126": 5.206835e-12, "v127": 5.206835e-12, "delta_pct": 0.00},
+    "ortho_err": {"v126": 5.539125e-12, "v127": 5.539125e-12, "delta_pct": 0.00},
+    "det_dev": {"v126": 5.495826e-12, "v127": 5.495826e-12, "delta_pct": 0.00}
+  },
+  "invariants": {
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "nodes": 4,
+    "meshes": 3,
+    "tris": 1020,
+    "verts": 692,
+    "nan_inf": 0,
+    "pivot": [0.0, 0.0, 0.0],
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44]
+  },
+  "lock_id": "1VFPsL7uXOPwgvGQAW5qTdrFFUcE306hz",
+  "next_recommended_task": "REFINE_PG26_v128 targeting final 4 vertices >= 5.25e-12 (m=2 v=110, m=1 v=115, m=1 v=240, m=2 v=193) with expanded ±4000 ULP split search"
+}

@@ -1,0 +1,124 @@
+{
+  "schema_version": "79.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG24_v79",
+  "asset_id": "PG24",
+  "asset_name": "Thuyền Gỗ Dân Dụng Sông Hoàng Giang (Thuyền Nan / Bè Tre / Thuyền Chở Hàng)",
+  "wave": "Wave v79 Priority Pool",
+  "worker_id": "pg19_2d9f",
+  "generated_at_utc": "2026-12-23T12:07:00Z",
+  "style_contract": {
+    "contract_version": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "style": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+    "lighting_ubo": {
+      "name": "AuLacLightingV79UBO",
+      "size_bytes": 4896,
+      "vec4_count": 306,
+      "uniform_count": 308,
+      "slots": "S302-S305",
+      "rts_rim_range": "8.84x-10.44x",
+      "aces_ceiling": 0.904,
+      "lfo_max_hz": 0.3,
+      "lfo_margin_pct": 76.56
+    }
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_wooden_boats_civil_v79.glb",
+      "size_bytes": 556792,
+      "bloat_bytes": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "807418923473c7f2ca105ff9f112ad15e232af65d928be583009f658a45fbde9",
+      "baseline_filename": "env_wooden_boats_civil_v78.glb",
+      "baseline_size_bytes": 556792,
+      "triangles": 2847,
+      "vertices": 6153,
+      "meshes": 3,
+      "draw_calls": 1,
+      "buffer_views": 6
+    },
+    "qa_contact_sheet": {
+      "filename": "PG24_env_wooden_boats_civil_v79_qa.jpg",
+      "size_bytes": 543591,
+      "sha256": "dabe44c99f2f39cc44c2f217879dabddb9e8f73029ac65390b3e3c348f6ef26a",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "laplacian_sharpness": 2084.0
+    },
+    "report": {
+      "filename": "REFINE_PG24_v79_report.json"
+    }
+  },
+  "tbn_optimization": {
+    "method": "3-Pass C++17 OpenMP Float32 Sphere-Lattice TBN Sniper (Strict Pareto, 0 Regressions)",
+    "groups_total": 1470,
+    "groups_improved": 129,
+    "vertices_improved": 445,
+    "max_angular_drift_rad": 0.0039799195723875455,
+    "elapsed_seconds": 1.109,
+    "global_before": {
+      "n": 1.244226943697413e-11,
+      "t": 1.3200329718188186e-11,
+      "nt": 1.2526424342240716e-11,
+      "det": 1.8520518452191936e-11
+    },
+    "global_after": {
+      "n": 1.244226943697413e-11,
+      "t": 1.3200329718188186e-11,
+      "nt": 1.2526424342240716e-11,
+      "det": 1.8520518452191936e-11
+    },
+    "per_mesh_before": {
+      "Fishing_Boat_Nan": {
+        "n": 1.2287060258131532e-11,
+        "t": 1.2788881065262103e-11,
+        "nt": 1.2222223233493423e-11,
+        "det": 1.5456191881924042e-11
+      },
+      "Supply_Raft_Bamboo": {
+        "n": 1.244226943697413e-11,
+        "t": 1.1543654920842528e-11,
+        "nt": 1.2127798765249054e-11,
+        "det": 1.8520518452191936e-11
+      },
+      "Cargo_Boat_Canopy": {
+        "n": 1.1660450383033094e-11,
+        "t": 1.3200329718188186e-11,
+        "nt": 1.2526424342240716e-11,
+        "det": 1.4770074052705695e-11
+      }
+    },
+    "per_mesh_after": {
+      "Fishing_Boat_Nan": {
+        "n": 1.2287060258131532e-11,
+        "t": 1.2788881065262103e-11,
+        "nt": 1.2222223233493423e-11,
+        "det": 1.5456191881924042e-11
+      },
+      "Supply_Raft_Bamboo": {
+        "n": 1.244226943697413e-11,
+        "t": 1.1455281168082365e-11,
+        "nt": 1.2127798765249054e-11,
+        "det": 1.8520518452191936e-11
+      },
+      "Cargo_Boat_Canopy": {
+        "n": 1.1299405855424993e-11,
+        "t": 1.3200329718188186e-11,
+        "nt": 1.2526424342240716e-11,
+        "det": 1.4770074052705695e-11
+      }
+    },
+    "regressions": 0
+  },
+  "audit_certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v107.py",
+    "audit_pack_version": "107.0.0",
+    "glb_gates": "208/208",
+    "jpg_gates": "100/100",
+    "json_gates": "100/100",
+    "triad_total": "408/408",
+    "self_tests": "404/404",
+    "status": "PASS"
+  }
+}

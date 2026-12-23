@@ -1,0 +1,113 @@
+{
+  "version": "94.0.0",
+  "job_id": "REFINE_PG30_v94",
+  "task_id": "PG30",
+  "milestone": "WAVE v72 GUARD",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_0ce5",
+  "account": "phiet.gemini@gmail.com",
+  "contract": "ASSET_STYLE_CONTRACT.json v2.0 & PROJECT_CONFIG.json v2.1",
+  "lighting_ubo_contract": {
+    "ubo_name": "AuLacLightingV71UBO",
+    "std140_bytes": 4384,
+    "vec4_count": 274,
+    "uniform_count": 276,
+    "slots": "S270-S273",
+    "rts_rim_range": "8.30x-9.80x",
+    "lfo_max_hz": 0.38,
+    "aces_white_point": 0.905
+  },
+  "status": "completed",
+  "started_at_utc": "2026-12-22T22:01:37Z",
+  "completed_at_utc": "2026-12-22T22:03:30Z",
+  "triad_summary": {
+    "glb_gates_passed": 182,
+    "glb_gates_total": 182,
+    "json_gates_passed": 87,
+    "json_gates_total": 87,
+    "jpg_gates_passed": 87,
+    "jpg_gates_total": 87,
+    "triad_gates_passed": 356,
+    "triad_gates_total": 356,
+    "self_tests_passed": 352,
+    "self_tests_total": 352,
+    "resolver_range": "v470 -> v1",
+    "all_pass": true
+  },
+  "new_gates_v94": [
+    {
+      "gate": "G181_GLB_BUFFERS_NON_EMPTY_POSITIVE_BYTE_LENGTH_GUARD",
+      "self_test": "T349_GLB_G181_BUFFER_ZERO_BYTE_LENGTH_REJECTED",
+      "scope": "GLB",
+      "rule": "glTF buffers list is non-empty with strictly positive byteLength within embedded BIN payload."
+    },
+    {
+      "gate": "G182_GLB_IMAGES_VALID_MIME_AND_BUFFER_VIEW_REF_GUARD",
+      "self_test": "T350_GLB_G182_IMAGE_INVALID_MIME_TYPE_REJECTED",
+      "scope": "GLB",
+      "rule": "All glTF images use valid PNG/JPEG mimeType and valid bufferView indices."
+    },
+    {
+      "gate": "J87_JSON_NO_LEADING_UTF8_BOM_AND_NON_EMPTY_UTF8_GUARD",
+      "self_test": "T351_JSON_J87_UTF8_BOM_PREFIX_REJECTED",
+      "scope": "JSON",
+      "rule": "JSON payload is non-empty UTF-8 without a leading UTF-8 BOM."
+    },
+    {
+      "gate": "I87_JPEG_BASELINE_SOF0_MIN_64PX_DIMENSIONS_GUARD",
+      "self_test": "T352_JPG_I87_TINY_32PX_JPEG_REJECTED",
+      "scope": "JPG",
+      "rule": "JPEG uses Baseline SOF0 (no progressive SOF2) with minimum 64x64 pixel dimensions."
+    }
+  ],
+  "live_benchmarks": {
+    "live_glb": {
+      "filename": "bld_shrine_bronze_drum_v72.glb",
+      "drive_file_id": "1UWRChF3fjabYxQWOlo20M6tFd1vwCuH3",
+      "size_bytes": 418716,
+      "gates_passed": 182,
+      "gates_total": 182,
+      "total_tris": 3500,
+      "total_verts": 4822,
+      "draw_calls": 1,
+      "bin_bloat_bytes": 0,
+      "max_ortho_err": 3.33e-11,
+      "normal_map_max_dev": 1.5e-05,
+      "sha256": "54a082720a6206ad7fd6369b620598fd316b243b8aedea9e170ca45762ffa012"
+    },
+    "live_json": {
+      "filename": "audio_sfx_spec_v71.json",
+      "drive_file_id": "1UtJV6MJHvHHw2TAeLu1a2-OI9f-_bEXG",
+      "size_bytes": 636362,
+      "gates_passed": 87,
+      "gates_total": 87,
+      "top_level_keys": 329,
+      "depth": 7,
+      "sha256": "57aadbfab8d495774833c9f9016761990ccf026f2d88d46fc7fe9b3e9f7d96ec"
+    }
+  },
+  "deliverables": {
+    "audit_pack": {
+      "filename": "qa_buildings_env_audit_pack_v94.py",
+      "size_bytes": 698562,
+      "lines": 14460,
+      "sha256": "8a908914520da70c74e061ae03890a6f6fe2dbbc3464f393ea3428e7c1b6fb3b"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v94_qa.jpg",
+      "size_bytes": 1063166,
+      "dimensions": "1600x1200",
+      "laplacian_sharpness": 11223.97,
+      "edge_density": 0.3089,
+      "bytes_per_pixel": 4.4299,
+      "chroma_444": true,
+      "gates_passed": 87,
+      "gates_total": 87,
+      "sha256": "47872aa421e21a1beed3b2d974118744b66e5bf30c3021e72135a14c9714fad0"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG30_v94.lock.json",
+      "drive_file_id": "10zMFFlDothxOGrosJ6y5YwBty1LHIIT9"
+    }
+  }
+}

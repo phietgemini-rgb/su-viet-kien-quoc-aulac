@@ -1,0 +1,132 @@
+{
+  "schema_version": "73.0.0",
+  "version": "73.0.0",
+  "task_id": "REFINE_PG18_v73",
+  "asset_slot": "PG18",
+  "wave": "v73",
+  "wave_milestone": "WAVE_V73_PRIORITY_POOL_PG18_PG30_V95_360_TRIAD_356_SELF_TESTS_PASS",
+  "worker_id": "pg06_5cb6",
+  "schedule_name": "AULAC PG06",
+  "account": "phiet.gemini@gmail.com",
+  "started_at_utc": "2026-12-22T23:58:01Z",
+  "completed_at_utc": "2026-12-23T00:00:46Z",
+  "elapsed_seconds": 1.49,
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v95.0.0",
+    "milestone": "360 TRIAD MILESTONE (360 TRIAD / 356 SELF-TESTS)",
+    "script_filename": "qa_buildings_env_audit_pack_v95.py",
+    "drive_id": "11aem3PBK94D75CXWKWhxvsjjuAuWdfXI",
+    "sha256": "ee022e02421fb9290cab7f857ff738d4678250e20b919ccfd818f20a6d7a0ad0",
+    "glb_gates_passed": 184,
+    "glb_gates_total": 184,
+    "json_gates_passed": 88,
+    "json_gates_total": 88,
+    "jpg_gates_passed": 88,
+    "jpg_gates_total": 88,
+    "triad_passed": 360,
+    "triad_total": 360,
+    "self_tests_passed": 356,
+    "self_tests_total": 356
+  },
+  "asset_metadata": {
+    "category": "buildings",
+    "asset_name": "Cau Go & Cau Da Noi 3 Vong Thanh Co Loa L1-L3",
+    "baseline_version": "72.0.0",
+    "baseline_filename": "bld_bridge_wooden_stone_v72.glb",
+    "baseline_drive_id": "1804QraAR1iNm-0y1V8Ve83QNg_3R35-D",
+    "baseline_size_bytes": 440452,
+    "output_filename": "bld_bridge_wooden_stone_v73.glb",
+    "output_size_bytes": 440452,
+    "delta_bytes": 0,
+    "json_chunk_bytes": 3892,
+    "bin_chunk_bytes": 436532,
+    "output_sha256": "b5e7a5ceb7d1073e88120a0fed30e20f293c9f9a113a4bf85c322ea3ba4aa6dc",
+    "triangles": 3372,
+    "vertices": 6714,
+    "tiers_count": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "qa_image_filename": "PG18_bridge_wooden_stone_v73_qa.jpg",
+    "qa_image_size_bytes": 396048,
+    "qa_image_sha256": "5d02f865654f9ef1df2a63b3411b150681a3f2c616b3d8abfb5222c743f94622",
+    "lock_drive_id": "1v4fZHaGqL8HwVAnVWbdB9A6_TUmhcVtb"
+  },
+  "tbn_optimization": {
+    "solver": "C++17 OpenMP Global-Ceiling-Aware Sphere-Lattice + Dual-3x3x3 ULP Strict Non-Regression Sniper",
+    "solver_seconds": 0.58,
+    "optimized_groups": 10,
+    "total_groups": 530,
+    "optimized_vertices": 24,
+    "total_vertices": 6714,
+    "max_angular_deviation_rad": 0.004912262,
+    "zero_regression": true,
+    "before": {
+      "n_dev": 1.2931544723926436e-11,
+      "t_dev": 1.708810870582056e-11,
+      "nt_ortho": 1.3147927191425879e-11,
+      "det_dev": 1.6307177830299224e-11
+    },
+    "after": {
+      "n_dev": 1.2931544723926436e-11,
+      "t_dev": 1.7046364320094654e-11,
+      "nt_ortho": 1.3147927191425879e-11,
+      "det_dev": 1.4532375303133449e-11
+    },
+    "delta_pct": {
+      "n_dev": 0.0,
+      "t_dev": -0.24,
+      "nt_ortho": 0.0,
+      "det_dev": -10.88
+    },
+    "per_mesh": [
+      {
+        "name": "Bridge_Timber_L1",
+        "verts": 1805,
+        "tris": 916,
+        "dn": 1.2931544723926436e-11,
+        "dt": 1.2985834629830606e-11,
+        "nt": 1.2703074703246386e-11,
+        "dd": 1.3438139490062895e-11
+      },
+      {
+        "name": "Bridge_StoneArch_L2",
+        "verts": 1808,
+        "tris": 904,
+        "dn": 7.292166870342953e-12,
+        "dt": 1.4129364345194517e-11,
+        "nt": 1.0543156625519856e-11,
+        "dd": 1.3674616994308053e-11
+      },
+      {
+        "name": "Bridge_RoyalPavilion_L3",
+        "verts": 3101,
+        "tris": 1552,
+        "dn": 1.2565948281917372e-11,
+        "dt": 1.7046364320094654e-11,
+        "nt": 1.3147927191425879e-11,
+        "dd": 1.4532375303133449e-11
+      }
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV72UBO",
+    "spec_sha256": "747dd892c3673a909a47c8cb4ade81bdf3b2f9f55c94d0f8487d66f383618d21",
+    "std140_bytes": 4448,
+    "vec4_slots": 278,
+    "uniform_count": 280,
+    "new_slots": [
+      "S274",
+      "S275",
+      "S276",
+      "S277"
+    ],
+    "rts_rim_contrast_range_x": [
+      8.36,
+      9.88
+    ],
+    "max_lfo_hz": 0.37,
+    "lfo_margin_pct": 71.09,
+    "max_aces_peak_luma": 0.906
+  },
+  "status": "PASS"
+}

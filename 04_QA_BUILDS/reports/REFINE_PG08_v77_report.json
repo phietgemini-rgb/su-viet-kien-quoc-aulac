@@ -1,0 +1,98 @@
+{
+  "schema_version": "77.0.0",
+  "version": "77.0.0",
+  "job_id": "REFINE_PG08_v77",
+  "task_id": "PG08",
+  "wave": "v77",
+  "pool": "MAINLINE_3D_BUILDINGS",
+  "worker_id": "pg06_a7d2",
+  "schedule_slot": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "started_at_utc": "2026-12-23T08:32:48Z",
+  "completed_at_utc": "2026-12-23T08:34:34Z",
+  "glb_asset": {
+    "filename": "bld_bronze_foundry_l1_l3_v77.glb",
+    "bytes": 418776,
+    "delta_bytes_vs_v76": 0,
+    "sha256": "a53824894c17d80e1fb107f437471d34253a710bfaa4e3f39ee6595085c71ea1",
+    "triangles": 3413,
+    "vertices": 6172,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "textures": "4 PLTE8 PNG lossless (Albedo/Normal/ORM/Emissive)",
+    "lighting_sync": "AuLacLightingV77UBO (4,768 B / 298 vec4 / 300 U / Slots S294–S297 / 8.68x–10.28x Rim / ACES <= 0.908 / LFO <= 0.32 Hz)"
+  },
+  "tbn_optimization": {
+    "solver": "C++17 OpenMP Analytical Sphere-Lattice + Quadratic Tangent Solver",
+    "sniper_log": "ELAPSED=0.02s UNIQUE_GROUPS=1815 OPT_GROUPS=2 OPT_VERTS=2 REGRESSIONS=0 MAX_ANG=4.473854e-04\nBEFORE: N=1.489431e-11 T=1.488698e-11 NT=1.493422e-11 DET=1.773082e-11\nAFTER : N=1.489431e-11 T=1.488698e-11 NT=1.493422e-11 DET=1.467093e-11\nDELTA : N=0.00% T=0.00% NT=0.00% DET=-17.26%",
+    "regressions": 0,
+    "before_v76": {
+      "en": 1.489430800916125e-11,
+      "et": 1.4886980537198724e-11,
+      "ent": 1.4934220526896524e-11,
+      "edet": 1.7730816814776063e-11,
+      "verts": 6172,
+      "tris": 3413
+    },
+    "after_v77": {
+      "en": 1.489430800916125e-11,
+      "et": 1.4886980537198724e-11,
+      "ent": 1.4934220526896524e-11,
+      "edet": 1.467093113660667e-11,
+      "verts": 6172,
+      "tris": 3413
+    },
+    "delta_pct": {
+      "en": 0.0,
+      "et": 0.0,
+      "ent": 0.0,
+      "edet": -17.26
+    },
+    "per_mesh_after": {
+      "Mesh_Level_1": {
+        "verts": 1014,
+        "tris": 584,
+        "en": 1.3667289522345527e-11,
+        "et": 1.4735990205849703e-11,
+        "ent": 1.4391321467854823e-11,
+        "edet": 1.467093113660667e-11
+      },
+      "Mesh_Level_2": {
+        "verts": 1520,
+        "tris": 842,
+        "en": 1.489430800916125e-11,
+        "et": 1.4886980537198724e-11,
+        "ent": 1.4934220526896524e-11,
+        "edet": 1.3895773420813384e-11
+      },
+      "Mesh_Level_3": {
+        "verts": 3638,
+        "tris": 1987,
+        "en": 1.3597567516399067e-11,
+        "et": 1.4233503264904357e-11,
+        "ent": 1.476008204548407e-11,
+        "edet": 1.4422463223695559e-11
+      }
+    }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG08_bronze_foundry_l1_l3_v77_qa.jpg",
+    "bytes": 531742,
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "laplacian_sharpness": 2385.38,
+    "sha256": "7dc8cdb0e3b870e8af6ee6622f5610be4a8fb593fde9c209c80c840baebb8c5a"
+  },
+  "audit_verification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v104.py",
+    "official_audit_pack_file_id": "16dSpL4Su0KnjPrqWembKtcbafLc6Uvfa",
+    "official_audit_pack_sha256": "1d732283c656ed027f77b3a7f00ca173274d658248b03471b62305aff8dfd41d",
+    "glb_gates": "202/202 PASS",
+    "jpg_gates": "97/97 PASS",
+    "json_gates": "97/97 PASS",
+    "triad_total": "396/396 PASS",
+    "self_tests": "392/392 PASS"
+  }
+}

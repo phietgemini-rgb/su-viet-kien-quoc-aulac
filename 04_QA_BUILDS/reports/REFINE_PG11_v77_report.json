@@ -1,0 +1,123 @@
+{
+  "schema_version": "77.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG11_v77",
+  "asset_id": "PG11",
+  "asset_name": "Doanh Trại Âu Lạc Cổ Loa L1–L3",
+  "wave": "Wave v77 Mainline 3D Buildings",
+  "worker_id": "pg19_3c8b",
+  "generated_at_utc": "2026-12-23T08:55:26Z",
+  "style_contract": {
+    "contract_version": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "style": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+    "lighting_ubo": {
+      "name": "AuLacLightingV77UBO",
+      "size_bytes": 4768,
+      "vec4_count": 298,
+      "uniform_count": 300,
+      "slots": "S294-S297",
+      "rts_rim_range": "8.68x-10.28x",
+      "aces_ceiling": 0.908,
+      "lfo_max_hz": 0.32
+    }
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_barracks_l1_l3_v77.glb",
+      "size_bytes": 514804,
+      "bloat_bytes": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "f31cca20c5ce7d1495921e2a06e44cdea2c41b1350a693e0719097a0eebdf42c",
+      "baseline_filename": "bld_barracks_l1_l3_v76.glb",
+      "baseline_size_bytes": 514804,
+      "triangles": 3500,
+      "vertices": 7402,
+      "meshes": 3,
+      "draw_calls": 1,
+      "buffer_views": 6
+    },
+    "qa_contact_sheet": {
+      "filename": "PG11_barracks_l1_l3_v77_qa.jpg",
+      "size_bytes": 631806,
+      "sha256": "e8517b3e837c7fb019853d097dc376ca597ff4dcf8fbd40d35645f0b78cda485",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "laplacian_sharpness": 1963.02
+    },
+    "report": {
+      "filename": "REFINE_PG11_v77_report.json"
+    }
+  },
+  "tbn_optimization": {
+    "method": "3-Pass C++17 OpenMP Float32 Sphere-Lattice TBN Sniper (Strict Pareto, 0 Regressions)",
+    "groups_total": 1224,
+    "groups_improved": 78,
+    "vertices_improved": 1025,
+    "max_angular_drift_rad": 0.0016125966898728,
+    "elapsed_seconds": 0.279,
+    "global_before": {
+      "n": 1.6763923582630014e-11,
+      "t": 1.722588738317654e-11,
+      "nt": 8.01225752411483e-12,
+      "det": 1.9598989098312813e-11
+    },
+    "global_after": {
+      "n": 1.6763923582630014e-11,
+      "t": 1.722588738317654e-11,
+      "nt": 8.01225752411483e-12,
+      "det": 1.9598989098312813e-11
+    },
+    "per_mesh_before": {
+      "Barracks_RecruitCamp_L1": {
+        "n": 1.6657342172266e-11,
+        "t": 1.6369128275073308e-11,
+        "nt": 8.01225752411483e-12,
+        "det": 1.9598989098312813e-11
+      },
+      "Barracks_GarrisonHall_L2": {
+        "n": 1.6763923582630014e-11,
+        "t": 1.6397327939898787e-11,
+        "nt": 7.424172387970884e-12,
+        "det": 1.8920420785661918e-11
+      },
+      "Barracks_RoyalGuardCitadel_L3": {
+        "n": 1.651656589274353e-11,
+        "t": 1.722588738317654e-11,
+        "nt": 7.650374691386963e-12,
+        "det": 1.9480750346190234e-11
+      }
+    },
+    "per_mesh_after": {
+      "Barracks_RecruitCamp_L1": {
+        "n": 1.6657342172266e-11,
+        "t": 1.6369128275073308e-11,
+        "nt": 8.01225752411483e-12,
+        "det": 1.9598989098312813e-11
+      },
+      "Barracks_GarrisonHall_L2": {
+        "n": 1.6763923582630014e-11,
+        "t": 1.6397327939898787e-11,
+        "nt": 6.889398773690658e-12,
+        "det": 1.8920420785661918e-11
+      },
+      "Barracks_RoyalGuardCitadel_L3": {
+        "n": 1.651656589274353e-11,
+        "t": 1.722588738317654e-11,
+        "nt": 7.139955293666844e-12,
+        "det": 1.9480750346190234e-11
+      }
+    },
+    "regressions": 0
+  },
+  "audit_certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v104.py",
+    "audit_pack_version": "104.0.0",
+    "glb_gates": "202/202",
+    "jpg_gates": "97/97",
+    "json_gates": "97/97",
+    "triad_total": "396/396",
+    "self_tests": "392/392",
+    "status": "PASS"
+  }
+}

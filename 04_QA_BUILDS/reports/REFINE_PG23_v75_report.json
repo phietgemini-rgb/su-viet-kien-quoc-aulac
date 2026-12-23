@@ -1,0 +1,130 @@
+{
+  "schema_version": "2.1.0",
+  "version": "75.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG23_v75",
+  "wave": "v75",
+  "pool": "PRIORITY_POOL",
+  "worker_id": "pg11_9c5e",
+  "schedule_slot": "AULAC_PG11",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-23T04:15:00Z",
+  "status": "PASS",
+  "asset_name": "PG23 Đá & Vách Sông Hoàng Giang (Rocks, Cliffs & Embankment)",
+  "style_standard": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+  "baseline": {
+    "glb_filename": "env_river_rocks_cliffs_v74.glb",
+    "glb_drive_id": "1nt-1j-YzV2n_rdlAmUi3YiTcBwyw1izS",
+    "glb_size_bytes": 282044
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs_v75.glb",
+      "drive_id": "17xl0DD9dYqL_tHeSYh_N-cQ1H0BTQiSC",
+      "view_url": "https://drive.google.com/file/d/17xl0DD9dYqL_tHeSYh_N-cQ1H0BTQiSC/view?usp=drivesdk",
+      "size_bytes": 282044,
+      "bloat_bytes": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "9cc69c85c0e1a5df6d754601031ba0e8d2987d11bd3e0c817974df5ef0432622"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG23_env_river_rocks_cliffs_v75_qa.jpg",
+      "drive_id": "1dmJi23iqDeU9SYAJOJnt-rJHIsJUN7hH",
+      "view_url": "https://drive.google.com/file/d/1dmJi23iqDeU9SYAJOJnt-rJHIsJUN7hH/view?usp=drivesdk",
+      "size_bytes": 428801,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "laplacian_sharpness": 1690.89,
+      "sha256": "fa209e4ee141084a1e161631b0c9e9b720b1a7c305dd696dde6c959766cceb3a"
+    }
+  },
+  "geometry": {
+    "triangles": 1500,
+    "vertices": 3178,
+    "meshes": 3,
+    "mesh_names": [
+      "Rocks_Cliffs_And_Riprap_Mesh",
+      "Riverbank_Rammed_Earth_Mesh",
+      "Embankment_Ironwood_Bamboo_Mesh"
+    ],
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_layout": "Unified 52B VBO + UINT16 IBO",
+    "textures": "4 PLTE8 PNG lossless"
+  },
+  "tbn_optimization": {
+    "method": "C++17 OpenMP Strict-Pareto Float32 TBN Sniper (3 Global + 4 Bottleneck Passes)",
+    "zero_regression": true,
+    "clean_sweep_4_of_4": true,
+    "milestone": "FIRST-EVER FULL QUAD-SUB-2.00e-11 PG23",
+    "before": {
+      "N": 1.4483081400840092e-11,
+      "T": 1.6511014777620403e-11,
+      "NT": 2.370498242143526e-11,
+      "det": 2.002342736062701e-11
+    },
+    "after": {
+      "N": 1.3069545445887343e-11,
+      "T": 1.532507454271581e-11,
+      "NT": 1.9503176851287662e-11,
+      "det": 1.808686533877335e-11
+    },
+    "delta_pct": {
+      "N": -9.76,
+      "T": -7.18,
+      "NT": -17.73,
+      "det": -9.67
+    },
+    "per_mesh": {
+      "Rocks_Cliffs_And_Riprap_Mesh": {
+        "N": 1.2592593634508376e-11,
+        "T": 1.4666046155298318e-11,
+        "NT": 1.9175772081325704e-11,
+        "det": 1.808686533877335e-11
+      },
+      "Riverbank_Rammed_Earth_Mesh": {
+        "N": 1.1892709039784677e-11,
+        "T": 1.333022581206933e-11,
+        "NT": 1.7703172261462896e-11,
+        "det": 1.584710140889456e-11
+      },
+      "Embankment_Ironwood_Bamboo_Mesh": {
+        "N": 1.3069545445887343e-11,
+        "T": 1.532507454271581e-11,
+        "NT": 1.9503176851287662e-11,
+        "det": 1.7673640329007867e-11
+      }
+    },
+    "stats": {
+      "groups_improved": 230,
+      "groups_total": 1438,
+      "verts_improved": 472,
+      "verts_total": 3178,
+      "max_ang_rad": 0.024436716507350405,
+      "elapsed_sec": 26.05
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV74UBO",
+    "source_report_id": "1qhJqGhpJ5vxXjAscYnKp_ZwV7HOCv00v",
+    "std140_bytes": 4576,
+    "vec4_slots": 286,
+    "uniform_count": 288,
+    "active_slots": "S282-S285",
+    "rts_rim_range": "8.48x-10.04x",
+    "max_aces_peak_luma": 0.908,
+    "max_lfo_hz": 0.35,
+    "lfo_margin_pct": 72.66
+  },
+  "certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v99.py",
+    "audit_pack_version": "99.0.0",
+    "audit_pack_milestone": "PRE-CENTENNIAL v99 MILESTONE",
+    "audit_pack_drive_id": "1c_aeRcam-vqxYkqbhzGVZfp_61uZBqeB",
+    "glb_gates": "192/192",
+    "jpg_gates": "92/92",
+    "json_gates": "92/92",
+    "triad_total": "376/376",
+    "all_pass": true
+  }
+}

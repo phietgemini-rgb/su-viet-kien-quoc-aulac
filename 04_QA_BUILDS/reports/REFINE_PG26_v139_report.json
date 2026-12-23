@@ -1,0 +1,76 @@
+{
+  "task_id": "REFINE_PG26_v139",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "asset": "env_banner_flags_aulac",
+  "worker": "pg16_b8e4",
+  "owner": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-23T10:07:15Z",
+  "milestone": "DUAL-SUB-1.72e-12 ORTHO & DETDEV (0 LEFT >= 1.80e-12, ONLY 4 LEFT >= 1.70e-12)",
+  "base_asset": {
+    "filename": "env_banner_flags_aulac_v138.glb",
+    "drive_id": "1QzntCRvfQdnI7VnOX9ytyODAnjfqQ-4D",
+    "bytes": 176052,
+    "sha256": "3bcc1edd7a35cc289b4b0a04b7f561c056be3e91fc39a43e6002b3ae11969fb0"
+  },
+  "output_asset": {
+    "filename": "env_banner_flags_aulac_v139.glb",
+    "bytes": 176052,
+    "bloat_bytes": 0,
+    "sha256": "114a4f2bcffc5780ed0bba2168586abb87ae23b61318be60e5af1309bd8ed527"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG26_flags_v139_qa.jpg",
+    "bytes": 499428,
+    "dimensions": "1600x1000",
+    "format": "JPEG Q95 4:4:4"
+  },
+  "optimizer": {
+    "method": "C++17 OpenMP sniper_v128 deep",
+    "threshold": 1.70e-12,
+    "target_err": 1.50e-12,
+    "radius": 10000,
+    "nphi": 262144,
+    "n_cap": 5.10e-12,
+    "timeout_per_vertex_sec": 25,
+    "solved": 4,
+    "targeted": 8,
+    "timeouts": 4,
+    "regressions": 0,
+    "elapsed_sec": 167.64,
+    "remaining_od_ge_1_80e_12": 0,
+    "remaining_od_ge_1_70e_12": 4
+  },
+  "metrics_w_plus_1_407_verts": {
+    "v138": {
+      "max_norm_n_minus_1": 5.118350e-12,
+      "max_norm_t_minus_1": 4.805489e-12,
+      "max_abs_n_dot_t": 1.722622e-12,
+      "max_abs_det_minus_1": 1.924905e-12
+    },
+    "v139": {
+      "max_norm_n_minus_1": 5.118350e-12,
+      "max_norm_t_minus_1": 4.805489e-12,
+      "max_abs_n_dot_t": 1.719513e-12,
+      "max_abs_det_minus_1": 1.714184e-12
+    },
+    "delta_pct": {
+      "max_norm_n_minus_1": 0.00,
+      "max_norm_t_minus_1": 0.00,
+      "max_abs_n_dot_t": -0.18,
+      "max_abs_det_minus_1": -10.95
+    }
+  },
+  "all_692_max_norm_n_minus_1": 8.493095e-12,
+  "invariants": {
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "nodes": 4,
+    "meshes": 3,
+    "triangles": 1020,
+    "vertices": 692,
+    "nan_inf": 0,
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44]
+  }
+}

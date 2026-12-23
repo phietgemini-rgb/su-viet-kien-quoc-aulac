@@ -1,0 +1,135 @@
+{
+  "schema_version": "76.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG14_v76",
+  "asset_id": "PG14",
+  "asset_name": "Tháp Nỏ Liên Châu Cổ Loa L1–L3 + Turret",
+  "wave": "Wave v76 Mainline 3D Buildings",
+  "worker_id": "pg19_6e4a",
+  "generated_at_utc": "2026-12-23T07:15:19Z",
+  "style_contract": {
+    "contract_version": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "style": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+    "lighting_ubo": {
+      "name": "AuLacLightingV76UBO",
+      "size_bytes": 4704,
+      "vec4_count": 294,
+      "uniform_count": 296,
+      "slots": "S290-S293",
+      "rts_rim_range": "8.60x-10.20x",
+      "aces_ceiling": 0.91,
+      "lfo_max_hz": 0.33
+    }
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_crossbow_tower_l1_l3_v76.glb",
+      "size_bytes": 537836,
+      "bloat_bytes": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "38bbf11aa2c57de4434d17103c002c2f09ae2e747298aa4600d24329ae38e923",
+      "baseline_filename": "bld_crossbow_tower_l1_l3_v75.glb",
+      "baseline_size_bytes": 537836,
+      "triangles": 3376,
+      "vertices": 6932,
+      "meshes": 4,
+      "draw_calls": 1,
+      "buffer_views": 6
+    },
+    "qa_contact_sheet": {
+      "filename": "PG14_crossbow_tower_l1_l3_v76_qa.jpg",
+      "size_bytes": 788707,
+      "sha256": "3be70fc7ecf173132a87f00d164bb0ac7259ce9774517898bf27b70b8fb9a90c",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "laplacian_sharpness": 2677.47
+    },
+    "report": {
+      "filename": "REFINE_PG14_v76_report.json"
+    }
+  },
+  "tbn_optimization": {
+    "method": "3-Pass C++17 OpenMP Float32 Sphere-Lattice TBN Sniper (Strict Pareto, 0 Regressions)",
+    "groups_total": 1485,
+    "groups_improved": 21,
+    "vertices_improved": 70,
+    "max_angular_drift_rad": 4.274737747153409e-06,
+    "elapsed_seconds": 0.435,
+    "global_before": {
+      "n": 1.3894663197788759e-11,
+      "t": 1.446576192165594e-11,
+      "nt": 1.538502658604557e-11,
+      "det": 1.684141714974885e-11
+    },
+    "global_after": {
+      "n": 1.3894663197788759e-11,
+      "t": 1.446576192165594e-11,
+      "nt": 1.538502658604557e-11,
+      "det": 1.684141714974885e-11
+    },
+    "per_mesh_before": {
+      "Level_1_Mesh": {
+        "n": 1.3167911205869132e-11,
+        "t": 1.4457768315878639e-11,
+        "nt": 1.538502658604557e-11,
+        "det": 1.684141714974885e-11
+      },
+      "Level_2_Mesh": {
+        "n": 1.1967760116249337e-11,
+        "t": 1.4155787653180596e-11,
+        "nt": 1.4149736937696389e-11,
+        "det": 1.4611312160184298e-11
+      },
+      "Level_3_Mesh": {
+        "n": 1.3894663197788759e-11,
+        "t": 1.4446666085632387e-11,
+        "nt": 1.461364362853601e-11,
+        "det": 1.463518195521374e-11
+      },
+      "turret_Mesh": {
+        "n": 1.3354206629401233e-11,
+        "t": 1.446576192165594e-11,
+        "nt": 1.468869470500067e-11,
+        "det": 1.4784506952025822e-11
+      }
+    },
+    "per_mesh_after": {
+      "Level_1_Mesh": {
+        "n": 1.3167911205869132e-11,
+        "t": 1.4457768315878639e-11,
+        "nt": 1.538502658604557e-11,
+        "det": 1.684141714974885e-11
+      },
+      "Level_2_Mesh": {
+        "n": 1.1967760116249337e-11,
+        "t": 1.4155787653180596e-11,
+        "nt": 1.0851985976501055e-11,
+        "det": 1.4629186750880763e-11
+      },
+      "Level_3_Mesh": {
+        "n": 1.3894663197788759e-11,
+        "t": 1.4446666085632387e-11,
+        "nt": 1.461364362853601e-11,
+        "det": 1.463518195521374e-11
+      },
+      "turret_Mesh": {
+        "n": 1.3354206629401233e-11,
+        "t": 1.446576192165594e-11,
+        "nt": 1.468869470500067e-11,
+        "det": 1.4784506952025822e-11
+      }
+    },
+    "regressions": 0
+  },
+  "audit_certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v102.py",
+    "audit_pack_version": "102.0.0",
+    "glb_gates": "198/198",
+    "jpg_gates": "95/95",
+    "json_gates": "95/95",
+    "triad_total": "388/388",
+    "self_tests": "384/384",
+    "status": "PASS"
+  }
+}

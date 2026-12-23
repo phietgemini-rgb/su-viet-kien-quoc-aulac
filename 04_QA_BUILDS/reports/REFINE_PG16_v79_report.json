@@ -1,0 +1,103 @@
+{
+  "job_id": "REFINE_PG16_v79",
+  "task_id": "PG16",
+  "asset_id": "bld_dyke_sluice",
+  "version": "79.0.0",
+  "wave": "v79",
+  "milestone": "WAVE_V79_PRIORITY_POOL_3D_BUILDING_OPENER_PG30_V107_CENTENNIAL",
+  "worker_id": "pg13_aaf0",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "started_at_utc": "2026-12-23T11:26:32Z",
+  "finished_at_utc": "2026-12-23T11:32:51Z",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_dyke_sluice_v79.glb",
+      "folder": "02_ASSETS_3D/buildings",
+      "size_bytes": 561396,
+      "size_delta_bytes": 0,
+      "bin_delta_bytes": 0,
+      "sha256": "86402410a35eddcaba59c56c1000a5aa6b1740994c003bfd5ba9eabc1f302034",
+      "triangles": 3500,
+      "vertices": 7170,
+      "meshes": [
+        "Level_1",
+        "Level_2",
+        "Level_3"
+      ],
+      "draw_calls": 1,
+      "buffer_views": 6
+    },
+    "contact_sheet": {
+      "filename": "PG16_dyke_sluice_v79_qa.jpg",
+      "folder": "04_QA_BUILDS/contact_sheets",
+      "size_bytes": 516583,
+      "sha256": "e6319adb4556648a048a5ac1ebc663283410ed9399d6f9b9b4cecbe56c641973",
+      "width": 1600,
+      "height": 1200,
+      "laplacian_sharpness": 2594.05
+    }
+  },
+  "tbn_sniper": {
+    "engine": "C++17 OpenMP Float32 Sphere-Lattice Strict-Pareto TBN Sniper",
+    "elapsed_seconds": 1.489,
+    "optimized_groups": 82,
+    "total_groups": 1700,
+    "optimized_vertices": 328,
+    "total_vertices": 7170,
+    "regressions": 0,
+    "global_metrics": {
+      "n_len_err": 1.4154455385551046e-11,
+      "t_len_err": 1.4589218721994257e-11,
+      "ortho_err": 1.4456658092854013e-11,
+      "det_dev": 1.4659273794848104e-11
+    }
+  },
+  "lighting_sync": {
+    "preset_file": "env_sky_lighting_presets.json",
+    "schema_version": "79.0.0",
+    "ubo_name": "AuLacLightingV79UBO",
+    "ubo_bytes": 4896,
+    "vec4_slots": 306,
+    "total_uniforms": 308,
+    "slots": {
+      "S302": {
+        "uniform": "uCoLoaSouthGateDawnCeladonMist",
+        "rts_rim_contrast": 8.84
+      },
+      "S303": {
+        "uniform": "uHoangGiangFerryPierNoonOchre",
+        "rts_rim_contrast": 9.6
+      },
+      "S304": {
+        "uniform": "uCoLoaCrossbowBastionDuskVermilion",
+        "rts_rim_contrast": 10.04
+      },
+      "S305": {
+        "uniform": "uAnDuongVuongAltarNightImperialGold",
+        "rts_rim_contrast": 10.44
+      }
+    },
+    "aces_peak_luma": 0.904,
+    "max_lfo_hz": 0.3,
+    "lfo_margin_pct": 76.56
+  },
+  "audit_certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v107.py",
+    "audit_pack_version": "107.0.0",
+    "glb_passed": 208,
+    "glb_total": 208,
+    "jpg_passed": 100,
+    "jpg_total": 100,
+    "json_passed": 100,
+    "json_total": 100,
+    "triad_passed": 408,
+    "triad_total": 408,
+    "self_tests_passed": 404,
+    "self_tests_total": 404,
+    "all_pass": true
+  },
+  "schema_version": "79.0.0"
+}

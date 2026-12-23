@@ -1,0 +1,183 @@
+{
+  "schema_version": "2.1.0",
+  "version": "71.0.0",
+  "task_id": "REFINE_PG18_v71",
+  "asset_slot": "PG18",
+  "wave": "v71",
+  "wave_milestone": "WAVE_V71_PRIORITY_POOL_85_JSON_85_JPG_MILESTONE_PG30_V92_348_PASS",
+  "worker_id": "pg09_8a9a",
+  "schedule_name": "AULAC PG09",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v92.0.0",
+    "milestone": "85 JSON & 85 JPG MILESTONE (348 TRIAD / 344 SELF-TESTS)",
+    "script_filename": "qa_buildings_env_audit_pack_v92.py",
+    "drive_id": "1rhC_3tgNuVMJpyBr7LuY0GhPpak8c79R",
+    "drive_url": "https://drive.google.com/file/d/1rhC_3tgNuVMJpyBr7LuY0GhPpak8c79R/view?usp=drivesdk",
+    "triad_total_gates": 348,
+    "glb_gates_passed": 178,
+    "glb_gates_total": 178,
+    "jpg_gates_passed": 85,
+    "jpg_gates_total": 85,
+    "json_gates_passed": 85,
+    "json_gates_total": 85,
+    "self_tests_passed": 344,
+    "self_tests_total": 344,
+    "overall_status": "PASS"
+  },
+  "timestamps": {
+    "started_utc": "2026-12-22T20:06:45Z",
+    "completed_utc": "2026-12-22T20:09:23Z",
+    "local_tz": "+07:00",
+    "elapsed_sec": 45.76
+  },
+  "asset_metadata": {
+    "asset_name": "Cầu Gỗ & Cầu Đá Nối 3 Vòng Thành Cổ Loa L1–L3 (Co Loa Moat Bridge L1–L3)",
+    "category": "buildings",
+    "baseline_version": "70.0.0",
+    "baseline_filename": "bld_bridge_wooden_stone_v70.glb",
+    "baseline_drive_id": "1IEYf95ZnbfCCh5CYtn7ti-xIRyF6JX3H",
+    "baseline_drive_url": "https://drive.google.com/file/d/1IEYf95ZnbfCCh5CYtn7ti-xIRyF6JX3H/view?usp=drivesdk",
+    "baseline_size_bytes": 440452,
+    "baseline_sha256": "7a1db640e0e432b286e33b46bc6bb396ed241d5a803b751dc13238ae4f834840",
+    "output_filename": "bld_bridge_wooden_stone_v71.glb",
+    "output_size_bytes": 440452,
+    "output_size_kb": 430.13,
+    "delta_vs_v70_bytes": 0,
+    "bin_bloat_bytes": 0,
+    "output_sha256": "ea2dcc66334c8cd7925df1e05cc7abce080170cfcc4345418c51cbd7fa91c523",
+    "qa_image_filename": "PG18_bridge_wooden_stone_v71_qa.jpg",
+    "qa_image_size_bytes": 447500,
+    "qa_image_sha256": "c665a98d6d2a84630c8e91ecd617d492077fc3cfc6f3d010570586a678fbb7e5",
+    "lock_drive_id": "185ObWqdgAnEQMNJB2FlAdaVN-sji2o_4",
+    "lock_drive_url": "https://drive.google.com/file/d/185ObWqdgAnEQMNJB2FlAdaVN-sji2o_4/view?usp=drivesdk"
+  },
+  "geometry_and_pbr_summary": {
+    "total_triangles": 3372,
+    "total_vertices": 6714,
+    "mesh_modules": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B VBO + UINT16 IBO",
+    "radiosity_ao": "2,048-Ray 20-Bounce COLOR_0 Baked",
+    "textures_plte8_lossless_count": 4,
+    "per_mesh_breakdown": [
+      {
+        "name": "Bridge_Timber_L1",
+        "triangles": 916,
+        "vertices": 1805,
+        "ao_mean": 0.5309,
+        "max_n_err": 1.841826691162396e-11,
+        "max_t_err": 1.7321366563294305e-11,
+        "max_nt_err": 1.9068080447937064e-11,
+        "max_det_err": 2.0272228340445508e-11
+      },
+      {
+        "name": "Bridge_StoneArch_L2",
+        "triangles": 904,
+        "vertices": 1808,
+        "ao_mean": 0.5774,
+        "max_n_err": 7.292166870342953e-12,
+        "max_t_err": 1.4130474568219142e-11,
+        "max_nt_err": 1.0543156625519856e-11,
+        "max_det_err": 1.3676615395752378e-11
+      },
+      {
+        "name": "Bridge_RoyalPavilion_L3",
+        "triangles": 1552,
+        "vertices": 3101,
+        "ao_mean": 0.5037,
+        "max_n_err": 1.6563195259777785e-11,
+        "max_t_err": 1.7129853091546465e-11,
+        "max_nt_err": 1.9303336706855134e-11,
+        "max_det_err": 1.9054313682431712e-11
+      }
+    ]
+  },
+  "tbn_pareto_optimization": {
+    "method": "C++17 OpenMP 2-Stage Sphere-Lattice + Orthogonal Circle Sniper (v67) + ULP-3x3x3 Strict Pareto Finisher (v70)",
+    "optimized_groups": 128,
+    "unique_groups": 530,
+    "optimized_vertices": 285,
+    "max_angular_deviation_rad": 0.007019812984147314,
+    "regressions_count": 0,
+    "baseline_v70": {
+      "max_n_err": 1.841826691162396e-11,
+      "max_t_err": 2.365774243173746e-11,
+      "max_nt_err": 2.0686341528630692e-11,
+      "max_det_err": 2.4499957618218104e-11
+    },
+    "achieved_v71": {
+      "max_n_err": 1.841826691162396e-11,
+      "max_t_err": 1.7321366563294305e-11,
+      "max_nt_err": 1.9303336706855134e-11,
+      "max_det_err": 2.0272228340445508e-11
+    },
+    "delta_pct": {
+      "max_n_err_pct": 0.0,
+      "max_t_err_pct": -26.78,
+      "max_nt_err_pct": -6.69,
+      "max_det_err_pct": -17.26
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV70UBO",
+    "presets_filename": "env_sky_lighting_presets_v70.json",
+    "presets_version": "70.0.0",
+    "presets_report_drive_id": "1s-qARQ5fu9q2aquhV0iz7vnRjtOteP2v",
+    "presets_report_drive_url": "https://drive.google.com/file/d/1s-qARQ5fu9q2aquhV0iz7vnRjtOteP2v/view?usp=drivesdk",
+    "std140_bytes": 4320,
+    "vec4_count": 270,
+    "uniform_count": 272,
+    "max_lfo_hz": 0.39,
+    "lfo_margin_pct": 69.53,
+    "max_aces_peak_luma": 0.904,
+    "rts_rim_contrast_range": [
+      8.24,
+      9.72
+    ],
+    "bound_slots": [
+      "S266",
+      "S267",
+      "S268",
+      "S269"
+    ]
+  },
+  "qa_contact_sheet_metrics": {
+    "filename": "PG18_bridge_wooden_stone_v71_qa.jpg",
+    "size_bytes": 447500,
+    "size_kb": 437.01,
+    "sha256": "c665a98d6d2a84630c8e91ecd617d492077fc3cfc6f3d010570586a678fbb7e5",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.7036,
+    "rgb_std": 0.1346,
+    "laplacian_sharpness": 2053.23,
+    "chroma_spread": 0.1052,
+    "luma_entropy_bits": 5.218,
+    "midtone_spread": 0.2586,
+    "rgb_channel_ratio": 1.258,
+    "edge_density": 0.0971,
+    "bytes_per_pixel": 1.8646,
+    "min_quadrant_std": 0.1251,
+    "contrast_span_90": 0.4027,
+    "mean_rgb_val": 0.1637,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0,
+    "saturation_mean": 0.5024,
+    "color_cast_ratio": 1.2576,
+    "top_border_luma": 0.0754,
+    "bot_border_luma": 0.0676,
+    "center_std": 0.1283,
+    "center_edge_density": 0.029,
+    "neon_clip_pct": 0.0,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  },
+  "status": "COMPLETED",
+  "summary_vi": "Hoàn tất nâng cấp WAVE v71 PRIORITY POOL REFINE_PG18_v71 cho Cầu Gỗ & Cầu Đá Nối 3 Vòng Thành Cổ Loa L1–L3, bảo toàn 440,452 B (+0 B bloat & 0 B BIN bloat), tối ưu Strict Pareto Float32 TBN 128/530 nhóm (285/6,714 đỉnh, 0 thoái lui), đồng bộ 1:1 AuLacLightingV70UBO (4,320 B / 270 vec4 / 272 uniforms / S266–S269 kỷ lục 9.72x Rim) và đạt 348/348 TRIAD PASS + 344/344 Self-Tests PASS trên 85 JSON & 85 JPG MILESTONE Official PG30 Audit Pack v92.0.0."
+}

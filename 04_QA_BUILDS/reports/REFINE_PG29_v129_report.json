@@ -1,0 +1,75 @@
+{
+  "job_id": "REFINE_PG29_v129",
+  "task_id": "PG29",
+  "version": "v129.0",
+  "worker_id": "pg29_a129",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_ENV_QA",
+  "status": "completed_pass",
+  "completed_at_utc": "2026-12-23T03:18:15Z",
+  "milestone": "FIRST-EVER GLOBAL TRIPLE-SUB1.70E12 (1.6e-12 DOMAIN ON 3/4 AXES!) & FULL QUAD-SUB1.74E12 — 4/4 CLEAN SWEEP + Volley & Wave 100% FULL QUAD-SUB1.70E12 (129 CONSECUTIVE 100% PASS RUNS)",
+  "asset": {
+    "filename": "vfx_projectiles_traps_v129.glb",
+    "drive_id": "1bL87-u1T7axgKL-7QGWrg47RxEz35AEo",
+    "url": "https://drive.google.com/file/d/1bL87-u1T7axgKL-7QGWrg47RxEz35AEo/view?usp=drivesdk",
+    "bytes": 538956,
+    "kb": 526.32,
+    "bloat_bytes": 0,
+    "sha256": "32bc329e048293075a92209946404ede7ba056df843157b41f5394e0207a7123",
+    "triangles": 1500,
+    "vertices": 1771,
+    "draw_calls": 3,
+    "gltf_extensions": 0,
+    "buffer_views": 10,
+    "vbo_stride_bytes": 52,
+    "atvr": 1.0,
+    "textures": "8/8 512x512 PLTE8 PNG lossless (Normal PNG unit_dev = 0.000015)",
+    "radiosity_ao": "4096-Ray 10-Bounce COLOR_0 AO (7,254,016 rays, mean=0.7082, min=0.6196)"
+  },
+  "qa_contact_sheet": {
+    "filename": "PG29_vfx_v129_qa.jpg",
+    "drive_id": "1q_uoub_T_8q031ivckZoAMFOPye-QsKF",
+    "url": "https://drive.google.com/file/d/1q_uoub_T_8q031ivckZoAMFOPye-QsKF/view?usp=drivesdk",
+    "bytes": 563913,
+    "sha256": "356f9c44ae6fdf2ab864bccb579c373b110bffcd95524db2054a2c72d7276f84",
+    "resolution": "1600x1040",
+    "format": "JPEG Q95 4:4:4 EXIF=1"
+  },
+  "tbn_optimization": {
+    "method": "C++17 OpenMP 4-Stage Hybrid (ULP-Lattice + Angular-Uniform + Deep Escalation) + Direct N.T=0 Projection Sniper",
+    "improved_vertices": 31,
+    "target_vertices_ge_1_70e12": 33,
+    "remaining_groups_ge_1_70e12": 2,
+    "regressions": 0,
+    "max_angular_shift_rad": 0.11646,
+    "global_before_v128": {
+      "max_n_dev": 1.7399e-12,
+      "max_t_dev": 1.7482e-12,
+      "max_nt_ortho": 1.7495e-12,
+      "max_det_dev": 1.7484e-12
+    },
+    "global_after_v129": {
+      "max_n_dev": 1.6949e-12,
+      "max_t_dev": 1.6955e-12,
+      "max_nt_ortho": 1.6986e-12,
+      "max_det_dev": 1.7315e-12
+    },
+    "global_delta_pct": {
+      "max_n_dev_pct": -2.59,
+      "max_t_dev_pct": -3.01,
+      "max_nt_ortho_pct": -2.91,
+      "max_det_dev_pct": -0.97
+    },
+    "per_mesh_after_v129": {
+      "Bolt_Bronze_3Wing": {"N": 1.6827e-12, "T": 1.6955e-12, "NT": 1.6958e-12, "Det": 1.7315e-12, "rem_groups_ge_1_70e12": 2},
+      "Volley_Divine_Crossbow_5": {"N": 1.6949e-12, "T": 1.6938e-12, "NT": 1.6955e-12, "Det": 1.6971e-12, "rem_groups_ge_1_70e12": 0},
+      "Wave_Water_Bronze_Drum": {"N": 1.6637e-12, "T": 1.6940e-12, "NT": 1.6986e-12, "Det": 1.6966e-12, "rem_groups_ge_1_70e12": 0}
+    }
+  },
+  "pg30_live_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v98.py (v98.0.0 — 190 GLB MILESTONE)",
+    "audit_pack_drive_id": "1tfkCnPKrUD1r0DfdZGBalX808kID4I4F",
+    "glb_gates": "190/190 PASS (G61-G190: 130/130, all_pass=True)",
+    "jpg_gates": "91/91 PASS (I1-I91, all_pass=True)"
+  }
+}

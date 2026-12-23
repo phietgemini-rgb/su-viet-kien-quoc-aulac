@@ -1,0 +1,166 @@
+{
+  "version": "100.0.0",
+  "task_id": "REFINE_PG30_v100",
+  "milestone": "CENTENNIAL v100.0.0 GRAND MILESTONE",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_20f2",
+  "started_at_utc": "2026-12-23T04:20:13Z",
+  "completed_at_utc": "2026-12-23T04:22:36Z",
+  "status": "COMPLETED",
+  "all_pass": true,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "lighting_ubo_contract": {
+    "name": "AuLacLightingV74UBO",
+    "size_bytes": 4576,
+    "layout": "std140",
+    "vec4_count": 286,
+    "uniform_count": 288,
+    "slots": "S282-S285",
+    "rts_rim_range": "8.48x-10.04x",
+    "lfo_max_hz": 0.35,
+    "aces_max": 0.908
+  },
+  "triad_summary": {
+    "total_hard_gates": 380,
+    "glb_gates": 194,
+    "json_gates": 93,
+    "jpg_gates": 93,
+    "deterministic_self_tests": 376,
+    "resolver_range": "v500->v1"
+  },
+  "new_hard_gates_v100": [
+    {
+      "gate": "G193_GLB_MATERIALS_VALID_PBR_FACTORS_AND_ALPHA_MODE_GUARD",
+      "self_test": "T373_GLB_G193_INVALID_ALPHA_MODE_MATERIAL_REJECTED",
+      "description": "All glTF materials have valid alphaMode (OPAQUE/MASK/BLEND) and finite [0..1] metallic, roughness, and baseColorFactor values."
+    },
+    {
+      "gate": "G194_GLB_SCENES_VALID_DEFAULT_SCENE_AND_ROOT_NODES_GUARD",
+      "self_test": "T374_GLB_G194_OOB_DEFAULT_SCENE_INDEX_REJECTED",
+      "description": "glTF scenes list is non-empty, default scene index is in bounds, and all scene root node indices are valid."
+    },
+    {
+      "gate": "J93_JSON_MAX_DEPTH_BOUND_AND_CLEAN_TRAILING_EOF_GUARD",
+      "self_test": "T375_JSON_J93_EXCESSIVE_DEPTH_25_REJECTED",
+      "description": "JSON nesting depth is bounded <= 20 and raw bytes contain zero NUL bytes."
+    },
+    {
+      "gate": "I93_JPEG_VALID_3CH_RGB_MODE_AND_REASONABLE_BPP_GUARD",
+      "self_test": "T376_JPG_I93_GRAYSCALE_L_MODE_REJECTED",
+      "description": "Decoded JPEG must be 3-channel RGB mode with sane compression density (0.05 <= bpp <= 24.0)."
+    }
+  ],
+  "deliverables": {
+    "audit_script": {
+      "filename": "qa_buildings_env_audit_pack_v100.py",
+      "size_bytes": 736484,
+      "line_count": 15191,
+      "sha256": "bda7a89be6d152c75bf91f485781a12740a7f4b4d182f500815c30829461da39"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v100_qa.jpg",
+      "size_bytes": 1055450,
+      "size_kb": 1030.71,
+      "sha256": "0b1fc0938e0c8397616d9797e72063069c3c5267defe625d1388159769e7ba03",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "mode": "RGB",
+      "luma_dynamic_range": 0.8465,
+      "rgb_std": 0.1886,
+      "laplacian_sharpness": 10588.27,
+      "chroma_spread": 0.1117,
+      "luma_entropy_bits": 4.602,
+      "midtone_spread": 0.4582,
+      "rgb_channel_ratio": 1.548,
+      "edge_density": 0.3109,
+      "bytes_per_pixel": 4.3977,
+      "min_quadrant_std": 0.1796,
+      "contrast_span_90": 0.6312,
+      "mean_rgb_val": 0.1847,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0,
+      "saturation_mean": 0.4696,
+      "color_cast_ratio": 1.5482,
+      "top_border_luma": 0.1004,
+      "bot_border_luma": 0.0584,
+      "center_std": 0.2238,
+      "center_edge_density": 0.2295,
+      "neon_clip_pct": 0.0,
+      "border_white_pct": 0.0,
+      "chroma_444": true
+    },
+    "lock_file": {
+      "filename": "REFINE_PG30_v100.lock.json",
+      "drive_file_id": "1aGngyThU_45Y70UMbpuZRZaUbId2TCga"
+    }
+  },
+  "live_benchmarks": {
+    "glb_wave_v75": {
+      "filename": "bld_armory_siege_workshop_v75.glb",
+      "drive_file_id": "1hkYbUE4mP7_2WtYgatPM-SjbD_DfrdJn",
+      "gates_passed": 194,
+      "gates_total": 194,
+      "all_pass": true,
+      "metrics": {
+        "filename": "bld_armory_siege_workshop_v75.glb",
+        "size_bytes": 616336,
+        "size_kb": 601.89,
+        "sha256": "d35bb51295e63e885bd0704b8525586d361d48a12dd101d2065c8afb9089c0d3",
+        "total_tris": 3500,
+        "total_verts": 7022,
+        "draw_calls": 1,
+        "total_primitives": 3,
+        "min_y": 0.0,
+        "pivot_xz_offset_m": 0.0,
+        "max_ortho_err": 1.45e-11,
+        "max_tangent_len_err": 3.88e-11,
+        "bbox_meta_max_drift_m": 0.0,
+        "normal_map_max_dev": 1.5e-05,
+        "normal_neg_z_pct": 0.0,
+        "degen_3d_tris": 0,
+        "degen_uv_tris": 0,
+        "buffer_views_total": 6,
+        "buffer_views_used": 6,
+        "mean_winding_dot": 1.0,
+        "bin_bloat_bytes": 0,
+        "orm_roughness_mean": 0.64,
+        "vertex_ao_meshes": 3,
+        "vertex_ao_mean": 0.5706,
+        "max_axis_extent_m": 7.815
+      }
+    },
+    "json_wave_v74": {
+      "filename": "audio_sfx_spec_v74.json",
+      "drive_file_id": "1slkdfaANgC-NPSFNPvL2l5ChfEBKDFnL",
+      "gates_passed": 93,
+      "gates_total": 93,
+      "all_pass": true,
+      "metrics": {
+        "filename": "audio_sfx_spec_v74.json",
+        "size_bytes": 657906,
+        "sha256": "e63aa04d47573efe9e792ebe703614d913214b4d80a924e1673dcbbf5193ac4f",
+        "depth": 7,
+        "top_level_keys": 344
+      }
+    },
+    "self_jpg_v100": {
+      "gates_passed": 93,
+      "gates_total": 93,
+      "all_pass": true
+    },
+    "self_tests": {
+      "passed": 376,
+      "total": 376,
+      "all_pass": true
+    }
+  },
+  "next_milestone": {
+    "task_id": "REFINE_PG30_v101",
+    "version": "101.0.0",
+    "milestone": "POST-CENTENNIAL v101 OPENER",
+    "target_triad": "384/384 (196 GLB + 94 JSON + 94 JPG)",
+    "target_self_tests": "380/380 (T01..T380)",
+    "target_resolver": "v505->v1"
+  }
+}

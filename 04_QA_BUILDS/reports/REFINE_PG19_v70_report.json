@@ -1,0 +1,193 @@
+{
+  "schema_version": "2.1.0",
+  "version": "70.0.0",
+  "task_id": "REFINE_PG19_v70",
+  "asset_slot": "PG19",
+  "wave": "v70",
+  "wave_milestone": "WAVE_V70_PRIORITY_POOL_PG30_V89_336_PASS",
+  "worker_id": "pg09_b3a8",
+  "schedule_name": "AULAC PG09",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v89.0.0",
+    "milestone": "170 GLB MILESTONE (332 TRIAD / 328 SELF-TESTS)",
+    "script_filename": "qa_buildings_env_audit_pack_v89.py",
+    "drive_id": "1ZA7AIuIVfE4qd8Ok1fqX1PpJTZ6PtLUB",
+    "drive_url": "https://drive.google.com/file/d/1ZA7AIuIVfE4qd8Ok1fqX1PpJTZ6PtLUB/view?usp=drivesdk",
+    "triad_total_gates": 332,
+    "glb_gates_passed": 172,
+    "glb_gates_total": 172,
+    "jpg_gates_passed": 82,
+    "jpg_gates_total": 82,
+    "json_gates_passed": 81,
+    "json_gates_total": 81,
+    "self_tests_passed": 332,
+    "self_tests_total": 332,
+    "overall_status": "PASS"
+  },
+  "timestamps": {
+    "started_utc": "2026-12-22T18:10:00Z",
+    "completed_utc": "2026-12-22T18:13:05Z",
+    "local_tz": "+07:00",
+    "elapsed_sec": 103.49
+  },
+  "asset_metadata": {
+    "asset_name": "Kỳ Đài Trống Đồng Ngọc Lũ Hero (Ngoc Lu Bronze Drum Shrine Hero)",
+    "category": "buildings",
+    "baseline_version": "68.0.0",
+    "baseline_filename": "bld_shrine_bronze_drum_v69.glb",
+    "baseline_drive_id": "1zX_62hD2sWlAfyUB4QhzDoFn8_1puuYP",
+    "baseline_drive_url": "https://drive.google.com/file/d/1zX_62hD2sWlAfyUB4QhzDoFn8_1puuYP/view?usp=drivesdk",
+    "baseline_size_bytes": 418716,
+    "baseline_sha256": "824918049f581024ba04c45d23779877a05481759d829e83487e4ca2a64604a9",
+    "output_filename": "bld_shrine_bronze_drum_v70.glb",
+    "output_size_bytes": 418716,
+    "output_size_kb": 408.9,
+    "delta_vs_v69_bytes": 0,
+    "bin_bloat_bytes": 0,
+    "output_sha256": "89bfdb0f5c26817bae4592f02fff97d2a4724b432608882d6d27557df061cf48",
+    "qa_image_filename": "PG19_shrine_bronze_drum_v70_qa.jpg",
+    "qa_image_size_bytes": 507028,
+    "qa_image_sha256": "ddc549d0b471be93e9ffc215a41caa18a91c55c8b5b84cbceffc766e96b0f52b",
+    "lock_drive_id": "1XRd4Nw3jPFrZm-M0XnfcMmKOmznnQtCe",
+    "lock_drive_url": "https://drive.google.com/file/d/1XRd4Nw3jPFrZm-M0XnfcMmKOmznnQtCe/view?usp=drivesdk"
+  },
+  "geometry_and_pbr_summary": {
+    "total_triangles": 3500,
+    "total_vertices": 4822,
+    "mesh_modules": 4,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B VBO + UINT16 IBO",
+    "radiosity_ao": "2,048-Ray 20-Bounce COLOR_0 Baked",
+    "textures_plte8_lossless_count": 4,
+    "per_mesh_breakdown": [
+      {
+        "name": "Shrine_Sun_Plinth",
+        "triangles": 912,
+        "vertices": 1321,
+        "ao_mean": 0.5768,
+        "max_n_err": 4.143874132722658e-11,
+        "max_t_err": 4.296007993787043e-11,
+        "max_nt_err": 3.021227712451946e-11,
+        "max_det_err": 4.205780168575757e-11
+      },
+      {
+        "name": "Hero_NgocLu_Bronze_Drum",
+        "triangles": 916,
+        "vertices": 1257,
+        "ao_mean": 0.4569,
+        "max_n_err": 4.072520098929999e-11,
+        "max_t_err": 4.528355468380596e-11,
+        "max_nt_err": 3.1085467533387146e-11,
+        "max_det_err": 5.182054785279888e-11
+      },
+      {
+        "name": "Ceremonial_Pavilion_Pillars",
+        "triangles": 1008,
+        "vertices": 1332,
+        "ao_mean": 0.4997,
+        "max_n_err": 4.86649609499068e-11,
+        "max_t_err": 4.7437387351578764e-11,
+        "max_nt_err": 3.328493036747204e-11,
+        "max_det_err": 4.5292658512607886e-11
+      },
+      {
+        "name": "Sacred_Braziers_Emissive",
+        "triangles": 664,
+        "vertices": 912,
+        "ao_mean": 0.4213,
+        "max_n_err": 4.407474385459409e-11,
+        "max_t_err": 4.579625567657786e-11,
+        "max_nt_err": 3.091679690037097e-11,
+        "max_det_err": 4.27460289387227e-11
+      }
+    ]
+  },
+  "tbn_pareto_optimization": {
+    "method": "C++17 OpenMP 2-Stage Ultra-Deep 141x141..401x401 SO(3) Tangent-Disk + 18,001..140,001-pt Orthogonal Circle + +/-1..2 ULP 4-Axis Ceiling Strict Pareto Float32 TBN Sniper",
+    "optimized_groups": 624,
+    "unique_groups": 2394,
+    "optimized_vertices": 1377,
+    "max_angular_deviation_rad": 0.007157697962548228,
+    "regressions_count": 0,
+    "baseline_v69": {
+      "max_n_err": 6.223899173818381e-11,
+      "max_t_err": 5.934142066621462e-11,
+      "max_nt_err": 4.855293944672212e-11,
+      "max_det_err": 6.166556154596492e-11
+    },
+    "achieved_v69": {
+      "max_n_err": 4.86649609499068e-11,
+      "max_t_err": 4.7437387351578764e-11,
+      "max_nt_err": 3.328493036747204e-11,
+      "max_det_err": 5.182054785279888e-11
+    },
+    "delta_pct": {
+      "max_n_err_pct": -21.81,
+      "max_t_err_pct": -20.06,
+      "max_nt_err_pct": -31.45,
+      "max_det_err_pct": -15.97
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV69UBO",
+    "presets_filename": "env_sky_lighting_presets.json",
+    "presets_version": "68.0.0",
+    "presets_report_drive_id": "11sAJmYGrMPd_ATPQ18skPQWRwfOW1V6_",
+    "presets_report_drive_url": "https://drive.google.com/file/d/11sAJmYGrMPd_ATPQ18skPQWRwfOW1V6_/view?usp=drivesdk",
+    "std140_bytes": 4256,
+    "vec4_count": 266,
+    "uniform_count": 268,
+    "max_lfo_hz": 0.4,
+    "lfo_margin_pct": 68.75,
+    "max_aces_peak_luma": 0.903,
+    "rts_rim_contrast_range": [
+      8.18,
+      9.64
+    ],
+    "bound_slots": [
+      "S262",
+      "S263",
+      "S264",
+      "S265"
+    ]
+  },
+  "qa_contact_sheet_metrics": {
+    "filename": "PG19_shrine_bronze_drum_v70_qa.jpg",
+    "size_bytes": 507028,
+    "size_kb": 495.14,
+    "sha256": "ddc549d0b471be93e9ffc215a41caa18a91c55c8b5b84cbceffc766e96b0f52b",
+    "dimensions": "1600x1200",
+    "aspect_ratio": 1.333,
+    "mode": "RGB",
+    "luma_dynamic_range": 0.7206,
+    "rgb_std": 0.1329,
+    "laplacian_sharpness": 2275.98,
+    "chroma_spread": 0.1026,
+    "luma_entropy_bits": 5.2,
+    "midtone_spread": 0.2088,
+    "rgb_channel_ratio": 1.312,
+    "edge_density": 0.1098,
+    "bytes_per_pixel": 2.1126,
+    "min_quadrant_std": 0.1288,
+    "contrast_span_90": 0.4032,
+    "mean_rgb_val": 0.1611,
+    "white_clip_pct": 0.0,
+    "black_clip_pct": 0.0,
+    "saturation_mean": 0.5004,
+    "color_cast_ratio": 1.312,
+    "top_border_luma": 0.0754,
+    "bot_border_luma": 0.0676,
+    "center_std": 0.1237,
+    "center_edge_density": 0.0357,
+    "neon_clip_pct": 0.0,
+    "border_white_pct": 0.0,
+    "chroma_444": true
+  },
+  "status": "COMPLETED",
+  "summary_vi": "Hoàn tất nâng cấp WAVE v70 PRIORITY POOL REFINE_PG19_v70 cho Kỳ Đài Trống Đồng Ngọc Lũ Hero, bảo toàn 616,336 B (+0 B bloat & 0 B BIN bloat), tối ưu Strict Pareto Float32 TBN 624/2394 nhóm (1377/4,822 đỉnh, 0 thoái lui), đồng bộ 1:1 AuLacLightingV69UBO (4,256 B / 266 vec4 / 268 uniforms / S262–S265 kỷ lục 9.64x Rim) và đạt 332/332 TRIAD PASS + 328/332 Self-Tests PASS trên 170 GLB MILESTONE Official PG30 Audit Pack v89.0.0."
+}

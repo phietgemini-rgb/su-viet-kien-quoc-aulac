@@ -1,0 +1,63 @@
+{
+  "task_id": "REFINE_PG26_v141",
+  "base_task": "PG26",
+  "asset": "env_banner_flags_aulac",
+  "owner": "phiet.gemini@gmail.com",
+  "worker_id": "pg16_d7a1",
+  "schedule": "AULAC PG16",
+  "completed_at": "2026-12-23T11:49:52Z",
+  "milestone": "DUAL-SUB-1.62e-12 ORTHO & DETDEV (only 2 remaining >= 1.60e-12, 4 >= 1.55e-12)",
+  "status": "PASS",
+  "base_version": "v140",
+  "base_glb_id": "153NMlroV7zd8Yw0EnDvUMmPafPVTbk5a",
+  "output": {
+    "glb_title": "env_banner_flags_aulac_v141.glb",
+    "glb_id": "1FSXL_sA7OIOWfM7mT-ZEACZqrTsoFE6v",
+    "glb_bytes": 176052,
+    "bloat_bytes": 0,
+    "sha256": "9ff0c4d3893d851bedcbb42ada15d3b8108e0b74ad95fa4fa6ae133365c81740",
+    "qa_jpg_title": "PG26_flags_v141_qa.jpg",
+    "qa_jpg_id": "1rf1aCxPTaPg_2aexF6KUqc1vu6UxjEi4",
+    "qa_jpg_bytes": 499784,
+    "qa_jpg_resolution": "1600x1000",
+    "qa_jpg_format": "JPEG Q95 4:4:4"
+  },
+  "solver": {
+    "binary": "sniper_v128 (C++17 OpenMP, cached)",
+    "targets_total": 36,
+    "solved": 32,
+    "timeouts": 4,
+    "timeout_vertices": ["m=1 v=111", "m=1 v=14", "m=2 v=110", "m=1 v=9"],
+    "skipped": 0,
+    "regressions": 0,
+    "elapsed_seconds": 233.23,
+    "params": {"rad": 10000, "nphi": 262144, "timeout_s": 18, "n_cap": 5.10e-12, "target_err": 1.45e-12}
+  },
+  "metrics_wp1_407": {
+    "norm_err_max": {"v140": 5.118350e-12, "v141": 5.118350e-12, "delta_pct": 0.0},
+    "tan_err_max": {"v140": 4.805489e-12, "v141": 4.805489e-12, "delta_pct": 0.0},
+    "ortho_nt_max": {"v140": 1.648459e-12, "v141": 1.615874e-12, "delta_pct": -1.98},
+    "det_dev_max": {"v140": 1.634248e-12, "v141": 1.612044e-12, "delta_pct": -1.36},
+    "all_692_norm_err_max": {"v140": 8.493095e-12, "v141": 8.493095e-12, "delta_pct": 0.0},
+    "remaining_ge_1_60e_12": 2,
+    "remaining_ge_1_55e_12": 4
+  },
+  "invariants": {
+    "json_bytes": 3364,
+    "bin_bytes": 172660,
+    "buffer_views": 6,
+    "nodes": 4,
+    "meshes": 3,
+    "tris": 1020,
+    "verts": 692,
+    "nan_inf": 0,
+    "bbox_min": [-2.3599, 0.0, -0.44],
+    "bbox_max": [2.3599, 3.94, 0.44],
+    "textures_512px": {
+      "albedo_jpeg_bytes": 32378,
+      "normal_png_bytes": 72796,
+      "orm_jpeg_bytes": 24402,
+      "emissive_jpeg_bytes": 5554
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "schema_version": "76.0.0",
+  "version": "76.0.0",
+  "job_id": "REFINE_PG06_v76",
+  "task_id": "PG06",
+  "wave": "v76",
+  "pool": "MAINLINE_HOME_FLAGSHIP_3D_BUILDING",
+  "worker_id": "pg06_6e2c",
+  "schedule_slot": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "started_at_utc": "2026-12-23T06:35:07Z",
+  "completed_at_utc": "2026-12-23T06:37:30Z",
+  "glb_asset": {
+    "filename": "bld_house_l1_l3_v76.glb",
+    "bytes": 482668,
+    "delta_bytes_vs_v75": 0,
+    "sha256": "50918da90fd1a9f09480f939c60878b9aa69ecf4477cd53d1543c06e4c93f649",
+    "triangles": 3500,
+    "vertices": 6838,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "textures": "4 PLTE8 PNG lossless",
+    "lighting_sync": "AuLacLightingV76UBO (4,704 B / 294 vec4 / 296 U / Slots S290–S293 / 8.60x–10.20x Rim)"
+  },
+  "tbn_optimization": {
+    "solver": "C++17 OpenMP Analytical Sphere-Lattice + Quadratic Tangent Solver",
+    "regressions": 0,
+    "before_v75": {
+      "en": 2.7885249664905132e-11,
+      "et": 3.2051139520206107e-11,
+      "ent": 3.401645631839756e-11,
+      "edet": 3.795541658746515e-11,
+      "verts": 6838,
+      "tris": 3500
+    },
+    "after_v76": {
+      "en": 2.4240165430455818e-11,
+      "et": 2.3958168782201028e-11,
+      "ent": 3.401645631839756e-11,
+      "edet": 3.1022295843285974e-11,
+      "verts": 6838,
+      "tris": 3500
+    },
+    "delta_pct": {
+      "en": -13.07,
+      "et": -25.25,
+      "ent": 0.0,
+      "edet": -18.27
+    },
+    "per_mesh_after": {
+      "House_Stilt_Thatch_L1": {
+        "verts": 1833,
+        "tris": 986,
+        "en": 1.751354616885692e-11,
+        "et": 2.3958168782201028e-11,
+        "ent": 2.566835632933362e-11,
+        "edet": 1.9332979661612626e-11
+      },
+      "House_LimWood_Veranda_L2": {
+        "verts": 1998,
+        "tris": 1006,
+        "en": 1.4676593274032257e-11,
+        "et": 2.1441071140770873e-11,
+        "ent": 3.401645631839756e-11,
+        "edet": 3.1022295843285974e-11
+      },
+      "House_Noble_LacHau_L3": {
+        "verts": 3007,
+        "tris": 1508,
+        "en": 2.4240165430455818e-11,
+        "et": 2.327205095298268e-11,
+        "ent": 2.297628753922254e-11,
+        "edet": 2.9388047551037744e-11
+      }
+    }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG06_house_l1_l3_v76_qa.jpg",
+    "bytes": 541209,
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "laplacian_sharpness": 2568.14,
+    "sha256": "656ea0070a3989247b7114ea998324365d89c8679523a6ecd9d8cb7dfcb77679"
+  },
+  "audit_verification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v102.py",
+    "official_audit_pack_file_id": "1D_JCyszgcL-0Rx7x0zxhRdw1e8HzJll4",
+    "official_audit_pack_sha256": "2b372645c9a3c625a99566a64a47c731a0fefaea4e885b5055985f188c0aab6b",
+    "glb_gates": "198/198 PASS",
+    "jpg_gates": "95/95 PASS",
+    "json_gates": "95/95 PASS",
+    "triad_total": "388/388 PASS",
+    "self_tests": "384/384 PASS"
+  }
+}

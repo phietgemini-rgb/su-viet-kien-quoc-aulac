@@ -1,0 +1,117 @@
+{
+  "schema_version": "77.0.0",
+  "version": "77.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG23_v77",
+  "milestone": "WAVE_V77_PRIORITY_POOL_3D_ENV_PG23_300U_LIGHTING_PG30_V104_396_OF_396",
+  "schedule_slot": "AULAC_PG14",
+  "worker_id": "pg14_5e74",
+  "account": "phiet.gemini@gmail.com",
+  "lock_drive_id": "1Sd_E9jOjlE12L6dDnASkEVEGKiOT2jO4",
+  "started_at_utc": "2026-12-23T08:27:53Z",
+  "completed_at_utc": "2026-12-23T08:30:18Z",
+  "elapsed_seconds": 26.03,
+  "status": "PASS",
+  "deliverables": {
+    "glb_file": "env_river_rocks_cliffs_v77.glb",
+    "baseline_glb_file": "env_river_rocks_cliffs_v76.glb",
+    "baseline_glb_drive_id": "1jAKqsNSUdeTptcp56xAuW_jz8JxEyBqE",
+    "baseline_glb_bytes": 282044,
+    "baseline_glb_sha256": "f555119766b2fbc18906fbd650d8a4a1ce6e97f0794f739164d7bf2688c62c62",
+    "glb_bytes": 282044,
+    "glb_delta_bytes": 0,
+    "glb_sha256": "40930c322cf65f9855abd24e8271f3a329d75fb21ca9d0fc057cf3d39b4c7f03",
+    "tris": 1500,
+    "verts": 3178,
+    "meshes": [
+      "Rocks_Cliffs_And_Riprap_Mesh",
+      "Riverbank_Rammed_Earth_Mesh",
+      "Embankment_Ironwood_Bamboo_Mesh"
+    ],
+    "qa_contact_sheet": "PG23_env_river_rocks_cliffs_v77_qa.jpg",
+    "qa_contact_sheet_bytes": 393367,
+    "qa_contact_sheet_sha256": "54020f4eb2b45b6c223fe5544b957c88772c1d905d0e07088d3a0b8b766b16c1",
+    "qa_contact_sheet_format": "1600x1200 JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "qa_contact_sheet_sharpness": 1655.68
+  },
+  "tbn_optimization": {
+    "engine": "C++17 OpenMP Strict 4/4 Pareto TBN Sniper",
+    "stats": {
+      "total_groups": 1438,
+      "optimized_groups": 47,
+      "optimized_verts": 74,
+      "max_ang_rad": 0.007421381,
+      "elapsed_sec": 0.61
+    },
+    "before_global": {
+      "normal_err": 1.2496670365180762e-11,
+      "tangent_err": 1.4304446516177904e-11,
+      "ortho_err": 1.9503176851287662e-11,
+      "det_err": 1.808686533877335e-11
+    },
+    "after_global": {
+      "normal_err": 1.2496670365180762e-11,
+      "tangent_err": 1.4304446516177904e-11,
+      "ortho_err": 1.9503176851287662e-11,
+      "det_err": 1.808686533877335e-11
+    },
+    "per_mesh_after": {
+      "Rocks_Cliffs_And_Riprap_Mesh": {
+        "verts": 843,
+        "tris": 550,
+        "normal_err": 1.2377654456940945e-11,
+        "tangent_err": 1.4304446516177904e-11,
+        "ortho_err": 1.9175772081325704e-11,
+        "det_err": 1.808686533877335e-11
+      },
+      "Riverbank_Rammed_Earth_Mesh": {
+        "verts": 181,
+        "tris": 176,
+        "normal_err": 1.1892709039784677e-11,
+        "tangent_err": 1.333022581206933e-11,
+        "ortho_err": 1.7703172261462896e-11,
+        "det_err": 1.5846879364289634e-11
+      },
+      "Embankment_Ironwood_Bamboo_Mesh": {
+        "verts": 2154,
+        "tris": 774,
+        "normal_err": 1.2496670365180762e-11,
+        "tangent_err": 1.3811174426336947e-11,
+        "ortho_err": 1.9503176851287662e-11,
+        "det_err": 1.662203708008292e-11
+      }
+    }
+  },
+  "lighting_sync": {
+    "standard_file": "env_sky_lighting_presets.json",
+    "standard_drive_id": "1VAoQZTdAw01OQ90pAW3GW2RN6QAP6EDS",
+    "ubo_name": "AuLacLightingV77UBO",
+    "ubo_bytes": 4768,
+    "vec4_slots": 298,
+    "total_uniforms": 300,
+    "active_slots": [
+      "S294",
+      "S295",
+      "S296",
+      "S297"
+    ],
+    "rts_rim_contrast_range": [
+      8.68,
+      10.28
+    ],
+    "max_lfo_hz": 0.32,
+    "lfo_margin_pct": 75.0,
+    "max_aces_peak_luma": 0.908
+  },
+  "official_audit": {
+    "pack_file": "qa_buildings_env_audit_pack_v104.py",
+    "pack_drive_id": "16dSpL4Su0KnjPrqWembKtcbafLc6Uvfa",
+    "pack_version": "104.0.0",
+    "pack_sha256": "1d732283c656ed027f77b3a7f00ca173274d658248b03471b62305aff8dfd41d",
+    "self_tests": "392/392 PASS",
+    "triad_gates": "396/396 PASS",
+    "glb_gates": "202/202 PASS",
+    "jpg_gates": "97/97 PASS",
+    "json_gates": "97/97 PASS"
+  }
+}

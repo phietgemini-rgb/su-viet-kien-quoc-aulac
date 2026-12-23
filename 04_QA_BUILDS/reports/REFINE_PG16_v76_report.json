@@ -1,0 +1,150 @@
+{
+  "schema_version": "101.0.0",
+  "version": "76.0.0",
+  "task_id": "REFINE_PG16_v76",
+  "asset_slot": "PG16",
+  "wave": "v76",
+  "wave_milestone": "WAVE_V76_PRIORITY_POOL_3D_BUILDING_OPENER_POST_CENTENNIAL_PG30_V101_384_PASS_V75_UBO_10_12X_RIM",
+  "worker_id": "pg05_a8e4",
+  "schedule_name": "AULAC PG05",
+  "account": "phiet.gemini@gmail.com",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0.0",
+  "project_config": "PROJECT_CONFIG.json v2.1.0",
+  "audit_pack": {
+    "name": "Official PG30 Audit Pack v101.0.0",
+    "milestone": "POST-CENTENNIAL v101 OPENER (384 TRIAD / 380 SELF-TESTS)",
+    "script_filename": "qa_buildings_env_audit_pack_v101.py",
+    "drive_id": "1_cexjMeoQduReACyO6RxX70QTPBBVTSI",
+    "drive_url": "https://drive.google.com/file/d/1_cexjMeoQduReACyO6RxX70QTPBBVTSI/view?usp=drivesdk",
+    "sha256": "934b79d4b1e57a8eba52f32559b09933d32094f6af3937c29acaf1075db01469",
+    "triad_total_gates": 384,
+    "glb_gates_passed": 196,
+    "glb_gates_total": 196,
+    "jpg_gates_passed": 94,
+    "jpg_gates_total": 94,
+    "json_gates_passed": 94,
+    "json_gates_total": 94,
+    "self_tests_passed": 380,
+    "self_tests_total": 380,
+    "overall_status": "PASS"
+  },
+  "timestamps": {
+    "started_utc": "2026-12-23T05:56:00Z",
+    "completed_utc": "2026-12-23T06:09:00Z",
+    "local_tz": "+07:00"
+  },
+  "asset_metadata": {
+    "asset_name": "Đê Điều & Cống Điều Tiết Sông Hoàng Giang L1–L3 (Hoang Giang Dyke & Sluice L1–L3)",
+    "category": "buildings",
+    "baseline_version": "75.0.0",
+    "baseline_filename": "bld_dyke_sluice_v75.glb",
+    "baseline_drive_id": "1P4rWpHohYPrpKhA8haf2GwV65iHtCeZG",
+    "baseline_size_bytes": 561396,
+    "baseline_sha256": "aa744468c4d2c88c956a3ddeeec8b88a4da8ba59d6b43de8b869c404f31331c8",
+    "output_filename": "bld_dyke_sluice_v76.glb",
+    "output_size_bytes": 561396,
+    "output_size_kb": 548.24,
+    "delta_vs_v75_bytes": 0,
+    "bin_bloat_bytes": 0,
+    "output_sha256": "d969efd304689b217c30faf833a74c1ff42fe0e9f3d98c8ccd346a69aead7d50",
+    "qa_image_filename": "PG16_dyke_sluice_v76_qa.jpg",
+    "qa_image_size_bytes": 546859,
+    "qa_image_sha256": "c97068ec7c632b473c6ce149b878ff49c2c7956c91d71d3c7fd43069dd981ae8",
+    "qa_image_sharpness": 2492.97,
+    "lock_drive_id": "1HSDDJCLWeNNbRJ5dQhAhe2LFHjtmPeyz"
+  },
+  "geometry_and_pbr_summary": {
+    "total_triangles": 3500,
+    "total_vertices": 7170,
+    "mesh_modules": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B VBO + UINT16 IBO",
+    "radiosity_ao": "2,048-Ray 20-Bounce COLOR_0 Baked (mean 0.4243)",
+    "textures_plte8_lossless_count": 4,
+    "per_mesh_breakdown": [
+      {
+        "name": "Level_1",
+        "triangles": 676,
+        "vertices": 1402,
+        "ao_mean": 0.4366,
+        "max_n_err": 1.4664269798458918e-11,
+        "max_t_err": 1.4880097154446048e-11,
+        "max_nt_err": 1.6277257319785576e-11,
+        "max_det_err": 1.4241274826076733e-11
+      },
+      {
+        "name": "Level_2",
+        "triangles": 1046,
+        "vertices": 2142,
+        "ao_mean": 0.4269,
+        "max_n_err": 1.4818590798881814e-11,
+        "max_t_err": 1.5059953284435323e-11,
+        "max_nt_err": 1.6369017252770846e-11,
+        "max_det_err": 2.1010526651821237e-11
+      },
+      {
+        "name": "Level_3",
+        "triangles": 1778,
+        "vertices": 3626,
+        "ao_mean": 0.4181,
+        "max_n_err": 1.972810803607672e-11,
+        "max_t_err": 1.6276757719424495e-11,
+        "max_nt_err": 1.9065860001887813e-11,
+        "max_det_err": 1.8401169477044732e-11
+      }
+    ]
+  },
+  "tbn_pareto_optimization": {
+    "method": "2-Pass C++17 OpenMP Float32 ULP-Sphere-Lattice + 60k Exact Quadratic Tangent Sniper (IEEE-754 strict)",
+    "optimized_groups": 89,
+    "unique_groups": 1702,
+    "optimized_vertices": 186,
+    "max_angular_deviation_rad": 0.004639176,
+    "regressions_count": 0,
+    "baseline_v75": {
+      "max_n_err": 2.122990672148717e-11,
+      "max_t_err": 2.0964119329391906e-11,
+      "max_nt_err": 2.121458564374734e-11,
+      "max_det_err": 2.174105340202459e-11
+    },
+    "achieved_v76": {
+      "max_n_err": 1.972810803607672e-11,
+      "max_t_err": 1.6276757719424495e-11,
+      "max_nt_err": 1.9065860001887813e-11,
+      "max_det_err": 2.1010526651821237e-11
+    },
+    "delta_pct": {
+      "max_n_err_pct": -7.07,
+      "max_t_err_pct": -22.36,
+      "max_nt_err_pct": -10.13,
+      "max_det_err_pct": -3.36
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV75UBO",
+    "presets_filename": "env_sky_lighting_presets.json",
+    "presets_version": "75.0.0",
+    "presets_drive_id": "1XW8BvMXp-WIdvsEWTdzti6bwO_0UzXTP",
+    "presets_drive_url": "https://drive.google.com/file/d/1XW8BvMXp-WIdvsEWTdzti6bwO_0UzXTP/view?usp=drivesdk",
+    "std140_bytes": 4640,
+    "vec4_count": 290,
+    "uniform_count": 292,
+    "max_lfo_hz": 0.34,
+    "lfo_margin_pct": 73.44,
+    "max_aces_peak_luma": 0.909,
+    "rts_rim_contrast_range": [
+      8.54,
+      10.12
+    ],
+    "bound_slots": [
+      "S286",
+      "S287",
+      "S288",
+      "S289"
+    ]
+  },
+  "create_only_compliant": true,
+  "status": "COMPLETED"
+}

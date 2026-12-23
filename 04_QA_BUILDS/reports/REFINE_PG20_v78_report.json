@@ -1,0 +1,124 @@
+{
+  "schema_version": "78.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG20_v78",
+  "asset_id": "PG20",
+  "asset_name": "Xưởng Rèn Vũ Khí & Công Thành Cổ Loa L1–L3",
+  "wave": "Wave v78 Priority Pool",
+  "worker_id": "pg19_5e2d",
+  "generated_at_utc": "2026-12-23T10:05:33Z",
+  "style_contract": {
+    "contract_version": "ASSET_STYLE_CONTRACT.json v2.0",
+    "project_config": "PROJECT_CONFIG.json v2.1",
+    "style": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+    "lighting_ubo": {
+      "name": "AuLacLightingV78UBO",
+      "size_bytes": 4832,
+      "vec4_count": 302,
+      "uniform_count": 304,
+      "slots": "S298-S301",
+      "rts_rim_range": "8.76x-10.36x",
+      "aces_ceiling": 0.906,
+      "lfo_max_hz": 0.31,
+      "lfo_margin_pct": 75.78
+    }
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_armory_siege_workshop_v78.glb",
+      "size_bytes": 616336,
+      "bloat_bytes": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "be22014f60779f0bce1cfcc1f344091df1555996a352110d70894bf475fc3155",
+      "baseline_filename": "bld_armory_siege_workshop_v77.glb",
+      "baseline_size_bytes": 616336,
+      "triangles": 3500,
+      "vertices": 7022,
+      "meshes": 3,
+      "draw_calls": 1,
+      "buffer_views": 6
+    },
+    "qa_contact_sheet": {
+      "filename": "PG20_armory_siege_workshop_v78_qa.jpg",
+      "size_bytes": 625264,
+      "sha256": "056c0b729fd0c86843901c4af309ff9e24de9793adb7d0fd449155738e61ea62",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "laplacian_sharpness": 2205.07
+    },
+    "report": {
+      "filename": "REFINE_PG20_v78_report.json"
+    }
+  },
+  "tbn_optimization": {
+    "method": "3-Pass C++17 OpenMP Float32 Sphere-Lattice TBN Sniper (Strict Pareto, 0 Regressions)",
+    "groups_total": 1860,
+    "groups_improved": 35,
+    "vertices_improved": 162,
+    "max_angular_drift_rad": 0.002779054159684638,
+    "elapsed_seconds": 0.609,
+    "global_before": {
+      "n": 3.042632812366719e-11,
+      "t": 3.8832492776919025e-11,
+      "nt": 1.4495266098535353e-11,
+      "det": 8.302714071817263e-11
+    },
+    "global_after": {
+      "n": 3.042632812366719e-11,
+      "t": 3.8832492776919025e-11,
+      "nt": 1.4495266098535353e-11,
+      "det": 8.302714071817263e-11
+    },
+    "per_mesh_before": {
+      "Level_1": {
+        "n": 3.042632812366719e-11,
+        "t": 3.383737734452552e-11,
+        "nt": 1.4239942558447183e-11,
+        "det": 4.979661127890722e-11
+      },
+      "Level_2": {
+        "n": 2.730349280000155e-11,
+        "t": 3.8832492776919025e-11,
+        "nt": 1.4495266098535353e-11,
+        "det": 8.302714071817263e-11
+      },
+      "Level_3": {
+        "n": 2.524025433103816e-11,
+        "t": 3.8832492776919025e-11,
+        "nt": 1.4413789606315675e-11,
+        "det": 8.302714071817263e-11
+      }
+    },
+    "per_mesh_after": {
+      "Level_1": {
+        "n": 3.042632812366719e-11,
+        "t": 3.3332225868321075e-11,
+        "nt": 1.4239942558447183e-11,
+        "det": 4.9815707114930774e-11
+      },
+      "Level_2": {
+        "n": 2.730349280000155e-11,
+        "t": 3.8832492776919025e-11,
+        "nt": 1.4495266098535353e-11,
+        "det": 8.302714071817263e-11
+      },
+      "Level_3": {
+        "n": 2.524025433103816e-11,
+        "t": 3.8832492776919025e-11,
+        "nt": 1.4413789606315675e-11,
+        "det": 8.302714071817263e-11
+      }
+    },
+    "regressions": 0
+  },
+  "audit_certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v105.py",
+    "audit_pack_version": "105.0.0",
+    "glb_gates": "204/204",
+    "jpg_gates": "98/98",
+    "json_gates": "98/98",
+    "triad_total": "400/400",
+    "self_tests": "396/396",
+    "status": "PASS"
+  }
+}

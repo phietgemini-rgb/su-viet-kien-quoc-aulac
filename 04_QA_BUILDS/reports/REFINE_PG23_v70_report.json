@@ -1,0 +1,113 @@
+{
+  "schema_version": "70.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG23_v70",
+  "wave": "v70",
+  "schedule_slot": "AULAC_PG19",
+  "worker_id": "pg19_32d0",
+  "run_milestone": "RUN_120_CONSECUTIVE",
+  "completed_at_utc": "2026-12-22T18:21:46Z",
+  "status": "PASS",
+  "asset": {
+    "name": "Da va Vach Song Hoang Giang (River Rocks & Cliffs)",
+    "file": "env_river_rocks_cliffs_v70.glb",
+    "baseline_file": "env_river_rocks_cliffs_v69.glb",
+    "bytes": 282044,
+    "delta_bytes_vs_v69": 0,
+    "json_chunk_bytes": 4004,
+    "bin_chunk_bytes": 278012,
+    "sha256": "7d9df48c30084d6a48b289eec3bf326d761af2559baf76adb5246fed81f17fe2",
+    "meshes": 3,
+    "triangles": 1500,
+    "vertices": 3178,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B Interleaved Core VBO + Unified UINT16 IBO",
+    "textures": "4 PLTE8 Lossless PNG"
+  },
+  "tbn_optimization": {
+    "solver": "3-Pass C++17 OpenMP Float32 Sphere-Lattice + 12,001-pt Orthogonal Circle + 3x3x3 +/-1 ULP",
+    "groups_optimized": 52,
+    "total_groups": 1450,
+    "vertices_optimized": 93,
+    "max_angular_deviation_rad": 0.007855305715130432,
+    "elapsed_sec": 0.32,
+    "regressions": 0,
+    "global_before_v69": {
+      "max_n_err": 2.3443025298774955e-11,
+      "max_t_err": 2.2212676142885357e-11,
+      "max_nt_err": 2.878763893932046e-11,
+      "max_det_err": 2.5520030533243698e-11
+    },
+    "global_after_v70": {
+      "max_n_err": 1.91455740150559e-11,
+      "max_t_err": 2.220568173783022e-11,
+      "max_nt_err": 2.878763893932046e-11,
+      "max_det_err": 2.4870772108442907e-11
+    },
+    "improvement_pct": {
+      "max_n_err": -18.33,
+      "max_t_err": -0.03,
+      "max_nt_err": 0.0,
+      "max_det_err": -2.54
+    },
+    "per_mesh_after_v70": {
+      "Rocks_Cliffs_And_Riprap_Mesh": {
+        "verts": 843,
+        "max_n_err": 1.91455740150559e-11,
+        "max_t_err": 2.021138811869605e-11,
+        "max_nt_err": 2.878763893932046e-11,
+        "max_det_err": 2.4870772108442907e-11
+      },
+      "Riverbank_Rammed_Earth_Mesh": {
+        "verts": 181,
+        "max_n_err": 1.6082690734720018e-11,
+        "max_t_err": 1.87836413090281e-11,
+        "max_nt_err": 2.364397566623211e-11,
+        "max_det_err": 1.991662390565807e-11
+      },
+      "Embankment_Ironwood_Bamboo_Mesh": {
+        "verts": 2154,
+        "max_n_err": 1.694466789103899e-11,
+        "max_t_err": 2.220568173783022e-11,
+        "max_nt_err": 2.189370906791055e-11,
+        "max_det_err": 2.4786284136268932e-11
+      }
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV69UBO",
+    "std140_bytes": 4256,
+    "vec4_slots": 266,
+    "total_uniforms": 268,
+    "active_slots": [
+      "S262",
+      "S263",
+      "S264",
+      "S265"
+    ],
+    "rts_rim_contrast_range": [
+      8.18,
+      9.64
+    ],
+    "max_aces_peak_luma": 0.903,
+    "max_lfo_hz": 0.4,
+    "lfo_margin_pct": 68.75
+  },
+  "qa_contact_sheet": {
+    "file": "PG23_env_river_rocks_cliffs_v70_qa.jpg",
+    "bytes": 340300,
+    "sha256": "424ba90300621df7232745e0c6335456aa148c9a78e5601f1aee722a01b7182b",
+    "format": "1600x1200 JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "sharpness_laplacian_var": 1780.31
+  },
+  "official_audit": {
+    "pack_file": "qa_buildings_env_audit_pack_v89.py",
+    "pack_version": "89.0.0",
+    "self_tests": "332/332 PASS",
+    "glb_gates": "172/172 PASS",
+    "jpg_gates": "82/82 PASS",
+    "json_gates": "82/82 PASS",
+    "triad_total": "336/336 PASS"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "schema_version": "97.0.0",
+  "version": "73.0.0",
+  "task_id": "REFINE_PG04_v73",
+  "asset_slot": "PG04",
+  "wave": "v73",
+  "milestone": "WAVE_V73_GRAND_FINALE_30_OF_30_PG30_V97_200_COMBINED_PASS",
+  "worker_id": "pg13_929d",
+  "schedule_slot": "AULAC_PG13",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "completed_at_utc": "2026-12-23T01:40:45Z",
+  "baseline": {
+    "file": "audio_sfx_spec_v72.json",
+    "drive_id": "1Osc_07ZjRuB7RBEdVsQC7FVMWkwgA7q1",
+    "bytes": 644470,
+    "sha256": "0c1e3733a99991940e4cca741b0b014e4cc2dd6117be07a5d9cce7d6576e6d08",
+    "top_level_keys": 334
+  },
+  "deliverables": {
+    "spec_json": {
+      "file": "audio_sfx_spec_v73.json",
+      "bytes": 650815,
+      "delta_bytes": 6345,
+      "sha256": "b2759fb029e8f0b9eb91f122e35d8596bc28999e8be7ff866c1de9b77d8afee8",
+      "top_level_keys": 339,
+      "preserved_v1_v72_keys": 334,
+      "added_v73_keys": 5,
+      "max_depth": 7
+    },
+    "qa_jpg": {
+      "file": "PG04_audio_sfx_spec_v73_qa.jpg",
+      "bytes": 688836,
+      "sha256": "d636d9386918df3294719661da43ecf8ecbf8f6ee714ea21df3b53cc2d665e40",
+      "resolution": "1600x1200",
+      "encoding": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "laplacian_sharpness": 3987.75
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV73UBO",
+    "ubo_bytes": 4512,
+    "vec4_slots": 282,
+    "total_uniforms": 284,
+    "slots": [
+      "S278",
+      "S279",
+      "S280",
+      "S281"
+    ],
+    "rts_rim_contrast_range_x": [
+      8.42,
+      9.96
+    ],
+    "aces_peak_luma_max": 0.907,
+    "lfo_hz_max": 0.36,
+    "lfo_margin_pct": 71.88
+  },
+  "pg30_v97_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v97.py",
+    "audit_pack_version": "97.0.0",
+    "audit_pack_drive_id": "1--2nQ09PfsUkb1zzvbK4PDF70UO4NR9t",
+    "milestone": "90_JSON_90_JPG_MILESTONE_368_TRIAD_364_SELF_TESTS",
+    "spec_json_gates": "90/90 PASS",
+    "qa_jpg_gates": "90/90 PASS",
+    "report_json_gates": "90/90 PASS",
+    "released_json_gates": "90/90 PASS",
+    "pg04_self_gates": "20/20 PASS",
+    "combined_applicable_gates": "200/200 PASS",
+    "self_tests": "364/364 PASS",
+    "failed_gates": [],
+    "certified": true
+  },
+  "create_only_compliant": true
+}

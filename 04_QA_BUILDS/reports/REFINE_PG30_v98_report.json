@@ -1,0 +1,166 @@
+{
+  "version": "98.0.0",
+  "task_id": "REFINE_PG30_v98",
+  "milestone": "190 GLB MILESTONE",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg30_82d5",
+  "started_at_utc": "2026-12-23T02:20:48Z",
+  "completed_at_utc": "2026-12-23T02:23:19Z",
+  "status": "COMPLETED",
+  "all_pass": true,
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "lighting_ubo_contract": {
+    "name": "AuLacLightingV73UBO",
+    "size_bytes": 4512,
+    "layout": "std140",
+    "vec4_count": 282,
+    "uniform_count": 284,
+    "slots": "S278-S281",
+    "rts_rim_range": "8.42x-9.96x",
+    "lfo_max_hz": 0.36,
+    "aces_max": 0.907
+  },
+  "triad_summary": {
+    "total_hard_gates": 372,
+    "glb_gates": 190,
+    "json_gates": 91,
+    "jpg_gates": 91,
+    "deterministic_self_tests": 368,
+    "resolver_range": "v490->v1"
+  },
+  "new_hard_gates_v98": [
+    {
+      "gate": "G189_GLB_NODES_VALID_MESH_AND_CHILD_INDICES_GUARD",
+      "self_test": "T365_GLB_G189_OUT_OF_RANGE_NODE_CHILD_REJECTED",
+      "description": "All glTF nodes have valid in-bounds mesh and child indices with zero self-loops."
+    },
+    {
+      "gate": "G190_GLB_MESH_PRIMITIVES_POSITION_ACCESSOR_AND_VALID_INDICES_GUARD",
+      "self_test": "T366_GLB_G190_MISSING_POSITION_ATTR_REJECTED",
+      "description": "Every mesh primitive has a valid VEC3 FLOAT POSITION accessor and valid SCALAR integer indices accessor when present."
+    },
+    {
+      "gate": "J91_JSON_NO_CONTROL_CHARS_IN_STRINGS_AND_VALID_ROOT_OBJECT_GUARD",
+      "self_test": "T367_JSON_J91_NON_OBJECT_ROOT_ARRAY_REJECTED",
+      "description": "Root JSON must be a non-empty object and all string keys/values must be free of disallowed ASCII control chars."
+    },
+    {
+      "gate": "I91_JPEG_SOF0_BASELINE_8BIT_AND_NON_ZERO_EOI_GUARD",
+      "self_test": "T368_JPG_I91_TRUNCATED_MISSING_EOI_REJECTED",
+      "description": "JPEG must have valid SOI (FFD8), EOI (FFD9), and Baseline DCT SOF0 (FFC0) 8-bit 3-component header."
+    }
+  ],
+  "deliverables": {
+    "audit_script": {
+      "filename": "qa_buildings_env_audit_pack_v98.py",
+      "size_bytes": 723401,
+      "line_count": 14941,
+      "sha256": "c7a90ecd51b1c66775cf4e079060ab95fd534a8ace1c51ecafac215949966a6c"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG30_audit_v98_qa.jpg",
+      "size_bytes": 1061617,
+      "size_kb": 1036.74,
+      "sha256": "f40e7273324f8044c054adc5b4a22f7913b95b94fa48cdb857b4b5f1d68e0604",
+      "dimensions": "1600x1200",
+      "aspect_ratio": 1.333,
+      "mode": "RGB",
+      "luma_dynamic_range": 0.8524,
+      "rgb_std": 0.1902,
+      "laplacian_sharpness": 10973.3,
+      "chroma_spread": 0.1113,
+      "luma_entropy_bits": 4.615,
+      "midtone_spread": 0.4784,
+      "rgb_channel_ratio": 1.543,
+      "edge_density": 0.3112,
+      "bytes_per_pixel": 4.4234,
+      "min_quadrant_std": 0.1799,
+      "contrast_span_90": 0.632,
+      "mean_rgb_val": 0.1857,
+      "white_clip_pct": 0.0,
+      "black_clip_pct": 0.0,
+      "saturation_mean": 0.4683,
+      "color_cast_ratio": 1.543,
+      "top_border_luma": 0.1004,
+      "bot_border_luma": 0.0584,
+      "center_std": 0.2255,
+      "center_edge_density": 0.232,
+      "neon_clip_pct": 0.0,
+      "border_white_pct": 0.0,
+      "chroma_444": true
+    },
+    "lock_file": {
+      "filename": "REFINE_PG30_v98.lock.json",
+      "drive_file_id": "124p2L39ahB-w3RdygVw0KkynRkD6jOOG"
+    }
+  },
+  "live_benchmarks": {
+    "glb_wave_v74": {
+      "filename": "bld_palace_l1_l3_v74.glb",
+      "drive_file_id": "1KLX-r0EWIbfRR8UMgqs5oCgVbzuxdTCh",
+      "gates_passed": 190,
+      "gates_total": 190,
+      "all_pass": true,
+      "metrics": {
+        "filename": "bld_palace_l1_l3_v74.glb",
+        "size_bytes": 380960,
+        "size_kb": 372.03,
+        "sha256": "2c43c3c16c8d41218b7711b39c8e3e8def80cc5680ab108b543b0ba3da939368",
+        "total_tris": 3500,
+        "total_verts": 6411,
+        "draw_calls": 1,
+        "total_primitives": 4,
+        "min_y": 0.0,
+        "pivot_xz_offset_m": 0.0,
+        "max_ortho_err": 2.05e-11,
+        "max_tangent_len_err": 1.53e-11,
+        "bbox_meta_max_drift_m": 0.0,
+        "normal_map_max_dev": 1.5e-05,
+        "normal_neg_z_pct": 0.0,
+        "degen_3d_tris": 0,
+        "degen_uv_tris": 0,
+        "buffer_views_total": 6,
+        "buffer_views_used": 6,
+        "mean_winding_dot": 0.9997,
+        "bin_bloat_bytes": 0,
+        "orm_roughness_mean": 0.5082,
+        "vertex_ao_meshes": 4,
+        "vertex_ao_mean": 0.4505,
+        "max_axis_extent_m": 10.0
+      }
+    },
+    "json_wave_v73": {
+      "filename": "audio_sfx_spec_v73.json",
+      "drive_file_id": "1TDusyjh7GAZ2fcIDkAVk162uOx9aUaIW",
+      "gates_passed": 91,
+      "gates_total": 91,
+      "all_pass": true,
+      "metrics": {
+        "filename": "audio_sfx_spec_v73.json",
+        "size_bytes": 650815,
+        "sha256": "b2759fb029e8f0b9eb91f122e35d8596bc28999e8be7ff866c1de9b77d8afee8",
+        "depth": 7,
+        "top_level_keys": 339
+      }
+    },
+    "self_jpg_v98": {
+      "gates_passed": 91,
+      "gates_total": 91,
+      "all_pass": true
+    },
+    "self_tests": {
+      "passed": 368,
+      "total": 368,
+      "all_pass": true
+    }
+  },
+  "next_milestone": {
+    "task_id": "REFINE_PG30_v99",
+    "version": "99.0.0",
+    "milestone": "PRE-CENTENNIAL v99 MILESTONE",
+    "target_triad": "376/376 (192 GLB + 92 JSON + 92 JPG)",
+    "target_self_tests": "372/372 (T01..T372)",
+    "target_resolver": "v495->v1"
+  }
+}

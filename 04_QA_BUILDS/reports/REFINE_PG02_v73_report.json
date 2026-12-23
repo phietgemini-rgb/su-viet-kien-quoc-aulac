@@ -1,0 +1,81 @@
+{
+  "schema_version": "73.0.0",
+  "task_id": "REFINE_PG02_v73",
+  "worker_id": "pg12_7b4e",
+  "schedule_slot": "AULAC_PG12",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED_PASS",
+  "wave": "WAVE v73 Mainline Specs 28/30",
+  "started_at_utc": "2026-12-23T01:22:00Z",
+  "completed_at_utc": "2026-12-23T01:24:30Z",
+  "lock_drive_id": "1k609qFIP2Asb6eyAV9Z9faykVKvjXEsn",
+  "baseline": {
+    "file": "buildings_catalog_v72.json",
+    "drive_id": "1BhHa_bnNrQ97xsupXdYpxbP4nTeoAwbV",
+    "bytes": 1038327,
+    "sha256": "2c34d66866ef8fb0755f69bbe2cb5594d6ebd445fec3f67dd3cc9e767f3d02f0"
+  },
+  "deliverables": {
+    "spec_json": {
+      "file": "buildings_catalog_v73.json",
+      "bytes": 1050904,
+      "delta_bytes": 12577,
+      "sha256": "239326eaca22b18f0b3bcfaf09f9fd55c7e8e5286ac01bffabb37731dc2cc8db",
+      "top_level_keys": 489,
+      "preserved_v1_v72_keys": 482,
+      "added_v73_keys": 7,
+      "max_depth": 7
+    },
+    "qa_jpg": {
+      "file": "PG02_buildings_catalog_v73_qa.jpg",
+      "bytes": 459721,
+      "sha256": "260928b97507902ab554f5dbf4e9312e50dc0a1d492cb84b3d550e18f93fdc20",
+      "resolution": "1600x1200",
+      "encoding": "Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "sharpness": 2737.97
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV73UBO",
+    "ubo_bytes": 4512,
+    "vec4_slots": 282,
+    "total_uniforms": 284,
+    "slots": [
+      "S278",
+      "S279",
+      "S280",
+      "S281"
+    ],
+    "rts_rim_contrast_range_x": [
+      8.42,
+      9.96
+    ],
+    "max_lfo_hz": 0.36,
+    "lfo_margin_pct": 71.88,
+    "max_aces_peak_luma": 0.907,
+    "source_preset_drive_id": "1GFnNfLmQ9Zfk0EHkqAhNFNJIu_IpE-KJ",
+    "source_preset_sha256": "2cae7be96ec338bd0016ac917dd005758c6fb4615dc0b88aa65c05a9b87f62bf"
+  },
+  "synced_3d_fleet_v73": {
+    "buildings_count": 14,
+    "buildings_bytes": 7066144,
+    "environment_count": 4,
+    "environment_bytes": 1407348,
+    "total_assets": 18,
+    "total_bytes": 8473492,
+    "bloat_bytes_vs_v72": 0
+  },
+  "audit_results": {
+    "audit_pack": "qa_buildings_env_audit_pack_v96.py",
+    "audit_pack_version": "96.0.0",
+    "audit_pack_drive_id": "1PCYSbMo6krpexex_zuAjI7TR3EBI0qkX",
+    "audit_pack_sha256": "326d5fcacf7f814092a8a0b528bd29967135a91495aa24864fdf91b83283f917",
+    "pg30_v96_json_gates": "89/89 PASS",
+    "pg30_v96_jpg_gates": "89/89 PASS",
+    "pg02_self_gates": "26/26 PASS",
+    "combined_applicable_gates": "204/204 PASS",
+    "pg30_v96_full_triad": "364/364 PASS",
+    "pg30_v96_self_tests": "360/360 PASS"
+  },
+  "create_only_compliant": true
+}

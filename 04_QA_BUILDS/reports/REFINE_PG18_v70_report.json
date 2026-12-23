@@ -1,0 +1,138 @@
+{
+  "schema_version": "70.0.0",
+  "version": "70.0.0",
+  "job_id": "REFINE_PG18_v70",
+  "task_id": "PG18",
+  "wave": "v70",
+  "milestone": "WAVE_v70_HOME_FLAGSHIP",
+  "asset_id": "bld_bridge_wooden_stone",
+  "asset_name": "Cầu Gỗ & Cầu Đá Nối 3 Vòng Thành Cổ Loa L1-L3",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC PG18",
+  "worker_id": "pg18_b4d2",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "audit_pack_version": "89.0.0",
+  "completed_at_utc": "2026-12-22T18:11:57Z",
+  "asset": {
+    "filename": "bld_bridge_wooden_stone_v70.glb",
+    "folder": "02_ASSETS_3D/buildings",
+    "bytes": 440452,
+    "byte_delta_vs_v69": 0,
+    "json_chunk_bytes": 3892,
+    "bin_chunk_bytes": 436532,
+    "bin_delta_vs_v69": 0,
+    "sha256": "7a1db640e0e432b286e33b46bc6bb396ed241d5a803b751dc13238ae4f834840",
+    "triangles": 3372,
+    "vertices": 6714,
+    "tiers": [
+      "Bridge_Timber_L1",
+      "Bridge_StoneArch_L2",
+      "Bridge_RoyalPavilion_L3"
+    ],
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B Interleaved Core VBO + Unified UINT16 IBO",
+    "textures": "4 PLTE8 PNG Lossless (Albedo/Normal/ORM/Emissive <= 512px)",
+    "pivot": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "coordinate_system": "+Y up, +Z forward, 1 unit = 1m",
+    "nan_inf_count": 0
+  },
+  "tbn_float32_optimization": {
+    "method": "C++17 OpenMP 3-Pass Bottleneck-Breaker TBN Sniper",
+    "groups_total": 537,
+    "groups_optimized": 281,
+    "vertices_optimized": 1246,
+    "vertices_total": 6714,
+    "max_angular_deviation_rad": 0.007118775146825602,
+    "regressions": 0,
+    "elapsed_seconds": 0.63,
+    "before_v69": {
+      "en": 1.864608467627704e-11,
+      "et": 2.4328317138611055e-11,
+      "eo": 3.094924316826564e-11,
+      "ed": 2.5841107031965294e-11
+    },
+    "after_v70": {
+      "en": 1.841826691162396e-11,
+      "et": 2.365774243173746e-11,
+      "eo": 2.0686341528630692e-11,
+      "ed": 2.4499957618218104e-11
+    },
+    "delta_percent": {
+      "en": -1.22,
+      "et": -2.76,
+      "eo": -33.16,
+      "ed": -5.19
+    },
+    "per_tier_v70": [
+      {
+        "name": "Bridge_Timber_L1",
+        "verts": 1805,
+        "tris": 916,
+        "en": 1.841826691162396e-11,
+        "et": 2.365774243173746e-11,
+        "eo": 1.9068080447937064e-11,
+        "ed": 2.4499957618218104e-11
+      },
+      {
+        "name": "Bridge_StoneArch_L2",
+        "verts": 1808,
+        "tris": 904,
+        "en": 7.292166870342953e-12,
+        "et": 1.4130474568219142e-11,
+        "eo": 1.0821975260366656e-11,
+        "ed": 1.3676615395752378e-11
+      },
+      {
+        "name": "Bridge_RoyalPavilion_L3",
+        "verts": 3101,
+        "tris": 1552,
+        "en": 1.816546912891681e-11,
+        "et": 2.1052493082152068e-11,
+        "eo": 2.0686341528630692e-11,
+        "ed": 2.422928524481449e-11
+      }
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV69UBO",
+    "presets_file": "env_sky_lighting_presets.json",
+    "presets_version": "69.0.0",
+    "presets_report_drive_id": "1jB00dR8NWsEdqSh6rqSKPC9IX6eoYjS7",
+    "layout": "std140",
+    "bytes": 4256,
+    "vec4_slots": 266,
+    "uniform_count": 268,
+    "slots_range": "S262-S265",
+    "rts_rim_ratio": "8.18x-9.64x",
+    "aces_exposure": 0.903,
+    "lfo_max_hz": 0.4,
+    "lfo_margin_pct": 68.75
+  },
+  "qa_contact_sheet": {
+    "filename": "PG18_bridge_wooden_stone_v70_qa.jpg",
+    "folder": "04_QA_BUILDS/contact_sheets",
+    "bytes": 476661,
+    "sha256": "e9161cb228334f036625822940ed260e08f73d09af890c9bdf012b450bdc9168",
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "laplacian_sharpness": 2931.4,
+    "panels": 4
+  },
+  "pg30_v89_audit": {
+    "audit_pack_file": "qa_buildings_env_audit_pack_v89.py",
+    "audit_pack_version": "89.0.0",
+    "glb_gates": "172/172 PASS",
+    "json_gates": "82/82 PASS",
+    "jpg_gates": "82/82 PASS",
+    "triad_total": "336/336 TRIAD PASS",
+    "self_tests": "332/332 PASS"
+  }
+}

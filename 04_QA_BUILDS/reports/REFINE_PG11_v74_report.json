@@ -1,0 +1,134 @@
+{
+  "schema_version": "98.0.0",
+  "version": "74.0.0",
+  "task_id": "REFINE_PG11_v74",
+  "milestone": "WAVE_V74_MAINLINE_3D_BUILDING_PG11_BARRACKS_PG30_V98_372_TRIAD_AND_V74_UBO_288U",
+  "asset_id": "PG11",
+  "asset_name": "Doanh Trại Âu Lạc L1–L3 (Au Lac Barracks: Recruit Camp / Garrison Hall / Royal Guard Citadel)",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "schedule": "AULAC_PG05",
+  "worker_id": "pg05_4d7a",
+  "account": "phiet.gemini@gmail.com",
+  "status": "COMPLETED",
+  "style_contract_version": "2.0",
+  "project_config_version": "2.1",
+  "audit_pack_version": "98.0.0",
+  "completed_at_utc": "2026-12-23T02:57:00Z",
+  "asset": {
+    "filename": "bld_barracks_l1_l3_v74.glb",
+    "bytes": 514804,
+    "kb": 502.74,
+    "delta_bytes_vs_v73": 0,
+    "bin_bloat_bytes": 0,
+    "sha256": "62e15e075063e3132d944d2b597a809bffceb5fdcec47754aa92f6778f4f8940",
+    "triangles": 3500,
+    "vertices": 7402,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "extensions_used": [],
+    "ao_mean": 0.6279,
+    "per_mesh": [
+      {
+        "name": "Barracks_RecruitCamp_L1",
+        "verts": 1615,
+        "tris": 753,
+        "ao_mean": 0.617,
+        "tbn_n_max": 2.153099920576551e-11,
+        "tbn_t_max": 2.1109780590222726e-11,
+        "tbn_dot_max": 8.767320203162399e-12,
+        "tbn_det_max": 2.488498296315811e-11
+      },
+      {
+        "name": "Barracks_GarrisonHall_L2",
+        "verts": 2253,
+        "tris": 1056,
+        "ao_mean": 0.6249,
+        "tbn_n_max": 2.1299850772038553e-11,
+        "tbn_t_max": 2.1938451055802943e-11,
+        "tbn_dot_max": 8.499867476530198e-12,
+        "tbn_det_max": 2.478972582764527e-11
+      },
+      {
+        "name": "Barracks_RoyalGuardCitadel_L3",
+        "verts": 3534,
+        "tris": 1691,
+        "ao_mean": 0.6347,
+        "tbn_n_max": 2.1760815371862918e-11,
+        "tbn_t_max": 2.1759261059628443e-11,
+        "tbn_dot_max": 8.499867476530198e-12,
+        "tbn_det_max": 2.4770407947016793e-11
+      }
+    ]
+  },
+  "tbn_float32_optimization": {
+    "algorithm": "C++17 OpenMP 2-Pass Center-Outward Exact-Sqrt + Incremental-Rotation Float32 Sniper (4/4 Zero-Regression)",
+    "optimized_vertices": 786,
+    "total_vertices": 7402,
+    "unique_pairs_optimized": 312,
+    "total_unique_pairs": 1225,
+    "max_angular_deviation_rad": 0.009000088115217623,
+    "elapsed_sec": 19.56,
+    "zero_regressions_verified": true,
+    "clean_sweep_4_of_4": true,
+    "baseline_v73": {
+      "n_err": 3.516653634960676e-11,
+      "t_err": 3.383948676827231e-11,
+      "dot_err": 9.062695038863922e-12,
+      "det_err": 6.007949693298542e-11
+    },
+    "upgraded_v74": {
+      "n_err": 2.1760815371862918e-11,
+      "t_err": 2.1938451055802943e-11,
+      "dot_err": 8.767320203162399e-12,
+      "det_err": 2.488498296315811e-11
+    },
+    "improvement_pct": {
+      "n_err": -38.12,
+      "t_err": -35.17,
+      "dot_err": -3.26,
+      "det_err": -58.58
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV74UBO",
+    "std140_bytes": 4576,
+    "vec4_count": 286,
+    "uniform_count": 288,
+    "slots": [
+      "S282",
+      "S283",
+      "S284",
+      "S285"
+    ],
+    "rts_rim_range": [
+      8.48,
+      10.04
+    ],
+    "aces_max": 0.908,
+    "lfo_max_hz": 0.35,
+    "lfo_safety_margin_pct": 72.66
+  },
+  "qa_contact_sheet": {
+    "filename": "PG11_barracks_l1_l3_v74_qa.jpg",
+    "bytes": 483329,
+    "width": 1600,
+    "height": 1200,
+    "quality": 95,
+    "subsampling": "4:4:4",
+    "encoding": "Baseline DCT SOF0",
+    "exif_orientation": 1,
+    "sha256": "6ae015c51e2e8de2a8e192c680e1daef5ed15d58fd6ef472635431b0769afc87"
+  },
+  "pg30_v98_audit": {
+    "pack": "qa_buildings_env_audit_pack_v98.py",
+    "version": "98.0.0",
+    "glb_passed": 190,
+    "glb_total": 190,
+    "jpg_passed": 91,
+    "jpg_total": 91,
+    "json_expected": 91,
+    "triad_total": 372,
+    "self_tests_total": 368
+  }
+}

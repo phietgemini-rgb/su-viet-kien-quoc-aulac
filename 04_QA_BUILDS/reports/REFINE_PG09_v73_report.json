@@ -1,0 +1,166 @@
+{
+  "schema_version": "73.0.0",
+  "task_id": "REFINE_PG09_v73",
+  "asset_id": "PG09",
+  "asset_name": "Ben Thuyen Song Hoang Giang L1-L3 (Au Lac River Dock)",
+  "wave": "WAVE_v73_MAINLINE_3D_BUILDINGS",
+  "run_number": 127,
+  "worker_id": "pg19_fe1d",
+  "timestamp_utc": "2026-12-23T01:03:43Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — AoE4 / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "baseline_asset": "bld_river_dock_l1_l3_v72.glb",
+  "deliverables": {
+    "glb": "bld_river_dock_l1_l3_v73.glb",
+    "qa_contact_sheet": "PG09_river_dock_l1_l3_v73_qa.jpg",
+    "report_json": "REFINE_PG09_v73_report.json"
+  },
+  "geometry_and_budget": {
+    "size_bytes": 322400,
+    "size_kb": 314.84,
+    "bloat_bytes_vs_v72": 0,
+    "json_chunk_bytes": 4348,
+    "bin_chunk_bytes": 318024,
+    "bin_bloat_bytes": 0,
+    "total_tris": 2272,
+    "total_verts": 4441,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B Interleaved VBO + UINT16 IBO",
+    "textures": "4x PLTE8 PNG Lossless (Albedo/Normal/ORM/Emissive)",
+    "vertex_ao": "Radiosity Vertex AO (mean=0.4165, 3 tiers)"
+  },
+  "tbn_refinement": {
+    "engine": "3-Pass C++17 OpenMP Float32 Sphere-Lattice TBN Sniper (libtbn_sniper.so)",
+    "runtime_seconds": 0.2537,
+    "unique_groups": 293,
+    "refined_groups": 13,
+    "refined_verts": 176,
+    "regressions": 0,
+    "max_angle_used_rad": 6e-06,
+    "before_global": {
+      "max_en": 1.3852696767457928e-11,
+      "max_et": 3.273536997028259e-11,
+      "max_ent": 5.2216564405682675e-12,
+      "max_edet": 3.9967584797295785e-11,
+      "mean_en": 1.1600772383044835e-12,
+      "mean_et": 1.912348610173162e-12,
+      "mean_ent": 3.8836273894785247e-13,
+      "mean_edet": 3.1043665724056474e-12
+    },
+    "after_global": {
+      "max_en": 1.3852696767457928e-11,
+      "max_et": 3.273536997028259e-11,
+      "max_ent": 5.2216564405682675e-12,
+      "max_edet": 3.9967584797295785e-11,
+      "mean_en": 1.1588777674483357e-12,
+      "mean_et": 1.909099689113034e-12,
+      "mean_ent": 3.927936306057426e-13,
+      "mean_edet": 3.0945678104886903e-12
+    },
+    "delta_pct": {
+      "max_en": 0.0,
+      "max_et": 0.0,
+      "max_ent": 0.0,
+      "max_edet": 0.0
+    },
+    "per_mesh_after": {
+      "Dock_TimberPier_L1": {
+        "max_en": 1.3852696767457928e-11,
+        "max_et": 3.273536997028259e-11,
+        "max_ent": 4.506173212348585e-12,
+        "max_edet": 3.866584830092279e-11,
+        "mean_en": 1.4483210105545819e-12,
+        "mean_et": 2.4549650099273568e-12,
+        "mean_ent": 3.783136681770916e-13,
+        "mean_edet": 3.6753092591372095e-12
+      },
+      "Dock_TradeWharf_L2": {
+        "max_en": 1.2517875624951103e-11,
+        "max_et": 2.0767831898638178e-11,
+        "max_ent": 4.914735285410643e-12,
+        "max_edet": 3.506284151910677e-11,
+        "mean_en": 1.0051013828796347e-12,
+        "mean_et": 1.7051872150188776e-12,
+        "mean_ent": 2.987647506759459e-13,
+        "mean_edet": 2.7241717773502902e-12
+      },
+      "Dock_RoyalNavalPort_L3": {
+        "max_en": 1.2908563107316695e-11,
+        "max_et": 2.102917839863494e-11,
+        "max_ent": 5.2216564405682675e-12,
+        "max_edet": 3.9967584797295785e-11,
+        "mean_en": 1.1602819924912895e-12,
+        "mean_et": 1.8548688718432125e-12,
+        "mean_ent": 4.599250692310067e-13,
+        "mean_edet": 3.1382510688635547e-12
+      }
+    },
+    "passes": [
+      {
+        "pass": 1,
+        "max_ang_rad": 0.0045,
+        "target_ratio": 0.55,
+        "improved_groups": 3,
+        "accepted": true,
+        "used_ang_rad": 5.940145639068574e-06,
+        "max_en": 1.3852696767457928e-11,
+        "max_et": 3.273536997028259e-11,
+        "max_ent": 5.2216564405682675e-12,
+        "max_edet": 3.9967584797295785e-11
+      },
+      {
+        "pass": 2,
+        "max_ang_rad": 0.0048,
+        "target_ratio": 0.4,
+        "improved_groups": 3,
+        "accepted": true,
+        "used_ang_rad": 3.991759373264668e-06,
+        "max_en": 1.3852696767457928e-11,
+        "max_et": 3.273536997028259e-11,
+        "max_ent": 5.2216564405682675e-12,
+        "max_edet": 3.9967584797295785e-11
+      },
+      {
+        "pass": 3,
+        "max_ang_rad": 0.005,
+        "target_ratio": 0.25,
+        "improved_groups": 8,
+        "accepted": true,
+        "used_ang_rad": 3.7351121171199046e-06,
+        "max_en": 1.3852696767457928e-11,
+        "max_et": 3.273536997028259e-11,
+        "max_ent": 5.2216564405682675e-12,
+        "max_edet": 3.9967584797295785e-11
+      }
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV73UBO",
+    "std140_bytes": 4512,
+    "vec4_count": 282,
+    "uniform_count": 284,
+    "slots": "S278-S281",
+    "rts_rim_range": "8.42x-9.96x",
+    "aces_cap": 0.907,
+    "lfo_max_hz": 0.36,
+    "lfo_margin_pct": 71.88
+  },
+  "qa_contact_sheet_metrics": {
+    "filename": "PG09_river_dock_l1_l3_v73_qa.jpg",
+    "size_bytes": 451693,
+    "resolution": "1600x1200",
+    "jpeg_profile": "Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "laplacian_sharpness": 2248.18
+  },
+  "official_audit": {
+    "pack": "qa_buildings_env_audit_pack_v96.py (v96.0.0 — 360 SELF-TESTS MILESTONE)",
+    "glb_gates": "186/186",
+    "jpg_gates": "89/89",
+    "json_gates": "89/89",
+    "triad_total": "364/364",
+    "self_tests": "360/360",
+    "status": "PASS"
+  }
+}

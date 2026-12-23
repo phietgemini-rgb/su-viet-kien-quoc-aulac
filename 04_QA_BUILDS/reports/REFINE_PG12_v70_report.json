@@ -1,0 +1,154 @@
+{
+  "schema_version": "70.0.0",
+  "version": "70.0.0",
+  "report_version": "70.0.0",
+  "task_id": "REFINE_PG12_v70",
+  "milestone": "WAVE_V70_HOME_FLAGSHIP_340_SELF_TESTS_PG30_V91_344_OF_344_TRIAD_PASS",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "chapter": "Chuong_01_Au_Lac_Co_Loa",
+  "worker_id": "pg12_1336",
+  "schedule_slot": "AULAC_PG12",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-22T19:21:05Z",
+  "completed_at_utc": "2026-12-22T19:22:55Z",
+  "elapsed_sec": 1.07,
+  "contracts": {
+    "project_config": "2.1.0",
+    "asset_style_contract": "2.0.0"
+  },
+  "asset": {
+    "asset_id": "bld_wall_straight_corner",
+    "filename": "bld_wall_straight_corner_v70.glb",
+    "version": "70.0.0",
+    "baseline_filename": "bld_wall_straight_corner_v69.glb",
+    "baseline_drive_file_id": "1wCHQ26TvnlDLDwiCC5zBi9q6TYC5dTiV",
+    "parent_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+    "size_bytes": 429096,
+    "delta_bytes_vs_v69": 0,
+    "bin_delta_bytes_vs_v69": 0,
+    "sha256": "de082b258f3904833fc02b8f9751a1a1dc207859292814952de6d05607f0f16d",
+    "triangles": 3056,
+    "vertices": 5744,
+    "meshes": [
+      "Straight_L1",
+      "Corner_L1",
+      "Straight_L2",
+      "Corner_L2",
+      "Straight_L3",
+      "Corner_L3"
+    ],
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vbo_stride_bytes": 52,
+    "textures": "4/4 PLTE8 PNG lossless"
+  },
+  "tbn_pareto_optimization": {
+    "method": "2-Pass Analytical Sphere-Snap + Fast-Reject Orthogonal-Circle C++17 OpenMP Float32 TBN Sniper (libtbn_sniper_v70.so)",
+    "strict_4_of_4_pareto": true,
+    "regressions": 0,
+    "unique_groups": 1182,
+    "optimized_groups": 83,
+    "optimized_vertices": 131,
+    "max_angular_shift_rad": 0.00514083,
+    "baseline_v69_max": {
+      "normal_err": 2.4240609519665668e-11,
+      "tangent_err": 2.600064608060393e-11,
+      "ortho_dot_err": 2.5984547846746864e-11,
+      "det_dev_err": 4.904010530992764e-11
+    },
+    "v70_final_max": {
+      "normal_err": 2.403588439392479e-11,
+      "tangent_err": 2.3161472739730016e-11,
+      "ortho_dot_err": 2.237920959657913e-11,
+      "det_dev_err": 4.904010530992764e-11
+    },
+    "deltas_pct": {
+      "normal_err_pct": -0.84,
+      "tangent_err_pct": -10.92,
+      "ortho_dot_err_pct": -13.87,
+      "det_dev_err_pct": 0.0
+    },
+    "per_mesh_v70_max": {
+      "Straight_L1": {
+        "normal_err": 2.403588439392479e-11,
+        "tangent_err": 2.1159074492516083e-11,
+        "ortho_dot_err": 2.0246915255484055e-11,
+        "det_dev_err": 4.2705172731416496e-11
+      },
+      "Corner_L1": {
+        "normal_err": 1.886135692075186e-11,
+        "tangent_err": 2.301425716666472e-11,
+        "ortho_dot_err": 2.237920959657913e-11,
+        "det_dev_err": 4.904010530992764e-11
+      },
+      "Straight_L2": {
+        "normal_err": 1.6470380614919122e-11,
+        "tangent_err": 1.441857744310937e-11,
+        "ortho_dot_err": 1.5491052884897272e-11,
+        "det_dev_err": 2.468958371082408e-11
+      },
+      "Corner_L2": {
+        "normal_err": 1.9544033058593868e-11,
+        "tangent_err": 2.3161472739730016e-11,
+        "ortho_dot_err": 2.1786406012580528e-11,
+        "det_dev_err": 4.135225495360828e-11
+      },
+      "Straight_L3": {
+        "normal_err": 1.9772627979364188e-11,
+        "tangent_err": 2.1974644326405723e-11,
+        "ortho_dot_err": 1.819722150742109e-11,
+        "det_dev_err": 4.26630952787832e-11
+      },
+      "Corner_L3": {
+        "normal_err": 1.78965731123526e-11,
+        "tangent_err": 1.6758816556716738e-11,
+        "ortho_dot_err": 1.8678059099386246e-11,
+        "det_dev_err": 3.9994896283701564e-11
+      }
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV70UBO",
+    "report_drive_id": "1s-qARQ5fu9q2aquhV0iz7vnRjtOteP2v",
+    "layout": "std140",
+    "total_bytes": 4320,
+    "vec4_slots": 270,
+    "total_uniforms": 272,
+    "new_slots": [
+      "S266",
+      "S267",
+      "S268",
+      "S269"
+    ],
+    "rts_rim_contrast_range_x": [
+      8.24,
+      9.72
+    ],
+    "max_lfo_hz": 0.39,
+    "lfo_margin_pct": 69.53,
+    "max_aces_peak_luma": 0.904
+  },
+  "qa_contact_sheet": {
+    "filename": "PG12_wall_straight_corner_v70_qa.jpg",
+    "size_bytes": 462508,
+    "sha256": "e4f49052d2d0f040582616daf036171727348af7c6416bfe9b994bee84127d57",
+    "dimensions": "1600x1200",
+    "jpeg_quality": 95,
+    "chroma_subsampling": "4:4:4",
+    "encoding": "Baseline DCT SOF0",
+    "exif_orientation": 1,
+    "laplacian_sharpness": 2143.87,
+    "visual_verification": "PASS (0 overlap, 0 clipping)"
+  },
+  "official_audit": {
+    "audit_pack": "qa_buildings_env_audit_pack_v91.py",
+    "audit_pack_version": "91.0.0",
+    "audit_pack_file_id": "1AsgvOwurLhqUus5HYgxFw5XFCqZtRZmg",
+    "triad_hard_gates": "344/344 PASS",
+    "glb_gates": "176/176 PASS",
+    "jpg_gates": "84/84 PASS",
+    "json_gates": "84/84 PASS",
+    "self_tests": "340/340 PASS"
+  },
+  "lock_file_id": "1cT1yaRSSl6XDeOakme6TPlB4LSExn5aq"
+}

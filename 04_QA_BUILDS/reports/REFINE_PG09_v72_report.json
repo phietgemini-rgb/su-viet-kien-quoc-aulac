@@ -1,0 +1,168 @@
+{
+  "schema_version": "72.0.0",
+  "version": "72.0.0",
+  "job_id": "REFINE_PG09_v72",
+  "task_id": "PG09",
+  "asset_name": "Bến Thuyền Sông Hoàng Giang L1-L3 (HoangGiang_RiverDock)",
+  "wave": "WAVE v72 Mainline 3D Buildings",
+  "worker_id": "pg05_a26f",
+  "schedule_slot": "AULAC_PG05",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-22T23:00:15Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": "qa_buildings_env_audit_pack_v94.py",
+  "audit_pack_version": "94.0.0",
+  "lighting_standard": {
+    "ubo_struct": "AuLacLightingV72UBO",
+    "ubo_bytes": 4448,
+    "vec4_slots": 278,
+    "total_uniforms": 280,
+    "active_slots": [
+      "S274",
+      "S275",
+      "S276",
+      "S277"
+    ],
+    "rts_rim_range_x": [
+      8.36,
+      9.88
+    ],
+    "aces_max": 0.906,
+    "lfo_max_hz": 0.37,
+    "lfo_safety_margin_pct": 71.09
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_river_dock_l1_l3_v72.glb",
+      "bytes": 322400,
+      "delta_bytes_vs_v71": 0,
+      "sha256": "142ab47750bc4be31d19ce336cea7ad02f09f07290191f9df31286769526d987",
+      "verts": 4441,
+      "tris": 2272,
+      "meshes": 3,
+      "draw_calls": 1,
+      "buffer_views": 6
+    },
+    "qa_contact_sheet": {
+      "filename": "PG09_river_dock_l1_l3_v72_qa.jpg",
+      "bytes": 548659,
+      "sha256": "d6420a0d68da60fd7ba6f4ec345f6b966822cd680aeeff0e3210a0b13f3dfbda",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1"
+    }
+  },
+  "tbn_optimization": {
+    "solver": "C++17 OpenMP 3-Pass Exact Float32 TBN Sniper (Strict Pareto 0 Regressions)",
+    "elapsed_s": 3.17,
+    "max_ang_rad": 0.0044567,
+    "optimized_groups": 80,
+    "total_groups": 327,
+    "optimized_verts": 360,
+    "total_verts": 4441,
+    "global_before": {
+      "N": 2.2071677818757962e-11,
+      "T": 4.2695846858009645e-11,
+      "NT": 6.52677911716637e-12,
+      "det": 1.0660894389502573e-10
+    },
+    "global_after": {
+      "N": 1.3852696767457928e-11,
+      "T": 3.273536997028259e-11,
+      "NT": 5.2216564405682675e-12,
+      "det": 3.9967584797295785e-11
+    },
+    "global_delta_pct": {
+      "N": -37.24,
+      "T": -23.33,
+      "NT": -20.0,
+      "det": -62.51
+    },
+    "per_mesh": [
+      {
+        "mesh": "Dock_TimberPier_L1",
+        "verts": 766,
+        "groups": 75,
+        "opt_groups": 10,
+        "opt_verts": 40,
+        "before": {
+          "N": 1.3852696767457928e-11,
+          "T": 3.273536997028259e-11,
+          "NT": 6.52677911716637e-12,
+          "det": 5.120481816334177e-11
+        },
+        "after": {
+          "N": 1.3852696767457928e-11,
+          "T": 3.273536997028259e-11,
+          "NT": 4.506173212348585e-12,
+          "det": 3.866595932322525e-11
+        },
+        "delta_pct": {
+          "N": 0.0,
+          "T": 0.0,
+          "NT": -30.96,
+          "det": -24.49
+        }
+      },
+      {
+        "mesh": "Dock_TradeWharf_L2",
+        "verts": 1462,
+        "groups": 95,
+        "opt_groups": 25,
+        "opt_verts": 97,
+        "before": {
+          "N": 2.2071677818757962e-11,
+          "T": 3.123257208414998e-11,
+          "NT": 4.914735285410643e-12,
+          "det": 1.0660894389502573e-10
+        },
+        "after": {
+          "N": 1.2517875624951103e-11,
+          "T": 2.0767831898638178e-11,
+          "NT": 4.914735285410643e-12,
+          "det": 3.506284151910677e-11
+        },
+        "delta_pct": {
+          "N": -43.29,
+          "T": -33.51,
+          "NT": 0.0,
+          "det": -67.11
+        }
+      },
+      {
+        "mesh": "Dock_RoyalNavalPort_L3",
+        "verts": 2213,
+        "groups": 157,
+        "opt_groups": 45,
+        "opt_verts": 223,
+        "before": {
+          "N": 1.979039154775819e-11,
+          "T": 4.2695846858009645e-11,
+          "NT": 6.377454120354287e-12,
+          "det": 8.544032148449787e-11
+        },
+        "after": {
+          "N": 1.2908563107316695e-11,
+          "T": 2.102917839863494e-11,
+          "NT": 5.2216564405682675e-12,
+          "det": 3.9967584797295785e-11
+        },
+        "delta_pct": {
+          "N": -34.77,
+          "T": -50.75,
+          "NT": -18.12,
+          "det": -53.22
+        }
+      }
+    ]
+  },
+  "audit_results": {
+    "pg30_v94_glb_gates": "182/182 PASS",
+    "pg30_v94_json_gates": "87/87 PASS",
+    "pg30_v94_jpg_gates": "87/87 PASS",
+    "triad_total": "356/356 PASS",
+    "self_tests": "352/352 PASS",
+    "overall_status": "PASS"
+  },
+  "drive_policy": "CREATE_ONLY_100_PERCENT"
+}

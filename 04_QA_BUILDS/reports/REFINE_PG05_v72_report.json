@@ -1,0 +1,131 @@
+{
+  "schema_version": "94.0.0",
+  "task_id": "REFINE_PG05_v72",
+  "asset_id": "PG05",
+  "asset_name": "Điện An Dương Vương Cổ Loa L1–L3 (Chieftain Stilt Longhouse / Grand Audience Hall / Royal Citadel Palace + Emissive FX)",
+  "wave": "Wave v72 Mainline 3D Buildings Opener",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg20_af68",
+  "schedule": "AULAC PG20",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_standard": {
+    "pack_name": "Official PG30 Audit Pack v94.0.0 (WAVE v72 GUARD)",
+    "pack_file": "qa_buildings_env_audit_pack_v94.py",
+    "pack_drive_id": "1mG8wkJzUsaOsIFQXyCGc6ci3cNUcWqAO",
+    "triad_gates_passed": 356,
+    "triad_gates_total": 356,
+    "glb_gates_passed": 182,
+    "glb_gates_total": 182,
+    "jpg_gates_passed": 87,
+    "jpg_gates_total": 87,
+    "json_gates_passed": 87,
+    "json_gates_total": 87,
+    "self_tests_standard": "352/352"
+  },
+  "lighting_standard": {
+    "ubo_name": "AuLacLightingV71UBO",
+    "std140_bytes": 4384,
+    "vec4_slots": 274,
+    "uniform_count": 276,
+    "new_slots": "S270-S273",
+    "rts_rim_range": "8.30x-9.80x",
+    "max_aces_peak_luma": 0.905,
+    "max_lfo_hz": 0.38,
+    "lfo_margin_pct": 70.31,
+    "spec_sha256": "8fe3e3a5ae07a1d7c573b5d03bef349559c1f4b8f49c31c885188464256d504b",
+    "reference_report_drive_id": "1zuTIU7Y-mJWiiWZS2KbjjXarJXY8U9Hi"
+  },
+  "generated_at_utc": "2026-12-22T22:25:39Z",
+  "status": "PASS",
+  "deliverables": {
+    "glb": {
+      "filename": "bld_palace_l1_l3_v72.glb",
+      "drive_file_id": "1DZaJIHzRPIJUkWSCSIHV6fHjMFMWmbLY",
+      "drive_url": "https://drive.google.com/file/d/1DZaJIHzRPIJUkWSCSIHV6fHjMFMWmbLY/view?usp=drivesdk",
+      "size_bytes": 380960,
+      "delta_bytes_vs_v71": 0,
+      "bin_delta_bytes_vs_v71": 0,
+      "sha256": "fdc61ac6b2266d8d992b1d63a39b3700bac44577d73d6d2ca3385d844a6b5e6b",
+      "triangles": 3500,
+      "vertices": 6411,
+      "meshes": 4,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "layout": "Unified 52B Interleaved VBO + UINT16 IBO / 4x PLTE8 PNG lossless"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG05_palace_l1_l3_v72_qa.jpg",
+      "size_bytes": 546800,
+      "sha256": "33cfe85948834096fd4d6a7a82710c2beeaaa4d529ac588b3e0791c45dad3e8b",
+      "resolution": "1600x1200",
+      "encoding": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "laplacian_sharpness": 2204.84,
+      "visual_inspection": "PASS (0 text overlap, 0 clipping, 4-panel silhouettes & PG30 v94.0.0 / S270-S273 telemetry verified)"
+    },
+    "lock_file": {
+      "filename": "REFINE_PG05_v72.lock.json",
+      "drive_file_id": "1tIl5xp-VQrLKhbwqE3JwFaUNFlVI0ZBN",
+      "drive_url": "https://drive.google.com/file/d/1tIl5xp-VQrLKhbwqE3JwFaUNFlVI0ZBN/view?usp=drivesdk"
+    }
+  },
+  "tbn_pareto_optimization": {
+    "engine": "4-Pass C++17 OpenMP Float32 Strict Pareto TBN Sniper (libtbn_sniper_v64.so)",
+    "groups_optimized": 333,
+    "groups_total": 2195,
+    "vertices_optimized": 523,
+    "vertices_total": 6411,
+    "max_angle_shift_rad": 0.004573957496319322,
+    "elapsed_sec": 3.95,
+    "regressions": 0,
+    "milestone": "4/4 CLEAN SWEEP (-13.44% to -16.81%) — DUAL-SUB-2.81e-11 NORMAL/TANGENT & SUB-1.52e-11 DETDEV",
+    "baseline_v71": {
+      "N": 3.233324719076336e-11,
+      "T": 3.372657708666793e-11,
+      "NT": 4.6371684270241076e-11,
+      "det": 1.7499557358746642e-11
+    },
+    "final_v72": {
+      "N": 2.7783109146639617e-11,
+      "T": 2.805677912220972e-11,
+      "NT": 4.008909870734101e-11,
+      "det": 1.5147438858775786e-11
+    },
+    "pct_delta": {
+      "N": -14.07,
+      "T": -16.81,
+      "NT": -13.55,
+      "det": -13.44
+    },
+    "per_mesh_v72": {
+      "Mesh_Level_1": {
+        "verts": 984,
+        "N": 2.170308377458241e-11,
+        "T": 2.414668465178238e-11,
+        "NT": 3.157346606386113e-11,
+        "det": 1.4065193454371183e-11
+      },
+      "Mesh_Level_2": {
+        "verts": 1281,
+        "N": 2.1685320206188408e-11,
+        "T": 2.2260304710641776e-11,
+        "NT": 3.247008217854841e-11,
+        "det": 1.5147438858775786e-11
+      },
+      "Mesh_Level_3": {
+        "verts": 3396,
+        "N": 2.7783109146639617e-11,
+        "T": 2.805677912220972e-11,
+        "NT": 3.827521632970843e-11,
+        "det": 1.5147438858775786e-11
+      },
+      "Mesh_Palace_Emissive_FX": {
+        "verts": 750,
+        "N": 2.5289992322541366e-11,
+        "T": 2.5201174480571353e-11,
+        "NT": 4.008909870734101e-11,
+        "det": 1.4820922267233527e-11
+      }
+    }
+  }
+}

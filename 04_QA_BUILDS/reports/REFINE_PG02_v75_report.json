@@ -1,0 +1,75 @@
+{
+  "schema_version": "2.1.0",
+  "version": "75.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG02_v75",
+  "wave": "v75",
+  "pool": "MAINLINE_SPECS",
+  "worker_id": "pg11_4a8c",
+  "schedule_slot": "AULAC_PG11",
+  "account": "phiet.gemini@gmail.com",
+  "completed_at_utc": "2026-12-23T05:21:14Z",
+  "status": "PASS",
+  "asset_name": "PG02 Danh Mục Công Trình Âu Lạc (Buildings Catalog Spec v75.0.0)",
+  "style_standard": "Stylized PBR Painterly Realism v2.0 (Age of Empires IV / Manor Lords)",
+  "baseline": {
+    "filename": "buildings_catalog_v74.json",
+    "size_bytes": 1061437,
+    "top_level_keys": 496
+  },
+  "deliverables": {
+    "spec_json": {
+      "filename": "buildings_catalog_v75.json",
+      "drive_id": "1NQUJhcHe5Hay1VQicqyCJmenYIjg7mwQ",
+      "view_url": "https://drive.google.com/file/d/1NQUJhcHe5Hay1VQicqyCJmenYIjg7mwQ/view?usp=drivesdk",
+      "size_bytes": 1072048,
+      "delta_bytes_vs_v74": 10611,
+      "total_keys": 503,
+      "preserved_v1_v74_keys": 496,
+      "added_v75_keys": 7,
+      "max_depth": 7,
+      "sha256": "74f376b507ffe253c9de18907e95c384ec7b606f350388786057173277dff5fc"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG02_buildings_catalog_v75_qa.jpg",
+      "drive_id": "1aeTAoXsrgXefdnXI49hTet1_uxBCV3EM",
+      "view_url": "https://drive.google.com/file/d/1aeTAoXsrgXefdnXI49hTet1_uxBCV3EM/view?usp=drivesdk",
+      "size_bytes": 654517,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "laplacian_sharpness": 3782.88,
+      "sha256": "1cd7814adaa67819e135bfe54d6b021c79fb502920c0cd51c982398c83b571aa"
+    }
+  },
+  "monotonicity_audit": {
+    "buildings_audited": 10,
+    "tiers_audited": 30,
+    "ehp_strictly_monotonic": true,
+    "cost_strictly_monotonic": true,
+    "pass_ratio": "10/10 PASS (30/30 tiers)"
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV75UBO",
+    "source_report_id": "1TJQeKDhpFzgiFKLbbdNzrfsI9npYVss_",
+    "std140_bytes": 4640,
+    "vec4_slots": 290,
+    "uniform_count": 292,
+    "active_slots": "S286-S289",
+    "rts_rim_range": "8.54x-10.12x",
+    "max_aces_peak_luma": 0.909,
+    "max_lfo_hz": 0.34,
+    "lfo_margin_pct": 73.44
+  },
+  "certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v101.py",
+    "audit_pack_version": "101.0.0",
+    "audit_pack_milestone": "POST-CENTENNIAL v101 OPENER",
+    "audit_pack_drive_id": "1_cexjMeoQduReACyO6RxX70QTPBBVTSI",
+    "audit_pack_sha256": "934b79d4b1e57a8eba52f32559b09933d32094f6af3937c29acaf1075db01469",
+    "json_gates": "94/94",
+    "jpg_gates": "94/94",
+    "pg02_self_gates": "26/26",
+    "combined_applicable": "214/214",
+    "all_pass": true
+  }
+}

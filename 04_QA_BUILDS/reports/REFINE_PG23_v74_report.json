@@ -1,0 +1,133 @@
+{
+  "schema_version": "2.1.0",
+  "version": "74.0.0",
+  "project": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG23_v74",
+  "asset_id": "PG23",
+  "asset_name": "Da & Vach Song Hoang Giang (Rocks, Cliffs & Embankment)",
+  "wave": "WAVE_v74_PRIORITY_POOL_3D_ENVIRONMENT",
+  "schedule_slot": "AULAC_PG11",
+  "worker_id": "pg11_7f2b",
+  "status": "COMPLETED",
+  "started_at_utc": "2026-12-23T02:05:35Z",
+  "completed_at_utc": "2026-12-23T02:08:10Z",
+  "style_contract": {
+    "name": "Stylized PBR Painterly Realism v2.0",
+    "reference_titles": [
+      "Age of Empires IV",
+      "Manor Lords"
+    ],
+    "config_version": "2.1.0",
+    "contract_version": "2.0.0"
+  },
+  "source_baseline": {
+    "filename": "env_river_rocks_cliffs_v73.glb",
+    "drive_file_id": "1bx1teTf-VTtMcgcRrW76GDSx1JW6NYLX",
+    "drive_url": "https://drive.google.com/file/d/1bx1teTf-VTtMcgcRrW76GDSx1JW6NYLX/view?usp=drivesdk",
+    "size_bytes": 282044
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "env_river_rocks_cliffs_v74.glb",
+      "folder_path": "02_ASSETS_3D/environment",
+      "drive_file_id": "1nt-1j-YzV2n_rdlAmUi3YiTcBwyw1izS",
+      "drive_url": "https://drive.google.com/file/d/1nt-1j-YzV2n_rdlAmUi3YiTcBwyw1izS/view?usp=drivesdk",
+      "size_bytes": 282044,
+      "bloat_bytes": 0,
+      "bin_bloat_bytes": 0,
+      "sha256": "757a2e950ffc76563fa65a1b4a59aba8f8704f859ae0e8f3896e60e061231994",
+      "meshes": 3,
+      "triangles": 1500,
+      "vertices": 3178,
+      "draw_calls": 1,
+      "buffer_views": 6,
+      "vbo_layout": "Unified 52B Interleaved Core VBO + UINT16 IBO",
+      "textures": "4 PLTE8 PNG lossless"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG23_env_river_rocks_cliffs_v74_qa.jpg",
+      "folder_path": "04_QA_BUILDS/contact_sheets",
+      "drive_file_id": "14-5N7drIlqAVe08Fm2I2ilWAKrB5seI_",
+      "drive_url": "https://drive.google.com/file/d/14-5N7drIlqAVe08Fm2I2ilWAKrB5seI_/view?usp=drivesdk",
+      "size_bytes": 428052,
+      "sha256": "cf396eb9872e7ada8301cec5aa1cb1722a2a291f0f0e045e2a5446d62b1dc986",
+      "dimensions": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "laplacian_sharpness": 1691.34
+    }
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV73UBO",
+    "source_report_id": "1sfPWB4ueIeqiDCbQVjBbSBDOH6lA2660",
+    "std140_bytes": 4512,
+    "vec4_count": 282,
+    "uniform_count": 284,
+    "active_slots": "S278-S281",
+    "rts_rim_range": "8.42x-9.96x",
+    "max_aces_peak_luma": 0.907,
+    "max_lfo_hz": 0.36,
+    "lfo_margin_pct": 71.88
+  },
+  "tbn_strict_pareto_optimization": {
+    "engine": "C++17 OpenMP Strict Pareto Float32 TBN Sniper (3-pass + 4-stage bottleneck)",
+    "zero_regression": true,
+    "clean_sweep_4_of_4": true,
+    "before": {
+      "N": 1.7852830325182367e-11,
+      "T": 1.9733992218107232e-11,
+      "NT": 2.5732083130947103e-11,
+      "det": 2.4870550063837982e-11
+    },
+    "after": {
+      "N": 1.4483081400840092e-11,
+      "T": 1.6511014777620403e-11,
+      "NT": 2.370498242143526e-11,
+      "det": 2.002342736062701e-11
+    },
+    "delta_pct": {
+      "N": -18.88,
+      "T": -16.33,
+      "NT": -7.88,
+      "det": -19.49
+    },
+    "per_mesh_after": {
+      "Rocks_Cliffs_And_Riprap_Mesh": {
+        "N": 1.4483081400840092e-11,
+        "T": 1.6511014777620403e-11,
+        "NT": 2.370498242143526e-11,
+        "det": 1.9193091560509856e-11
+      },
+      "Riverbank_Rammed_Earth_Mesh": {
+        "N": 1.3001821841385208e-11,
+        "T": 1.42706957362293e-11,
+        "NT": 1.7990497980235887e-11,
+        "det": 1.9020784947088032e-11
+      },
+      "Embankment_Ironwood_Bamboo_Mesh": {
+        "N": 1.3723799874298948e-11,
+        "T": 1.532507454271581e-11,
+        "NT": 2.0625945396091083e-11,
+        "det": 2.002342736062701e-11
+      }
+    },
+    "stats": {
+      "groups_improved": 129,
+      "groups_total": 1438,
+      "verts_improved": 207,
+      "verts_total": 3178,
+      "max_ang_rad": 0.01616635282338844,
+      "elapsed_sec": 16.0
+    }
+  },
+  "pg30_audit_certification": {
+    "audit_pack": "qa_buildings_env_audit_pack_v97.py",
+    "audit_pack_version": "97.0.0",
+    "milestone": "90 JSON & 90 JPG MILESTONE",
+    "audit_pack_drive_id": "1--2nQ09PfsUkb1zzvbK4PDF70UO4NR9t",
+    "glb_gates": "188/188 PASS",
+    "jpg_gates": "90/90 PASS",
+    "json_gates": "90/90 PASS",
+    "triad_total": "368/368 PASS",
+    "self_tests": "364/364 PASS"
+  }
+}

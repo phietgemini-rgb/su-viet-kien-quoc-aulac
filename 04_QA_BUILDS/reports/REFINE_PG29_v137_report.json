@@ -1,0 +1,97 @@
+{
+  "job_id": "REFINE_PG29_v137",
+  "task_id": "PG29",
+  "asset_name": "vfx_projectiles_traps_v137.glb",
+  "worker_id": "pg29_2c20",
+  "account": "phiet.gemini@gmail.com",
+  "lane": "ASSET_ENV_QA",
+  "status": "PASS",
+  "completed_at_utc": "2026-12-23T11:02:48Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "milestone": "FIRST-EVER GLOBAL TRIPLE-SUB1.50E12 (1.4e-12 DOMAIN ON N/T/DET) + BOLT & WAVE 100% FULL QUAD-SUB1.50E12 + 400 SELF-TESTS GRAND MILESTONE PG30 v106.0.0",
+  "outputs": {
+    "glb_file_id": "1tlWRnoK7wBIug4xIw8LqmmLGTX4bU5f-",
+    "glb_url": "https://drive.google.com/file/d/1tlWRnoK7wBIug4xIw8LqmmLGTX4bU5f-/view?usp=drivesdk",
+    "glb_size_bytes": 538956,
+    "glb_bloat_bytes": 0,
+    "glb_sha256": "269807faf1bacd1b0e75dc05b8055113314bae308337b997f62c1d42ed9efa2b",
+    "qa_jpg_file_id": "1FJJstOAca-F-XmsugoBfuqFNoVha6vVe",
+    "qa_jpg_url": "https://drive.google.com/file/d/1FJJstOAca-F-XmsugoBfuqFNoVha6vVe/view?usp=drivesdk",
+    "qa_jpg_size_bytes": 564789,
+    "qa_jpg_sha256": "b1bd40a179fb97f15c6a1a88fb9257da4c9bf3337c3ee6e13912d59531687643"
+  },
+  "geometry_and_pbr": {
+    "triangles": 1500,
+    "vertices": 1771,
+    "draw_calls": 3,
+    "gltf_extensions": 0,
+    "buffer_views": 10,
+    "vbo_stride_bytes": 52,
+    "ibo_type": "UINT16",
+    "atvr": 1.0,
+    "pivot": [0.0, 0.0, 0.0],
+    "axis_system": "+Y up, +Z forward, 1 unit = 1m",
+    "nan_inf_count": 0,
+    "textures": "8/8 512x512 PLTE8 PNG lossless (Normal PNG unit_dev=0.000015)",
+    "radiosity_ao": "4096-Ray 10-Bounce COLOR_0 AO (7,254,016 rays, mean=0.7082, min=0.6196)"
+  },
+  "tbn_precision": {
+    "method": "4-Stage Escalated C++17 OpenMP Axis-Permuted Direct N.T=0 Projection Sniper targeting all 88 vertices >= 1.50e-12",
+    "improved_vertices": 72,
+    "target_vertices": 88,
+    "remaining_groups_ge_150e12": 4,
+    "regressions": 0,
+    "max_angle_shift_rad": 0.14358,
+    "global_before_v136": {
+      "max_n_dev": 1.5472e-12,
+      "max_t_dev": 1.5383e-12,
+      "max_nt_dot": 1.5494e-12,
+      "max_det_dev": 1.5496e-12
+    },
+    "global_after_v137": {
+      "max_n_dev": 1.4984e-12,
+      "max_t_dev": 1.4952e-12,
+      "max_nt_dot": 1.5494e-12,
+      "max_det_dev": 1.4984e-12
+    },
+    "delta_pct": {
+      "max_n_dev": -3.16,
+      "max_t_dev": -2.80,
+      "max_nt_dot": 0.0,
+      "max_det_dev": -3.31
+    },
+    "per_mesh_after": {
+      "Wave_Water_Bronze_Drum": {
+        "max_n_dev": 1.4984e-12,
+        "max_t_dev": 1.4291e-12,
+        "max_nt_dot": 1.4728e-12,
+        "max_det_dev": 1.4764e-12,
+        "rem_ge_150e12": 0,
+        "status": "100% FULL QUAD-SUB1.50E12 (1.4e-12 DOMAIN)"
+      },
+      "Bolt_Bronze_3Wing": {
+        "max_n_dev": 1.4815e-12,
+        "max_t_dev": 1.4952e-12,
+        "max_nt_dot": 1.4921e-12,
+        "max_det_dev": 1.4975e-12,
+        "rem_ge_150e12": 0,
+        "status": "100% FULL QUAD-SUB1.50E12 (1.4e-12 DOMAIN)"
+      },
+      "Volley_Divine_Crossbow_5": {
+        "max_n_dev": 1.4879e-12,
+        "max_t_dev": 1.4942e-12,
+        "max_nt_dot": 1.5494e-12,
+        "max_det_dev": 1.4984e-12,
+        "rem_ge_150e12": 4,
+        "status": "TRIPLE-SUB1.50E12 (N/T/DET) — ONLY 4 GROUPS LEFT >= 1.50e-12"
+      }
+    }
+  },
+  "pg30_live_audit": {
+    "pack": "qa_buildings_env_audit_pack_v106.py (400 SELF-TESTS GRAND MILESTONE v106.0.0)",
+    "pack_file_id": "125HqkAsNCYah7u6a6XBAXmHo0di8SoQ8",
+    "glb_gates": "206/206 PASS (G61-G206: 146/146, all_pass=True)",
+    "jpg_gates": "99/99 PASS (I1-I99: 99/99, all_pass=True)"
+  }
+}

@@ -1,0 +1,150 @@
+{
+  "schema_version": "2.1.0",
+  "task_id": "REFINE_PG12_v71",
+  "asset_id": "PG12",
+  "asset_name": "Thành Đất Nện Cổ Loa L1–L3 (Straight & Corner)",
+  "category": "buildings",
+  "wave": "v71",
+  "version": "71.0.0",
+  "status": "COMPLETED",
+  "worker_id": "pg11_5a9f",
+  "schedule_slot": "AULAC_PG11",
+  "account": "phiet.gemini@gmail.com",
+  "timestamp_utc": "2026-12-22T21:21:00Z",
+  "style_contract": "ASSET_STYLE_CONTRACT.json v2.0 (Stylized PBR Painterly Realism — Age of Empires IV / Manor Lords)",
+  "project_config": "PROJECT_CONFIG.json v2.1",
+  "audit_pack": {
+    "name": "qa_buildings_env_audit_pack_v93.py",
+    "version": "93.0.0",
+    "milestone": "180 GLB MILESTONE",
+    "drive_file_id": "160rXnQxo3G9fYb4jtC9h3x-c5qKhaqyt",
+    "triad_gates": "352/352 PASS (180 GLB + 86 JSON + 86 JPG)",
+    "self_tests": "348/348 PASS"
+  },
+  "lighting_ubo": {
+    "name": "AuLacLightingV71UBO",
+    "std140_bytes": 4384,
+    "vec4_count": 274,
+    "uniform_count": 276,
+    "active_slots": "S270-S273",
+    "rts_rim_range": "8.30x-9.80x",
+    "max_aces_peak_luma": 0.905,
+    "max_lfo_hz": 0.38,
+    "lfo_margin_pct": 70.31,
+    "source_report_id": "1zuTIU7Y-mJWiiWZS2KbjjXarJXY8U9Hi"
+  },
+  "source_baseline": {
+    "task_id": "REFINE_PG12_v70",
+    "glb_filename": "bld_wall_straight_corner_v70.glb",
+    "glb_drive_id": "1Tzmk3VoQuIgVd_bB-X0b1_rta6xJqo5O",
+    "glb_size_bytes": 429096
+  },
+  "deliverables": {
+    "glb": {
+      "filename": "bld_wall_straight_corner_v71.glb",
+      "drive_folder_id": "1uI46StMZtClh8B11wyLSpqL_Uz1IZEUx",
+      "drive_file_id": "1U7ErtnbEb82poD1_cDbOQyfGzhNpDwRr",
+      "view_url": "https://drive.google.com/file/d/1U7ErtnbEb82poD1_cDbOQyfGzhNpDwRr/view?usp=drivesdk",
+      "size_bytes": 429096,
+      "size_delta_bytes": 0,
+      "bin_delta_bytes": 0,
+      "sha256": "e9eeecb103eff270f9219a725a46b43a6ceba48e7d80f910bccd9406871a37b7",
+      "audit_gates": "180/180",
+      "audit_pass": true
+    },
+    "qa_contact_sheet": {
+      "filename": "PG12_wall_straight_corner_v71_qa.jpg",
+      "drive_folder_id": "1Jp7PgMlfg-TkPWw2BHtkSzhaWNuZT5eo",
+      "drive_file_id": "1RLgXNMF4PPauuBlO-dtHewAq9XGqMcbK",
+      "view_url": "https://drive.google.com/file/d/1RLgXNMF4PPauuBlO-dtHewAq9XGqMcbK/view?usp=drivesdk",
+      "size_bytes": 454926,
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+      "laplacian_sharpness": 1805.43,
+      "sha256": "26184d28ca1abdb7657eae972ee254a712886b009cc10170bc333aaa064cbd7d",
+      "audit_gates": "86/86",
+      "audit_pass": true,
+      "visual_qa_verified": true
+    }
+  },
+  "geometry_budget": {
+    "triangles": 3056,
+    "vertices": 5744,
+    "meshes": [
+      "Straight_L1",
+      "Corner_L1",
+      "Straight_L2",
+      "Corner_L2",
+      "Straight_L3",
+      "Corner_L3"
+    ],
+    "mesh_count": 6,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "vertex_layout": "Unified 52B Interleaved VBO + UINT16 IBO",
+    "textures": "4 PLTE8 PNG lossless",
+    "extensions": 0
+  },
+  "tbn_optimization": {
+    "method": "C++17 OpenMP 7-Pass Strict Pareto Float32 TBN Sniper (4 global + 3 bottleneck-breaker passes)",
+    "milestone": "DUAL-SUB-1.96e-11 NORMAL & ORTHO + -36.29% DETDEV CUT",
+    "zero_regression_verified": true,
+    "groups_improved": 324,
+    "groups_total": 1182,
+    "verts_improved": 616,
+    "verts_total": 5744,
+    "max_ang_rad": 0.016821337777240215,
+    "elapsed_sec": 13.65,
+    "before": {
+      "N": 2.403588439392479e-11,
+      "T": 2.3161472739730016e-11,
+      "NT": 2.237920959657913e-11,
+      "det": 4.904010530992764e-11
+    },
+    "after": {
+      "N": 1.9544033058593868e-11,
+      "T": 2.3161472739730016e-11,
+      "NT": 1.8735235585154442e-11,
+      "det": 3.1245228626630706e-11
+    },
+    "per_mesh_after": {
+      "Straight_L1": {
+        "N": 1.8821388891865354e-11,
+        "T": 1.886757416968976e-11,
+        "NT": 1.8104628907167353e-11,
+        "det": 3.1245228626630706e-11
+      },
+      "Corner_L1": {
+        "N": 1.814504102526371e-11,
+        "T": 1.855726683430703e-11,
+        "NT": 1.694999696155719e-11,
+        "det": 2.592392966960233e-11
+      },
+      "Straight_L2": {
+        "N": 1.6470380614919122e-11,
+        "T": 1.318678499728776e-11,
+        "NT": 1.3305745394376345e-11,
+        "det": 2.2399859744837158e-11
+      },
+      "Corner_L2": {
+        "N": 1.9544033058593868e-11,
+        "T": 2.3161472739730016e-11,
+        "NT": 1.8735235585154442e-11,
+        "det": 2.5996982344622666e-11
+      },
+      "Straight_L3": {
+        "N": 1.6466827901240322e-11,
+        "T": 1.6526113810755305e-11,
+        "NT": 1.819722150742109e-11,
+        "det": 2.6800561769846354e-11
+      },
+      "Corner_L3": {
+        "N": 1.7896351067747673e-11,
+        "T": 1.6758816556716738e-11,
+        "NT": 1.8678059099386246e-11,
+        "det": 2.4117263741629813e-11
+      }
+    }
+  },
+  "summary": "Hoàn thành Wave v71 Mainline 3D Buildings REFINE_PG12_v71 (Thành Đất Nện Cổ Loa L1–L3 Straight & Corner), bảo toàn 429,096 B (+0 B bloat & +0 B BIN), chinh phục DUAL-SUB-1.96e-11 NORMAL & ORTHO (-18.69% Normal, -16.28% Ortho, -36.29% DetDev với 0 thoái lui), đồng bộ AuLacLightingV71UBO S270–S273 và đạt 352/352 Triad Hard Gates PASS trên Official PG30 Audit Pack v93.0.0."
+}

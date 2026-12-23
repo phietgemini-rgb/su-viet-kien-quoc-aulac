@@ -1,0 +1,100 @@
+{
+  "task_id": "REFINE_PG29_v138",
+  "worker_id": "pg29_d42d",
+  "lane": "ASSET_ENV_QA",
+  "status": "PASS",
+  "version": "v138.0",
+  "started_at_utc": "2026-12-23T11:54:10Z",
+  "completed_at_utc": "2026-12-23T11:56:35Z",
+  "milestone": "HISTORIC 1.4e-12 DOMAIN — 100% GLOBAL FULL QUAD-SUB1.50E12 (0 rem) + Wave 100% FULL QUAD-SUB1.45E12 + 100 JSON & 100 JPG CENTENNIAL GRAND MILESTONE PG30 v107.0.0 208/208 GLB & 100/100 JPG PASS",
+  "inputs": {
+    "previous_glb": "vfx_projectiles_traps_v137.glb",
+    "official_pg30_audit_pack": {
+      "filename": "qa_buildings_env_audit_pack_v107.py",
+      "drive_file_id": "1I46RrThgvUoaCx4es79KgeoUsJrPa-Pt",
+      "version": "107.0.0",
+      "size_bytes": 771997
+    }
+  },
+  "outputs": {
+    "glb": {
+      "filename": "vfx_projectiles_traps_v138.glb",
+      "drive_file_id": "11ASsS5T5GE-avZclZS3vHNuwpD9fJGZ5",
+      "size_bytes": 538956,
+      "delta_bytes": 0,
+      "sha256": "447a082d12c749511855dd1a8c01a7550feede9148d31b38cf5c133b7bdd692b"
+    },
+    "qa_contact_sheet": {
+      "filename": "PG29_vfx_v138_qa.jpg",
+      "drive_file_id": "1Z0xyTi4YotWcc-1s4QNiE60YQFBeGQId",
+      "size_bytes": 564967,
+      "resolution": "1600x1040",
+      "format": "JPEG Q95 4:4:4 EXIF=1",
+      "sha256": "63fc3b7e94beb709324e4decffa05a056b281ca5f18b6f79d543467b57403242"
+    }
+  },
+  "tbn_precision": {
+    "vertices_improved": 52,
+    "phase_a_improved": "16/16 (rem=0 >= 1.50e-12)",
+    "phase_b_improved": "36/195 (>= 1.45e-12)",
+    "regressions": 0,
+    "max_angle_shift_rad": 0.14243,
+    "global_before": {
+      "N_unit_dev": 1.4984e-12,
+      "T_unit_dev": 1.4952e-12,
+      "NT_ortho": 1.5494e-12,
+      "Det_dev": 1.4984e-12
+    },
+    "global_after": {
+      "N_unit_dev": 1.4879e-12,
+      "T_unit_dev": 1.4952e-12,
+      "NT_ortho": 1.4935e-12,
+      "Det_dev": 1.4984e-12
+    },
+    "per_mesh_after": {
+      "Wave_Water_Bronze_Drum": {
+        "tier": "100% FULL QUAD-SUB1.45E12",
+        "N_unit_dev": 1.4233e-12,
+        "T_unit_dev": 1.4291e-12,
+        "NT_ortho": 1.4421e-12,
+        "Det_dev": 1.4484e-12,
+        "rem_ge_145e12": 0
+      },
+      "Bolt_Bronze_3Wing": {
+        "tier": "100% FULL QUAD-SUB1.50E12",
+        "N_unit_dev": 1.4801e-12,
+        "T_unit_dev": 1.4952e-12,
+        "NT_ortho": 1.4921e-12,
+        "Det_dev": 1.4975e-12,
+        "rem_ge_145e12": 13
+      },
+      "Volley_Divine_Crossbow_5": {
+        "tier": "100% FULL QUAD-SUB1.50E12",
+        "N_unit_dev": 1.4879e-12,
+        "T_unit_dev": 1.4866e-12,
+        "NT_ortho": 1.4935e-12,
+        "Det_dev": 1.4984e-12,
+        "rem_ge_145e12": 146
+      }
+    }
+  },
+  "geometry_and_pbr_preservation": {
+    "triangles": 1500,
+    "vertices": 1771,
+    "draw_calls": 3,
+    "gltf_extensions": 0,
+    "buffer_views": 10,
+    "vbo_stride_bytes": 52,
+    "ibo_type": "UINT16",
+    "atvr": 1.0,
+    "textures": "8/8 512x512 PLTE8 PNG lossless",
+    "normal_png_unit_dev": 0.000015,
+    "radiosity_ao": "4096-Ray 10-Bounce COLOR_0 AO (7,254,016 rays, mean=0.7082, min=0.6196)"
+  },
+  "pg30_v107_live_audit": {
+    "glb_gates": "208/208 PASS (G61-G208: 148/148)",
+    "jpg_gates": "100/100 PASS (I1-I100: 100/100)",
+    "all_pass": true
+  },
+  "next_target_v139": "Sweep 159 remaining vertices >= 1.45e-12 (Bolt 13, Volley 146) toward 100% GLOBAL FULL QUAD-SUB1.45E12 and live audit on PG30 v108.0.0"
+}

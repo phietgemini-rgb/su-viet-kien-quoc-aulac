@@ -1,0 +1,98 @@
+{
+  "schema_version": "78.0.0",
+  "version": "78.0.0",
+  "job_id": "REFINE_PG11_v78",
+  "task_id": "PG11",
+  "wave": "v78",
+  "pool": "MAINLINE_3D_BUILDINGS",
+  "worker_id": "pg06_e4c9",
+  "schedule_slot": "AULAC_PG06",
+  "account": "phiet.gemini@gmail.com",
+  "status": "completed",
+  "started_at_utc": "2026-12-23T10:44:26Z",
+  "completed_at_utc": "2026-12-23T10:46:57Z",
+  "glb_asset": {
+    "filename": "bld_barracks_l1_l3_v78.glb",
+    "bytes": 514804,
+    "delta_bytes_vs_v77": 0,
+    "sha256": "da648b97fcc7d0855086a20ea05dee615487c4082e44d7473365a5690df2253c",
+    "triangles": 3500,
+    "vertices": 7402,
+    "meshes": 3,
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "textures": "4 PLTE8 PNG lossless (Albedo/Normal/ORM/Emissive)",
+    "lighting_sync": "AuLacLightingV78UBO (4,832 B / 302 vec4 / 304 U / Slots S298–S301 / 8.76x–10.36x Rim / ACES <= 0.906 / LFO <= 0.31 Hz margin 75.78%)"
+  },
+  "tbn_optimization": {
+    "solver": "C++17 OpenMP Analytical Sphere-Lattice + Quadratic Tangent Solver",
+    "sniper_log": "ELAPSED=0.62s UNIQUE_GROUPS=1224 OPT_GROUPS=124 OPT_VERTS=300 REGRESSIONS=0 MAX_ANG=3.977707e-03\nBEFORE: N=1.676392e-11 T=1.722589e-11 NT=8.012258e-12 DET=1.959899e-11\nAFTER : N=1.444400e-11 T=1.633260e-11 NT=7.952250e-12 DET=1.672174e-11\nDELTA : N=-13.84% T=-5.19% NT=-0.75% DET=-14.68%",
+    "regressions": 0,
+    "before_v77": {
+      "en": 1.6763923582630014e-11,
+      "et": 1.722588738317654e-11,
+      "ent": 8.01225752411483e-12,
+      "edet": 1.9598989098312813e-11,
+      "verts": 7402,
+      "tris": 3500
+    },
+    "after_v78": {
+      "en": 1.4444001550373287e-11,
+      "et": 1.633260193756314e-11,
+      "ent": 7.95224996963384e-12,
+      "edet": 1.6721735107694258e-11,
+      "verts": 7402,
+      "tris": 3500
+    },
+    "delta_pct": {
+      "en": -13.84,
+      "et": -5.19,
+      "ent": -0.75,
+      "edet": -14.68
+    },
+    "per_mesh_after": {
+      "Barracks_RecruitCamp_L1": {
+        "verts": 1615,
+        "tris": 753,
+        "en": 1.3354872763216008e-11,
+        "et": 1.4459655695020501e-11,
+        "ent": 7.95224996963384e-12,
+        "edet": 1.6721735107694258e-11
+      },
+      "Barracks_GarrisonHall_L2": {
+        "verts": 2253,
+        "tris": 1056,
+        "en": 1.4014012172935963e-11,
+        "et": 1.633260193756314e-11,
+        "ent": 7.611689056830073e-12,
+        "edet": 1.5098922112599666e-11
+      },
+      "Barracks_RoyalGuardCitadel_L3": {
+        "verts": 3534,
+        "tris": 1691,
+        "en": 1.4444001550373287e-11,
+        "et": 1.3873346915715956e-11,
+        "ent": 7.744249685970317e-12,
+        "edet": 1.5098922112599666e-11
+      }
+    }
+  },
+  "qa_contact_sheet": {
+    "filename": "PG11_barracks_l1_l3_v78_qa.jpg",
+    "bytes": 553789,
+    "resolution": "1600x1200",
+    "format": "JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "laplacian_sharpness": 2503.8,
+    "sha256": "81f242ef0af55ea2087c3c55e0792eb851c6eebb15ba9015d25e91368c527dab"
+  },
+  "audit_verification": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v106.py",
+    "official_audit_pack_file_id": "125HqkAsNCYah7u6a6XBAXmHo0di8SoQ8",
+    "official_audit_pack_sha256": "02c8056f22b92ac042cd7e6d1bcfd10cbd91b9f9d2a5bc6a48abab438bee931f",
+    "glb_gates": "206/206 PASS",
+    "jpg_gates": "99/99 PASS",
+    "json_gates": "99/99 PASS",
+    "triad_total": "404/404 PASS",
+    "self_tests": "400/400 PASS"
+  }
+}

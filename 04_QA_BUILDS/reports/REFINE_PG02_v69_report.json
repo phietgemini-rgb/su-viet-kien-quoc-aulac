@@ -1,0 +1,90 @@
+{
+  "task_id": "REFINE_PG02_v69",
+  "version": "69.0.0",
+  "schema_version": "69.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg06_660b",
+  "schedule_slot": "AULAC_PG06",
+  "completed_at_utc": "2026-12-22T17:35:50Z",
+  "status": "PASS",
+  "milestone": "WAVE_V69_MAINLINE_SPECS_29_OF_30_PG30_V89_190_OF_190_COMBINED_PASS",
+  "deliverables": {
+    "spec_json": {
+      "filename": "buildings_catalog_v69.json",
+      "bytes": 1001308,
+      "sha256": "5459d67577dbd7d4ac42989eb0658de65d77c90f1415b0ab374bb5dd1a1293eb",
+      "top_level_keys": 461,
+      "preserved_v1_v68_keys": 454,
+      "added_v69_keys": 7,
+      "max_depth": 7
+    },
+    "qa_jpg": {
+      "filename": "PG02_buildings_catalog_v69_qa.jpg",
+      "bytes": 579858,
+      "sha256": "c3225d62162afb705604193195192ee1b9c5428036d18912ed23c29b7b43af42",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1"
+    }
+  },
+  "audit_results": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v89.py",
+    "official_audit_pack_version": "89.0.0",
+    "official_audit_pack_sha256": "a7924818352c8a378412c69035bfba09851ef6f831ad7a315d021b13e0fbb609",
+    "spec_json_gates": "82/82 PASS",
+    "qa_jpg_gates": "82/82 PASS",
+    "pg02_self_gates": "26/26 PASS",
+    "combined_applicable_gates": "190/190 PASS",
+    "pg30_self_tests": "332/332 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV69UBO",
+    "ubo_bytes": 4256,
+    "vec4_slots": 266,
+    "total_uniforms": 268,
+    "slots": "S262-S265",
+    "rts_rim_contrast_range_x": [
+      8.18,
+      9.64
+    ],
+    "max_aces_peak_luma": 0.903,
+    "max_lfo_hz": 0.4,
+    "lfo_margin_pct": 68.75
+  },
+  "wave_v69_live_sync": {
+    "buildings_3d_count": 14,
+    "buildings_3d_total_bytes": 7066144,
+    "environment_3d_count": 4,
+    "environment_3d_total_bytes": 1407348,
+    "catalog_buildings_count": 10,
+    "catalog_tiers_count": 30,
+    "ehp_and_cost_monotonicity": "10/10 PASS"
+  },
+  "pg02_self_gates_detail": {
+    "G01_SCHEMA_V69_0_0": true,
+    "G02_KEYS_461_EXACT": true,
+    "G03_PRESERVED_V1_V68_454": true,
+    "G04_ADDED_V69_7_KEYS": true,
+    "G05_DEPTH_LE_8": true,
+    "G06_BUILDINGS_10_EXACT": true,
+    "G07_TIERS_30_EXACT": true,
+    "G08_EHP_STRICTLY_MONOTONIC": true,
+    "G09_COST_MONOTONIC": true,
+    "G10_SYNCED_14_BUILDINGS_V69": true,
+    "G11_SYNCED_4_ENV_V69": true,
+    "G12_UBO_4256B_STD140": true,
+    "G13_UBO_266_VEC4": true,
+    "G14_UBO_268_UNIFORMS": true,
+    "G15_SLOTS_S262_TO_S265": true,
+    "G16_LFO_MAX_0_40HZ": true,
+    "G17_ACES_MAX_0_903": true,
+    "G18_RIM_RANGE_8_18_TO_9_64": true,
+    "G19_SYNERGY_10_BUILDINGS": true,
+    "G20_PG30_V89_336_TRIAD": true,
+    "G21_SPEC_JSON_82_OF_82": true,
+    "G22_QA_JPG_82_OF_82": true,
+    "G23_PG30_SELF_TESTS_332": true,
+    "G24_NO_BOM_UTF8_LF": true,
+    "G25_NO_PLACEHOLDERS": true,
+    "G26_QA_JPG_1600X1200": true
+  }
+}

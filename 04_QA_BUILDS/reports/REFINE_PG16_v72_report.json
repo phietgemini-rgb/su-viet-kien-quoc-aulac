@@ -1,0 +1,145 @@
+{
+  "schema_version": "72.0.0",
+  "project_id": "SU_VIET_KIEN_QUOC_AULAC",
+  "task_id": "REFINE_PG16_v72",
+  "milestone": "WAVE_V72_PRIORITY_POOL_OPENER_PG16_V72_PG30_V93_352_TRIAD_PASS",
+  "schedule_slot": "AULAC_PG14",
+  "worker_id": "pg14_1aec",
+  "account": "phiet.gemini@gmail.com",
+  "lock_drive_id": "1Wx2WiORYjstiZ-9T25TLkExqra0Ar3u_",
+  "started_at_utc": "2026-12-22T21:46:40Z",
+  "completed_at_utc": "2026-12-22T21:48:43Z",
+  "elapsed_seconds": 19.77,
+  "status": "PASS",
+  "deliverables": {
+    "glb_file": "bld_dyke_sluice_v72.glb",
+    "baseline_drive_id": "1srj44ecr6HvIAguGyckFChCeXjtj0TTk",
+    "baseline_bytes": 561396,
+    "baseline_sha256": "c9f0d49c8c4729d9eae196c9c8518045f38e895123ef6a3a50edaa93e04f4115",
+    "glb_bytes": 561396,
+    "delta_bytes": 0,
+    "glb_sha256": "1c7030d767937b365cb0061dd7e06011b73007de6d0282ad093546661e4e3396",
+    "triangles": 3500,
+    "vertices": 7170,
+    "meshes": [
+      "Level_1",
+      "Level_2",
+      "Level_3"
+    ],
+    "draw_calls": 1,
+    "buffer_views": 6,
+    "qa_contact_sheet": "PG16_dyke_sluice_v72_qa.jpg",
+    "qa_contact_sheet_bytes": 419846,
+    "qa_contact_sheet_sha256": "f63029b589a41667560368f3f06358ebb34412b3272083e76c02900871eb9625",
+    "qa_contact_sheet_format": "1600x1200 JPEG Q95 RGB 4:4:4 Baseline SOF0 EXIF=1",
+    "qa_contact_sheet_sharpness": 1238.38
+  },
+  "tbn_optimization": {
+    "solver": "C++17 OpenMP 3-Stage Strict 4/4 Pareto Float32 TBN Sniper",
+    "elapsed_seconds": 0.44,
+    "optimized_groups": 158,
+    "total_groups": 1706,
+    "optimized_vertices": 506,
+    "total_vertices": 7170,
+    "zero_regression": true,
+    "global_before": {
+      "N": 3.782918422956527e-11,
+      "T": 6.216471781783639e-11,
+      "Ortho": 4.75122163834385e-11,
+      "Det": 8.103950843718621e-11
+    },
+    "global_after": {
+      "N": 3.782918422956527e-11,
+      "T": 6.073430647290934e-11,
+      "Ortho": 4.75122163834385e-11,
+      "Det": 8.103950843718621e-11
+    },
+    "delta_pct": {
+      "N": 0.0,
+      "T": -2.3,
+      "Ortho": 0.0,
+      "Det": 0.0
+    },
+    "per_mesh": [
+      {
+        "mesh": "Level_1",
+        "verts": 1402,
+        "tris": 676,
+        "before": [
+          3.286549e-11,
+          4.731571e-11,
+          3.855211e-11,
+          5.739342e-11
+        ],
+        "after": [
+          3.286549e-11,
+          4.721068e-11,
+          3.820055e-11,
+          5.718359e-11
+        ]
+      },
+      {
+        "mesh": "Level_2",
+        "verts": 2142,
+        "tris": 1046,
+        "before": [
+          2.818323e-11,
+          3.739742e-11,
+          4.236456e-11,
+          8.103951e-11
+        ],
+        "after": [
+          2.818323e-11,
+          3.739742e-11,
+          4.236456e-11,
+          8.103951e-11
+        ]
+      },
+      {
+        "mesh": "Level_3",
+        "verts": 3626,
+        "tris": 1778,
+        "before": [
+          3.782918e-11,
+          6.216472e-11,
+          4.751222e-11,
+          6.260437e-11
+        ],
+        "after": [
+          3.782918e-11,
+          6.073431e-11,
+          4.751222e-11,
+          6.224288e-11
+        ]
+      }
+    ]
+  },
+  "lighting_ubo_sync": {
+    "ubo_name": "AuLacLightingV71UBO",
+    "std140_bytes": 4384,
+    "vec4_slots": 274,
+    "total_uniforms": 276,
+    "active_slots": [
+      "S270",
+      "S271",
+      "S272",
+      "S273"
+    ],
+    "rts_rim_contrast_range": [
+      8.32,
+      9.8
+    ],
+    "max_aces_peak_luma": 0.905,
+    "max_lfo_hz": 0.38
+  },
+  "official_audit": {
+    "pack_file": "qa_buildings_env_audit_pack_v93.py",
+    "pack_drive_id": "160rXnQxo3G9fYb4jtC9h3x-c5qKhaqyt",
+    "pack_version": "93.0.0",
+    "pack_sha256": "be0cbee5702544e69ef99f056011f9ec9be216b8519056913bb6e67073f2559a",
+    "glb_gates": "180/180 PASS",
+    "jpg_gates": "86/86 PASS",
+    "triad_gates": "352/352 PASS",
+    "self_tests": "348/348 PASS"
+  }
+}

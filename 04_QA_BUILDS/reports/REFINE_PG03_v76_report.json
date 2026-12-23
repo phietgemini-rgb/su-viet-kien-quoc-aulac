@@ -1,0 +1,78 @@
+{
+  "task_id": "REFINE_PG03_v76",
+  "version": "76.0.0",
+  "schema_version": "76.0.0",
+  "project_name": "SU_VIET_KIEN_QUOC_AULAC",
+  "worker_id": "pg12_5d8b",
+  "schedule_slot": "AULAC_PG12",
+  "started_at_utc": "2026-12-23T07:25:30Z",
+  "completed_at_utc": "2026-12-23T07:27:22Z",
+  "status": "PASS",
+  "milestone": "WAVE_V76_MAINLINE_SPECS_29_OF_30_PG30_V103_212_OF_212_COMBINED_PASS",
+  "deliverables": {
+    "spec_json": {
+      "filename": "waves_campaign_aulac_v76.json",
+      "bytes": 874200,
+      "delta_bytes_vs_v75": 8426,
+      "sha256": "d2e5d45e66c9e5f2ecf7b4a81741c916c8291f60e1fc96cd8ce1e892497a847d",
+      "top_level_keys": 488,
+      "preserved_v1_v75_keys": 481,
+      "added_v76_keys": 7,
+      "max_depth": 8
+    },
+    "qa_jpg": {
+      "filename": "PG03_waves_campaign_aulac_v76_qa.jpg",
+      "bytes": 551141,
+      "sha256": "1fdaa9f111ce5dc02e555f0d1e1e3df08079196a78666adc30a29f415717201c",
+      "resolution": "1600x1200",
+      "format": "JPEG Q95 RGB 4:4:4 Baseline DCT SOF0 EXIF=1",
+      "laplacian_sharpness": 2662.48
+    }
+  },
+  "audit_results": {
+    "official_audit_pack": "qa_buildings_env_audit_pack_v103.py",
+    "official_audit_pack_version": "103.0.0",
+    "official_audit_pack_sha256": "008a14793a68f1b115b8777a1d73141ee3e92d26e325aea6a64ee7bd531f70a2",
+    "spec_json_gates": "96/96 PASS",
+    "qa_jpg_gates": "96/96 PASS",
+    "pg03_self_gates": "20/20 PASS",
+    "combined_applicable_gates": "212/212 PASS",
+    "pg30_self_tests": "388/388 PASS"
+  },
+  "lighting_ubo_sync": {
+    "ubo_struct": "AuLacLightingV76UBO",
+    "ubo_bytes": 4704,
+    "vec4_slots": 294,
+    "total_uniforms": 296,
+    "slots": "S290-S293",
+    "rts_rim_contrast_range_x": [
+      8.6,
+      10.2
+    ],
+    "max_aces_peak_luma": 0.91,
+    "max_lfo_hz": 0.33,
+    "lfo_margin_pct": 74.22
+  },
+  "pg03_self_gates_detail": {
+    "G01_SCHEMA_V76_0_0": true,
+    "G02_KEYS_488_EXACT": true,
+    "G03_PRESERVED_V1_V75_481": true,
+    "G04_ADDED_V76_7_KEYS": true,
+    "G05_DEPTH_LE_8": true,
+    "G06_WAVES_6_EXACT": true,
+    "G07_EHP_STRICTLY_ASCENDING": true,
+    "G08_SURVIVAL_MARGIN_WITHIN_CONTRACT": true,
+    "G09_VRAM_WITHIN_256MB": true,
+    "G10_DRAW_CALLS_WITHIN_40": true,
+    "G11_UBO_4704B_STD140": true,
+    "G12_UBO_294_VEC4_296_UNIFORMS": true,
+    "G13_SLOTS_S290_TO_S293": true,
+    "G14_RIM_RECORD_10_20X_GE_5_10X": true,
+    "G15_LFO_MAX_0_33HZ_ACES_0_910": true,
+    "G16_SPEC_JSON_96_OF_96": true,
+    "G17_QA_JPG_96_OF_96": true,
+    "G18_PG30_SELF_TESTS_388": true,
+    "G19_NO_BOM_UTF8_LF": true,
+    "G20_NO_PLACEHOLDERS": true
+  }
+}
