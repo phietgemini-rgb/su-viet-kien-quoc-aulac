@@ -14,9 +14,19 @@ Trò chơi chiến thuật - hành động 3D WebGL lấy cảm hứng từ bố
 
 ### Chơi trên điện thoại
 
-- Game tự chọn đồ họa nhẹ. Nếu máy không hỗ trợ 3D hoặc tải mô hình quá 12 giây, trò chơi chuyển sang sa bàn 2D. Bạn cũng có thể [mở thẳng sa bàn 2D](https://phietgemini-rgb.github.io/su-viet-kien-quoc-aulac/?map=1).
-- Khi xây thành, chạm vào ô đất hoặc bấm **Sa bàn** để chọn vị trí. Trong cảnh 3D, kéo một ngón để di chuyển góc nhìn và chụm hai ngón để thu phóng.
+- Game tự chọn đồ họa nhẹ (`assets/models_lite` nén **Draco** chỉ `1.70 MB`, giảm `65.2%`), tải ưu tiên song song 6 luồng giúp vào 3D mượt trên di động trong `< 5–6 giây` (kèm tự dự phòng từng mô hình lẻ mà không rớt cả trận sang 2D). Bạn cũng có thể [mở thẳng sa bàn 2D](https://phietgemini-rgb.github.io/su-viet-kien-quoc-aulac/?map=1).
+- Khi xây thành, chạm vào ô đất hoặc bấm **Sa bàn** để chọn vị trí (hiện **vòng tầm bắn 3D** cho tháp nỏ, điện chính và bẫy chông). Trong cảnh 3D, kéo một ngón có quán tính êm để di chuyển góc nhìn và chụm hai ngón để thu phóng.
 - Khi xuất chiến, kéo cần tròn bên trái để di chuyển tướng và chạm vào kỹ năng để thi triển. Nút 🎯 đưa góc nhìn trở lại tướng. Cả hai chế độ hình ảnh dùng chung hồ sơ trong cùng trình duyệt.
+
+## ✨ Điểm Mới Trên Bản V4.1 (Nén Draco · Chiến Thuật · Hiệu Ứng Nỏ Thần)
+
+- **Tối ưu tốc độ tải & mượt điện thoại:** Nén Draco toàn bộ `36/36` mô hình `.glb` (`models_lite`: `4.89 MB → 1.70 MB`, `-65.2%`; `models`: `11.33 MB → 5.39 MB`, `-52.4%`, bảo toàn 100% node `Level_1..3` và `turret`), bổ sung `DRACOLoader.preload()` + tải ưu tiên 6 luồng + chịu lỗi riêng từng mô hình.
+- **Sửa đồ họa & chữ tiếng Việt:** Bổ sung texture ván gỗ Đông Sơn cho 12 cầu trên mobile, làm sáng nền màn hình chính điện thoại để lộ rõ thành Cổ Loa, sửa triệt để lỗi tách dấu tiếng Việt trên HUD (`Bố phòng`, `Đồng minh`), làm rõ nền đếm ngược kỹ năng.
+- **Chiều sâu chiến thuật & phản hồi chiến đấu:**
+  - **Vòng tầm bắn 3D** khi chọn tháp nỏ, điện chính, bẫy chông hoặc ô đất phòng thủ.
+  - **4 chế độ ưu tiên bắn cho từng Tháp Nỏ Liên Châu** (*Gần nhất / Máu cao / Xe & Tướng / Gần Điện*), tự lưu trong hồ sơ.
+  - **Hiệu ứng Nỏ Thần nâng cấp:** Chớp sáng đầu nỏ (muzzle flash), vệt năng lượng vàng kim – ngọc bích, sóng chấn động kép, số sát thương bay trên màn hình, chớp đỏ cảnh báo khi Điện bị đánh.
+  - **Âm thanh Web Audio bổ sung:** tiếng bật bẫy chông, tiếng công trình/xe công thành đổ vỡ, còi cảnh báo Điện, phản hồi chạm nút & tiếng lẫy Nỏ Thần đa tầng.
 
 ## ✨ Điểm Mới Trên Bản V4.0 (Thành Cổ Loa · Mẫu Dot)
 

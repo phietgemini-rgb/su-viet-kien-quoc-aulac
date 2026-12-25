@@ -122,6 +122,8 @@
   var slotPads = {};
   var buildingMeshes = {};
   var warningMeshes = [];
+  var rangeRingGroup = null, rangeRingMesh = null, rangeFillMesh = null;
+  var panVelX = 0, panVelZ = 0;
 
   var camTarget = new THREE.Vector3(0, 0, -4);
   var camYaw = 0.45;
@@ -564,9 +566,33 @@
       color: new THREE.Color("#c09773"),
       envMapIntensity: .54
     });
-    var palisadeMat = mobile?PA.mat('#573619'):PA.mat("#623b20", { tex: "wood", roughness: 0.78 });
-    var moatBankMat = mobile?PA.mat('#816445'):PA.mat("#856d4d", { tex: "earth", roughness: 0.92 });
-    var woodBridgeMat = mobile?PA.mat('#794628'):PA.mat("#6f4425", { tex: "wood", roughness: 0.72 });
+  function makeMobilePlankTex() {
+    var c = document.createElement("canvas");
+    c.width = 128; c.height = 128;
+    var g = c.getContext("2d");
+    g.fillStyle = "#5b3b24";
+    g.fillRect(0, 0, 128, 128);
+    for (var i = 0; i < 8; i++) {
+      var x = i * 16;
+      g.fillStyle = i % 2 === 0 ? "#69452a" : "#563721";
+      g.fillRect(x + 1, 0, 14, 128);
+      g.fillStyle = "#2d1a0f";
+      g.fillRect(x, 0, 1.5, 128);
+      g.fillStyle = "rgba(255,214,160,0.08)";
+      g.fillRect(x + 2, (i * 19) % 100, 11, 2);
+      g.fillStyle = "rgba(20,10,5,0.22)";
+      g.fillRect(x + 4, (i * 31) % 110, 9, 2);
+    }
+    var t = new THREE.CanvasTexture(c);
+    t.wrapS = THREE.RepeatWrapping; t.wrapT = THREE.RepeatWrapping;
+    t.repeat.set(2.2, 1.5);
+    t.encoding = THREE.sRGBEncoding;
+    return t;
+  }
+
+    var palisadeMat = mobile?new THREE.MeshStandardMaterial({color:"#5c3920",roughness:0.9,metalness:0.04,envMapIntensity:0.35}):PA.mat("#623b20", { tex: "wood", roughness: 0.78 });
+    var moatBankMat = mobile?new THREE.MeshStandardMaterial({color:"#7c6244",roughness:0.94,metalness:0.02,envMapIntensity:0.3}):PA.mat("#856d4d", { tex: "earth", roughness: 0.92 });
+    var woodBridgeMat = mobile?new THREE.MeshStandardMaterial({map:makeMobilePlankTex(),color:"#cfa27b",roughness:0.88,metalness:0.04,envMapIntensity:0.35}):PA.mat("#6f4425", { tex: "wood", roughness: 0.72 });
 
     var rings = [
       { r: 22, wallH: 2.35, wBot: 3.8, wTop: 2.0, moatR: 26.5, moatW: 4.6, segs: 40 },
@@ -904,7 +930,29 @@
     });
   }
 
+  function ensureRangeRing() {
+    if (rangeRingGroup) return;
+    rangeRingGroup = new THREE.Group();
+    rangeRingMesh = new THREE.Mesh(
+      new THREE.RingGeometry(0.96, 1.0, 64),
+      new THREE.MeshBasicMaterial({ color: "#7effdc", side: THREE.DoubleSide, transparent: true, opacity: 0.85, depthWrite: false, toneMapped: false })
+    );
+    rangeRingMesh.rotation.x = -Math.PI / 2;
+    rangeFillMesh = new THREE.Mesh(
+      new THREE.CircleGeometry(1.0, 64),
+      new THREE.MeshBasicMaterial({ color: "#5de8c8", side: THREE.DoubleSide, transparent: true, opacity: 0.11, depthWrite: false, toneMapped: false })
+    );
+    rangeFillMesh.rotation.x = -Math.PI / 2;
+    rangeRingGroup.add(rangeFillMesh);
+    rangeRingGroup.add(rangeRingMesh);
+    rangeRingGroup.position.y = 0.24;
+    rangeRingGroup.visible = false;
+    slotsGroup.add(rangeRingGroup);
+  }
+
   function setSlotHighlight(selectedSlotId) {
+    ensureRangeRing();
+    rangeRingGroup.visible = false;
     Object.keys(slotPads).forEach(function (id) {
       var p = slotPads[id];
       if (id === selectedSlotId) {
@@ -917,6 +965,27 @@
         p.ring.scale.setScalar(1.0);
       }
     });
+    if (selectedSlotId && !isNight && window.SVKQ.App) {
+      var slot = slotsById[selectedSlotId];
+      var b = window.SVKQ.App.getState().planner.buildings[selectedSlotId];
+      var radius = 0, color = "#62ffe0";
+      if (b) {
+        var lv = CFG.BUILDINGS[b.type].levels[b.level - 1];
+        if (lv.range) { radius = lv.range; color = b.type === "palace" ? "#ffd66b" : "#62ffe0"; }
+        else if (lv.radius) { radius = lv.radius; color = "#ffb566"; }
+      } else if (slot && slot.allowed) {
+        if (slot.allowed.indexOf("tower") !== -1) { radius = CFG.BUILDINGS.tower.levels[0].range; color = "#7ecbff"; }
+        else if (slot.allowed.indexOf("trap") !== -1) { radius = CFG.BUILDINGS.trap.levels[0].radius; color = "#ffb566"; }
+      }
+      if (slot && radius > 0) {
+        rangeRingGroup.position.set(slot.x, 0.24, slot.z);
+        rangeRingMesh.scale.setScalar(radius);
+        rangeFillMesh.scale.setScalar(radius);
+        rangeRingMesh.material.color.set(color);
+        rangeFillMesh.material.color.set(color);
+        rangeRingGroup.visible = true;
+      }
+    }
   }
 
   function setBuildingMesh(slotId, type, level) {
@@ -1130,8 +1199,14 @@
       }
       var factor=2*camDist*Math.tan(camera.fov*Math.PI/360)/Math.max(1,dom.clientHeight);
       dy/=Math.max(.36,Math.sin(camPitch));
-      camTarget.x=Math.max(-95,Math.min(95,camTarget.x-factor*(Math.cos(camYaw)*dx+Math.sin(camYaw)*dy)));
-      camTarget.z=Math.max(-95,Math.min(95,camTarget.z-factor*(-Math.sin(camYaw)*dx+Math.cos(camYaw)*dy)));
+      var mx = factor*(Math.cos(camYaw)*dx+Math.sin(camYaw)*dy);
+      var mz = factor*(-Math.sin(camYaw)*dx+Math.cos(camYaw)*dy);
+      camTarget.x=Math.max(-95,Math.min(95,camTarget.x-mx));
+      camTarget.z=Math.max(-95,Math.min(95,camTarget.z-mz));
+      if(touches.size===1){
+        panVelX = Math.max(-45, Math.min(45, -mx * 18));
+        panVelZ = Math.max(-45, Math.min(45, -mz * 18));
+      }
     }
     dom.addEventListener("lostpointercapture",releaseTouch);
     dom.addEventListener("pointercancel",releaseTouch);
@@ -1215,8 +1290,14 @@
     if (autoOrbit) {
       camYaw += dt * 0.14;
     } else if (followTarget) {
+      panVelX = panVelZ = 0;
       camTarget.x += (followTarget.x - camTarget.x) * Math.min(1, dt * 4.5);
       camTarget.z += (followTarget.z - camTarget.z) * Math.min(1, dt * 4.5);
+    } else if (Math.abs(panVelX) > 0.08 || Math.abs(panVelZ) > 0.08) {
+      camTarget.x = Math.max(-95, Math.min(95, camTarget.x + panVelX * dt));
+      camTarget.z = Math.max(-95, Math.min(95, camTarget.z + panVelZ * dt));
+      var damp = Math.exp(-dt * 8.0);
+      panVelX *= damp; panVelZ *= damp;
     }
     var cosP = Math.cos(camPitch);
     camera.position.set(

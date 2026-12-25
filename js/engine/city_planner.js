@@ -161,6 +161,17 @@
     return { rice: gainRice, bronze: gainBronze, wood: gainWood };
   };
 
+  CityPlanner.prototype.setTowerMode = function (slotId, mode) {
+    var b = this.buildings[slotId];
+    if (!b || b.type !== "tower") return { ok: false, msg: "Chỉ áp dụng cho Tháp Nỏ Liên Châu" };
+    var allowed = ["nearest", "strongest", "siege", "closest_palace"];
+    if (allowed.indexOf(mode) === -1) return { ok: false, msg: "Chế độ không hợp lệ" };
+    b.targetMode = mode;
+    if (window.SVKQ.Audio && window.SVKQ.Audio.playUiClick) window.SVKQ.Audio.playUiClick();
+    var labels = { nearest: "Gần nhất", strongest: "Máu cao", siege: "Xe công thành", closest_palace: "Gần Điện" };
+    return { ok: true, msg: "Tháp ưu tiên: " + labels[mode] };
+  };
+
   CityPlanner.prototype.exportState = function () {
     return {
       resources: Object.assign({}, this.resources),

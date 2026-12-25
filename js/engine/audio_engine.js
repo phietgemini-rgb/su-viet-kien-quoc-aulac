@@ -3,7 +3,7 @@
   window.SVKQ = window.SVKQ || {};
 
   var ctx, master, music, timer, phase, nextBeat, tick;
-  var volume = 0.7, muted = false, lastArrow = -1;
+  var volume = 0.7, muted = false, lastArrow = -1, lastTrap = -1, lastAlert = -10, lastClick = -1;
   var hidden = typeof document !== "undefined" && document.hidden;
   var dayScale = [146.83, 164.81, 185.0, 220, 246.94, 293.66, 329.63, 369.99, 440, 493.88, 587.33, 659.25];
   var nightScale = [146.83, 174.61, 196, 220, 261.63, 293.66, 349.23, 392, 440];
@@ -179,9 +179,34 @@
       note(master, t, 154, 0.09, 0.04, "sine", 94);
     }),
     playMagicCrossbow: effect(function (t) {
-      note(master, t, 270, 0.14, 0.11, "triangle", 1050);
-      note(master, t + 0.095, 980, 0.42, 0.118, "triangle", 148);
-      chime(t + 0.145, 880, 0.056);
+      // Tiếng lẫy đồng nảy + chùm 12 mũi tên rít gió + ngân đồng Đông Sơn
+      note(master, t, 185, 0.09, 0.14, "square", 72);
+      note(master, t + 0.02, 310, 0.18, 0.12, "triangle", 1320);
+      note(master, t + 0.08, 1080, 0.45, 0.115, "triangle", 160);
+      note(master, t + 0.12, 740, 0.32, 0.06, "sawtooth", 210);
+      chime(t + 0.14, 880, 0.07);
+      chime(t + 0.19, 1174.66, 0.045);
+    }),
+    playTrapHit: effect(function (t) {
+      if (t - lastTrap < 0.24) return;
+      lastTrap = t;
+      note(master, t, 420 + Math.random() * 90, 0.075, 0.055, "sawtooth", 140);
+    }),
+    playCollapse: effect(function (t) {
+      drum(master, t, 0.24);
+      note(master, t, 125, 0.46, 0.18, "sawtooth", 42);
+      note(master, t + 0.05, 290, 0.24, 0.07, "triangle", 95);
+    }),
+    playAlert: effect(function (t) {
+      if (t - lastAlert < 5.5) return;
+      lastAlert = t;
+      note(master, t, 523.25, 0.18, 0.09, "triangle", 493.88);
+      note(master, t + 0.18, 392, 0.26, 0.10, "triangle", 349.23);
+    }),
+    playUiClick: effect(function (t) {
+      if (t - lastClick < 0.05) return;
+      lastClick = t;
+      note(master, t, 660, 0.055, 0.045, "sine", 880);
     }),
     playBronzeDrum: effect(function (t) {
       drum(master, t, 0.28);

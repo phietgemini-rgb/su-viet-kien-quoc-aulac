@@ -165,6 +165,31 @@
     for(const e of b.enemies)bar(e,"#ff7059",e.def.id==="boss"?50:20,e.def.id==="boss"?5:3.4);
     for(const obj of Object.values(s.planner.buildings))if(obj.hp<obj.maxHp)bar(obj,"#ffc26b",44,7.4);
     bar(b.hero,"#ffe178",33,4.3);
+    if(b.floatTexts && b.floatTexts.length){
+      ctx.textAlign="center"; ctx.textBaseline="middle";
+      for(const ft of b.floatTexts){
+        point.set(ft.x, ft.y, ft.z);
+        world.projectPoint(point);
+        if(point.z>1||point.z<-1||Math.abs(point.x)>1||Math.abs(point.y)>1) continue;
+        const fx=(point.x+1)*canvas.width*.5, fy=(1-point.y)*canvas.height*.5;
+        const alpha=Math.max(0, 1 - Math.pow(ft.age/ft.dur, 1.8));
+        ctx.save();
+        ctx.globalAlpha=alpha;
+        ctx.font=(ft.big?"800 16px ":"700 12px ")+'system-ui, "Segoe UI", sans-serif';
+        ctx.strokeStyle="rgba(16,12,8,0.9)"; ctx.lineWidth=3.2;
+        ctx.strokeText(ft.text, fx, fy);
+        ctx.fillStyle=ft.color;
+        ctx.fillText(ft.text, fx, fy);
+        ctx.restore();
+      }
+    }
+    if(b.palaceHitFlash>0){
+      const a=Math.min(.42, b.palaceHitFlash*.55);
+      const vg=ctx.createRadialGradient(canvas.width*.5,canvas.height*.5,Math.min(canvas.width,canvas.height)*.26,canvas.width*.5,canvas.height*.5,Math.max(canvas.width,canvas.height)*.68);
+      vg.addColorStop(0,"rgba(255,40,20,0)");
+      vg.addColorStop(1,"rgba(220,38,24,"+a+")");
+      ctx.fillStyle=vg; ctx.fillRect(0,0,canvas.width,canvas.height);
+    }
   }
   S.Command={rally,markers,clearMarkers,bind,update,plan,blocked,report,visible,open,hide};
 })(window.SVKQ);

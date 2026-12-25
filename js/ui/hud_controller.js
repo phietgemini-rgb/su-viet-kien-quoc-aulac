@@ -162,6 +162,32 @@
         optsWrap.appendChild(maxBadge);
       }
 
+      if (existing.type === "tower") {
+        var curMode = existing.targetMode || "nearest";
+        var modeWrap = document.createElement("div");
+        modeWrap.className = "target-mode-row";
+        var mTitle = document.createElement("span");
+        mTitle.className = "target-mode-label";
+        mTitle.textContent = "Ưu tiên:";
+        modeWrap.appendChild(mTitle);
+        [
+          { k: "nearest", label: "Gần nhất" },
+          { k: "strongest", label: "Máu cao" },
+          { k: "siege", label: "Xe/Tướng" },
+          { k: "closest_palace", label: "Gần Điện" }
+        ].forEach(function (opt) {
+          var mb = document.createElement("button");
+          mb.type = "button";
+          mb.className = "target-mode-btn" + (curMode === opt.k ? " active" : "");
+          mb.textContent = opt.label;
+          mb.onclick = function () {
+            if (callbacks.onTowerMode) callbacks.onTowerMode(slotId, opt.k);
+          };
+          modeWrap.appendChild(mb);
+        });
+        optsWrap.appendChild(modeWrap);
+      }
+
       if (existing.type !== "palace") {
         var delBtn = document.createElement("button");
         delBtn.className = "opt-btn";

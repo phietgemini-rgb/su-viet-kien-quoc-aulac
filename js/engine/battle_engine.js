@@ -58,6 +58,8 @@
     this.projectiles = [];
     this.fxRings = [];
     this.decorFx = [];
+    this.floatTexts = [];
+    this.palaceHitFlash = 0;
     this.spawnQueue = [];
     this.battleTime = 0;
     this.keys = {};
@@ -105,6 +107,8 @@
     this.enemies = [];
     this.projectiles = [];
     this.fxRings = [];
+    this.floatTexts = [];
+    this.palaceHitFlash = 0;
   };
 
   BattleEngine.prototype.startWave = function (waveDef, onWaveEnd) {
@@ -177,9 +181,11 @@
     }
     this.hero.skillQCd = this.cooldown("Q");
     window.SVKQ.Audio.playMagicCrossbow();
-    this.addSigil(this.hero.x,this.hero.z,5.7,"#eeb74a",.78);
-    this.spawnRingVfx(this.hero.x,this.hero.z,"#ffcf72",8);
-    if (!reduced() && SVKQ.World.kickCamera) SVKQ.World.kickCamera(.14,.28);
+    this.addSigil(this.hero.x,this.hero.z,7.2,"#ffd25b",.92);
+    this.spawnRingVfx(this.hero.x,this.hero.z,"#ffe28a",10);
+    this.spawnRingVfx(this.hero.x,this.hero.z,"#58ffe0",6.5);
+    this.spawnMuzzleFlash(this.hero.x, 2.35, this.hero.z, "#ffe896", 2.2);
+    if (!reduced() && SVKQ.World.kickCamera) SVKQ.World.kickCamera(.18,.32);
     this.hero.act=.23;
     // Bắn 12 mũi tên Nỏ Thần tỏa quạt hoặc nhắm cụm địch gần nhất
     targets.sort(function (a, b) {
@@ -317,6 +323,40 @@
       if(f.age>=f.dur){finishFx(f);this.decorFx.splice(i,1);}else f.fn(f.age/f.dur);
     }
   };
+  BattleEngine.prototype.spawnFloatText = function (x, z, text, color, big) {
+    if (!this.floatTexts) this.floatTexts = [];
+    if (this.floatTexts.length >= 28) this.floatTexts.shift();
+    this.floatTexts.push({
+      x: x + (Math.random() - 0.5) * 1.6,
+      y: big ? 4.4 : 3.4,
+      z: z + (Math.random() - 0.5) * 1.2,
+      text: String(text),
+      color: color || "#ffe59c",
+      big: !!big,
+      age: 0,
+      dur: big ? 0.95 : 0.72
+    });
+  };
+
+  BattleEngine.prototype.spawnMuzzleFlash = function (x, y, z, colorHex, scale) {
+    if (reduced() || this.decorFx.length > 110) return;
+    var mat = new THREE.SpriteMaterial({
+      map: puffTexture(),
+      color: colorHex || "#ffe38d",
+      transparent: true,
+      depthWrite: false,
+      blending: THREE.AdditiveBlending,
+      opacity: 0.92
+    });
+    var sp = new THREE.Sprite(mat);
+    sp.position.set(x, y, z);
+    sp.scale.setScalar(scale || 1.6);
+    this.queueDecor(sp, 0.16, function (k) {
+      sp.scale.setScalar((scale || 1.6) * (0.7 + k * 1.35));
+      mat.opacity = 0.92 * (1 - k);
+    });
+  };
+
   BattleEngine.prototype.spawnRingVfx = function (x, z, colorHex, maxRadius) {
     var vg = window.SVKQ.World.getVfxGroup();
     var geo = new THREE.RingGeometry(0.8, 1.3, 24);
@@ -331,16 +371,21 @@
   BattleEngine.prototype.spawnProjectile = function (sx, sy, sz, tx, tz, dmg, isMagic, target) {
     var vg = window.SVKQ.World.getVfxGroup();
     var mesh=new THREE.Group();
-    var mat=new THREE.MeshBasicMaterial({color:isMagic?"#ffe69a":"#ffc285"});
-    var glow=new THREE.MeshBasicMaterial({color:isMagic?"#ffad33":"#e48240",transparent:true,opacity:.61,depthWrite:false,blending:THREE.AdditiveBlending});
-    var core=new THREE.Mesh(new THREE.CylinderGeometry(.035,.05,isMagic?1.48:1.03,5),mat);
+    var mat=new THREE.MeshBasicMaterial({color:isMagic?"#fff2b2":"#ffc285"});
+    var glow=new THREE.MeshBasicMaterial({color:isMagic?"#ffae2b":"#e48240",transparent:true,opacity:isMagic?.82:.61,depthWrite:false,blending:THREE.AdditiveBlending});
+    var jade=isMagic?new THREE.MeshBasicMaterial({color:"#52ffe0",transparent:true,opacity:.48,depthWrite:false,blending:THREE.AdditiveBlending,side:THREE.DoubleSide}):null;
+    var core=new THREE.Mesh(new THREE.CylinderGeometry(isMagic?.055:.035,isMagic?.075:.05,isMagic?1.72:1.03,6),mat);
     core.rotation.x=Math.PI/2; mesh.add(core);
-    var point=new THREE.Mesh(new THREE.ConeGeometry(isMagic?.19:.095,.38,5),mat);
-    point.rotation.x=Math.PI/2; point.position.z=isMagic?.82:.62; mesh.add(point);
+    var point=new THREE.Mesh(new THREE.ConeGeometry(isMagic?.24:.095,isMagic?.46:.38,6),mat);
+    point.rotation.x=Math.PI/2; point.position.z=isMagic?.96:.62; mesh.add(point);
     for(var j=0;j<2;j++){
-      var trail=new THREE.Mesh(new THREE.PlaneGeometry(isMagic?3.3:1.5,isMagic?.25:.11),glow.clone());
-      trail.material.side=THREE.DoubleSide;trail.position.z=isMagic?-1.4:-.68;
+      var trail=new THREE.Mesh(new THREE.PlaneGeometry(isMagic?4.4:1.5,isMagic?.34:.11),glow.clone());
+      trail.material.side=THREE.DoubleSide;trail.position.z=isMagic?-1.9:-.68;
       trail.rotation.set(j*Math.PI/2,Math.PI/2,0);mesh.add(trail);
+    }
+    if(jade){
+      var halo=new THREE.Mesh(new THREE.PlaneGeometry(3.2,.52),jade);
+      halo.position.z=-1.1; halo.rotation.set(Math.PI/4,Math.PI/2,0); mesh.add(halo);
     }
     glow.dispose(); mesh.position.set(sx,sy,sz);mesh.lookAt(tx,sy,tz);
     vg.add(mesh);
@@ -474,12 +519,22 @@
       b.smokeTime=Math.max(0,(b.smokeTime||0)-dt);
       if(b.hp<b.maxHp*.40 && b.smokeTime===0){b.smokeTime=.48;self.softBurst(b.x,b.z,"#352a25",1.2,1);}
       if (b.type === "trap") {
+        var trapTriggered = false;
         for (var i = 0; i < self.enemies.length; i++) {
           var en = self.enemies[i];
           if (Math.hypot(en.x - b.x, en.z - b.z) <= lv.radius) {
             en.slowFactor = Math.min(en.slowFactor, lv.slowFactor);
             en.slowTimer = 0.35;
             en.hp -= lv.dps * dt;
+            trapTriggered = true;
+          }
+        }
+        if (trapTriggered) {
+          b.trapFxCd = Math.max(0, (b.trapFxCd || 0) - dt);
+          if (b.trapFxCd <= 0) {
+            b.trapFxCd = 0.42;
+            self.sparks(b.x, b.z, "#7effc6", 1.7);
+            if (window.SVKQ.Audio.playTrapHit) window.SVKQ.Audio.playTrapHit();
           }
         }
         return;
@@ -491,7 +546,15 @@
             return en.hp>0 && Math.hypot(en.x - b.x, en.z - b.z) <= lv.range;
           });
           if (inRange.length > 0) {
+            var tMode = b.type === "tower" ? (b.targetMode || "nearest") : "closest_palace";
             inRange.sort(function (a, c) {
+              if (tMode === "strongest") return c.hp - a.hp;
+              if (tMode === "siege") {
+                var sa = a.def.id === "boss" ? 3 : a.def.id === "ram" ? 2 : a.def.id === "shield" ? 1 : 0;
+                var sc = c.def.id === "boss" ? 3 : c.def.id === "ram" ? 2 : c.def.id === "shield" ? 1 : 0;
+                if (sa !== sc) return sc - sa;
+              }
+              if (tMode === "closest_palace") return Math.hypot(a.x, a.z) - Math.hypot(c.x, c.z);
               return Math.hypot(a.x - b.x, a.z - b.z) - Math.hypot(c.x - b.x, c.z - b.z);
             });
             self.towerTimers[id] = lv.fireRate;
@@ -501,6 +564,7 @@
               var turret = bMesh.getObjectByName("turret");
               if (turret) turret.lookAt(inRange[0].x, turret.position.y, inRange[0].z);
             }
+            if (shots >= 3) self.spawnMuzzleFlash(b.x, 6.4, b.z, "#ffe48f", 1.75);
             for (var s = 0; s < shots; s++) {
               var tgt = inRange[s % inRange.length];
               self.spawnProjectile(b.x, 6.2, b.z, tgt.x, tgt.z, lv.damage * (b.type==="tower"?self.power:1), shots >= 3, tgt);
@@ -566,8 +630,13 @@
       self.sparks(targetObj.x,targetObj.z,"#ff8964",targetKind==="building"?3:1.6);
       if(targetKind==="building") {
         targetObj.hitFx=.14;
+        if(targetObj.type==="palace"){
+          self.palaceHitFlash = 0.65;
+          if(window.SVKQ.Audio.playAlert) window.SVKQ.Audio.playAlert();
+        }
         if(targetObj.hp<=0) {
           self.softBurst(targetObj.x,targetObj.z,"#9b7653",3,8);
+          if(window.SVKQ.Audio.playCollapse) window.SVKQ.Audio.playCollapse();
           window.SVKQ.World.setBuildingMesh(targetObj.slotId,null,1);
         }
       }else targetObj.hit=.12;
@@ -668,6 +737,7 @@
           if (!p.isMagic && p.target && p.target.hp>0 && p.target!==en2) continue;
           if (en2.hp>0 && Math.hypot(en2.x - p.tx, en2.z - p.tz) <= hitRad) {
             en2.hp -= p.dmg; en2.hit=.12;
+            this.spawnFloatText(en2.x, en2.z, Math.round(p.dmg), p.isMagic ? "#ffe47a" : "#ffffff", p.isMagic);
             if (!p.isMagic) {
               this.sparks(en2.x,en2.z,"#ffdc75",1.55);
               break;
@@ -675,11 +745,13 @@
           }
         }
         if(p.isMagic){
-          this.spawnRingVfx(p.tx,p.tz,"#ffd063",3.5);
-          this.softBurst(p.tx,p.tz,"#ffb843",1.15,3);
-          var beam=new THREE.Mesh(new THREE.CylinderGeometry(.04,.42,4.8,8,1,true),new THREE.MeshBasicMaterial({color:0xffc467,side:THREE.DoubleSide,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));
-          beam.position.set(p.tx,2.5,p.tz);
-          this.queueDecor(beam,.33,function(mesh){return function(k){ mesh.material.opacity=.38*(1-k);mesh.scale.set(1+k,.5+k,1+k);};}(beam));
+          this.spawnRingVfx(p.tx,p.tz,"#ffd063",4.4);
+          this.spawnRingVfx(p.tx,p.tz,"#56ffe2",2.8);
+          this.softBurst(p.tx,p.tz,"#ffb843",1.45,4);
+          this.sparks(p.tx,p.tz,"#fff0a6",2.6);
+          var beam=new THREE.Mesh(new THREE.CylinderGeometry(.05,.46,5.2,8,1,true),new THREE.MeshBasicMaterial({color:0xffc94f,side:THREE.DoubleSide,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));
+          beam.position.set(p.tx,2.6,p.tz);
+          this.queueDecor(beam,.36,function(mesh){return function(k){ mesh.material.opacity=.28*(1-k);mesh.scale.set(1+k,.5+k,1+k);};}(beam));
         }
         release(p.mesh);
         this.projectiles.splice(pi, 1);
@@ -704,11 +776,18 @@
         this.fxRings.splice(ri, 1);
       } else {
         r.mesh.scale.setScalar(1 + tRatio * r.maxR);
-        r.mat.opacity = .52 * (1 - tRatio);
+        r.mat.opacity = .40 * (1 - tRatio);
       }
     }
 
     this.updateDecor(dt);
+    if(this.palaceHitFlash>0) this.palaceHitFlash = Math.max(0, this.palaceHitFlash - dt);
+    if(this.floatTexts){
+      for(var fi=this.floatTexts.length-1;fi>=0;fi--){
+        var ft=this.floatTexts[fi]; ft.age+=dt; ft.y+=dt*(ft.big?4.2:2.9);
+        if(ft.age>=ft.dur) this.floatTexts.splice(fi,1);
+      }
+    }
     if(h&&h.mesh)animateActor(h,dt,this.battleTime);
     this.allies.forEach(function(u){animateActor(u,dt,self.battleTime);});
     this.enemies.forEach(function(u){animateActor(u,dt,self.battleTime);});
@@ -722,7 +801,13 @@
     }
     for (var ei3 = this.enemies.length - 1; ei3 >= 0; ei3--) {
       if (this.enemies[ei3].hp <= 0) {
-        ug.remove(this.enemies[ei3].mesh);
+        var deadE = this.enemies[ei3];
+        if (deadE.def.id === "ram" || deadE.def.id === "boss") {
+          this.softBurst(deadE.x, deadE.z, "#ffaa52", deadE.def.id === "boss" ? 5 : 3.2, 8);
+          this.spawnRingVfx(deadE.x, deadE.z, "#ffd26a", deadE.def.id === "boss" ? 10 : 6);
+          if (window.SVKQ.Audio.playCollapse) window.SVKQ.Audio.playCollapse();
+        }
+        ug.remove(deadE.mesh);
         this.enemies.splice(ei3, 1);
       }
     }

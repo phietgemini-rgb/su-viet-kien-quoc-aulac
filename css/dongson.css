@@ -56,7 +56,7 @@ button:disabled{cursor:default}
 .skill-btn{justify-content:center;padding:6px 1px;font-size:11px;gap:4px;line-height:1.25;min-height:36px}
 .skill-btn:disabled{opacity:.72}
 .skill-key{border-radius:50%;background:#f1cd88}
-.skill-cd{background:#101d22eb}
+.skill-cd{background:#0b1a18f2;color:#ffdc86;font-weight:800;border-radius:4px}
 #perks-line,.control-hint{font-size:11px;text-align:center;color:var(--muted);line-height:1.5}
 #perks-line{color:#ffc97b}
 .build-empty{min-height:0;gap:9px}
@@ -83,7 +83,7 @@ button:disabled{cursor:default}
 #toast-banner{z-index:65;top:84px;max-width:86vw;pointer-events:none;background:#102a28f5;font-size:14px}
 .modal-backdrop{background:#071914a6}
 .panel-box{max-height:94vh;overflow:auto;padding:24px;color:var(--paper)}
-.panel-box h2{font:700 26px Georgia,serif;color:var(--bronze-light)}
+.panel-box h2{font:700 24px system-ui,"Segoe UI",Roboto,sans-serif;color:var(--bronze-light)}
 .panel-box p,.guide{font-size:14px;line-height:1.6;margin:12px auto;color:#e0ded1}
 .panel-wide{width:min(960px,100%)}
 #stars{font-size:34px;letter-spacing:6px;color:#ffd679;margin-bottom:10px}
@@ -91,7 +91,7 @@ button:disabled{cursor:default}
 #perk-options{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
 #perk-options button{min-width:0;padding:18px 12px;background:linear-gradient(135deg,#2b4942,#172e2c);display:flex;flex-direction:column;align-items:center}
 #perk-options img{width:min(118px,100%);aspect-ratio:1;object-fit:cover;border-radius:50%;border:2px solid var(--metal);margin-bottom:14px}
-#perk-options b{font:700 20px Georgia,serif}
+#perk-options b{font:700 19px system-ui,"Segoe UI",Roboto,sans-serif}
 #perk-options small{color:#a6dbc1;display:block;font-weight:700;margin-top:5px;font-size:13px}
 #perk-options button:disabled{opacity:.5}
 #slot-list section{display:grid;grid-template-columns:128px 1fr;align-items:center;text-align:left;border-top:var(--rule);padding:9px 0;gap:6px;font-size:14px}
@@ -124,4 +124,9 @@ button:disabled{cursor:default}
 #svkq-camera{max-width:134px;width:122px}
 @media(max-width:1340px){.res-pill{gap:3px;padding:5px}.hud-brand .game-title{font-size:11px}}
 @media(max-width:1140px){.hud-brand{display:none}}
+.target-mode-row{grid-column:1/-1;display:flex;align-items:center;gap:5px;flex-wrap:wrap;padding:5px 7px;background:#0d1f1dc9;border:var(--rule);border-radius:5px}
+.target-mode-label{font-size:11px;color:var(--metal-lit);font-weight:700;margin-right:2px}
+.target-mode-btn{flex:1;min-width:62px;padding:4px 6px;font-size:11px;color:var(--paper);background:#1b332e;border:1px solid #a9895255;border-radius:4px;white-space:nowrap}
+.target-mode-btn.active{background:linear-gradient(115deg,#f1cf8a,#cf9f54);color:#241608;font-weight:750;border-color:#ffe3a6}
+.target-mode-btn:hover:not(.active){background:#2d5248;border-color:#e8be74}
 @media(max-width:810px){#svkq-camera{width:105px}#hud-top{padding:6px}}

@@ -32,18 +32,24 @@
       onBuild: function (slotId, bType) {
         var res = state.planner.buildOnSlot(slotId, bType);
         HUD.showToast(res.msg);
-        if (res.ok) { state.stats.totalBuilt++; state.battle.buildPreviewFx(state.planner.buildings[slotId]); }
+        if (res.ok) { state.stats.totalBuilt++; state.battle.buildPreviewFx(state.planner.buildings[slotId]); World.setSlotHighlight(slotId); }
         refreshUI();
       },
       onUpgrade: function (slotId) {
         var res = state.planner.upgradeSlot(slotId);
-        if (res.ok) state.battle.buildPreviewFx(state.planner.buildings[slotId]);
+        if (res.ok) { state.battle.buildPreviewFx(state.planner.buildings[slotId]); World.setSlotHighlight(slotId); }
         HUD.showToast(res.msg);
         refreshUI();
       },
       onDemolish: function (slotId) {
         var res = state.planner.demolishSlot(slotId);
+        World.setSlotHighlight(slotId);
         HUD.showToast(res.msg);
+        refreshUI();
+      },
+      onTowerMode: function (slotId, mode) {
+        var res = state.planner.setTowerMode(slotId, mode);
+        if (res.msg) HUD.showToast(res.msg);
         refreshUI();
       }
     });
@@ -409,6 +415,7 @@
   function selectSlot(id){
     if(state.phase!=="day"||cmd.blocked())return;
     state.planner.selectedSlotId=id;
+    if(Audio.playUiClick) Audio.playUiClick();
     World.setSlotHighlight(id);
     refreshUI();
   }
@@ -450,9 +457,10 @@
     try {
       await Promise.race([
         S.AssetLoader.init(state.settings.graphicsTier,(n,total)=>{
-          progress.textContent="Đang tải mô hình "+n+"/"+total+"…";
+          var pct = total > 0 ? Math.round((n / total) * 100) : 0;
+          progress.textContent="Đang tải mô hình "+n+"/"+total+" ("+pct+"%)…";
         }),
-        new Promise((_,fail)=>{timer=setTimeout(()=>fail(new Error("Tải chậm")),S.mobile?12000:20000);})
+        new Promise((_,fail)=>{timer=setTimeout(()=>fail(new Error("Tải chậm")),S.mobile?18000:22000);})
       ]);
     } finally {clearTimeout(timer);}
     progress.textContent="Đang dựng thành…";
